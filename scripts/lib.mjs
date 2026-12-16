@@ -1,0 +1,211 @@
+// Shared helpers — zero dependencies (Node 20+).
+import fs from 'node:fs';
+import path from 'node:path';
+import crypto from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const DATA = path.join(ROOT, 'data');
+export const ARTICLES = path.join(ROOT, 'content', 'articles');
+export const UA = 'Mozilla/5.0 (compatible; RahamtallahSiteBot/1.0)';
+
+export const readJson = (file, fallback) => {
+  try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return fallback; }
+};
+export const writeJson = (file, value) => {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
+};
+export const config = () => readJson(path.join(ROOT, 'config.json'), {});
+
+export async function fetchText(url, { timeoutMs = 15000, headers = {} } = {}) {
+  const ctrl = new AbortController();
+  const t = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, ...headers }, signal: ctrl.signal, redirect: 'follow' });
+    if (!r.ok) throw new Error(`HTTP ${r.status}`);
+    return await r.text();
+  } finally { clearTimeout(t); }
+}
+export const fetchJson = async (url, opts) => JSON.parse(await fetchText(url, opts));
+
+export const esc = (s) => String(s ?? '')
+  .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+
+const ENT = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', hellip: '…', mdash: '—', ndash: '–', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“' };
+export function decode(s) {
+  return String(s ?? '')
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? m);
+}
+export function stripHtml(s) {
+  return decode(String(s ?? '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1'))
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+export const clip = (s, n) => (s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s);
+
+/** Only http(s) URLs survive; anything else becomes ''. */
+export function safeUrl(u) {
+  try { const x = new URL(String(u).trim()); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch { return ''; }
+}
+
+export function xmlTag(block, name) {
+  const re = new RegExp(`<${name}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${name}>`, 'i');
+  const m = re.exec(block);
+  return m ? m[1].replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').trim() : '';
+}
+function attr(block, name, a) {
+  const re = new RegExp(`<${name}\\s[^>]*${a}=["']([^"']+)["']`, 'i');
+  const m = re.exec(block);
+  return m ? decode(m[1]) : '';
+}
+
+/** Minimal RSS 2.0 + Atom parser. */
+export function parseFeed(xml) {
+  const items = [];
+  const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>/gi) || xml.match(/<entry[\s>][\s\S]*?<\/entry>/gi) || [];
+  for (const b of blocks) {
+    let link = xmlTag(b, 'link');
+    if (!link || link.startsWith('<')) link = attr(b, 'link', 'href');
+    const body = decode(xmlTag(b, 'content:encoded') || xmlTag(b, 'description') || xmlTag(b, 'content'));
+    const img = attr(b, 'media:content', 'url') || attr(b, 'media:thumbnail', 'url') || attr(b, 'enclosure', 'url')
+      || (/<img[^>]+src=["']([^"']+)/i.exec(body) || [])[1] || '';
+    items.push({
+      title: stripHtml(xmlTag(b, 'title')),
+      link: safeUrl(decode(link)),
+      date: xmlTag(b, 'pubDate') || xmlTag(b, 'published') || xmlTag(b, 'updated') || xmlTag(b, 'dc:date'),
+      summary: stripHtml(xmlTag(b, 'description') || xmlTag(b, 'summary') || xmlTag(b, 'content')),
+      image: safeUrl(img),
+      raw: b,
+    });
+  }
+  return items;
+}
+
+export const hash = (s, n = 8) => crypto.createHash('sha256').update(String(s)).digest('hex').slice(0, n);
+export const today = () => new Date().toISOString().slice(0, 10);
+
+/** Small, safe Markdown → HTML (headings, lists, quotes, bold, italic, code, links). */
+export function md(src) {
+  const inline = (t) => esc(t)
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>')
+    .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, text, url) => {
+      const u = safeUrl(decode(url));
+      return u ? `<a href="${esc(u)}" rel="noopener nofollow" target="_blank">${text}</a>` : text;
+    });
+  const out = [];
+  let list = null;
+  let para = [];
+  const flushPara = () => { if (para.length) { out.push(`<p>${inline(para.join(' '))}</p>`); para = []; } };
+  const flushList = () => { if (list) { out.push(`<${list.type}>${list.items.map((i) => `<li>${inline(i)}</li>`).join('')}</${list.type}>`); list = null; } };
+  for (const line of String(src || '').replace(/\r/g, '').split('\n')) {
+    const l = line.trim();
+    let m;
+    if (!l) { flushPara(); flushList(); continue; }
+    if ((m = /^(#{1,4})\s+(.*)$/.exec(l))) {
+      flushPara(); flushList();
+      const lvl = Math.min(4, m[1].length + 1);
+      out.push(`<h${lvl}>${inline(m[2])}</h${lvl}>`);
+    } else if ((m = /^[-*•]\s+(.*)$/.exec(l)) || (m = /^\d+[.)]\s+(.*)$/.exec(l))) {
+      flushPara();
+      const type = /^\d/.test(l) ? 'ol' : 'ul';
+      if (!list || list.type !== type) { flushList(); list = { type, items: [] }; }
+      list.items.push(m[1]);
+    } else if ((m = /^>\s?(.*)$/.exec(l))) {
+      flushPara(); flushList();
+      out.push(`<blockquote>${inline(m[1])}</blockquote>`);
+    } else { flushList(); para.push(l); }
+  }
+  flushPara(); flushList();
+  return out.join('\n');
+}
+
+/** Extract the first JSON object from a model answer. */
+export function extractJson(text) {
+  const s = String(text || '').replace(/```(?:json)?/g, '');
+  const start = s.indexOf('{');
+  if (start < 0) throw new Error('no JSON in answer');
+  let depth = 0, inStr = false, escp = false;
+  for (let i = start; i < s.length; i++) {
+    const c = s[i];
+    if (inStr) { if (escp) escp = false; else if (c === '\\') escp = true; else if (c === '"') inStr = false; continue; }
+    if (c === '"') inStr = true;
+    else if (c === '{') depth++;
+    else if (c === '}' && --depth === 0) return JSON.parse(s.slice(start, i + 1));
+  }
+  throw new Error('unterminated JSON');
+}
+
+export function listArticles() {
+  if (!fs.existsSync(ARTICLES)) return [];
+  return fs.readdirSync(ARTICLES).filter((f) => f.endsWith('.json'))
+    .map((f) => ({ ...readJson(path.join(ARTICLES, f), {}), file: f }))
+    .filter((a) => a.title && a.body)
+    .sort((a, b) => String(b.updated || b.date).localeCompare(String(a.updated || a.date)));
+}
+
+export function slugify(s) {
+  return String(s || '').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g, '')
+    .trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-').slice(0, 60).replace(/^-|-$/g, '');
+}
+
+/** Validate + normalise an article answer from any AI engine and save it. */
+export function saveArticle(a, { engine = 'ai', topic = '' } = {}) {
+  const date = today();
+  const title = String(a.title || '').trim();
+  const body = String(a.body_markdown || a.body || '').trim();
+  if (title.length < 8 || body.length < 600) throw new Error('article too short');
+  let slug = `${date}-${slugify(a.slug) || hash(title, 6)}`;
+  if (fs.existsSync(path.join(ARTICLES, `${slug}.json`))) slug += `-${hash(title + Date.now(), 4)}`;
+  const sources = (Array.isArray(a.sources) ? a.sources : [])
+    .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url) }))
+    .filter((s) => s.url).slice(0, 12);
+  const article = {
+    slug, date, updated: new Date().toISOString(), title: clip(title, 140),
+    description: clip(stripHtml(a.description || ''), 220),
+    tags: (Array.isArray(a.tags) ? a.tags : []).map((t) => clip(stripHtml(t), 30)).filter(Boolean).slice(0, 6),
+    category: ['apps', 'tech', 'trends', 'guide'].includes(a.category) ? a.category : 'tech',
+    body, sources, ai: true, engine, topic,
+  };
+  writeJson(path.join(ARTICLES, `${slug}.json`), article);
+  return article;
+}
+
+export const ARTICLE_RULES = `
+أنت محرر تقني عربي محترف لموقع RAHAMTALLAH (تطبيقات + أخبار التقنية + المواضيع الرائجة).
+اكتب مقالاً أصلياً بالعربية الفصحى المبسطة، تحليلياً ومفيداً للقارئ، بين 700 و1100 كلمة.
+قواعد صارمة:
+- لا تنسخ نصوص المصادر؛ لخّص وحلّل بأسلوبك واشرح لماذا يهم الخبر القارئ العربي.
+- لا تخترع أرقاماً أو تصريحات أو تواريخ. إن لم تكن متأكداً فلا تذكرها.
+- استشهد فقط بروابط حقيقية (من القائمة المعطاة أو من بحثك) في حقل sources.
+- عناوين فرعية بصيغة ## ، فقرات قصيرة، وقائمة نقاط عند الحاجة، وخاتمة عملية «ماذا يعني لك؟».
+- بدون مبالغة تسويقية، بدون عناوين مضللة، بدون محتوى للبالغين أو قمار أو كراهية أو سياسة حزبية.
+أعد JSON فقط بهذا الشكل بدون أي نص قبله أو بعده:
+{"title":"...","slug":"short-english-kebab-slug","description":"وصف من 150 حرفاً","category":"tech|apps|trends|guide","tags":["..."],"body_markdown":"...","sources":[{"title":"...","url":"https://..."}]}
+`.trim();
+
+export function articlePrompt({ news = [], trends = {}, topic = '', recent = [] }) {
+  const n = news.slice(0, 25).map((x, i) => `${i + 1}. [${x.source}] ${x.title} — ${x.link}`).join('\n');
+  const t = Object.entries(trends.google || {}).map(([g, list]) => `${g}: ${list.slice(0, 8).map((x) => x.title).join('، ')}`).join('\n');
+  const r = recent.slice(0, 15).map((a) => `- ${a.title}`).join('\n');
+  return `${ARTICLE_RULES}
+
+${topic ? `الموضوع المطلوب: ${topic}` : 'اختر أهم موضوع تقني اليوم (أو موضوعاً رائجاً له زاوية تقنية) من القوائم أدناه، يهم القارئ العربي.'}
+
+أحدث أخبار التقنية:
+${n || '(لا يوجد)'}
+
+الرائج اليوم في محركات البحث:
+${t || '(لا يوجد)'}
+
+مقالات نُشرت مؤخراً (لا تكرر نفس الموضوع):
+${r || '(لا يوجد)'}`;
+}

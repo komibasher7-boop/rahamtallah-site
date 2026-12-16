@@ -1,0 +1,33 @@
+{
+  "name": "RAHAMTALLAH",
+  "tagline": {
+    "ar": "تطبيقات، أخبار التقنية، والرائج اليوم",
+    "en": "Apps, tech news and what's trending today",
+    "fr": "Applications, actu tech et tendances du jour"
+  },
+  "baseUrl": "https://komibasher7-boop.github.io/rahamtallah-site",
+  "domain": "",
+  "repo": "komibasher7-boop/rahamtallah-site",
+  "contactEmail": "",
+  "contactWhatsapp": "",
+  "adsense": {
+    "client": "",
+    "slots": { "home": "", "article": "", "list": "" }
+  },
+  "articlesPerDay": 1,
+  "geminiModels": ["gemini-2.5-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"],
+  "trendGeos": ["SA", "EG", "MA", "AE", "DZ", "US", "FR"],
+  "wikiLangs": ["ar", "en", "fr"],
+  "newsFeeds": [
+    { "name": "عالم التقنية", "url": "https://www.tech-wd.com/wd/feed/", "lang": "ar" },
+    { "name": "البوابة العربية للأخبار التقنية", "url": "https://aitnews.com/feed/", "lang": "ar" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/feed/", "lang": "en" },
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml", "lang": "en" },
+    { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index", "lang": "en" },
+    { "name": "Engadget", "url": "https://www.engadget.com/rss.xml", "lang": "en" },
+    { "name": "Android Authority", "url": "https://www.androidauthority.com/feed/", "lang": "en" },
+    { "name": "9to5Google", "url": "https://9to5google.com/feed/", "lang": "en" },
+    { "name": "Numerama", "url": "https://www.numerama.com/feed/", "lang": "fr" },
+    { "name": "01net", "url": "https://www.01net.com/feed/", "lang": "fr" }
+  ]
+}

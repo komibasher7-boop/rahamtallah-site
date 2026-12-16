@@ -1,0 +1,284 @@
+{
+  "updated": "2026-12-16T10:38:23.389Z",
+  "apps": [
+    {
+      "id": "VisaSnap",
+      "slug": "visa-snap",
+      "name": "فيزا سناب",
+      "package": "com.komibasher.visasnap",
+      "version": "1.0.1",
+      "versionCode": 2,
+      "short": {
+        "ar": "استوديو صور الفيزا والجواز حسب الدولة بأعلى جودة + ضغط الصور لحجم صغير بوضوح عالٍ.",
+        "en": "Official visa & passport photo maker by country + high-quality smart image compressor.",
+        "fr": "Studio photo visa et passeport par pays en très haute qualité + compresseur photo intelligent."
+      },
+      "description": {
+        "ar": "جهّز صور الفيزا وجواز السفر بدقة رسمية معتمدة من هاتفك خلال ثوانٍ!\n\n• **أكثر من 35 دولة ومقاساً رسمياً**: شنغن، فرنسا، ألمانيا، بريطانيا، أمريكا (DS-160 واللوتري 2×2 بوصة ≤240 ك.ب)، كندا، السعودية، الإمارات، قطر، الكويت، مصر، السودان، المغرب، الجزائر، تونس، تركيا، الصين، اليابان، الهند، أستراليا وغيرها.\n• **تحكم كامل في الحجم والمقاس المخصص**: عدّل العرض والارتفاع بالمليمتر أو السنتيمتر أو البوصة أو البكسل مع اختيار الدقة حتى 600 و1200 DPI.\n• **تحرير احترافي ومعاينة بيومترية**: دليل بيضاوي لمحاذاة الرأس والعينين، تكبير وسحب سلس، تعديل الميلان، الإضاءة، التباين، تحسين الحدة HD، وتغيير لون الخلفية ذكياً (أبيض، رمادي فاتح، أزرق، أحمر).\n• **تنزيل بأعلى جودة + أوراق طباعة جاهزة**: حفظ بصيغ JPEG وPNG وWEBP، أو إنشاء ورقة طباعة 10×15 سم أو A4 جاهزة للطباعة فوراً.\n• **ضغط الصور الذكي لحجم صغير وجودة عالية**: ارفع أي صورة واضغطها لحجم صغير أو حجم محدد بدقة (50 ك.ب، 100 ك.ب، 200 ك.ب، 500 ك.ب، 1 ميجا، 2 ميجا أو أي حجم مخصص) مع الحفاظ على أعلى وضوح ومقارنة فورية قبل وبعد الضغط.\n• **خصوصية تامة 100%**: جميع التعديلات والضغط تتم محلياً على جهازك دون رفع صورك لأي خادم.",
+        "en": "Create official visa and passport photos right from your phone in seconds!\n\n• **35+ Country Standards**: Schengen, France, Germany, UK, USA (DS-160 / DV Lottery 2×2 in ≤240 KB), Canada, Saudi Arabia, UAE, Qatar, Kuwait, Egypt, Sudan, Morocco, Algeria, Tunisia, Turkey, China, Japan, India, Australia, and more.\n• **Full Custom Size & DPI Control**: Set exact dimensions in mm, cm, inches, or pixels with up to 600 and 1200 DPI print resolution.\n• **Biometric Guides & Full Photo Editor**: Head & eye alignment guides, pinch-to-zoom, straighten, brightness, contrast, saturation, warmth, HD sharpening, and smart background color replacement.\n• **Maximum Quality Export & Print Sheets**: Download in 100% JPEG, lossless PNG, or WEBP, or generate ready-to-print 10×15 cm (4×6\") and A4 tiled sheets.\n• **Smart High-Quality Image Compressor**: Upload any photo and compress it to a small size or exact target (50 KB, 100 KB, 200 KB, 500 KB, 1 MB, 2 MB, or custom) while preserving razor-sharp quality, with Before/After comparison.\n• **100% Offline & Private**: All processing runs locally on your device.",
+        "fr": "Créez vos photos officielles de visa et de passeport depuis votre téléphone en quelques secondes !\n\n• **Plus de 35 formats officiels par pays** : Schengen, France (ANTS), Allemagne, Royaume-Uni, États-Unis (DS-160 / Loterie DV 2×2 po ≤240 Ko), Canada, Arabie Saoudite, Émirats, Qatar, Koweït, Égypte, Soudan, Maroc, Algérie, Tunisie, Turquie, Chine, Japon, Inde, Australie et plus.\n• **Contrôle total du format et DPI** : Dimensions libres en mm, cm, pouces ou pixels jusqu'à 600 et 1200 DPI.\n• **Éditeur complet et guide biométrique** : Repères d'alignement visage/yeux, zoom fluide, redressement, lumière, couleurs, netteté HD et remplacement intelligent de l'arrière-plan.\n• **Export qualité maximale & planches d'impression** : Téléchargez en JPEG 100%, PNG sans perte ou WEBP, ou générez des planches prêtes à imprimer 10×15 cm ou A4.\n• **Compresseur photo haute qualité** : Importez n'importe quelle photo et compressez-la vers une petite taille ou un poids exact (50 Ko, 100 Ko, 200 Ko, 500 Ko, 1 Mo, 2 Mo ou personnalisé) en gardant une netteté maximale, avec comparaison Avant/Après.\n• **100% local et privé** : Vos photos restent strictement sur votre appareil."
+      },
+      "category": "",
+      "play": "",
+      "visible": true,
+      "icon": "",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:43.491Z",
+      "nameEn": "VisaSnap (English)"
+    },
+    {
+      "id": "Scanora",
+      "slug": "scanora",
+      "name": "سكانورا",
+      "package": "com.komibasher.scanora",
+      "version": "2.0.0",
+      "versionCode": 5,
+      "short": {
+        "ar": "ماسح ومحرر PDF مجاني: تعديل النص، توقيع، تحويل إلى Word، رموز QR. بدون إعلانات.",
+        "en": "Free PDF scanner & editor: edit text, sign, convert to Word, QR. No ads.",
+        "fr": "Scanner et éditeur PDF gratuit : modifier le texte, signer, Word, QR. Sans pub."
+      },
+      "description": {
+        "ar": "امسح مستنداتك وعدّلها ووقّعها وحوّلها — كل شيء في تطبيق واحد مجاني، بدون إعلانات أو حساب أو مشتريات.\n\nالمسح\n• ماسح Google: حواف تلقائية وقص وتنظيف\n• قص حر بأربع زوايا يعدّل الميل، تدوير، إضاءة وتباين وفلاتر\n• تحويل الصور إلى PDF، وفتح أي ملف PDF في هاتفك (حتى المحمي بكلمة سر)\n\nتعديل أي صفحة\n• اضغط على سطر لتغييره أو حذفه\n• إضافة نص بأي لون وحجم (بالعربية وكل اللغات)\n• ممحاة لإخفاء أي شيء، قلم، قلم تظليل، مستطيلات ودوائر وأسهم\n• توقيعات وصور جاهزة، وأختام (مدفوع، معتمد، سري، التاريخ…)\n• تراجع وإعادة، ونقل وتكبير كل شيء\n\nالتنظيم\n• ترتيب الصفحات وتكرارها وتدويرها وحذفها، والتقسيم والاستخراج، ودمج المستندات\n\nالتحويل والمشاركة\n• PDF بثلاثة أحجام، مع كلمة سر وطبقة نص قابلة للبحث\n• Word (.docx) ونص وصور JPG في المعرض وصورة طويلة وطباعة\n• نسخ نص أي صفحة — ملفات PDF تحتفظ بنصها بكل اللغات\n\nQR والباركود\n• قراءة بالكاميرا أو من صورة، وإنشاء رموز QR للروابط والـ Wi-Fi والهاتف والبريد والرسائل\n\nخصوصية تامة: مستنداتك لا تغادر هاتفك أبداً.",
+        "en": "Scan, edit, sign and convert documents — everything in one free app, with no ads, no account and no purchases.\n\nSCAN\n• Google document scanner: automatic edges, crop and cleanup\n• Free 4-corner crop that straightens pages, rotate, brightness, contrast, filters\n• Photos → PDF, open any PDF on your phone (password-protected too)\n\nEDIT ANY PAGE\n• Tap a line of text to change or delete it\n• Add text in any colour and size (Arabic and every language)\n• Eraser to hide anything, pen, highlighter, rectangles, circles, arrows\n• Ready signatures and pictures, stamps (Paid, Approved, Confidential, date…)\n• Undo / redo, move and resize everything\n\nORGANIZE\n• Reorder, duplicate, rotate, delete pages; split and extract; merge documents\n\nCONVERT & SHARE\n• PDF in three sizes, with a password (AES) and a searchable text layer\n• Word (.docx), text, JPG images to your gallery, one long image, print\n• Copy the text of any page — PDFs keep their own text in every language\n\nQR & BARCODES\n• Scan with the camera or from a photo, create QR codes for links, Wi-Fi, phone, e-mail and SMS\n\nPrivate by design: your documents never leave your phone.\nAvailable in English, العربية, Français, Español, Türkçe and Deutsch.",
+        "fr": "Transformez le papier en PDF propres et partageables en quelques secondes.\n\n• Scan intelligent – détection des bords, recadrage et nettoyage automatiques\n• Filtres – original, niveaux de gris, noir et blanc, éclatant\n• Organisation – renommer, réordonner, pivoter, ajouter ou supprimer des pages, rechercher\n• Partager ou enregistrer – PDF ou images, A4, Lettre ou taille de l'image\n• Scanner de QR et codes-barres avec historique\n• Extraction de texte (OCR), signature et fusion de documents\n• 100 % gratuit : sans pub, sans achat, sans compte – vos documents restent sur votre téléphone\n• Modifier ou supprimer une ligne de texte, ajouter du texte, gomme, surligneur, formes, tampons\n• Ouvrir des PDF (même protégés), mot de passe AES, PDF interrogeable, conversion en Word, images, impression\n• QR depuis la caméra ou une photo, création de QR (lien, Wi-Fi, téléphone, e-mail, SMS)"
+      },
+      "category": "BusinessApplication",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/scanora.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:43.049Z",
+      "nameEn": "Scanora"
+    },
+    {
+      "id": "RNote",
+      "slug": "rnote",
+      "name": "R Note",
+      "package": "com.komibasher.rnote",
+      "version": "1.4",
+      "versionCode": 5,
+      "short": {
+        "ar": "دوّن أفكارك وقوائمك وتذكيراتك بتصميم عربي أنيق، دون إنترنت ودون إعلانات."
+      },
+      "description": {
+        "ar": "R Note تطبيق ملاحظات عربي حديث، صُمم ليكون سريعاً وجميلاً وبسيطاً.\n\n✨ ما يميّزه:\n• بطاقات ملوّنة بعرض شبكي أو قائمة، وملاحظات مثبّتة في الأعلى\n• قوائم مهام بخانات تأشير، والمكتمل منها ينزل للأسفل\n• تذكيرات بإشعارات في الوقت الذي تختاره\n• تصنيفات وبحث فوري\n• حفظ تلقائي أثناء الكتابة\n• أرشيف، ومحذوفات تُستعاد خلال 30 يوماً\n• وضع داكن وألوان Material You\n• مشاركة وتصدير الملاحظات، واستقبال النصوص من أي تطبيق\n\n🔒 خصوصيتك أولاً: ملاحظاتك تبقى على جهازك فقط. لا حساب، ولا إعلانات، ولا تتبّع.\n\nصُمم بواسطة Rahamtallah.\n\n**الفئة:** الإنتاجية · **التقييم المتوقع:** للجميع (Everyone)\n\n**الملفات:** الأيقونة `icon-512.png` · صورة الميزات `feature-graphic.png` · لقطات الشاشة `1-notes.png` … `6-privacy-dark.png` (كلها مرفقة في صفحة الإصدار)"
+      },
+      "category": "ProductivityApplication",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/rnote.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:42.632Z"
+    },
+    {
+      "id": "RCode",
+      "slug": "rcode",
+      "name": "R Code",
+      "package": "com.komibasher.rcode",
+      "version": "1.10.3",
+      "versionCode": 18,
+      "short": {
+        "ar": "عدّل أكواد تطبيقاتك من هاتفك، ابنِها بنفس التوقيع وثبّتها فوراً."
+      },
+      "description": {
+        "ar": "R Code أداة شخصية لصاحب التطبيقات: يفتح مستودع GitHub الذي فيه تطبيقاتك، فتبحث في الأكواد باسم الملف أو بالنص أو بالـ Regex، وتعدّل بمحرر سريع (تلوين، بحث واستبدال، اذهب إلى سطر، تراجع)، ثم تضغط «ابنِ وثبّت»: يحفظ التعديل في GitHub، ويبني GitHub Actions التطبيق ويوقّعه بمفتاح الرفع نفسه، ويرفع رقم الإصدار، ثم ينزّله ويثبّته على هاتفك. إذا ظهر خطأ في الكود يصلحه البناء بنفسه ويعيد التجميع، وإن لم يستطع يعرض الأخطاء ويفتح كل خطأ في مكانه.\n\nلا ملفات مخفية: يعرض كل ملفات التطبيق (الأكواد والصور والأصوات والملفات المخفية وملفات البناء المشتركة)، فتعدّل أي ملف أو تستبدله بملف من هاتفك أو تحذفه أو تنشئ ملفاً جديداً.\n\nاستيراد أي تطبيق: ارفع ملف APK أو تطبيقاً مثبتاً على هاتفك أو مشروع ZIP أو رابط GitHub؛ يُفكّ ويظهر مع تطبيقاتك لتعدّله، ثم يُجمَّع ويوقَّع بمفتاحك.\n\n**الفئة:** أدوات المطورين · **ملاحظة:** للاستخدام الشخصي (تثبيت مباشر)، لأن إذن REQUEST_INSTALL_PACKAGES مقيّد في Google Play."
+      },
+      "category": "DeveloperApplication",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/rcode.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:41.146Z"
+    },
+    {
+      "id": "PulseCoach",
+      "slug": "pulse-coach",
+      "name": "PulseCoach",
+      "package": "com.komibasher.pulsecoach",
+      "version": "1.4.0",
+      "versionCode": 5,
+      "short": {
+        "ar": "مدرب لياقة ذكي، تمارين مصوّرة، تتبع الجري بالـ GPS، ساعة ذكية ومؤقت HIIT.",
+        "en": "AI workout coach, animated exercise guides, GPS run tracker, smartwatch & HIIT.",
+        "fr": "Coach sportif IA, exercices animés, suivi course GPS, montre connectée & HIIT."
+      },
+      "description": {
+        "ar": "تدرّب بذكاء كل يوم مع PulseCoach — رفيقك المتكامل للياقة البدنية والجري والتدريب الشخصي في المنزل أو النادي أو في الهواء الطلق.\n\nسواء كان هدفك حرق الدهون أو بناء العضلات أو رفع قوة التحمل أو الالتزام بعادة رياضية يومية، يجمع PulseCoach بين الحصص الموجّهة، التمارين المتحركة، تتبع الجري، قراءة نبض القلب من الساعة الذكية، وأدوات التوقيت الاحترافية في تطبيق واحد أنيق وسهل الاستخدام.\n\nأهم المزايا\n\n• منشئ الحصص بالذكاء الاصطناعي والمدرب الذكي\nأنشئ حصة تمرين مخصصة بالكامل حسب هدفك ومستواك والمدة والمعدات المتوفرة لديك — سواء بدون معدات في المنزل أو باستخدام الأوزان الحرة أو النادي المتكامل. كما يمكنك سؤال المدرب الذكي عن خطط الأسبوع وتطوير الوتيرة والإطالة والاستشفاء.\n\n• مكتبة تمارين شاملة برسوم توضيحية متحركة\nتصفح تمارين مصنّفة بدقة حسب العضلات: كامل الجسم، الصدر، الظهر، الأرجل، البطن والوسط، الذراعين، الكارديو، والإطالة. يتضمن كل تمرين رسماً متحركاً يوضح وضعية البداية وذروة الحركة مع خطوات الأداء الصحيح، إيقاع التنفس، والأخطاء الشائعة التي ينبغي تجنبها.\n\n• مشغّل الحصص التدريبية الموجّه\nنفّذ تمرينك بتركيز كامل مع مؤقت تلقائي لفترات العمل والراحة، عداد المجموعات، خيار إضافة 15 ثانية راحة، التوجيه الصوتي، واختيار نغمة التنبيه المفضلة (صافرة المدرب، جرس الملاكمة، صفير رقمي، غونغ هادئ، المدرب الصوتي، أو صامت).\n\n• تتبع الجري والمشي والدراجة في الهواء الطلق\nسجّل مسارك المباشر مع عرض فوري للمسافة والمدة والوتيرة والسرعة والارتفاع والخطوات والسعرات المحروقة، واحتفظ بسجل جلساتك لمقارنة تقدمك.\n\n• ربط الساعة الرياضية ونبض القلب\nاربط ساعتك الرياضية أو حساس النبض عبر البلوتوث لمتابعة نبض القلب المباشر ونطاقات التدريب (الإحماء، حرق الدهون، الكارديو، الذروة) والإيقاع ومستوى البطارية — مع وضع محاكاة مدمج للتجربة السريعة.\n\n• أدوات تدريب متكاملة\n- مؤقت فواصل HIIT وتاباتا مع وقت تحضير وجولات مخصصة واهتزاز ونغمات متنوعة\n- ساعة إيقاف دقيقة مع تسجيل الدورات\n- منبهات تمرين متكررة حتى لا تفوّت أي حصة\n- حاسبات الجسم لمؤشر كتلة الجسم، معدل الأيض الأساسي، الاحتياج اليومي للسعرات، وهدف شرب الماء\n\n• لوحة متابعة يومية وشرب الماء\nتابع خطواتك وسعراتك ودقائق نشاطك وسلسلة أيامك، مع رسم بياني أسبوعي ومتابعة سهلة لشرب الماء بضغطة واحدة.\n\n• تجربة عربية وإنجليزية وفرنسية\nيدعم التطبيق العربية والإنجليزية والفرنسية مع المظهر الفاتح والداكن والتلقائي، ووحدات القياس المترية والإمبراطورية.\n\nخصوصيتك أولاً\nتُحفظ تمارينك ومساراتك ومنبهاتك وبياناتك محلياً على جهازك، وتبقى أذونات الموقع والبلوتوث والنشاط اختيارية بالكامل.\n\nحمّل PulseCoach الآن وابدأ رحلتك نحو لياقة أقوى كل يوم!",
+        "en": "Train smarter every day with PulseCoach — your all-in-one fitness, running, and personal coaching companion designed for home workouts, gym sessions, and outdoor runs.\n\nWhether you want to burn fat, build muscle, boost endurance, or stay active with daily habits, PulseCoach brings guided lessons, animated movement coaching, GPS route tracking, smartwatch heart rate monitoring, and precision interval timers into one sleek experience.\n\nKEY FEATURES\n\n• Personal AI Workout Builder & AI Coach\nGenerate custom workout lessons tailored to your goal, fitness level, duration, and available equipment — from no-equipment home sessions to dumbbell or full-gym routines. Ask the AI Coach for pacing strategies, warm-ups, recovery stretches, or weekly plans anytime.\n\n• Animated Exercise Library & Form Guides\nBrowse a rich library of exercises across Full Body, Chest, Back, Legs, Core, Arms, Cardio, and Stretching. Every exercise includes animated start-to-peak movement illustrations, step-by-step instructions, breathing rhythm cues, and common mistakes to avoid.\n\n• Guided Active Workout Player\nFollow along effortlessly with automatic work/rest timers, set counters, +15s extra rest control, voice cues, and customizable alert sounds (Coach Whistle, Boxing Bell, Digital Beep, Zen Gong, Voice Coach, or Silent).\n\n• Outdoor GPS Run, Walk & Cycling Tracker\nTrack your route on a live map with real-time distance, duration, pace, speed, elevation gain, splits, steps, and estimated calories. Review your recent history and beat your personal bests.\n\n• Fitness Watch & Heart Rate Sync\nConnect compatible Bluetooth fitness watches and heart rate sensors to monitor live BPM, training zones (Warm-Up, Fat Burn, Cardio, Peak), cadence, and battery level — plus a built-in demo mode to preview heart rate zones anytime.\n\n• Complete Training Tools\n- HIIT & Tabata Interval Timer with preparation countdown, custom rounds, vibration, and sound profiles\n- Precision Stopwatch with lap recording\n- Recurring Workout Alarms so you never miss a session\n- Body Calculators for BMI, BMR, daily calorie targets, and hydration goals\n\n• Daily Dashboard & Hydration Tracking\nKeep your momentum with daily step, calorie, active minute, and streak counters, a weekly activity chart, and one-tap water intake tracking.\n\n• Multilingual & Personalized\nAvailable in English, Arabic, and French with light, dark, and system themes, plus metric and imperial units.\n\nPRIVACY FIRST\nYour workouts, routes, hydration logs, alarms, and body metrics stay privately on your device. Location, Bluetooth, and activity permissions are completely optional and used only for the features you enable.\n\nDownload PulseCoach today and make every workout count!",
+        "fr": "Entraînez-vous plus intelligemment chaque jour avec PulseCoach — votre compagnon complet de fitness, de course à pied et de coaching personnel, à la maison, en salle ou en plein air.\n\nQue votre objectif soit de brûler des graisses, gagner du muscle, développer votre endurance ou entretenir une routine active, PulseCoach réunit séances guidées, fiches d'exercices animées, suivi GPS, fréquence cardiaque sur montre connectée et outils de chronométrage dans une interface fluide et motivante.\n\nFONCTIONNALITÉS PRINCIPALES\n\n• Générateur de séances IA & Coach personnel\nCréez en quelques secondes une séance sur mesure selon votre objectif, votre niveau, votre durée et votre équipement (sans matériel, haltères, salle complète ou plein air). Posez vos questions au Coach IA pour améliorer votre allure, préparer un échauffement ou planifier votre semaine.\n\n• Bibliothèque d'exercices avec postures animées\nExplorez des exercices classés par groupe musculaire : corps entier, pectoraux, dos, jambes, abdos et gainage, bras, cardio et étirements. Chaque fiche inclut une animation position de départ / position finale, des instructions étape par étape, le rythme respiratoire et les erreurs à éviter.\n\n• Lecteur de séance guidé\nSuivez votre entraînement sans distraction grâce aux minuteurs automatiques d'effort et de repos, au compteur de séries, au bouton +15 s de repos, au guidage vocal et aux profils sonores au choix (sifflet de coach, cloche de boxe, bip numérique, gong zen, coach vocal ou silencieux).\n\n• Suivi GPS Course, Marche & Vélo\nEnregistrez vos sorties en plein air avec tracé en direct, distance, durée, allure, vitesse, dénivelé, pas et calories estimées, puis consultez votre historique de séances.\n\n• Montre connectée & fréquence cardiaque\nAssociez votre montre sport ou capteur cardiaque Bluetooth pour suivre vos battements par minute en direct, vos zones d'effort (échauffement, brûle-graisses, cardio, maximale), votre cadence et la batterie — avec un mode démo intégré.\n\n• Outils d'entraînement complets\n- Minuteur fractionné HIIT et Tabata avec préparation, tours réglables, vibration et signaux sonores\n- Chronomètre précis avec enregistrement des tours\n- Alarmes d'entraînement récurrentes pour garder le rythme\n- Calculateurs corporels : IMC, métabolisme de base, besoins caloriques et objectif d'hydratation\n\n• Tableau de bord quotidien & hydratation\nSuivez vos pas, calories, minutes actives, série de jours, activité hebdomadaire et verres d'eau en un geste.\n\n• Multilingue & personnalisable\nDisponible en français, anglais et arabe, avec thèmes clair, sombre ou système et unités métriques ou impériales.\n\nRESPECT DE LA VIE PRIVÉE\nVos séances, parcours, alarmes et mesures restent enregistrés sur votre appareil. Les autorisations de localisation, Bluetooth et activité sont entièrement facultatives.\n\nTéléchargez PulseCoach dès aujourd'hui et passez au niveau supérieur !"
+      },
+      "category": "HealthApplication",
+      "play": "",
+      "visible": true,
+      "icon": "",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:41.132Z"
+    },
+    {
+      "id": "Parlons",
+      "slug": "parlons",
+      "name": "Parlons",
+      "package": "com.komibasher.parlons",
+      "version": "4.1.0",
+      "versionCode": 8,
+      "short": {
+        "ar": "تحدّث أكثر من 26 لغة بطلاقة عبر مكالمات صوتية مباشرة، مواقف واقعية، دروس تفاعلية وتصحيح فوري للنطق والقواعد.",
+        "en": "Speak 26+ languages confidently with live AI voice calls, 20+ real-life roleplays, interactive lessons, flashcards, and instant pronunciation feedback."
+      },
+      "description": {
+        "ar": "تعلّم اللغات بالطريقة الطبيعية الأسرع: **المحادثة الصوتية الحقيقية من اليوم الأول!**\n\nمع **Parlons** ومساعدك الذكي **Pingo**، لن تحفظ قوائم مملة بعد اليوم، بل ستتحدث بثقة في مواقف واقعية يومية بالفرنسية والإنجليزية والإسبانية والألمانية والإيطالية واليابانية والكورية والتركية وأكثر من 26 لغة عالمية.\n\n### أبرز المزايا\n- **مكالمات صوتية مباشرة بدون استخدام اليدين**: تحدّث بحرية مع Pingo، اخلط بين العربية ولغة التعلّم متى شئت، واحصل على ردود صوتية فورية ونبرة طبيعية.\n- **خطتي المخصّصة ودروس تفاعلية**: مسار تعلّم مصمّم حسب هدفك (السفر، العمل، الدراسة، المحادثة، الهجرة، الثقافة) ومستواك (A1 حتى C2) مع تدريب عملي على النطق.\n- **أكثر من 20 موقفاً واقعياً وسيناريو مخصّص**: المقهى، المطار، الفندق، مقابلة العمل، الطبيب، التسوق، لغة الشارع، النقاشات الساخنة، أو اكتب أي موقف من خيالك.\n- **تصحيح فوري للقواعد والنطق**: اعرف الصياغة الصحيحة، كيف يقولها الناطق الأصلي، ونصيحة عملية لتحسين نطقك في كل جملة.\n- **مدرّب المفردات الذكي**: بطاقات مراجعة متباعدة، اختبارات سريعة، وفحص النطق بالصوت.\n- **معلم ومصحّح ومترجم وصديق 24/7**: اسأل عن أي قاعدة أو ترجم أو دردش في أي وقت، مع دعم الاتصال السحابي أو الخادم المحلي السريع.",
+        "en": "Learn languages the fastest, most natural way: **real voice conversations from day one!**\n\nWith **Parlons** and your friendly companion **Pingo**, break the fear of speaking across French, English, Spanish, German, Italian, Japanese, Korean, Turkish, and 26+ world languages.\n\n### Highlights\n- **Hands-Free Live Voice Calls**: Talk freely with Pingo anytime, switch naturally between your native language and target language, and hear lifelike spoken replies.\n- **Personalized Learning Plan & Interactive Lessons**: Tailored to your goal (Conversation, Travel, Career, Relocation, Study, Culture) and level (A1–C2) with built-in pronunciation drills.\n- **20+ Real-Life Roleplays & Custom Scenarios**: Café, Airport, Hotel, Job Interview, Doctor, Shopping, Street Slang, Debates, or create any custom scenario you imagine.\n- **Instant Grammar, Native Phrasing & Pronunciation Feedback**: See clean corrections, natural native alternatives, and practical pronunciation tips after every turn.\n- **Smart Vocabulary Coach**: Spaced-repetition flashcards, quick quizzes, and spoken pronunciation checks.\n- **24/7 Tutor, Corrector, Translator & Friend**: Ask grammar questions, translate instantly, or chat anytime with flexible local or cloud AI connection."
+      },
+      "category": "EducationalApplication",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/parlons.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:40.703Z"
+    },
+    {
+      "id": "OmniScrollShot",
+      "slug": "omni-scroll-shot",
+      "name": "لقطة شاشة شاملة (OmniScrollShot)",
+      "package": "com.komibasher.omniscrollshot",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "short": {
+        "ar": "التقط وتحكم بكل شيء على شاشتك بسهولة فائقة",
+        "en": "Capture and control anything on your screen easily"
+      },
+      "description": {
+        "ar": "التقط وتحكم بكل شيء على شاشتك بسهولة فائقة\n\n## المميزات الرئيسية\n- التقاط لقطة شاشة فورية بضغط زر\n- التقاط لقطات طويلة مع التمرير التلقائي والدمج\n- نافذة عائمة شفافة للوصول السريع\n- معرض متكامل مع خيارات البحث والتنظيم\n- إحصائيات مفصلة وإمكانية النسخ الاحتياطي بصيغة ZIP\n- مساعد ذكي مدمج\n- يدعم الوضعين الفاتح والداكن وعدد من اللغات\n- بدون إعلانات أو مشتريات مزعجة",
+        "en": "Capture and control anything on your screen easily\n\n## Key Features\n- Instant screenshot capture with a single touch\n- Scrolling screenshots with automatic scroll and merge\n- Floating window for quick access over other apps\n- Integrated gallery with search and filtering\n- Detailed storage stats and ZIP backup support\n- Built-in AI assistant\n- Full light and dark theme support\n- Completely free with no ads or purchases"
+      },
+      "category": "",
+      "play": "",
+      "visible": true,
+      "icon": "",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:40.692Z",
+      "nameEn": "OmniScrollShot"
+    },
+    {
+      "id": "Noor",
+      "slug": "noor",
+      "name": "نور",
+      "package": "com.komibasher.noor",
+      "version": "2.1.1",
+      "versionCode": 5,
+      "short": {
+        "ar": "مواقيت الصلاة والأذان، القرآن مع الشرح، القبلة والمساجد القريبة",
+        "en": "Prayer times with real adhan, Quran with explanation, Qibla & nearby mosques",
+        "fr": "Horaires de prière avec adhan, Coran expliqué, Qibla et mosquées proches"
+      },
+      "description": {
+        "ar": "نور تطبيق مجاني بالكامل وبلا إعلانات: مواقيت الصلاة والأذان، القرآن الكريم مع الشرح، القبلة، المساجد القريبة والأذكار.\n\n🕌 مواقيت دقيقة حسب موقعك مع 11 طريقة حساب والمذهب الحنفي، وتعديل يدوي لكل صلاة بالدقيقة\n📢 أذان كامل بأصوات مؤذنين من القاهرة، أو نغمة الهاتف، أو ملف صوتي من اختيارك\n🎚️ تحكم كامل: صامت/إشعار/أذان لكل صلاة، مستوى الصوت، رفع تدريجي، مدة الأذان، الاهتزاز، احترام الوضع الصامت\n🔄 اقلب الهاتف على وجهه أو اضغط زر التشغيل لإيقاف الأذان\n⏰ منبّهات لقيام الليل والسحور أو أي وقت، ثابتة أو بالنسبة لصلاة، مع الغفوة\n📖 القرآن الكريم كاملاً بالرسم العثماني مع «المختصر في التفسير» بالفرنسية والعربية والإنجليزية ولغات أخرى، علامات مرجعية ومتابعة القراءة\n🎧 استماع للقرآن بأصوات أكثر من 20 قارئاً، منهم قرّاء السودان: الزين محمد أحمد، محمد عبدالكريم، نورين محمد صديق، الفاتح الزبير\n🔎 بحث في القرآن بالأرقام (2:255) وأسماء السور والكلمات\n📚 حصن المسلم كاملاً (132 باباً) مع المفضلة والبحث\n🧭 بوصلة القبلة، و🗺️ المساجد القريبة مع الاتجاهات\n📿 أذكار الصباح والمساء وبعد الصلاة والنوم، وسبحة مع إحصائيات\n📅 جدول مواقيت الشهر، التاريخ الهجري (أم القرى)، تذكير الجمعة وتنبيه قبل الصلاة\n📱 ودجت للشاشة الرئيسية\n🌐 العربية، English، Français، Türkçe، Bahasa Indonesia، اردو\n🌙 وضع ليلي ونهاري وتلقائي، وألوان Material You\n\n**الفئة:** نمط الحياة (Lifestyle) · **الكلمات المفتاحية:** مواقيت الصلاة، الأذان، القرآن، القبلة، المساجد، أذكار\n\nالتفاصيل المطلوبة في Play Console (أمان البيانات، الإعلانات، التصريحات…) في ملف PLAY-SUBMISSION.md.",
+        "en": "Noor is completely free with no ads: accurate prayer times and adhan, the Holy Quran with explanation, Qibla, nearby mosques and daily adhkar.\n\n🕌 Accurate prayer times for your location, 11 calculation methods, Hanafi Asr, and per-prayer manual adjustments\n📢 Full adhan recited by muezzins from Cairo, your phone's alarm tone, or any audio file you choose\n🎚️ Full control: silent / notification / adhan for each prayer, volume, gradual volume, adhan length, vibration, respect silent mode\n🔄 Flip the phone face down or press the power button to stop the adhan\n⏰ Alarms for night prayer, suhoor or any time — fixed or relative to a prayer, with snooze\n📖 The complete Quran in Uthmani script with \"Al-Mukhtasar\" explanation in English, French, Arabic and more, bookmarks and continue reading\n🎧 Listen to the Quran by 20+ reciters, including Sudanese reciters Al-Zain Mohammad Ahmad, Mohammad Abdulkarim, Noreen Mohammad Siddiq and Alfateh Alzubair\n🔎 Quran search by reference (2:255), surah name or word\n📚 The complete Hisn al-Muslim (132 chapters) with favorites and search\n🧭 Qibla compass and 🗺️ nearby mosques with directions\n📿 Morning, evening, after-prayer and bedtime adhkar, plus a tasbih counter with statistics\n📅 Monthly timetable, Hijri date (Umm al-Qura), Friday reminder and pre-prayer reminder\n📱 Home-screen widget\n🌐 Arabic, English, French, Turkish, Indonesian, Urdu\n🌙 Light, dark and automatic themes with Material You colors\n\nNo account, no tracking: your settings stay on your phone.",
+        "fr": "Noor est entièrement gratuit et sans publicité : horaires de prière et adhan, le Saint Coran avec explication, la Qibla, les mosquées à proximité et les invocations.\n\n🕌 Horaires précis selon votre position, 11 méthodes de calcul (dont UOIF pour la France), Asr hanafite et ajustement manuel de chaque prière\n📢 Adhan complet récité par des muezzins du Caire, sonnerie du téléphone ou fichier audio de votre choix\n🎚️ Contrôle total : muet / notification / adhan pour chaque prière, volume, montée progressive, durée, vibreur, respect du mode silencieux\n🔄 Retournez le téléphone ou appuyez sur le bouton marche pour arrêter l'adhan\n⏰ Alarmes pour la prière de nuit, le suhour ou toute heure — fixes ou relatives à une prière, avec répétition\n📖 Le Coran complet en écriture uthmani avec l'explication « Al-Moukhtasar » en français, signets et reprise de lecture\n🎧 Écoutez le Coran par plus de 20 récitateurs, dont les Soudanais Al-Zain Mohammad Ahmad, Mohammad Abdulkarim, Noreen Mohammad Siddiq et Alfateh Alzubair\n🔎 Recherche dans le Coran par référence (2:255), nom de sourate ou mot\n📚 Hisn al-Muslim complet (132 chapitres) avec favoris et recherche\n🧭 Boussole de la Qibla et 🗺️ mosquées à proximité avec itinéraire\n📿 Invocations du matin, du soir, après la prière et avant de dormir, et tasbih avec statistiques\n📅 Horaires du mois, date hégirienne (Umm al-Qura), rappel du vendredi et rappel avant la prière\n📱 Widget pour l'écran d'accueil\n🌐 Arabe, anglais, français, turc, indonésien, ourdou\n🌙 Thèmes clair, sombre et automatique, couleurs Material You\n\nAucun compte, aucun traceur : vos réglages restent sur votre téléphone."
+      },
+      "category": "LifestyleApplication",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/noor.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:39.557Z",
+      "nameEn": "Noor"
+    },
+    {
+      "id": "HyperBrowser",
+      "slug": "hyper-browser",
+      "name": "متصفح هايبر",
+      "package": "com.komibasher.hyperbrowser",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "short": {
+        "ar": "متصفح خارق بوضع لينكس والهاتف، حاجب إعلانات، بلا سجل وتحميل صاروخي.",
+        "en": "Ultra-fast Linux Desktop & Mobile browser, AdBlock, Zero-History & 8x Downloader.",
+        "fr": "Navigateur ultra-rapide Bureau Linux & Mobile, Anti-Pub, Zéro Historique & Téléchargeur 8x."
+      },
+      "description": {
+        "ar": "متصفح هايبر يمنحك تجربة تصفح فائقة السرعة والخصوصية:\n- وضع سطح مكتب لينكس الحقيقي (Linux x86_64) مع شريط تبويبات وأدوات مطوّرين وتكبير واختصارات لوحة المفاتيح.\n- وضع الهاتف السريع لفتح أقوى المواقع بأقصى سرعة مع حجب فوري لأكثر من 220 شبكة إعلانات ومتعقّبات.\n- وضع مخفي بسجل صفري (Zero-History) وزر مسح شامل فوري لكل الجلسات والكوكيز.\n- محرك تحميل صاروخي متوازي حتى 8 خيوط + صائد تلقائي لروابط الفيديو والملفات.\n- إضافات مدمجة: الوضع الليلي الإجباري للمواقع، وضع القراءة، سكربتات فك قفل النسخ، وحفظ PDF.",
+        "en": "HyperBrowser combines blistering mobile speed with a true Linux x86_64 desktop browsing workstation:\n- Dual Mode: Instant switch between Mobile Turbo and Linux Desktop PC mode (tab strip, x86_64 UA/platform, desktop viewport, zoom, keyboard shortcuts, DevTools).\n- Industrial Ad & Tracker Shield: Blocks 220+ ad/tracker domains, strips UTM/FBCLID params, anti-fingerprinting & HTTPS-Only.\n- Zero-History Ghost Mode: Never saves browsing history + 1-tap Nuclear Shred.\n- Rocket 8-Thread Parallel Downloader + Automatic Media/Video Sniffer.\n- Built-in Extensions: Force Dark Web, Reader Mode, UserScripts, Find-in-Page, Print to PDF.",
+        "fr": "HyperBrowser réunit vitesse extrême sur mobile et véritable mode Bureau Linux x86_64 :\n- Mode Bureau Linux complet (barre d'onglets PC, identité Linux x86_64, zoom, raccourcis clavier, DevTools).\n- Mode Mobile Turbo ultra-rapide avec bloqueur de pubs et traqueurs (220+ domaines).\n- Mode Fantôme Zéro Historique + effacement total instantané.\n- Téléchargeur Fusée parallèle 8 flux + détecteur automatique de vidéos et fichiers.\n- Extensions intégrées : Mode Sombre universel, Mode Lecture, UserScripts, export PDF."
+      },
+      "category": "",
+      "play": "",
+      "visible": true,
+      "icon": "",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:39.546Z",
+      "nameEn": "HyperBrowser"
+    },
+    {
+      "id": "DocuScanPro",
+      "slug": "docu-scan-pro",
+      "name": "دوكيو سكان برو",
+      "package": "com.komibasher.docuscanpro",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "short": {
+        "ar": "ماسح مستندات HD، قص ذكي، بطاقة هوية 2 في 1، استخراج نصوص OCR بدون إنترنت، توقيع وأدوات PDF.",
+        "en": "Fast HD document scanner, auto-crop, ID card 2-in-1, offline OCR, e-sign & PDF toolkit.",
+        "fr": "Scanner de documents HD, recadrage auto, carte ID 2-en-1, OCR hors ligne, signature et outils PDF."
+      },
+      "description": {
+        "ar": "حوّل هاتفك الأندرويد إلى ماسح ضوئي احترافي متكامل يعمل بالكامل على جهازك وبخصوصية تامة:\n• مسح ذكي متعدد الأوضاع: مستند فردي، مسح دفعة متعددة الصفحات، بطاقة هوية/جواز سفر (وجهان في صفحة A4 واحدة)، كتب، سبورة، وقارئ QR وباركود.\n• تصحيح منظور رباعي الزوايا و6 فلاتر احترافية: تحديد حواف تلقائي مع سحب الزوايا يدوياً، تدوير، سطوع وتباين، ألوان سحرية، تفتيح، أبيض وأسود حاد، تدرج رمادي، وإزالة الظلال.\n• استخراج النص OCR بدون إنترنت: استخرج النص من أي صفحة ممسوحة وانسخه أو شاركه كملف TXT.\n• التوقيع الإلكتروني والعلامة المائية: ارسم توقيعك واحفظه واختمه على أي مستند، وأضف علامة مائية مائلة مخصصة.\n• أدوات PDF الشاملة: تصدير PDF متعدد الصفحات (A4 / Letter / Fit)، ضغط PDF، دمج عدة مستندات، تقسيم واستخراج الصفحات، استيراد ملفات PDF خارجية، وحفظ صور JPG في المعرض.\n• تنظيم احترافي: مجلدات ملونة، مفضلة، بحث فوري داخل العناوين ونصوص OCR، الوضع الليلي والنهاري وMaterial You، ودعم العربية والإنجليزية والفرنسية.",
+        "en": "Turn your Android phone into a powerful, privacy-first HD portable scanner. DocuScanPro gives you every essential document and PDF workflow offline:\n• Smart CameraX Scanner: Single Document, Continuous Batch Mode, ID Card / Passport (2-in-1 A4), Book, Whiteboard & QR/Barcode Scanner.\n• 4-Point Perspective Crop & 6 Pro Filters: Automatic edge detection, draggable corner warp, rotation, brightness/contrast, Magic Color, Auto Lighten, B&W Crisp, Grayscale, and Clear Shadow.\n• Offline OCR Text Recognition: Extract editable, copyable, shareable TXT text from any scanned page without internet.\n• E-Signatures & Custom Watermarks: Draw & save reusable signatures, stamp onto any page, and add tiled diagonal protection watermarks.\n• Complete PDF Toolkit: Multi-page PDF export (A4 / Letter / Fit), PDF Compression, Merge PDFs, Split/Extract Pages, Import External PDFs, and Export HD JPEGs to Gallery.\n• Organized Workspace: Color-coded folders, favorites, grid/list view, instant OCR search, dark/light/Material You themes, and AR/EN/FR localization.",
+        "fr": "Transformez votre smartphone Android en scanner portable HD complet, 100 % hors ligne et respectueux de votre vie privée :\n• Scanner CameraX multi-modes : Document simple, Lot multi-pages, Carte d'identité/Passeport (recto-verso sur 1 page A4), Livre, Tableau blanc et lecteur QR/code-barres.\n• Correction de perspective 4 points & 6 filtres pro : Détection automatique des bords, ajustement manuel des coins, rotation, Couleur Magique, Éclaircir, N&B Net, Niveaux de gris et Sans ombres.\n• OCR hors ligne : Extrayez le texte modifiable et partageable en TXT depuis vos pages numérisées.\n• Signatures électroniques & filigranes : Dessinez et apposez vos signatures enregistrées et protégez vos documents par filigrane diagonal.\n• Boîte à outils PDF complète : Export PDF multi-pages (A4/Letter/Fit), compression PDF, fusion, découpe de pages, importation de PDF externes et sauvegarde JPG.\n• Espace organisé : Dossiers colorés, favoris, recherche instantanée dans le texte OCR, thèmes sombre/clair/Material You et interface AR/EN/FR."
+      },
+      "category": "BusinessApplication",
+      "play": "",
+      "visible": true,
+      "icon": "",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:39.526Z",
+      "nameEn": "DocuScanPro"
+    },
+    {
+      "id": "Apkora",
+      "slug": "apkora",
+      "name": "أبكورا",
+      "package": "com.komibasher.apkora",
+      "version": "1.0.0",
+      "versionCode": 1,
+      "short": {
+        "ar": "حوّل أي تطبيق مثبّت إلى APK: احفظه فوراً في التنزيلات أو شاركه. بلا إعلانات.",
+        "en": "Turn any installed app into an APK, save it instantly or share it. No ads."
+      },
+      "description": {
+        "ar": "أبكورا يحوّل التطبيقات التي ثبّتّها على هاتفك — من Google Play أو من أي مكان آخر — إلى ملفات APK بضغطة واحدة، لتحفظها نسخة احتياطية، أو تشاركها، أو تعيد تثبيتها متى شئت. مجاني بالكامل: بلا إعلانات ولا حساب ولا مشتريات، ولا يستخدم الإنترنت.\n\nقائمة تطبيقاتك فقط\n• كل التطبيقات التي ثبّتّها أنت، بدون تطبيقات النظام\n• بحث ذكي بالاسم أو اسم الحزمة (يتسامح مع أشكال الحروف العربية)\n• ترتيب بالاسم أو الحجم أو الأحدث تثبيتاً أو تحديثاً، وتصفية: Google Play، مصادر أخرى، التطبيقات المقسّمة\n• لكل تطبيق: الإصدار، الحجم، مصدر التثبيت، التواريخ، وإصدار أندرويد المطلوب\n\nحفظ فوري ومشاركة\n• زر تنزيل بجانب كل تطبيق يحفظه في مجلد Download/Apkora فوراً\n• زر مشاركة يرسله عبر واتساب أو تيليجرام أو Quick Share أو البريد أو أي تطبيق\n• حدّد عدة تطبيقات واحفظها أو شاركها دفعة واحدة\n• الملف الأصلي كما هو بتوقيعه الأصلي، فيُثبَّت ويُحدَّث مثل النسخة الأصلية\n\nالتطبيقات المقسّمة من Google Play\n• التطبيقات التي تُثبَّت كعدة ملفات تُحفظ كحزمة ‎.apks كاملة حتى تعمل عند إعادة التثبيت\n• أو احفظ الملف الأساسي ‎.apk فقط إن أردت\n\nالنسخ الاحتياطي والاستعادة\n• تبويب «المحفوظات» يعرض كل ما حفظته: إعادة تثبيت، مشاركة، حذف\n• أعد تثبيت أي ملف ‎.apk أو ‎.apks أو ‎.xapk من هاتفك، ويعرض أندرويد دائماً نافذة تأكيد\n\nخصوصية تامة\n• لا إنترنت، لا إعلانات، لا تحليلات، لا حساب — قائمة تطبيقاتك لا تغادر هاتفك\n• عربي وإنجليزي، فاتح وداكن، وألوان Material You\n\nاستخدم أبكورا لنسخ التطبيقات المسموح لك باستخدامها، واحترم تراخيصها.",
+        "en": "Apkora turns the apps you installed — from Google Play or anywhere else — into APK files with one tap, so you can keep a backup, share them, or reinstall them whenever you like. Completely free: no ads, no account, no purchases, and no internet access.\n\nOnly your apps\n• Every app you installed, without system apps\n• Smart search by name or package\n• Sort by name, size, recently installed or updated; filter Google Play, other sources, split apps\n• For each app: version, size, install source, dates and required Android version\n\nInstant save & share\n• A download button next to every app saves it to Download/Apkora right away\n• A share button sends it through WhatsApp, Telegram, Quick Share, e-mail or any app\n• Select several apps and save or share them at once\n• The original file, with its original signature, so it installs and updates like the original\n\nSplit apps from Google Play\n• Apps installed as several files are saved as a complete .apks bundle, so they work when reinstalled\n• Or save only the base .apk if you prefer\n\nBackup & restore\n• The Saved tab lists everything you saved: reinstall, share, delete\n• Reinstall any .apk, .apks or .xapk from your phone; Android always asks you to confirm\n\nPrivate by design\n• No internet, no ads, no analytics, no account — your list of apps never leaves your phone\n• Arabic and English, light and dark, Material You colors\n\nUse Apkora to back up and move apps you are allowed to use, and respect their licences."
+      },
+      "category": "",
+      "play": "",
+      "visible": true,
+      "icon": "assets/apps/apkora.webp",
+      "privacy": true,
+      "apk": "",
+      "apkVersionCode": 0,
+      "updated": "2026-12-16T10:28:39.196Z",
+      "nameEn": "Apkora"
+    }
+  ]
+}
