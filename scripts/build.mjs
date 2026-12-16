@@ -14,6 +14,7 @@ const BUILD = new Date().toISOString();
 const EMAIL = cfg.contactEmail || '';
 const WA = String(cfg.contactWhatsapp || '').replace(/[^\d]/g, '');
 const WA_URL = WA ? `https://wa.me/${WA}` : '';
+const COMMUNITY = cfg.community?.url && cfg.community?.anonKey ? cfg.community : null;
 const INDEXNOW_KEY = cfg.indexNowKey || hash(`${cfg.repo}|indexnow`, 32);
 
 const news = readJson(path.join(DATA, 'news.json'), { items: [] });
@@ -108,6 +109,25 @@ const S = {
   site: ['الموقع', 'Site', 'Site'],
   writeUs: ['راسلنا على', 'Write to us at', 'Écrivez-nous à'],
   waChat: ['تحدث معنا على واتساب', 'Chat with us on WhatsApp', 'Discutez avec nous sur WhatsApp'],
+  gmail: ['راسلنا عبر Gmail', 'Email us with Gmail', 'Écrivez-nous avec Gmail'],
+  cookieTitle: ['ملفات تعريف الارتباط', 'Cookies', 'Cookies'],
+  cookieText: ['نستخدم التخزين على جهازك لحفظ اختياراتك (اللغة والمظهر)، وقد يستخدم شركاؤنا في الإعلانات ملفات تعريف الارتباط لعرض إعلانات مناسبة. يمكنك القبول أو الرفض.', 'We store your choices (language, theme) on your device, and our advertising partners may use cookies to show relevant ads. You can accept or refuse.', 'Nous enregistrons vos choix (langue, thème) sur votre appareil, et nos partenaires publicitaires peuvent utiliser des cookies pour afficher des annonces adaptées. Vous pouvez accepter ou refuser.'],
+  cookieAccept: ['قبول الكل', 'Accept all', 'Tout accepter'],
+  cookieRefuse: ['الضروري فقط', 'Necessary only', 'Nécessaires uniquement'],
+  cookieMore: ['التفاصيل', 'Details', 'En savoir plus'],
+  cookieSettings: ['إعدادات ملفات تعريف الارتباط', 'Cookie settings', 'Paramètres des cookies'],
+  rateTitle: ['ما رأيك في هذا المقال؟', 'What did you think of this article?', 'Qu’avez-vous pensé de cet article ?'],
+  rateThanks: ['شكراً لتقييمك!', 'Thanks for your rating!', 'Merci pour votre note !'],
+  ratings: ['تقييم', 'ratings', 'notes'],
+  comments: ['التعليقات', 'Comments', 'Commentaires'],
+  noComments: ['لا تعليقات بعد. كن أول من يعلّق.', 'No comments yet. Be the first.', 'Pas encore de commentaire. Soyez le premier.'],
+  yourName: ['اسمك', 'Your name', 'Votre nom'],
+  yourComment: ['اكتب تعليقك…', 'Write your comment…', 'Écrivez votre commentaire…'],
+  send: ['نشر التعليق', 'Post comment', 'Publier'],
+  sent: ['تم نشر تعليقك.', 'Your comment is published.', 'Votre commentaire est publié.'],
+  sendFail: ['تعذّر النشر. تحقّق من النص وحاول لاحقاً.', 'Could not post. Check your text and try again later.', 'Échec de la publication. Vérifiez le texte et réessayez plus tard.'],
+  commentRules: ['التعليقات عامة. لا روابط ولا إساءة؛ تُحذف المخالفات.', 'Comments are public. No links, no abuse; violations are removed.', 'Les commentaires sont publics. Pas de liens ni d’insultes ; les abus sont supprimés.'],
+  catNews: ['أخبار', 'news', 'actualités'],
   reply: ['نرد عادة خلال يوم أو يومين.', 'We usually reply within one or two days.', 'Nous répondons en général sous un ou deux jours.'],
 };
 const CAT = {
@@ -183,6 +203,8 @@ const I = {
   light: '<svg viewBox="0 0 24 24" class="ic-light" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg>',
   dark: '<svg viewBox="0 0 24 24" class="ic-dark" aria-hidden="true"><path d="M19.5 14.5A7.5 7.5 0 1 1 9.5 4.5a6 6 0 0 0 10 10z"/></svg>',
   mail: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>',
+  gmail: '<svg viewBox="0 0 24 18" class="gm" aria-hidden="true"><path fill="#4285f4" d="M1.64 18h3.82V8.73L0 4.64v11.73C0 17.27.73 18 1.64 18z"/><path fill="#34a853" d="M18.55 18h3.81c.9 0 1.64-.73 1.64-1.64V4.64l-5.45 4.09z"/><path fill="#fbbc04" d="M18.55 1.64v7.09L24 4.64V2.45C24 .43 21.69-.72 20.07.5z"/><path fill="#ea4335" d="M5.45 8.73V1.64L12 6.55l6.55-4.91v7.09L12 13.64z"/><path fill="#c5221f" d="M0 2.45v2.19l5.45 4.09V1.64L3.93.5C2.31-.72 0 .43 0 2.45z"/></svg>',
+  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>',
   wa: '<svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.28-.2-.57-.34M12.05 21.79h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89 0-3.18-1.24-6.16-3.48-8.41"/></svg>',
   play: '<svg viewBox="0 0 24 24" class="ic-play" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><svg viewBox="0 0 24 24" class="ic-stop" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>',
   share: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4M8.2 13.2l7.6 4.4"/></svg>',
@@ -201,7 +223,7 @@ const I = {
 const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ['apps/', 'apps']];
 const ad = (slot) => (!ADS || !ADS.slots?.[slot]) ? '' : `<aside class="ad" aria-label="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[slot])}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
 const sh = (k, href = '', moreKey = 'more', sub = '') => `<header class="sh"><div><h2>${T(k)}</h2>${sub ? `<p>${T(sub)}</p>` : ''}</div>${href ? `<a class="more" href="${u(href)}">${T(moreKey)}<span aria-hidden="true">›</span></a>` : ''}</header>`;
-const contactBtns = (big = false) => `<div class="ct${big ? ' ct-big' : ''}">${EMAIL ? `<a class="ct-mail" href="mailto:${esc(EMAIL)}">${I.mail}<span dir="ltr">${esc(EMAIL)}</span></a>` : ''}${WA_URL ? `<a class="ct-wa" href="${WA_URL}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${I.wa}${big ? `<span>${T('waChat')}</span>` : ''}</a>` : ''}</div>`;
+const contactBtns = (big = false) => `<div class="ct${big ? ' ct-big' : ''}">${EMAIL ? `<a class="ct-gm" href="${u('contact/')}" data-mu="${esc(EMAIL.split('@')[0].split('').reverse().join(''))}" data-md="${esc(EMAIL.split('@')[1] || '')}" target="_blank" rel="noopener" aria-label="Gmail" title="${T('gmail')}">${I.gmail}${big ? `<span>${T('gmail')}</span>` : ''}</a>` : ''}${WA_URL ? `<a class="ct-wa" href="${WA_URL}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${I.wa}${big ? `<span>${T('waChat')}</span>` : ''}</a>` : ''}</div>`;
 
 const card = (a, size = '') => {
   const x = loc(a);
@@ -226,10 +248,10 @@ function ticker() {
   const row = words.map((w) => `<a href="${u(`search/?q=${encodeURIComponent(w)}`)}" dir="auto">${esc(w)}</a>`).join('<i aria-hidden="true"></i>');
   return `<div class="wrap"><div class="ticker"><span class="ticker-l"><span class="live-dot" aria-hidden="true"></span>${T('now')}</span><div class="ticker-track"><div class="ticker-move">${row}<i aria-hidden="true"></i><span aria-hidden="true">${row}</span><i aria-hidden="true"></i></div></div></div></div>`;
 }
-const catChips = (list, { links = false } = {}) => {
+const catChips = (list, { links = false, cur = '' } = {}) => {
   const cats = [...new Set(list.map((a) => a.category || 'tech'))];
   if (cats.length < 2) return '';
-  return `<div class="chips" role="toolbar"${links ? '' : ' data-catfilter'}>${links ? '' : `<button aria-pressed="true" data-c="">${T('allCats')}</button>`}${cats.map((c) => links ? `<a href="${u(`news/#${c}`)}" style="--h:${catOf(c)[3]}">${catT(c)}</a>` : `<button aria-pressed="false" data-c="${c}" style="--h:${catOf(c)[3]}">${catT(c)}</button>`).join('')}</div>`;
+  return `<div class="chips" role="toolbar"${links ? '' : ' data-catfilter'}>${links ? '' : `<button aria-pressed="true" data-c="">${T('allCats')}</button>`}${cats.map((c) => links ? `<a href="${u(`news/${c}/`)}" style="--h:${catOf(c)[3]}"${c === cur ? ' aria-current="page"' : ''}>${catT(c)}</a>` : `<button aria-pressed="false" data-c="${c}" style="--h:${catOf(c)[3]}">${catT(c)}</button>`).join('')}</div>`;
 };
 function appIcon(a, size = 64) {
   if (a.icon) return `<img class="ic" src="${ua(a.icon)}" width="${size}" height="${size}" alt="" loading="lazy">`;
@@ -248,7 +270,7 @@ const CSP = [
   "default-src 'self'",
   `script-src 'self' 'inline-speculation-rules'${ADS ? ' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google' : ''}`,
   "style-src 'self' 'unsafe-inline'", "img-src 'self' https: data:", "font-src 'self'",
-  `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
+  `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${COMMUNITY ? ' ' + new URL(COMMUNITY.url).origin : ''}${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
 const VER = {};
@@ -294,7 +316,7 @@ ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2'
 ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous"></script>` : ''}
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
-<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}">
+<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>
@@ -317,7 +339,7 @@ ${body}
     ${contactBtns()}
   </div>
   <nav class="foot-nav" aria-label="${T('sections')}"><h3>${T('sections')}</h3>${NAV.map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}</nav>
-  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
+  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#" data-cookie-open>${T('cookieSettings')}</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
@@ -339,6 +361,7 @@ ${body}
 </div>
 <div class="dock" aria-label="reader">${cls === 'reading' ? `<button class="dock-b" data-fs="-1" aria-label="${T('textSmaller')}">A−</button><button class="dock-b" data-fs="1" aria-label="${T('textBigger')}">A+</button>` : ''}<button class="dock-b top" data-top aria-label="${T('toTop')}"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle class="ring-v" cx="20" cy="20" r="17" pathLength="100"/></svg>${I.up}</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite">${T('copied')}</div>
+<div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="${T('cookieTitle')}" hidden><p><b>${T('cookieTitle')}</b> ${T('cookieText')} <a href="${u('privacy/')}">${T('cookieMore')}</a></p><div class="cookie-b"><button class="btn ghost" data-consent="necessary">${T('cookieRefuse')}</button><button class="btn" data-consent="all">${T('cookieAccept')}</button></div></div>
 <script src="${asset('assets/app.js')}" defer></script>
 </body>
 </html>`;
@@ -361,7 +384,7 @@ function copyDir(src, dst) {
 }
 
 // ---------- structured data ----------
-const ORG = { '@type': 'Organization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/og.png'), width: 1200, height: 630 }, ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', ...(EMAIL ? { email: EMAIL } : {}), ...(WA_URL ? { url: WA_URL } : {}), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
+const ORG = { '@type': 'Organization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/og.png'), width: 1200, height: 630 }, ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', url: absA('contact/'), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
 const crumbs = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url })) });
 const itemList = (list) => ({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 20).map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`articles/${a.slug}/`) })) });
 
@@ -416,6 +439,14 @@ ${catChips(articles)}
 ${ad('list')}
 ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wireSub')}<div class="seg" data-filter="wire"><button aria-pressed="true" data-v="all">${T('allLangs')}</button><button aria-pressed="false" data-v="ar">العربية</button><button aria-pressed="false" data-v="en">English</button><button aria-pressed="false" data-v="fr">Français</button></div><div class="panel">${wire(news.items || [], { filter: true })}</div></section>` : ''}</div>`,
   });
+  for (const c of [...new Set(articles.map((a) => a.category || 'tech'))]) {
+    const list = articles.filter((a) => (a.category || 'tech') === c);
+    page({
+      path: `news/${c}/`, title: `${catOf(c)[LI]} — ${S.news[LI]}`, active: 'news', description: `${S.latest[LI]}: ${catOf(c)[LI]}`, image: absImg(list[0]),
+      jsonld: [itemList(list), crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(c)[LI], abs(`news/${c}/`)]])],
+      body: `<div class="wrap"><header class="ph"><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${catT(c)}</h1></header>${catChips(articles, { links: true, cur: c })}<div class="grid g3" id="cards">${list.map((a) => card(a)).join('')}</div>${ad('list')}</div>`,
+    });
+  }
   // old address of the list → news/
   page({ path: 'articles/', title: S.news[LI], noindex: true, canonical: abs('news/'), extraHead: `<meta http-equiv="refresh" content="0;url=${u('news/')}">`, body: `<div class="wrap"><p class="panel"><a href="${u('news/')}">${T('allNews')}</a></p></div>` });
 
@@ -437,7 +468,7 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
       body: `<div class="progress" aria-hidden="true"></div>
 <article class="post" data-slug="${esc(a.slug)}" data-ready="${esc(ready.join(','))}" data-tr-base="${ua(`articles/${a.slug}/t/`)}" data-src="${x.lang}" style="--h:${catOf(a.category)[3]}">
   <div class="wrap post-wrap">
-    <nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a><span aria-hidden="true">›</span><a href="${u(`news/#${a.category || 'tech'}`)}">${catT(a.category)}</a></nav>
+    <nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a><span aria-hidden="true">›</span><a href="${u(`news/${a.category || 'tech'}/`)}">${catT(a.category)}</a></nav>
     <header class="post-head">
       <span class="chip">${catT(a.category)}</span>
       <h1 class="post-title"${at(x)}>${esc(x.title)}</h1>
@@ -450,10 +481,14 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
       ${x.ok ? '' : `<p class="at-note">${I.tr} ${T('autoTr')}</p>`}
       ${(x.key_points || []).length ? `<section class="kp-box"><h2>${T('keyPoints')}</h2><ul class="kp"${at(x)}>${x.key_points.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>` : ''}
       <div class="prose"${at(x)}>${bodyAd}</div>
+      ${COMMUNITY ? `<section class="rate" data-slug="${esc(a.slug)}" data-thanks="${T('rateThanks')}"><h2>${T('rateTitle')}</h2><div class="stars" role="radiogroup" aria-label="${T('rateTitle')}">${[1, 2, 3, 4, 5].map((n) => `<button role="radio" aria-checked="false" data-star="${n}" aria-label="${n}/5">${I.star}</button>`).join('')}</div><p class="rate-sum"><b class="rate-avg">–</b> <span class="rate-n">0</span> ${T('ratings')}</p></section>` : ''}
       ${(a.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
     </div>
   </div>
 </article>
+${COMMUNITY ? `<div class="wrap post-wrap"><section class="comments" id="comments" data-slug="${esc(a.slug)}" data-empty="${T('noComments')}" data-sent="${T('sent')}" data-fail="${T('sendFail')}"><h2>${T('comments')} <span class="c-n"></span></h2>
+<form class="c-form"><input name="name" maxlength="40" required autocomplete="nickname" placeholder="${T('yourName')}" aria-label="${T('yourName')}"><textarea name="body" maxlength="1500" minlength="2" required rows="3" placeholder="${T('yourComment')}" aria-label="${T('yourComment')}"></textarea><input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="c-row"><small>${T('commentRules')}</small><button class="btn" type="submit">${T('send')}</button></div><p class="c-status" aria-live="polite"></p></form>
+<ol class="c-list"></ol></section></div>` : ''}
 ${related.length ? `<div class="wrap"><section class="block">${sh('related', 'news/', 'allNews')}<div class="grid g3">${related.map((r) => card(r)).join('')}</div></section></div>` : ''}`,
     });
   }
@@ -508,7 +543,7 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
   // static pages
   const pagesSrc = readJson(path.join(ROOT, 'content', 'pages.json'), {});
   for (const [slug, pg] of Object.entries(pagesSrc)) {
-    const fill = (s) => String(s).replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo).replaceAll('{{email}}', EMAIL || '—').replaceAll('{{domain}}', cfg.domain || host(BASE_URL)).replaceAll('{{date}}', BUILD.slice(0, 10));
+    const fill = (s) => String(s).replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo).replaceAll('{{email}}', `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{domain}}', cfg.domain || host(BASE_URL)).replaceAll('{{date}}', BUILD.slice(0, 10));
     const txt = md(fill(pg[L] || pg.ar || '')) + (ADS && pg[`ads_${L}`] ? md(fill(pg[`ads_${L}`])) : '');
     const title = pg.title?.[L] || pg.title?.ar || slug;
     page({

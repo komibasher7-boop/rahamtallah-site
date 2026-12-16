@@ -36,7 +36,8 @@ async function gemini(prompt) {
 
 let done = 0, failed = 0;
 // language first: every story gets English and French (full site languages) before the other languages
-const PRIORITY = ['en', 'fr', ...LANGS.filter((l) => l !== 'en' && l !== 'fr')];
+const ONLY = args.includes('--only') ? String(args[args.indexOf('--only') + 1] || '').split(',').filter(Boolean) : null;
+const PRIORITY = ['en', 'fr', ...LANGS.filter((l) => l !== 'en' && l !== 'fr')].filter((l) => !ONLY || ONLY.includes(l));
 const list = listArticles().slice(0, 40);
 outer: for (const lang of PRIORITY) {
   for (const a of list) {
