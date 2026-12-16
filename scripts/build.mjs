@@ -318,7 +318,6 @@ page({
   <div class="cols block">
     <section>${head('wire', 'news/', 'allNews', 'wireSub')}<div class="glass pad reveal">${wire((news.items || []).slice(0, 10), { thumbs: true })}</div></section>
     <aside class="side">
-      <section class="glass pad reveal">${head('mostRead')}${wikiBlock(6)}</section>
       <section class="glass pad reveal">${head('devTalk')}${hnBlock(5)}</section>
     </aside>
   </div>
@@ -368,7 +367,6 @@ page({
 ${explained.length ? `<ol class="trends">${explained.map(trendCard).join('')}</ol>` : ''}
 <div class="panels block">
 <section class="glass pad reveal">${head('searchTrends')}${geoBlock()}</section>
-<section class="glass pad reveal">${head('mostRead')}${wikiBlock(10)}</section>
 <section class="glass pad reveal">${head('devTalk')}${hnBlock(10)}</section>
 <section class="glass pad reveal">${head('newRepos')}${ghBlock(8)}</section>
 </div>${ad('list')}</div>`,
