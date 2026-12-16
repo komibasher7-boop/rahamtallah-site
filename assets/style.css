@@ -67,7 +67,7 @@ html.mt-busy{cursor:progress}
 :root[data-theme=system] .theme-btn .ic-sys,:root[data-theme=light] .theme-btn .ic-light,:root[data-theme=dark] .theme-btn .ic-dark{display:block}
 .menu-btn{border:0;background:none;padding:0;min-width:40px;margin-inline-start:-6px}
 @media (min-width:1000px){.nav{display:flex}.menu-btn{display:none}}
-@media (max-width:380px){.brand span{display:none}}
+@media (max-width:380px){.bar .wm{font-size:.64rem!important}.tools{gap:4px}.tool{min-width:38px;height:38px;padding-inline:7px}.bar-in{gap:6px}}
 
 /* ---------- side menu ---------- */
 .drawer{position:fixed;inset:0 auto 0 auto;inset-inline-start:0;margin:0;width:min(88vw,360px);height:100dvh;max-height:none;border:0;padding:16px 18px 28px;background:var(--surface);color:var(--text);box-shadow:var(--shadow-hi);overflow-y:auto;overscroll-behavior:contain;
@@ -411,3 +411,21 @@ html[dir=rtl] .c>div{border-radius:18px 4px 18px 18px}
 .foot-logo{font-size:1.2rem;gap:12px}
 .foot-logo img{border-radius:13px;box-shadow:0 10px 24px -12px rgb(59 46 240 / .7)}
 @keyframes logoSpin{0%,62%{transform:perspective(300px) rotateY(0)}100%{transform:perspective(300px) rotateY(360deg)}}
+
+/* name: the logo is the R, "AHAMTALLAH" follows in its own typeface — letters arrive one by one,
+   then ripple in colour each time the logo turns */
+.brand{gap:3px;letter-spacing:0}
+.wm{display:inline-flex;font:900 1.06rem/1 "RName",var(--f);letter-spacing:.04em;padding-top:.08em}
+.wm i{font-style:normal;display:inline-block;color:oklch(46% .22 calc(275 - var(--i) * 13));
+  animation:wmIn .7s cubic-bezier(.2,.9,.3,1.3) both,wmWave 6s cubic-bezier(.6,0,.25,1) infinite;animation-delay:calc(var(--i) * 55ms),calc(var(--i) * 45ms)}
+:root[data-theme=dark] .wm i{color:oklch(80% .15 calc(275 - var(--i) * 13))}
+@media (prefers-color-scheme:dark){:root[data-theme=system] .wm i{color:oklch(80% .15 calc(275 - var(--i) * 13))}}
+@keyframes wmIn{from{opacity:0;transform:translateY(.7em) rotate(-8deg);filter:blur(3px)}}
+@keyframes wmWave{0%,62%{transform:none}70%{transform:translateY(-.28em) scale(1.12)}80%,100%{transform:none}}
+.brand:hover .wm i{animation-duration:.7s,1.6s}
+.foot-logo{gap:4px}.foot-logo .wm{font-size:1.3rem}
+.big{gap:6px}.big .wm{font-size:clamp(1.7rem,6.4vw,2.7rem)}
+.about-sig{margin:0 0 22px}
+.bar .wm{font-size:.86rem;letter-spacing:.01em}
+@media (max-width:400px){.bar .wm{font-size:.74rem}}
+@media (max-width:330px){.bar .wm{display:none}}

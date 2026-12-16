@@ -220,6 +220,8 @@ const I = {
 };
 
 // ---------- pieces ----------
+// the logo is the R; the rest of the name follows it, letter by letter
+const brand = (cls = '', size = 34, lazy = false) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><img class="spin" src="${ua('assets/logo.svg')}" width="${size}" height="${size}" alt=""${lazy ? ' loading="lazy"' : ''}><span class="wm" aria-hidden="true">${[...'AHAMTALLAH'].map((c, i) => `<i style="--i:${i}">${c}</i>`).join('')}</span></a>`;
 const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ['apps/', 'apps']];
 const ad = (slot) => (!ADS || !ADS.slots?.[slot]) ? '' : `<aside class="ad" aria-label="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[slot])}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
 const sh = (k, href = '', moreKey = 'more', sub = '') => `<header class="sh"><div><h2>${T(k)}</h2>${sub ? `<p>${T(sub)}</p>` : ''}</div>${href ? `<a class="more" href="${u(href)}">${T(moreKey)}<span aria-hidden="true">›</span></a>` : ''}</header>`;
@@ -309,6 +311,7 @@ ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc
 <link rel="manifest" href="${ua('manifest.webmanifest')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('feed.xml')}">
 ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2')}" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${ua('assets/fonts/Cairo-latin.woff2')}" as="font" type="font/woff2" crossorigin>`}
+<link rel="preload" href="${ua('assets/fonts/Unbounded-name.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset('assets/fonts.css')}">
 <link rel="stylesheet" href="${asset('assets/style.css')}">
 <script src="${asset('assets/boot.js')}" data-base="${BASE}"></script>
@@ -320,7 +323,7 @@ ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+jso
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>
-  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a>
+  ${brand()}
   <nav class="nav" aria-label="${T('menu')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
   <div class="tools">
     <a class="tool" href="${u('search/')}" aria-label="${T('search')}"${active === 'search' ? ' aria-current="page"' : ''}>${I.search}</a>
@@ -334,7 +337,7 @@ ${body}
 </main>
 <footer class="foot"><div class="wrap foot-in">
   <div class="foot-brand">
-    <a class="brand foot-logo" href="${u()}" aria-label="${esc(cfg.name)}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="44" height="44" alt="" loading="lazy"><span>${esc(cfg.name)}</span></a>
+    ${brand('foot-logo', 44, true)}
     <p>${TL(cfg.tagline)}</p>
     ${contactBtns()}
   </div>
@@ -343,7 +346,7 @@ ${body}
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
-  <div class="drawer-h"><a class="brand" href="${u()}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a><button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
+  <div class="drawer-h">${brand()}<button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
   <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}">${I.search}<span>${T('search')}</span></a></nav>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>
@@ -549,7 +552,7 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
     page({
       path: `${slug}/`, title, description: pg.description?.[L] || (typeof pg.description === 'string' ? pg.description : '') || title,
       jsonld: [crumbs([[S.home[LI], abs()], [title, abs(`${slug}/`)]]), ...(slug === 'contact' ? [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: title, url: abs('contact/'), mainEntity: ORG }] : slug === 'about' ? [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: title, url: abs('about/'), mainEntity: ORG }] : [])],
-      body: `<div class="wrap narrow"><header class="ph"><h1>${esc(title)}</h1></header><div class="panel">${slug === 'about' ? `<p class="about-sig" dir="ltr" translate="no"><span class="sig-r">R</span><span class="sig-rest">AHAMTALLAH</span></p>` : ''}${slug === 'contact' ? contactBtns(true) : ''}<div class="prose">${txt}</div></div></div>`,
+      body: `<div class="wrap narrow"><header class="ph"><h1>${esc(title)}</h1></header><div class="panel">${slug === 'about' ? `<p class="about-sig">${brand('big', 64)}</p>` : ''}${slug === 'contact' ? contactBtns(true) : ''}<div class="prose">${txt}</div></div></div>`,
     });
   }
 
