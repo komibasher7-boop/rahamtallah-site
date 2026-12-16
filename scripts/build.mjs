@@ -93,6 +93,7 @@ const S = {
   translating: ['جارٍ الترجمة…', 'Translating…', 'Traduction…'],
   trFailed: ['تعذّرت الترجمة الآن. تحقّق من الاتصال وحاول مجدداً.', 'Translation failed. Check your connection and try again.', 'Échec de la traduction. Vérifiez la connexion et réessayez.'],
   close: ['إغلاق', 'Close', 'Fermer'],
+  findLang: ['ابحث عن لغة…', 'Find a language…', 'Chercher une langue…'],
   statStories: ['قصة محللة', 'stories analysed', 'sujets analysés'],
   statTrends: ['موضوعاً رائجاً', 'trending topics', 'tendances suivies'],
   statSources: ['مصدراً تمت قراءته', 'sources read', 'sources lues'],
@@ -190,17 +191,112 @@ const appsEmpty = () => `<div class="apps-empty glass reveal"><svg viewBox="0 0 
 const TR_DIR = path.join(ROOT, 'content', 'translations');
 const RTL = new Set(['ar', 'ur', 'fa', 'he']);
 const trLangs = (slug) => { try { return fs.readdirSync(path.join(TR_DIR, slug)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)); } catch { return []; } };
-const LANG_LIST = (cfg.languages || []).filter((l) => l.code !== 'ar');
+// every language the in-page translator offers (the reader can search the list)
+const LANG_LIST = [
+  { code: 'en', name: 'English', en: 'English' },
+  { code: 'fr', name: 'Français', en: 'French' },
+  { code: 'es', name: 'Español', en: 'Spanish' },
+  { code: 'de', name: 'Deutsch', en: 'German' },
+  { code: 'it', name: 'Italiano', en: 'Italian' },
+  { code: 'pt', name: 'Português', en: 'Portuguese' },
+  { code: 'ru', name: 'Русский', en: 'Russian' },
+  { code: 'tr', name: 'Türkçe', en: 'Turkish' },
+  { code: 'fa', name: 'فارسی', en: 'Persian' },
+  { code: 'ur', name: 'اردو', en: 'Urdu' },
+  { code: 'hi', name: 'हिन्दी', en: 'Hindi' },
+  { code: 'bn', name: 'বাংলা', en: 'Bengali' },
+  { code: 'id', name: 'Bahasa Indonesia', en: 'Indonesian' },
+  { code: 'ms', name: 'Bahasa Melayu', en: 'Malay' },
+  { code: 'zh-CN', name: '中文（简体）', en: 'Chinese' },
+  { code: 'zh-TW', name: '中文（繁體）', en: 'Chinese Traditional' },
+  { code: 'ja', name: '日本語', en: 'Japanese' },
+  { code: 'ko', name: '한국어', en: 'Korean' },
+  { code: 'nl', name: 'Nederlands', en: 'Dutch' },
+  { code: 'pl', name: 'Polski', en: 'Polish' },
+  { code: 'uk', name: 'Українська', en: 'Ukrainian' },
+  { code: 'sv', name: 'Svenska', en: 'Swedish' },
+  { code: 'no', name: 'Norsk', en: 'Norwegian' },
+  { code: 'da', name: 'Dansk', en: 'Danish' },
+  { code: 'fi', name: 'Suomi', en: 'Finnish' },
+  { code: 'el', name: 'Ελληνικά', en: 'Greek' },
+  { code: 'iw', name: 'עברית', en: 'Hebrew' },
+  { code: 'ro', name: 'Română', en: 'Romanian' },
+  { code: 'hu', name: 'Magyar', en: 'Hungarian' },
+  { code: 'cs', name: 'Čeština', en: 'Czech' },
+  { code: 'sk', name: 'Slovenčina', en: 'Slovak' },
+  { code: 'bg', name: 'Български', en: 'Bulgarian' },
+  { code: 'sr', name: 'Српски', en: 'Serbian' },
+  { code: 'hr', name: 'Hrvatski', en: 'Croatian' },
+  { code: 'sl', name: 'Slovenščina', en: 'Slovenian' },
+  { code: 'bs', name: 'Bosanski', en: 'Bosnian' },
+  { code: 'sq', name: 'Shqip', en: 'Albanian' },
+  { code: 'mk', name: 'Македонски', en: 'Macedonian' },
+  { code: 'lt', name: 'Lietuvių', en: 'Lithuanian' },
+  { code: 'lv', name: 'Latviešu', en: 'Latvian' },
+  { code: 'et', name: 'Eesti', en: 'Estonian' },
+  { code: 'az', name: 'Azərbaycan', en: 'Azerbaijani' },
+  { code: 'kk', name: 'Қазақ', en: 'Kazakh' },
+  { code: 'uz', name: 'Oʻzbek', en: 'Uzbek' },
+  { code: 'ky', name: 'Кыргызча', en: 'Kyrgyz' },
+  { code: 'tg', name: 'Тоҷикӣ', en: 'Tajik' },
+  { code: 'tk', name: 'Türkmen', en: 'Turkmen' },
+  { code: 'mn', name: 'Монгол', en: 'Mongolian' },
+  { code: 'ps', name: 'پښتو', en: 'Pashto' },
+  { code: 'ckb', name: 'کوردی', en: 'Kurdish Sorani' },
+  { code: 'ku', name: 'Kurdî', en: 'Kurdish Kurmanji' },
+  { code: 'hy', name: 'Հայերեն', en: 'Armenian' },
+  { code: 'ka', name: 'ქართული', en: 'Georgian' },
+  { code: 'th', name: 'ไทย', en: 'Thai' },
+  { code: 'vi', name: 'Tiếng Việt', en: 'Vietnamese' },
+  { code: 'tl', name: 'Filipino', en: 'Filipino' },
+  { code: 'my', name: 'မြန်မာ', en: 'Burmese' },
+  { code: 'km', name: 'ខ្មែរ', en: 'Khmer' },
+  { code: 'lo', name: 'ລາວ', en: 'Lao' },
+  { code: 'ne', name: 'नेपाली', en: 'Nepali' },
+  { code: 'si', name: 'සිංහල', en: 'Sinhala' },
+  { code: 'ta', name: 'தமிழ்', en: 'Tamil' },
+  { code: 'te', name: 'తెలుగు', en: 'Telugu' },
+  { code: 'ml', name: 'മലയാളം', en: 'Malayalam' },
+  { code: 'kn', name: 'ಕನ್ನಡ', en: 'Kannada' },
+  { code: 'mr', name: 'मराठी', en: 'Marathi' },
+  { code: 'gu', name: 'ગુજરાતી', en: 'Gujarati' },
+  { code: 'pa', name: 'ਪੰਜਾਬੀ', en: 'Punjabi' },
+  { code: 'sd', name: 'سنڌي', en: 'Sindhi' },
+  { code: 'ug', name: 'ئۇيغۇرچە', en: 'Uyghur' },
+  { code: 'sw', name: 'Kiswahili', en: 'Swahili' },
+  { code: 'am', name: 'አማርኛ', en: 'Amharic' },
+  { code: 'ti', name: 'ትግርኛ', en: 'Tigrinya' },
+  { code: 'om', name: 'Oromoo', en: 'Oromo' },
+  { code: 'so', name: 'Soomaali', en: 'Somali' },
+  { code: 'ha', name: 'Hausa', en: 'Hausa' },
+  { code: 'yo', name: 'Yorùbá', en: 'Yoruba' },
+  { code: 'ig', name: 'Igbo', en: 'Igbo' },
+  { code: 'zu', name: 'isiZulu', en: 'Zulu' },
+  { code: 'xh', name: 'isiXhosa', en: 'Xhosa' },
+  { code: 'af', name: 'Afrikaans', en: 'Afrikaans' },
+  { code: 'mg', name: 'Malagasy', en: 'Malagasy' },
+  { code: 'rw', name: 'Kinyarwanda', en: 'Kinyarwanda' },
+  { code: 'ln', name: 'Lingála', en: 'Lingala' },
+  { code: 'wo', name: 'Wolof', en: 'Wolof' },
+  { code: 'ca', name: 'Català', en: 'Catalan' },
+  { code: 'eu', name: 'Euskara', en: 'Basque' },
+  { code: 'gl', name: 'Galego', en: 'Galician' },
+  { code: 'ga', name: 'Gaeilge', en: 'Irish' },
+  { code: 'cy', name: 'Cymraeg', en: 'Welsh' },
+  { code: 'is', name: 'Íslenska', en: 'Icelandic' },
+  { code: 'mt', name: 'Malti', en: 'Maltese' },
+  { code: 'lb', name: 'Lëtzebuergesch', en: 'Luxembourgish' },
+  { code: 'eo', name: 'Esperanto', en: 'Esperanto' },
+  { code: 'la', name: 'Latina', en: 'Latin' },
+  { code: 'ht', name: 'Kreyòl ayisyen', en: 'Haitian Creole' },
+  { code: 'yi', name: 'ייִדיש', en: 'Yiddish' },
+];
 function translator() {
-  const btn = (l) => `<button data-l="${esc(l.code)}" lang="${esc(l.code)}" dir="${RTL.has(l.code) ? 'rtl' : 'ltr'}">${esc(l.name)}</button>`;
-  const ready = LANG_LIST.filter((l) => (cfg.translateLangs || []).includes(l.code));
-  const others = LANG_LIST.filter((l) => !(cfg.translateLangs || []).includes(l.code));
+  const btn = (l) => `<button data-l="${esc(l.code)}" data-en="${esc(l.en)}" lang="${esc(l.code)}" dir="${RTL.has(l.code) || ['ckb', 'ps', 'sd', 'ug', 'iw', 'yi'].includes(l.code) ? 'rtl' : 'ltr'}">${esc(l.name)}</button>`;
   return `<div class="tr-pop glass" id="trPop" popover>
   <div class="tr-head"><h2>${T('translateTo')}</h2><button class="tr-x" popovertarget="trPop" popovertargetaction="hide" aria-label="${esc(S.close[0])}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
-  <p class="tr-sub tr-ready-l">${T('instant')}</p>
-  <div class="tr-grid tr-ready">${ready.map(btn).join('')}</div>
-  <p class="tr-sub">${T('viaGoogle')}</p>
-  <div class="tr-grid tr-other">${others.map(btn).join('')}</div>
+  <label class="tr-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><input class="tr-find" type="search" autocomplete="off" ${LANGS.map((l, i) => `data-ph-${l}="${esc(S.findLang[i])}"`).join(' ')} placeholder="${esc(S.findLang[0])}" aria-label="${esc(S.findLang[0])}"></label>
+  <div class="tr-grid">${LANG_LIST.map(btn).join('')}</div>
   <p class="tr-status" aria-live="polite" ${LANGS.map((l, i) => `data-wait-${l}="${esc(S.translating[i])}" data-fail-${l}="${esc(S.trFailed[i])}"`).join(' ')}></p>
 </div>`;
 }
@@ -210,7 +306,7 @@ const CSP = [
   "default-src 'self'",
   `script-src 'self' 'inline-speculation-rules'${ADS ? ' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google' : ''}`,
   "style-src 'self' 'unsafe-inline'", "img-src 'self' https: data:", "font-src 'self'",
-  `connect-src 'self'${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
+  `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
 const NAV = [['', 'home'], ['articles/', 'stories'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ['news/', 'news'], ['apps/', 'apps']];

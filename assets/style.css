@@ -360,3 +360,15 @@ html:not(.js) .reveal,html:not(.js) .split .w{opacity:1;translate:none;filter:no
 @media (max-width:640px){.sec-stories{grid-template-columns:1fr}.sec-stories .story.tall{grid-column:auto}.only-wire .wire{columns:1}}
 .sec-sudan .sh h2::before{content:"🇸🇩 ";font-size:.8em}
 .sec-sports .sh h2::before{content:"⚽ ";font-size:.8em}
+
+/* translator: searchable language list */
+.tr-search{display:flex;align-items:center;gap:8px;margin:4px 0 12px;padding:6px 14px;border-radius:999px;background:var(--glass-2);border:1px solid var(--glass-b)}
+.tr-search input{flex:1;border:0;background:transparent;font:inherit;color:inherit;padding:6px 0;outline:0;min-width:0}
+.tr-grid{max-height:min(50vh,420px);overflow-y:auto;overscroll-behavior:contain}
+.tr-grid button[hidden]{display:none}
+.tr-mini.on{background:var(--accent);color:var(--on-accent)}
+.is-translating{opacity:.55;transition:opacity .2s}
+.pillbtn{display:inline-flex;align-items:center;gap:8px;padding:10px 20px;border-radius:999px;border:0;cursor:pointer;font-weight:800;background:linear-gradient(120deg,var(--accent),color-mix(in oklch,var(--accent) 60%,var(--live)));color:#fff;box-shadow:0 10px 26px -12px var(--accent);transition:scale .2s,box-shadow .2s}
+.pillbtn:hover{scale:1.04;box-shadow:0 14px 30px -10px var(--accent)}
+.pillbtn.ghost{background:var(--glass-2);color:var(--text);border:1px solid var(--glass-b);box-shadow:none}
+.pillbtn svg{width:20px;height:20px}

@@ -132,79 +132,174 @@
     if (!q.value) q.focus();
   }
 
-  // ---------- Translator ----------
-  // Articles: AI translations prepared in advance (instant), any other language through Google Translate.
-  // News: the original story opens in Google Translate in the chosen language.
+  // ---------- Translator (everything happens inside the page) ----------
+  // Article: 1) translation prepared in advance by our AI editor (instant, best quality)
+  //          2) live machine translation, any language, links and bold kept
+  //          3) the browser's own on-device translator   4) a second online service
+  // News headline: translated in place; tap the button again to see the original.
   var pop = $('#trPop');
   if (pop && pop.showPopover) {
     var post = $('.post'), ctx = null, original = null;
-    var status = $('.tr-status', pop);
-    var GOOGLE = { zh: 'zh-CN' };
+    var status = $('.tr-status', pop), find = $('.tr-find', pop);
+    var RTL_L = ['ar', 'fa', 'ur', 'he', 'iw', 'ps', 'ckb', 'ug', 'yi', 'sd', 'dv'];
+    var PREP = { 'zh-CN': 'zh' };
     var say = function (k) { status.textContent = k ? status.getAttribute('data-' + k + '-' + d.lang) || '' : ''; };
     var langName = function (code) { var b = $('button[data-l="' + code + '"]', pop); return b ? b.textContent : code; };
+    var dirOf = function (code) { return RTL_L.indexOf(code) > -1 ? 'rtl' : 'ltr'; };
+
+    // keep only safe inline markup from a machine translation
+    function clean(html) {
+      var doc = new DOMParser().parseFromString('<div>' + html + '</div>', 'text/html');
+      var walk = function (node) {
+        Array.prototype.slice.call(node.childNodes).forEach(function (n) {
+          if (n.nodeType !== 1) return;
+          var tag = n.tagName.toLowerCase();
+          if (['a', 'strong', 'em', 'b', 'i', 'code', 'br'].indexOf(tag) < 0) { walk(n); while (n.firstChild) node.insertBefore(n.firstChild, n); node.removeChild(n); return; }
+          Array.prototype.slice.call(n.attributes).forEach(function (a) { if (!(tag === 'a' && a.name === 'href' && /^https:\/\//.test(a.value))) n.removeAttribute(a.name); });
+          if (tag === 'a') { n.setAttribute('target', '_blank'); n.setAttribute('rel', 'noopener nofollow'); }
+          walk(n);
+        });
+      };
+      var root = doc.body.firstChild; walk(root); return root.innerHTML;
+    }
+    var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+
+    // live translation of a list of HTML snippets, in batches
+    async function google(list, from, to) {
+      var out = [];
+      for (var i = 0; i < list.length;) {
+        var body = new URLSearchParams(), size = 0, n = 0;
+        while (i + n < list.length && (n === 0 || size + list[i + n].length < 4500)) { body.append('q', list[i + n]); size += list[i + n].length; n++; }
+        var r = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&format=html&sl=' + from + '&tl=' + to, { method: 'POST', body: body });
+        if (!r.ok) throw new Error('live ' + r.status);
+        var j = await r.json();
+        j = j.map(function (x) { return Array.isArray(x) ? x[0] : x; });
+        if (j.length !== n) throw new Error('live: bad answer');
+        out = out.concat(j); i += n;
+      }
+      return out.map(clean);
+    }
+    async function onDevice(list, from, to) {
+      if (!window.Translator) throw new Error('no on-device translator');
+      var tr = await Translator.create({ sourceLanguage: from === 'auto' ? 'en' : from, targetLanguage: to.split('-')[0] });
+      var out = [];
+      for (var i = 0; i < list.length; i++) out.push(esc(await tr.translate(new DOMParser().parseFromString(list[i], 'text/html').body.textContent)));
+      return out;
+    }
+    async function memory(list, from, to) {
+      var out = [];
+      for (var i = 0; i < list.length; i++) {
+        var text = new DOMParser().parseFromString(list[i], 'text/html').body.textContent;
+        var parts = text.match(/[^.!?؟。]+[.!?؟。]*\s*/g) || [text], chunk = '', res = '';
+        var send = async function (t) {
+          if (!t.trim()) return '';
+          var r = await fetch('https://api.mymemory.translated.net/get?langpair=' + (from === 'auto' ? 'autodetect' : from) + '|' + to + '&q=' + encodeURIComponent(t));
+          var j = await r.json(); if (j.responseStatus !== 200 && j.responseStatus !== '200') throw new Error('memory'); return j.responseData.translatedText + ' ';
+        };
+        for (var k = 0; k < parts.length; k++) { if ((chunk + parts[k]).length > 450) { res += await send(chunk); chunk = ''; } chunk += parts[k]; }
+        res += await send(chunk);
+        out.push(esc(res.trim()));
+      }
+      return out;
+    }
+    async function machine(list, from, to) {
+      var key = 'tr:' + to + ':' + location.pathname + ':' + list.length + ':' + (list[0] || '').length;
+      try { var hit = sessionStorage.getItem(key); if (hit) return JSON.parse(hit); } catch (e) {}
+      var engines = [google, onDevice, memory], last;
+      for (var i = 0; i < engines.length; i++) {
+        try { var out = await engines[i](list, from, to); try { sessionStorage.setItem(key, JSON.stringify(out)); } catch (e) {} return out; }
+        catch (err) { last = err; }
+      }
+      throw last;
+    }
+
+    // what gets translated in an article
+    function parts() {
+      return [$('.post-h h1', post), $('.post-d', post)].concat($$('.kp-box .kp li', post), $$('.prose > *', post), $$('.ai-note', post)).filter(Boolean);
+    }
+    function remember() {
+      if (!original) original = { items: parts().map(function (el) { return el.innerHTML; }), prose: $('.prose', post).innerHTML };
+    }
+    function restoreDom() {
+      $('.prose', post).innerHTML = original.prose;
+      parts().forEach(function (el, i) { el.innerHTML = original.items[i]; el.removeAttribute('lang'); el.removeAttribute('dir'); });
+      $('.tr-bar', post).hidden = true;
+    }
+    function mark(code) {
+      parts().forEach(function (el) { el.setAttribute('lang', code); el.setAttribute('dir', dirOf(code)); });
+      var bar = $('.tr-bar', post); bar.hidden = false; $('.tr-name', bar).textContent = langName(code);
+    }
+    async function translateArticle(code) {
+      remember();
+      var ready = (post.getAttribute('data-tr-langs') || '').split(','), prep = PREP[code] || code;
+      if (ready.indexOf(prep) > -1) {
+        var r = await fetch('t/' + prep + '.json');
+        if (r.ok) {
+          var t = await r.json();
+          // key points + note are not in the prepared file: translate them live (kept in Arabic if that fails)
+          var nKp = $$('.kp-box .kp li', post).length, nNote = $$('.ai-note', post).length;
+          var extra = original.items.slice(2, 2 + nKp).concat(nNote ? original.items.slice(-nNote) : []);
+          var exOut = extra.length ? await machine(extra, 'ar', code).catch(function () { return null; }) : [];
+          swap(function () {
+            restoreDom();
+            $('.post-h h1', post).textContent = t.title;
+            $('.post-d', post).textContent = t.description || '';
+            $('.prose', post).innerHTML = t.html;
+            if (exOut) $$('.kp-box .kp li', post).concat($$('.ai-note', post)).forEach(function (el, i) { if (exOut[i]) el.innerHTML = exOut[i]; });
+            mark(code);
+          });
+          return;
+        }
+      }
+      var out = await machine(original.items, 'ar', code);
+      swap(function () { restoreDom(); parts().forEach(function (el, i) { if (out[i]) el.innerHTML = out[i]; }); mark(code); });
+    }
+    function restoreArticle() { if (original) swap(restoreDom); }
+    async function translateNews(code) {
+      var a = ctx.item, from = a.getAttribute('lang') || 'auto';
+      var out = await machine([esc(a.textContent)], from === code ? 'auto' : from, code);
+      a.setAttribute('data-orig', a.textContent); a.setAttribute('data-orig-lang', from);
+      a.innerHTML = out[0]; a.setAttribute('lang', code); a.setAttribute('dir', dirOf(code));
+      ctx.btn.classList.add('on');
+    }
+
     function open(c) {
       ctx = c; say('');
       var ready = c.kind === 'article' ? (post.getAttribute('data-tr-langs') || '').split(',').filter(Boolean) : [];
-      $$('.tr-ready button', pop).forEach(function (b) { b.classList.toggle('is-ready', ready.indexOf(b.getAttribute('data-l')) > -1); });
-      $$('.tr-sub', pop).forEach(function (p) { p.hidden = c.kind !== 'article'; });
+      $$('.tr-grid button', pop).forEach(function (b) { var l = b.getAttribute('data-l'); b.classList.toggle('is-ready', ready.indexOf(PREP[l] || l) > -1); b.hidden = false; });
+      if (find) find.value = '';
       pop.showPopover();
-      var first = $('.tr-grid button', pop); if (first) first.focus();
+      if (find && matchMedia('(hover: hover)').matches) find.focus();
     }
-    function googleUrl(code, url) { return 'https://translate.google.com/translate?sl=auto&tl=' + (GOOGLE[code] || code) + '&hl=' + (GOOGLE[code] || code) + '&u=' + encodeURIComponent(url); }
-    function articleText() {
-      return [$('.post-h h1', post).textContent, $('.post-d', post).textContent].concat($$('.prose > *', post).map(function (e) { return e.textContent; })).join('\n\n');
-    }
-    function showTranslated(t, code) {
-      if (!original) original = { h: $('.post-h h1', post).innerHTML, d: $('.post-d', post).innerHTML, b: $('.prose', post).innerHTML };
-      swap(function () {
-        $('.post-h h1', post).textContent = t.title;
-        $('.post-d', post).textContent = t.description || '';
-        $('.prose', post).innerHTML = t.html;
-        [$('.post-h h1', post), $('.post-d', post), $('.prose', post)].forEach(function (el) { el.setAttribute('lang', code); el.setAttribute('dir', t.dir || 'auto'); });
-        var bar = $('.tr-bar', post); bar.hidden = false;
-        $('.tr-name', bar).textContent = langName(code);
-      });
-    }
-    async function translateArticle(code) {
-      var ready = (post.getAttribute('data-tr-langs') || '').split(',');
-      if (ready.indexOf(code) > -1) {
-        var r = await fetch('t/' + code + '.json'); if (!r.ok) throw new Error(r.status);
-        showTranslated(await r.json(), code); return true;
-      }
-      if (window.Translator) { // on-device translation in recent Chrome
-        var tr = await Translator.create({ sourceLanguage: 'ar', targetLanguage: code });
-        var nodes = [$('.post-h h1', post), $('.post-d', post)].concat($$('.prose > *', post));
-        var out = [];
-        for (var i = 0; i < nodes.length; i++) out.push(await tr.translate(nodes[i].textContent));
-        var html = $$('.prose > *', post).map(function (e, i) { var tag = e.tagName.toLowerCase(); return '<' + tag + '>' + out[i + 2].replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }) + '</' + tag + '>'; }).join('');
-        showTranslated({ title: out[0], description: out[1], html: html, dir: ['ur', 'fa', 'he'].indexOf(code) > -1 ? 'rtl' : 'ltr' }, code); return true;
-      }
-      var text = articleText().slice(0, 1800);
-      window.open('https://translate.google.com/?sl=ar&tl=' + (GOOGLE[code] || code) + '&op=translate&text=' + encodeURIComponent(text), '_blank', 'noopener');
-      return true;
-    }
+    if (find) find.addEventListener('input', function () {
+      var q = find.value.trim().toLowerCase();
+      $$('.tr-grid button', pop).forEach(function (b) { b.hidden = q && (b.textContent + ' ' + (b.getAttribute('data-en') || '') + ' ' + b.getAttribute('data-l')).toLowerCase().indexOf(q) < 0; });
+    });
     pop.addEventListener('click', async function (e) {
       var b = e.target.closest('button[data-l]'); if (!b || !ctx) return;
       var code = b.getAttribute('data-l');
-      if (ctx.kind === 'news') { window.open(googleUrl(code, ctx.url), '_blank', 'noopener'); pop.hidePopover(); return; }
-      say('wait'); post.classList.add('is-translating');
-      try { await translateArticle(code); pop.hidePopover(); }
-      catch (err) { say('fail'); }
-      finally { post.classList.remove('is-translating'); }
+      say('wait');
+      var target = ctx.kind === 'article' ? post : ctx.item;
+      target.classList.add('is-translating');
+      try {
+        if (ctx.kind === 'article') await translateArticle(code); else await translateNews(code);
+        say(''); pop.hidePopover();
+      } catch (err) { say('fail'); }
+      finally { target.classList.remove('is-translating'); }
     });
     $$('[data-tr-article]').forEach(function (b) { b.addEventListener('click', function () { open({ kind: 'article' }); }); });
-    $$('[data-tr-original]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        if (!original) return;
-        swap(function () {
-          $('.post-h h1', post).innerHTML = original.h; $('.post-d', post).innerHTML = original.d; $('.prose', post).innerHTML = original.b;
-          [$('.post-h h1', post), $('.post-d', post), $('.prose', post)].forEach(function (el) { el.removeAttribute('lang'); el.removeAttribute('dir'); }); $('.tr-bar', post).hidden = true;
-        });
-      });
-    });
+    $$('[data-tr-original]').forEach(function (b) { b.addEventListener('click', restoreArticle); });
     document.addEventListener('click', function (e) {
       var b = e.target.closest('[data-tr-url]'); if (!b) return;
-      e.preventDefault(); open({ kind: 'news', url: b.getAttribute('data-tr-url') });
+      e.preventDefault();
+      var li = b.closest('li, article'), a = li && $('a[href="' + CSS.escape(b.getAttribute('data-tr-url')) + '"]:not(.tr-mini)', li);
+      if (!a) a = li && $$('a', li).filter(function (x) { return x.textContent.trim().length > 15; })[0];
+      if (!a) return;
+      if (a.hasAttribute('data-orig')) { // second tap: back to the original headline
+        a.textContent = a.getAttribute('data-orig'); a.setAttribute('lang', a.getAttribute('data-orig-lang')); a.setAttribute('dir', 'auto');
+        a.removeAttribute('data-orig'); b.classList.remove('on'); return;
+      }
+      open({ kind: 'news', item: a, btn: b });
     });
   }
 
