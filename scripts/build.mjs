@@ -320,7 +320,7 @@ ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+jso
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>
-  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}" translate="no"><img src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a>
+  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a>
   <nav class="nav" aria-label="${T('menu')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
   <div class="tools">
     <a class="tool" href="${u('search/')}" aria-label="${T('search')}"${active === 'search' ? ' aria-current="page"' : ''}>${I.search}</a>
@@ -334,7 +334,7 @@ ${body}
 </main>
 <footer class="foot"><div class="wrap foot-in">
   <div class="foot-brand">
-    <a class="fsig" href="${u('about/')}" aria-label="RAHAMTALLAH" dir="ltr" translate="no"><span class="sig-r">R</span><span class="sig-rest">AHAMTALLAH</span></a>
+    <a class="brand foot-logo" href="${u()}" aria-label="${esc(cfg.name)}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="44" height="44" alt="" loading="lazy"><span>${esc(cfg.name)}</span></a>
     <p>${TL(cfg.tagline)}</p>
     ${contactBtns()}
   </div>
@@ -343,7 +343,7 @@ ${body}
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
-  <div class="drawer-h"><a class="brand" href="${u()}" translate="no"><img src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a><button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
+  <div class="drawer-h"><a class="brand" href="${u()}" translate="no"><img class="spin" src="${ua('assets/logo.svg')}" width="34" height="34" alt=""><span>${esc(cfg.name)}</span></a><button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
   <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}">${I.search}<span>${T('search')}</span></a></nav>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>

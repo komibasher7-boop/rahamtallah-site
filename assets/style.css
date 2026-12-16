@@ -404,3 +404,10 @@ html[dir=rtl] .c>div{border-radius:18px 4px 18px 18px}
 .c p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.7}
 .c-empty{color:var(--faint);text-align:center;padding:10px}
 .chips a[aria-current]{background:var(--text);color:var(--bg);border-color:var(--text)}
+
+/* logo: same icon top and bottom, turning like a coin, a pause between turns */
+.spin{animation:logoSpin 6s cubic-bezier(.6,0,.25,1) infinite;transform-style:preserve-3d;backface-visibility:visible}
+.brand:hover .spin{animation-duration:1.6s}
+.foot-logo{font-size:1.2rem;gap:12px}
+.foot-logo img{border-radius:13px;box-shadow:0 10px 24px -12px rgb(59 46 240 / .7)}
+@keyframes logoSpin{0%,62%{transform:perspective(300px) rotateY(0)}100%{transform:perspective(300px) rotateY(360deg)}}
