@@ -24,6 +24,11 @@ const sectionsRaw = readJson(path.join(DATA, 'sections.json'), {});
 const sections = Object.fromEntries(Object.entries(sectionsRaw).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, [...v.filter((n) => n.lang === 'ar'), ...v.filter((n) => n.lang !== 'ar')]]));
 const apps = readJson(path.join(DATA, 'apps.json'), { apps: [] }).apps.filter((a) => a.visible);
 const articles = listArticles();
+// a complete article for each trending topic (scripts/research-stories.mjs → data/trend-articles/)
+const TA_DIR = path.join(DATA, 'trend-articles');
+const trendArts = (fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)) : [])
+  .filter((a) => a?.slug && a.body?.ar && a.title?.ar).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+const trendArt = new Map(trendArts.map((a) => [String(a.term).toLowerCase(), a]));
 
 // ---------- languages ----------
 const CORE = ['ar', 'en', 'fr'];
@@ -128,6 +133,8 @@ const S = {
   sendFail: ['تعذّر النشر. تحقّق من النص وحاول لاحقاً.', 'Could not post. Check your text and try again later.', 'Échec de la publication. Vérifiez le texte et réessayez plus tard.'],
   commentRules: ['التعليقات عامة. لا روابط ولا إساءة؛ تُحذف المخالفات.', 'Comments are public. No links, no abuse; violations are removed.', 'Les commentaires sont publics. Pas de liens ni d’insultes ; les abus sont supprimés.'],
   catNews: ['أخبار', 'news', 'actualités'],
+  readFull: ['اقرأ المقال كاملاً', 'Read the full article', 'Lire l’article complet'],
+  trendingIn: ['رائج في', 'Trending in', 'Tendance en'],
   reply: ['نرد عادة خلال يوم أو يومين.', 'We usually reply within one or two days.', 'Nous répondons en général sous un ou deux jours.'],
 };
 const CAT = {
@@ -234,10 +241,10 @@ const card = (a, size = '') => {
 <div class="card-b"><h3${at(x)}>${esc(x.title)}</h3>${size === 'mini' ? '' : `<p${at(x)}>${esc(clip(summaryOf(x), size === 'lead' ? 280 : 150))}</p>`}<div class="meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span></div></div></a></article>`;
 };
 const flags = (t) => (t.countries || []).map((c) => `<span class="flag" title="${countryT(c)}">${FLAG[c] || c}</span>`).join('');
-const trendCard = (t, i, full = false) => `<li class="trend" style="--h:${catOf(t.category)[3]}">
-<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
+const trendCard = (t, i, full = false) => { const ta = trendArt.get(String(t.term).toLowerCase()); return `<li class="trend" style="--h:${catOf(t.category)[3]}">
+<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${ta ? `<a href="${u(`trends/${ta.slug}/`)}">${esc(t.term)}</a>` : esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
 <p class="trend-why">${TL(t.why)}</p>${full && t.summary ? `<p class="trend-sum">${TL(t.summary)}</p>` : ''}
-<div class="trend-f"><span class="flags">${flags(t)}</span>${t.news ? `<a class="trend-src" href="${esc(t.news)}" target="_blank" rel="noopener nofollow">${T('source')}${I.ext}</a>` : ''}</div></li>`;
+<div class="trend-f"><span class="flags">${flags(t)}</span>${ta ? `<a class="trend-read" href="${u(`trends/${ta.slug}/`)}">${T('readFull')}<span aria-hidden="true">›</span></a>` : t.news ? `<a class="trend-src" href="${esc(t.news)}" target="_blank" rel="noopener nofollow">${T('source')}${I.ext}</a>` : ''}</div></li>`; };
 const wire = (items, { filter = false } = {}) => `<ol class="wire"${filter ? ' id="wireList"' : ''}>${items.map((n) => `<li class="wire-i" data-lang="${esc(n.lang)}">${n.image ? `<img src="${esc(n.image)}" alt="" width="72" height="72" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<div><span class="src">${esc(n.source)} · ${time(n.date)}</span><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto" data-at>${esc(n.title)}</a></div></li>`).join('')}</ol>`;
 const geoBlock = () => {
   const geos = Object.keys(trends.google || {}).filter((g) => trends.google[g]?.length);
@@ -247,7 +254,7 @@ const geoBlock = () => {
 function ticker() {
   const words = explained.length ? explained.map((t) => t.term) : [...new Set(Object.values(trends.google || {}).flat().map((t) => t.title))].slice(0, 24);
   if (!words.length) return '';
-  const row = words.map((w) => `<a href="${u(`search/?q=${encodeURIComponent(w)}`)}" dir="auto">${esc(w)}</a>`).join('<i aria-hidden="true"></i>');
+  const row = words.map((w) => { const ta = trendArt.get(String(w).toLowerCase()); return `<a href="${ta ? u(`trends/${ta.slug}/`) : u(`search/?q=${encodeURIComponent(w)}`)}" dir="auto">${esc(w)}</a>`; }).join('<i aria-hidden="true"></i>');
   return `<div class="wrap"><div class="ticker"><span class="ticker-l"><span class="live-dot" aria-hidden="true"></span>${T('now')}</span><div class="ticker-track"><div class="ticker-move">${row}<i aria-hidden="true"></i><span aria-hidden="true">${row}</span><i aria-hidden="true"></i></div></div></div></div>`;
 }
 const catChips = (list, { links = false, cur = '' } = {}) => {
@@ -398,6 +405,7 @@ copyDir(path.join(ROOT, 'public'), OUT);
 const css = fs.readFileSync(path.join(ROOT, 'assets/style.css'), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\s*\n\s*/g, '').replace(/\s*([{};,>])\s*/g, '$1');
 write('assets/style.css', css);
 for (const a of articles) if (!a.image) write(`assets/covers/${a.slug}.svg`, coverSvg(a));
+for (const ta of trendArts) if (!ta.image) write(`assets/covers/${ta.slug}.svg`, coverSvg(ta));
 
 const isMain = (a) => !['sudan', 'sports'].includes(a.category);
 const trendTerms = explained.slice(0, 6);
@@ -516,6 +524,45 @@ ${ad('list')}
 ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('searchTrends')}<div class="panel">${geoBlock()}</div></section>` : ''}</div>`,
   });
 
+  for (const ta of trendArts) {
+    const has = (l) => Boolean(ta.body?.[l] && ta.title?.[l]);
+    const ok = has(L), x = ok ? L : 'ar';
+    const ttl = ta.title[x], desc = ta.description?.[x] || PL(ta.summary) || PL(ta.why);
+    const atr = ok ? '' : ' lang="ar" dir="rtl" data-at';
+    const kp = ta.key_points?.[x] || [];
+    const pic = ta.image ? `<img src="${esc(ta.image)}" alt="${esc(ttl)}" width="1280" height="720" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">` : `<img src="${ua(`assets/covers/${ta.slug}.svg`)}" alt="" width="1280" height="720">`;
+    const others = trendArts.filter((o) => o !== ta).slice(0, 6);
+    page({
+      path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: ta.image || absA('assets/og.png'),
+      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: CORE.filter(has), lastmod: ta.updated || ta.date,
+      extraHead: `<meta property="article:published_time" content="${esc(ta.date)}"><meta property="article:modified_time" content="${esc(ta.updated || ta.date)}"><meta property="article:section" content="${catT(ta.category)}">`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, image: [ta.image || absA('assets/og.png')], datePublished: ta.date, dateModified: ta.updated || ta.date, inLanguage: x, keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`trends/${ta.slug}/`), isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
+        crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, abs(`trends/${ta.slug}/`)]])],
+      body: `<div class="progress" aria-hidden="true"></div>
+<article class="post" data-src="${x}" style="--h:${catOf(ta.category)[3]}">
+  <div class="wrap post-wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('trends/')}">${T('trends')}</a></nav>
+    <header class="post-head">
+      <span class="chip">${catT(ta.category)}</span>
+      <h1 class="post-title"${atr}>${esc(ttl)}</h1>
+      <p class="post-lead"${atr}>${esc(desc)}</p>
+      <div class="post-meta">${time(ta.updated || ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span><span>${T('trendingIn')} <span class="flags inline">${flags(ta)}</span></span></div>
+      <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
+    </header>
+    <figure class="post-fig">${pic}</figure>
+    <div class="post-body">
+      ${ok ? '' : `<p class="at-note">${I.tr} ${T('autoTr')}</p>`}
+      ${kp.length ? `<section class="kp-box"><h2>${T('keyPoints')}</h2><ul class="kp"${atr}>${kp.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>` : ''}
+      <div class="prose"${atr}>${md(ta.body[x])}</div>
+      ${ad('article')}
+      ${(ta.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${ta.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
+    </div>
+  </div>
+</article>
+${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 'trends/', 'allTrends')}<ol class="trends">${others.map((o, i) => trendCard({ term: o.term, why: o.why, category: o.category, countries: o.countries, news: o.news }, i)).join('')}</ol></section></div>` : ''}`,
+    });
+  }
+
   page({
     path: 'apps/', title: S.apps[LI], active: 'apps', description: S.appsSoonSub[LI],
     body: `<div class="wrap"><header class="ph"><h1>${T('apps')}</h1></header>${apps.length ? `<div class="apps">${apps.map(appTile).join('')}</div>` : appsEmpty()}</div>`,
@@ -539,6 +586,7 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
   write(`${PFX[L]}search.json`, JSON.stringify([
     ...apps.map((a) => ({ t: a.name, d: PL(a.short), u: u(`apps/${a.slug}/`), k: 'app' })),
     ...articles.map((a) => { const x = loc(a); return { t: x.title, d: summaryOf(x), u: u(`articles/${a.slug}/`), k: 'article' }; }),
+    ...trendArts.map((ta) => ({ t: ta.title[L] || ta.title.ar, d: ta.description?.[L] || ta.term, u: u(`trends/${ta.slug}/`), k: 'article' })),
     ...explained.map((t) => ({ t: t.term, d: t.why?.[L] || t.why?.ar || '', u: u('trends/'), k: 'news' })),
     ...(news.items || []).slice(0, 160).map((n) => ({ t: n.title, d: n.source, u: n.link, k: 'news' })),
   ]));

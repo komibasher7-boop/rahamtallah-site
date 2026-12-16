@@ -430,3 +430,8 @@ html[dir=rtl] .c>div{border-radius:18px 4px 18px 18px}
 .bar .wm{font-size:1.55rem}
 @media (max-width:400px){.bar .wm{font-size:1.4rem}}
 @media (max-width:330px){.bar .wm{display:none}}
+.trend h3 a:hover{color:var(--accent)}
+.trend-read{display:inline-flex;align-items:center;gap:5px;padding:6px 14px;border-radius:99px;background:oklch(55% .2 var(--h));color:#fff;font-size:.84rem;font-weight:700;white-space:nowrap}
+html[dir=ltr] .trend-read span{rotate:180deg}
+.trend-read:hover{filter:brightness(1.1)}
+.flags.inline{display:inline-flex;vertical-align:middle;margin-inline-start:4px}

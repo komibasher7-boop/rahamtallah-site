@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { renderImage, scenePrompt } from './illustrate.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -93,7 +93,7 @@ function readable(html) {
   return paras.join('\n');
 }
 
-async function gatherSources(story) {
+async function gatherSources(story, max = 6) {
   const secs = readJson(path.join(DATA, 'sections.json'), {});
   const news = [...readJson(path.join(DATA, 'news.json'), { items: [] }).items, ...(secs.sudan || []), ...(secs.sports || [])];
   const words = String(story.query || story.topic).toLowerCase().split(/\s+/).filter((w) => w.length > 3);
@@ -111,7 +111,7 @@ async function gatherSources(story) {
       out.push({ title: clip(s.title, 160), url: safeUrl(page.url) || s.url, publisher: clip(s.publisher || host, 60), text: clip(text, 3500) });
       log(`  ✓ ${host} (${text.length} chars)`);
     } catch (e) { log(`  · ${host}: ${e.message}`); }
-    if (out.length >= 6) break;
+    if (out.length >= max) break;
   }
   return out;
 }
@@ -217,8 +217,57 @@ Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')
       ...(t.summary_ar ? { summary: { ar: clip(stripHtml(t.summary_ar), 1200), en: clip(stripHtml(t.summary_en || ''), 1200), fr: clip(stripHtml(t.summary_fr || ''), 1200) } } : {}) };
   }).filter((t) => t && t.why.ar).slice(0, 18);
   if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends written up`); }
+  try { await writeTrendArticles(items, list); } catch (e) { log(`  ✗ trend articles: ${e.message}`); }
 }
-try { await explainTrends(); } catch (e) { log(`  ✗ trends: ${e.message}`); }
+
+// A complete article for every trending topic (the "Now" ticker opens it): written once per topic from real sources, kept 14 days.
+function trendSlug(term) { return `${slugify(term) || 'trend'}-${hash(String(term).toLowerCase(), 4)}`; }
+async function writeTrendArticles(items, groups) {
+  const TA_DIR = path.join(DATA, 'trend-articles');
+  fs.mkdirSync(TA_DIR, { recursive: true });
+  for (const f of fs.readdirSync(TA_DIR)) {
+    const a = readJson(path.join(TA_DIR, f), {});
+    if (Date.now() - new Date(a.date || 0) > 14 * 864e5) fs.rmSync(path.join(TA_DIR, f));
+  }
+  const MAX = Number(args.includes('--trend-articles') ? args[args.indexOf('--trend-articles') + 1] : cfg.trendArticlesPerRun || 8);
+  const pics = new Map(allTrends.filter((t) => t.picture).map((t) => [t.title.toLowerCase(), t.picture]));
+  let n = 0;
+  for (const t of items) {
+    const slug = trendSlug(t.term), file = path.join(TA_DIR, `${slug}.json`);
+    if (fs.existsSync(file)) { const a = readJson(file, {}); writeJson(file, { ...a, countries: t.countries, why: t.why, summary: t.summary || a.summary, updated: new Date().toISOString() }); continue; }
+    if (n >= MAX) continue;
+    const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
+    log(`  ✍ trend article: ${t.term}`);
+    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 4);
+    if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text });
+    if (!sources.length) { log('    · no readable source — skipped'); continue; }
+    try {
+      const { out: a } = await gemini(`You are a senior journalist at RAHAMTALLAH, a news site read in Arabic, English and French.
+People in ${t.countries.join(', ')} are searching for "${t.term}" right now. News line: ${t.why?.en || ''}
+Below are ${sources.length} articles from different publishers about it.
+Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
+Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
+Arabic article: 450-750 words, 2-4 "## " subheadings, short paragraphs. Then the SAME article faithfully in English and in French.
+Return JSON only:
+{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"≤200 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used]}
+
+${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 3000)}`).join('\n\n')}`);
+      const body = a.body || {};
+      if (String(body.ar || '').length < 900 || !a.title?.ar) throw new Error('article too short');
+      writeJson(file, {
+        slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
+        category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
+        title: a.title, description: a.description || {}, key_points: a.key_points || {}, body,
+        sources: (Array.isArray(a.used_sources) && a.used_sources.length ? sources.filter((_, i) => a.used_sources.map(Number).includes(i + 1)) : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher })),
+        image: pics.get(t.term.toLowerCase()) || '', news: t.news || '',
+      });
+      n++;
+      log(`    ✓ ${slug}`);
+    } catch (e) { log(`    ✗ ${e.message}`); }
+  }
+  log(`  ✓ ${n} new trend articles`);
+}
+if (!process.env.SKIP_TRENDS) { try { await explainTrends(); } catch (e) { log(`  ✗ trends: ${e.message}`); } }
 
 // ---------- 2. research and write ----------
 let written = 0;
