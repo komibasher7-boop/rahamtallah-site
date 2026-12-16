@@ -1,67 +1,78 @@
 // Static site generator → dist/. Zero dependencies.
+// Design: "the digital pulse of the day" — a trend equalizer hero, a timeline of tech news, kufic display type.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, safeUrl } from './lib.mjs';
+import { ROOT, DATA, config, readJson, esc, md, listArticles, clip } from './lib.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
 const BASE_URL = (cfg.domain ? `https://${cfg.domain}` : cfg.baseUrl).replace(/\/$/, '');
-const BASE = new URL(BASE_URL + '/').pathname; // "/" or "/rahamtallah-site/"
+const BASE = new URL(BASE_URL + '/').pathname;
 const u = (p = '') => BASE + String(p).replace(/^\//, '');
 const abs = (p = '') => BASE_URL + '/' + String(p).replace(/^\//, '');
 const ADS = cfg.adsense?.client?.startsWith('ca-pub-') ? cfg.adsense : null;
 const BUILD = new Date().toISOString();
+const V = BUILD.replace(/\D/g, '').slice(0, 12);
 
 const news = readJson(path.join(DATA, 'news.json'), { items: [] });
 const trends = readJson(path.join(DATA, 'trends.json'), { google: {}, wiki: {}, hn: [], github: [] });
 const apps = readJson(path.join(DATA, 'apps.json'), { apps: [] }).apps.filter((a) => a.visible);
 const articles = listArticles();
 
-// ---------- i18n (Arabic first, English + French in the page; CSS shows the chosen language) ----------
+// ---------- i18n ----------
 const S = {
   home: ['الرئيسية', 'Home', 'Accueil'],
   apps: ['التطبيقات', 'Apps', 'Applications'],
   news: ['أخبار التقنية', 'Tech news', 'Actu tech'],
-  trends: ['الرائج اليوم', 'Trending today', 'Tendances du jour'],
+  trends: ['الرائج', 'Trending', 'Tendances'],
   articles: ['المقالات', 'Articles', 'Articles'],
   search: ['بحث', 'Search', 'Recherche'],
-  searchPh: ['ابحث في التطبيقات والأخبار والمقالات…', 'Search apps, news and articles…', 'Rechercher apps, actus et articles…'],
+  searchPh: ['ابحث في الأخبار والمقالات والتطبيقات', 'Search news, articles and apps', 'Rechercher actus, articles et apps'],
   about: ['من نحن', 'About', 'À propos'],
   contact: ['تواصل معنا', 'Contact', 'Contact'],
-  privacy: ['سياسة الخصوصية', 'Privacy policy', 'Confidentialité'],
-  terms: ['شروط الاستخدام', 'Terms of use', 'Conditions d’utilisation'],
-  theme: ['المظهر', 'Theme', 'Thème'],
-  lang: ['اللغة', 'Language', 'Langue'],
-  today: ['اليوم', 'Today', 'Aujourd’hui'],
-  readMore: ['اقرأ المقال', 'Read article', 'Lire l’article'],
-  allApps: ['كل التطبيقات', 'All apps', 'Toutes les apps'],
+  privacy: ['الخصوصية', 'Privacy', 'Confidentialité'],
+  terms: ['شروط الاستخدام', 'Terms', 'Conditions'],
+  pulse: ['نبض اليوم', 'Today’s pulse', 'Le pouls du jour'],
+  pulseSub: ['أكثر ما يبحث عنه الناس الآن، دولةً دولة. اضغط على أي موضوع لتعرف لماذا يتصدّر.', 'What people are searching for right now, country by country. Tap a topic to see why it’s rising.', 'Ce que les gens recherchent en ce moment, pays par pays. Touchez un sujet pour savoir pourquoi il monte.'],
+  searches: ['عملية بحث', 'searches', 'recherches'],
+  todayArticle: ['مقال اليوم', 'Today’s article', 'L’article du jour'],
+  read: ['اقرأ المقال', 'Read the article', 'Lire l’article'],
+  minRead: ['دقائق قراءة', 'min read', 'min de lecture'],
+  newsLine: ['خط الأخبار', 'News line', 'Le fil'],
+  newsSub: ['آخر ما نشرته مصادر التقنية، بالترتيب الزمني.', 'The latest from tech sources, in order of time.', 'Les dernières infos tech, dans l’ordre chronologique.'],
   allNews: ['كل الأخبار', 'All news', 'Toutes les actus'],
-  allTrends: ['كل الرائج', 'All trends', 'Toutes les tendances'],
+  allTrends: ['كل الرائج', 'Everything trending', 'Toutes les tendances'],
   allArticles: ['كل المقالات', 'All articles', 'Tous les articles'],
-  download: ['تحميل التطبيق', 'Download app', 'Télécharger'],
-  getPlay: ['على Google Play', 'On Google Play', 'Sur Google Play'],
-  version: ['الإصدار', 'Version', 'Version'],
-  appPrivacy: ['خصوصية التطبيق', 'App privacy', 'Confidentialité de l’app'],
-  searchTrends: ['عمليات البحث الرائجة', 'Trending searches', 'Recherches tendance'],
+  allApps: ['كل التطبيقات', 'All apps', 'Toutes les apps'],
   mostRead: ['الأكثر قراءة في ويكيبيديا', 'Most read on Wikipedia', 'Les plus lus sur Wikipédia'],
   devTalk: ['حديث المطورين', 'Developers are talking about', 'Ce dont parlent les développeurs'],
-  newRepos: ['مشاريع برمجية صاعدة', 'Rising open-source projects', 'Projets open source en vogue'],
-  aiNote: ['أُعدّ هذا المقال بمساعدة الذكاء الاصطناعي وراجعته قواعد تحريرية تمنع اختلاق المعلومات. تحقّق دائماً من المصادر.', 'This article was prepared with the help of AI under editorial rules that forbid made-up facts. Always check the sources.', 'Cet article a été préparé avec l’aide de l’IA selon des règles éditoriales qui interdisent toute invention. Vérifiez toujours les sources.'],
+  newRepos: ['مشاريع برمجية صاعدة هذا الأسبوع', 'Open-source projects rising this week', 'Projets open source en hausse cette semaine'],
+  searchTrends: ['عمليات البحث الرائجة', 'Trending searches', 'Recherches tendance'],
+  views: ['قراءة', 'reads', 'lectures'],
+  points: ['نقطة', 'points', 'points'],
+  appsSoon: ['تطبيقات جديدة في الطريق', 'New apps are on the way', 'De nouvelles apps arrivent'],
+  appsSoonSub: ['نعمل على تطبيقات تستحق مكانها في هاتفك. تابع الموقع لتكون أول من يجرّبها.', 'We are building apps worth a place on your phone. Follow the site to try them first.', 'Nous préparons des apps qui méritent leur place sur votre téléphone. Suivez le site pour les essayer en premier.'],
+  noArticles: ['أول مقال يصل صباح الغد.', 'The first article arrives tomorrow morning.', 'Le premier article arrive demain matin.'],
+  download: ['تحميل التطبيق', 'Download the app', 'Télécharger l’app'],
+  getPlay: ['احصل عليه من Google Play', 'Get it on Google Play', 'Disponible sur Google Play'],
+  version: ['الإصدار', 'Version', 'Version'],
+  appPrivacy: ['خصوصية التطبيق', 'App privacy', 'Confidentialité de l’app'],
+  safeDl: ['ملف موقّع من المطوّر، يُحمَّل مباشرة من GitHub.', 'Signed by the developer, downloaded straight from GitHub.', 'Signé par le développeur, téléchargé depuis GitHub.'],
+  aiNote: ['أُعدّ هذا المقال بمساعدة الذكاء الاصطناعي وفق قواعد تحريرية تمنع اختلاق المعلومات. المصادر في الأسفل.', 'Prepared with the help of AI under editorial rules that forbid made-up facts. Sources are listed below.', 'Préparé avec l’aide de l’IA selon des règles qui interdisent toute invention. Les sources sont en bas.'],
   sources: ['المصادر', 'Sources', 'Sources'],
   share: ['مشاركة', 'Share', 'Partager'],
   copied: ['تم نسخ الرابط', 'Link copied', 'Lien copié'],
-  updated: ['آخر تحديث', 'Last update', 'Mise à jour'],
-  noApps: ['قريباً… تطبيقات جديدة في الطريق.', 'New apps are on the way.', 'De nouvelles apps arrivent.'],
-  noArticles: ['أول مقال يصل قريباً.', 'The first article is coming soon.', 'Le premier article arrive bientôt.'],
-  noResults: ['لا توجد نتائج', 'No results', 'Aucun résultat'],
+  updated: ['حُدّث', 'Updated', 'Mis à jour'],
+  noResults: ['لا نتائج. جرّب كلمة أقصر أو تهجئة أخرى.', 'No results. Try a shorter word or another spelling.', 'Aucun résultat. Essayez un mot plus court ou une autre orthographe.'],
   allLangs: ['كل اللغات', 'All languages', 'Toutes les langues'],
-  views: ['مشاهدة', 'views', 'vues'],
-  stars: ['نجمة', 'stars', 'étoiles'],
-  notFound: ['الصفحة غير موجودة', 'Page not found', 'Page introuvable'],
-  backHome: ['العودة للرئيسية', 'Back home', 'Retour à l’accueil'],
-  related: ['اقرأ أيضاً', 'Read also', 'À lire aussi'],
-  adPrivacy: ['خيارات الإعلانات والخصوصية', 'Ad & privacy choices', 'Choix publicité et confidentialité'],
-  safeDl: ['ملف موقّع من المطوّر، يُحمَّل مباشرة من GitHub.', 'Signed by the developer, downloaded straight from GitHub.', 'Signé par le développeur, téléchargé depuis GitHub.'],
+  notFound: ['هذه الصفحة غير موجودة أو نُقلت.', 'This page doesn’t exist or has moved.', 'Cette page n’existe pas ou a été déplacée.'],
+  backHome: ['العودة إلى الرئيسية', 'Back to home', 'Retour à l’accueil'],
+  related: ['اقرأ أيضاً', 'Read next', 'À lire ensuite'],
+  adPrivacy: ['خيارات الإعلانات', 'Ad choices', 'Choix publicitaires'],
+  theme: ['تغيير المظهر', 'Change theme', 'Changer de thème'],
+  lang: ['تغيير اللغة', 'Change language', 'Changer de langue'],
+  menu: ['القائمة', 'Menu', 'Menu'],
+  earlier: ['قبل ذلك', 'Earlier', 'Plus tôt'],
 };
 const LANGS = ['ar', 'en', 'fr'];
 const T = (k) => `<span class="t">${LANGS.map((l, i) => `<span lang="${l}">${esc(S[k][i])}</span>`).join('')}</span>`;
@@ -73,75 +84,107 @@ const TL = (obj) => {
   return `<span class="t">${LANGS.map((l) => `<span lang="${l}">${esc(obj[l] || obj.ar || obj.en || '')}</span>`).join('')}</span>`;
 };
 const plain = (obj, l = 'ar') => (typeof obj === 'string' ? obj : obj?.[l] || obj?.ar || obj?.en || '');
+const dataT = (k) => LANGS.map((l, i) => `data-${l}="${esc(S[k][i])}"`).join(' ');
 
-const fmtDate = (iso) => {
+const time = (iso, cls = '') => {
   const d = new Date(iso);
-  if (isNaN(d)) return '';
-  return `<time datetime="${d.toISOString()}" data-rel>${d.toISOString().slice(0, 10)}</time>`;
+  return isNaN(d) ? '' : `<time datetime="${d.toISOString()}" data-rel${cls ? ` class="${cls}"` : ''}>${d.toISOString().slice(0, 10)}</time>`;
 };
 const host = (link) => { try { return new URL(link).hostname.replace(/^www\./, ''); } catch { return ''; } };
+const minutes = (txt) => Math.max(2, Math.round(String(txt).split(/\s+/).length / 200));
+const traffic = (s) => {
+  const m = /([\d.]+)\s*([KMB])?/i.exec(String(s || '').replace(/,/g, ''));
+  if (!m) return 0;
+  return Number(m[1]) * ({ K: 1e3, M: 1e6, B: 1e9 }[String(m[2] || '').toUpperCase()] || 1);
+};
 
 // ---------- pieces ----------
-function ad(slot) {
-  if (!ADS || !ADS.slots?.[slot]) return '';
-  return `<div class="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[slot])}" data-ad-format="auto" data-full-width-responsive="true"></ins></div>`;
-}
-const designed = () => `<a class="sig" href="${u('about/')}" aria-label="RAHAMTALLAH"><span class="sig-r">R</span><span class="sig-rest">AHAMTALLAH</span></a>`;
+const ad = (slot) => (!ADS || !ADS.slots?.[slot]) ? '' :
+  `<aside class="ad" aria-label="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[slot])}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
+const signature = (big = false) => `<a class="sig${big ? ' sig-big' : ''}" href="${u('about/')}" aria-label="RAHAMTALLAH" dir="ltr"><span class="sig-r">R</span><span class="sig-rest">AHAMTALLAH</span></a>`;
 
-function appIcon(a, size = 56) {
-  if (a.icon) return `<img class="app-ic" src="${u(a.icon)}" width="${size}" height="${size}" alt="" loading="lazy">`;
-  return `<span class="app-ic mono" style="--h:${(a.name.charCodeAt(0) * 47) % 360}">${esc(a.name[0])}</span>`;
-}
-const appCard = (a) => `<a class="app" href="${u(`apps/${a.slug}/`)}">${appIcon(a)}<span class="app-tx"><b>${esc(a.name)}</b><small>${TL(a.short)}</small></span></a>`;
+const COUNTRY = {
+  SA: ['السعودية', 'Saudi Arabia', 'Arabie saoudite'], EG: ['مصر', 'Egypt', 'Égypte'], MA: ['المغرب', 'Morocco', 'Maroc'],
+  AE: ['الإمارات', 'UAE', 'Émirats'], DZ: ['الجزائر', 'Algeria', 'Algérie'], US: ['أمريكا', 'United States', 'États-Unis'],
+  FR: ['فرنسا', 'France', 'France'], GB: ['بريطانيا', 'United Kingdom', 'Royaume-Uni'], TN: ['تونس', 'Tunisia', 'Tunisie'], SD: ['السودان', 'Sudan', 'Soudan'],
+};
+const countryT = (g) => `<span class="t">${LANGS.map((l, i) => `<span lang="${l}">${esc((COUNTRY[g] || [g, g, g])[i])}</span>`).join('')}</span>`;
 
-function newsItem(n, withImg = false) {
-  return `<li class="news" data-lang="${esc(n.lang)}">${withImg && n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<div><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto">${esc(n.title)}</a><span class="meta"><span class="src">${esc(n.source)}</span> · ${fmtDate(n.date)}</span></div></li>`;
-}
-
-const articleCard = (a, big = false) => `<article class="card${big ? ' big' : ''}"><a href="${u(`articles/${a.slug}/`)}"><span class="kicker">${esc(a.tags?.[0] || '')}</span><h3>${esc(a.title)}</h3>${big ? `<p>${esc(a.description)}</p>` : ''}<span class="meta">${fmtDate(a.updated || a.date)}</span></a></article>`;
-
-const GEO = { SA: '🇸🇦', EG: '🇪🇬', MA: '🇲🇦', AE: '🇦🇪', DZ: '🇩🇿', US: '🇺🇸', FR: '🇫🇷', GB: '🇬🇧', TN: '🇹🇳', SD: '🇸🇩' };
-function trendsBlock(limit = 8) {
+/** The signature piece: an equalizer — one column per country, height = search volume, topics stacked inside. */
+function equalizer() {
   const geos = Object.keys(trends.google || {}).filter((g) => trends.google[g]?.length);
   if (!geos.length) return '';
-  return `<div class="tabs" role="tablist">${geos.map((g, i) => `<button role="tab" aria-selected="${i === 0}" data-tab="geo-${g}">${GEO[g] || ''} ${g}</button>`).join('')}</div>
-${geos.map((g, i) => `<ol class="trend-list" id="geo-${g}"${i ? ' hidden' : ''}>${trends.google[g].slice(0, limit).map((t, k) => `<li><span class="rank">${k + 1}</span><a href="https://www.google.com/search?q=${encodeURIComponent(t.title)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(t.title)}</a>${t.traffic ? `<span class="traffic">${esc(t.traffic)}</span>` : ''}${t.news ? `<a class="why" href="${esc(t.news)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(t.newsTitle || host(t.news))}</a>` : ''}</li>`).join('')}</ol>`).join('')}`;
+  const totals = geos.map((g) => trends.google[g].reduce((s, t) => s + traffic(t.traffic), 0) || 1);
+  const max = Math.log10(Math.max(...totals) + 10), min = Math.log10(Math.min(...totals) + 10);
+  return `<div class="eq" role="list">${geos.map((g, i) => {
+    const level = min === max ? 1 : 0.5 + 0.5 * (Math.log10(totals[i] + 10) - min) / (max - min);
+    const list = trends.google[g].slice(0, 10);
+    return `<div class="eq-col" role="listitem" style="--lvl:${level.toFixed(3)};--i:${i}">
+  <ol class="eq-terms">${list.map((t, k) => `<li style="--k:${k}"><a href="${esc(t.news || `https://www.google.com/search?q=${encodeURIComponent(t.title)}`)}" target="_blank" rel="noopener nofollow" dir="auto" title="${esc(t.newsTitle || t.title)}">${esc(t.title)}</a></li>`).join('')}</ol>
+  <div class="eq-base"><b>${countryT(g)}</b><small>${esc(list[0]?.traffic || '')}</small></div>
+</div>`;
+  }).join('')}</div>`;
 }
-function wikiBlock(limit = 6) {
+
+const rankList = (items, render) => `<ol class="rank">${items.map((x) => `<li>${render(x)}</li>`).join('')}</ol>`;
+const wikiBlock = (n = 6) => {
   const langs = Object.keys(trends.wiki || {}).filter((l) => trends.wiki[l]?.length);
   if (!langs.length) return '';
-  return `<div class="tabs" role="tablist">${langs.map((l, i) => `<button role="tab" aria-selected="${i === 0}" data-tab="wiki-${l}">${l.toUpperCase()}</button>`).join('')}</div>
-${langs.map((l, i) => `<ol class="trend-list" id="wiki-${l}"${i ? ' hidden' : ''}>${trends.wiki[l].slice(0, limit).map((t, k) => `<li><span class="rank">${k + 1}</span><a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="${l}" dir="auto">${esc(t.title)}</a><span class="traffic">${Number(t.views || 0).toLocaleString('en')} ${T('views')}</span></li>`).join('')}</ol>`).join('')}`;
-}
-const hnBlock = (limit = 6) => (trends.hn || []).length ? `<ol class="trend-list">${trends.hn.slice(0, limit).map((t, k) => `<li><span class="rank">${k + 1}</span><a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="en" dir="ltr">${esc(t.title)}</a><a class="traffic" href="${esc(t.comments)}" target="_blank" rel="noopener nofollow">▲ ${t.score}</a></li>`).join('')}</ol>` : '';
-const ghBlock = (limit = 6) => (trends.github || []).length ? `<ol class="trend-list">${trends.github.slice(0, limit).map((t, k) => `<li><span class="rank">${k + 1}</span><a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="en" dir="ltr">${esc(t.title)}</a><span class="traffic">★ ${Number(t.stars).toLocaleString('en')}</span>${t.description ? `<span class="why" dir="auto">${esc(t.description)}</span>` : ''}</li>`).join('')}</ol>` : '';
+  return `<div class="seg" role="tablist">${langs.map((l, i) => `<button role="tab" aria-selected="${i === 0}" data-tab="wiki-${l}">${{ ar: 'العربية', en: 'English', fr: 'Français' }[l] || l}</button>`).join('')}</div>
+${langs.map((l, i) => `<div id="wiki-${l}"${i ? ' hidden' : ''}>${rankList(trends.wiki[l].slice(0, n), (t) => `<a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="${l}" dir="auto">${esc(t.title)}</a><small>${Number(t.views || 0).toLocaleString('en')} ${T('views')}</small>`)}</div>`).join('')}`;
+};
+const hnBlock = (n = 6) => (trends.hn || []).length ? rankList(trends.hn.slice(0, n), (t) => `<a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="en" dir="ltr">${esc(t.title)}</a><small><a href="${esc(t.comments)}" target="_blank" rel="noopener nofollow">${t.score} ${T('points')}</a></small>`) : '';
+const ghBlock = (n = 6) => (trends.github || []).length ? rankList(trends.github.slice(0, n), (t) => `<a href="${esc(t.url)}" target="_blank" rel="noopener nofollow" lang="en" dir="ltr">${esc(t.title)}</a><small dir="auto">★ ${Number(t.stars).toLocaleString('en')}${t.description ? ` — ${esc(clip(t.description, 90))}` : ''}</small>`) : '';
 
-function ticker() {
-  const words = [...new Set(Object.values(trends.google || {}).flat().map((t) => t.title))].slice(0, 30);
-  if (!words.length) return '';
-  const row = words.map((w) => `<a href="https://www.google.com/search?q=${encodeURIComponent(w)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(w)}</a>`).join('<i>•</i>');
-  return `<div class="ticker" aria-label="trending"><span class="ticker-lbl">${T('trends')}</span><div class="ticker-track"><div class="ticker-move">${row}<i>•</i>${row}</div></div></div>`;
+/** News as a real timeline, grouped by hour. */
+function timeline(items, { thumbs = false, filter = false } = {}) {
+  let lastKey = '';
+  const out = [];
+  for (const n of items) {
+    const d = new Date(n.date);
+    const key = d.toISOString().slice(0, 13);
+    if (key !== lastKey) {
+      out.push(`<li class="tl-mark" aria-hidden="true">${time(new Date(key + ':00:00Z').toISOString(), 'hour')}</li>`);
+      lastKey = key;
+    }
+    out.push(`<li class="tl-item" data-lang="${esc(n.lang)}">${thumbs && n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<div><span class="src">${esc(n.source)}</span><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto">${esc(n.title)}</a>${thumbs && n.summary ? `<p dir="auto" lang="${esc(n.lang)}">${esc(clip(n.summary, 180))}</p>` : ''}</div></li>`);
+  }
+  return `<ol class="tl"${filter ? ' id="newsList"' : ''}>${out.join('')}</ol>`;
 }
+
+function homeNews() {
+  // Arabic first on the home page, then the rest by time
+  const all = news.items || [];
+  const ar = all.filter((n) => n.lang === 'ar').slice(0, 6);
+  const rest = all.filter((n) => n.lang !== 'ar').slice(0, 10);
+  return [...ar, ...rest].sort((a, b) => b.date.localeCompare(a.date));
+}
+
+function appIcon(a, size = 64) {
+  if (a.icon) return `<img class="ic" src="${u(a.icon)}" width="${size}" height="${size}" alt="" loading="lazy">`;
+  return `<span class="ic mono" style="--h:${(a.name.charCodeAt(0) * 47) % 360}">${esc(a.name[0])}</span>`;
+}
+const appTile = (a) => `<a class="app" href="${u(`apps/${a.slug}/`)}">${appIcon(a)}<b>${esc(a.name)}</b><small>${TL(a.short)}</small></a>`;
+const appsEmpty = () => `<div class="apps-empty"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="34" y="12" width="52" height="96" rx="12"/><circle cx="60" cy="94" r="4"/><path d="M48 44h24M48 56h16"/></svg><div><h3>${T('appsSoon')}</h3><p>${T('appsSoonSub')}</p></div></div>`;
+
+const articleRow = (a) => `<li><a href="${u(`articles/${a.slug}/`)}"><span class="ar-t">${esc(a.title)}</span><span class="ar-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span></span></a></li>`;
 
 // ---------- layout ----------
 const CSP = [
   "default-src 'self'",
-  `script-src 'self'${ADS ? ' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google' : ''}`,
+  `script-src 'self' 'inline-speculation-rules'${ADS ? ' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google' : ''}`,
   "style-src 'self' 'unsafe-inline'",
   "img-src 'self' https: data:",
   "font-src 'self'",
   `connect-src 'self'${ADS ? ' https:' : ''}`,
   `frame-src ${ADS ? 'https:' : "'none'"}`,
-  "object-src 'none'",
-  "base-uri 'self'",
-  "form-action 'self'",
-  'upgrade-insecure-requests',
+  "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
+const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['articles/', 'articles'], ['apps/', 'apps']];
 
-function page({ path: p, title, description, body, type = 'website', jsonld = null, image = '', noindex = false, active = '' }) {
-  const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} — ${plain(cfg.tagline)}`;
+function page({ path: p, title, description, body, type = 'website', jsonld = null, noindex = false, active = '', cls = '' }) {
+  const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} | ${plain(cfg.tagline)}`;
   const desc = clip(description || plain(cfg.tagline), 200);
-  const nav = [['', 'home'], ['apps/', 'apps'], ['news/', 'news'], ['trends/', 'trends'], ['articles/', 'articles']];
   const html = `<!doctype html>
 <html lang="ar" dir="rtl" data-theme="system">
 <head>
@@ -149,55 +192,55 @@ function page({ path: p, title, description, body, type = 'website', jsonld = nu
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="${CSP}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
 <title>${esc(fullTitle)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="canonical" href="${abs(p)}">
-<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs(p)}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:locale" content="ar_AR">
-${image ? `<meta property="og:image" content="${esc(image)}">` : `<meta property="og:image" content="${abs('assets/og.png')}">`}
+<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${abs(p)}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:locale" content="ar_AR"><meta property="og:image" content="${abs('assets/og.png')}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f5f2ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#120f24" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f1f2f6" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${u('assets/logo.svg')}" type="image/svg+xml">
 <link rel="manifest" href="${u('manifest.webmanifest')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('feed.xml')}">
-<link rel="preload" href="${u('assets/fonts/IBMPlexSansArabic-400-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="${u('assets/fonts.css')}">
-<link rel="stylesheet" href="${u(`assets/style.css?v=${BUILD.slice(0, 13)}`)}">
-<script src="${u('assets/boot.js')}"></script>
+<link rel="preload" href="${u('assets/fonts/ReemKufi-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${u('assets/fonts/ReadexPro-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${u(`assets/fonts.css?v=${V}`)}">
+<link rel="stylesheet" href="${u(`assets/style.css?v=${V}`)}">
+<script src="${u(`assets/boot.js?v=${V}`)}"></script>
+<script type="speculationrules">{"prerender":[{"where":{"href_matches":"${BASE}*"},"eagerness":"moderate"}]}</script>
 ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous"></script>` : ''}
 ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(/</g, '\\u003c')}</script>` : ''}
 </head>
-<body data-base="${BASE}">
-<a class="skip" href="#main">↓</a>
+<body data-base="${BASE}" class="${cls}">
+<a class="skip" href="#main">${T('home')}</a>
 <header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}"><img src="${u('assets/logo.svg')}" width="34" height="34" alt=""><span class="brand-tx"><b>${esc(cfg.name)}</b><small>${TL(cfg.tagline)}</small></span></a>
-    <nav class="nav" aria-label="main">${nav.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
-    <div class="tools">
-      <a class="icon-btn" href="${u('search/')}" aria-label="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
-      <button class="icon-btn" id="langBtn" aria-label="language"><span class="lang-cur">ع</span></button>
-      <button class="icon-btn" id="themeBtn" aria-label="theme"><svg viewBox="0 0 24 24" class="ic-sys"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><svg viewBox="0 0 24 24" class="ic-light"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg viewBox="0 0 24 24" class="ic-dark"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
-    </div>
+  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}"><img src="${u('assets/logo.svg')}" width="36" height="36" alt=""><span>${esc(cfg.name)}</span></a>
+  <nav class="nav" aria-label="main">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
+  <div class="tools">
+    <a class="tool" href="${u('search/')}" aria-label="search"${active === 'search' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg></a>
+    <button class="tool" id="langBtn" ${dataT('lang')} aria-label="${esc(S.lang[0])}"><span class="lang-cur">ع</span></button>
+    <button class="tool" id="themeBtn" ${dataT('theme')} aria-label="${esc(S.theme[0])}"><svg viewBox="0 0 24 24" class="ic-sys"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" class="ic-light"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg viewBox="0 0 24 24" class="ic-dark"><path d="M19.5 14.5A7.5 7.5 0 1 1 9.5 4.5a6 6 0 0 0 10 10z"/></svg></button>
   </div>
-  <nav class="nav-m" aria-label="mobile">${nav.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
 </header>
+<nav class="dock" aria-label="mobile">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
 <main id="main">
 ${body}
 </main>
 <footer class="foot">
-  <div class="wrap foot-in">
-    <div>${designed()}<p class="muted">${TL(cfg.tagline)}</p></div>
+  <div class="foot-in">
+    ${signature(true)}
+    <p class="foot-tag">${TL(cfg.tagline)}</p>
     <nav>${[['about/', 'about'], ['contact/', 'contact'], ['privacy/', 'privacy'], ['terms/', 'terms']].map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}<a href="${u('feed.xml')}">RSS</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
-    <p class="muted small">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')}: ${fmtDate(BUILD)}</p>
+    <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)}. ${T('updated')} ${time(BUILD)}</p>
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite">${T('copied')}</div>
-<script src="${u(`assets/app.js?v=${BUILD.slice(0, 13)}`)}" defer></script>
+<script src="${u(`assets/app.js?v=${V}`)}" defer></script>
 </body>
 </html>`;
   write(p.endsWith('/') || p === '' ? path.join(p, 'index.html') : p, html);
 }
-
 function write(rel, content) {
   const f = path.join(OUT, rel);
   fs.mkdirSync(path.dirname(f), { recursive: true });
@@ -211,142 +254,156 @@ function copyDir(src, dst) {
     if (e.isDirectory()) copyDir(s, d); else fs.copyFileSync(s, d);
   }
 }
-const section = (k, href, inner, extra = '') => `<section class="sec ${extra}"><div class="sec-h"><h2>${T(k)}</h2>${href ? `<a class="more" href="${u(href)}">${T(href.startsWith('apps') ? 'allApps' : href.startsWith('news') ? 'allNews' : href.startsWith('trends') ? 'allTrends' : 'allArticles')} ←</a>` : ''}</div>${inner}</section>`;
+const head = (k, href, more, sub = '') => `<header class="sh"><h2>${T(k)}</h2>${sub ? `<p>${T(sub)}</p>` : ''}${href ? `<a class="more" href="${u(href)}">${T(more)}</a>` : ''}</header>`;
 
 // ---------- build ----------
 fs.rmSync(OUT, { recursive: true, force: true });
 copyDir(path.join(ROOT, 'assets'), path.join(OUT, 'assets'));
 copyDir(path.join(ROOT, 'public'), OUT);
 
-const latest = articles[0];
-const newsSorted = news.items || [];
+const lead = articles[0];
 
-// Home: left = apps + tech news + articles, side = trending today
+// HOME
 page({
-  path: '',
-  description: plain(cfg.tagline),
-  active: 'home',
+  path: '', active: 'home', cls: 'home', description: plain(cfg.tagline),
   jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.name, url: abs(), inLanguage: ['ar', 'en', 'fr'], potentialAction: { '@type': 'SearchAction', target: `${abs('search/')}?q={q}`, 'query-input': 'required name=q' } },
-  body: `${ticker()}
-<div class="wrap">
-  <section class="hero">
-    <div class="hero-date"><span>${T('today')}</span><b data-today></b></div>
-    ${latest ? articleCard(latest, true) : `<div class="card big empty"><h3>${TL(cfg.tagline)}</h3><p>${T('noArticles')}</p></div>`}
-    <div class="hero-side">${articles.slice(1, 4).map((a) => articleCard(a)).join('')}</div>
-  </section>
-  ${ad('home')}
-  <div class="split">
-    <div class="col-main">
-      ${section('apps', 'apps/', apps.length ? `<div class="apps-row">${apps.slice(0, 8).map(appCard).join('')}</div>` : `<p class="muted">${T('noApps')}</p>`)}
-      ${section('news', 'news/', `<ul class="news-list">${newsSorted.slice(0, 14).map((n) => newsItem(n, true)).join('')}</ul>`)}
-      ${articles.length > 4 ? section('articles', 'articles/', `<div class="cards">${articles.slice(4, 10).map((a) => articleCard(a)).join('')}</div>`) : ''}
-    </div>
-    <aside class="col-side">
-      ${section('trends', 'trends/', `<h3 class="sub">${T('searchTrends')}</h3>${trendsBlock(10)}<h3 class="sub">${T('mostRead')}</h3>${wikiBlock(6)}<h3 class="sub">${T('devTalk')}</h3>${hnBlock(5)}`, 'side-box')}
-    </aside>
+  body: `<section class="pulse" aria-labelledby="pulse-h">
+  <div class="pulse-head">
+    <h1 id="pulse-h">${T('pulse')}</h1>
+    <p class="pulse-date" data-today></p>
+    <p class="pulse-sub">${T('pulseSub')}</p>
   </div>
-</div>`,
+  ${equalizer()}
+</section>
+${lead ? `<section class="lead">
+  <p class="lead-k">${T('todayArticle')}</p>
+  <a class="lead-a" href="${u(`articles/${lead.slug}/`)}">
+    <h2>${esc(lead.title)}</h2>
+    <p>${esc(lead.description)}</p>
+    <span class="lead-m">${time(lead.updated || lead.date)}<span>${minutes(lead.body)} ${T('minRead')}</span><span class="lead-go">${T('read')}</span></span>
+  </a>
+</section>` : ''}
+${ad('home')}
+<div class="grid">
+  <section class="col-news">
+    ${head('newsLine', 'news/', 'allNews', 'newsSub')}
+    ${timeline(homeNews())}
+  </section>
+  <aside class="col-side">
+    <section class="panel">${head('mostRead')}${wikiBlock(6)}</section>
+    <section class="panel">${head('devTalk', 'trends/', 'allTrends')}${hnBlock(6)}</section>
+  </aside>
+</div>
+<section class="shelf">
+  ${head('apps', apps.length ? 'apps/' : '', 'allApps')}
+  ${apps.length ? `<div class="apps">${apps.slice(0, 8).map(appTile).join('')}</div>` : appsEmpty()}
+</section>
+${articles.length > 1 ? `<section class="archive">${head('articles', 'articles/', 'allArticles')}<ol class="arts">${articles.slice(1, 7).map(articleRow).join('')}</ol></section>` : ''}`,
 });
 
-// Apps
+// NEWS
+page({
+  path: 'news/', title: S.news[0], active: 'news', description: 'آخر أخبار التقنية من أهم المصادر العربية والعالمية، محدّثة كل ثلاث ساعات.',
+  body: `<div class="page"><header class="ph"><h1>${T('news')}</h1><p>${T('newsSub')}</p></header>
+<div class="seg" data-filter="news"><button aria-pressed="true" data-v="all">${T('allLangs')}</button><button aria-pressed="false" data-v="ar">العربية</button><button aria-pressed="false" data-v="en">English</button><button aria-pressed="false" data-v="fr">Français</button></div>
+${timeline(news.items || [], { thumbs: true, filter: true })}${ad('list')}</div>`,
+});
+
+// TRENDS
+page({
+  path: 'trends/', title: S.trends[0], active: 'trends', description: 'أكثر ما يبحث عنه الناس اليوم في الدول العربية والعالم، والأكثر قراءة، وما يتحدث عنه المطورون.',
+  body: `<section class="pulse pulse-page"><div class="pulse-head"><h1>${T('pulse')}</h1><p class="pulse-date" data-today></p><p class="pulse-sub">${T('pulseSub')}</p></div>${equalizer()}</section>
+<div class="page wide"><div class="panels">
+<section class="panel">${head('mostRead')}${wikiBlock(12)}</section>
+<section class="panel">${head('devTalk')}${hnBlock(12)}</section>
+<section class="panel">${head('newRepos')}${ghBlock(10)}</section>
+</div>${ad('list')}</div>`,
+});
+
+// ARTICLES
+page({
+  path: 'articles/', title: S.articles[0], active: 'articles', description: 'مقالات تحليلية يومية عن التقنية والتطبيقات والمواضيع الرائجة.',
+  body: `<div class="page"><header class="ph"><h1>${T('articles')}</h1></header>${articles.length ? `<ol class="arts big">${articles.map(articleRow).join('')}</ol>` : `<p class="empty">${T('noArticles')}</p>`}</div>`,
+});
+for (const a of articles) {
+  const related = articles.filter((x) => x.slug !== a.slug).sort((x, y) => (y.tags || []).filter((t) => a.tags?.includes(t)).length - (x.tags || []).filter((t) => a.tags?.includes(t)).length).slice(0, 3);
+  page({
+    path: `articles/${a.slug}/`, title: a.title, description: a.description, type: 'article', active: 'articles', cls: 'reading',
+    jsonld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ar', author: { '@type': 'Organization', name: cfg.name }, publisher: { '@type': 'Organization', name: cfg.name, logo: { '@type': 'ImageObject', url: abs('assets/logo.svg') } }, mainEntityOfPage: abs(`articles/${a.slug}/`) },
+    body: `<div class="progress" aria-hidden="true"></div>
+<article class="post">
+  <header class="post-h">
+    <h1>${esc(a.title)}</h1>
+    <p class="post-d">${esc(a.description)}</p>
+    <p class="post-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span><button class="linkish" data-share>${T('share')}</button></p>
+  </header>
+  <p class="ai-note">${T('aiNote')}</p>
+  <div class="prose">${md(a.body)}</div>
+  ${(a.tags || []).length ? `<ul class="tags">${a.tags.map((t) => `<li><a href="${u(`search/?q=${encodeURIComponent(t)}`)}">${esc(t)}</a></li>`).join('')}</ul>` : ''}
+  ${ad('article')}
+  ${a.sources?.length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
+</article>
+${related.length ? `<section class="archive narrow">${head('related')}<ol class="arts">${related.map(articleRow).join('')}</ol></section>` : ''}`,
+  });
+}
+
+// APPS
 page({
   path: 'apps/', title: S.apps[0], active: 'apps', description: 'تطبيقات أندرويد بتصميم أنيق وخصوصية واضحة، بالعربية والإنجليزية والفرنسية.',
-  body: `<div class="wrap"><h1 class="page-h">${T('apps')}</h1>${apps.length ? `<div class="apps-grid">${apps.map(appCard).join('')}</div>` : `<p class="muted">${T('noApps')}</p>`}${ad('list')}</div>`,
+  body: `<div class="page wide"><header class="ph"><h1>${T('apps')}</h1></header>${apps.length ? `<div class="apps">${apps.map(appTile).join('')}</div>` : appsEmpty()}${ad('list')}</div>`,
 });
 for (const a of apps) {
   const desc = plain(a.short);
   page({
     path: `apps/${a.slug}/`, title: a.name, description: desc, active: 'apps', type: 'product',
-    image: a.icon ? abs(a.icon) : '',
     jsonld: { '@context': 'https://schema.org', '@type': 'SoftwareApplication', name: a.name, operatingSystem: 'Android', applicationCategory: a.category || 'UtilitiesApplication', softwareVersion: a.version, description: desc, offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' }, ...(a.icon ? { image: abs(a.icon) } : {}) },
-    body: `<div class="wrap narrow app-page">
-  <div class="app-head">${appIcon(a, 96)}<div><h1>${esc(a.name)}</h1><p class="lead">${TL(a.short)}</p><p class="muted small">${T('version')} ${esc(a.version || '')}${a.updated ? ` · ${fmtDate(a.updated)}` : ''}</p></div></div>
-  <div class="app-actions">
+    body: `<div class="page app-page">
+  <header class="app-h">${appIcon(a, 112)}<div><h1>${esc(a.name)}</h1><p>${TL(a.short)}</p><small>${T('version')} ${esc(a.version || '')}</small></div></header>
+  <div class="actions">
     ${a.play ? `<a class="btn" href="${esc(a.play)}" target="_blank" rel="noopener">${T('getPlay')}</a>` : ''}
-    ${a.apk ? `<a class="btn ${a.play ? 'ghost' : ''}" href="${esc(a.apk)}" rel="nofollow">${T('download')} (APK)</a>` : ''}
+    ${a.apk ? `<a class="btn${a.play ? ' ghost' : ''}" href="${esc(a.apk)}" rel="nofollow">${T('download')}</a>` : ''}
     ${a.privacy ? `<a class="btn ghost" href="${u(`apps/${a.slug}/privacy-policy.html`)}">${T('appPrivacy')}</a>` : ''}
   </div>
-  ${a.apk ? `<p class="muted small">${T('safeDl')}</p>` : ''}
-  ${(a.screens || []).length ? `<div class="shots">${a.screens.map((s) => `<img src="${u(s)}" alt="" loading="lazy">`).join('')}</div>` : ''}
+  ${a.apk ? `<p class="fine">${T('safeDl')}</p>` : ''}
   <div class="prose">${LANGS.filter((l) => a.description?.[l]).length > 1 ? `<div class="t">${LANGS.map((l) => `<div lang="${l}">${md(a.description[l] || a.description.ar || '')}</div>`).join('')}</div>` : md(plain(a.description))}</div>
   ${ad('article')}
 </div>`,
   });
 }
 
-// News
-const langChips = `<div class="chips" data-filter="news"><button aria-pressed="true" data-v="all">${T('allLangs')}</button><button aria-pressed="false" data-v="ar">العربية</button><button aria-pressed="false" data-v="en">English</button><button aria-pressed="false" data-v="fr">Français</button></div>`;
+// SEARCH
 page({
-  path: 'news/', title: S.news[0], active: 'news', description: 'آخر أخبار التقنية من أهم المصادر العربية والعالمية، محدثة كل ثلاث ساعات.',
-  body: `<div class="wrap"><h1 class="page-h">${T('news')}</h1>${langChips}<ul class="news-list wide" id="newsList">${newsSorted.map((n) => newsItem(n, true)).join('')}</ul>${ad('list')}</div>`,
+  path: 'search/', title: S.search[0], active: 'search', description: S.searchPh[0],
+  body: `<div class="page"><header class="ph"><h1>${T('search')}</h1></header><form class="search" role="search" action="${u('search/')}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg><input type="search" name="q" id="q" autocomplete="off" enterkeyhint="search" ${LANGS.map((l, i) => `data-ph-${l}="${esc(S.searchPh[i])}"`).join(' ')} placeholder="${esc(S.searchPh[0])}" aria-label="${esc(S.search[0])}"></form><ol class="results" id="results" ${LANGS.map((l, i) => `data-empty-${l}="${esc(S.noResults[i])}"`).join(' ')}></ol></div>`,
 });
-
-// Trends
-page({
-  path: 'trends/', title: S.trends[0], active: 'trends', description: 'أكثر ما يبحث عنه الناس اليوم في الدول العربية والعالم، والأكثر قراءة، وما يتحدث عنه المطورون.',
-  body: `<div class="wrap"><h1 class="page-h">${T('trends')}</h1><div class="trend-grid">
-<section class="sec side-box"><h2 class="sub">${T('searchTrends')}</h2>${trendsBlock(15)}</section>
-<section class="sec side-box"><h2 class="sub">${T('mostRead')}</h2>${wikiBlock(12)}</section>
-<section class="sec side-box"><h2 class="sub">${T('devTalk')}</h2>${hnBlock(12)}</section>
-<section class="sec side-box"><h2 class="sub">${T('newRepos')}</h2>${ghBlock(10)}</section>
-</div>${ad('list')}</div>`,
-});
-
-// Articles
-page({
-  path: 'articles/', title: S.articles[0], active: 'articles', description: 'مقالات تحليلية يومية عن التقنية والتطبيقات والمواضيع الرائجة.',
-  body: `<div class="wrap"><h1 class="page-h">${T('articles')}</h1>${articles.length ? `<div class="cards">${articles.map((a) => articleCard(a, true)).join('')}</div>` : `<p class="muted">${T('noArticles')}</p>`}</div>`,
-});
-for (const a of articles) {
-  const related = articles.filter((x) => x.slug !== a.slug && x.tags?.some((t) => a.tags?.includes(t))).concat(articles.filter((x) => x.slug !== a.slug)).filter((x, i, arr) => arr.indexOf(x) === i).slice(0, 3);
-  page({
-    path: `articles/${a.slug}/`, title: a.title, description: a.description, type: 'article', active: 'articles',
-    jsonld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ar', author: { '@type': 'Organization', name: cfg.name }, publisher: { '@type': 'Organization', name: cfg.name, logo: { '@type': 'ImageObject', url: abs('assets/logo.svg') } }, mainEntityOfPage: abs(`articles/${a.slug}/`) },
-    body: `<article class="wrap narrow post">
-  <p class="kicker">${(a.tags || []).map(esc).join(' · ')}</p>
-  <h1>${esc(a.title)}</h1>
-  <p class="lead">${esc(a.description)}</p>
-  <p class="meta">${fmtDate(a.updated || a.date)} · <button class="link" data-share>${T('share')}</button></p>
-  <p class="ai-note">${T('aiNote')}</p>
-  <div class="prose">${md(a.body)}</div>
-  ${ad('article')}
-  ${a.sources?.length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a> <span class="muted small">${esc(host(s.url))}</span></li>`).join('')}</ol></section>` : ''}
-  ${related.length ? `<section class="sec"><h2>${T('related')}</h2><div class="cards">${related.map((r) => articleCard(r)).join('')}</div></section>` : ''}
-</article>`,
-  });
-}
-
-// Search (client side, over search.json)
-page({ path: 'search/', title: S.search[0], description: S.searchPh[0], body: `<div class="wrap narrow"><h1 class="page-h">${T('search')}</h1><form class="search" role="search" action="${u('search/')}"><input type="search" name="q" id="q" autocomplete="off" data-ph-ar="${esc(S.searchPh[0])}" data-ph-en="${esc(S.searchPh[1])}" data-ph-fr="${esc(S.searchPh[2])}" placeholder="${esc(S.searchPh[0])}"></form><ul class="results" id="results" data-empty-ar="${esc(S.noResults[0])}" data-empty-en="${esc(S.noResults[1])}" data-empty-fr="${esc(S.noResults[2])}"></ul></div>` });
 write('search.json', JSON.stringify([
   ...apps.map((a) => ({ t: a.name, d: plain(a.short), u: u(`apps/${a.slug}/`), k: 'app' })),
   ...articles.map((a) => ({ t: a.title, d: a.description, u: u(`articles/${a.slug}/`), k: 'article' })),
-  ...newsSorted.slice(0, 120).map((n) => ({ t: n.title, d: n.source, u: n.link, k: 'news' })),
+  ...(news.items || []).slice(0, 160).map((n) => ({ t: n.title, d: n.source, u: n.link, k: 'news' })),
 ]));
 
-// Static pages
+// STATIC PAGES
 const pagesSrc = readJson(path.join(ROOT, 'content', 'pages.json'), {});
 for (const [slug, pg] of Object.entries(pagesSrc)) {
   const fill = (s) => String(s)
     .replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo)
     .replaceAll('{{email}}', cfg.contactEmail || '—').replaceAll('{{whatsapp}}', cfg.contactWhatsapp || '—')
-    .replaceAll('{{ads}}', ADS ? 'on' : 'off').replaceAll('{{date}}', BUILD.slice(0, 10));
-  const blocks = LANGS.map((l) => `<div lang="${l}">${md(fill(pg[l] || ''))}${l === 'ar' && ADS && pg.ads_ar ? md(fill(pg.ads_ar)) : ''}${l === 'en' && ADS && pg.ads_en ? md(fill(pg.ads_en)) : ''}${l === 'fr' && ADS && pg.ads_fr ? md(fill(pg.ads_fr)) : ''}</div>`).join('');
-  page({ path: `${slug}/`, title: pg.title.ar, description: pg.description || pg.title.ar, body: `<div class="wrap narrow"><h1 class="page-h">${TL(pg.title)}</h1>${slug === 'about' ? `<div class="sig-big">${designed()}</div>` : ''}<div class="prose t">${blocks}</div></div>` });
+    .replaceAll('{{date}}', BUILD.slice(0, 10));
+  const blocks = LANGS.map((l) => `<div lang="${l}">${md(fill(pg[l] || ''))}${ADS && pg[`ads_${l}`] ? md(fill(pg[`ads_${l}`])) : ''}</div>`).join('');
+  page({ path: `${slug}/`, title: pg.title.ar, description: pg.description || pg.title.ar, body: `<div class="page"><header class="ph"><h1>${TL(pg.title)}</h1></header>${slug === 'about' ? `<div class="about-sig">${signature(true)}</div>` : ''}<div class="prose t">${blocks}</div></div>` });
 }
 
-// 404, feed, sitemap, robots, ads.txt, manifest, CNAME
-page({ path: '404.html', title: S.notFound[0], noindex: true, body: `<div class="wrap narrow center"><h1 class="huge">404</h1><p>${T('notFound')}</p><a class="btn" href="${u()}">${T('backHome')}</a></div>` });
+// 404, feeds, sitemap…
+page({ path: '404.html', title: '404', noindex: true, body: `<div class="page lost"><p class="lost-n" aria-hidden="true">404</p><h1>${T('notFound')}</h1><a class="btn" href="${u()}">${T('backHome')}</a></div>` });
 write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${esc(cfg.name)}</title><link>${abs()}</link><description>${esc(plain(cfg.tagline))}</description><language>ar</language><lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${articles.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(`articles/${a.slug}/`)}</link><guid>${abs(`articles/${a.slug}/`)}</guid><pubDate>${new Date(a.updated || a.date).toUTCString()}</pubDate><description>${esc(a.description)}</description></item>`).join('\n')}
 </channel></rss>`);
-const urls = ['', 'apps/', 'news/', 'trends/', 'articles/', ...Object.keys(pagesSrc).map((s) => `${s}/`), ...apps.map((a) => `apps/${a.slug}/`), ...articles.map((a) => `articles/${a.slug}/`)];
+const urls = ['', 'news/', 'trends/', 'articles/', 'apps/', ...Object.keys(pagesSrc).map((s) => `${s}/`), ...apps.map((a) => `apps/${a.slug}/`), ...articles.map((a) => `articles/${a.slug}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((p) => `<url><loc>${abs(p)}</loc><lastmod>${BUILD.slice(0, 10)}</lastmod></url>`).join('')}</urlset>`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
 if (ADS) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
-write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, start_url: u(), display: 'standalone', background_color: '#0b0d12', theme_color: '#0b0d12', lang: 'ar', dir: 'rtl', icons: [{ src: u('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }] }));
+write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: plain(cfg.tagline), start_url: u(), scope: u(), display: 'standalone', background_color: '#120f24', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: u('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }] }));
 if (cfg.domain) write('CNAME', cfg.domain + '\n');
 write('.nojekyll', '');
-
-console.log(`Built ${BASE_URL}: ${apps.length} apps, ${articles.length} articles, ${newsSorted.length} news, ${Object.keys(trends.google || {}).length} trend regions.`);
+console.log(`Built ${BASE_URL}: ${apps.length} apps, ${articles.length} articles, ${(news.items || []).length} news, ${Object.keys(trends.google || {}).length} trend regions.`);
