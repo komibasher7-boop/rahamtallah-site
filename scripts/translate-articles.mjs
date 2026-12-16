@@ -35,25 +35,30 @@ async function gemini(prompt) {
 }
 
 let done = 0, failed = 0;
-outer: for (const a of listArticles().slice(0, 30)) {
-  for (const lang of LANGS) {
+// language first: every story gets English and French (full site languages) before the other languages
+const PRIORITY = ['en', 'fr', ...LANGS.filter((l) => l !== 'en' && l !== 'fr')];
+const list = listArticles().slice(0, 40);
+outer: for (const lang of PRIORITY) {
+  for (const a of list) {
     if (done >= MAX) break outer;
     const file = path.join(DIR, a.slug, `${lang}.json`);
     if (fs.existsSync(file)) continue;
-    const prompt = `Translate this Arabic tech article into ${NAMES[lang] || lang} (${lang}).
+    const prompt = `Translate this Arabic news article into ${NAMES[lang] || lang} (${lang}).
 Keep the Markdown structure exactly (## headings, lists, **bold**, links with their URLs unchanged). Keep product and brand names as they are.
 Write natural, fluent ${NAMES[lang] || lang} for a general audience; do not add or remove information.
-Return JSON only: {"title":"...","description":"...","body_markdown":"..."}
+Return JSON only: {"title":"...","description":"...","summary":"...","key_points":["..."],"body_markdown":"..."}
 
 TITLE: ${a.title}
 DESCRIPTION: ${a.description}
+SUMMARY: ${a.summary || a.description}
+KEY POINTS (translate each, same order): ${JSON.stringify(a.key_points || [])}
 BODY:
 ${a.body}`;
     try {
       const t = await gemini(prompt);
       const body = String(t.body_markdown || t.body || '').trim();
       if (!t.title || body.length < a.body.length * 0.35) throw new Error('translation too short');
-      writeJson(file, { lang, title: String(t.title).trim(), description: String(t.description || '').trim(), body, translatedAt: new Date().toISOString() });
+      writeJson(file, { lang, title: String(t.title).trim(), description: String(t.description || '').trim(), summary: String(t.summary || '').trim(), key_points: (Array.isArray(t.key_points) ? t.key_points : []).map((k) => String(k).trim()).filter(Boolean).slice(0, 8), body, translatedAt: new Date().toISOString() });
       done++;
       console.log(`✓ ${a.slug} → ${lang}`);
     } catch (e) {

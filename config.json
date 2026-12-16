@@ -1,15 +1,15 @@
 {
   "name": "RAHAMTALLAH",
   "tagline": {
-    "ar": "تطبيقات، أخبار التقنية، والرائج اليوم",
-    "en": "Apps, tech news and what's trending today",
-    "fr": "Applications, actu tech et tendances du jour"
+    "ar": "الأخبار، الرائج حول العالم، والتطبيقات",
+    "en": "News, worldwide trends and apps",
+    "fr": "Actualités, tendances mondiales et applications"
   },
-  "baseUrl": "https://komibasher7-boop.github.io/rahamtallah-site",
+  "baseUrl": "https://rahamtallah.com",
   "domain": "rahamtallah.com",
   "repo": "komibasher7-boop/rahamtallah-site",
-  "contactEmail": "",
-  "contactWhatsapp": "",
+  "contactEmail": "support@rahamtallah.com",
+  "contactWhatsapp": "+33767747072",
   "adsense": {
     "client": "",
     "slots": {
@@ -307,5 +307,7 @@
         }
       ]
     }
-  }
+  },
+  "googleVerification": "",
+  "bingVerification": ""
 }

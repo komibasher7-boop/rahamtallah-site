@@ -60,7 +60,7 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         timeout-minutes: 20
         continue-on-error: true
-        run: node scripts/translate-articles.mjs --max 6
+        run: node scripts/translate-articles.mjs --max 14
       - name: Save data
         if: always() && github.event_name != 'push'
         run: |
@@ -103,3 +103,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    # tells Bing, Yandex, Seznam, Naver… about new and updated pages right after each deploy
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Submit changed pages
+        run: |
+          sleep 45
+          HOST=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/main/config.json" | jq -r '.domain // empty')
+          [ -n "$HOST" ] || { echo "no custom domain"; exit 0; }
+          curl -fsS "https://$HOST/indexnow.json" -o list.json
+          echo "URLs: $(jq '.urlList | length' list.json)"
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @list.json

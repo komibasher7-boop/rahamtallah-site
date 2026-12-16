@@ -195,18 +195,26 @@ async function explainTrends() {
   const list = ranked.filter((g) => g.news.length >= 2).slice(0, 28);
   log(`  · ${list.length} trends with news from 2+ publishers`);
   if (!list.length) return;
+  // read the main article of each trend, so the summary can be complete (facts only from it and the headlines)
+  await Promise.all(list.map(async (g) => {
+    if (!g.link) return;
+    try { const page = await get(g.link, 10000); g.text = clip(readable(page.text), 1400); } catch { g.text = ''; }
+  }));
   const { out } = await gemini(`Below are today's Google Trends searches from countries around the world, each with the news headline(s) Google attached to it.
 Pick the 18 most newsworthy and safe ones (prefer searches trending in several countries; exclude betting, adult content, private persons and pure gossip).
-For each, write a NEWS SNIPPET in Arabic, English and French: one or two factual sentences that state the news itself, the way a news ticker does — who did what, where, the result.
-Use ONLY the information in the attached headlines; if the headlines are about different unrelated things, skip that trend. Do not invent details. Do NOT write about the search or the trend itself: never use words like "يتصدر", "البحث", "اهتمام", "متابعة واسعة", "trending", "searches", "interest", "tendance", "recherches".
-${list.map((g, i) => `${i + 1}. "${g.term}" [${g.countries.join(',')}] — ${g.news.slice(0, 3).join(' | ')}`).join('\n')}
+For each, write in Arabic, English and French:
+- a NEWS SNIPPET: one factual sentence that states the news itself, the way a news ticker does — who did what, where, the result;
+- a FULL SUMMARY: 4 to 6 factual sentences that explain the whole story to someone who knows nothing about it — context, what happened, key numbers, reactions, what comes next.
+Use ONLY the information in the attached headlines and article extract; if they are about different unrelated things, skip that trend. If the information is thin, keep the summary shorter rather than inventing. Do not invent details. Do NOT write about the search or the trend itself: never use words like "يتصدر", "البحث", "اهتمام", "متابعة واسعة", "trending", "searches", "interest", "tendance", "recherches".
+${list.map((g, i) => `${i + 1}. "${g.term}" [${g.countries.join(',')}] — ${g.news.slice(0, 3).join(' | ')}${g.text ? `\n   Article extract: ${g.text.replace(/\s+/g, ' ')}` : ''}`).join('\n')}
 Each item MUST repeat the search term exactly as written between quotes above, and its snippet MUST be about that term's own headlines.
-Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')}","ar":"...","en":"...","fr":"..."}]}`);
+Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')}","ar":"snippet","en":"snippet","fr":"snippet","summary_ar":"full summary","summary_en":"full summary","summary_fr":"full summary"}]}`);
   const items = (out.trends || []).map((t) => {
     const g = list.find((x) => x.term.toLowerCase() === String(t.term || '').trim().toLowerCase());
     if (!g) return null;
     return { term: clip(g.term, 80), countries: g.countries.slice(0, 8), category: CATS.includes(t.category) ? t.category : 'world', news: g.link,
-      why: { ar: clip(noOpener(t.ar), 240), en: clip(noOpener(t.en), 240), fr: clip(noOpener(t.fr), 240) } };
+      why: { ar: clip(noOpener(t.ar), 240), en: clip(noOpener(t.en), 240), fr: clip(noOpener(t.fr), 240) },
+      ...(t.summary_ar ? { summary: { ar: clip(stripHtml(t.summary_ar), 1200), en: clip(stripHtml(t.summary_en || ''), 1200), fr: clip(stripHtml(t.summary_fr || ''), 1200) } } : {}) };
   }).filter((t) => t && t.why.ar).slice(0, 18);
   if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends written up`); }
 }
