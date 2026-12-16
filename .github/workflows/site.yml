@@ -23,7 +23,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     permissions:
       contents: write     # commit refreshed data/ and new articles
     steps:
@@ -47,9 +47,11 @@ jobs:
         if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: node scripts/translate-articles.mjs --max 24
+        timeout-minutes: 20
+        continue-on-error: true
+        run: node scripts/translate-articles.mjs --max 6
       - name: Save data
-        if: github.event_name != 'push'
+        if: always() && github.event_name != 'push'
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
