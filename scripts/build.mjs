@@ -62,6 +62,15 @@ const S = {
   sources: ['المصادر', 'Sources', 'Sources'],
   share: ['مشاركة', 'Share', 'Partager'],
   copied: ['تم نسخ الرابط', 'Link copied', 'Lien copié'],
+  translate: ['ترجمة', 'Translate', 'Traduire'],
+  translateTo: ['ترجم إلى', 'Translate to', 'Traduire en'],
+  instant: ['ترجمة فورية جاهزة', 'Ready instantly', 'Prête tout de suite'],
+  viaGoogle: ['بلغات أخرى عبر Google Translate', 'Other languages with Google Translate', 'Autres langues avec Google Traduction'],
+  translatedTo: ['مترجم إلى', 'Translated to', 'Traduit en'],
+  showOriginal: ['عرض الأصل', 'Show original', 'Voir l’original'],
+  translating: ['جارٍ الترجمة…', 'Translating…', 'Traduction…'],
+  trFailed: ['تعذّرت الترجمة الآن. تحقّق من الاتصال وحاول مجدداً.', 'Translation failed. Check your connection and try again.', 'Échec de la traduction. Vérifiez la connexion et réessayez.'],
+  close: ['إغلاق', 'Close', 'Fermer'],
   updated: ['حُدّث', 'Updated', 'Mis à jour'],
   noResults: ['لا نتائج. جرّب كلمة أقصر أو تهجئة أخرى.', 'No results. Try a shorter word or another spelling.', 'Aucun résultat. Essayez un mot plus court ou une autre orthographe.'],
   allLangs: ['كل اللغات', 'All languages', 'Toutes les langues'],
@@ -147,7 +156,7 @@ function timeline(items, { thumbs = false, filter = false } = {}) {
       out.push(`<li class="tl-mark" aria-hidden="true">${time(new Date(key + ':00:00Z').toISOString(), 'hour')}</li>`);
       lastKey = key;
     }
-    out.push(`<li class="tl-item" data-lang="${esc(n.lang)}">${thumbs && n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<div><span class="src">${esc(n.source)}</span><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto">${esc(n.title)}</a>${thumbs && n.summary ? `<p dir="auto" lang="${esc(n.lang)}">${esc(clip(n.summary, 180))}</p>` : ''}</div></li>`);
+    out.push(`<li class="tl-item" data-lang="${esc(n.lang)}">${thumbs && n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<div><span class="src">${esc(n.source)}<button class="tr-mini" data-tr-url="${esc(n.link)}" data-tr-from="${esc(n.lang)}" aria-label="${esc(S.translate[0])}"><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 2.5 7 6 8.5M11 5c-.5 3.5-3 7-7 9"/><path d="m12 21 4.5-10 4.5 10M13.5 18h6"/></svg></button></span><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto">${esc(n.title)}</a>${thumbs && n.summary ? `<p dir="auto" lang="${esc(n.lang)}">${esc(clip(n.summary, 180))}</p>` : ''}</div></li>`);
   }
   return `<ol class="tl"${filter ? ' id="newsList"' : ''}>${out.join('')}</ol>`;
 }
@@ -168,6 +177,25 @@ const appTile = (a) => `<a class="app" href="${u(`apps/${a.slug}/`)}">${appIcon(
 const appsEmpty = () => `<div class="apps-empty"><svg viewBox="0 0 120 120" aria-hidden="true"><rect x="34" y="12" width="52" height="96" rx="12"/><circle cx="60" cy="94" r="4"/><path d="M48 44h24M48 56h16"/></svg><div><h3>${T('appsSoon')}</h3><p>${T('appsSoonSub')}</p></div></div>`;
 
 const articleRow = (a) => `<li><a href="${u(`articles/${a.slug}/`)}"><span class="ar-t">${esc(a.title)}</span><span class="ar-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span></span></a></li>`;
+
+// ---------- translator ----------
+const TR_DIR = path.join(ROOT, 'content', 'translations');
+const RTL = new Set(['ar', 'ur', 'fa', 'he']);
+const trLangs = (slug) => { try { return fs.readdirSync(path.join(TR_DIR, slug)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)); } catch { return []; } };
+const LANG_LIST = (cfg.languages || []).filter((l) => l.code !== 'ar');
+function translator() {
+  const btn = (l) => `<button data-l="${esc(l.code)}" lang="${esc(l.code)}" dir="${RTL.has(l.code) ? 'rtl' : 'ltr'}">${esc(l.name)}</button>`;
+  const ready = LANG_LIST.filter((l) => (cfg.translateLangs || []).includes(l.code));
+  const others = LANG_LIST.filter((l) => !(cfg.translateLangs || []).includes(l.code));
+  return `<div class="tr-pop" id="trPop" popover>
+  <div class="tr-head"><h2>${T('translateTo')}</h2><button class="tr-x" popovertarget="trPop" popovertargetaction="hide" aria-label="${esc(S.close[0])}"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <p class="tr-sub tr-ready-l">${T('instant')}</p>
+  <div class="tr-grid tr-ready">${ready.map(btn).join('')}</div>
+  <p class="tr-sub">${T('viaGoogle')}</p>
+  <div class="tr-grid tr-other">${others.map(btn).join('')}</div>
+  <p class="tr-status" aria-live="polite" ${LANGS.map((l, i) => `data-wait-${l}="${esc(S.translating[i])}" data-fail-${l}="${esc(S.trFailed[i])}"`).join(' ')}></p>
+</div>`;
+}
 
 // ---------- layout ----------
 const CSP = [
@@ -203,8 +231,7 @@ ${noindex ? '<meta name="robots" content="noindex">' : ''}
 <link rel="icon" href="${u('assets/logo.svg')}" type="image/svg+xml">
 <link rel="manifest" href="${u('manifest.webmanifest')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('feed.xml')}">
-<link rel="preload" href="${u('assets/fonts/ReemKufi-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="${u('assets/fonts/ReadexPro-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="${u('assets/fonts/Cairo-arabic.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${u(`assets/fonts.css?v=${V}`)}">
 <link rel="stylesheet" href="${u(`assets/style.css?v=${V}`)}">
 <script src="${u(`assets/boot.js?v=${V}`)}"></script>
@@ -223,7 +250,6 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
     <button class="tool" id="themeBtn" ${dataT('theme')} aria-label="${esc(S.theme[0])}"><svg viewBox="0 0 24 24" class="ic-sys"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" class="ic-light"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg viewBox="0 0 24 24" class="ic-dark"><path d="M19.5 14.5A7.5 7.5 0 1 1 9.5 4.5a6 6 0 0 0 10 10z"/></svg></button>
   </div>
 </header>
-<nav class="dock" aria-label="mobile">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
 <main id="main">
 ${body}
 </main>
@@ -236,6 +262,7 @@ ${body}
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite">${T('copied')}</div>
+${translator()}
 <script src="${u(`assets/app.js?v=${V}`)}" defer></script>
 </body>
 </html>`;
@@ -331,12 +358,13 @@ for (const a of articles) {
     path: `articles/${a.slug}/`, title: a.title, description: a.description, type: 'article', active: 'articles', cls: 'reading',
     jsonld: { '@context': 'https://schema.org', '@type': 'BlogPosting', headline: a.title, description: a.description, datePublished: a.date, dateModified: a.updated || a.date, inLanguage: 'ar', author: { '@type': 'Organization', name: cfg.name }, publisher: { '@type': 'Organization', name: cfg.name, logo: { '@type': 'ImageObject', url: abs('assets/logo.svg') } }, mainEntityOfPage: abs(`articles/${a.slug}/`) },
     body: `<div class="progress" aria-hidden="true"></div>
-<article class="post">
+<article class="post" data-slug="${esc(a.slug)}" data-tr-langs="${esc(trLangs(a.slug).join(','))}">
   <header class="post-h">
     <h1>${esc(a.title)}</h1>
     <p class="post-d">${esc(a.description)}</p>
-    <p class="post-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span><button class="linkish" data-share>${T('share')}</button></p>
+    <p class="post-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span><button class="pillbtn" data-tr-article><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 2.5 7 6 8.5M11 5c-.5 3.5-3 7-7 9"/><path d="m12 21 4.5-10 4.5 10M13.5 18h6"/></svg>${T('translate')}</button><button class="pillbtn ghost" data-share>${T('share')}</button></p>
   </header>
+  <p class="tr-bar" hidden><span class="tr-now">${T('translatedTo')} <b class="tr-name"></b></span><button class="linkish" data-tr-original>${T('showOriginal')}</button></p>
   <p class="ai-note">${T('aiNote')}</p>
   <div class="prose">${md(a.body)}</div>
   ${(a.tags || []).length ? `<ul class="tags">${a.tags.map((t) => `<li><a href="${u(`search/?q=${encodeURIComponent(t)}`)}">${esc(t)}</a></li>`).join('')}</ul>` : ''}
@@ -369,6 +397,14 @@ for (const a of apps) {
   ${ad('article')}
 </div>`,
   });
+}
+
+// TRANSLATIONS → dist/articles/<slug>/t/<lang>.json (rendered HTML, fetched on click)
+for (const a of articles) {
+  for (const l of trLangs(a.slug)) {
+    const t = readJson(path.join(TR_DIR, a.slug, `${l}.json`), null);
+    if (t) write(`articles/${a.slug}/t/${l}.json`, JSON.stringify({ lang: l, dir: RTL.has(l) ? 'rtl' : 'ltr', title: t.title, description: t.description, html: md(t.body) }));
+  }
 }
 
 // SEARCH

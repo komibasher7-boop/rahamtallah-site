@@ -90,5 +90,141 @@
       "url": "https://www.01net.com/feed/",
       "lang": "fr"
     }
+  ],
+  "translateLangs": [
+    "en",
+    "fr",
+    "es",
+    "de",
+    "tr",
+    "ur",
+    "id",
+    "pt",
+    "it",
+    "ru",
+    "zh",
+    "hi"
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "en": "English"
+    },
+    {
+      "code": "fr",
+      "name": "Français",
+      "en": "French"
+    },
+    {
+      "code": "es",
+      "name": "Español",
+      "en": "Spanish"
+    },
+    {
+      "code": "de",
+      "name": "Deutsch",
+      "en": "German"
+    },
+    {
+      "code": "tr",
+      "name": "Türkçe",
+      "en": "Turkish"
+    },
+    {
+      "code": "ur",
+      "name": "اردو",
+      "en": "Urdu"
+    },
+    {
+      "code": "id",
+      "name": "Bahasa Indonesia",
+      "en": "Indonesian"
+    },
+    {
+      "code": "pt",
+      "name": "Português",
+      "en": "Portuguese"
+    },
+    {
+      "code": "it",
+      "name": "Italiano",
+      "en": "Italian"
+    },
+    {
+      "code": "ru",
+      "name": "Русский",
+      "en": "Russian"
+    },
+    {
+      "code": "zh",
+      "name": "中文",
+      "en": "Chinese (Simplified)"
+    },
+    {
+      "code": "hi",
+      "name": "हिन्दी",
+      "en": "Hindi"
+    },
+    {
+      "code": "fa",
+      "name": "فارسی",
+      "en": "Persian"
+    },
+    {
+      "code": "ms",
+      "name": "Bahasa Melayu",
+      "en": "Malay"
+    },
+    {
+      "code": "bn",
+      "name": "বাংলা",
+      "en": "Bengali"
+    },
+    {
+      "code": "ja",
+      "name": "日本語",
+      "en": "Japanese"
+    },
+    {
+      "code": "ko",
+      "name": "한국어",
+      "en": "Korean"
+    },
+    {
+      "code": "nl",
+      "name": "Nederlands",
+      "en": "Dutch"
+    },
+    {
+      "code": "pl",
+      "name": "Polski",
+      "en": "Polish"
+    },
+    {
+      "code": "sw",
+      "name": "Kiswahili",
+      "en": "Swahili"
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "en": "Hausa"
+    },
+    {
+      "code": "so",
+      "name": "Soomaali",
+      "en": "Somali"
+    },
+    {
+      "code": "am",
+      "name": "አማርኛ",
+      "en": "Amharic"
+    },
+    {
+      "code": "ar",
+      "name": "العربية",
+      "en": "Arabic"
+    }
   ]
 }

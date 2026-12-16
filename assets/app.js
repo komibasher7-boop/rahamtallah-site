@@ -131,6 +131,82 @@
     if (!q.value) q.focus();
   }
 
+  // ---------- Translator ----------
+  // Articles: AI translations prepared in advance (instant), any other language through Google Translate.
+  // News: the original story opens in Google Translate in the chosen language.
+  var pop = $('#trPop');
+  if (pop && pop.showPopover) {
+    var post = $('.post'), ctx = null, original = null;
+    var status = $('.tr-status', pop);
+    var GOOGLE = { zh: 'zh-CN' };
+    var say = function (k) { status.textContent = k ? status.getAttribute('data-' + k + '-' + d.lang) || '' : ''; };
+    var langName = function (code) { var b = $('button[data-l="' + code + '"]', pop); return b ? b.textContent : code; };
+    function open(c) {
+      ctx = c; say('');
+      var ready = c.kind === 'article' ? (post.getAttribute('data-tr-langs') || '').split(',').filter(Boolean) : [];
+      $$('.tr-ready button', pop).forEach(function (b) { b.classList.toggle('is-ready', ready.indexOf(b.getAttribute('data-l')) > -1); });
+      $$('.tr-sub', pop).forEach(function (p) { p.hidden = c.kind !== 'article'; });
+      pop.showPopover();
+      var first = $('.tr-grid button', pop); if (first) first.focus();
+    }
+    function googleUrl(code, url) { return 'https://translate.google.com/translate?sl=auto&tl=' + (GOOGLE[code] || code) + '&hl=' + (GOOGLE[code] || code) + '&u=' + encodeURIComponent(url); }
+    function articleText() {
+      return [$('.post-h h1', post).textContent, $('.post-d', post).textContent].concat($$('.prose > *', post).map(function (e) { return e.textContent; })).join('\n\n');
+    }
+    function showTranslated(t, code) {
+      if (!original) original = { h: $('.post-h h1', post).innerHTML, d: $('.post-d', post).innerHTML, b: $('.prose', post).innerHTML };
+      swap(function () {
+        $('.post-h h1', post).textContent = t.title;
+        $('.post-d', post).textContent = t.description || '';
+        $('.prose', post).innerHTML = t.html;
+        [$('.post-h h1', post), $('.post-d', post), $('.prose', post)].forEach(function (el) { el.setAttribute('lang', code); el.setAttribute('dir', t.dir || 'auto'); });
+        var bar = $('.tr-bar', post); bar.hidden = false;
+        $('.tr-name', bar).textContent = langName(code);
+      });
+    }
+    async function translateArticle(code) {
+      var ready = (post.getAttribute('data-tr-langs') || '').split(',');
+      if (ready.indexOf(code) > -1) {
+        var r = await fetch('t/' + code + '.json'); if (!r.ok) throw new Error(r.status);
+        showTranslated(await r.json(), code); return true;
+      }
+      if (window.Translator) { // on-device translation in recent Chrome
+        var tr = await Translator.create({ sourceLanguage: 'ar', targetLanguage: code });
+        var nodes = [$('.post-h h1', post), $('.post-d', post)].concat($$('.prose > *', post));
+        var out = [];
+        for (var i = 0; i < nodes.length; i++) out.push(await tr.translate(nodes[i].textContent));
+        var html = $$('.prose > *', post).map(function (e, i) { var tag = e.tagName.toLowerCase(); return '<' + tag + '>' + out[i + 2].replace(/[&<>]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]; }) + '</' + tag + '>'; }).join('');
+        showTranslated({ title: out[0], description: out[1], html: html, dir: ['ur', 'fa', 'he'].indexOf(code) > -1 ? 'rtl' : 'ltr' }, code); return true;
+      }
+      var text = articleText().slice(0, 1800);
+      window.open('https://translate.google.com/?sl=ar&tl=' + (GOOGLE[code] || code) + '&op=translate&text=' + encodeURIComponent(text), '_blank', 'noopener');
+      return true;
+    }
+    pop.addEventListener('click', async function (e) {
+      var b = e.target.closest('button[data-l]'); if (!b || !ctx) return;
+      var code = b.getAttribute('data-l');
+      if (ctx.kind === 'news') { window.open(googleUrl(code, ctx.url), '_blank', 'noopener'); pop.hidePopover(); return; }
+      say('wait'); post.classList.add('is-translating');
+      try { await translateArticle(code); pop.hidePopover(); }
+      catch (err) { say('fail'); }
+      finally { post.classList.remove('is-translating'); }
+    });
+    $$('[data-tr-article]').forEach(function (b) { b.addEventListener('click', function () { open({ kind: 'article' }); }); });
+    $$('[data-tr-original]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        if (!original) return;
+        swap(function () {
+          $('.post-h h1', post).innerHTML = original.h; $('.post-d', post).innerHTML = original.d; $('.prose', post).innerHTML = original.b;
+          [$('.post-h h1', post), $('.post-d', post), $('.prose', post)].forEach(function (el) { el.removeAttribute('lang'); el.removeAttribute('dir'); }); $('.tr-bar', post).hidden = true;
+        });
+      });
+    });
+    document.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-tr-url]'); if (!b) return;
+      e.preventDefault(); open({ kind: 'news', url: b.getAttribute('data-tr-url') });
+    });
+  }
+
   // Ads only exist when an AdSense account is configured
   $$('.adsbygoogle').forEach(function () { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} });
   var ac = $('#adChoices');
