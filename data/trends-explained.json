@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:23:21.757Z",
+  "updated": "2026-12-16T19:46:02.522Z",
   "items": [
     {
       "term": "psg",
@@ -15,9 +15,24 @@
       "category": "sports",
       "news": "https://www.usatoday.com/story/sports/soccer/2026/12/16/psg-sundowns-watch-lineups-channel-fifa-intercontinental-highlights--live/93260228007/",
       "why": {
-        "ar": "يتواجه باريس سان جيرمان وماميلودي صنداونز في قطر ضمن نهائي كأس القارات للأندية لكرة القدم. تترقب الجماهير العالمية نتيجة هذه المواجهة الحاسمة لتحديد بطل البطولة.",
-        "en": "Paris Saint-Germain and Mamelodi Sundowns are facing each other in Qatar for the FIFA Intercontinental Cup final. Global fans are awaiting the result of this decisive match to crown the champion.",
-        "fr": "Le Paris Saint-Germain et Mamelodi Sundowns s'affrontent au Qatar lors de la finale de la Coupe intercontinentale de la FIFA. Les fans du monde entier attendent le résultat de ce match décisif pour couronner le champion."
+        "ar": "احتفظ فريق باريس سان جيرمان بلقب كأس القارات بعد فوزه على ماميلودي صن داونز في المباراة النهائية.",
+        "en": "Paris Saint-Germain retained the Intercontinental Cup title after defeating Mamelodi Sundowns in the final match.",
+        "fr": "Le Paris Saint-Germain a conservé le titre de la Coupe Intercontinentale après avoir battu Mamelodi Sundowns en finale."
+      }
+    },
+    {
+      "term": "al-fayha vs al-nassr",
+      "countries": [
+        "JP",
+        "NG",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://khelnow.com/football/al-fayha-al-nassr-key-takeaways-saudi-pro-league-202612",
+      "why": {
+        "ar": "قاد كريستيانو رونالدو فريق النصر للفوز على الفيحاء بنتيجة 4-2 في دوري روشن السعودي، مما دفع الفريق لصدارة الترتيب.",
+        "en": "Cristiano Ronaldo led Al-Nassr to a 4-2 victory over Al-Fayha in the Saudi Pro League, sending the team to the top of the standings.",
+        "fr": "Cristiano Ronaldo a mené Al-Nassr à une victoire 4-2 contre Al-Fayha en Saudi Pro League, propulsant l'équipe en tête du classement."
       }
     },
     {
@@ -29,9 +44,23 @@
       "category": "tech",
       "news": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
       "why": {
-        "ar": "أطلقت جوجل نموذج الذكاء الاصطناعي الجديد Gemini Titanium المخصص للأمن السيبراني، والذي تمكن من اكتشاف أكثر من 100 ثغرة أمنية حرجة خلال 48 ساعة. توفر الشركة وصولاً محدوداً ومشدداً لهذا النموذج القوي.",
-        "en": "Google has launched Gemini Titanium, a new AI model for cybersecurity that discovered over 100 critical vulnerabilities within 48 hours. The company is providing strict, limited access to this powerful model.",
-        "fr": "Google a lancé Gemini Titanium, un nouveau modèle d'IA pour la cybersécurité qui a découvert plus de 100 vulnérabilités critiques en 48 heures. L'entreprise offre un accès strict et limité à ce modèle puissant."
+        "ar": "أطلقت جوجل نموذج الذكاء الاصطناعي الجديد Gemini Titanium المخصص للأمن السيبراني، والذي تمكن من اكتشاف أكثر من 100 ثغرة أمنية.",
+        "en": "Google launched the new Gemini Titanium cybersecurity AI model, which has identified over 100 critical vulnerabilities.",
+        "fr": "Google a lancé le nouveau modèle d'IA de cybersécurité Gemini Titanium, qui a permis d'identifier plus de 100 vulnérabilités critiques."
+      }
+    },
+    {
+      "term": "ferran torres",
+      "countries": [
+        "IN",
+        "ID"
+      ],
+      "category": "sports",
+      "news": "https://www.msn.com/en-us/news/other/video-ferran-torres-makes-history-at-psg-with-a-century-and-three-records-on-title-night/ar-AA2jHIbT",
+      "why": {
+        "ar": "سجل فيران توريس هدفاً تاريخياً خلال فوز باريس سان جيرمان، محققاً ثلاثة أرقام قياسية في ليلة التتويج بلقب كأس القارات.",
+        "en": "Ferran Torres scored a historic goal during Paris Saint-Germain's victory, setting three records on the night they won the Intercontinental Cup.",
+        "fr": "Ferran Torres a marqué un but historique lors de la victoire du Paris Saint-Germain, établissant trois records lors de la soirée du titre en Coupe Intercontinentale."
       }
     },
     {
@@ -40,24 +69,11 @@
         "AU"
       ],
       "category": "sports",
-      "news": "https://www.dailytelegraph.com.au/sport/cricket/adelaide-strikers-hold-firm-despite-sydney-thunders-early-charge/news-story/1e15932824533181387150bd74bde1fb",
+      "news": "https://www.thestatszone.com/sydney-thunder-vs-adelaide-strikers-preview-prediction-bbl-16-league-stage-250846",
       "why": {
-        "ar": "تغلب فريق أديليد سترايكرز على سيدني ثاندر في مواجهة ضمن دوري بيغ باش للكريكيت 16 بفضل أداء ماثيو شورت المتميز. حافظ أديليد سترايكرز على مركزه في ترتيب الدوري رغم الضغط المبكر من الخصم.",
-        "en": "The Adelaide Strikers defeated the Sydney Thunder in a BBL 16 cricket match, powered by a strong performance from Matthew Short. The Strikers held their position in the standings despite early pressure from the Thunder.",
-        "fr": "Les Adelaide Strikers ont battu les Sydney Thunder lors d'un match de cricket de la BBL 16, grâce à une solide performance de Matthew Short. Les Strikers ont conservé leur position au classement malgré la pression précoce des Thunder."
-      }
-    },
-    {
-      "term": "promosyon",
-      "countries": [
-        "TR"
-      ],
-      "category": "world",
-      "news": "https://www.yeniasir.com.tr/ekonomi/2026/12/16/emekliye-35-bin-tllik-promosyon-firsati-en-yuksek-promosyon-veren-banka-hangisi-ziraat-bankasi-halkbank-vakifbank",
-      "why": {
-        "ar": "أعلنت البنوك التركية، بما في ذلك بنوك زراعات وهالك وفكيف ويابي كريدي، عن حزم ترويجية نقدية للمتقاعدين تصل إلى 40 ألف ليرة تركية نهاية عام 2026. تهدف هذه الحملات إلى تقديم مكافآت مالية إضافية للمستفيدين.",
-        "en": "Turkish banks, including Ziraat, Halk, Vakif, and Yapi Kredi, have announced cash promotion packages for retirees reaching up to 40,000 Turkish Liras at the end of 2026. These campaigns aim to provide additional financial rewards to…",
-        "fr": "Les banques turques, dont Ziraat, Halk, Vakif et Yapi Kredi, ont annoncé des forfaits promotionnels en espèces pour les retraités atteignant jusqu'à 40 000 livres turques fin 2026. Ces campagnes visent à offrir des récompenses financières…"
+        "ar": "في إطار دوري البيغ باش، حافظ فريق أديليد سترايكرز على تماسكه رغم البداية القوية لفريق سيدني ثاندر في المباراة.",
+        "en": "In the Big Bash League, the Adelaide Strikers held their position despite an early challenge from the Sydney Thunder.",
+        "fr": "Dans le cadre de la Big Bash League, les Adelaide Strikers ont maintenu leur position malgré un début de match dynamique des Sydney Thunder."
       }
     },
     {
@@ -68,9 +84,9 @@
       "category": "business",
       "news": "https://www.bloomberght.com/dunya-altin-konseyi-nden-2027-altin-beklentisi-3797900",
       "why": {
-        "ar": "خفضت بعض البنوك الأجنبية توقعاتها لأسعار الذهب لعام 2027، بينما يواصل مجلس الذهب العالمي تقديم تحليلات حول تقلبات السوق. يراقب الخبراء اتجاهات الأسعار لمعرفة ما إذا كانت ستستمر في التراجع أم ستشهد تغييراً.",
-        "en": "Some foreign banks have lowered their gold price forecasts for 2027, while the World Gold Council continues to provide analysis on market fluctuations. Experts are monitoring price trends to see if they will continue to decline or undergo…",
-        "fr": "Certaines banques étrangères ont revu à la baisse leurs prévisions de prix de l'or pour 2027, tandis que le Conseil mondial de l'or continue de fournir des analyses sur les fluctuations du marché. Les experts surveillent les tendances des…"
+        "ar": "تتوقع تقارير من مجلس الذهب العالمي وصول سعر أونصة الذهب إلى 4500 دولار بحلول عام 2027.",
+        "en": "Reports from the World Gold Council indicate expectations for the price of gold to reach $4,500 per ounce by 2027.",
+        "fr": "Les rapports du Conseil mondial de l'or prévoient que le prix de l'once d'or atteindra 4 500 dollars d'ici 2027."
       }
     },
     {
@@ -79,11 +95,11 @@
         "FR"
       ],
       "category": "world",
-      "news": "https://www.laprovence.com/article/faits-divers-justice/1289858725669614/un-marchand-de-sommeil-a-marseille-condamne-pour-avoir-refuse-de-realiser-des-travaux-et-de-reloger-ses-locataires",
+      "news": "https://www.laprovence.com/article/economie/1380612115304914/a-marseille-5-jeunes-entrepreneurs-de-la-region-en-finale-du-concours-national-de-pitchs-dinitiative-france",
       "why": {
-        "ar": "صدر حكم قضائي في مارسيليا ضد مالك عقارات لرفضه إجراء إصلاحات وإيواء المستأجرين، في حين ألغيت عروض الألعاب النارية والطائرات بدون طيار المقررة يوم 20 ديسمبر. كما تطلب الدفاع في قضية انهيارات شارع أوباني تبرئة عامة للمتهمين.",
-        "en": "A property owner was convicted in Marseille for refusing to carry out repairs and rehouse tenants, while drone and firework shows scheduled for December 20 were cancelled. Meanwhile, the defense in the Rue d'Aubagne collapse trial has…",
-        "fr": "Un propriétaire a été condamné à Marseille pour avoir refusé d'effectuer des réparations et de reloger des locataires, tandis que les spectacles de drones et de feux d'artifice prévus le 20 décembre ont été annulés. Par ailleurs, la…"
+        "ar": "يواجه سكان مارسيليا أزمة السكن المترتبة على حوادث انهيارات المباني، بينما يتنافس رواد أعمال محليون في مسابقة وطنية.",
+        "en": "Residents of Marseille are grappling with housing crises following building collapses, while local entrepreneurs compete in a national pitch contest.",
+        "fr": "Les habitants de Marseille font face à des crises de logement après des effondrements d'immeubles, tandis que des entrepreneurs locaux participent à un concours national."
       }
     },
     {
@@ -92,11 +108,24 @@
         "IT"
       ],
       "category": "world",
-      "news": "https://www.msn.com/it-it/notizie/other/la-corte-appello-milano-condanna-la-rai-e-sigfrido-ranucci-diffamarono-gravemente-silvio-berlusconi/ar-AA2jH36l",
+      "news": "https://www.msn.com/it-it/notizie/other/diffamarono-silvio-berlusconi-condannati-la-rai-e-sigfrido-ranucci-dovranno-risarcire-i-figli-per-il-servizio-di-report/ar-AA2jGVqa",
       "why": {
-        "ar": "أدانت محكمة الاستئناف في ميلانو هيئة الإذاعة الإيطالية (راي) والصحفي سيغريدو رانوتشي بتهمة التشهير الجسيم ضد سيلفيو برلسكوني. اعتبرت المحكمة أن المحتوى الذي تم بثه كان ضاراً بسمعة برلسكوني.",
-        "en": "The Milan Court of Appeal has convicted RAI and journalist Sigfrido Ranucci for the serious defamation of Silvio Berlusconi. The court ruled that the broadcasted content was damaging to Berlusconi's reputation.",
-        "fr": "La cour d'appel de Milan a condamné la RAI et le journaliste Sigfrido Ranucci pour diffamation grave envers Silvio Berlusconi. Le tribunal a jugé que le contenu diffusé était préjudiciable à la réputation de Berlusconi."
+        "ar": "أدانت محكمة الاستئناف في ميلانو هيئة الإذاعة الإيطالية (راي) والصحفي سيغريدو رانوتشي بتهمة التشهير بسيلفيو برلسكوني.",
+        "en": "The Milan Court of Appeal convicted RAI and journalist Sigfrido Ranucci of defaming Silvio Berlusconi in a report.",
+        "fr": "La cour d'appel de Milan a condamné la RAI et le journaliste Sigfrido Ranucci pour avoir diffamé Silvio Berlusconi dans un reportage."
+      }
+    },
+    {
+      "term": "al fateh sc vs al kholood standings",
+      "countries": [
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://english.ajel.sa/sports/3wl39vq9r",
+      "why": {
+        "ar": "حقق فريق الخلود فوزاً متأخراً بنتيجة 2-1 على الفتح في مباراة ضمن منافسات الدوري السعودي للمحترفين.",
+        "en": "Al-Kholood secured a late 2-1 comeback victory over Al-Fateh in a Saudi Pro League match.",
+        "fr": "Al-Kholood a remporté une victoire tardive 2-1 contre Al-Fateh lors d'un match de la Saudi Pro League."
       }
     },
     {
@@ -107,61 +136,9 @@
       "category": "sports",
       "news": "https://esportes.r7.com/lance/vitor-roque-e-suspenso-pelo-stjd-e-perdera-final-da-supercopa-entre-palmeiras-e-flamengo-16122026/",
       "why": {
-        "ar": "تعرض اللاعب فيتور روكي لعقوبة الإيقاف من قبل المحكمة الرياضية البرازيلية، مما سيحرمه من المشاركة في نهائي كأس السوبر بين بالميراس وفلامنجو. لا يزال بإمكان النادي تقديم استئناف ضد هذا القرار.",
-        "en": "Vitor Roque has been suspended by the Brazilian sports court, ruling him out of the Supercup final between Palmeiras and Flamengo. The club may still appeal this decision.",
-        "fr": "Vitor Roque a été suspendu par le tribunal sportif brésilien, ce qui l'écarte de la finale de la Supercoupe entre Palmeiras et Flamengo. Le club peut encore faire appel de cette décision."
-      }
-    },
-    {
-      "term": "gisa flake",
-      "countries": [
-        "DE"
-      ],
-      "category": "culture",
-      "news": "https://www.msn.com/de-de/unterhaltung/prominente/gisa-flake-mit-diesem-schauspieler-ist-der-polizeiruf-star-privat-gl%C3%BCcklich/ar-AA1H76Zo",
-      "why": {
-        "ar": "تحدثت الممثلة جيسا فليك، نجمة مسلسل \"Polizeiruf 110\"، عن حياتها الخاصة وعن كيفية تعاملها مع الانتقادات التي تواجهها. كما تناولت التقارير تفاصيل حول ظهورها المستقبلي في الأدوار التلفزيونية.",
-        "en": "Actress Gisa Flake, star of the show \"Polizeiruf 110,\" spoke about her private life and how she deals with criticism. Reports also detailed her future appearances in television roles.",
-        "fr": "L'actrice Gisa Flake, star de l'émission \"Polizeiruf 110\", a parlé de sa vie privée et de la façon dont elle gère les critiques. Les rapports ont également détaillé ses futures apparitions dans des rôles à la télévision."
-      }
-    },
-    {
-      "term": "gzsz",
-      "countries": [
-        "DE"
-      ],
-      "category": "culture",
-      "news": "https://www.bild.de/unterhaltung/tv-fernsehformate/gzsz-heute-im-tv-yvonnes-plan-soll-gerners-und-kaltenbachs-versoehnen-6b19206cc5abb272d628e6c0",
-      "why": {
-        "ar": "يشهد مسلسل GZSZ تطورات جديدة في أحداثه، بما في ذلك خطط شخصية إيفون للمصالحة، وظهور خاص لعازفة البيانو جينا أليس ريدلينجر في عام 2027، وعودة شخصية بيني الغامضة.",
-        "en": "The series GZSZ is seeing new developments, including Yvonne's plans for reconciliation, a special guest appearance by pianist Gina Alice Redlinger in 2027, and the mysterious return of the character Benni.",
-        "fr": "La série GZSZ connaît de nouveaux développements, notamment les plans de réconciliation d'Yvonne, une apparition spéciale de la pianiste Gina Alice Redlinger en 2027, et le retour mystérieux du personnage de Benni."
-      }
-    },
-    {
-      "term": "apolline",
-      "countries": [
-        "FR"
-      ],
-      "category": "culture",
-      "news": "https://www.letribunaldunet.fr/series/plus-belle-la-vie/pblv-episode-738-17-decembre-banquet.html",
-      "why": {
-        "ar": "شهدت حلقة 17 ديسمبر 2026 من مسلسل \"Plus belle la vie\" أحداثاً درامية، حيث التقت أبولين وأوليس، وتطور مأدبة طعام إلى كابوس، بالإضافة إلى تعرض أبولين لإطلاق نار.",
-        "en": "The December 17, 2026, episode of \"Plus belle la vie\" featured dramatic events, including a reunion between Apolline and Ulysse, a banquet turning into a nightmare, and Apolline being shot.",
-        "fr": "L'épisode du 17 décembre 2026 de \"Plus belle la vie\" a présenté des événements dramatiques, notamment des retrouvailles entre Apolline et Ulysse, un banquet tournant au cauchemar et Apolline se faisant tirer dessus."
-      }
-    },
-    {
-      "term": "josé ignacio landaluce",
-      "countries": [
-        "ES"
-      ],
-      "category": "world",
-      "news": "https://www.msn.com/es-es/noticias/otras/el-psoe-a-quiere-llegar-hasta-el-final-del-caso-landaluce-con-una-comisi%C3%B3n-de-investigaci%C3%B3n-se-est%C3%A1-encubriendo-un-delito/ar-AA2jHfdp",
-      "why": {
-        "ar": "يواجه خوسيه إغناسيو لاندالوس، العمدة السابق لمدينة الجزيرة الخضراء، دعوى قضائية قدمها ضده ضد قيادة حزب الشعب بتهمة الإكراه، بالإضافة إلى شكوى ثالثة تتعلق باعتداء جنسي مزعوم.",
-        "en": "José Ignacio Landaluce, the former mayor of Algeciras, is facing a lawsuit filed against the leadership of the PP for alleged coercion, in addition to a third complaint regarding an alleged sexual assault.",
-        "fr": "José Ignacio Landaluce, l'ancien maire d'Algésiras, fait face à une plainte déposée contre la direction du PP pour coercition présumée, en plus d'une troisième plainte concernant une agression sexuelle présumée."
+        "ar": "تقرر إيقاف اللاعب فيتور روكي من قبل المحكمة الرياضية، مما سيحرمه من المشاركة في مباراة السوبر بين بالميراس وفلامينغو.",
+        "en": "Vitor Roque has been suspended by the sports court, ruling him out of the Supercup match between Palmeiras and Flamengo.",
+        "fr": "Vitor Roque a été suspendu par le tribunal des sports, ce qui l'exclut du match de Supercoupe entre Palmeiras et Flamengo."
       }
     },
     {
@@ -170,11 +147,11 @@
         "IT"
       ],
       "category": "sports",
-      "news": "https://www.pianetabasket.com/euroleague/live-besiktas-vs-olimpia-milano-diretta-3-2-2-1q",
+      "news": "https://www.pianetabasket.com/euroleague/besiktas-olimpia-milano-77-84-le-pagelle-wright-sempre-mvp-hall-un-fattore",
       "why": {
-        "ar": "يتواجه فريق بشكتاش مع أولمبيا ميلانو في مباراة ضمن الدوري الأوروبي لكرة السلة. يتابع المشجعون اللقاء عبر البث المباشر لمعرفة النتيجة في هذه الجولة التنافسية.",
-        "en": "Besiktas is facing Olimpia Milano in a Euroleague basketball match. Fans are following the game via live stream to track the score in this competitive round.",
-        "fr": "Besiktas affronte Olimpia Milano lors d'un match de basket-ball d'Euroligue. Les fans suivent le match en direct pour suivre le score lors de cette manche compétitive."
+        "ar": "حقق فريق أولمبيا ميلانو فوزاً بنتيجة 84-77 على بشكتاش، مسجلاً انتصاره السادس على التوالي في الدوري الأوروبي.",
+        "en": "Olimpia Milano defeated Besiktas 84-77, marking their sixth consecutive victory in the EuroLeague.",
+        "fr": "Olimpia Milano a battu Besiktas 84-77, signant ainsi sa sixième victoire consécutive en EuroLeague."
       }
     },
     {
@@ -182,12 +159,12 @@
       "countries": [
         "IT"
       ],
-      "category": "world",
+      "category": "business",
       "news": "https://www.ilsussidiario.net/news/olivia-paladino-sul-plaza-sesta-ipoteca-del-fisco-25-milioni-di-debiti-per-la-famiglia-di-lady-conte/3031067/",
       "why": {
-        "ar": "تواجه عائلة أوليفيا بالادينو، شريكة جوزيبي كونتي، ديوناً مالية كبيرة تتعلق بفندق بلازا في روما، حيث تم وضع رهن عقاري سادس على العقار من قبل مصلحة الضرائب. تم عرض الفندق للبيع.",
-        "en": "The family of Olivia Paladino, partner of Giuseppe Conte, is facing significant financial debts regarding the Plaza Hotel in Rome, with a sixth mortgage placed on the property by the tax authorities. The hotel has been put up for sale.",
-        "fr": "La famille d'Olivia Paladino, compagne de Giuseppe Conte, fait face à des dettes financières importantes concernant l'hôtel Plaza à Rome, une sixième hypothèque ayant été placée sur la propriété par les autorités fiscales. L'hôtel a été…"
+        "ar": "تواجه عائلة أوليفيا بالادينو، شريكة جوزيبي كونتي، مطالب مالية ورهونات عقارية جديدة تتعلق بفندق بلازا في روما.",
+        "en": "The family of Olivia Paladino, partner of Giuseppe Conte, faces new financial claims and mortgages related to the Plaza Hotel in Rome.",
+        "fr": "La famille d'Olivia Paladino, compagne de Giuseppe Conte, fait face à de nouvelles réclamations financières et hypothèques liées à l'hôtel Plaza à Rome."
       }
     },
     {
@@ -196,11 +173,11 @@
         "TR"
       ],
       "category": "world",
-      "news": "https://www.sondakika.com/guncel/haber-hrant-dink-in-yeni-raporlarina-iliskin-yeneroglu-20532636/",
+      "news": "https://www.sozcu.com.tr/hrant-dink-cinayetinde-flas-gelisme-aile-savciliga-rapor-sundu-p390095",
       "why": {
-        "ar": "دعا النائب التركي ينير أوغلو إلى فتح تحقيق جديد في قضية مقتل هرانت دينك بعد ظهور تقارير وأدلة جديدة. تطالب الأوساط السياسية والحقوقية بالتعامل مع هذه المعطيات بجدية.",
-        "en": "Turkish MP Yeneroglu has called for a new investigation into the Hrant Dink murder case following the emergence of new reports and evidence. Political and human rights circles are demanding that these findings be handled seriously.",
-        "fr": "Le député turc Yeneroglu a appelé à une nouvelle enquête sur l'affaire du meurtre de Hrant Dink suite à l'émergence de nouveaux rapports et preuves. Les milieux politiques et des droits de l'homme exigent que ces conclusions soient…"
+        "ar": "صدر تقرير جديد بعد مرور 20 عاماً على قضية اغتيال هرانت دينك، مما أثار دعوات لفتح تحقيق جديد في الحادثة.",
+        "en": "A new report has been issued 20 years after the assassination of Hrant Dink, sparking calls for a new investigation into the incident.",
+        "fr": "Un nouveau rapport a été publié 20 ans après l'assassinat de Hrant Dink, suscitant des appels à une nouvelle enquête sur l'incident."
       }
     },
     {
@@ -209,11 +186,24 @@
         "NG"
       ],
       "category": "business",
-      "news": "https://www.legit.ng/business-economy/energy/1747030-nnpc-hands-warri-port-harcourt-refineries-chinese-firms-cedes-51-stakes/",
+      "news": "https://www.msn.com/en-xl/africa/nigeria/can-a-chinese-partner-finally-fix-nigerias-warri-and-port-harcourt-refineries/ar-AA2jGaEQ",
       "why": {
-        "ar": "سلمت شركة النفط الوطنية النيجيرية (NNPC) حصة 51% من مصفاتي واري وبورت هاركورت إلى اتحاد شركات صينية. تعد هذه الخطوة جزءاً من شراكة جديدة تهدف لتطوير قطاع التكرير في البلاد.",
-        "en": "The Nigerian National Petroleum Company (NNPC) has handed over a 51% stake in the Warri and Port Harcourt refineries to a Chinese consortium. This move is part of a new partnership aimed at developing the country's refining sector.",
-        "fr": "La Nigerian National Petroleum Company (NNPC) a cédé une participation de 51 % dans les raffineries de Warri et de Port Harcourt à un consortium chinois. Cette décision s'inscrit dans le cadre d'un nouveau partenariat visant à développer…"
+        "ar": "استحوذ تحالف صيني على حصة 51% في مصفاتي واري وبورت هاركورت، بينما احتفظت شركة النفط الوطنية النيجيرية بنسبة 49%.",
+        "en": "A Chinese consortium has acquired a 51% stake in the Warri and Port Harcourt refineries, while the NNPC retains a 49% share.",
+        "fr": "Un consortium chinois a acquis une participation de 51 % dans les raffineries de Warri et de Port Harcourt, tandis que la NNPC conserve 49 % des parts."
+      }
+    },
+    {
+      "term": "liverpool vs bournemouth",
+      "countries": [
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.mediotiempo.com/futbol/liverpool-vs-bournemouth-a-que-hora-y-donde-ver-partido-hoy-efl-carabao-cup-2026",
+      "why": {
+        "ar": "يستعد فريق ليفربول لمواجهة بورنموث في ربع نهائي كأس رابطة الأندية الإنجليزية المحترفة.",
+        "en": "Liverpool is preparing to face Bournemouth in the quarter-finals of the EFL Carabao Cup.",
+        "fr": "Liverpool se prépare à affronter Bournemouth en quarts de finale de la Coupe de la Ligue anglaise."
       }
     },
     {
@@ -223,24 +213,37 @@
         "TR"
       ],
       "category": "sports",
-      "news": "https://www.goal.com/es/noticias/el-al-nassr-echa-una-mano-al-abha-antes-de-su-duelo-ante-el-al-hilal/bltc43bde32c7083463",
+      "news": "https://www.record.com.mx/historia/cristiano-ronaldo-vuelve-a-aparecer-con-doblete-y-al-nassr-da-un-golpe-en-la-cima-de-arabia-2026121618160081661",
       "why": {
-        "ar": "تستعد إدارة النصر السعودي لتوقيع أول عقد احترافي مع كريستيانو رونالدو جونيور. وفي سياق آخر، يستعد الفريق لمواجهاته القادمة في دوري المحترفين السعودي.",
-        "en": "Al-Nassr management is preparing to sign the first professional contract with Cristiano Ronaldo Jr. Meanwhile, the team is preparing for its upcoming matches in the Saudi Pro League.",
-        "fr": "La direction d'Al-Nassr se prépare à signer le premier contrat professionnel avec Cristiano Ronaldo Jr. Parallèlement, l'équipe se prépare pour ses prochains matchs dans la Saudi Pro League."
+        "ar": "سجل كريستيانو رونالدو هدفين لصالح النصر، ليرفع رصيده التهديفي ويقرب الفريق من صدارة الدوري السعودي.",
+        "en": "Cristiano Ronaldo scored two goals for Al-Nassr, increasing his goal tally and moving the team closer to the top of the Saudi league.",
+        "fr": "Cristiano Ronaldo a marqué deux buts pour Al-Nassr, augmentant son total de buts et rapprochant l'équipe de la tête du championnat saoudien."
       }
     },
     {
-      "term": "liga saudi",
+      "term": "대학",
       "countries": [
-        "ID"
+        "KR"
       ],
-      "category": "sports",
-      "news": "https://www.tribunnews.com/superskor/2025/04/20/klasemen-liga-arab-saudi-terbaru-asa-cristiano-ronaldo-juara-menipis-tensi-papan-bawah-memanas",
+      "category": "world",
+      "news": "https://www.msn.com/ko-kr/news/other/%EC%A1%B0%EC%84%A0%EB%8C%80-%EC%9D%98%EB%8C%80-%EC%9E%90%EC%B2%B4-%EC%8B%9C%ED%97%98-%EB%AC%B8%EC%A0%9C-%EC%9C%A0%EC%B6%9C-%EC%A0%95%ED%99%A9-%EB%8C%80%ED%95%99-%EC%A0%84%EC%88%98%EC%A1%B0%EC%82%AC/ar-AA2jFjgA",
       "why": {
-        "ar": "تتزايد التوقعات حول مستقبل الدوري السعودي للمحترفين مع اقتراب نهاية عقود عدد من النجوم مثل كريستيانو رونالدو ونيمار في عام 2025. يتصدر المشهد أيضاً تباين الآراء حول مستوى وتنافسية الدوري.",
-        "en": "Expectations are rising regarding the future of the Saudi Pro League as the contracts of several stars, including Cristiano Ronaldo and Neymar, approach their end in 2025. Varying opinions on the league's level and competitiveness also…",
-        "fr": "Les attentes augmentent concernant l'avenir de la Saudi Pro League alors que les contrats de plusieurs stars, dont Cristiano Ronaldo et Neymar, approchent de leur terme en 2025. Les avis divergents sur le niveau et la compétitivité de la…"
+        "ar": "تشهد كوريا الجنوبية تحقيقات حول تسريب امتحانات القبول في كلية الطب بجامعة تشوسون، بالتزامن مع إقامة معارض معلومات القبول الجامعي.",
+        "en": "South Korea is investigating alleged leaks of entrance exam questions at Chosun University's medical school, coinciding with university admission fairs.",
+        "fr": "La Corée du Sud enquête sur des fuites présumées de sujets d'examen d'entrée à la faculté de médecine de l'université Chosun, parallèlement à la tenue de salons d'information sur les admissions universitaires."
+      }
+    },
+    {
+      "term": "promosyon",
+      "countries": [
+        "TR"
+      ],
+      "category": "business",
+      "news": "https://www.yeniasir.com.tr/ekonomi/2026/12/16/emekliye-35-bin-tllik-promosyon-firsati-en-yuksek-promosyon-veren-banka-hangisi-ziraat-bankasi-halkbank-vakifbank",
+      "why": {
+        "ar": "أعلنت البنوك التركية عن حملات مكافآت مالية للمتقاعدين تصل إلى 40 ألف ليرة تركية مع نهاية العام.",
+        "en": "Turkish banks have announced financial bonus campaigns for retirees reaching up to 40,000 Turkish Lira by the end of the year.",
+        "fr": "Les banques turques ont annoncé des campagnes de primes financières pour les retraités allant jusqu'à 40 000 livres turques d'ici la fin de l'année."
       }
     }
   ]
