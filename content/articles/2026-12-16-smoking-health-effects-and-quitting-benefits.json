@@ -33,5 +33,8 @@
   ],
   "ai": true,
   "engine": "rb27:claude",
-  "topic": "اثار التدخين"
+  "topic": "اثار التدخين",
+  "image": "assets/stories/2026-12-16-smoking-health-effects-and-quitting-benefits.webp",
+  "image_prompt": "A realistic documentary photograph inside a modest family living room in an Arab city at early morning: a man seen from behind, anonymous, crushing his last cigarette into a glass ashtray on a wooden table beside a crumpled plain unmarked cigarette pack. Thin smoke fades toward a wide-open window, where warm sunrise light pours in over flat rooftops and a distant minaret. In the softly blurred background, a small child and a woman, seen from behind, stand near the window in fresh air. Hopeful, quiet, turning-point mood, natural colors, shallow depth of field, no text or logos.",
+  "image_ai": true
 }
