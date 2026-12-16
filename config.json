@@ -21,17 +21,29 @@
   "articlesPerDay": 1,
   "geminiModels": [
     "gemini-3.5-flash",
+    "gemini-3.8-flash",
     "gemini-flash-latest",
-    "gemini-3.5-flash-lite"
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite",
+    "gemini-flash-lite-latest"
   ],
   "trendGeos": [
-    "SA",
-    "EG",
-    "MA",
-    "AE",
-    "DZ",
     "US",
-    "FR"
+    "GB",
+    "IN",
+    "BR",
+    "DE",
+    "FR",
+    "JP",
+    "KR",
+    "MX",
+    "ES",
+    "IT",
+    "TR",
+    "ID",
+    "NG",
+    "CA",
+    "AU"
   ],
   "wikiLangs": [
     "ar",
@@ -232,5 +244,68 @@
   "imageModels": [
     "gemini-3.1-flash-image",
     "gemini-2.5-flash-image"
-  ]
+  ],
+  "sections": {
+    "sudan": {
+      "feeds": [
+        {
+          "name": "Bing",
+          "bing": "السودان",
+          "mkt": "ar-XA",
+          "lang": "ar"
+        },
+        {
+          "name": "Radio Dabanga",
+          "url": "https://www.dabangasudan.org/ar/feed",
+          "lang": "ar"
+        },
+        {
+          "name": "Radio Dabanga",
+          "url": "https://www.dabangasudan.org/en/feed",
+          "lang": "en"
+        },
+        {
+          "name": "Sudan Tribune",
+          "url": "https://sudantribune.net/feed/",
+          "lang": "en"
+        },
+        {
+          "name": "Bing",
+          "bing": "Sudan",
+          "mkt": "en-US",
+          "lang": "en"
+        }
+      ]
+    },
+    "sports": {
+      "feeds": [
+        {
+          "name": "Sky News Arabia",
+          "url": "https://www.skynewsarabia.com/rss/sport.xml",
+          "lang": "ar"
+        },
+        {
+          "name": "Bing",
+          "bing": "كرة القدم",
+          "mkt": "ar-XA",
+          "lang": "ar"
+        },
+        {
+          "name": "BBC Sport",
+          "url": "https://feeds.bbci.co.uk/sport/rss.xml",
+          "lang": "en"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/espn/rss/news",
+          "lang": "en"
+        },
+        {
+          "name": "L'Équipe",
+          "url": "https://dwh.lequipe.fr/api/edito/rss?path=/",
+          "lang": "fr"
+        }
+      ]
+    }
+  }
 }

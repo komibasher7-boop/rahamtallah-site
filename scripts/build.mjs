@@ -16,7 +16,10 @@ const V = BUILD.replace(/\D/g, '').slice(0, 12);
 
 const news = readJson(path.join(DATA, 'news.json'), { items: [] });
 const trends = readJson(path.join(DATA, 'trends.json'), { google: {}, wiki: {}, hn: [], github: [] });
-const explained = readJson(path.join(DATA, 'trends-explained.json'), { items: [] }).items || [];
+const explained = (readJson(path.join(DATA, 'trends-explained.json'), { items: [] }).items || []).filter((t) => (t.countries || []).some((c) => (cfg.trendGeos || []).includes(c)));
+const sectionsRaw = readJson(path.join(DATA, 'sections.json'), {});
+// Arabic headlines first, then the other languages, each group newest first
+const sections = Object.fromEntries(Object.entries(sectionsRaw).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, [...v.filter((n) => n.lang === 'ar'), ...v.filter((n) => n.lang !== 'ar')]]));
 const apps = readJson(path.join(DATA, 'apps.json'), { apps: [] }).apps.filter((a) => a.visible);
 const articles = listArticles();
 
@@ -34,7 +37,13 @@ const S = {
   contact: ['تواصل معنا', 'Contact', 'Contact'],
   privacy: ['الخصوصية', 'Privacy', 'Confidentialité'],
   terms: ['شروط الاستخدام', 'Terms', 'Conditions'],
-  whyTrending: ['لماذا يتصدّر؟', 'Why is it trending?', 'Pourquoi ça monte ?'],
+  whyTrending: ['الرائج حول العالم', 'Trending around the world', 'Tendances dans le monde'],
+  sudan: ['السودان', 'Sudan', 'Soudan'],
+  sports: ['الرياضة', 'Sports', 'Sport'],
+  sudanNews: ['آخر أخبار السودان', 'Latest from Sudan', 'Dernières nouvelles du Soudan'],
+  sportsNews: ['آخر الأخبار الرياضية', 'Latest sports news', 'Dernières actus sport'],
+  allSudan: ['كل أخبار السودان', 'All Sudan news', 'Tout le Soudan'],
+  allSports: ['كل الرياضة', 'All sports', 'Tout le sport'],
   whySub: ['أكثر ما يبحث عنه الناس اليوم، ومعه السبب في جملة واحدة.', 'What people search for most today, with the reason in one sentence.', 'Ce que l’on recherche le plus aujourd’hui, avec la raison en une phrase.'],
   verified: ['مصادر', 'sources', 'sources'],
   keyPoints: ['أهم النقاط', 'Key points', 'L’essentiel'],
@@ -90,7 +99,7 @@ const S = {
 };
 const CAT = {
   tech: ['تقنية', 'Tech', 'Tech', 255], world: ['العالم', 'World', 'Monde', 215], business: ['اقتصاد', 'Business', 'Économie', 160],
-  science: ['علوم', 'Science', 'Sciences', 190], culture: ['ثقافة وفن', 'Culture', 'Culture', 320], sports: ['رياضة', 'Sports', 'Sport', 140], health: ['صحة', 'Health', 'Santé', 170],
+  science: ['علوم', 'Science', 'Sciences', 190], culture: ['ثقافة وفن', 'Culture', 'Culture', 320], sports: ['رياضة', 'Sports', 'Sport', 140], health: ['صحة', 'Health', 'Santé', 170], sudan: ['السودان', 'Sudan', 'Soudan', 28],
   apps: ['تطبيقات', 'Apps', 'Apps', 265], trends: ['رائج', 'Trending', 'Tendance', 300], guide: ['دليل', 'Guide', 'Guide', 230],
 };
 const LANGS = ['ar', 'en', 'fr'];
@@ -110,8 +119,8 @@ const time = (iso, cls = '') => { const d = new Date(iso); return isNaN(d) ? '' 
 const host = (link) => { try { return new URL(link).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const minutes = (txt) => Math.max(2, Math.round(String(txt).split(/\s+/).length / 200));
 const summaryOf = (a) => a.summary || a.description || '';
-const FLAG = { SA: '🇸🇦', EG: '🇪🇬', MA: '🇲🇦', AE: '🇦🇪', DZ: '🇩🇿', US: '🇺🇸', FR: '🇫🇷', GB: '🇬🇧', TN: '🇹🇳', DE: '🇩🇪', IN: '🇮🇳' };
-const COUNTRY = { SA: ['السعودية', 'Saudi Arabia', 'Arabie saoudite'], EG: ['مصر', 'Egypt', 'Égypte'], MA: ['المغرب', 'Morocco', 'Maroc'], AE: ['الإمارات', 'UAE', 'Émirats'], DZ: ['الجزائر', 'Algeria', 'Algérie'], US: ['أمريكا', 'United States', 'États-Unis'], FR: ['فرنسا', 'France', 'France'] };
+const FLAG = { KR: '🇰🇷', MX: '🇲🇽', ES: '🇪🇸', IT: '🇮🇹', TR: '🇹🇷', ID: '🇮🇩', NG: '🇳🇬', CA: '🇨🇦', AU: '🇦🇺', BR: '🇧🇷', JP: '🇯🇵', SD: '🇸🇩', SA: '🇸🇦', EG: '🇪🇬', MA: '🇲🇦', AE: '🇦🇪', DZ: '🇩🇿', US: '🇺🇸', FR: '🇫🇷', GB: '🇬🇧', TN: '🇹🇳', DE: '🇩🇪', IN: '🇮🇳' };
+const COUNTRY = { GB: ['بريطانيا', 'United Kingdom', 'Royaume-Uni'], IN: ['الهند', 'India', 'Inde'], BR: ['البرازيل', 'Brazil', 'Brésil'], DE: ['ألمانيا', 'Germany', 'Allemagne'], JP: ['اليابان', 'Japan', 'Japon'], KR: ['كوريا الجنوبية', 'South Korea', 'Corée du Sud'], MX: ['المكسيك', 'Mexico', 'Mexique'], ES: ['إسبانيا', 'Spain', 'Espagne'], IT: ['إيطاليا', 'Italy', 'Italie'], TR: ['تركيا', 'Türkiye', 'Turquie'], ID: ['إندونيسيا', 'Indonesia', 'Indonésie'], NG: ['نيجيريا', 'Nigeria', 'Nigeria'], CA: ['كندا', 'Canada', 'Canada'], AU: ['أستراليا', 'Australia', 'Australie'], SA: ['السعودية', 'Saudi Arabia', 'Arabie saoudite'], EG: ['مصر', 'Egypt', 'Égypte'], MA: ['المغرب', 'Morocco', 'Maroc'], AE: ['الإمارات', 'UAE', 'Émirats'], DZ: ['الجزائر', 'Algeria', 'Algérie'], US: ['أمريكا', 'United States', 'États-Unis'], FR: ['فرنسا', 'France', 'France'] };
 const countryT = (c) => COUNTRY[c] ? `<span class="t">${LANGS.map((l, i) => `<span lang="${l}">${esc(COUNTRY[c][i])}</span>`).join('')}</span>` : esc(c);
 
 // ---------- generated cover art (when a story has no illustration) ----------
@@ -204,7 +213,7 @@ const CSP = [
   `connect-src 'self'${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
-const NAV = [['', 'home'], ['articles/', 'stories'], ['trends/', 'trends'], ['news/', 'news'], ['apps/', 'apps']];
+const NAV = [['', 'home'], ['articles/', 'stories'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ['news/', 'news'], ['apps/', 'apps']];
 
 function page({ path: p, title, description, body, type = 'website', jsonld = null, noindex = false, active = '', cls = '', image = '' }) {
   const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} | ${plain(cfg.tagline)}`;
@@ -285,7 +294,23 @@ copyDir(path.join(ROOT, 'assets'), path.join(OUT, 'assets'));
 copyDir(path.join(ROOT, 'public'), OUT);
 for (const a of articles) if (!a.image) write(`assets/covers/${a.slug}.svg`, coverSvg(a));
 
-const lead = articles[0];
+const lead = articles.find((a) => !['sudan', 'sports'].includes(a.category)) || articles[0];
+const mainStories = articles.filter((a) => a !== lead && !['sudan', 'sports'].includes(a.category));
+const secStories = (k) => articles.filter((a) => a.category === k);
+function sectionBlock(k, newsKey, allKey) {
+  const st = secStories(k).slice(0, 3), items = (sections[k] || []).slice(0, st.length ? 6 : 8);
+  if (!st.length && !items.length) return '';
+  return `<section class="block sec-${k}">${head(k, `${k}/`, allKey)}<div class="sec-grid${st.length ? '' : ' only-wire'}">${st.length ? `<div class="sec-stories">${st.map((a, i) => storyCard(a, i === 0 ? 'tall' : '')).join('')}</div>` : ''}<div class="glass pad reveal sec-wire"><h3 class="sec-h">${T(newsKey)}</h3>${wire(items, { thumbs: true })}</div></div></section>`;
+}
+function sectionPage(k, newsKey) {
+  const st = secStories(k), first = st[0];
+  page({
+    path: `${k}/`, title: S[k][0], active: k, description: S[newsKey][0], image: first?.image ? abs(first.image) : '',
+    body: `<div class="wrap"><header class="ph"><h1 class="mega split">${T(k)}</h1></header>
+${st.length ? `<div class="stories">${st.map((a, i) => storyCard(a, i === 0 ? 'wide' : '')).join('')}</div>` : ''}
+<section class="block">${head(newsKey)}<div class="glass pad">${wire(sections[k] || [], { thumbs: true })}</div></section>${ad('list')}</div>`,
+  });
+}
 const trendTotal = explained.length || Object.values(trends.google || {}).flat().length;
 const srcTotal = articles.reduce((s, a) => s + (a.verified || (a.sources || []).length), 0);
 
@@ -313,8 +338,10 @@ page({
     <div class="stat glass reveal"><b data-count="${srcTotal}">${srcTotal}</b><span>${T('statSources')}</span></div>
   </section>
   ${ad('home')}
-  ${articles.length > 1 ? `<section class="block">${head('stories', 'articles/', 'allArticles', 'storiesSub')}<div class="stories">${articles.slice(1, 7).map((a, i) => storyCard(a, i === 0 ? 'wide' : '')).join('')}</div></section>` : ''}
-  ${explained.length ? `<section class="block">${head('whyTrending', 'trends/', 'allTrends', 'whySub')}<ol class="trends">${explained.slice(0, 9).map(trendCard).join('')}</ol></section>` : `<section class="block">${head('searchTrends', 'trends/', 'allTrends')}<div class="glass pad reveal">${geoBlock()}</div></section>`}
+  ${mainStories.length ? `<section class="block">${head('stories', 'articles/', 'allArticles')}<div class="stories">${mainStories.slice(0, 5).map((a, i) => storyCard(a, i === 0 ? 'wide' : '')).join('')}</div></section>` : ''}
+  ${sectionBlock('sudan', 'sudanNews', 'allSudan')}
+  ${explained.length ? `<section class="block">${head('whyTrending', 'trends/', 'allTrends')}<ol class="trends">${explained.slice(0, 9).map(trendCard).join('')}</ol></section>` : `<section class="block">${head('searchTrends', 'trends/', 'allTrends')}<div class="glass pad reveal">${geoBlock()}</div></section>`}
+  ${sectionBlock('sports', 'sportsNews', 'allSports')}
   <div class="cols block">
     <section>${head('wire', 'news/', 'allNews', 'wireSub')}<div class="glass pad reveal">${wire((news.items || []).slice(0, 10), { thumbs: true })}</div></section>
     <aside class="side">
@@ -327,8 +354,8 @@ page({
 
 // STORIES
 page({
-  path: 'articles/', title: S.stories[0], active: 'stories', description: S.storiesSub[0],
-  body: `<div class="wrap"><header class="ph"><h1 class="mega split">${T('stories')}</h1><p>${T('storiesSub')}</p></header>${articles.length ? `<div class="stories">${articles.map((a, i) => storyCard(a, i === 0 ? 'wide' : '')).join('')}</div>` : `<p class="glass pad">${T('noArticles')}</p>`}${ad('list')}</div>`,
+  path: 'articles/', title: S.stories[0], active: 'stories', description: S.stories[0],
+  body: `<div class="wrap"><header class="ph"><h1 class="mega split">${T('stories')}</h1></header>${articles.length ? `<div class="stories">${articles.map((a, i) => storyCard(a, i === 0 ? 'wide' : '')).join('')}</div>` : `<p class="glass pad">${T('noArticles')}</p>`}${ad('list')}</div>`,
 });
 for (const a of articles) {
   const related = articles.filter((x) => x.slug !== a.slug).slice(0, 3);
@@ -360,10 +387,13 @@ ${related.length ? `<div class="wrap"><section class="block">${head('related')}<
   });
 }
 
+sectionPage('sudan', 'sudanNews');
+sectionPage('sports', 'sportsNews');
+
 // TRENDS
 page({
-  path: 'trends/', title: S.trends[0], active: 'trends', description: S.whySub[0],
-  body: `<div class="wrap"><header class="ph"><h1 class="mega split">${T('whyTrending')}</h1><p>${T('whySub')}</p></header>
+  path: 'trends/', title: S.trends[0], active: 'trends', description: S.whyTrending[0],
+  body: `<div class="wrap"><header class="ph"><h1 class="mega split">${T('whyTrending')}</h1></header>
 ${explained.length ? `<ol class="trends">${explained.map(trendCard).join('')}</ol>` : ''}
 <div class="panels block">
 <section class="glass pad reveal">${head('searchTrends')}${geoBlock()}</section>
@@ -432,7 +462,7 @@ write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel><title>${esc(cfg.name)}</title><link>${abs()}</link><description>${esc(plain(cfg.tagline))}</description><language>ar</language><lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
 ${articles.slice(0, 30).map((a) => `<item><title>${esc(a.title)}</title><link>${abs(`articles/${a.slug}/`)}</link><guid>${abs(`articles/${a.slug}/`)}</guid><pubDate>${new Date(a.updated || a.date).toUTCString()}</pubDate><description>${esc(summaryOf(a))}</description></item>`).join('\n')}
 </channel></rss>`);
-const urls = ['', 'articles/', 'trends/', 'news/', 'apps/', ...Object.keys(pagesSrc).map((s) => `${s}/`), ...apps.map((a) => `apps/${a.slug}/`), ...articles.map((a) => `articles/${a.slug}/`)];
+const urls = ['', 'articles/', 'trends/', 'sudan/', 'sports/', 'news/', 'apps/', ...Object.keys(pagesSrc).map((s) => `${s}/`), ...apps.map((a) => `apps/${a.slug}/`), ...articles.map((a) => `articles/${a.slug}/`)];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((p) => `<url><loc>${abs(p)}</loc><lastmod>${BUILD.slice(0, 10)}</lastmod></url>`).join('')}</urlset>`);
 write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${abs('sitemap.xml')}\n`);
 if (ADS) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);

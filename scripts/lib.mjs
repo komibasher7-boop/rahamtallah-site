@@ -172,7 +172,7 @@ export function saveArticle(a, { engine = 'ai', topic = '' } = {}) {
     slug, date, updated: new Date().toISOString(), title: clip(title, 140),
     description: clip(stripHtml(a.description || ''), 220),
     tags: (Array.isArray(a.tags) ? a.tags : []).map((t) => clip(stripHtml(t), 30)).filter(Boolean).slice(0, 6),
-    category: ['apps', 'tech', 'trends', 'guide', 'world', 'business', 'science', 'culture', 'sports', 'health'].includes(a.category) ? a.category : 'tech',
+    category: ['apps', 'tech', 'trends', 'guide', 'world', 'business', 'science', 'culture', 'sports', 'health', 'sudan'].includes(a.category) ? a.category : 'tech',
     body, sources, ai: true, engine, topic,
   };
   writeJson(path.join(ARTICLES, `${slug}.json`), article);

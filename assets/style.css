@@ -346,3 +346,17 @@ html[dir=ltr] .wire-i a,html[dir=ltr] .rank a{text-align:left}
 html:not(.js) .reveal,html:not(.js) .split .w{opacity:1;translate:none;filter:none;scale:1}
 @media (prefers-reduced-motion:reduce){.reveal,.split .w{opacity:1!important;translate:none!important;filter:none!important;scale:1!important;transition:none}.ticker-move{animation:none}#sky{display:none}.tilt{transform:none!important}}
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass{background:var(--glass-2)}}
+
+/* sections: Sudan, Sports */
+.sec-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.sec-grid.only-wire{grid-template-columns:1fr}
+.sec-stories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.sec-stories .story.tall{grid-column:span 2}
+.sec-stories .story.tall h3{font-size:clamp(1.3rem,2.4vw,1.8rem);font-weight:900}
+.sec-h{font-size:1.1rem;font-weight:900;margin-bottom:4px}
+.only-wire .wire{columns:2;column-gap:28px}
+.only-wire .wire-i{break-inside:avoid}
+@media (max-width:1000px){.sec-grid{grid-template-columns:1fr}}
+@media (max-width:640px){.sec-stories{grid-template-columns:1fr}.sec-stories .story.tall{grid-column:auto}.only-wire .wire{columns:1}}
+.sec-sudan .sh h2::before{content:"🇸🇩 ";font-size:.8em}
+.sec-sports .sh h2::before{content:"⚽ ";font-size:.8em}

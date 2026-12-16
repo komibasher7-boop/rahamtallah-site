@@ -22,15 +22,28 @@ const IMAGE_MODELS = cfg.imageModels || ['gemini-3.1-flash-image', 'gemini-2.5-f
 const MIN_SOURCES = cfg.minSources || 3;
 const STATE = path.join(DATA, 'research-state.json');
 const state = readJson(STATE, {});
-const CATS = ['tech', 'world', 'business', 'science', 'culture', 'sports', 'health'];
+const CATS = ['tech', 'world', 'business', 'science', 'culture', 'sports', 'health', 'sudan'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(...a);
 
-if (!force && !args.includes('--illustrate') && state.day === today() && (state.runs || 0) >= (cfg.researchRunsPerDay || 2)) { log('Research already done twice today.'); process.exit(0); }
+if (!force && !args.includes('--illustrate') && !args.includes('--trends') && state.day === today() && (state.runs || 0) >= (cfg.researchRunsPerDay || 2)) { log('Research already done twice today.'); process.exit(0); }
 
 // ---------- Gemini (rotates keys and models; no search tool needed) ----------
 const dead = new Set();
-async function gemini(prompt, { json = true, timeout = 180000 } = {}) {
+async function gemini(prompt, opts = {}) {
+  for (let round = 0; ; round++) {
+    try { return await geminiOnce(prompt, opts); }
+    catch (e) {
+      // servers busy (503) or every key out of quota for now: wait and try again
+      if (round >= 3) throw e;
+      const wait = 45000 * (round + 1);
+      log(`  · all models busy — retrying in ${wait / 1000}s`);
+      [...dead].forEach((k) => { if (!/429/.test(k)) dead.delete(k); });
+      await sleep(wait);
+    }
+  }
+}
+async function geminiOnce(prompt, { json = true, timeout = 180000 } = {}) {
   let last = new Error('no model answered');
   for (const model of MODELS) {
     for (const key of KEYS) {
@@ -80,7 +93,8 @@ function readable(html) {
 }
 
 async function gatherSources(story) {
-  const news = readJson(path.join(DATA, 'news.json'), { items: [] }).items;
+  const secs = readJson(path.join(DATA, 'sections.json'), {});
+  const news = [...readJson(path.join(DATA, 'news.json'), { items: [] }).items, ...(secs.sudan || []), ...(secs.sports || [])];
   const words = String(story.query || story.topic).toLowerCase().split(/\s+/).filter((w) => w.length > 3);
   const local = news.filter((n) => { const t = n.title.toLowerCase(); return words.filter((w) => t.includes(w)).length >= Math.min(2, words.length); }).map((n) => ({ title: n.title, url: n.link, publisher: n.source }));
   const found = [...local, ...(await bingNews(story.query || story.topic, 'en-US')), ...(story.query_ar ? await bingNews(story.query_ar, 'ar-XA') : []), ...(story.query_fr ? await bingNews(story.query_fr, 'fr-FR') : [])];
@@ -162,6 +176,7 @@ if (args.includes('--illustrate')) {
 }
 
 // ---------- 1. pick stories + explain trends ----------
+const noOpener = (x) => stripHtml(x || '').replace(/^(يتصدر|يتصدّر|تتصدر|تصدر)[^،,:]*?(بعد|مع|بسبب|لأن|إثر|عقب)\s+/u, '').replace(/^[^.]*?\b(is trending|trends|trending)\b[^.]*?\b(after|as|because|following)\s+/i, '').replace(/^[^.]*?\btendance\b[^.]*?\b(après|car|suite à)\s+/i, '').replace(/^./u, (c) => c.toUpperCase());
 const news = readJson(path.join(DATA, 'news.json'), { items: [] }).items;
 const trends = readJson(path.join(DATA, 'trends.json'), {});
 const recent = listArticles().filter((a) => Date.now() - new Date(a.updated || a.date) < 5 * 864e5);
@@ -169,36 +184,82 @@ const allTrends = Object.entries(trends.google || {}).flatMap(([geo, l]) => l.sl
 const trendLines = allTrends.map((t) => `${t.geo} | ${t.title} | ${t.traffic || ''} | news: ${t.newsTitle || '-'}`).join('\n');
 const headlines = news.slice(0, 50).map((n) => `- [${n.source}] ${n.title}`).join('\n');
 
+const sections = readJson(path.join(DATA, 'sections.json'), {});
+const secLines = (k) => (sections[k] || []).slice(0, 30).map((n) => `- [${n.source}] ${n.title}`).join('\n') || '(none)';
+const multi = new Map();
+for (const t of allTrends) { const k = t.title.toLowerCase(); multi.set(k, (multi.get(k) || 0) + 1); }
+
+if (args.includes('--trends')) { await explainTrends(); process.exit(0); }
 log('1/3 Picking the day’s stories…');
-const pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabic digital magazine about technology and what the world is talking about.
-Pick the ${WANT} most important stories of the last 48 hours: prefer topics trending in several countries at once and big technology stories. At least one technology story.
+const pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabic digital magazine about technology and what the WHOLE WORLD is talking about.
+A) Pick the ${WANT} most important GLOBAL stories of the last 48 hours: prefer topics trending in several countries at once (any language) and big technology stories; at least one technology story. Do not pick a story only because it is big in Arab countries.
+B) Pick the single most important SUDAN story of the last 48 hours from the Sudan headlines.
+C) Pick the single most important SPORTS story of the last 48 hours from the sports headlines (any sport, worldwide).
 Exclude gambling/betting, adult content, hate, partisan propaganda, unverified rumours, private persons and celebrity gossip. Do not repeat these recent topics:
 ${recent.map((a) => `- ${a.title}`).join('\n') || '(none)'}
 
-Google Trends (country | search | traffic | attached news):
+Google Trends worldwide (country | search | traffic | attached news):
 ${trendLines || '(none)'}
 
 Tech headlines:
 ${headlines || '(none)'}
 
-Also, for up to 18 of the trend searches above that are safe and newsworthy, say in ONE factual sentence why it is trending, using ONLY the attached news title (skip a trend if the news title does not explain it). Merge the same trend across countries.
-Return JSON: {"stories":[{"topic":"what happened, in English","query":"3-6 English search words","query_ar":"كلمات بحث عربية","query_fr":"mots de recherche","category":"${CATS.join('|')}"}],
-"trends":[{"term":"exact search term as given","countries":["SA"],"category":"${CATS.join('|')}","why_ar":"...","why_en":"...","why_fr":"..."}]}`)).out;
+Sudan headlines:
+${secLines('sudan')}
 
-if (Array.isArray(pick.trends) && pick.trends.length) {
-  const byTerm = new Map(allTrends.map((t) => [t.title.toLowerCase(), t]));
-  const items = pick.trends.filter((t) => byTerm.has(String(t.term || '').toLowerCase())).slice(0, 18).map((t) => ({
-    term: clip(stripHtml(t.term), 80), countries: (t.countries || []).filter((c) => /^[A-Z]{2}$/.test(c)).slice(0, 8),
-    category: CATS.includes(t.category) ? t.category : 'world',
-    news: byTerm.get(String(t.term).toLowerCase())?.news || '',
-    why: { ar: clip(stripHtml(t.why_ar || ''), 220), en: clip(stripHtml(t.why_en || ''), 220), fr: clip(stripHtml(t.why_fr || ''), 220) },
-  })).filter((t) => t.why.ar);
-  if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends explained`); }
+Sports headlines:
+${secLines('sports')}
+
+Return JSON: {"stories":[{"topic":"what happened, in English","query":"3-6 English search words","query_ar":"كلمات بحث عربية","query_fr":"mots de recherche","category":"${CATS.join('|')}"}],
+"sudan":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."},
+"sports":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."}}`)).out;
+
+// Trend snippets: a dedicated call, one news line per trend, written from the news attached by Google Trends.
+async function explainTrends() {
+  const groups = new Map();
+  for (const t of allTrends) {
+    const k = t.title.toLowerCase();
+    const g = groups.get(k) || { term: t.title, countries: [], news: [], link: t.news || '' };
+    if (!g.countries.includes(t.geo)) g.countries.push(t.geo);
+    if (t.newsTitle && !g.news.includes(t.newsTitle)) g.news.push(t.newsTitle);
+    groups.set(k, g);
+  }
+  const traffic = (t) => parseInt(String(t || '').replace(/\D/g, ''), 10) || 0;
+  for (const t of allTrends) { const g = groups.get(t.title.toLowerCase()); g.traffic = (g.traffic || 0) + traffic(t.traffic); }
+  const ranked = [...groups.values()].sort((a, b) => b.countries.length - a.countries.length || b.traffic - a.traffic).slice(0, 36);
+  // Google often attaches no news: find it ourselves, keep a trend only when 2+ publishers report on it
+  const MKT = { US: 'en-US', GB: 'en-GB', IN: 'en-IN', CA: 'en-CA', AU: 'en-AU', NG: 'en-US', FR: 'fr-FR', DE: 'de-DE', ES: 'es-ES', MX: 'es-MX', IT: 'it-IT', BR: 'pt-BR', JP: 'ja-JP', KR: 'ko-KR', TR: 'tr-TR', ID: 'en-ID' };
+  for (const g of ranked) {
+    if (g.news.length >= 2) continue;
+    const found = (await bingNews(g.term, MKT[g.countries[0]] || 'en-US')).slice(0, 8);
+    const pubs = new Set();
+    for (const f of found) { const h = hostOf(f.url); if (!h || pubs.has(h)) continue; pubs.add(h); g.news.push(`${f.title} (${f.publisher || h})`); if (!g.link) g.link = f.url; if (pubs.size >= 3) break; }
+    g.pubs = pubs.size;
+  }
+  const list = ranked.filter((g) => g.news.length >= 2).slice(0, 28);
+  log(`  · ${list.length} trends with news from 2+ publishers`);
+  if (!list.length) return;
+  const { out } = await gemini(`Below are today's Google Trends searches from countries around the world, each with the news headline(s) Google attached to it.
+Pick the 18 most newsworthy and safe ones (prefer searches trending in several countries; exclude betting, adult content, private persons and pure gossip).
+For each, write a NEWS SNIPPET in Arabic, English and French: one or two factual sentences that state the news itself, the way a news ticker does — who did what, where, the result.
+Use ONLY the information in the attached headlines; if the headlines are about different unrelated things, skip that trend. Do not invent details. Do NOT write about the search or the trend itself: never use words like "يتصدر", "البحث", "اهتمام", "متابعة واسعة", "trending", "searches", "interest", "tendance", "recherches".
+${list.map((g, i) => `${i + 1}. "${g.term}" [${g.countries.join(',')}] — ${g.news.slice(0, 3).join(' | ')}`).join('\n')}
+Each item MUST repeat the search term exactly as written between quotes above, and its snippet MUST be about that term's own headlines.
+Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')}","ar":"...","en":"...","fr":"..."}]}`);
+  const items = (out.trends || []).map((t) => {
+    const g = list.find((x) => x.term.toLowerCase() === String(t.term || '').trim().toLowerCase());
+    if (!g) return null;
+    return { term: clip(g.term, 80), countries: g.countries.slice(0, 8), category: CATS.includes(t.category) ? t.category : 'world', news: g.link,
+      why: { ar: clip(noOpener(t.ar), 240), en: clip(noOpener(t.en), 240), fr: clip(noOpener(t.fr), 240) } };
+  }).filter((t) => t && t.why.ar).slice(0, 18);
+  if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends written up`); }
 }
+try { await explainTrends(); } catch (e) { log(`  ✗ trends: ${e.message}`); }
 
 // ---------- 2. research and write ----------
 let written = 0;
-for (const [i, s] of (pick.stories || []).slice(0, WANT).entries()) {
+const queue = [...(pick.stories || []).slice(0, WANT), ...(pick.sudan?.topic ? [{ ...pick.sudan, category: 'sudan' }] : []), ...(pick.sports?.topic ? [{ ...pick.sports, category: 'sports' }] : [])];
+for (const [i, s] of queue.entries()) {
   log(`2/3 [${i + 1}] ${s.topic}`);
   const sources = await gatherSources(s);
   if (sources.length < MIN_SOURCES) { log(`  ✗ only ${sources.length} publishers could be read — story skipped (needs ${MIN_SOURCES})`); continue; }
@@ -215,7 +276,7 @@ ${sources.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${x.text}`).j
 Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description of a symbolic editorial illustration for this story (no text, no real people)"}`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
     const cited = used.length >= MIN_SOURCES ? used : sources;
-    const saved = saveArticle({ ...a, description: a.summary, category: CATS.includes(a.category) ? a.category : s.category, sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });
+    const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });
     const file = path.join(ROOT, 'content', 'articles', `${saved.slug}.json`);
     const full = readJson(file, {});
     log('  … illustration');

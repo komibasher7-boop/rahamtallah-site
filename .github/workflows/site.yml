@@ -36,6 +36,7 @@ jobs:
         run: |
           node scripts/fetch-news.mjs
           node scripts/fetch-trends.mjs
+          node scripts/fetch-sections.mjs || true
       - name: AI newsroom (trending stories, cross-checked, illustrated)
         if: github.event_name != 'push'
         timeout-minutes: 25
