@@ -25,5 +25,12 @@
   "topic": "",
   "image": "assets/stories/2026-12-16-google-ai-agents-mcp-gmail-drive-security-e796.webp",
   "image_prompt": "An AI software agent's robotic hand is stopped at a locked glass security barrier guarding a user's email envelopes and cloud file folders. Behind the glass, glowing paper envelopes and folders sit in a dim modern server room. A small hourglass rests beside the lock, suggesting expiring access. An anonymous person, seen from behind, holds a single key card. Cool blue light with warm amber accents, tense, protective mood, photorealistic, no text or logos.",
-  "image_ai": true
+  "image_ai": true,
+  "summary": "فرضت شركة جوجل قيوداً صارمة وبروتوكول MCP على وكلاء الذكاء الاصطناعي التابعين لجهات خارجية للوصول إلى خدمات جيميل ودرايف. تهدف هذه الخطوة إلى حماية خصوصية بيانات المستخدمين والحد من مخاطر الثغرات الأمنية مثل الحقن الخبيث، مع فرض حدود زمنية لتجديد الأذونات لا تتجاوز 30 يوماً.",
+  "key_points": [
+    "إلزام مطوري وكلاء الذكاء الاصطناعي باستخدام خوادم قائمة على بروتوكول MCP للوصول إلى جيميل ودرايف.",
+    "تحديد سقف زمني لأذونات الوصول لا يتجاوز 30 يوماً لإجبار المطورين والمستخدمين على تجديد الثقة دورياً.",
+    "معالجة مخاطر أمنية مثل ثغرات الحقن الخبيث (Prompt Injection) والاطلاع على بيانات شخصية غير متعلقة بالمهمة.",
+    "يفرض هذا القرار تحديات تقنية على المطورين لإعادة هيكلة أدواتهم لتتوافق مع معايير جوجل الصارمة."
+  ]
 }
