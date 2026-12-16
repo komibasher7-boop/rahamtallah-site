@@ -225,5 +225,12 @@
       "name": "العربية",
       "en": "Arabic"
     }
+  ],
+  "storiesPerRun": 3,
+  "researchRunsPerDay": 2,
+  "minSources": 3,
+  "imageModels": [
+    "gemini-3.1-flash-image",
+    "gemini-2.5-flash-image"
   ]
 }

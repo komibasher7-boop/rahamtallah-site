@@ -1,6 +1,6 @@
 // Runs before paint: apply saved theme + language (no flash).
 (function () {
-  var d = document.documentElement;
+  var d = document.documentElement; d.classList.add('js');
   try {
     var qt = /[?&]theme=(light|dark|system)\b/.exec(location.search); if (qt) localStorage.setItem('theme', qt[1]);
     var t = localStorage.getItem('theme');

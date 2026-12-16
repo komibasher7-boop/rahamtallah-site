@@ -166,13 +166,13 @@ export function saveArticle(a, { engine = 'ai', topic = '' } = {}) {
   let slug = `${date}-${slugify(a.slug) || hash(title, 6)}`;
   if (fs.existsSync(path.join(ARTICLES, `${slug}.json`))) slug += `-${hash(title + Date.now(), 4)}`;
   const sources = (Array.isArray(a.sources) ? a.sources : [])
-    .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url) }))
+    .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url), ...(s.publisher ? { publisher: clip(stripHtml(s.publisher), 60) } : {}) }))
     .filter((s) => s.url).slice(0, 12);
   const article = {
     slug, date, updated: new Date().toISOString(), title: clip(title, 140),
     description: clip(stripHtml(a.description || ''), 220),
     tags: (Array.isArray(a.tags) ? a.tags : []).map((t) => clip(stripHtml(t), 30)).filter(Boolean).slice(0, 6),
-    category: ['apps', 'tech', 'trends', 'guide'].includes(a.category) ? a.category : 'tech',
+    category: ['apps', 'tech', 'trends', 'guide', 'world', 'business', 'science', 'culture', 'sports', 'health'].includes(a.category) ? a.category : 'tech',
     body, sources, ai: true, engine, topic,
   };
   writeJson(path.join(ARTICLES, `${slug}.json`), article);
