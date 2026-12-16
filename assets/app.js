@@ -39,6 +39,7 @@
     $$('time[data-rel]').forEach(function (t) {
       var dt = new Date(t.getAttribute('datetime'));
       t.title = dt.toLocaleString(d.lang);
+      if (t.classList.contains('clock')) { t.textContent = dt.toLocaleTimeString(d.lang, { hour: '2-digit', minute: '2-digit' }); return; }
       if (t.classList.contains('hour')) {
         var hh = dt.toLocaleTimeString(d.lang, { hour: 'numeric', minute: '2-digit' });
         t.textContent = dt.toDateString() === todayKey ? hh : dt.toLocaleDateString(d.lang, { weekday: 'long' }) + ' ' + hh;

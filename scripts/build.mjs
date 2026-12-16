@@ -62,6 +62,11 @@ const S = {
   sources: ['المصادر', 'Sources', 'Sources'],
   share: ['مشاركة', 'Share', 'Partager'],
   copied: ['تم نسخ الرابط', 'Link copied', 'Lien copié'],
+  now: ['الآن', 'Now', 'En ce moment'],
+  latest: ['آخر الأخبار', 'Latest', 'En continu'],
+  topTech: ['أبرز أخبار التقنية', 'Top tech stories', 'L’essentiel de la tech'],
+  moreNews: ['المزيد من الأخبار', 'More news', 'Plus d’actus'],
+  analysis: ['تحليل', 'Analysis', 'Analyse'],
   translate: ['ترجمة', 'Translate', 'Traduire'],
   translateTo: ['ترجم إلى', 'Translate to', 'Traduire en'],
   instant: ['ترجمة فورية جاهزة', 'Ready instantly', 'Prête tout de suite'],
@@ -178,6 +183,21 @@ const appsEmpty = () => `<div class="apps-empty"><svg viewBox="0 0 120 120" aria
 
 const articleRow = (a) => `<li><a href="${u(`articles/${a.slug}/`)}"><span class="ar-t">${esc(a.title)}</span><span class="ar-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span></span></a></li>`;
 
+// ---------- portal pieces ----------
+function breaking() {
+  const items = (news.items || []).slice(0, 12);
+  if (!items.length) return '';
+  const row = items.map((n) => `<a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" dir="auto" lang="${esc(n.lang)}">${esc(n.title)}</a>`).join('<i aria-hidden="true"></i>');
+  return `<div class="breaking"><div class="wrap breaking-in"><span class="breaking-l">${T('now')}</span><div class="breaking-track"><div class="breaking-move">${row}<i aria-hidden="true"></i>${row}<i aria-hidden="true"></i></div></div></div></div>`;
+}
+function cover(a) {
+  const h = parseInt(a.slug.replace(/\D/g, '').slice(-3) || '0', 10) % 360;
+  return `<div class="cover" style="--h:${h}" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>`;
+}
+const leadStory = (a) => `<a class="lead-story" href="${u(`articles/${a.slug}/`)}">${cover(a)}<div class="lead-txt"><span class="tag">${T('analysis')}</span><h1>${esc(a.title)}</h1><p>${esc(a.description)}</p><span class="meta">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span></span></div></a>`;
+const newsLead = (n) => `<a class="lead-story" href="${esc(n.link)}" target="_blank" rel="noopener nofollow"><img class="lead-img" src="${esc(n.image)}" alt="" referrerpolicy="no-referrer"><div class="lead-txt"><span class="tag">${esc(n.source)}</span><h1 dir="auto" lang="${esc(n.lang)}">${esc(n.title)}</h1><span class="meta">${time(n.date)}</span></div></a>`;
+const newsCard = (n) => `<article class="ncard"><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow"><div class="ncard-img"><img src="${esc(n.image)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"></div><span class="src">${esc(n.source)}</span><h3 dir="auto" lang="${esc(n.lang)}">${esc(n.title)}</h3></a><footer>${time(n.date)}<button class="tr-mini" data-tr-url="${esc(n.link)}" aria-label="${esc(S.translate[0])}"><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 2.5 7 6 8.5M11 5c-.5 3.5-3 7-7 9"/><path d="m12 21 4.5-10 4.5 10M13.5 18h6"/></svg></button></footer></article>`;
+
 // ---------- translator ----------
 const TR_DIR = path.join(ROOT, 'content', 'translations');
 const RTL = new Set(['ar', 'ur', 'fa', 'he']);
@@ -241,15 +261,19 @@ ${jsonld ? `<script type="application/ld+json">${JSON.stringify(jsonld).replace(
 </head>
 <body data-base="${BASE}" class="${cls}">
 <a class="skip" href="#main">${T('home')}</a>
-<header class="top">
-  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}"><img src="${u('assets/logo.svg')}" width="36" height="36" alt=""><span>${esc(cfg.name)}</span></a>
-  <nav class="nav" aria-label="main">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
+<div class="util"><div class="wrap util-in">
+  <span class="util-date" data-today></span>
   <div class="tools">
     <a class="tool" href="${u('search/')}" aria-label="search"${active === 'search' ? ' aria-current="page"' : ''}><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4-4"/></svg></a>
     <button class="tool" id="langBtn" ${dataT('lang')} aria-label="${esc(S.lang[0])}"><span class="lang-cur">ع</span></button>
     <button class="tool" id="themeBtn" ${dataT('theme')} aria-label="${esc(S.theme[0])}"><svg viewBox="0 0 24 24" class="ic-sys"><circle cx="12" cy="12" r="8"/><path d="M12 4v16a8 8 0 0 0 0-16z" fill="currentColor"/></svg><svg viewBox="0 0 24 24" class="ic-light"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></svg><svg viewBox="0 0 24 24" class="ic-dark"><path d="M19.5 14.5A7.5 7.5 0 1 1 9.5 4.5a6 6 0 0 0 10 10z"/></svg></button>
   </div>
-</header>
+</div></div>
+<header class="mast"><div class="wrap mast-in">
+  <a class="brand" href="${u()}" aria-label="${esc(cfg.name)}"><img src="${u('assets/logo.svg')}" width="52" height="52" alt=""><span class="brand-t"><b>${esc(cfg.name)}</b><small>${TL(cfg.tagline)}</small></span></a>
+</div></header>
+<nav class="sections" aria-label="main"><div class="wrap sections-in">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</div></nav>
+${breaking()}
 <main id="main">
 ${body}
 </main>
@@ -290,42 +314,46 @@ copyDir(path.join(ROOT, 'public'), OUT);
 
 const lead = articles[0];
 
-// HOME
+// HOME — news portal: lead story + latest column, top stories with photos, trends, more news, analyses
+const withImg = (news.items || []).filter((n) => n.image);
+const topStories = [...withImg.filter((n) => n.lang === 'ar').slice(0, 4), ...withImg.filter((n) => n.lang !== 'ar')].slice(0, 8);
+const usedTop = new Set(topStories.map((n) => n.id));
+const moreNews = (news.items || []).filter((n) => !usedTop.has(n.id)).slice(0, 14);
 page({
   path: '', active: 'home', cls: 'home', description: plain(cfg.tagline),
   jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: cfg.name, url: abs(), inLanguage: ['ar', 'en', 'fr'], potentialAction: { '@type': 'SearchAction', target: `${abs('search/')}?q={q}`, 'query-input': 'required name=q' } },
-  body: `<section class="pulse" aria-labelledby="pulse-h">
-  <div class="pulse-head">
-    <h1 id="pulse-h">${T('pulse')}</h1>
-    <p class="pulse-date" data-today></p>
-    <p class="pulse-sub">${T('pulseSub')}</p>
-  </div>
-  ${equalizer()}
-</section>
-${lead ? `<section class="lead">
-  <p class="lead-k">${T('todayArticle')}</p>
-  <a class="lead-a" href="${u(`articles/${lead.slug}/`)}">
-    <h2>${esc(lead.title)}</h2>
-    <p>${esc(lead.description)}</p>
-    <span class="lead-m">${time(lead.updated || lead.date)}<span>${minutes(lead.body)} ${T('minRead')}</span><span class="lead-go">${T('read')}</span></span>
-  </a>
-</section>` : ''}
-${ad('home')}
-<div class="grid">
-  <section class="col-news">
-    ${head('newsLine', 'news/', 'allNews', 'newsSub')}
-    ${timeline(homeNews())}
+  body: `<div class="wrap portal">
+  <section class="front">
+    ${lead ? leadStory(lead) : topStories[0] ? newsLead(topStories[0]) : ''}
+    <aside class="latest">
+      <h2 class="latest-h"><span class="live-dot" aria-hidden="true"></span>${T('latest')}</h2>
+      <ol>${(news.items || []).slice(0, 9).map((n) => `<li><time datetime="${esc(n.date)}" data-rel class="clock">${esc(n.date.slice(11, 16))}</time><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" dir="auto" lang="${esc(n.lang)}">${esc(n.title)}</a></li>`).join('')}</ol>
+      <a class="more" href="${u('news/')}">${T('allNews')}</a>
+    </aside>
   </section>
-  <aside class="col-side">
-    <section class="panel">${head('mostRead')}${wikiBlock(6)}</section>
-    <section class="panel">${head('devTalk', 'trends/', 'allTrends')}${hnBlock(6)}</section>
-  </aside>
-</div>
-<section class="shelf">
-  ${head('apps', apps.length ? 'apps/' : '', 'allApps')}
-  ${apps.length ? `<div class="apps">${apps.slice(0, 8).map(appTile).join('')}</div>` : appsEmpty()}
-</section>
-${articles.length > 1 ? `<section class="archive">${head('articles', 'articles/', 'allArticles')}<ol class="arts">${articles.slice(1, 7).map(articleRow).join('')}</ol></section>` : ''}`,
+  ${ad('home')}
+  <section class="block">
+    ${head('topTech', 'news/', 'allNews')}
+    <div class="cards4">${topStories.slice(lead ? 0 : 1, lead ? 4 : 5).map(newsCard).join('')}</div>
+  </section>
+  <section class="block pulse-block">
+    ${head('pulse', 'trends/', 'allTrends', 'pulseSub')}
+    ${equalizer()}
+  </section>
+  <div class="cols">
+    <section class="block">
+      ${head('moreNews', 'news/', 'allNews')}
+      <div class="cards2">${topStories.slice(lead ? 4 : 5, 8).map(newsCard).join('')}</div>
+      ${timeline(moreNews, { thumbs: true })}
+    </section>
+    <aside class="side">
+      <section class="panel">${head('mostRead')}${wikiBlock(6)}</section>
+      <section class="panel">${head('devTalk')}${hnBlock(6)}</section>
+    </aside>
+  </div>
+  ${articles.length > 1 ? `<section class="block">${head('analysis', 'articles/', 'allArticles')}<ol class="arts">${articles.slice(1, 7).map(articleRow).join('')}</ol></section>` : ''}
+  <section class="block">${head('apps', apps.length ? 'apps/' : '', 'allApps')}${apps.length ? `<div class="apps">${apps.slice(0, 8).map(appTile).join('')}</div>` : appsEmpty()}</section>
+</div>`,
 });
 
 // NEWS
