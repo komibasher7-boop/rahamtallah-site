@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:38:23.389Z",
+  "updated": "2026-12-16T11:11:28.467Z",
   "apps": [
     {
       "id": "VisaSnap",
@@ -23,8 +23,8 @@
       "visible": true,
       "icon": "",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/VisaSnap-latest/VisaSnap.apk",
+      "apkVersionCode": 2,
       "updated": "2026-12-16T10:28:43.491Z",
       "nameEn": "VisaSnap (English)"
     },
@@ -50,8 +50,8 @@
       "visible": true,
       "icon": "assets/apps/scanora.webp",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/Scanora-latest/Scanora.apk",
+      "apkVersionCode": 5,
       "updated": "2026-12-16T10:28:43.049Z",
       "nameEn": "Scanora"
     },
@@ -73,8 +73,8 @@
       "visible": true,
       "icon": "assets/apps/rnote.webp",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/RNote-latest/RNote.apk",
+      "apkVersionCode": 5,
       "updated": "2026-12-16T10:28:42.632Z"
     },
     {
@@ -95,8 +95,8 @@
       "visible": true,
       "icon": "assets/apps/rcode.webp",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/RCode-latest/RCode.apk",
+      "apkVersionCode": 18,
       "updated": "2026-12-16T10:28:41.146Z"
     },
     {
@@ -121,8 +121,8 @@
       "visible": true,
       "icon": "",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/PulseCoach-latest/PulseCoach.apk",
+      "apkVersionCode": 5,
       "updated": "2026-12-16T10:28:41.132Z"
     },
     {
@@ -169,8 +169,8 @@
       "visible": true,
       "icon": "",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/OmniScrollShot-latest/OmniScrollShot.apk",
+      "apkVersionCode": 1,
       "updated": "2026-12-16T10:28:40.692Z",
       "nameEn": "OmniScrollShot"
     },
@@ -196,8 +196,8 @@
       "visible": true,
       "icon": "assets/apps/noor.webp",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/Noor-latest/Noor.apk",
+      "apkVersionCode": 5,
       "updated": "2026-12-16T10:28:39.557Z",
       "nameEn": "Noor"
     },
@@ -250,8 +250,8 @@
       "visible": true,
       "icon": "",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/DocuScanPro-latest/DocuScanPro.apk",
+      "apkVersionCode": 1,
       "updated": "2026-12-16T10:28:39.526Z",
       "nameEn": "DocuScanPro"
     },
@@ -275,8 +275,8 @@
       "visible": true,
       "icon": "assets/apps/apkora.webp",
       "privacy": true,
-      "apk": "",
-      "apkVersionCode": 0,
+      "apk": "https://github.com/komibasher7-boop/rahamtallah-site/releases/download/Apkora-latest/Apkora.apk",
+      "apkVersionCode": 1,
       "updated": "2026-12-16T10:28:39.196Z",
       "nameEn": "Apkora"
     }
