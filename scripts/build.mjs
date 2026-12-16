@@ -93,6 +93,12 @@ const S = {
   translating: ['جارٍ الترجمة…', 'Translating…', 'Traduction…'],
   trFailed: ['تعذّرت الترجمة الآن. تحقّق من الاتصال وحاول مجدداً.', 'Translation failed. Check your connection and try again.', 'Échec de la traduction. Vérifiez la connexion et réessayez.'],
   close: ['إغلاق', 'Close', 'Fermer'],
+  textSmaller: ['تصغير الخط', 'Smaller text', 'Texte plus petit'],
+  textBigger: ['تكبير الخط', 'Bigger text', 'Texte plus grand'],
+  listen: ['استمع', 'Listen', 'Écouter'],
+  pause: ['إيقاف', 'Pause', 'Pause'],
+  toTop: ['إلى الأعلى', 'Back to top', 'Haut de page'],
+  left: ['دقائق متبقية', 'min left', 'min restantes'],
   findLang: ['ابحث عن لغة…', 'Find a language…', 'Chercher une langue…'],
   statStories: ['قصة محللة', 'stories analysed', 'sujets analysés'],
   statTrends: ['موضوعاً رائجاً', 'trending topics', 'tendances suivies'],
@@ -357,12 +363,13 @@ ${body}
 </main>
 <footer class="foot">
   <div class="wrap"><div class="foot-in glass">
-    ${signature(true)}
+    <a class="fsig" href="${u('about/')}" aria-label="RAHAMTALLAH" dir="ltr"><img src="${u('assets/logo.svg')}" width="64" height="64" alt=""><span class="fsig-name">RAHAMTALLAH</span></a>
     <p class="foot-tag">${TL(cfg.tagline)}</p>
-    <nav>${[['about/', 'about'], ['contact/', 'contact'], ['privacy/', 'privacy'], ['terms/', 'terms']].map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}<a href="${u('feed.xml')}">RSS</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
+    <nav>${[['about/', 'about'], ['contact/', 'contact'], ['privacy/', 'privacy'], ['terms/', 'terms']].map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
     <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
   </div></div>
 </footer>
+<div class="dock glass" aria-label="reader">${cls === 'reading' ? `<button class="dock-b" data-fs="-1" aria-label="${esc(S.textSmaller[0])}">A−</button><button class="dock-b" data-fs="1" aria-label="${esc(S.textBigger[0])}">A+</button><span class="dock-left" aria-live="off"><b></b> ${T('left')}</span>` : ''}<button class="dock-b top" data-top aria-label="${esc(S.toTop[0])}"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle class="ring-v" cx="20" cy="20" r="17" pathLength="100"/></svg><svg viewBox="0 0 24 24"><path d="m6 14 6-6 6 6"/></svg></button></div>
 <div class="toast glass" id="toast" role="status" aria-live="polite">${T('copied')}</div>
 ${translator()}
 <script src="${u(`assets/app.js?v=${V}`)}" defer></script>
@@ -467,7 +474,7 @@ for (const a of articles) {
       <h1 class="mega split">${esc(a.title)}</h1>
       <p class="post-d">${esc(summaryOf(a))}</p>
       <p class="post-m">${time(a.updated || a.date)}<span>${minutes(a.body)} ${T('minRead')}</span>${badge(a)}</p>
-      <p class="post-act"><button class="pillbtn" data-tr-article><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 2.5 7 6 8.5M11 5c-.5 3.5-3 7-7 9"/><path d="m12 21 4.5-10 4.5 10M13.5 18h6"/></svg>${T('translate')}</button><button class="pillbtn ghost" data-share>${T('share')}</button></p>
+      <p class="post-act"><button class="pillbtn ghost" data-listen ${LANGS.map((l, i) => `data-play-${l}="${esc(S.listen[i])}" data-stop-${l}="${esc(S.pause[i])}"`).join(' ')}><svg viewBox="0 0 24 24" class="ic-play"><path d="M11 5 6 9H3v6h3l5 4zM15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg><svg viewBox="0 0 24 24" class="ic-stop"><path d="M8 5v14M16 5v14"/></svg><span class="lbl">${T('listen')}</span></button><button class="pillbtn" data-tr-article><svg viewBox="0 0 24 24"><path d="M4 5h9M8.5 3v2M6 5c0 4 2.5 7 6 8.5M11 5c-.5 3.5-3 7-7 9"/><path d="m12 21 4.5-10 4.5 10M13.5 18h6"/></svg>${T('translate')}</button><button class="pillbtn ghost" data-share>${T('share')}</button></p>
     </div>
   </header>
   <div class="post-body glass">

@@ -429,3 +429,62 @@
     upd();
   }
 })();
+
+// ================= reader comfort =================
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var root = document.documentElement;
+
+  // text size, remembered on this device
+  var fs = parseFloat(localStorage.getItem('fs') || '1');
+  var setFs = function (v) { fs = Math.min(1.4, Math.max(0.85, Math.round(v * 100) / 100)); root.style.setProperty('--fs', fs); try { localStorage.setItem('fs', fs); } catch (e) {} };
+  setFs(fs);
+  $$('[data-fs]').forEach(function (b) { b.addEventListener('click', function () { setFs(fs + 0.075 * +b.getAttribute('data-fs')); }); });
+
+  // floating dock: shows after the first screen; ring = how far you have read; minutes left on articles
+  var dock = $('.dock'), top = $('[data-top]'), left = $('.dock-left b'), prose = $('.prose');
+  var words = prose ? prose.textContent.trim().split(/\s+/).length : 0;
+  var busy = false;
+  var upd = function () {
+    busy = false;
+    var max = document.documentElement.scrollHeight - innerHeight, p = max > 0 ? scrollY / max : 0;
+    if (dock) dock.classList.toggle('show', scrollY > innerHeight * 0.6);
+    if (top) top.style.setProperty('--p', Math.round(p * 100));
+    if (left && prose) {
+      var r = prose.getBoundingClientRect(), done = Math.min(1, Math.max(0, (innerHeight * 0.5 - r.top) / r.height));
+      left.textContent = Math.max(0, Math.ceil(words * (1 - done) / 200)).toLocaleString(root.lang === 'ar' ? 'ar' : 'en');
+    }
+  };
+  addEventListener('scroll', function () { if (!busy) { busy = true; requestAnimationFrame(upd); } }, { passive: true });
+  addEventListener('resize', upd); upd();
+  if (top) top.addEventListener('click', function () { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+
+  // listen to the article (the device's own voice), paragraph by paragraph, highlighting what is read
+  var btn = $('[data-listen]');
+  if (btn) {
+    if (!('speechSynthesis' in window)) { btn.hidden = true; return; }
+    var queue = [], idx = 0, playing = false;
+    var label = function () { var l = root.lang; $('.lbl', btn).textContent = btn.getAttribute('data-' + (playing ? 'stop' : 'play') + '-' + l); btn.classList.toggle('on', playing); };
+    var mark = function (el) { $$('.reading-now').forEach(function (e) { e.classList.toggle('reading-now', false); }); if (el) { el.classList.add('reading-now'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } };
+    var voiceFor = function (lang) { var v = speechSynthesis.getVoices(); return v.filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(lang) === 0; })[0] || null; };
+    var speak = function () {
+      if (!playing) return;
+      if (idx >= queue.length) { playing = false; idx = 0; mark(null); label(); return; }
+      var el = queue[idx], lang = (el.getAttribute('lang') || el.closest('[lang]').getAttribute('lang') || 'ar').slice(0, 2);
+      var u = new SpeechSynthesisUtterance(el.textContent);
+      u.lang = lang; var v = voiceFor(lang); if (v) u.voice = v; u.rate = 1;
+      u.onend = function () { idx++; speak(); };
+      u.onerror = function () { idx++; speak(); };
+      mark(el.closest('.prose') ? el : null);
+      speechSynthesis.speak(u);
+    };
+    btn.addEventListener('click', function () {
+      if (playing) { playing = false; speechSynthesis.cancel(); mark(null); label(); return; }
+      queue = [$('.post-h h1'), $('.post-d')].concat($$('.kp-box .kp li'), $$('.prose > p, .prose > h2, .prose > h3, .prose > ul > li, .prose > ol > li, .prose > blockquote')).filter(Boolean);
+      playing = true; label(); speechSynthesis.cancel(); speak();
+    });
+    addEventListener('pagehide', function () { speechSynthesis.cancel(); });
+    new MutationObserver(label).observe(root, { attributes: true, attributeFilter: ['lang'] });
+  }
+})();

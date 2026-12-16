@@ -372,3 +372,37 @@ html:not(.js) .reveal,html:not(.js) .split .w{opacity:1;translate:none;filter:no
 .pillbtn:hover{scale:1.04;box-shadow:0 14px 30px -10px var(--accent)}
 .pillbtn.ghost{background:var(--glass-2);color:var(--text);border:1px solid var(--glass-b);box-shadow:none}
 .pillbtn svg{width:20px;height:20px}
+
+/* footer logo: same mark as the top bar, the name opens and closes */
+.fsig{display:inline-flex;align-items:center;gap:0;direction:ltr;font:900 clamp(1.5rem,4.4vw,2.6rem)/1 var(--f-display);letter-spacing:.16em}
+.fsig img{width:clamp(52px,8vw,72px);height:auto;border-radius:22%;box-shadow:0 14px 34px -14px var(--accent);animation:fsigMark 8s cubic-bezier(.6,0,.2,1) infinite}
+.fsig-name{display:inline-block;max-width:0;overflow:hidden;white-space:nowrap;opacity:0;padding-inline-start:0;background:linear-gradient(110deg,var(--text) 30%,var(--accent) 50%,var(--live) 60%,var(--text) 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:fsigOpen 8s cubic-bezier(.6,0,.2,1) infinite}
+@keyframes fsigOpen{0%,12%{max-width:0;opacity:0;padding-inline-start:0;filter:blur(8px);background-position:100% 0}34%,78%{max-width:12em;opacity:1;padding-inline-start:.45em;filter:blur(0);background-position:0 0}94%,100%{max-width:0;opacity:0;padding-inline-start:0;filter:blur(8px);background-position:100% 0}}
+@keyframes fsigMark{0%,12%{rotate:-8deg;scale:.92}30%,80%{rotate:0deg;scale:1}96%,100%{rotate:-8deg;scale:.92}}
+
+/* reader comfort */
+:root{--fs:1}
+.prose,.kp-box,.post-d{font-size:calc(1em * var(--fs))}
+.prose{line-height:1.95;max-width:68ch;margin-inline:auto}
+.prose p{margin:0 0 1.1em}
+.dock{position:fixed;z-index:45;bottom:max(16px,env(safe-area-inset-bottom));inset-inline-end:16px;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;opacity:0;translate:0 20px;pointer-events:none;transition:opacity .35s,translate .45s cubic-bezier(.2,.9,.25,1)}
+.dock.show{opacity:1;translate:0 0;pointer-events:auto}
+.dock-b{position:relative;display:grid;place-items:center;min-width:42px;height:42px;border-radius:999px;border:0;background:transparent;cursor:pointer;font-weight:900;font-size:.95rem;transition:background .2s}
+.dock-b:hover{background:var(--glass-2)}
+.dock-b .ring{position:absolute;inset:0;width:42px;height:42px;rotate:-90deg}
+.dock-b .ring circle{fill:none;stroke:var(--line);stroke-width:3}
+.dock-b .ring .ring-v{stroke:var(--accent);stroke-dasharray:100;stroke-dashoffset:calc(100 - var(--p,0));stroke-linecap:round;transition:stroke-dashoffset .15s}
+.dock-left{padding-inline:8px 4px;font-size:.82rem;color:var(--muted);white-space:nowrap}
+.dock-left b{color:var(--text)}
+[data-listen] .ic-stop,[data-listen].on .ic-play{display:none}
+[data-listen].on .ic-stop{display:inline}
+[data-listen].on{background:var(--accent);color:#fff}
+.prose .reading-now{background:color-mix(in oklch,var(--accent) 16%,transparent);border-radius:8px;box-shadow:0 0 0 6px color-mix(in oklch,var(--accent) 16%,transparent);transition:background .3s}
+@media (prefers-reduced-transparency:reduce){.glass,.bar,.dock{background:var(--glass-2);-webkit-backdrop-filter:none;backdrop-filter:none}#sky{display:none}}
+@media (prefers-reduced-motion:reduce){.fsig img,.fsig-name{animation:none;max-width:12em;opacity:1;padding-inline-start:.45em;filter:none}}
+/* images ease in as they scroll into view */
+@supports (animation-timeline:view()){
+  .story-img img{animation:imgIn linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+  @keyframes imgIn{from{scale:1.18;filter:saturate(.4) blur(2px)}to{scale:1;filter:none}}
+}
+@media (prefers-reduced-motion:reduce){.story-img img{animation:none}}
