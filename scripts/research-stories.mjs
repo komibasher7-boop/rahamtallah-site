@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
+import { renderImage, scenePrompt } from './illustrate.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash } from './lib.mjs';
 
 const cfg = config();
@@ -116,59 +117,14 @@ async function gatherSources(story) {
 }
 
 // ---------- images ----------
-async function makeImage(prompt, slug) {
-  const dir = path.join(ROOT, 'assets', 'stories');
-  fs.mkdirSync(dir, { recursive: true });
-  const out = path.join(dir, `${slug}.webp`);
-  const full = `${prompt}. Conceptual editorial illustration in a modern 3D glass style, symbolic objects only, cinematic lighting, vivid violet, blue and teal palette, clean composition, 16:9. Absolutely no text, no letters, no words, no logos, no faces, no people.`;
-  // width/height of a PNG or JPEG buffer
-  const dims = (b) => {
-    if (b[0] === 0x89) return [b.readUInt32BE(16), b.readUInt32BE(20)];
-    for (let i = 2; i < b.length - 9;) {
-      if (b[i] !== 0xff) { i++; continue; }
-      const m = b[i + 1], len = b.readUInt16BE(i + 2);
-      if (m >= 0xc0 && m <= 0xcf && ![0xc4, 0xc8, 0xcc].includes(m)) return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
-      i += 2 + len;
-    }
-    return null;
-  };
-  const toWebp = (buf, cropBottom = 0) => {
-    const tmp = path.join(dir, `${slug}.tmp`);
-    fs.writeFileSync(tmp, buf);
-    try {
-      const d = dims(buf);
-      const crop = d && cropBottom ? ['-crop', '0', '0', String(d[0]), String(Math.floor(d[1] * (1 - cropBottom)))] : [];
-      execFileSync('cwebp', ['-quiet', '-q', '80', ...crop, '-resize', '1280', '0', tmp, '-o', out]);
-      fs.rmSync(tmp);
-      return fs.statSync(out).size > 2000 ? `assets/stories/${slug}.webp` : '';
-    } catch { fs.rmSync(tmp, { force: true }); fs.rmSync(out, { force: true }); return ''; }
-  };
-  for (const model of IMAGE_MODELS) for (const key of KEYS) {
-    if (dead.has(`${key}|${model}`)) continue;
-    try {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ contents: [{ parts: [{ text: full }] }], generationConfig: { responseModalities: ['IMAGE'], imageConfig: { aspectRatio: '16:9' } } }),
-        signal: AbortSignal.timeout(120000),
-      });
-      if (!r.ok) { dead.add(`${key}|${model}`); continue; }
-      const part = ((await r.json()).candidates?.[0]?.content?.parts || []).find((p) => p.inlineData);
-      if (part) { const f = toWebp(Buffer.from(part.inlineData.data, 'base64')); if (f) return f; }
-    } catch {}
-  }
-  // free fallback: Pollinations at 1280x768, cropped to 1280x720 to drop its corner mark
-  try {
-    const r = await fetch(`https://image.pollinations.ai/prompt/${encodeURIComponent(full.slice(0, 600))}?width=1280&height=768&nologo=true&model=flux&seed=${parseInt(hash(slug, 6), 16)}`, { signal: AbortSignal.timeout(150000) });
-    if (r.ok && /image/.test(r.headers.get('content-type') || '')) { const f = toWebp(Buffer.from(await r.arrayBuffer()), 0.07); if (f) return f; }
-  } catch (e) { log(`  · image: ${e.message}`); }
-  return ''; // the build draws generated cover art instead
-}
+// Faithful photo-style cover, light WebP (shared with the phone app and the push workflow).
+const makeImage = (prompt, slug) => renderImage(prompt, slug);
 
 // --illustrate: only (re)make missing illustrations for existing stories
 if (args.includes('--illustrate')) {
   for (const a of listArticles().filter((x) => args.includes('--all') || !x.image || !fs.existsSync(path.join(ROOT, x.image)))) {
     let prompt = a.image_prompt || '';
-    if (!prompt) { try { prompt = (await gemini(`Write one English sentence (max 40 words) describing a symbolic editorial illustration (objects and scenery only, no people, no text) for this news story: ${a.title} — ${a.summary || a.description || ''}`, { json: false })).out.trim(); } catch { prompt = a.topic || 'abstract technology news concept'; } }
+    if (!prompt) prompt = await scenePrompt(a);
     const img = await makeImage(prompt, a.slug);
     if (img) { const f = path.join(ROOT, 'content', 'articles', `${a.slug}.json`); writeJson(f, { ...readJson(f, {}), image: img }); log(`  ✓ ${a.slug}`); }
   }
@@ -273,7 +229,7 @@ Write an ORIGINAL Arabic analysis for Arab readers. Rules:
 
 ${sources.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${x.text}`).join('\n\n')}
 
-Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description of a symbolic editorial illustration for this story (no text, no real people)"}`);
+Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description (60-110 words) of ONE photograph showing exactly this story: the real subject, specific place, exact objects or technology, the action, time of day and mood; no readable text, no logos, no recognizable real person (people only as anonymous figures)"}`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
     const cited = used.length >= MIN_SOURCES ? used : sources;
     const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });

@@ -45,10 +45,14 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
           TOPIC: ${{ github.event.inputs.topic }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
         run: |
           command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null
           if [ -n "$TOPIC" ]; then node scripts/write-article.mjs --force --topic "$TOPIC"; else node scripts/research-stories.mjs; fi
-          node scripts/research-stories.mjs --illustrate || true
+          node scripts/illustrate.mjs --missing --max 6 || true
       - name: Translate articles
         if: github.event_name != 'push'
         env:
@@ -64,6 +68,24 @@ jobs:
           git config user.email "site-bot@users.noreply.github.com"
           git add data content assets/stories
           git diff --cached --quiet || { git commit -m "Site: daily refresh [skip ci]" && git pull --rebase -X ours && git push; }
+      - name: AI cover for new posts (faithful to the content, light WebP)
+        if: github.event_name == 'push'
+        timeout-minutes: 15
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+        run: |
+          command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null
+          node scripts/illustrate.mjs --missing --max 4 || true
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          git add content/articles assets/stories
+          git diff --cached --quiet || { git commit -m "Site: AI covers for new posts [skip ci]" && git pull --rebase -X ours && git push; }
       - name: Build
         run: node scripts/build.mjs
       - uses: actions/upload-pages-artifact@v3
