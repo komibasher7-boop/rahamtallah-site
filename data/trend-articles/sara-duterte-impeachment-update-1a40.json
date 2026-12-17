@@ -83,6 +83,40 @@
       "publisher": "SunStar"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-GT7_UXcTnQNEQuD_Hz3xcoiXZXsmIdD1DwO30WIT5RufsgArFzQWdjF8Djs",
-  "news": "https://www.bbc.com/news/articles/cw24e0pzply8o"
+  "image": "assets/photos/14a9d60c6cc6f4-wide.webp",
+  "news": "https://www.bbc.com/news/articles/cw24e0pzply8o",
+  "photos": [
+    {
+      "file": "assets/photos/14a9d60c6cc6f4.webp",
+      "wide": "assets/photos/14a9d60c6cc6f4-wide.webp",
+      "name": {
+        "en": "Sara Duterte",
+        "ar": "سارة دوتيرتي",
+        "fr": "Sara Duterte"
+      },
+      "id": "Q1491004",
+      "title": "VPSD Official Photo (cropped).jpg",
+      "author": "Office of the Vice President of the Philippines",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:VPSD_Official_Photo_(cropped).jpg",
+      "year": 2022
+    },
+    {
+      "file": "assets/photos/a9ee896ba3def8.webp",
+      "wide": "assets/photos/a9ee896ba3def8-wide.webp",
+      "name": {
+        "en": "Bongbong Marcos",
+        "ar": "بونغ بونغ ماركوس",
+        "fr": "Bongbong Marcos"
+      },
+      "id": "Q983324",
+      "title": "Portrait of President Ferdinand R. Marcos, Jr (cropped).jpg",
+      "author": "Office of the President of the Philippines",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped).jpg",
+      "year": 2023
+    }
+  ]
 }

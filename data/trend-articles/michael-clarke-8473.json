@@ -61,6 +61,41 @@
       "publisher": "Sporting News"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaipwQPi0ngA1endTQtiQphRPyg4SGTZCHcfAdveXv3DaoP9aX2WgFJ8zjuP4",
-  "news": "https://www.smh.com.au/sport/cricket/cannot-get-my-head-around-that-macgill-stunned-by-19-year-drought-swepson-is-set-to-end-20261216-p61mxh.html"
+  "image": "assets/photos/4cb26ab34a0bea-wide.webp",
+  "news": "https://www.smh.com.au/sport/cricket/cannot-get-my-head-around-that-macgill-stunned-by-19-year-drought-swepson-is-set-to-end-20261216-p61mxh.html",
+  "photo_checked": "2026-12-17T11:12:08.135Z",
+  "photos": [
+    {
+      "file": "assets/photos/4cb26ab34a0bea.webp",
+      "wide": "assets/photos/4cb26ab34a0bea-wide.webp",
+      "name": {
+        "en": "Nathan Lyon",
+        "ar": "ناثان ليون",
+        "fr": "Nathan Lyon"
+      },
+      "id": "Q6969217",
+      "title": "RSA vs AUS Day 1 - Nathan Lyon-2 (cropped).jpg",
+      "author": "EGilham",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:RSA_vs_AUS_Day_1_-_Nathan_Lyon-2_(cropped).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/f700b01c9666b3.webp",
+      "wide": "assets/photos/f700b01c9666b3-wide.webp",
+      "name": {
+        "en": "Mitchell Swepson",
+        "ar": "Mitchell Swepson",
+        "fr": "Mitchell Swepson"
+      },
+      "id": "Q21623009",
+      "title": "Mitchell Swepson in motion 25 November, 2026 at the Sydney Cricket Ground.jpg",
+      "author": "Servite et contribuere",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mitchell_Swepson_in_motion_25_November,_2026_at_the_Sydney_Cricket_Ground.jpg",
+      "year": 2026
+    }
+  ]
 }

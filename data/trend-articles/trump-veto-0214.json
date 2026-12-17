@@ -75,6 +75,24 @@
       "publisher": "New York Post"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS8Cg68SMyT8OW03uj-3Pdxt1dB03d0Pnl7llBKlSVEp0OAa3NJHeFwZwtlcWg",
-  "news": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html"
+  "image": "assets/photos/2e81285cdb6f20-wide.webp",
+  "news": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
+  "photos": [
+    {
+      "file": "assets/photos/2e81285cdb6f20.webp",
+      "wide": "assets/photos/2e81285cdb6f20-wide.webp",
+      "name": {
+        "en": "Donald Trump",
+        "ar": "دونالد ترمب",
+        "fr": "Donald Trump"
+      },
+      "id": "Q22686",
+      "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+      "year": 2025
+    }
+  ]
 }

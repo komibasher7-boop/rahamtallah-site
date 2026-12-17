@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { renderImage, scenePrompt } from './illustrate.mjs';
+import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify } from './lib.mjs';
 
 const cfg = config();
@@ -234,7 +235,7 @@ async function writeTrendArticles(items, groups) {
   let n = 0;
   for (const t of items) {
     const slug = trendSlug(t.term), file = path.join(TA_DIR, `${slug}.json`);
-    if (fs.existsSync(file)) { const a = readJson(file, {}); writeJson(file, { ...a, countries: t.countries, why: t.why, summary: t.summary || a.summary, updated: new Date().toISOString() }); continue; }
+    if (fs.existsSync(file)) { const a = readJson(file, {}); writeJson(file, { ...a, countries: t.countries, why: t.why, summary: t.summary || a.summary }); continue; }
     if (n >= MAX) continue;
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
@@ -249,7 +250,8 @@ Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader w
 Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
 Arabic article: 450-750 words, 2-4 "## " subheadings, short paragraphs. Then the SAME article faithfully in English and in French.
 Return JSON only:
-{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"≤200 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used]}
+{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"≤200 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
+${SUBJECT_RULES}
 
 ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 3000)}`).join('\n\n')}`);
       const body = a.body || {};
@@ -263,6 +265,7 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       });
       n++;
       log(`    ✓ ${slug}`);
+      try { await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
   log(`  ✓ ${n} new trend articles`);
@@ -286,14 +289,20 @@ Write an ORIGINAL Arabic analysis for Arab readers. Rules:
 
 ${sources.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${x.text}`).join('\n\n')}
 
-Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description (60-110 words) of ONE photograph showing exactly this story: the real subject, specific place, exact objects or technology, the action, time of day and mood; no readable text, no logos, no recognizable real person (people only as anonymous figures)"}`);
+Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description (60-110 words) of ONE photograph showing exactly this story: the real subject, specific place, exact objects or technology, the action, time of day and mood; no readable text, no logos, no recognizable real person (people only as anonymous figures)","photo_subjects":[]}
+
+${SUBJECT_RULES}`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
     const cited = used.length >= MIN_SOURCES ? used : sources;
     const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });
     const file = path.join(ROOT, 'content', 'articles', `${saved.slug}.json`);
     const full = readJson(file, {});
-    log('  … illustration');
-    const image = await makeImage(a.image_prompt || s.topic, saved.slug);
+    // a story about people or teams shows their real photo; any other story gets an illustration
+    log('  … picture');
+    let real = false;
+    try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`  · photos: ${e.message}`); }
+    Object.assign(full, readJson(file, {}));
+    const image = real ? full.image : await makeImage(a.image_prompt || s.topic, saved.slug);
     Object.assign(full, {
       kind: 'story', summary: clip(stripHtml(a.summary || ''), 420),
       key_points: (a.key_points || []).map((p) => clip(stripHtml(p), 220)).filter(Boolean).slice(0, 5),

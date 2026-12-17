@@ -74,6 +74,41 @@
       "publisher": "Daily Faceoff"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTk77usj6RG6Im1YToK-q-IHQjGai-kSbdZc3kKO4hMc4ksowqGOGqbyqNYK80",
-  "news": "https://www.espn.com/nhl/recap?gameId=401892943"
+  "image": "assets/photos/733b407af35656-wide.webp",
+  "news": "https://www.espn.com/nhl/recap?gameId=401892943",
+  "photo_checked": "2026-12-17T09:46:07.917Z",
+  "photos": [
+    {
+      "file": "assets/photos/733b407af35656.webp",
+      "wide": "assets/photos/733b407af35656-wide.webp",
+      "name": {
+        "en": "Nicolas Roy",
+        "ar": "نيكولا روي",
+        "fr": "Nicolas Roy"
+      },
+      "id": "Q16224877",
+      "title": "Nicolas Roy - October 2024.jpg",
+      "author": "The Kip",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Roy_-_October_2024.jpg",
+      "year": 2024
+    },
+    {
+      "file": "assets/photos/f1d636c780d6dd.webp",
+      "wide": "assets/photos/f1d636c780d6dd-wide.webp",
+      "name": {
+        "en": "Cale Makar",
+        "ar": "كال مكار",
+        "fr": "Cale Makar"
+      },
+      "id": "Q29342308",
+      "title": "Mccann makar during Oct. 22, 2024 Colorado Avalanche at Seattle Kraken game (54091964400).jpg",
+      "author": "Jenn G from Seattle, WA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mccann_makar_during_Oct._22,_2024_Colorado_Avalanche_at_Seattle_Kraken_game_(54091964400).jpg",
+      "year": 2024
+    }
+  ]
 }

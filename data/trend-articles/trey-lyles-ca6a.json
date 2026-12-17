@@ -65,6 +65,29 @@
       "publisher": "Sports Illustrated"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQILbCWW-4liZ6qUZXffpYiOn5cSm0KMWABKpP86SzkGgDZB8o_DqX9qr0mGuY",
-  "news": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/trey-lyles-drops-season-high-21-points-vs-lakers"
+  "image": "assets/photos/13cbf3e74e3847-wide.webp",
+  "news": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/trey-lyles-drops-season-high-21-points-vs-lakers",
+  "photos": [
+    {
+      "file": "assets/photos/13cbf3e74e3847.webp",
+      "wide": "assets/photos/13cbf3e74e3847-wide.webp",
+      "name": {
+        "en": "Anthony Edwards",
+        "ar": "أنتوني إدواردز",
+        "fr": "Anthony Edwards"
+      },
+      "id": "Q60951627",
+      "title": "Anthony Edwards Argentina v Egypt 7 July 2026-069 (cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Anthony_Edwards_Argentina_v_Egypt_7_July_2026-069_(cropped).jpg",
+      "year": 2026,
+      "team": {
+        "en": "Minnesota Timberwolves",
+        "ar": "منيسوتا تمبر ولفز",
+        "fr": "Timberwolves du Minnesota"
+      }
+    }
+  ]
 }

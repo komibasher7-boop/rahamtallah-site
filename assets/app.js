@@ -1,5 +1,5 @@
 // RAHAMTALLAH — theme, menu, languages (3 full site languages + live translation of the whole site into any other),
-// filters, times, share, search, reader comfort, ads. No tracking, no cookies.
+// filters, times, share, search, reader comfort, consent, ads. No tracking without consent.
 (function () {
   'use strict';
   var d = document.documentElement, body = document.body;
@@ -284,16 +284,77 @@
     });
   });
 
-  // ---------- cookies: ask once; "necessary only" = choices kept on the device, no personalised ads ----------
-  var ck = $('#cookie'), consent = get('consent');
-  var showCookie = function () { if (ck) { ck.hidden = false; requestAnimationFrame(function () { ck.classList.add('show'); }); } };
-  if (!consent) setTimeout(showCookie, 900);
-  $$('[data-consent]').forEach(function (b) { b.addEventListener('click', function () { set('consent', b.getAttribute('data-consent')); ck.classList.remove('show'); setTimeout(function () { ck.hidden = true; }, 300); if (window.adsbygoogle) location.reload(); }); });
-  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); showCookie(); }); });
+  // ---------- consent: asked on the first visit, again after 6 months or when the text changes (CV) ----------
+  // Nothing optional runs before a choice. The choice is passed on to Google as Consent Mode v2 signals.
+  var CV = 2, ck = $('#cookie'), opts = $('.ck-opts'), choice = null;
+  try { choice = JSON.parse(get('consent') || 'null'); } catch (e) {}
+  if (!choice || choice.v !== CV || Date.now() - choice.t > 180 * 864e5) choice = null;
+  window.dataLayer = window.dataLayer || [];
+  var gtag = window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  var signals = function (c) { var a = c && c.ads ? 'granted' : 'denied', s = c && c.stats ? 'granted' : 'denied'; return { ad_storage: a, ad_user_data: a, ad_personalization: a, analytics_storage: s, functionality_storage: 'granted', security_storage: 'granted' }; };
+  gtag('consent', 'default', Object.assign({ wait_for_update: 500 }, signals(choice)));
+  gtag('set', 'ads_data_redaction', true);
+  var openCookies = function (full) {
+    if (!ck) return;
+    $$('[data-ck-opt]', ck).forEach(function (i) { i.checked = !!(choice && choice[i.getAttribute('data-ck-opt')]); });
+    custom(!!full);
+    ck.hidden = false; void ck.offsetWidth; ck.classList.add('show');
+  };
+  var custom = function (on) { opts.hidden = !on; $('[data-consent=custom]', ck).hidden = on; $('[data-consent=save]', ck).hidden = !on; };
+  var closeCookies = function () { ck.classList.remove('show'); setTimeout(function () { ck.hidden = true; }, 300); };
+  var choose = function (c) {
+    var before = choice; choice = { v: CV, t: Date.now(), ads: c.ads ? 1 : 0, stats: c.stats ? 1 : 0 };
+    set('consent', JSON.stringify(choice)); gtag('consent', 'update', signals(choice)); closeCookies();
+    // ads already on the page keep the old choice until it reloads
+    if (before && before.ads !== choice.ads && $('script[data-adsense]')) location.reload(); else startAds();
+  };
+  if (ck) ck.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]'); if (!b) return;
+    var k = b.getAttribute('data-consent');
+    if (k === 'custom') return custom(true);
+    choose(k === 'all' ? { ads: 1, stats: 1 } : k === 'none' ? {} : { ads: $('[data-ck-opt=ads]', ck).checked, stats: $('[data-ck-opt=stats]', ck).checked });
+  });
+  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (x) {} openCookies(true); }); });
 
-  // ---------- ads (only when an AdSense account is configured) ----------
-  if (get('consent') !== 'all') { window.adsbygoogle = window.adsbygoogle || []; window.adsbygoogle.requestNonPersonalizedAds = 1; }
-  $$('.adsbygoogle').forEach(function () { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {} });
+  // ---------- ads (only when an AdSense account is configured; never before a choice) ----------
+  // In Europe Google's own certified message asks instead: ours steps aside when it is there.
+  var ADC = body.getAttribute('data-ads'), adsOn = false;
+  var ag = window.adsbygoogle = window.adsbygoogle || [];
+  function loadAds() {
+    if (!ADC || $('script[data-adsense]')) return;
+    if (!choice) ag.pauseAdRequests = 1;
+    ag.requestNonPersonalizedAds = choice && choice.ads ? 0 : 1;
+    var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous'; s.setAttribute('data-adsense', '');
+    s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADC);
+    document.head.appendChild(s);
+  }
+  function startAds(npa) {
+    if (!ADC || adsOn) return; adsOn = true;
+    loadAds();
+    window.adsbygoogle.requestNonPersonalizedAds = npa != null ? npa : choice && choice.ads ? 0 : 1;
+    window.adsbygoogle.pauseAdRequests = 0;
+    var push = function (el) { try { window.adsbygoogle.push({}); } catch (e) {} };
+    $$('.ad ins.adsbygoogle').forEach(push);
+  }
+  function askNow() { if (location.hash !== '#cookies') openCookies(false); }
+  if (location.hash === '#cookies') openCookies(true);
+  if (choice) startAds();
+  else if (!ADC) askNow();
+  else {
+    loadAds();
+    var asked = false, t0 = Date.now();
+    var iv = setInterval(function () {
+      if (choice || asked) return clearInterval(iv);
+      if (window.__tcfapi) {
+        clearInterval(iv); asked = true;
+        window.__tcfapi('addEventListener', 2, function (d2, ok) {
+          if (!ok) return askNow();
+          if (d2.gdprApplies === false) { if (!choice) askNow(); }
+          else if (d2.eventStatus === 'tcloaded' || d2.eventStatus === 'useractioncomplete') startAds(0);   // Google reads the visitor's answer itself
+        });
+      } else if (Date.now() - t0 > 2000) { clearInterval(iv); asked = true; askNow(); }
+    }, 150);
+  }
 
   // ---------- ratings + public comments ----------
   var CU = body.getAttribute('data-cu'), CK = body.getAttribute('data-ck');

@@ -1,0 +1,310 @@
+// Real, freely licensed photos of the people and teams an article is about (players, presidents, artists…).
+// 1. Gemini names the subjects of the article (exact Wikipedia title + who they are).
+// 2. Wikidata confirms the identity; for a team, it gives the team's current best-known players.
+// 3. Wikimedia Commons gives photos with a free licence; Gemini looks at the candidates and picks the clearest.
+// 4. Saved as light WebP in assets/photos/ with author, licence and link (always credited on the page).
+// A real person is never drawn by AI: no suitable photo → the caller falls back to an anonymous illustration.
+// Usage: node scripts/photos.mjs [--max 12] [--minutes 10] [--slug <slug>] [--force] [--dry]   (GEMINI_API_KEY or GEMINI_API_KEYS=a,b,c)
+import fs from 'node:fs';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { ROOT, DATA, ARTICLES, config, readJson, writeJson, listArticles, extractJson, hash, stripHtml, clip, safeUrl } from './lib.mjs';
+
+const cfg = config();
+const PHOTOS = path.join(ROOT, 'assets', 'photos');
+const TA_DIR = path.join(DATA, 'trend-articles');
+const KEYS = () => [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
+const MODELS = cfg.geminiModels || ['gemini-flash-latest'];
+const UA = 'NewsPhotoFinder/1.0 (static site generator; Node.js)';
+const MAX_PHOTOS = 3;
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const say = (...a) => console.log(...a);
+const norm = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').replace(/ø/gi, 'o').replace(/ł/gi, 'l').replace(/ı/g, 'i').toLowerCase();
+
+/** Asked inside the newsroom prompts too, so a new article needs no extra request. */
+export const SUBJECT_RULES = `"photo_subjects": up to 4 public subjects whose PHOTO a newspaper would print with this article, most central first. Each: {"type":"person|team","wiki":"exact title of its English Wikipedia article, with the disambiguation when there is one, e.g. Michael Clarke (cricketer)","what":"who it is in 3-8 English words, e.g. Slovenian basketball player"}.
+- person = a public figure who is central to the story (player, coach, president, artist, executive). In a sports story put the decisive players named in the article first, then the teams.
+- team = a sports club or national team (the women's team when the story is about women's football).
+- NEVER a victim, a suspect, a minor, a private person, the author of an article, or someone only quoted in passing. Historic or dead people only when the story is about them.
+- [] when the story is not about identifiable public people or teams.`;
+
+// ---------- Gemini ----------
+const dead = new Set(), busy = new Set();
+async function gemini(parts) {
+  for (const model of MODELS) for (const key of KEYS()) {
+    if (busy.has(model) || dead.has(`${key}|${model}`)) continue;
+    try {
+      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        body: JSON.stringify({ contents: [{ role: 'user', parts }], generationConfig: { responseMimeType: 'application/json' } }),
+        signal: AbortSignal.timeout(45000),
+      });
+      if (r.status >= 500) { busy.add(model); break; }   // overloaded for every key: next model
+      if (!r.ok) { if ([403, 404, 429].includes(r.status)) dead.add(`${key}|${model}`); continue; }
+      const t = ((await r.json()).candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
+      if (t.trim()) return extractJson(t);
+    } catch (e) { if (e.name === 'TimeoutError') { busy.add(model); break; } }
+  }
+  throw new Error('no text model available');
+}
+
+const textOf = (v) => (typeof v === 'string' ? v : v?.en || v?.ar || '');
+const asArticle = (a) => ({ title: textOf(a.title), summary: textOf(a.summary) || textOf(a.description), body: clip(stripHtml(textOf(a.body)).replace(/\s+/g, ' '), 2200) });
+
+/** Subjects of several articles in one request → array of arrays. */
+export async function findSubjects(list) {
+  const out = await gemini([{ text: `For EACH news article below, return ${SUBJECT_RULES}\nReturn JSON only: {"articles":[{"n":1,"photo_subjects":[…]}]} with one entry per article.\n\n${list.map((a, i) => { const x = asArticle(a); return `ARTICLE ${i + 1}\n${x.title}\n${x.summary}\n${x.body}`; }).join('\n\n')}` }]);
+  return list.map((_, i) => cleanSubjects((out.articles || []).find((x) => Number(x.n) === i + 1)?.photo_subjects));
+}
+export const cleanSubjects = (l) => (Array.isArray(l) ? l : []).filter((s) => s && ['person', 'team'].includes(s.type) && s.wiki).map((s) => ({ type: s.type, wiki: clip(stripHtml(s.wiki), 120), what: clip(stripHtml(s.what || ''), 120) })).slice(0, 4);
+
+// ---------- Wikimedia ----------
+// One polite line for the data services and one for the pictures: requests leave one by one, and when the
+// service asks to slow down (429) everybody waits.
+const line = { data: { next: 0, gap: 900 }, file: { next: 0, gap: 250 } };
+async function turn(q) { for (;;) { const now = Date.now(); if (now >= q.next) { q.next = now + q.gap; return; } await sleep(q.next - now + 5); } }
+async function wiki(url, { accept = 'application/json', timeout = 25000 } = {}) {
+  const host = new URL(url).hostname, q = host.startsWith('upload.') ? line.file : line.data;
+  for (let i = 0; ; i++) {
+    await turn(q);
+    let r;
+    try { r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, signal: AbortSignal.timeout(timeout) }); }
+    catch (e) { if (i >= 2) throw new Error(`${host}: ${e.message}`); continue; }
+    if (r.ok) return r;
+    if (i >= 6 || ![429, 500, 502, 503, 504].includes(r.status)) throw new Error(`${host}: HTTP ${r.status}`);
+    if (r.status === 429) q.gap = Math.min(4000, q.gap * 1.3);
+    q.next = Math.max(q.next, Date.now() + Math.min(60, (Number(r.headers.get('retry-after')) || 4 * (i + 1)) + 1) * 1000);
+  }
+}
+const api = async (host, params) => (await wiki(`https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`)).json();
+
+const entities = new Map(), titles = new Map();
+async function loadEntities(ids) {
+  const want = [...new Set(ids)].filter((x) => x && !entities.has(x));
+  for (let i = 0; i < want.length; i += 50) {
+    const got = (await api('www.wikidata.org', { action: 'wbgetentities', ids: want.slice(i, i + 50).join('|'), props: 'claims|labels|descriptions|sitelinks', languages: 'en|ar|fr|mul' })).entities || {};
+    for (const id of want.slice(i, i + 50)) entities.set(id, got[id] && !('missing' in got[id]) ? shape(id, got[id]) : null);
+  }
+}
+function shape(id, e) {
+  const vals = (p) => (e.claims?.[p] || []).filter((c) => c.rank !== 'deprecated').sort((a, b) => (b.rank === 'preferred') - (a.rank === 'preferred')).map((c) => c.mainsnak?.datavalue?.value).filter(Boolean);
+  const en = e.labels?.en?.value || e.labels?.mul?.value || '';
+  return { id, links: Object.keys(e.sitelinks || {}).length, human: vals('P31').some((v) => v.id === 'Q5'), image: vals('P18')[0] || '', category: vals('P373')[0] || '', desc: e.descriptions?.en?.value || '', name: { en, ar: e.labels?.ar?.value || en, fr: e.labels?.fr?.value || en } };
+}
+const entity = async (id) => { await loadEntities([id]); return entities.get(id); };
+/** Wikipedia title → Wikidata id ('' = no such page, or a list of namesakes). */
+async function loadTitles(names) {
+  const want = [...new Set(names)].filter((x) => !titles.has(x));
+  for (let i = 0; i < want.length; i += 50) {
+    const part = want.slice(i, i + 50), q = (await api('en.wikipedia.org', { action: 'query', titles: part.join('|'), redirects: '1', prop: 'pageprops', ppprop: 'wikibase_item|disambiguation', pplimit: 'max' })).query || {};
+    const step = new Map([...(q.normalized || []), ...(q.redirects || [])].map((r) => [r.from, r.to]));
+    const pages = new Map((q.pages || []).map((g) => [g.title, g.pageprops || {}]));
+    for (const n of part) { let t = n; for (let k = 0; k < 3 && step.has(t); k++) t = step.get(t); const pp = pages.get(t) || {}; titles.set(n, 'disambiguation' in pp ? '' : pp.wikibase_item || ''); }
+  }
+}
+
+const WEAK = new Set(['the', 'and', 'for', 'from', 'former', 'born', 'of', 'in', 'a', 'an', 'player', 'american', 'british', 'english', 'french', 'german', 'italian', 'spanish', 'australian', 'canadian', 'indian', 'brazilian', 'turkish', 'dutch']);
+const shared = (a, b) => { const w = (s) => new Set(norm(s).split(/[^a-z0-9]+/).filter((x) => x.length > 2)); const A = w(a), B = w(b); return [...A].filter((x) => B.has(x)); };
+
+/** The Wikidata item of a subject, or null when its identity is not certain. */
+async function resolve(s) {
+  await loadTitles([s.wiki]);
+  const id = titles.get(s.wiki);
+  if (id) {
+    const e = await entity(id);
+    if (e && (s.type === 'person') === e.human) return { ...e, sure: e.links >= 30 || shared(s.what, e.desc).some((w) => !WEAK.has(w)) };   // not sure → the photo editor below must confirm it
+  }
+  const name = s.wiki.replace(/\s*\(.*\)$/, '');
+  const hits = (await api('www.wikidata.org', { action: 'wbsearchentities', search: name, language: 'en', limit: '6' })).search || [];
+  for (const h of hits) {
+    if (norm(h.label) !== norm(name) && norm(h.match?.text) !== norm(name)) continue;
+    if (!shared(s.what, h.description || '').some((w) => !WEAK.has(w))) continue;   // a namesake is worse than no photo
+    const e = await entity(h.id);
+    if (e && (s.type === 'person') === e.human) return { ...e, sure: true };
+  }
+  return null;
+}
+
+/** Best-known players who are in the team today (Wikidata: joined recently, no end date, no later club). */
+async function squad(teamId, n = 4) {
+  const since = `${new Date().getUTCFullYear() - 7}-01-01T00:00:00Z`;
+  const q = `SELECT ?p ?sl WHERE { ?p p:P54 ?st . ?st ps:P54 wd:${teamId} ; pq:P580 ?start . FILTER(?start > "${since}"^^xsd:dateTime) FILTER NOT EXISTS { ?st pq:P582 ?end } FILTER NOT EXISTS { ?p wdt:P570 ?d } FILTER NOT EXISTS { ?p p:P54 ?o . ?o ps:P54 ?ot ; pq:P580 ?os . FILTER(?ot != wd:${teamId} && ?os > ?start) } ?p wdt:P18 ?img ; wikibase:sitelinks ?sl . } ORDER BY DESC(?sl) LIMIT 12`;
+  const j = await (await wiki(`https://query.wikidata.org/sparql?format=json&query=${encodeURIComponent(q)}`, { accept: 'application/sparql-results+json', timeout: 40000 })).json();
+  return [...new Set((j.results?.bindings || []).map((b) => b.p.value.split('/').pop()))].slice(0, n);
+}
+
+const FREE = /^(cc0|cc[ -]by([ -]sa)?([ -]\d|$)|public domain|pd\b|no restrictions)/i;
+const STATUE = /\b(statue|sculpt\w*|bust|bronze|monument|memorial|wax|mural|figurine|cosplay\w*|impersonator|lookalike)\b/i;
+const NOT_PHOTO = /signature|autogra|logo|statue|wax|mural|graffiti|jersey|shirt|trophy|grave|plaque|poster|painting|drawing|cartoon|caricature|puppet|mugshot|mug shot|deepfake|ai[- ]generated|map|stamp|banner|protest|\.(svg|gif|tiff?|webm|pdf)$/i;
+
+async function commons(params, n = 40) {
+  const j = await api('commons.wikimedia.org', { action: 'query', prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280', ...params, ...(params.generator ? { gsrnamespace: '6', gsrlimit: String(n) } : {}) });
+  return (j.query?.pages || []).map((p) => {
+    const i = p.imageinfo?.[0], m = i?.extmetadata || {}, v = (k) => stripHtml(m[k]?.value || '');
+    if (!i) return null;
+    const date = (v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0] || '';
+    return { title: p.title.replace(/^File:/, ''), w: i.width, h: i.height, mime: i.mime, thumb: i.thumburl || i.url, page: i.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year: Number(date) || 0, text: `${p.title} ${v('ImageDescription')}` };
+  }).filter(Boolean);
+}
+
+/** Usable photos of one person, best first (score from shape, age and how surely it shows the person). */
+async function photosOf(e, context, used) {
+  const search = (q) => commons({ generator: 'search', gsrsearch: `filetype:bitmap ${q}`, gsrsort: 'create_timestamp_desc' });
+  const sets = [e.image ? await commons({ titles: `File:${e.image}` }) : [], await search(`haswbstatement:P180=${e.id}`)];
+  if (e.category && sets[1].length < 12) sets.push(await search(`incategory:"${e.category}"`));
+  const last = norm(e.name.en).split(/\s+/).filter((w) => w.length > 2).pop() || '\u0000';
+  const now = new Date().getUTCFullYear(), seen = new Set(), out = [];
+  sets.forEach((list, si) => list.forEach((c) => {
+    const main = si === 0;
+    if (seen.has(c.title) || !/^image\/(jpeg|png|webp)$/.test(c.mime) || c.w < 800 || c.h < 500 || !FREE.test(c.license) || NOT_PHOTO.test(c.title) || STATUE.test(c.text)) return;
+    const ratio = c.w / c.h;
+    if (ratio < 0.55 || ratio > 2.3 || (!main && !norm(c.title).includes(last))) return;
+    seen.add(c.title);
+    const age = c.year ? now - c.year : 8;
+    let score = main ? 4 : 0;
+    score += ratio >= 1.2 && ratio <= 2 ? 2 : ratio >= 0.95 ? 1 : 0;
+    score += age <= 2 ? 3 : age <= 4 ? 2 : age <= 8 ? 0 : -3;
+    score += shared(context, c.text).some((w) => !WEAK.has(w) && !norm(e.name.en).includes(w)) ? 1 : 0;
+    if (/\b(and|with|vs|y|et|und|e|con)\b/i.test(c.title)) score -= 2;
+    if (used.has(c.title)) score -= 2;   // the same picture on every article looks careless
+    out.push({ ...c, score, main });
+  }));
+  return out.sort((a, b) => b.score - a.score);
+}
+
+/** Gemini looks at the candidates: which is the clearest respectful news photo, and where the face is. */
+async function look(groups, article) {
+  const { title, summary } = asArticle(article);
+  const parts = [{ text: `You are the photo editor of a news site. Article: "${title}" — ${summary}\nPeople in the archive:\n${groups.map((g, i) => `PERSON ${i + 1}: ${g.e.name.en} — ${g.e.desc}`).join('\n')}\nIf that description shows a namesake and not the person of the article, answer 0 for this person. Below are candidate photos from a licensed archive, each with the name the archive gives to its subject. For each PERSON choose the one photo that works best in print: the named person is clearly the main subject, a real photograph (never a statue, painting or lookalike), face visible and sharp, dignified, recent, alone rather than in a group, no collage, no big text, nobody else dominating. Use 0 when none is acceptable. Also give the centre of the face in percent of the picture (x from the left, y from the top).\nReturn JSON only: {"picks":[{"person":1,"photo":2,"x":50,"y":30}]}` }];
+  const shots = await Promise.all(groups.flatMap((g, gi) => g.cands.map(async (c, ci) => ({ g, gi, c, ci, r: await wiki(c.thumb.replace(/\/\d+px-/, '/500px-'), { accept: 'image/*' }).catch(() => null) }))));
+  for (const { g, gi, c, ci, r } of shots) {
+    if (!r) continue;
+    parts.push({ text: `PERSON ${gi + 1} (${g.e.name.en}), photo ${ci + 1}${c.year ? `, ${c.year}` : ''}:` }, { inlineData: { mimeType: (r.headers.get('content-type') || 'image/jpeg').split(';')[0], data: Buffer.from(await r.arrayBuffer()).toString('base64') } });
+  }
+  return (await gemini(parts)).picks || [];
+}
+
+const webp = (src, out, args) => { execFileSync('cwebp', ['-quiet', '-q', '80', '-m', '6', '-sharp_yuv', ...args, src, '-o', out]); return fs.statSync(out).size > 4000; };
+
+/** Downloads a photo → assets/photos/<id>.webp, plus a 16:9 version cut around the face for cards and sharing. */
+async function save(c, e, focus) {
+  fs.mkdirSync(PHOTOS, { recursive: true });
+  const id = hash(c.title, 14), rel = `assets/photos/${id}.webp`, wide = `assets/photos/${id}-wide.webp`;
+  const tmp = path.join(PHOTOS, `${id}.tmp`);
+  const scale = Math.min(1, 1280 / c.w), w = Math.round(c.w * scale), h = Math.round(c.h * scale);
+  const portrait = c.w / c.h < 1.3;
+  const fx = Math.min(100, Math.max(0, focus?.x ?? 50)), fy = Math.min(100, Math.max(0, focus?.y ?? (portrait ? 32 : 42)));
+  try {
+    fs.writeFileSync(tmp, Buffer.from(await (await wiki(c.thumb, { accept: 'image/*' })).arrayBuffer()));
+    webp(tmp, path.join(ROOT, rel), portrait && w > 1000 ? ['-resize', '1000', '0'] : []);
+    const cw = Math.min(w, Math.floor(h * 16 / 9)), ch = Math.min(h, Math.floor(w * 9 / 16));
+    const x = Math.round(Math.min(w - cw, Math.max(0, w * fx / 100 - cw / 2))), y = Math.round(Math.min(h - ch, Math.max(0, h * fy / 100 - ch * 0.45)));
+    webp(tmp, path.join(ROOT, wide), ['-crop', String(x), String(y), String(cw), String(ch)]);
+  } finally { fs.rmSync(tmp, { force: true }); }
+  return { file: rel, wide, name: e.name, id: e.id, title: c.title, author: c.author, license: c.license, license_url: c.licenseUrl, source: c.page, year: c.year || undefined };
+}
+
+/** Photos for one article; [] when nobody could be shown with certainty. */
+export async function photosFor(article, subjects, used = new Set()) {
+  const groups = [], ids = new Set(), title = asArticle(article).title;
+  const add = async (e, context) => {
+    if (!e || ids.has(e.id) || groups.length >= MAX_PHOTOS) return false;
+    ids.add(e.id);
+    const cands = await photosOf(e, context, used);
+    const own = cands.find((c) => c.main);
+    if (cands.length > 3) cands.splice(own && cands.indexOf(own) > 2 ? 2 : 3, cands.length, ...(own && cands.indexOf(own) > 2 ? [own] : []));
+    if (cands.length) groups.push({ e, cands });
+    return cands.length > 0;
+  };
+  for (const s of subjects.filter((x) => x.type === 'person')) {
+    const e = await resolve(s);
+    if (!e) { say(`    · ${s.wiki}: identity not certain — skipped`); continue; }
+    if (!await add(e, `${s.what} ${title}`)) say(`    · ${e.name.en}: no free photo`);
+  }
+  const teams = subjects.filter((x) => x.type === 'team');
+  for (const t of teams) {
+    if (groups.length >= MAX_PHOTOS) break;
+    const e = await resolve(t);
+    if (!e) { say(`    · ${t.wiki}: team not found`); continue; }
+    let left = teams.length > 1 ? 1 : 2;
+    const ids12 = await squad(e.id);
+    await loadEntities(ids12);
+    for (const id of ids12) { if (left <= 0) break; const pl = await entity(id); if (pl && await add({ ...pl, sure: true }, e.name.en)) { groups.at(-1).team = e.name; left--; } }
+  }
+  if (!groups.length) return [];
+  const out = [];   // out.retry = something was only temporarily unavailable
+  let picks = [];
+  try { picks = await look(groups, article); } catch (err) { say(`    · photo check: ${err.message}`); out.retry = true; }
+  for (const [gi, g] of groups.entries()) {
+    const p = picks.find((x) => Number(x.person) === gi + 1);
+    if (p && Number(p.photo) === 0) { say(`    · ${g.e.name.en}: no good photo`); continue; }
+    if (!p && !g.e.sure) { say(`    · ${g.e.name.en}: identity not certain — skipped`); continue; }
+    // nobody looked at the pictures: only the one the encyclopedia itself uses for this person is safe
+    const c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
+    if (!c) continue;
+    try { out.push({ ...await save(c, g.e, p && { x: Number(p.x) || 50, y: Number(p.y) || 35 }), ...(g.team ? { team: g.team } : {}) }); used.add(c.title); }
+    catch (err) { say(`    · ${g.e.name.en}: ${err.message.split('\n')[0]}`); }
+  }
+  return out;
+}
+
+export function usedPhotos() {
+  const all = [...listArticles(), ...(fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).map((f) => readJson(path.join(TA_DIR, f), {})) : [])];
+  return new Set(all.flatMap((a) => (a.photos || []).map((p) => p.title)));
+}
+
+/** Finds and saves the photos of one article file; true when it now has a real cover. */
+export async function attachPhotos(file, subjects, used = usedPhotos()) {
+  const a = readJson(file, null);
+  if (!a) return false;
+  const photos = subjects.length ? await photosFor(a, subjects, used) : [];
+  const cur = readJson(file, a);
+  if (photos.length || !photos.retry) cur.photo_checked = new Date().toISOString();   // otherwise the next run tries again
+  if (photos.length) { cur.photos = photos; cur.image = photos[0].wide; delete cur.image_ai; }
+  writeJson(file, cur);
+  return photos.length > 0;
+}
+
+/** Deletes pictures no article uses any more. */
+export function prune() {
+  const live = new Set();
+  const scan = (f) => { const a = readJson(f, {}); if (a.image) live.add(a.image); (a.photos || []).forEach((p) => live.add(p.file).add(p.wide)); };
+  for (const d of [ARTICLES, TA_DIR]) if (fs.existsSync(d)) fs.readdirSync(d).filter((f) => f.endsWith('.json')).forEach((f) => scan(path.join(d, f)));
+  for (const dir of ['photos', 'stories']) {
+    const abs = path.join(ROOT, 'assets', dir);
+    if (fs.existsSync(abs)) for (const f of fs.readdirSync(abs)) if (f.endsWith('.webp') && !live.has(`assets/${dir}/${f}`)) fs.rmSync(path.join(abs, f));
+  }
+}
+
+// ---------- CLI ----------
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  const args = process.argv.slice(2);
+  const val = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : '');
+  if (!KEYS().length) { say('GEMINI key missing — skipping photos.'); process.exit(0); }
+  const deadline = Date.now() + (Number(val('--minutes')) || 10) * 60000;
+  const max = Number(val('--max')) || 12, only = val('--slug');
+  const files = [ARTICLES, TA_DIR].filter((d) => fs.existsSync(d)).flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => path.join(d, f)));
+  const todo = files.map((f) => ({ f, a: readJson(f, {}) })).filter(({ f, a }) => a.title && a.body && (only ? path.basename(f, '.json') === only : args.includes('--force') || !a.photo_checked))
+    .sort((x, y) => String(y.a.updated || y.a.date).localeCompare(String(x.a.updated || x.a.date))).slice(0, max);
+  const used = usedPhotos();
+  let done = 0;
+  for (let i = 0; i < todo.length && Date.now() < deadline; i += 16) {
+    const batch = todo.slice(i, i + 16);
+    let subs;
+    try { subs = await findSubjects(batch.map((x) => x.a)); } catch (e) { say(`✗ subjects: ${e.message}`); break; }
+    if (!args.includes('--dry')) { try { const all = subs.flat().map((x) => x.wiki); await loadTitles(all); await loadEntities(all.map((x) => titles.get(x))); } catch (e) { say(`· ${e.message}`); } }
+    // six articles at a time
+    const jobs = [...batch.entries()];
+    await Promise.all(Array.from({ length: 6 }, async () => { for (let job; Date.now() < deadline && (job = jobs.shift());) await one(job[1].f, subs[job[0]]); }));
+  }
+  async function one(f, list) {
+      const slug = path.basename(f, '.json');
+      say(`• ${slug}: ${list.map((s) => s.wiki).join(', ') || 'no public person or team'}`);
+      if (args.includes('--dry')) return;
+      try { if (await attachPhotos(f, list, used)) { done++; say(`    ✓ ${slug}: ${readJson(f, {}).photos.map((p) => `${p.name.en} (${p.year || '?'}, ${p.license})`).join(' · ')}`); } }
+      catch (e) { say(`    ✗ ${slug}: ${e.message}`); }
+  }
+  if (!args.includes('--dry')) prune();
+  say(`Photos: ${done} of ${todo.length} articles now show real people.`);
+}

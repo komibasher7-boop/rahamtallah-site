@@ -3,13 +3,17 @@
 // Any other language: the whole page is translated live in the browser (assets/app.js).
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash } from './lib.mjs';
+import { execFileSync } from 'node:child_process';
+import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify } from './lib.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
 const BASE_URL = (cfg.domain ? `https://${cfg.domain}` : cfg.baseUrl).replace(/\/$/, '');
 const BASE = new URL(BASE_URL + '/').pathname;
-const ADS = cfg.adsense?.client?.startsWith('ca-pub-') ? cfg.adsense : null;
+// ads: set adsense.client ("ca-pub-…") in config.json → automatic ads; add slots (home, list, article, articleEnd) for fixed places.
+// ADS_PREVIEW=1 node scripts/build.mjs → shows where the ads will be, without Google.
+const PREVIEW = process.env.ADS_PREVIEW === '1';
+const ADS = cfg.adsense?.client?.startsWith('ca-pub-') ? cfg.adsense : PREVIEW ? { client: '', slots: { home: '1', list: '1', article: '1', articleEnd: '1' } } : null;
 const BUILD = new Date().toISOString();
 const EMAIL = cfg.contactEmail || '';
 const WA = String(cfg.contactWhatsapp || '').replace(/[^\d]/g, '');
@@ -115,11 +119,22 @@ const S = {
   writeUs: ['راسلنا على', 'Write to us at', 'Écrivez-nous à'],
   waChat: ['تحدث معنا على واتساب', 'Chat with us on WhatsApp', 'Discutez avec nous sur WhatsApp'],
   gmail: ['راسلنا عبر Gmail', 'Email us with Gmail', 'Écrivez-nous avec Gmail'],
-  cookieTitle: ['ملفات تعريف الارتباط', 'Cookies', 'Cookies'],
-  cookieText: ['نستخدم التخزين على جهازك لحفظ اختياراتك (اللغة والمظهر)، وقد يستخدم شركاؤنا في الإعلانات ملفات تعريف الارتباط لعرض إعلانات مناسبة. يمكنك القبول أو الرفض.', 'We store your choices (language, theme) on your device, and our advertising partners may use cookies to show relevant ads. You can accept or refuse.', 'Nous enregistrons vos choix (langue, thème) sur votre appareil, et nos partenaires publicitaires peuvent utiliser des cookies pour afficher des annonces adaptées. Vous pouvez accepter ou refuser.'],
+  cookieTitle: ['خصوصيتك وملفات تعريف الارتباط', 'Your privacy and cookies', 'Votre vie privée et les cookies'],
+  cookieText: ['نحفظ اختياراتك (اللغة والمظهر) على جهازك ليعمل الموقع. وبموافقتك فقط، قد تُستخدم ملفات تعريف الارتباط للإعلانات المخصّصة وقياس الزيارات.', 'We keep your choices (language, theme) on your device so the site works. Only with your consent, cookies may be used for personalised ads and visit statistics.', 'Nous gardons vos choix (langue, thème) sur votre appareil pour faire fonctionner le site. Avec votre accord seulement, des cookies peuvent servir aux publicités personnalisées et aux statistiques.'],
   cookieAccept: ['قبول الكل', 'Accept all', 'Tout accepter'],
-  cookieRefuse: ['الضروري فقط', 'Necessary only', 'Nécessaires uniquement'],
-  cookieMore: ['التفاصيل', 'Details', 'En savoir plus'],
+  cookieRefuse: ['رفض الكل', 'Reject all', 'Tout refuser'],
+  cookieCustom: ['تخصيص', 'Customise', 'Personnaliser'],
+  cookieSave: ['حفظ اختياري', 'Save my choice', 'Enregistrer mon choix'],
+  cookieMore: ['سياسة الخصوصية', 'Privacy policy', 'Politique de confidentialité'],
+  ckNeed: ['ضرورية', 'Necessary', 'Nécessaires'], ckNeedD: ['اللغة والمظهر وحجم الخط. لا يعمل الموقع جيداً من دونها.', 'Language, theme and text size. The site needs them to work well.', 'Langue, thème et taille du texte. Nécessaires au bon fonctionnement.'],
+  ckAds: ['إعلانات مخصّصة', 'Personalised ads', 'Publicités personnalisées'], ckAdsD: ['إعلانات أقرب لاهتماماتك. عند الرفض تظهر إعلانات عامة فقط.', 'Ads closer to your interests. If refused, only general ads are shown.', 'Des annonces proches de vos centres d’intérêt. En cas de refus, annonces générales uniquement.'],
+  ckStats: ['قياس الزيارات', 'Visit statistics', 'Statistiques de visite'], ckStatsD: ['أرقام مجمّعة تساعدنا على تحسين الموقع.', 'Aggregated numbers that help us improve the site.', 'Des chiffres agrégés qui nous aident à améliorer le site.'],
+  ckAlways: ['دائماً', 'Always on', 'Toujours actifs'],
+  adLabel: ['إعلان', 'Advertisement', 'Publicité'],
+  photo: ['الصورة', 'Photo', 'Photo'], archive: ['أرشيف', 'archive', 'archives'],
+  moreOn: ['المزيد عن', 'More about', 'En savoir plus sur'],
+  topicSub: ['كل ما نشرناه عن', 'Everything we published about', 'Tous nos articles sur'],
+  topics: ['شخصيات في الأخبار', 'People in the news', 'Personnalités à la une'],
   cookieSettings: ['إعدادات ملفات تعريف الارتباط', 'Cookie settings', 'Paramètres des cookies'],
   rateTitle: ['ما رأيك في هذا المقال؟', 'What did you think of this article?', 'Qu’avez-vous pensé de cet article ?'],
   rateThanks: ['شكراً لتقييمك!', 'Thanks for your rating!', 'Merci pour votre note !'],
@@ -196,9 +211,51 @@ function coverSvg(a) {
   const blobs = Array.from({ length: 6 }, (_, i) => `<circle cx="${Math.round(rnd(i) * 1280)}" cy="${Math.round(rnd(i + 9) * 720)}" r="${Math.round(160 + rnd(i + 3) * 260)}" fill="hsl(${(h + i * 34) % 360} 85% ${50 + Math.round(rnd(i + 7) * 16)}%)" opacity="${(0.55 + rnd(i + 11) * 0.4).toFixed(2)}"/>`).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><defs><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h} 70% 24%)"/><stop offset="1" stop-color="hsl(${(h + 60) % 360} 70% 12%)"/></linearGradient></defs><rect width="1280" height="720" fill="url(#g)"/><g filter="url(#b)">${blobs}</g></svg>`;
 }
-const imgOf = (a) => (a.image ? ua(a.image) : ua(`assets/covers/${a.slug}.svg`));
-const absImg = (a) => (a.image ? absA(a.image) : absA('assets/og.png'));
-const img = (a, alt, { eager = false, cls = '' } = {}) => { const [w, h] = imgSize(a); return `<img${cls ? ` class="${cls}"` : ''} src="${imgOf(a)}" alt="${esc(alt)}" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`; };
+/** Photo credit when the cover is a real photograph (scripts/photos.mjs). */
+const coverPhoto = (a) => (a.photos || []).find((p) => p.wide === a.image || p.file === a.image) || null;
+const isLocal = (x) => Boolean(x) && !/^https?:/.test(x);
+// lighter copies for phones (made at build time when cwebp is there)
+const smallCache = new Map();
+function small(rel) {
+  if (!smallCache.has(rel)) {
+    const out = rel.replace(/^assets\/(.*)\.webp$/, 'assets/s/$1.webp');
+    let ok = false;
+    if (out !== rel && fs.existsSync(path.join(ROOT, rel)) && (webpSize(path.join(ROOT, rel)) || [0])[0] > 700) {
+      try { fs.mkdirSync(path.dirname(path.join(OUT, out)), { recursive: true }); execFileSync('cwebp', ['-quiet', '-q', '76', '-m', '4', '-resize', '640', '0', path.join(ROOT, rel), '-o', path.join(OUT, out)]); ok = true; } catch {}
+    }
+    smallCache.set(rel, ok ? out : '');
+  }
+  return smallCache.get(rel);
+}
+const srcset = (rel, sizes) => { const s = small(rel); return s ? ` srcset="${ua(s)} 640w, ${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w" sizes="${sizes}"` : ''; };
+const credit = (p) => `${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`;
+/** Main picture of a page: a tall portrait is shown whole on a blurred copy of itself. */
+function figure(a, alt) {
+  const p = coverPhoto(a);
+  if (!p) return `<figure class="post-fig">${isLocal(a.image) || !a.image ? img(a, alt, { eager: true }) : `<img src="${esc(a.image)}" alt="${esc(alt)}" width="1280" height="720" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">`}${isLocal(a.image) ? `<figcaption>${T('artNote')}</figcaption>` : ''}</figure>`;
+  const [w, h] = webpSize(path.join(ROOT, p.file)) || [1280, 720];
+  const tall = w / h < 1.3;
+  return `<figure class="post-fig real${tall ? ' tall' : ''}"${tall ? ` style="--bg:url('${ua(p.file)}')"` : ''}><div class="pic"><img src="${ua(tall ? p.file : p.wide)}"${srcset(tall ? p.file : p.wide, '(min-width:840px) 780px, 100vw')} alt="${esc(`${PL(p.name)} — ${alt}`)}" width="${tall ? w : 1280}" height="${tall ? h : 720}" fetchpriority="high" decoding="async"></div><figcaption>${credit(p)}</figcaption></figure>`;
+}
+/** The other people of the story, inside the text. */
+function weave(html, a) {
+  const rest = (a.photos || []).filter((p) => p !== coverPhoto(a));
+  if (!rest.length) return html;
+  const parts = html.split(/(?=<h[23]>)/);
+  const out = [];
+  parts.forEach((part, i) => { out.push(part); if (i >= 1 && rest.length) out.push(inline(rest.shift())); });
+  return out.join('') + rest.map(inline).join('');
+}
+const inline = (p) => { const [w, h] = webpSize(path.join(ROOT, p.file)) || [1280, 720]; return `<figure class="in-fig${w / h < 1.3 ? ' tall' : ''}"><img src="${ua(p.file)}"${srcset(p.file, '(min-width:840px) 720px, 100vw')} alt="${esc(PL(p.name))}" width="${w}" height="${h}" loading="lazy" decoding="async"><figcaption>${credit(p)}</figcaption></figure>`; };
+const imgObj = (rel, p) => { const [w, h] = webpSize(path.join(ROOT, rel)) || [1280, 720]; return { '@type': 'ImageObject', url: absA(rel), contentUrl: absA(rel), width: w, height: h, ...(p ? { caption: PL(p.name), creditText: `${p.author} / ${p.license}`, creator: { '@type': 'Person', name: p.author }, copyrightNotice: p.author, ...(p.license_url ? { license: p.license_url } : {}), acquireLicensePage: p.source } : {}) }; };
+const ldImages = (a) => { const p = coverPhoto(a); if (p) return [imgObj(p.wide, p), imgObj(p.file, p)]; return isLocal(a.image) ? [imgObj(a.image)] : [absA('assets/og.png')]; };
+const ldAbout = (a) => ((a.photos || []).length ? { about: a.photos.map((p) => ({ '@type': 'Person', name: PL(p.name), sameAs: `https://www.wikidata.org/wiki/${p.id}` })) } : {});
+// first publication with its hour (older stories only kept the day)
+const pubOf = (a) => a.published || (String(a.updated || '').startsWith(String(a.date)) ? a.updated : a.date);
+
+const imgOf = (a) => (a.image ? (isLocal(a.image) ? ua(a.image) : a.image) : ua(`assets/covers/${a.slug}.svg`));
+const absImg = (a) => (isLocal(a.image) ? absA(a.image) : absA('assets/og.png'));
+const img = (a, alt, { eager = false, cls = '' } = {}) => { const [w, h] = imgSize(a); return `<img${cls ? ` class="${cls}"` : ''} src="${imgOf(a)}" alt="${esc(alt)}" width="${w}" height="${h}"${a.image ? srcset(a.image, cls || eager ? '(min-width:840px) 780px, 100vw' : '(min-width:760px) 380px, 100vw') : ''} ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`; };
 
 // ---------- icons ----------
 const I = {
@@ -230,7 +287,17 @@ const I = {
 // the logo is the R; the rest of the name follows it, letter by letter
 const brand = (cls = '', size = 34, lazy = false) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><img class="spin" src="${ua('assets/logo.svg')}" width="${size}" height="${size}" alt=""${lazy ? ' loading="lazy"' : ''}><span class="wm" aria-hidden="true">ahamtallah</span></a>`;
 const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ['apps/', 'apps']];
-const ad = (slot) => (!ADS || !ADS.slots?.[slot]) ? '' : `<aside class="ad" aria-label="ad"><ins class="adsbygoogle" style="display:block" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(ADS.slots[slot])}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
+const ad = (slot) => {
+  const id = ADS?.slots?.[slot] || (slot === 'articleEnd' ? ADS?.slots?.article : '');
+  if (!id) return '';
+  return `<aside class="ad ad-${slot}" aria-label="${T('adLabel')}"><span class="ad-l">${T('adLabel')}</span>${PREVIEW ? '<div class="ad-demo"></div>' : `<ins class="adsbygoogle" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(id)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`}</aside>`;
+};
+/** Ads inside the text: after the 3rd paragraph, then every 6 paragraphs (3 at most), never next to a heading or picture. */
+const adsInText = (html) => {
+  if (!ADS?.slots?.article) return html;
+  let n = 0, next = 3, put = 0;
+  return html.replace(/<\/p>/g, (m, at) => { n++; if (n < next || put >= 3 || !/^\s*<p>/.test(html.slice(at + 4, at + 20))) return m; put++; next = n + 6; return m + ad('article'); });
+};
 const sh = (k, href = '', moreKey = 'more', sub = '') => `<header class="sh"><div><h2>${T(k)}</h2>${sub ? `<p>${T(sub)}</p>` : ''}</div>${href ? `<a class="more" href="${u(href)}">${T(moreKey)}<span aria-hidden="true">›</span></a>` : ''}</header>`;
 const contactBtns = (big = false) => `<div class="ct${big ? ' ct-big' : ''}">${EMAIL ? `<a class="ct-gm" href="${u('contact/')}" data-mu="${esc(EMAIL.split('@')[0].split('').reverse().join(''))}" data-md="${esc(EMAIL.split('@')[1] || '')}" target="_blank" rel="noopener" aria-label="Gmail" title="${T('gmail')}">${I.gmail}${big ? `<span>${T('gmail')}</span>` : ''}</a>` : ''}${WA_URL ? `<a class="ct-wa" href="${WA_URL}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${I.wa}${big ? `<span>${T('waChat')}</span>` : ''}</a>` : ''}</div>`;
 
@@ -240,9 +307,12 @@ const card = (a, size = '') => {
 <a href="${u(`articles/${a.slug}/`)}"><div class="card-img">${img(a, x.title, { eager: size === 'lead' })}<span class="chip">${catT(a.category)}</span></div>
 <div class="card-b"><h3${at(x)}>${esc(x.title)}</h3>${size === 'mini' ? '' : `<p${at(x)}>${esc(clip(summaryOf(x), size === 'lead' ? 280 : 150))}</p>`}<div class="meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span></div></div></a></article>`;
 };
+const taCard = (ta) => { const ok = Boolean(ta.title?.[L] && ta.body?.[L]), x = ok ? L : 'ar', atr = ok ? '' : ' lang="ar" dir="rtl" data-at'; return `<article class="card" data-cat="${esc(ta.category)}" style="--h:${catOf(ta.category)[3]}">
+<a href="${u(`trends/${ta.slug}/`)}"><div class="card-img">${img(ta, ta.title[x])}<span class="chip">${catT(ta.category)}</span></div>
+<div class="card-b"><h3${atr}>${esc(ta.title[x])}</h3><p${atr}>${esc(clip(ta.description?.[x] || PL(ta.why), 150))}</p><div class="meta">${time(ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span></div></div></a></article>`; };
 const flags = (t) => (t.countries || []).map((c) => `<span class="flag" title="${countryT(c)}">${FLAG[c] || c}</span>`).join('');
 const trendCard = (t, i, full = false) => { const ta = trendArt.get(String(t.term).toLowerCase()); return `<li class="trend" style="--h:${catOf(t.category)[3]}">
-<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${ta ? `<a href="${u(`trends/${ta.slug}/`)}">${esc(t.term)}</a>` : esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
+${ta && isLocal(ta.image) ? `<a class="trend-pic" href="${u(`trends/${ta.slug}/`)}" tabindex="-1" aria-hidden="true">${img(ta, '')}</a>` : ''}<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${ta ? `<a href="${u(`trends/${ta.slug}/`)}">${esc(t.term)}</a>` : esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
 <p class="trend-why">${TL(t.why)}</p>${full && t.summary ? `<p class="trend-sum">${TL(t.summary)}</p>` : ''}
 <div class="trend-f"><span class="flags">${flags(t)}</span>${ta ? `<a class="trend-read" href="${u(`trends/${ta.slug}/`)}">${T('readFull')}<span aria-hidden="true">›</span></a>` : t.news ? `<a class="trend-src" href="${esc(t.news)}" target="_blank" rel="noopener nofollow">${T('source')}${I.ext}</a>` : ''}</div></li>`; };
 const wire = (items, { filter = false } = {}) => `<ol class="wire"${filter ? ' id="wireList"' : ''}>${items.map((n) => `<li class="wire-i" data-lang="${esc(n.lang)}">${n.image ? `<img src="${esc(n.image)}" alt="" width="72" height="72" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}<div><span class="src">${esc(n.source)} · ${time(n.date)}</span><a href="${esc(n.link)}" target="_blank" rel="noopener nofollow" lang="${esc(n.lang)}" dir="auto" data-at>${esc(n.title)}</a></div></li>`).join('')}</ol>`;
@@ -277,7 +347,8 @@ const LANG_LIST = [
 // ---------- layout ----------
 const CSP = [
   "default-src 'self'",
-  `script-src 'self' 'inline-speculation-rules'${ADS ? ' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://fundingchoicesmessages.google.com https://*.google.com https://*.gstatic.com https://*.adtrafficquality.google' : ''}`,
+  // Google's ad code loads from many changing domains, so with ads on any https script is accepted
+  `script-src 'self' 'inline-speculation-rules'${ADS ? " 'unsafe-inline' 'unsafe-eval' https:" : ''}`,
   "style-src 'self' 'unsafe-inline'", "img-src 'self' https: data:", "font-src 'self'",
   `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${COMMUNITY ? ' ' + new URL(COMMUNITY.url).origin : ''}${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
@@ -287,7 +358,7 @@ const asset = (p) => `${ua(p)}?v=${VER[p] ||= hash(fs.readFileSync(path.join(ROO
 const minify = (h) => h.replace(/>\s*\n\s*</g, '><').replace(/\n{2,}/g, '\n');
 const pages = [];   // {path, lang, lastmod, alts, image}
 
-function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '' }) {
+function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '', ads = !noindex }) {
   const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} | ${PL(cfg.tagline)}`;
   const desc = clip(String(description || (typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.[L] || '')), 200);
   const can = canonical || abs(p);
@@ -308,13 +379,14 @@ function page({ path: p, title, description, body, type = 'website', jsonld = []
 <link rel="canonical" href="${can}">
 ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">`).join('')}${altList.includes('ar') ? `<link rel="alternate" hreflang="x-default" href="${abs(p, 'ar')}">` : ''}
 <meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title || cfg.name)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${can}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:locale" content="${LOCALE[L]}">${CORE.filter((l) => l !== L).map((l) => `<meta property="og:locale:alternate" content="${LOCALE[l]}">`).join('')}
-<meta property="og:image" content="${esc(image || absA('assets/og.png'))}"><meta property="og:image:alt" content="${esc(title || cfg.name)}">
+<meta property="og:image" content="${esc(image || absA('assets/og.png'))}">${image && !/og\.png$/.test(image) ? '<meta property="og:image:type" content="image/webp">' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}<meta property="og:image:alt" content="${esc(title || cfg.name)}">
 <meta name="twitter:card" content="summary_large_image">
 ${extraHead}
 ${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
 <meta name="theme-color" content="#0b0a1d" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${ua('assets/logo.svg')}" type="image/svg+xml">
-<link rel="apple-touch-icon" href="${ua('assets/og.png')}">
+<link rel="icon" href="${ua('assets/icon-96.png')}" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="${ua('assets/icon-180.png')}">
 <link rel="manifest" href="${ua('manifest.webmanifest')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('feed.xml')}">
 ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2')}" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${ua('assets/fonts/Cairo-latin.woff2')}" as="font" type="font/woff2" crossorigin>`}
@@ -322,11 +394,10 @@ ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2'
 <link rel="stylesheet" href="${asset('assets/fonts.css')}">
 <link rel="stylesheet" href="${asset('assets/style.css')}">
 <script src="${asset('assets/boot.js')}" data-base="${BASE}"></script>
-<script type="speculationrules">{"prerender":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}}]},"eagerness":"moderate"}],"prefetch":[{"urls":${JSON.stringify(NAV.map(([h]) => u(h)))},"eagerness":"eager"}]}</script>
-${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous"></script>` : ''}
+<script type="speculationrules">{"${ADS ? 'prefetch' : 'prerender'}":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}}]},"eagerness":"moderate"}${ADS ? ',' : '],"prefetch":['}{"urls":${JSON.stringify(NAV.map(([h]) => u(h)))},"eagerness":"eager"}]}</script>
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
-<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
+<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>
@@ -349,7 +420,7 @@ ${body}
     ${contactBtns()}
   </div>
   <nav class="foot-nav" aria-label="${T('sections')}"><h3>${T('sections')}</h3>${NAV.map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}</nav>
-  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#" data-cookie-open>${T('cookieSettings')}</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
+  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
@@ -357,7 +428,7 @@ ${body}
   <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}">${I.search}<span>${T('search')}</span></a></nav>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>
-  <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}</p></section>
+  <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a></p></section>
 </div>
 <div class="sheet" id="langSheet" popover>
   <div class="sheet-h"><h2>${T('lang')}</h2><button class="tool" popovertarget="langSheet" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
@@ -371,7 +442,16 @@ ${body}
 </div>
 <div class="dock" aria-label="reader">${cls === 'reading' ? `<button class="dock-b" data-fs="-1" aria-label="${T('textSmaller')}">A−</button><button class="dock-b" data-fs="1" aria-label="${T('textBigger')}">A+</button>` : ''}<button class="dock-b top" data-top aria-label="${T('toTop')}"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle class="ring-v" cx="20" cy="20" r="17" pathLength="100"/></svg>${I.up}</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite">${T('copied')}</div>
-<div class="cookie" id="cookie" role="dialog" aria-live="polite" aria-label="${T('cookieTitle')}" hidden><p><b>${T('cookieTitle')}</b> ${T('cookieText')} <a href="${u('privacy/')}">${T('cookieMore')}</a></p><div class="cookie-b"><button class="btn ghost" data-consent="necessary">${T('cookieRefuse')}</button><button class="btn" data-consent="all">${T('cookieAccept')}</button></div></div>
+<section class="cookie" id="cookie" role="dialog" aria-labelledby="ckT" hidden>
+  <h2 id="ckT">${T('cookieTitle')}</h2>
+  <p>${T('cookieText')} <a href="${u('privacy/')}">${T('cookieMore')}</a></p>
+  <div class="ck-opts" hidden>
+    <div class="ck-o"><span><b>${T('ckNeed')}</b><small>${T('ckNeedD')}</small></span><em>${T('ckAlways')}</em></div>
+    <label class="ck-o"><span><b>${T('ckAds')}</b><small>${T('ckAdsD')}</small></span><input type="checkbox" role="switch" data-ck-opt="ads"></label>
+    <label class="ck-o"><span><b>${T('ckStats')}</b><small>${T('ckStatsD')}</small></span><input type="checkbox" role="switch" data-ck-opt="stats"></label>
+  </div>
+  <div class="cookie-b"><button class="btn" data-consent="all">${T('cookieAccept')}</button><button class="btn" data-consent="none">${T('cookieRefuse')}</button><button class="btn ghost" data-consent="custom">${T('cookieCustom')}</button><button class="btn" data-consent="save" hidden>${T('cookieSave')}</button></div>
+</section>
 <script src="${asset('assets/app.js')}" defer></script>
 </body>
 </html>`;
@@ -394,7 +474,7 @@ function copyDir(src, dst) {
 }
 
 // ---------- structured data ----------
-const ORG = { '@type': 'Organization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/og.png'), width: 1200, height: 630 }, ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', url: absA('contact/'), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
+const ORG = { '@type': 'Organization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/icon-512.png'), width: 512, height: 512 }, publishingPrinciples: absA('editorial/'), correctionsPolicy: absA('editorial/'), ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', url: absA('contact/'), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
 const crumbs = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url })) });
 const itemList = (list) => ({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 20).map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`articles/${a.slug}/`) })) });
 
@@ -406,6 +486,20 @@ const css = fs.readFileSync(path.join(ROOT, 'assets/style.css'), 'utf8').replace
 write('assets/style.css', css);
 for (const a of articles) if (!a.image) write(`assets/covers/${a.slug}.svg`, coverSvg(a));
 for (const ta of trendArts) if (!ta.image) write(`assets/covers/${ta.slug}.svg`, coverSvg(ta));
+
+// people who appear in at least two stories get their own page (internal links + searches for their name)
+const people = new Map();
+for (const [kind, list] of [['a', articles], ['t', trendArts]]) for (const x of list) for (const p of x.photos || []) {
+  const t = people.get(p.id) || { id: p.id, name: p.name, photo: p, items: [] };
+  t.items.push({ kind, x, at: String(pubOf(x)) });
+  people.set(p.id, t);
+}
+for (const [id, t] of people) {
+  if (t.items.length < 2) { people.delete(id); continue; }
+  t.slug = `${slugify(t.name.en) || id.toLowerCase()}`;
+  t.items.sort((a, b) => b.at.localeCompare(a.at));
+}
+const topicChips = (a) => { const l = (a.photos || []).map((p) => people.get(p.id)).filter(Boolean); return l.length ? `<nav class="chips topic-chips" aria-label="${T('moreOn')}"><b>${T('moreOn')}:</b>${l.map((t) => `<a href="${u(`topics/${t.slug}/`)}">${esc(PL(t.name))}</a>`).join('')}</nav>` : ''; };
 
 const isMain = (a) => !['sudan', 'sports'].includes(a.category);
 const trendTerms = explained.slice(0, 6);
@@ -433,6 +527,7 @@ function buildLang() {
   ${ad('home')}
   ${rest.length > 4 ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${rest.slice(4, 13).map((a) => card(a)).join('')}</div></section>` : ''}
   ${trendTerms.length ? `<section class="block">${sh('trendsTitle', 'trends/', 'allTrends')}<ol class="trends">${trendTerms.map((t, i) => trendCard(t, i)).join('')}</ol></section>` : ''}
+  ${people.size ? `<section class="block">${sh('topics')}<div class="people">${[...people.values()].sort((a, b) => b.items[0].at.localeCompare(a.items[0].at)).slice(0, 12).map((t) => `<a class="person" href="${u(`topics/${t.slug}/`)}"><img src="${ua(small(t.photo.wide) || t.photo.wide)}" alt="" width="640" height="360" loading="lazy" decoding="async"><b>${esc(PL(t.name))}</b></a>`).join('')}</div></section>` : ''}
   ${sectionBlock('sudan', 'sudanNews')}
   ${sectionBlock('sports', 'sportsNews')}
   ${(news.items || []).length ? `<section class="block">${sh('wire', 'news/', 'more', 'wireSub')}<div class="panel">${wire((news.items || []).slice(0, 8))}</div></section>` : ''}
@@ -461,21 +556,30 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
   // old address of the list → news/
   page({ path: 'articles/', title: S.news[LI], noindex: true, canonical: abs('news/'), extraHead: `<meta http-equiv="refresh" content="0;url=${u('news/')}">`, body: `<div class="wrap"><p class="panel"><a href="${u('news/')}">${T('allNews')}</a></p></div>` });
 
+  for (const t of people.values()) {
+    const n = PL(t.name), ttl = `${n} — ${S.latest[LI]}`;
+    page({
+      path: `topics/${t.slug}/`, title: ttl, description: `${S.topicSub[LI]} ${n}: ${t.items.slice(0, 3).map(({ kind, x }) => (kind === 'a' ? loc(x).title : x.title[L] || x.title.ar)).join(' · ')}`, active: 'news', image: absA(t.photo.wide), lastmod: t.items[0].at,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: ttl, url: abs(`topics/${t.slug}/`), inLanguage: L, about: { '@type': 'Person', name: n, image: absA(t.photo.file), sameAs: `https://www.wikidata.org/wiki/${t.id}` } }, crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [n, abs(`topics/${t.slug}/`)]])],
+      body: `<div class="wrap"><header class="ph topic-h"><img src="${ua(t.photo.wide)}"${srcset(t.photo.wide, '160px')} alt="${esc(n)}" width="160" height="90"><div><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${esc(n)}</h1><p class="fine">${T('photo')}: ${credit(t.photo)}</p></div></header>
+<div class="grid g3">${t.items.map(({ kind, x }) => (kind === 'a' ? card(x) : taCard(x))).join('')}</div>${ad('list')}</div>`,
+    });
+  }
+
   for (const a of articles) {
     const x = loc(a);
     const related = articles.filter((r) => r.slug !== a.slug && (r.category === a.category)).concat(articles.filter((r) => r.slug !== a.slug && r.category !== a.category)).slice(0, 3);
     const ok = indexable(a, L);
     const altsA = CORE.filter((l) => indexable(a, l));
     const body = md(x.body);
-    let n = 0;
-    const bodyAd = ADS?.slots?.article ? body.replace(/<\/p>/g, (m) => (++n === 3 ? m + ad('article') : m)) : body;
+    const bodyAd = adsInText(weave(body, a));
     const ready = trLangs(a.slug);
     page({
       path: `articles/${a.slug}/`, title: x.title, description: summaryOf(x), type: 'article', active: 'news', cls: 'reading', image: absImg(a),
       noindex: !ok, canonical: ok ? '' : abs(`articles/${a.slug}/`, 'ar'), alts: altsA, lastmod: a.updated || a.date,
-      extraHead: `<meta property="article:published_time" content="${esc(a.date)}"><meta property="article:modified_time" content="${esc(a.updated || a.date)}"><meta property="article:section" content="${catT(a.category)}">${(a.tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('')}`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(x.title, 110), description: summaryOf(x), image: [absImg(a)], datePublished: a.date, dateModified: a.updated || a.date, inLanguage: x.lang, articleSection: catOf(a.category)[LI], keywords: (a.tags || []).join(', '), author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`articles/${a.slug}/`), isAccessibleForFree: true, citation: (a.sources || []).map((s) => s.url) },
-        crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [x.title, abs(`articles/${a.slug}/`)]])],
+      extraHead: `<meta property="article:published_time" content="${esc(pubOf(a))}"><meta property="article:modified_time" content="${esc(a.updated || a.date)}"><meta property="article:section" content="${catT(a.category)}">${(a.tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('')}`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(x.title, 110), description: summaryOf(x), image: ldImages(a), ...ldAbout(a), thumbnailUrl: absImg(a), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(x.body).split(/\s+/).length, datePublished: pubOf(a), dateModified: a.updated || a.date, inLanguage: x.lang, articleSection: catOf(a.category)[LI], keywords: (a.tags || []).join(', '), author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`articles/${a.slug}/`), isAccessibleForFree: true, citation: (a.sources || []).map((s) => s.url) },
+        crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(a.category)[LI], abs(`news/${a.category || 'tech'}/`)], [x.title, abs(`articles/${a.slug}/`)]])],
       body: `<div class="progress" aria-hidden="true"></div>
 <article class="post" data-slug="${esc(a.slug)}" data-ready="${esc(ready.join(','))}" data-tr-base="${ua(`articles/${a.slug}/t/`)}" data-src="${x.lang}" style="--h:${catOf(a.category)[3]}">
   <div class="wrap post-wrap">
@@ -487,11 +591,13 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
       <div class="post-meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
       <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
-    <figure class="post-fig">${img(a, x.title, { eager: true })}${a.image ? `<figcaption>${T('artNote')}</figcaption>` : ''}</figure>
+    ${figure(a, x.title)}
     <div class="post-body">
       ${x.ok ? '' : `<p class="at-note">${I.tr} ${T('autoTr')}</p>`}
       ${(x.key_points || []).length ? `<section class="kp-box"><h2>${T('keyPoints')}</h2><ul class="kp"${at(x)}>${x.key_points.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>` : ''}
       <div class="prose"${at(x)}>${bodyAd}</div>
+      ${topicChips(a)}
+      ${ad('articleEnd')}
       ${COMMUNITY ? `<section class="rate" data-slug="${esc(a.slug)}" data-thanks="${T('rateThanks')}"><h2>${T('rateTitle')}</h2><div class="stars" role="radiogroup" aria-label="${T('rateTitle')}">${[1, 2, 3, 4, 5].map((n) => `<button role="radio" aria-checked="false" data-star="${n}" aria-label="${n}/5">${I.star}</button>`).join('')}</div><p class="rate-sum"><b class="rate-avg">–</b> <span class="rate-n">0</span> ${T('ratings')}</p></section>` : ''}
       ${(a.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
     </div>
@@ -530,13 +636,12 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
     const ttl = ta.title[x], desc = ta.description?.[x] || PL(ta.summary) || PL(ta.why);
     const atr = ok ? '' : ' lang="ar" dir="rtl" data-at';
     const kp = ta.key_points?.[x] || [];
-    const pic = ta.image ? `<img src="${esc(ta.image)}" alt="${esc(ttl)}" width="1280" height="720" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">` : `<img src="${ua(`assets/covers/${ta.slug}.svg`)}" alt="" width="1280" height="720">`;
     const others = trendArts.filter((o) => o !== ta).slice(0, 6);
     page({
-      path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: ta.image || absA('assets/og.png'),
+      path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: absImg(ta),
       noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: CORE.filter(has), lastmod: ta.updated || ta.date,
       extraHead: `<meta property="article:published_time" content="${esc(ta.date)}"><meta property="article:modified_time" content="${esc(ta.updated || ta.date)}"><meta property="article:section" content="${catT(ta.category)}">`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, image: [ta.image || absA('assets/og.png')], datePublished: ta.date, dateModified: ta.updated || ta.date, inLanguage: x, keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`trends/${ta.slug}/`), isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, image: ldImages(ta), ...ldAbout(ta), thumbnailUrl: absImg(ta), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, datePublished: ta.date, dateModified: ta.updated || ta.date, inLanguage: x, keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`trends/${ta.slug}/`), isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
         crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, abs(`trends/${ta.slug}/`)]])],
       body: `<div class="progress" aria-hidden="true"></div>
 <article class="post" data-src="${x}" style="--h:${catOf(ta.category)[3]}">
@@ -549,12 +654,13 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
       <div class="post-meta">${time(ta.updated || ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span><span>${T('trendingIn')} <span class="flags inline">${flags(ta)}</span></span></div>
       <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
-    <figure class="post-fig">${pic}</figure>
+    ${figure(ta, ttl)}
     <div class="post-body">
       ${ok ? '' : `<p class="at-note">${I.tr} ${T('autoTr')}</p>`}
       ${kp.length ? `<section class="kp-box"><h2>${T('keyPoints')}</h2><ul class="kp"${atr}>${kp.map((k) => `<li>${esc(k)}</li>`).join('')}</ul></section>` : ''}
-      <div class="prose"${atr}>${md(ta.body[x])}</div>
-      ${ad('article')}
+      <div class="prose"${atr}>${adsInText(weave(md(ta.body[x]), ta))}</div>
+      ${topicChips(ta)}
+      ${ad('articleEnd')}
       ${(ta.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${ta.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
     </div>
   </div>
@@ -605,8 +711,8 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 
   }
 
   write(`${PFX[L]}feed.xml`, `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${esc(cfg.name)}</title><link>${abs()}</link><atom:link href="${abs('feed.xml')}" rel="self" type="application/rss+xml"/><description>${TL(cfg.tagline)}</description><language>${L}</language><lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
-${articles.filter((a) => indexable(a, L)).slice(0, 40).map((a) => { const x = loc(a); return `<item><title>${esc(x.title)}</title><link>${abs(`articles/${a.slug}/`)}</link><guid>${abs(`articles/${a.slug}/`)}</guid><pubDate>${new Date(a.updated || a.date).toUTCString()}</pubDate><category>${catT(a.category)}</category><description>${esc(summaryOf(x))}</description><media:content url="${absImg(a)}" medium="image"/></item>`; }).join('\n')}
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>${esc(cfg.name)}</title><link>${abs()}</link><atom:link href="${abs('feed.xml')}" rel="self" type="application/rss+xml"/><atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/><description>${TL(cfg.tagline)}</description><language>${L}</language><lastBuildDate>${new Date().toUTCString()}</lastBuildDate>
+${[...articles.filter((a) => indexable(a, L)).map((a) => { const x = loc(a); return { p: `articles/${a.slug}/`, t: x.title, d: summaryOf(x), at: pubOf(a), c: a.category, i: absImg(a) }; }), ...trendArts.filter((a) => a.title?.[L] && a.body?.[L]).map((a) => ({ p: `trends/${a.slug}/`, t: a.title[L], d: a.description?.[L] || '', at: a.date, c: a.category, i: absImg(a) }))].sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 50).map((a) => `<item><title>${esc(a.t)}</title><link>${abs(a.p)}</link><guid>${abs(a.p)}</guid><pubDate>${new Date(a.at).toUTCString()}</pubDate><category>${catT(a.c)}</category><description>${esc(a.d)}</description><media:content url="${a.i}" medium="image"/></item>`).join('\n')}
 </channel></rss>`);
 }
 
@@ -629,12 +735,15 @@ const xmlEsc = (s) => esc(s);
 const url = (pg) => abs(pg.p, pg.lang);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${String(pg.lastmod).slice(0, 10)}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && pg.p.startsWith('articles/') ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}
+${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(new Date(pg.lastmod)) ? BUILD : new Date(pg.lastmod).toISOString())}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && /^(articles|trends|topics)\/./.test(pg.p) && !/og\.png$/.test(pg.image) ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}
 </urlset>`);
-const fresh = articles.filter((a) => Date.now() - new Date(a.date) < 2 * 864e5);
+const fresh = [
+  ...articles.flatMap((a) => CORE.filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title }))),
+  ...trendArts.flatMap((a) => CORE.filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: a.date, t: a.title[l] }))),
+].filter((a) => Date.now() - new Date(a.at) < 2 * 864e5).sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 1000);
 write('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-${fresh.flatMap((a) => CORE.filter((l) => indexable(a, l)).map((l) => `<url><loc>${xmlEsc(abs(`articles/${a.slug}/`, l))}</loc><news:news><news:publication><news:name>${xmlEsc(cfg.name)}</news:name><news:language>${l}</news:language></news:publication><news:publication_date>${new Date(a.date).toISOString()}</news:publication_date><news:title>${xmlEsc(loc(a, l).title)}</news:title></news:news></url>`)).join('\n')}
+${fresh.map((a) => `<url><loc>${xmlEsc(abs(a.p, a.l))}</loc><news:news><news:publication><news:name>${xmlEsc(cfg.name)}</news:name><news:language>${a.l}</news:language></news:publication><news:publication_date>${new Date(a.at).toISOString()}</news:publication_date><news:title>${xmlEsc(a.t)}</news:title></news:news></url>`).join('\n')}
 </urlset>`);
 write('robots.txt', `User-agent: *\nAllow: /\nDisallow: /search/\n\nSitemap: ${absA('sitemap.xml')}\nSitemap: ${absA('news-sitemap.xml')}\n`);
 write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
@@ -642,8 +751,9 @@ write(`${INDEXNOW_KEY}.txt`, INDEXNOW_KEY);
 const LIVE = new Set(['', 'news/', 'trends/', 'sudan/', 'sports/']);
 const changed = pages.filter((pg) => LIVE.has(pg.p) || Date.now() - new Date(pg.lastmod) < 4 * 3600e3);
 write('indexnow.json', JSON.stringify({ host: new URL(BASE_URL).host, key: INDEXNOW_KEY, keyLocation: absA(`${INDEXNOW_KEY}.txt`), urlList: changed.map(url) }));
-if (ADS) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
-write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', background_color: '#0b0a1d', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/og.png'), sizes: '1200x630', type: 'image/png' }] }));
+write('llms.txt', `# ${cfg.name}\n\n> ${cfg.tagline.en}. Original news analysis in Arabic, English and French, each story checked against several named sources.\n\n## Sections\n${[['News', 'news/'], ['Trending', 'trends/'], ['Sudan', 'sudan/'], ['Sports', 'sports/'], ['Editorial policy', 'editorial/']].map(([n, p]) => `- [${n}](${abs(p, 'en')})`).join('\n')}\n\n## Latest stories\n${articles.filter((a) => indexable(a, 'en')).slice(0, 30).map((a) => `- [${loc(a, 'en').title}](${abs(`articles/${a.slug}/`, 'en')})`).join('\n')}\n`);
+if (ADS?.client) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
+write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', background_color: '#0b0a1d', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }] }));
 write('sw.js', fs.readFileSync(path.join(ROOT, 'scripts', 'sw.js'), 'utf8').replace('__V__', hash(BUILD, 8)).replaceAll('__BASE__', BASE));
 if (cfg.domain) write('CNAME', cfg.domain + '\n');
 write('.nojekyll', '');

@@ -10,4 +10,10 @@ Apps + tech news + today's trends. Static site (zero dependencies) built and dep
 - `.github/workflows/site.yml` — every 3 hours + on every push.
 
 Custom domain: set `domain` in `config.json` (writes `CNAME`), then point DNS to GitHub Pages.
-Ads: set `adsense.client` (`ca-pub-…`) and slot ids once AdSense approves the site — `ads.txt` and the privacy section are generated automatically.
+Ads: set `adsense.client` (`ca-pub-…`) in `config.json` once AdSense approves the site → automatic ads, `ads.txt` and the privacy section appear by themselves. Optional fixed places: `adsense.slots` `home`, `list`, `article`, `articleEnd`. `ADS_PREVIEW=1 node scripts/build.mjs` shows the places without Google. In AdSense, also switch on the European consent message (Privacy & messaging): the site's own panel steps aside where it is shown.
+
+Consent: first visit, then every 6 months (`CV` in `assets/app.js` asks everyone again when raised). `/#cookies` opens the panel. Google Consent Mode v2 signals.
+
+Photos: `scripts/photos.mjs` shows the real people and players of a story from Wikimedia Commons (free licences, credited). Real people are never drawn by AI. People found in two or more stories get a page under `/topics/`.
+
+Search: set `googleVerification` / `bingVerification` in `config.json`, then submit `sitemap.xml` and `news-sitemap.xml`.

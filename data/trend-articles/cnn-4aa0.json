@@ -60,6 +60,41 @@
       "publisher": "cnn.com"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRY5iCCQub3I3cdl_ksiucy6BtR1xiAiJYe1NfeFX7fHdWNc9dPzybb28s5Vuo",
-  "news": "https://www.cnn.com/2026/12/16/politics/trump-corruption-comments-gop-2028"
+  "image": "assets/photos/2e81285cdb6f20-wide.webp",
+  "news": "https://www.cnn.com/2026/12/16/politics/trump-corruption-comments-gop-2028",
+  "photo_checked": "2026-12-17T11:01:44.343Z",
+  "photos": [
+    {
+      "file": "assets/photos/2e81285cdb6f20.webp",
+      "wide": "assets/photos/2e81285cdb6f20-wide.webp",
+      "name": {
+        "en": "Donald Trump",
+        "ar": "دونالد ترمب",
+        "fr": "Donald Trump"
+      },
+      "id": "Q22686",
+      "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
+      "author": "Daniel Torok",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
+      "year": 2025
+    },
+    {
+      "file": "assets/photos/cf90b1c1cab186.webp",
+      "wide": "assets/photos/cf90b1c1cab186-wide.webp",
+      "name": {
+        "en": "Kaitlan Collins",
+        "ar": "كايتلان كولينز",
+        "fr": "Kaitlan Collins"
+      },
+      "id": "Q30302769",
+      "title": "Kaitlan Collins at Tribeca Film Festival 2026-3 (cropped).jpg",
+      "author": "CaseyJNewell",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaitlan_Collins_at_Tribeca_Film_Festival_2026-3_(cropped).jpg",
+      "year": 2026
+    }
+  ]
 }
