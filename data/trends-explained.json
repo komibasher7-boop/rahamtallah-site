@@ -1,337 +1,334 @@
 {
-  "updated": "2026-12-16T22:43:43.778Z",
+  "updated": "2026-12-17T01:51:51.996Z",
   "items": [
     {
-      "term": "arosa vs atlético",
+      "term": "raptors vs spurs",
       "countries": [
-        "IN",
+        "GB",
+        "ID"
+      ],
+      "category": "sports",
+      "news": "https://sports.yahoo.com/general/videos/victor-wembanyama-cleared-play-toronto-003009731.html",
+      "why": {
+        "ar": "تألق فيكتور ويمبانياما بتسجيل 34 نقطة لصالح سان أنطونيو سبيرز بعد حصوله على تصريح طبي للمشاركة أمام تورونتو رابتورز.",
+        "en": "Victor Wembanyama was cleared to play and scored 34 points for the San Antonio Spurs against the Toronto Raptors.",
+        "fr": "Victor Wembanyama a reçu l'autorisation de jouer et a inscrit 34 points pour les Spurs de San Antonio contre les Raptors de Toronto."
+      },
+      "summary": {
+        "ar": "حصل لاعب الارتكاز فيكتور ويمبانياما على موافقة طبية للمشاركة مع سان أنطونيو سبيرز أمام تورونتو رابتورز بعد أن كانت مشاركته موضع شك. وقاد ويمبانياما فريقه في المباراة بتسجيل 34 نقطة وأداء قوي. وسعى رابتورز لتحقيق فوزه الرابع على التوالي في ملعبه قبل اللقاء. ويواصل سبيرز جدول مبارياته المزدحم خارج ملعبه عقب مشاركته في نهائيات كأس الكأس في الدوري الأمريكي للمحترفين.",
+        "en": "San Antonio Spurs center Victor Wembanyama was cleared to play against the Toronto Raptors after being listed as questionable. He recorded 34 points during the game to help lead his team. The Raptors were seeking their fourth consecutive home win prior to the matchup. San Antonio continues a demanding road schedule following their appearance in the NBA Cup finals.",
+        "fr": "Le pivot des Spurs de San Antonio, Victor Wembanyama, a été autorisé à jouer contre les Raptors de Toronto après avoir été incertain. Il a inscrit 34 points durant la rencontre pour guidée son équipe. Les Raptors visaient une quatrième victoire consécutive à domicile avant ce match. San Antonio continue d'enchaîner un calendrier chargé à l'extérieur après sa participation à la Coupe NBA."
+      }
+    },
+    {
+      "term": "thunderbolts",
+      "countries": [
         "FR",
-        "MX",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.infobae.com/espana/agencias/2026/12/16/simeone-alinea-un-once-con-rotaciones-condicionado-por-las-bajas/",
-      "why": {
-        "ar": "يتواجه فريق أتلتيكو مدريد مع نادي أروسا ضمن منافسات دور الـ32 من كأس ملك إسبانيا.",
-        "en": "Atlético de Madrid faces Arosa in the round of 32 of the Copa del Rey tournament.",
-        "fr": "L'Atlético de Madrid affronte l'Arosa lors des seizièmes de finale de la Coupe du Roi."
-      },
-      "summary": {
-        "ar": "يخوض أتلتيكو مدريد مباراة حاسمة في كأس ملك إسبانيا ضد نادي أروسا في فيلاغارثيا دي أروسا. قام المدرب دييغو سيميوني بإجراء تغييرات في التشكيلة الأساسية بسبب الإصابات، مع الدفع بأسماء مثل بوبيل ولو نورماند وهجولماند. يسعى الفريق المدريدي لتحقيق الفوز ومواصلة مشواره في البطولة رغم الغيابات. من جانبه، يعتمد فريق أروسا على تشكيلته الأساسية بقيادة أليكس ري وغابري بالماس لمحاولة إحداث مفاجأة. ستكون المباراة اختباراً لعمق قائمة أتلتيكو وقدرته على التعامل مع ضغوط مباريات الكأس خارج أرضه.",
-        "en": "Atlético de Madrid is playing a decisive Copa del Rey match against Arosa in Vilagarcía de Arousa. Manager Diego Simeone has rotated the squad due to injuries, including players like Pubill, Le Normand, and Hjulmand in the starting eleven. The Madrid side aims to progress in the tournament despite the current fitness challenges. Arosa, led by Gonzalo Fernández, is fielding a familiar starting lineup with Álex Rey and Gabri Palmás in attack. The match serves as a test of Atlético's depth and ability to handle the intensity of cup football away from home.",
-        "fr": "L'Atlético de Madrid dispute un match crucial de Coupe du Roi contre l'Arosa à Vilagarcía de Arousa. L'entraîneur Diego Simeone a procédé à des rotations dans l'effectif en raison de plusieurs blessures, intégrant notamment Pubill, Le Normand et Hjulmand. L'équipe madrilène cherche à poursuivre son parcours dans la compétition malgré ces absences. De son côté, l'Arosa, sous la direction de Gonzalo Fernández, aligne son équipe type avec Álex Rey et Gabri Palmás en attaque pour tenter de créer la surprise. Ce match constitue un test pour la profondeur de banc de l'Atlético et sa capacité à gérer la pression des matchs de coupe à l'extérieur."
-      }
-    },
-    {
-      "term": "psv",
-      "countries": [
-        "BR",
-        "ID",
-        "NG"
-      ],
-      "category": "sports",
-      "news": "https://www.vi.nl/nieuws/bosz-verklaart-duo-pepi-lammers-en-gaat-in-op-stadionplannen-in-eindhoven",
-      "why": {
-        "ar": "حقق فريق آيندهوفن تقدماً سهلاً في كأس هولندا مع التركيز على خطط توسعة ملعبه.",
-        "en": "PSV Eindhoven advanced easily in the Dutch Cup while discussing plans for stadium expansion.",
-        "fr": "Le PSV Eindhoven s'est qualifié facilement en Coupe des Pays-Bas tout en discutant des plans d'agrandissement de son stade."
-      },
-      "summary": {
-        "ar": "نجح نادي آيندهوفن في التأهل بسهولة ضمن منافسات كأس هولندا بعد فوز مريح. خارج الملعب، وافق المجلس المحلي في آيندهوفن على خطط توسعة ملعب فيليبس، وهو ما لاقى ترحيباً كبيراً من المدرب بيتر بوش الذي يرى فيه خطوة ضرورية لمواكبة الأندية الكبرى. على الصعيد الفني، اعتمد بوش على الثنائي بيبي ولامرز في الهجوم، مشدداً على أهمية تكاملهما التكتيكي. يهدف النادي من خلال هذه التوسعة إلى معالجة قوائم الانتظار وزيادة الإيرادات طويلة الأمد. يواصل الفريق تركيزه على التحديات المحلية والقارية القادمة.",
-        "en": "PSV Eindhoven secured an easy victory to advance in the Dutch Cup. Off the pitch, the Eindhoven city council approved plans to expand the Philips Stadion, a move highly welcomed by manager Peter Bosz as a necessary step to keep pace with top European clubs. Tactically, Bosz utilized a duo of Pepi and Lammers in attack, emphasizing their need for coordination. The club aims to address ticket waitlists and increase long-term revenue through the expansion. The team remains focused on upcoming local and continental challenges.",
-        "fr": "Le PSV Eindhoven a obtenu une victoire facile pour se qualifier en Coupe des Pays-Bas. En dehors du terrain, le conseil municipal d'Eindhoven a approuvé les plans d'agrandissement du Philips Stadion, une décision saluée par l'entraîneur Peter Bosz comme une étape essentielle pour suivre le rythme des grands clubs européens. Tactiquement, Bosz a utilisé un duo composé de Pepi et Lammers en attaque, soulignant l'importance de leur coordination. Le club vise à répondre aux listes d'attente et à augmenter ses revenus à long terme grâce à cet agrandissement."
-      }
-    },
-    {
-      "term": "napoli vs fiorentina",
-      "countries": [
-        "IN",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/16-12-2026/napoli-fiorentina-live-risultato-e-gol-in-diretta-coppa-italia.shtml",
-      "why": {
-        "ar": "ودع نابولي بطولة كأس إيطاليا بعد خسارته أمام فيورنتينا بركلات الترجيح في مباراة شهدت أحداثاً ساخنة.",
-        "en": "Napoli was eliminated from the Coppa Italia after losing to Fiorentina on penalties in a heated match.",
-        "fr": "Naples a été éliminé de la Coupe d'Italie après une défaite aux tirs au but contre la Fiorentina lors d'un match intense."
-      },
-      "summary": {
-        "ar": "شهدت مواجهة نابولي وفيورنتينا في كأس إيطاليا دراما كروية انتهت بإقصاء نابولي بنتيجة 5-6 بركلات الترجيح. المباراة تحولت إلى ساحة صراع تضمنت اشتباكات بين اللاعبين أدت إلى طرد ماكتومناي وفيري. اعتمد مدرب نابولي، أليغري، على خطة 3-4-3 غير معتادة، لكن الفريق عانى من أزمة مستمرة في الأداء. تألق حارس مرمى فيورنتينا، دي خيا، في ركلات الترجيح، بينما أضاع لاعبو نابولي فرصاً حاسمة. يواجه الفريق الآن ضغوطاً متزايدة قبل استئناف مباريات الدوري الإيطالي.",
-        "en": "The Napoli versus Fiorentina clash in the Coppa Italia ended in drama with Napoli's elimination via a 5-6 penalty shootout loss. The match turned volatile, featuring an on-field altercation that resulted in red cards for McTominay and Viery. Napoli manager Allegri utilized an unusual 3-4-3 formation as the team continues to struggle with performance issues. Fiorentina goalkeeper De Gea emerged as the hero in the penalty shootout, while Napoli players missed crucial kicks. The team now faces mounting pressure ahead of their return to league action.",
-        "fr": "Le choc entre Naples et la Fiorentina en Coupe d'Italie s'est terminé par l'élimination de Naples après une défaite 5-6 aux tirs au but. Le match a été marqué par une grande tension, incluant une altercation sur le terrain qui a entraîné les cartons rouges de McTominay et Viery. L'entraîneur de Naples, Allegri, a utilisé une formation inhabituelle en 3-4-3 alors que l'équipe traverse une période difficile. Le gardien de la Fiorentina, De Gea, a été le héros de la séance de tirs au but, tandis que les joueurs de Naples ont manqué des occasions décisives."
-      }
-    },
-    {
-      "term": "kaia gerber",
-      "countries": [
-        "US",
         "CA"
       ],
       "category": "culture",
-      "news": "https://people.com/kaia-gerber-lewis-pullman-split-after-nearly-2-years-of-dating-12277960",
+      "news": "https://comicbook.com/movies/news/new-avengers-star-confirms-what-the-thunderbolts-bring-to-doomsday-over-the-og-marvel-heroes-exlcusive/",
       "why": {
-        "ar": "انفصلت عارضة الأزياء كايا جربر عن لويس بولمان بعد علاقة استمرت عامين.",
-        "en": "Model Kaia Gerber has split from Lewis Pullman after dating for nearly two years.",
-        "fr": "Le mannequin Kaia Gerber s'est séparée de Lewis Pullman après près de deux ans de relation."
+        "ar": "أكد الممثل وايات راسل أن فريق \"نيو أفينجرز\" المعروف باسم \"ثاندر بولتس\" سيلعب دوراً رئيسياً في فيلم \"أفينجرز: دومزداي\".",
+        "en": "Actor Wyatt Russell confirmed that the New Avengers team, formerly known as the Thunderbolts, will feature prominently in 'Avengers: Doomsday'.",
+        "fr": "L'acteur Wyatt Russell a confirmé que l'équipe des New Avengers, anciennement nommée Thunderbolts, jouera un rôle clé dans le film 'Avengers: Doomsday'."
       },
       "summary": {
-        "ar": "انفصلت عارضة الأزياء الشهيرة كايا جربر عن الممثل لويس بولمان بعد علاقة استمرت قرابة العامين. وأشارت تقارير إعلامية إلى أن الطرفين قررا إنهاء العلاقة بسبب تباعد المسارات بينهما بمرور الوقت. في غضون ذلك، تداولت وسائل إعلام تقارير غير مؤكدة عن ارتباط محتمل بين جربر ونجم دوري الهوكي الوطني. يُعرف عن جربر حرصها على إبقاء تفاصيل حياتها الشخصية بعيدة عن الأضواء قدر الإمكان، ولم يصدر أي تعليق رسمي من الطرفين حول أسباب الانفصال أو التوجهات المستقبلية.",
-        "en": "Model Kaia Gerber has ended her relationship with actor Lewis Pullman after nearly two years of dating. Media reports suggest that the couple drifted apart, leading to their mutual decision to separate. Simultaneously, reports have circulated regarding a potential new relationship between Gerber and an NHL star. Gerber is known for keeping her private life out of the public eye, and there has been no official statement from either party regarding the specifics of the breakup or future plans.",
-        "fr": "Le mannequin Kaia Gerber a mis fin à sa relation avec l'acteur Lewis Pullman après près de deux ans de fréquentation. Des rapports médiatiques indiquent que le couple s'est éloigné l'un de l'autre, ce qui a conduit à leur décision de se séparer. Parallèlement, des rumeurs ont circulé concernant une possible nouvelle relation entre Gerber et une star de la NHL. Gerber est connue pour garder sa vie privée à l'écart des projecteurs, et aucune déclaration officielle n'a été faite par les deux parties concernant les détails de la rupture."
+        "ar": "تحدث الممثل وايات راسل عن دور فريق \"نيو أفينجرز\" المعروف سابقاً باسم \"ثاندر بولتس\" في الفيلم القادم \"أفينجرز: دومزداي\". وأبرز راسل ديناميكية الفريق الجريئة بين الشخصيات التي يجسدها إلى جانب فلورنس بيو وسيباستيان ستان ودايفيد هاربر. وكانت الحملة التسويقية لفيلم مارفل العام الماضي قد كشفت أن هذا الفريق يمثل النواة الجديدة لأفينجرز. وتتميز شخصيات الفريق بمهارات قتالية بدنية مقارنة بأعضاء الفريق الأصلي. ويواصل عشاق السلسلة إعادة مشاهدة الأفلام السابقة استعداداً للإصدار السينمائي المرتقب.",
+        "en": "Actor Wyatt Russell addressed the role of the New Avengers, formerly known as the Thunderbolts, in the upcoming film 'Avengers: Doomsday'. He highlighted the reckless and distinct group dynamic among characters played by himself, Florence Pugh, Sebastian Stan, and David Harbour. Marketing for last year's Marvel film revealed that this team operates as the New Avengers. Their characters possess grounded physical skills compared to the original Avengers lineup. Fans are rewatching key Marvel Cinematic Universe entries in preparation for the upcoming crossover release.",
+        "fr": "L'acteur Wyatt Russell a évoqué le rôle des New Avengers, anciennement connus sous le nom de Thunderbolts, dans le prochain film 'Avengers: Doomsday'. Il a souligné la dynamique de groupe audacieuse entre les personnages incarnés par lui-même, Florence Pugh, Sebastian Stan et David Harbour. La campagne de communication du film Marvel de l'an dernier avait révélé que cette équipe formait les New Avengers. Leurs personnages possèdent des compétences physiques plus directes que l'équipe originale. Les amateurs de la franchise revoient les films précédents avant la sortie en salle."
       }
     },
     {
-      "term": "quinten timber",
+      "term": "pacers - warriors",
       "countries": [
-        "ID",
+        "ES",
+        "IT"
+      ],
+      "category": "sports",
+      "news": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+      "why": {
+        "ar": "غاب ستيفن كاري عن مباراة غولدين ستايت ووريورز أمام إنديانا بيسرز بسبب التهاب في المرفق الأيمن.",
+        "en": "Stephen Curry was ruled out of the Golden State Warriors' game against the Indiana Pacers due to right elbow inflammation.",
+        "fr": "Stephen Curry a déclaré forfait pour le match des Warriors de Golden State contre les Pacers de l'Indiana en raison d'une inflammation au coude droit."
+      },
+      "summary": {
+        "ar": "غاب حارس غولدين ستايت ووريورز ستيفن كاري عن المباراة التي أقيمت خارج ملعبه أمام إنديانا بيسرز يوم الأربعاء نتيجة تورم في المرفق الأيمن. وأظهر فحص الرنين المغناطيسي سلامة المرفق دون تحديد سبب واضح للتورم. وكان كاري يسجل معدل 33.5 نقطة في المباراة منذ عودته من إصابة سابقة غاب على إثرها تسع مباريات. وتعد هذه المباراة رقم 12 التي يغيب عنها كاري هذا الموسم. وتتابع الأطقم الطبية للفريق حالته يومياً لتحديد موعد عودته للملاعب.",
+        "en": "Golden State Warriors guard Stephen Curry missed Wednesday's road game against the Indiana Pacers after experiencing right elbow inflammation. An MRI scan on his elbow came back clear, leaving the source of the swelling unclear. Curry had been averaging 33.5 points per game since returning from an oblique injury that sidelined him for nine games. The game against Indiana marks his 12th missed contest of the season. Golden State continues to monitor his status on a day-to-day basis.",
+        "fr": "Le meneur des Warriors de Golden State, Stephen Curry, a manqué le match à l'extérieur de mercredi contre les Pacers de l'Indiana en raison d'une inflammation au coude droit. L'IRM effectuée est revenue normale, laissant l'origine de l'enflure incertaine. Curry affichait une moyenne de 33,5 points par match depuis son retour d'une blessure oblique. Ce match contre l'Indiana est le 12e qu'il manque cette saison. L'équipe médicale évalue sa situation au jour le jour."
+      }
+    },
+    {
+      "term": "osasuna",
+      "countries": [
+        "TR",
         "NG"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/cq20xjg545d4t",
+      "news": "https://www.habercitv.com.tr/rayo-majadahonda-osasuna-kac-kac-bitti-osasuna-elendi",
       "why": {
-        "ar": "سجل كوينتن تمبر هدف الفوز ليقود كريستال بالاس إلى نصف نهائي كأس كاراباو.",
-        "en": "Quinten Timber scored the winning goal to lead Crystal Palace to the Carabao Cup semi-finals.",
-        "fr": "Quinten Timber a marqué le but décisif pour mener Crystal Palace en demi-finale de la Carabao Cup."
+        "ar": "ودع أوساسونا بطولة كأس ملك إسبانيا عقب خسارته أمام رايو ماجاداهوندا بنتيجة 2-1 في دور الـ32.",
+        "en": "Rayo Majadahonda eliminated Osasuna from the Copa del Rey with a 2-1 victory to advance to the Round of 16.",
+        "fr": "Le Rayo Majadahonda a éliminé Osasuna de la Coupe du Roi grâce à une victoire 2-1 pour se qualifier en huitièmes de finale."
       },
       "summary": {
-        "ar": "نجح كوينتن تمبر في تسجيل هدفه الأول مع نادي كريستال بالاس خلال مباراة ربع نهائي كأس كاراباو ضد سندرلاند. انتهت المباراة بفوز كريستال بالاس بنتيجة 1-0، ليحجز الفريق مكاناً في نصف النهائي. يأتي هذا الانتصار ضمن سلسلة من النتائج الإيجابية للفريق تحت قيادة المدرب توماس فرانك، الذي حقق فوزين متتاليين. يُعتبر هذا التأهل خطوة هامة لمسيرة النادي في البطولة، حيث يواصل اللاعبون تقديم أداء قوي للمنافسة على اللقب.",
-        "en": "Quinten Timber scored his first goal for Crystal Palace during their Carabao Cup quarter-final match against Sunderland. The match ended in a 1-0 victory for Crystal Palace, securing their spot in the semi-finals. This win follows a strong run of form for the team under manager Thomas Frank, who has now secured back-to-back victories. This qualification marks a significant milestone for the club in the tournament as players continue to perform strongly in their pursuit of the title.",
-        "fr": "Quinten Timber a marqué son premier but pour Crystal Palace lors de leur quart de finale de la Carabao Cup contre Sunderland. Le match s'est soldé par une victoire 1-0 pour Crystal Palace, assurant leur place en demi-finale. Cette victoire fait suite à une bonne série pour l'équipe sous la direction de l'entraîneur Thomas Frank, qui a maintenant enchaîné deux victoires consécutives. Cette qualification marque une étape importante pour le club dans la compétition alors que les joueurs continuent de viser le titre."
+        "ar": "حقق فريق رايو ماجاداهوندا الذي يلعب في الدرجة الثالثة مفاجأة بفوزه على أوساسونا الناشط في الدوري الممتاز بنتيجة 2-1 في دور الـ32 من كأس ملك إسبانيا. وسجل ماجاداهوندا هدف التقدم في بداية الشوط الثاني على ملعب سيرو ديل إسبينو بعد دربكة داخل منطقة الجزاء. وأضاف روبين كينتانيلا الهدف الثاني للفريق المستضيف قبل أن يقلص راؤول غارسيا الفارق لأوساسونا بضربة رأسية. ولم تنجح محاولات أوساسونا في إدراك التعادل خلال الدقائق الأخيرة ليغادر البطولة. وتأهل رايو ماجاداهوندا إلى دور الـ16 من المسابقة.",
+        "en": "Third-tier side Rayo Majadahonda defeated LaLiga club Osasuna 2-1 in the Copa del Rey round of 32 at Cerro del Espino. After a goalless first half, Majadahonda scored early in the second half following a scramble inside the box. Rubén Quintanilla doubled the lead shortly after before Raúl García scored a late header for Osasuna. Osasuna's late pressure failed to yield an equalizer, confirming their exit from the tournament. Majadahonda secured a place in the last 16 of the Spanish cup competition.",
+        "fr": "Le club de troisième division du Rayo Majadahonda a battu Osasuna 2-1 lors du 16e de finale de la Coupe du Roi au Cerro del Espino. Après une première mi-temps sans but, Majadahonda a ouvert le score au début du second acte. Rubén Quintanilla a doublé la mise peu après, avant que Raúl García ne réduise l'écart de la tête pour Osasuna. La pression d'Osasuna en fin de match n'a pas suffi à égaliser. Le Rayo Majadahonda se qualifie ainsi pour les huitièmes de finale de la compétition."
       }
     },
     {
-      "term": "efl",
+      "term": "kim jong un",
       "countries": [
         "IN",
+        "ID"
+      ],
+      "category": "world",
+      "news": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-opens-factory-shopping-mall-near-chinese-border-2026-12-16/",
+      "why": {
+        "ar": "تفقد الزعيم كوريا الشمالية كيم جونغ أون مصنعاً للأسلحة وافتتح مجمعاً تجارياً ومصنعاً بالقرب من الحدود مع الصين.",
+        "en": "North Korean leader Kim Jong Un inspected a munitions factory and opened a shopping mall and factory near the border with China.",
+        "fr": "Le dirigeant nord-coréen Kim Jong-un a inspecté une usine d'armement et inauguré un centre commercial et une usine près de la frontière chinoise."
+      },
+      "summary": {
+        "ar": "قام الزعيم الكوري الشمالي كيم جونغ أون بزيارات ميدانية لعدد من المنشآت الجديدة بالقرب من الحدود مع الصين. ودعا كيم خلال زيارته لمصنع الذخائر إلى توسيع الطاقة الإنتاجية للمنشأة العسكرية. كما افتتح رسمياً مصنعاً جديداً ومجمعاً تجارياً يهدفان إلى دعم الاقتصاد المحلي والنشاط التجاري في المنطقة الحدودية. وسلطت وسائل الإعلام الرسمية الضوء على هذه الجولات كجزء من تطوير البنية التحتية الاقتصادية والعسكرية للبلاد.",
+        "en": "North Korean leader Kim Jong Un conducted official visits to several new domestic facilities near the border with China. During his visit to a munitions facility, he called for an expansion in production capacity. He also officially opened a new local factory and a shopping center designed to boost regional trade and development. Official state media highlighted these visits as part of efforts to strengthen economic and military infrastructure.",
+        "fr": "Le dirigeant nord-coréen Kim Jong-un a effectué des visites officielles dans plusieurs nouvelles installations près de la frontière chinoise. Lors de sa visite d'une usine de munitions, il a demandé une augmentation des capacités de production. Il a également inauguré une nouvelle usine locale et un centre commercial destinés à stimuler le commerce régional. Les médias d'État ont mis en avant ces déplacements dans le cadre du renforcement des infrastructures économiques et militaires."
+      }
+    },
+    {
+      "term": "bucaramanga vs santa fe",
+      "countries": [
+        "CA",
         "AU"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/articles/c6lyw05nr03eo",
+      "news": "https://www.winsports.co/futbol-colombiano/noticias/en-vivo-bucaramanga-vs-santa-fe-minuto-a-minuto-y-goles-final-vuelta-486277",
       "why": {
-        "ar": "أكدت التقارير أن مانشستر سيتي سيضمن التأهل لدوري المؤتمر الأوروبي إذا فاز بكأس الرابطة الإنجليزية.",
-        "en": "Reports confirm that Manchester City will qualify for the UEFA Conference League if they win the EFL Cup.",
-        "fr": "Des rapports confirment que Manchester City se qualifiera pour la Ligue Europa Conférence s'ils remportent la Coupe de la Ligue anglaise."
+        "ar": "التقى اتلتيكو بوكارامانغا مع إنديبندينتي سانتا في في إياب نهائي الدوري كولومبي على ملعب أميريكو مونتانيني.",
+        "en": "Atlético Bucaramanga faced Independiente Santa Fe at the Américo Montanini stadium in the second leg of the Liga BetPlay 2026-2 final.",
+        "fr": "L'Atlético Bucaramanga a affronté l'Independiente Santa Fe au stade Américo Montanini lors du match retour de la finale de la Liga BetPlay 2026-2."
       },
       "summary": {
-        "ar": "سيتأهل مانشستر سيتي للمشاركة في دوري المؤتمر الأوروبي الموسم المقبل في حال فوزه بكأس الرابطة الإنجليزية (كاراباو)، بغض النظر عن العقوبات المتعلقة بخرق القواعد المالية. تأهل السيتي لنصف النهائي بعد انتصار ساحق بنتيجة 5-0 على برادفورد سيتي. وتعتمد رابطة الأندية الإنجليزية على لوائح الاتحاد الأوروبي لكرة القدم التي تمنح الفائز بالكأس مكاناً في أوروبا كـ \"ظروف استثنائية\". وأوضحت المصادر أنه لا توجد آلية لإعادة تخصيص هذا المقعد للدوري الإنجليزي الممتاز حال فوز السيتي باللقب، مما يضيف طبقة من الغموض حول المقاعد الأوروبية الموسم المقبل.",
-        "en": "Manchester City will qualify for next season's Conference League if they win the EFL Cup, despite ongoing investigations into financial rule breaches. City reached the semi-finals following a 5-0 victory over Bradford City. The Football Association utilizes 'special circumstances' within UEFA regulations to allocate the European spot to cup winners. Sources indicate there is no mechanism to reallocate this place based on Premier League finish, creating uncertainty surrounding the distribution of European qualification spots.",
-        "fr": "Manchester City se qualifiera pour la Ligue Europa Conférence la saison prochaine s'ils remportent la Coupe de la Ligue anglaise, malgré les enquêtes en cours sur des violations des règles financières. City a atteint les demi-finales après une victoire 5-0 sur Bradford City. La Fédération anglaise de football utilise des \"circonstances spéciales\" dans les règlements de l'UEFA pour attribuer la place européenne aux vainqueurs de la coupe. Les sources indiquent qu'il n'existe aucun mécanisme pour réattribuer cette place en fonction du classement en Premier League, créant une incertitude concernant la répartition des places européennes."
+        "ar": "استضاف نادي أتلتيكو بوكارامانغا نظيره إنديبندينتي سانتا في في إياب نهائي الدوري الكولومبي على ملعب أميريكو مونتانيني. ودخل بوكارامانغا المواجهة الحاسمة بهدف الحفاظ على أفضليته التي حققها في مباراة الذهاب للظفر باللقب. وعينت اللجنة المنظمة الحكم بيسماركس سانتياغو لإدارة هذه المباراة الختامية. في المقابل سعى سانتا في إلى تحقيق الفوز لقلب النتيجة والتتويج بالبطولة.",
+        "en": "Atlético Bucaramanga hosted Independiente Santa Fe for the second leg of the Colombian Liga BetPlay 2026-2 final at the Américo Montanini stadium. Bucaramanga entered the deciding match aiming to defend their first-leg lead on home turf. Referee Bismarks Santiago was appointed to officiate the championship fixture. Santa Fe required a victory to overturn historical statistics and claim the league title.",
+        "fr": "L'Atlético Bucaramanga a accueilli l'Independiente Santa Fe pour la finale retour de la Liga BetPlay 2026-2 au stade Américo Montanini. Bucaramanga abordait ce match décisif avec l'intention de défendre l'avantage acquis lors de la manche aller. L'arbitre Bismarks Santiago a été désigné pour diriger cette rencontre capitale. Santa Fe devait l'emporter pour inverser la tendance et décrocher le titre national."
       }
     },
     {
-      "term": "jensen huang nvidia stock",
-      "countries": [
-        "US"
-      ],
-      "category": "business",
-      "news": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-      "why": {
-        "ar": "انخفض سهم إنفيديا بالتزامن مع تقارير إعلامية تتناول الحياة الشخصية للمدير التنفيذي جينسين هوانغ.",
-        "en": "Nvidia stock declined amid media reports concerning the personal life of CEO Jensen Huang.",
-        "fr": "L'action Nvidia a baissé dans un contexte de rapports médiatiques concernant la vie personnelle du PDG Jensen Huang."
-      },
-      "summary": {
-        "ar": "يواجه سهم شركة إنفيديا ضغوطاً متواصلة في عام 2026، حيث شهد انخفاضاً ملحوظاً وسط تقارير إعلامية وتكهنات حول الحياة الشخصية للمدير التنفيذي جينسين هوانغ. أثارت هذه التقارير المتعلقة بادعاءات عن علاقات شخصية مخاوف لدى بعض المستثمرين بشأن التأثير المحتمل على استقرار الإدارة. وفي الوقت ذاته، يبحث المحللون عن عوامل قد تساهم في تعافي سهم الشركة خلال عام 2027، مع التركيز على أدائها المالي الأساسي وموقعها في سوق الذكاء الاصطناعي بعيداً عن الجدل الشخصي المحيط بالقيادة.",
-        "en": "Nvidia's stock continues to face downward pressure in 2026, dropping amid media reports and speculation regarding the personal life of CEO Jensen Huang. These reports concerning personal allegations have raised concerns among some investors regarding potential impacts on executive stability. Meanwhile, analysts are evaluating factors that could contribute to a recovery for the stock in 2027, focusing on the company's core financial performance and market position in the AI sector, independent of the personal controversies surrounding its leadership.",
-        "fr": "L'action Nvidia continue de subir des pressions à la baisse en 2026, chutant dans un contexte de rapports médiatiques et de spéculations concernant la vie personnelle du PDG Jensen Huang. Ces rapports concernant des allégations personnelles ont suscité des inquiétudes chez certains investisseurs quant aux impacts potentiels sur la stabilité de la direction. Pendant ce temps, les analystes évaluent les facteurs qui pourraient contribuer à une reprise de l'action en 2027, en se concentrant sur la performance financière fondamentale de l'entreprise et sa position sur le marché de l'IA, indépendamment des controverses personnelles entourant sa direction."
-      }
-    },
-    {
-      "term": "ak parti",
-      "countries": [
-        "TR"
-      ],
-      "category": "world",
-      "news": "https://www.hurriyet.com.tr/dunya/trumpin-turkiye-karari-panik-yaratti-israilden-kongre-plani-43416570",
-      "why": {
-        "ar": "أثارت تصريحات الرئيس ترامب بشأن صفقات الطائرات المقاتلة مع تركيا ردود فعل دولية واسعة.",
-        "en": "President Trump's remarks regarding fighter jet deals with Turkey have sparked international reactions.",
-        "fr": "Les remarكues du président Trump concernant les contrats d'avions de chasse avec la Turquie ont suscité des réactions internationales."
-      },
-      "summary": {
-        "ar": "أثار إعلان الرئيس الأمريكي دونالد ترامب عن تزويد تركيا بطائرات F-35 \"بسرعة\" ردود فعل قوية، خاصة في إسرائيل. وتدرس تل أبيب خطوات دبلوماسية في واشنطن لمنع الإخلال بالتفوق العسكري النوعي لها. ويرى خبراء عسكريون أن عودة تركيا لبرنامج F-35 ستغير موازين القوى في الشرق الأوسط وشرق المتوسط، وتحد من حرية الحركة الجوية الإسرائيلية. محلياً، يواصل حزب العدالة والتنمية التخطيط للمستقبل السياسي، مع تكهنات حول مرشحين رئاسيين ومواعيد الانتخابات المستقبلية، وسط استمرار التحقيقات المالية التي يعلن عنها الحزب.",
-        "en": "President Donald Trump's announcement to provide Turkey with F-35 fighter jets has sparked significant concern, particularly in Israel. Tel Aviv is reportedly preparing diplomatic efforts in Washington to protect its qualitative military edge. Military analysts suggest that Turkey's reentry into the F-35 program would shift the balance of power in the Middle East and Eastern Mediterranean, potentially restricting Israeli air operations. Domestically, the AK Party continues to prepare for future political developments, including potential presidential candidates and election timelines, amid ongoing party statements regarding financial investigations.",
-        "fr": "L'annonce par le président américain Donald Trump de fournir rapidement des avions de chasse F-35 à la Turquie a suscité une vive inquiétude, en particulier en Israël. Tel-Aviv préparerait des efforts diplomatiques à Washington pour protéger son avantage militaire qualitatif. Les analystes militaires suggèrent que le retour de la Turquie dans le programme F-35 modifierait l'équilibre des forces au Moyen-Orient et en Méditerranée orientale, limitant potentiellement les opérations aériennes israéliennes. Au niveau national, le Parti AK continue de se préparer aux développements politiques futurs, y compris les candidats présidentiels potentiels et les échéanciers électoraux, au milieu des déclarations du parti concernant des enquêtes financières."
-      }
-    },
-    {
-      "term": "nba expansion",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.nytimes.com/athletic/7866415/2026/12/16/nba-board-of-governors-meeting-expansion-europe-sales/",
-      "why": {
-        "ar": "يستعد مجلس محافظي الدوري الاميركي للمحترفين لعقد اجتماع للتصويت على توسيع نطاق الفرق المشاركة.",
-        "en": "The NBA Board of Governors is preparing to hold a meeting to vote on the expansion of participating teams.",
-        "fr": "Le Conseil des gouverneurs de la NBA se prépare à tenir une réunion pour voter sur l'expansion des équipes participantes."
-      },
-      "summary": {
-        "ar": "يعقد مجلس محافظي الرابطة الوطنية لكرة السلة (NBA) اجتماعاً افتراضياً قريباً لمناقشة توسيع الدوري. تشير التقارير إلى أن المجلس قد يصوت الأسبوع المقبل على منح امتياز لفريق توسع جديد في لاس فيغاس، لصالح مجموعة والتون ولوري. يُعد هذا الاجتماع خطوة هامة في استراتيجية نمو الدوري، حيث يسعى المسؤولون لزيادة قاعدة الفرق والمشجعين في أسواق استراتيجية جديدة. ستكون نتائج التصويت حاسمة لمستقبل تشكيلة الفرق في الدوري خلال المواسم القادمة.",
-        "en": "The NBA Board of Governors is scheduled to hold a virtual meeting to discuss potential expansion. Reports indicate that the board may vote as early as next week to award an expansion team to the Walton-Laurie group in Las Vegas. This meeting represents a significant step in the league's growth strategy as officials aim to expand the number of teams and reach new strategic markets. The results of the vote will be crucial for the future composition of the league in upcoming seasons.",
-        "fr": "Le Conseil des gouverneurs de la NBA doit tenir une réunion virtuelle pour discuter d'une éventuelle expansion. Des rapports indiquent que le conseil pourrait voter dès la semaine prochaine pour accorder une équipe d'expansion au groupe Walton-Laurie à Las Vegas. Cette réunion représente une étape importante dans la stratégie de croissance de la ligue alors que les responsables visent à augmenter le nombre d'équipes et à atteindre de nouveaux marchés stratégiques. Les résultats du vote seront cruciaux pour la composition future de la ligue dans les saisons à venir."
-      }
-    },
-    {
-      "term": "ben sauls",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/",
-      "why": {
-        "ar": "يحل بن سالز محل دومينيك زفادا كمسدد للركلات في فريق العمالقة.",
-        "en": "Ben Sauls is replacing Dominic Zvada as the kicker for the Giants.",
-        "fr": "Ben Sauls remplace Dominic Zvada en tant que botteur pour les Giants."
-      },
-      "summary": {
-        "ar": "أعلن فريق العمالقة (Giants) عن استبدال مسدد الركلات المتعثر دومينيك زفادا، حيث سيتولى بن سالز المهمة بدلاً منه. جاء هذا القرار بعد أداء غير متسق لزفادا في المباريات الأخيرة، مما دفع الجهاز الفني للبحث عن بديل لتعزيز فعالية الفريق في تسجيل النقاط. يسعى الفريق من خلال هذا التغيير إلى تحسين الأداء العام في الفرق الخاصة، خاصة في اللحظات الحاسمة من المباريات، مع استمرار الموسم التنافسي في الدوري الوطني لكرة القدم الأمريكية.",
-        "en": "The Giants have announced the benching of struggling kicker Dominic Zvada, with Ben Sauls taking over the starting role. The decision follows inconsistent performances from Zvada in recent games, prompting coaching staff to seek a change to improve the team's scoring effectiveness. The team aims to boost overall performance on special teams through this substitution, particularly in critical moments of games as the competitive NFL season continues.",
-        "fr": "Les Giants ont annoncé la mise sur le banc du botteur en difficulté Dominic Zvada, Ben Sauls prenant la relève en tant que titulaire. La décision fait suite aux performances irrégulières de Zvada lors des matchs récents, incitant le personnel d'entraîneurs à chercher un changement pour améliorer l'efficacité du marquage de l'équipe. L'équipe vise à améliorer ses performances globales dans les équipes spéciales grâce à ce remplacement, particulièrement lors des moments critiques des matchs, alors que la saison compétitive de la NFL se poursuit."
-      }
-    },
-    {
-      "term": "what did tabby stoecker say about her confidence on strictly come dancing",
-      "countries": [
-        "GB"
-      ],
-      "category": "culture",
-      "news": "https://www.digitalspy.com/tv/reality-tv/a74721077/strictly-come-dancing-tabby-stoecker-confidence/",
-      "why": {
-        "ar": "تحدثت تابي ستوكر عن الثقة الكبيرة التي اكتسبتها خلال مشاركتها في برنامج الرقص Strictly Come Dancing.",
-        "en": "Tabby Stoecker spoke about the newfound confidence she gained while participating in the dance show Strictly Come Dancing.",
-        "fr": "Tabby Stoecker a parlé de la nouvelle confiance qu'elle a acquise en participant à l'émission de danse Strictly Come Dancing."
-      },
-      "summary": {
-        "ar": "تستعد الرياضية الأولمبية تابي ستوكر لخوض نهائي برنامج الرقص الشهير Strictly Come Dancing نهاية هذا الأسبوع. كشفت ستوكر أن تجربتها في البرنامج منحتها ثقة كبيرة في حياتها الشخصية، حيث كانت تميل سابقاً للعزلة. تنافس ستوكر على اللقب إلى جانب كل من ديلتا غودريم وجون نيليس. وقد تعهدت البطلة الأولمبية بالحصول على وشم خاص بالبرنامج إذا حققت الفوز، مما يعكس مدى أهمية هذه التجربة بالنسبة لها خارج إطار الرياضة التنافسية.",
-        "en": "Olympic athlete Tabby Stoecker is preparing for the grand final of the popular dance show Strictly Come Dancing this weekend. Stoecker revealed that her experience on the show has given her newfound confidence in other areas of her life, noting she used to be more reserved. Stoecker is competing for the trophy alongside Delta Goodrem and John Nellis. The Olympian has pledged to get a show-themed tattoo if she secures the win, highlighting how significant this experience has become for her outside of competitive sports.",
-        "fr": "L'athlète olympique Tabby Stoecker se prépare pour la grande finale de la célèbre émission de danse Strictly Come Dancing ce week-end. Stoecker a révélé que son expérience dans l'émission lui a donné une nouvelle confiance dans d'autres domaines de sa vie, notant qu'elle avait l'habitude d'être plus réservée. Stoecker est en compétition pour le trophée aux côtés de Delta Goodrem et John Nellis. L'olympienne s'est engagée à se faire tatouer un motif lié à l'émission si elle remporte la victoire, soulignant à quel point cette expérience est devenue importante pour elle en dehors du sport de compétition."
-      }
-    },
-    {
-      "term": "toxic",
+      "term": "ஆதவ் அர்ஜுனா",
       "countries": [
         "IN"
       ],
-      "category": "culture",
-      "news": "https://www.narendramodi.in/prime-minister-narendra-modi-condoles-the-loss-of-lives-in-the-mishap-in-asansol-west-bengal",
+      "category": "world",
+      "news": "https://www.polimernews.com/tamilnadunews/cm-vijays-porur-land-what-are-dmks-allegations-12914442",
       "why": {
-        "ar": "تأجيل فيلم Toxic للممثل ياش لاقى استحسان المعجبين الذين وصفوا القرار بالحكيم.",
-        "en": "The delay of the movie 'Toxic' starring Yash was met with approval from fans who described it as a wise decision.",
-        "fr": "Le report du film 'Toxic' avec Yash a été accueilli avec approbation par les fans, qui ont décrit la décision comme sage."
+        "ar": "قدم حزب دي إم كيه شكوى تتهم رئيس وزراء تاميل نادو فيجاي بإساءة استخدام السلطة بشأن تصاريح بناء في بورور.",
+        "en": "DMK filed a complaint alleging abuse of power by Tamil Nadu Chief Minister Vijay over building permits for land in Porur.",
+        "fr": "Le parti DMK a déposé une plainte accusant le ministre en chef du Tamil Nadu, Vijay, d'abus de pouvoir concernant des permis de construire à Porur."
       },
       "summary": {
-        "ar": "قرر صناع فيلم 'Toxic'، بطولة الممثل ياش، تأجيل موعد عرض العمل، وهو قرار لاقى ترحيباً واسعاً من المعجبين الذين وصفوه بالخطوة الحكيمة في ظل الظروف الحالية. يأتي هذا القرار في وقت لا تزال فيه المنافسة محتدمة في قوائم أكثر الأفلام بحثاً، حيث يتصدر فيلم 'Dhurandhar 2' المشهد. يُعد فيلم 'Toxic' من أكثر الأعمال المنتظرة، وقد أثنى الجمهور على احترام الفريق لقرار التأجيل. كما أعرب رئيس الوزراء عن تعازيه في ضحايا حادث مأساوي وقع في أسانسول، البنغال الغربية.",
-        "en": "The makers of the film 'Toxic', starring actor Yash, have decided to delay its release, a move that fans have lauded as a wise decision given the current circumstances. This comes as competition remains fierce on Google's most searched movies lists, with 'Dhurandhar 2' currently topping the charts. 'Toxic' remains one of the most anticipated films, and the audience has expressed respect for the team's decision. Separately, the Prime Minister has offered condolences for the loss of lives in a tragic mishap in Asansol, West Bengal.",
-        "fr": "Les producteurs du film 'Toxic', mettant en vedette l'acteur Yash, ont décidé de retarder sa sortie, une décision que les fans ont saluée comme sage compte tenu des circonstances actuelles. Cela survient alors que la concurrence reste féroce dans les listes des films les plus recherchés sur Google, 'Dhurandhar 2' étant actuellement en tête. 'Toxic' reste l'un des films les plus attendus, et le public a exprimé son respect pour la décision de l'équipe. Par ailleurs, le Premier ministre a présenté ses condoléances suite à la perte de vies humaines dans un incident tragique à Asansol, au Bengale occidental."
+        "ar": "قدم ممثلو حزب \"دي إم كيه\" الحاكم في ولاية تاميل نادو شكوى إلى مديرية مكافحة الفساد ضد رئيس الوزراء بالولاية فيجاي. وتزعم الشكوى أنه تم منح شهادة عدم إعتراض لبناء عقار بمساحة 33 ألف قدم مربع في منطقة بورور بعد 22 يوماً فقط من توليه منصبه. وأشار ممثلو الحزب إلى أن الطلب كان معلقاً منذ ثماني سنوات قبل صدور الموافقة. وقارنت الشكوى هذه القضية بقضايا فساد أراضٍ سابقة في الولاية. من جانبهم نفي ممثلون عن فيجاي هذه الاتهامات وأكدوا أن المستندات المقدمة تم تفسيرها بشكل خاطئ.",
+        "en": "The ruling DMK party in Tamil Nadu filed a complaint with the Directorate of Vigilance and Anti-Corruption against Chief Minister Vijay. Party representatives alleged that a No Objection Certificate was granted for a 33,955-square-foot property in Porur just 22 days after Vijay took office. The application had reportedly been pending for eight years prior to the approval. DMK legal representatives compared the situation to past high-profile land corruption cases. Representatives associated with Vijay denied the allegations, stating the submitted land documents were misunderstood.",
+        "fr": "Le parti DMK au pouvoir au Tamil Nadu a déposé une plainte auprès de la direction de la lutte contre la corruption contre le ministre en chef Vijay. Les représentants du parti affirment qu'un certificat de non-opposition a été accordé pour un terrain de 33 955 pieds carrés à Porur 22 jours seulement après sa prise de fonction. La demande était en attente depuis huit ans. Le DMK a comparé cette affaire à d'anciens dossiers de corruption foncière. Les proches de Vijay ont rejeté ces accusations, soutenant que les documents ont été mal interprétés."
       }
     },
     {
-      "term": "altersrente",
-      "countries": [
-        "DE"
-      ],
-      "category": "health",
-      "news": "https://www.faz.net/aktuell/wirtschaft/hanks-welt/rainer-hank-ueber-merz-schwesig-und-reformen-die-kunst-des-gepflegten-niedergangs-accg-201763397.html",
-      "why": {
-        "ar": "تتضمن إصلاحات نظام التقاعد في ألمانيا تفاصيل هامة حول الإعاقة وخصومات المعاش.",
-        "en": "Pension reforms in Germany include important details regarding disability and pension deductions.",
-        "fr": "Les réformes des retraites en Allemagne incluent des détails importants concernant le handicap et les déductions sur les pensions."
-      },
-      "summary": {
-        "ar": "تستمر النقاشات في ألمانيا حول إصلاحات نظام التقاعد، مع التركيز على قضايا مثل درجة الإعاقة (GdB 50) وتأثيرها على تقليص خصومات المعاش التقاعدي. يوضح الخبراء أهمية تأمين المطالبات عند الحصول على معاش جزئي لتجنب فقدان الحقوق المالية. كما يتناول الجدل الحالي آراء سياسية حول \"الانهيار المنظم\" لنظام الرفاهية والخطوات الإصلاحية المطلوبة لمواكبة التغيرات الديموغرافية. يُنصح المتقاعدون بمراجعة متطلباتهم بعناية لضمان تعظيم مستحقاتهم التقاعدية وتجنب الخسائر القانونية أو المالية.",
-        "en": "Discussions continue in Germany regarding pension reform, focusing on issues such as the degree of disability (GdB 50) and its impact on reducing pension deductions. Experts highlight the importance of securing claims when receiving a partial pension to avoid losing financial benefits. Current political debates also touch upon the 'orderly decline' of welfare systems and necessary reform steps to keep pace with demographic shifts. Retirees are advised to carefully review their requirements to ensure they maximize their pension entitlements and avoid legal or financial losses.",
-        "fr": "Les discussions se poursuivent en Allemagne concernant la réforme des retraites, en se concentrant sur des questions telles que le degré de handicap (GdB 50) et son impact sur la réduction des déductions sur les pensions. Les experts soulignent l'importance de sécuriser les demandes lors de la réception d'une pension partielle pour éviter de perdre des avantages financiers. Les débats politiques actuels portent également sur le \"déclin ordonné\" des systèmes sociaux et les mesures de réforme nécessaires pour suivre les changements démographiques. Il est conseillé aux retraités de revoir attentivement leurs exigences pour s'assurer de maximiser leurs droits à la retraite."
-      }
-    },
-    {
-      "term": "niko springer",
+      "term": "fc bayern münchen barcelona",
       "countries": [
         "DE"
       ],
       "category": "sports",
-      "news": "https://www.rnd.de/sport/darts-wm-wann-spielen-die-deutschen-heute-termine-gegner-ergebnisse-HXRT5GBL3RHFVPFVHNS24U26WI.html",
+      "news": "https://www.zdf.de/video/kurzfassungen/uefa-champions-league-der-frauen-highlights-100/fc-bayern-muenchen-fc-barcelona-livestream-spieltag-6-100",
       "why": {
-        "ar": "يستعد لاعب السهام الألماني نيكو سبرينغر لبدء مشاركته في بطولة العالم للسهام 2027.",
-        "en": "German darts player Niko Springer is preparing to begin his participation in the 2027 World Darts Championship.",
-        "fr": "Le joueur de fléchettes allemand Niko Springer se prépare à entamer sa participation au Championnat du monde de fléchettes 2027."
+        "ar": "فاز فريق بايرن ميونخ للسيدات على برشلونة بهدفين دون رد في دوري أبطال أوروبا للسيدات بفضل ثنائية كلارا بوهل.",
+        "en": "FC Bayern Munich defeated FC Barcelona in the UEFA Women's Champions League behind two goals from Klara Bühl.",
+        "fr": "L'équipe féminine du FC Bayern Munich s'est imposée face au FC Barcelone en Ligue des champions grâce à un doublé de Klara Bühl."
       },
       "summary": {
-        "ar": "يستعد الألماني نيكو سبرينغر لبدء مشواره في بطولة العالم للسهام 2027، وسط حالة من النقد الذاتي بعد عروض سابقة اعتبرها دون مستواه المعهود. يترقب المشجعون الألمان أداء سبرينغر، الذي يُعتبر من المواهب الصاعدة في الرياضة، حيث يأمل في تحقيق انطلاقة قوية في البطولة. يتم بث المباريات مباشرة ومجاناً في ألمانيا، مما يتيح للجمهور متابعة تطور أدائه في البطولة العالمية. تشكل هذه المشاركة اختباراً لقدرته على التعامل مع الضغوط الكبيرة في المسرح العالمي للعبة.",
-        "en": "German player Niko Springer is preparing for his debut in the 2027 World Darts Championship, following a period of self-criticism regarding his recent performances. German fans are eagerly anticipating Springer's performance, as he is considered one of the sport's rising talents, hoping for a strong start in the tournament. Matches are being broadcast live and free in Germany, allowing viewers to track his progress. This participation serves as a test of his ability to handle high-pressure moments on the global stage.",
-        "fr": "Le joueur allemand Niko Springer se prépare pour ses débuts au Championnat du monde de fléchettes 2027, après une période d'autocritique concernant ses performances récentes. Les fans allemands attendent avec impatience la prestation de Springer, considéré comme l'un des talents montants de ce sport, espérant un bon départ dans le tournoi. Les matchs sont diffusés en direct et gratuitement en Allemagne, permettant aux spectateurs de suivre sa progression. Cette participation sert de test à sa capacité à gérer les moments de haute pression sur la scène mondiale."
+        "ar": "استضاف فريق بايرن ميونخ الألماني للسيدات نظيره برشلونة الإسباني ضمن الجولة السادس من دور المجموعات لدوري أبطال أوروبا للسيدات. وتألقت المهاجمة الألمانية كلارا بوهل بتسجيلها هدفي المباراة لتمنح فريقها الفوز على حامل اللقب. وتعد هذه الخسارة من الحالات النادرة لبرشلونة في القارية الأوروبية خلال مرحلة المجموعات. ونُقلت المباراة مباشرة عبر القناة الثانية الألمانية ZDF.",
+        "en": "FC Bayern Munich hosted FC Barcelona in the sixth matchday of the UEFA Women's Champions League group stage. German forward Klara Bühl scored twice to lead Bayern Munich to a victory over the Spanish champions. The win handed Barcelona a rare European defeat during the group phase. The broadcast was shown live nationally on ZDF in Germany.",
+        "fr": "Le FC Bayern Munich a reçu le FC Barcelone lors de la sixième journée de la phase de groupes de la Ligue des champions féminine. L'attaquante allemande Klara Bühl a inscrit deux buts pour offrir la victoire aux Bavaroises face aux championnes en titre. Cette défaite est un fait rare pour Barcelone durant la phase de poules européenne. La rencontre était retransmise en direct en Allemagne sur la chaîne ZDF."
       }
     },
     {
-      "term": "bayern de múnich (femenino) contra fútbol club barcelona femenino",
-      "countries": [
-        "ES"
-      ],
-      "category": "sports",
-      "news": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-uefa-women-champions-league-195600148.html",
-      "why": {
-        "ar": "يتواجه فريقا بايرن ميونخ وبرشلونة للسيدات في مباراة مرتقبة ضمن دوري أبطال أوروبا للسيدات.",
-        "en": "Bayern Munich and Barcelona face each other in an anticipated UEFA Women’s Champions League match.",
-        "fr": "Le Bayern Munich et Barcelone s'affrontent dans un match très attendu de la Ligue des champions féminine de l'UEFA."
-      },
-      "summary": {
-        "ar": "تتجه أنظار عشاق كرة القدم النسائية نحو المواجهة المثيرة في دوري أبطال أوروبا بين بايرن ميونخ وبرشلونة. تم تأكيد التشكيلات الأساسية للفريقين قبيل انطلاق المباراة التي تحظى باهتمام كبير. يسعى كلا الفريقين لحصد النقاط الثلاث لتعزيز موقفهما في جدول ترتيب المجموعة والتأهل للأدوار المتقدمة. المباراة متاحة للمشاهدة عبر البث المباشر، وتعتبر اختباراً قوياً لمهارات اللاعبات وتكتيكات المدربين على المستوى القاري.",
-        "en": "Football fans are focused on the exciting UEFA Women's Champions League match between Bayern Munich and Barcelona. Starting lineups for both teams have been confirmed ahead of the highly anticipated clash. Both clubs aim to secure three points to strengthen their position in the group stage and advance to the knockout rounds. The match is available via live broadcast and serves as a major test of player skills and coaching tactics on the continental stage.",
-        "fr": "Les fans de football sont tournés vers le match passionnant de la Ligue des champions féminine de l'UEFA entre le Bayern Munich et Barcelone. Les compositions d'équipe ont été confirmées avant ce choc très attendu. Les deux clubs cherchent à obtenir les trois points pour renforcer leur position dans la phase de groupes et se qualifier pour les phases à élimination directe. Le match est disponible en diffusion directe et constitue un test majeur des compétences des joueuses et des tactiques des entraîneurs sur la scène continentale."
-      }
-    },
-    {
-      "term": "adriano panatta",
-      "countries": [
-        "IT"
-      ],
-      "category": "culture",
-      "news": "https://www.gazzetta.it/spettacolo-tv-gossip/16-12-2026/una-giornata-particolare-su-la7-anticipazioni-oggi-16-dicembre.shtml",
-      "why": {
-        "ar": "يحتفي برنامج \"Una Giornata Particolare\" بمسيرة أسطورة التنس الإيطالي أدريانو باناتا.",
-        "en": "The program 'Una Giornata Particolare' celebrates the career of Italian tennis legend Adriano Panatta.",
-        "fr": "L'émission 'Una Giornata Particolare' célèbre la carrière de la légende du tennis italien Adriano Panatta."
-      },
-      "summary": {
-        "ar": "يخصص برنامج 'Una Giornata Particolare' على قناة La7 حلقة خاصة للاحتفاء بأدريانو باناتا، وذلك بمناسبة مرور خمسين عاماً على فوز إيطاليا التاريخي بكأس ديفيس عام 1976. يجرى الصحفي ألدو كازولو حواراً معمقاً مع باناتا حول حياته ومسيرته الرياضية التي تضمنت أيضاً الفوز ببطولة رولان غاروس. يتناول اللقاء ذكريات البطولة، والتحديات التي واجهها، وشخصيته الفريدة خارج الملعب. البرنامج متاح أيضاً عبر التطبيقات الرقمية للجماهير التي لم تتمكن من المتابعة المباشرة.",
-        "en": "The program 'Una Giornata Particolare' on channel La7 is dedicating a special episode to Adriano Panatta to mark the 50th anniversary of Italy's historic 1976 Davis Cup victory. Journalist Aldo Cazzullo conducts an in-depth interview with Panatta about his life and career, which also included a victory at Roland Garros. The conversation covers memories of the tournament, the challenges he faced, and his unique personality off the court. The episode is also available via digital platforms for fans who missed the live broadcast.",
-        "fr": "L'émission 'Una Giornata Particolare' sur la chaîne La7 consacre un épisode spécial à Adriano Panatta pour marquer le 50e anniversaire de la victoire historique de l'Italie en Coupe Davis en 1976. Le journaliste Aldo Cazzullo mène une interview approfondie avec Panatta sur sa vie et sa carrière, qui comprenait également une victoire à Roland-Garros. La conversation couvre les souvenirs du tournoi, les défis auxquels il a été confronté et sa personnalité unique en dehors du court. L'épisode est également disponible via des plateformes numériques pour les fans qui ont manqué la diffusion en direct."
-      }
-    },
-    {
-      "term": "azioni stellantis",
+      "term": "nuova renault captur 2027",
       "countries": [
         "IT"
       ],
       "category": "business",
-      "news": "https://www.corriere.it/economia/aziende/26_dicembre_16/stellantis-il-sorpasso-di-renault-in-borsa-perche-le-azioni-dell-ex-fiat-chrysler-hanno-perso-oltre-il-70-da-inizio-anno-32051ab6-f523-4eb4-af19-8a7172b64xlk.shtml",
+      "news": "https://autoappassionati.it/novita/svelati-i-piani-sulla-nuova-renault-captur-debutta-a-fine-2027-con-interni-da-nuova-clio-e-il-motore-gpl-sotto-i-30000-euro",
       "why": {
-        "ar": "شهد سهم شركة ستيلانتس انخفاضاً حاداً في البورصة وسط أنباء عن تأجيل مدفوعات الموردين.",
-        "en": "Stellantis stock saw a sharp decline on the stock market amid news of delayed supplier payments.",
-        "fr": "L'action Stellantis a connu une forte baisse en bourse suite à des nouvelles concernant des retards de paiement aux fournisseurs."
+        "ar": "كشفت رينو عن خططها لإطلاق الجيل الجديد من سيارة كابتشر بأواخر عام 2027 بمحركات غاز وبسعر يقل عن 30 ألف يورو.",
+        "en": "Renault announced plans to launch the next-generation Captur in late 2027 featuring LPG engines and sub-30,000 euro pricing.",
+        "fr": "Renault a annoncé le lancement de la nouvelle génération de Captur fin 2027, avec une motorisation GPL et un prix inférieur à 30 000 euros."
       },
       "summary": {
-        "ar": "تعرض سهم شركة ستيلانتس لانهيار في البورصة، حيث فقد حوالي 10% من قيمته وسط أنباء عن تأجيل بعض المدفوعات للموردين حتى عام 2027. يأتي هذا التراجع بالتزامن مع تفوق شركة رينو في الأداء السوقي، وظهور تقارير عن اتخاذ إجراءات مالية مثل خفض قيمة الأصول. يعكس هذا الوضع التحديات التشغيلية التي تواجهها الشركة المصنعة للسيارات، مما أدى إلى تسجيل السهم مستويات متدنية جديدة. يراقب المستثمرون عن كثب تطورات الوضع المالي للشركة وتأثيرها على استقرار العمليات.",
-        "en": "Stellantis shares plummeted on the stock market, losing approximately 10% of their value amid reports that some supplier payments were delayed until 2027. This decline coincides with Renault outperforming the company in market performance and reports of financial measures such as writing off assets. The situation reflects operational challenges facing the car manufacturer, leading to the stock reaching new lows. Investors are closely monitoring the company's financial developments and their impact on operational stability.",
-        "fr": "Les actions de Stellantis ont chuté en bourse, perdant environ 10 % de leur valeur suite à des rapports indiquant que certains paiements aux fournisseurs étaient reportés à 2027. Ce recul coïncide avec les performances de Renault sur le marché et des rapports sur des mesures financières telles que la dépréciation d'actifs. La situation reflète les défis opérationnels auxquels est confronté le constructeur automobile, conduisant l'action à atteindre de nouveaux plus bas. Les investisseurs surveillent de près les développements financiers de l'entreprise et leur impact sur la stabilité des opérations."
+        "ar": "كشفت شركة رينو الفرنسية لصناعة السيارات عن تفاصيل الجيل القادم من سيارتها المدمجة كابتشر المقرر طرحها في أواخر عام 2027. وتتميز السيارة الجديدة بزيادة في الأبعاد وتصميم داخلي مستوحى من طراز كليو الحديث. وأكدت الشركة أن التشكيلة ستتضمن خيار محرك يعمل بالغاز البترولي المسال بسعر يبدأ من أقل من 30 ألف يورو. ويسعى هذا التحديث إلى تعزيز موقع الشركة في سوق السيارات الرياضية متعددة الاستخدامات المدمجة.",
+        "en": "French automaker Renault revealed details regarding the upcoming generation of the Captur crossover, scheduled for release in late 2027. The updated vehicle will feature increased dimensions and an interior design inspired by the latest Clio model. Renault confirmed that the model lineup will include an LPG engine option priced below 30,000 euros. The design shift marks a major refresh for the compact SUV segment offered by the brand.",
+        "fr": "Le constructeur automobile Renault a dévoilé les détails de la future génération du Captur, prévue pour la fin de l'année 2027. Le véhicule affichera des dimensions en hausse et un habitacle inspiré de la dernière Clio. Renault a confirmé la présence d'une version GPL proposée sous la barre des 30 000 euros. Ce renouvellement constitue une évolution majeure pour le SUV citadin de la marque."
       }
     },
     {
-      "term": "vincent iorio",
+      "term": "lovb volleyball",
       "countries": [
-        "CA"
+        "US"
       ],
       "category": "sports",
-      "news": "https://www.nhl.com/canucks/news/canucks-acquire-vincent-iorio-and-a-sixth-round-pick-from-the-new-york-rangers",
+      "news": "https://huskers.com/news/2026/12/16/jackson-signs-with-supernovas",
       "why": {
-        "ar": "استحوذ فريق فانكوفر كاناكس على المدافع فينسينت إيوريو في صفقة تبادل مع نيويورك رينجرز.",
-        "en": "The Vancouver Canucks have acquired defenseman Vincent Iorio in a trade with the New York Rangers.",
-        "fr": "Les Canucks de Vancouver ont acquis le défenseur Vincent Iorio lors d'un échange avec les Rangers de New York."
+        "ar": "وقعت لاعبة الكرة الطائرة أندي جاكسون وبيغن رايلي عقوداً احترافية مع أندية رابطة الكرة الطائرة الأولى.",
+        "en": "Nebraska middle blocker Andi Jackson and setter Bergen Reilly signed professional contracts with League One Volleyball teams.",
+        "fr": "La centrale Andi Jackson et la passeuse Bergen Reilly ont signé des contrats professionnels dans la ligue LOVB."
       },
       "summary": {
-        "ar": "أعلن نادي فانكوفر كاناكس عن استحواذه على المدافع فينسينت إيوريو وبطاقة اختيار في الجولة السادسة من مسودة عام 2027، وذلك في صفقة تبادل مع نيويورك رينجرز مقابل فيكتور مانشيني. يبلغ إيوريو من العمر 24 عاماً ويتمتع بخبرة في دوري الهوكي الأمريكي، حيث فاز ببطولة كالدر مرتين. يهدف فريق الكاناكس من خلال هذه الصفقة إلى تعزيز عمق تشكيلته الدفاعية للمستقبل، مع منح فرصة لمانشيني للعودة إلى نيويورك. يُعد إيوريو لاعباً محلياً من كوكويتلام، وهو ما يزيد من حماس النادي لهذه الصفقة.",
-        "en": "The Vancouver Canucks announced the acquisition of defenseman Vincent Iorio and a 2027 sixth-round draft pick in a trade with the New York Rangers, in exchange for Victor Mancini. Iorio, 24, has significant AHL experience, having won the Calder Cup twice. The Canucks aim to improve their defensive depth for the future with this move, while providing Mancini with an opportunity to return to New York. Iorio is a local player from Coquitlam, which adds to the organization's enthusiasm for the addition.",
-        "fr": "Les Canucks de Vancouver ont annoncé l'acquisition du défenseur Vincent Iorio et d'un choix de sixième tour de la draft 2027 lors d'un échange avec les Rangers de New York, en échange de Victor Mancini. Iorio, âgé de 24 ans, possède une expérience significative dans la AHL, ayant remporté deux fois la Coupe Calder. Les Canucks visent à améliorer leur profondeur défensive pour l'avenir avec ce mouvement, tout en offrant à Mancini l'opportunité de retourner à New York. Iorio est un joueur local de Coquitlam, ce qui ajoute à l'enthousiasme de l'organisation pour cet ajout."
+        "ar": "وقعت لاعبة الارتكاز أندي جاكسون عقداً احترافياً مع فريق أومباه سوبرنوفاز بعد اختيارها في المركز الرابع في مسودة دوري الكرة الطائرة المحترف. وأنهت جاكسون مسيرتها الجامعية مع فريق نيبراسكا بتحقيق أرقام قياسية في نسبة الهجمات الناجحة. كما وقعت زميلتها بيغن رايلي عقداً مع فريق نيبراسكا التابع لرابطة LOVB. وتلتحق جاكسون بشركائها السابقات ميريت بيسون وليلا بلاكويل في صفوف أومباه.",
+        "en": "Nebraska senior middle blocker Andi Jackson signed with the Omaha Supernovas after being selected fourth overall in the Major League Volleyball Draft. Jackson concluded her college career as a three-time AVCA First-Team All-American with a school-record .478 hitting percentage. Teammate Bergen Reilly also signed a professional contract with LOVB Nebraska. Jackson joins former Nebraska players Merritt Beason and Leyla Blackwell on the Supernovas roster.",
+        "fr": "La centrale Andi Jackson a rejoint les Supernovas d'Omaha après avoir été sélectionnée en quatrième position de la draft de volleyball. Jackson a terminé son parcours universitaire à Nebraska avec des statistiques record en attaque. Sa coéquipière Bergen Reilly a également signé un contrat professionnel avec l'équipe LOVB Nebraska. Jackson y retrouve d'anciennes coéquipières universitaires au sein de l'effectif d'Omaha."
+      }
+    },
+    {
+      "term": "new zealand vs australia",
+      "countries": [
+        "GB"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo",
+      "why": {
+        "ar": "تأكد غياب بات كامينز وجوش هازلوود عن أستراليا وويل أورورك ومات هنري عن نيوزيلندا قبل الاختبار الثاني في أديليد.",
+        "en": "Pat Cummins and Josh Hazlewood were ruled out for Australia, while Will O'Rourke and Matt Henry missed out for New Zealand ahead of the second Test.",
+        "fr": "Pat Cummins et Josh Hazlewood sont forfaits pour l'Australie, tandis que Will O'Rourke et Matt Henry manquent à la Nouvelle-Zélande pour le deuxième Test."
+      },
+      "summary": {
+        "ar": "تعرض فريقا أستراليا ونيوزيلندا لإصابات متعددة في صفوف رماتهما قبل انطلاق مباراة الاختبار الثاني في أديليد. وسيغيب قائد أستراليا بات كامينز بسبب إصابة في الكتف، ليتولى ستيف سميث قيادة الفريق. وتأكد غياب المرمى جوش هازلوود بعد تعرضه لآلام في الظهر أثناء التدريبات. وعلى الجانب الآخر، غاب عن نيوزيلندا ويل أورورك بسبب إصابة في العضلات الخلفية ومات هنري بسبب مشاكل الظهر. واستدعت أستراليا سكوت بولاند وميكائيل نيسر لتعزيز خط رماتها.",
+        "en": "Both Australia and New Zealand faced major fast-bowling injuries ahead of the second Test match in Adelaide. Australian captain Pat Cummins was sidelined due to a shoulder injury, handing captaincy duties to Steve Smith. Fast bowler Josh Hazlewood was also ruled out after experiencing lower back pain during training. New Zealand lost bowler Will O'Rourke to a hamstring injury and Matt Henry to back trouble. Australia called up Scott Boland, Michael Neser, and Brendan Doggett to reinforce their bowling attack.",
+        "fr": "L'Australie et la Nouvelle-Zélande déplorent plusieurs blessures chez leurs lanceurs rapides avant le deuxième Test à Adélaïde. Le capitaine australien Pat Cummins est forfait en raison d'une blessure à l'épaule, confiant le brassard à Steve Smith. Josh Hazlewood est également écarté suite à des douleurs au dos ressenties à l'entraînement. Côté néo-zélandais, Will O'Rourke et Matt Henry sont absents sur blessure. L'Australie a fait appel à Scott Boland et Michael Neser pour renforcer son effectif."
+      }
+    },
+    {
+      "term": "yesterday cricket match",
+      "countries": [
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://www.cricbuzz.com/cricket-news/141308/ipl-withdrawals-bcci-backs-franchises-signals-wider-consequences-cricbuzzcom",
+      "why": {
+        "ar": "وجه المجلس الهندي للكريكيت الأندية لاتخاذ إجراءات قانونية ضد اللاعبين المنسحبين لصالح الدوري الباكستاني الممتاز.",
+        "en": "The BCCI instructed IPL franchises to initiate legal action against players who withdrew from contracts to join the Pakistan Super League.",
+        "fr": "Le BCCI a ordonné aux franchises d'entamer des poursuites légales contre les joueurs ayant rompu leur contrat pour rejoindre la ligue pakistanaise."
+      },
+      "summary": {
+        "ar": "أصدر المجلس الهندي للكريكيت تحذيراً شديد اللهجة بشأن انسحاب بعض اللاعبين الأجانب من عقود الدوري الهندي الممتاز. وألغى لاعبون مثل ميتشل مارش وليام ليفينغستون وماركو جانسين التزاماتهم للانضمام إلى الدوري الباكستاني الممتاز. وصرح مسؤول المجلس ديفاجيت سايكيا بأن هذا الإجراء يمثل خرقاً صريحاً للبنود التعاقدية مع الأندية. وطلب المجلس من أندية بنجاب كينغز ولخناو وسوبر كينغز بدء إجراءات مقاضاة اللاعبين. كما ألمح المجلس إلى احتمال حظر مشاركة هؤلاء اللاعبين في البطولات المستقبلية التابعة له.",
+        "en": "The Board of Control for Cricket in India issued a formal warning regarding players withdrawing from Indian Premier League contracts. Foreign players including Mitchell Marsh, Liam Livingstone, and Marco Jansen opted out of their IPL commitments to sign with the Pakistan Super League. BCCI official Devajit Saikia stated that these sudden withdrawals constitute a breach of contract with respective franchises. The board asked Punjab Kings, Lucknow Super Giants, and Chennai Super Kings to pursue legal remedies. The BCCI also signaled that involved players could face future bans from BCCI-sanctioned events.",
+        "fr": "Le Conseil du cricket en Inde a émis un avertissement officiel concernant le retrait de plusieurs joueurs étrangers de leurs contrats en IPL. Des joueurs tels que Mitchell Marsh, Liam Livingstone et Marco Jansen ont rompu leurs engagements pour signer dans la ligue du Pakistan. Le dirigeant du BCCI, Devajit Saikia, a déclaré que ces départs constituent une rupture de contrat avec les franchises. Le conseil a demandé aux clubs concernés d'entamer des démarches judiciaires. Les joueurs risquent également des sanctions sur les compétitions futures organisées par l'instance."
+      }
+    },
+    {
+      "term": "百田夏菜子",
+      "countries": [
+        "JP"
+      ],
+      "category": "culture",
+      "news": "https://thetv.jp/news/detail/1467841/",
+      "why": {
+        "ar": "شاركت كاناكو موموتا في العرض الأول لفيلم \"أفينجرز: دومزداي\" في طوكيو برفقة مؤدي الأصوات اليابانيين.",
+        "en": "Kanako Momota attended the Tokyo premiere of 'Avengers: Doomsday' alongside Japanese voice cast members.",
+        "fr": "Kanako Momota a assisté à la première de 'Avengers: Doomsday' à Tokyo aux côtés des comédiens de doublage japonais."
+      },
+      "summary": {
+        "ar": "أقيم العرض الأول لفيلم \"أفينجرز: دومزداي\" في مجمع سينمائي بمدينة طوكيو قبل طرحه في دور العرض العالمية. وحضرت الفعالية كاناكو موموتا من فرقة مومويرو كلوفر زي، والتي تؤدي صوت شخصية شوري في النسخة اليابانية. وشارك في الحدث عدد من مؤدي الأصوات البارزين من بينهم جونبي ميزوباتا وتومويوكي موريكاوا وكينتا ميياكي. وتحدثت موموتا عن التطورات التي تطرأ على شخصيتها بعد الأحداث الأخيرة في عالم مارفل السينمائي. واستعرض الحضور الانطباعات الأولى للفيلم أمام الجمهور والمشجعين.",
+        "en": "The Japan premiere of 'Avengers: Doomsday' took place at TOHO Cinemas Hibiya in Tokyo ahead of its simultaneous release in Japan and the US. Kanako Momota of Momoiro Clover Z, who voices Shuri / Black Panther in the Japanese dub, attended the event in a black gown. Voice actors Junpei Mizobata, Tomoyuki Morikawa, and Kenta Miyake also participated in the red carpet presentation. Momota spoke about portraying Shuri's character development following the events of previous Marvel Cinematic Universe films.",
+        "fr": "La première japonaise du film 'Avengers: Doomsday' s'est tenue au TOHO Cinemas Hibiya à Tokyo avant sa sortie en salle. Kanako Momota du groupe Momoiro Clover Z, qui prête sa voix au personnage de Shuri, a assisté à l'événement. Les comédiens de doublage Junpei Mizobata, Tomoyuki Morikawa et Kenta Miyake étaient également présents sur le tapis rouge. Momota a évoqué l'évolution de son personnage après les événements des précédents films de la franchise Marvel."
+      }
+    },
+    {
+      "term": "ボクシング",
+      "countries": [
+        "JP"
+      ],
+      "category": "sports",
+      "news": "https://news.yahoo.co.jp/articles/ad97529b6b9932f31477bffce92971643956a3aa",
+      "why": {
+        "ar": "حدد الملاكم ناهويا إينوي موعد مواجهته أمام بروس كارينغتون في مارس 2027 في طوكيو دوم للمنافسة على لقب أوزان خفيفة جديد.",
+        "en": "Undisputed super bantamweight champion Naoya Inoue scheduled a March 2027 bout against Bruce Carrington at Tokyo Dome to pursue a fifth weight title.",
+        "fr": "Le champion incontesté Naoya Inoue affronta Bruce Carrington en mars 2027 au Tokyo Dome pour visé un titre dans une cinquième catégorie."
+      },
+      "summary": {
+        "ar": "يلتقي الملاكم الياباني ناهويا إينوي حامل ألقاب الوزن الفائق مع بطل وزن الريشة بروس كارينغتون في 9 مارس 2027 بملعب طوكيو دوم. وسيكون إينوي في حال فوزه أول ملاكم ياباني يحقق ألقاباً عالمية في خمس فئات وزنية مختلفة. ويمتلك إينوي سجلاً خالياً من الهزائم بـ33 انتصاراً من بينها 27 بالضربة القاضية و28 فوزاً متتالياً في نزلات البطولة العالمية. وتجاوز هذا السجل الرقم القياسي السابق المسجل باسم جو لويس وفلويد مايويذر. وكان إينوي قد دافع عن ألقابه الأربعة سبع مرات متتالية بنجاح.",
+        "en": "Undisputed super bantamweight champion Naoya Inoue will face WBC featherweight champion Bruce Carrington on March 9, 2027, at the Tokyo Dome. A victory would make Inoue the first Japanese boxer to win world championships across five weight divisions. Inoue currently holds an undefeated record of 33 wins with 27 knockouts, including 28 consecutive world title match victories. His 28 world title wins surpass the historic marks set by Joe Louis and Floyd Mayweather. Inoue previously defended all four super bantamweight belts seven consecutive times.",
+        "fr": "Le champion incontesté des super-coqs, Naoya Inoue, affrontera le champion WBC des plumes Bruce Carrington le 9 mars 2027 au Tokyo Dome. En cas de victoire, Inoue deviendrait le premier boxeur japonais sacré dans cinq catégories de poids différentes. Inoue demeure invaincu avec 33 victoires, dont 27 par KO et 28 succès consécutifs en championnat du monde. Ce bilan dépasse les records historiques établis par Joe Louis et Floyd Mayweather. Inoue a déjà défendu ses quatre ceintures à sept reprises consécutives."
+      }
+    },
+    {
+      "term": "malatya hava durumu",
+      "countries": [
+        "TR"
+      ],
+      "category": "science",
+      "news": "https://www.trthaber.com/haber/turkiye/5-il-icin-sari-uyari-kuvvetli-yagisa-dikkat-966727.html",
+      "why": {
+        "ar": "أصدرت هيئة الأرصاد الجوية التركية تحذيراً باللون الأصفر لخمس مقاطعات بسبب توقعات بهطول أمطار وثلوج غزيرة.",
+        "en": "The Turkish State Meteorological Service issued yellow warnings for five provinces due to severe rain and snowfall forecasts.",
+        "fr": "Le service météorologique turc a émis des alertes jaunes pour cinq provinces en raison de prévisions de fortes pluies et de chutes de neige."
+      },
+      "summary": {
+        "ar": "أصدرت هيئة الأرصاد الجوية التركية إنذارات بمستوى أصفر لمحافظات آرتوين وجيرسون وأوردو ريزه وطرابزون بسبب سوء الأحوال الجوية. ومن المتوقع أن تشهد المناطق الساحلية أمطاراً غزيرة بينما تتساقط الثلوج على المناطق الداخلية والمرتفعة. وترافق العاصفة رياح شمالية قوية تصل سرعتها إلى ما بين 40 و80 كيلومتراً في الساعة في مناطق مرمرة ووسط الأناضول. وتوقعت الهيئة انخفاض درجات الحرارة بمقدار 3 إلى 5 درجات مئوية. كما حذرت السلطات من تشكل الصقيع والانزلاقات الجليدية في مقاطعات شرقي الأناضول ومنها ملاطية.",
+        "en": "The Turkish State Meteorological Service issued yellow code alerts for Artvin, Giresun, Ordu, Rize, and Trabzon due to severe weather conditions. Coastal regions of Turkey are expected to experience heavy rainfall, while inland elevated areas will face heavy sleet and snow. Strong northern gales reaching speeds between 40 and 80 km/h are forecasted across Marmara and Central Anatolia. Temperatures are expected to drop by 3 to 5 degrees Celsius in northern and central provinces. Icy roads and frost conditions were also warned against in Eastern Anatolia, including Malatya.",
+        "fr": "Le service météorologique d'État turc a émis des alertes de code jaune pour Artvin, Giresun, Ordu, Rize et Trabzon en raison de conditions météo difficiles. Les régions côtières devraient subir de fortes pluies, tandis que les zones d'altitude intérieures affronteront de la neige. Des rafales de vent du nord atteignant 40 à 80 km/h sont prévues sur la Marmara et l'Anatolie centrale. Les températures devraient chuter de 3 à 5 degrés Celsius dans le nord et le centre du pays. Des risques de verglas et de gel ont été signalés dans l'Anatolie orientale, notamment à Malatya."
+      }
+    },
+    {
+      "term": "nigeria national grid collapse",
+      "countries": [
+        "NG"
+      ],
+      "category": "world",
+      "news": "https://punchng.com/just-in-blackout-as-national-grid-suffers-another-collapse/",
+      "why": {
+        "ar": "شهدت نيجيريا انقطاعاً شاملاً للكهرباء عقب انهيار الشبكة الوطنية وانخفاض التوليد من 4000 ميغاوات إلى الصفر.",
+        "en": "Nigeria experienced a nationwide blackout after total electricity generation dropped from over 4,000 megawatts to zero.",
+        "fr": "Le Nigeria a subi une panne d'électricité générale après la chute de la production nationale de plus de 4 000 mégawatts à zéro."
+      },
+      "summary": {
+        "ar": "تعرضت شبكة الكهرباء الوطنية في نيجيريا لانهيار كامل يوم الأربعاء مما أدى إلى انقطاع التيار عن جميع أنحاء البلاد. وأظهرت البيانات الصادرة عن مشغل النظام المستقل توقف التوليد الكلي بعد أن كان المسجل يتجاوز 4087 ميغاوات خلال ساعات الصباح. وتوقفت عشر محطات توليد رئيسية عن العمل بشكل مفاجئ في غضون ساعة واحدة ومن بينها محطات شيرورو وكاينجي وجيبا. وسبق للنظام أن سجل استقراراً نسبياً قبل حدوث الهبوط المفاجئ. وبدأت الفرق الفنية إجراءات الصيانة وإعادة تشغيل الشبكة تدريجياً.",
+        "en": "Nigeria's national power grid collapsed completely on Wednesday, causing widespread electricity blackouts across the country. Data from the Nigerian Independent System Operator showed grid output fell from an intraday peak of 4,087 megawatts to zero by 2:00 PM. Ten major power generation facilities, including Okpai, Shiroro, Kainji, and Jebba, tripped simultaneously within an hour. Grid generation had opened at over 4,000 megawatts earlier in the day before experiencing the sudden system failure. Restoration efforts were initiated shortly after the collapse by system operators.",
+        "fr": "Le réseau électrique national du Nigeria s'est effondré mercredi, provoquant une panne générale à travers tout le pays. Les données de l'opérateur indépendant montrent que la production est tombée d'un sommet de 4 087 mégawatts à zéro à 14h00. Dix centrales électriques majeures, dont celles de Shiroro et de Kainji, ont déconnecté simultanément en l'espace d'une heure. Le système avait fonctionné normalement durant la matinée avant cette défaillance soudaine. Les équipes techniques ont engagé des opérations pour rétablir progressivement le service."
+      }
+    },
+    {
+      "term": "libya",
+      "countries": [
+        "US"
+      ],
+      "category": "world",
+      "news": "https://www.cnn.com/2026/12/16/africa/us-military-equipment-sale-libya-intl-invs",
+      "why": {
+        "ar": "أثارت اقتراحات أمريكية ببيع طائرات عسكرية لليبيا بقيمة 6 مليارات دولار مخاوف في الكونغرس بسبب الوجود العسكري الروسي.",
+        "en": "A proposed $6 billion US military aircraft sale to Libya drew bipartisan scrutiny in Congress over Russian military presence.",
+        "fr": "Un projet américain de vente d'avions militaires de 6 milliards de dollars à la Libye suscite des inquiétudes au Congrès en raison de la présence russe."
+      },
+      "summary": {
+        "ar": "قدمت الإدارة الأمريكية مقترحاً لبيع طائرات شحن عسكرية لليبيا بقيمة تصل إلى 6 مليارات دولار. ويتضمن المخطط تقديم تدريبات من القوات الأمريكية لدعم جهود توحيد الفصائل المسلحة تحت قيادة مشتركة. وأبدى أعضاء في الكونغرس مخاوف بشأن إمكانية وصول المعدات العسكرية إلى مجموعات مسلحة مرتبطة بروسيا تعمل في ليبيا. وذكرت مصادر أن المبعوث الأمريكي لإفريقيا مسعد بولس يشارك في جهود الوساطة بين الأطراف الليبية. وأكدت وزارة الخارجية أن مقترح بيع المعدات العسكرية قديم وسبق المحادثات الدبلوماسية الأخيرة.",
+        "en": "The US administration presented a $6 billion proposal to sell up to twelve military cargo aircraft to factions in Libya. The plan includes training provided by US forces to help unify competing military factions under a joint command structure. Congressional sources raised concerns because equipment could be shared with Russian-linked militia groups operating in Libya. Africa envoy Massad Boulos was cited as a key figure involved in negotiations between the rival Libyan groups. The State Department stated that the aircraft sale proposal originated prior to recent diplomatic engagements.",
+        "fr": "L'administration américaine a proposé une vente de douze avions de transport militaire à la Libye pour un montant de 6 milliards de dollars. Ce plan prévoit une formation dispensée par les forces américaines pour aider à l'unification des factions armées. Des membres du Congrès ont exprimé leurs inquiétudes quant au risque de partage de ces équipements avec des milices liées à la Russie. L'envoyé américain pour l'Afrique, Massad Boulos, est présenté comme un acteur clé de ces discussions. Le Département d'État a précisé que ce projet de vente préexistait aux négociations récentes."
+      }
+    },
+    {
+      "term": "sam wood",
+      "countries": [
+        "AU"
+      ],
+      "category": "world",
+      "news": "https://www.abc.net.au/news/2026-12-17/sam-wood-pleads-guilty-to-strangling-and-assault/107510018",
+      "why": {
+        "ar": "أقر الشخصية التلفزيونية سام وود بذنبه أمام محكمة أسترالية في تهم تتعلق بالاعتداء الخنق على زوجته.",
+        "en": "Former Bachelor personality Sam Wood pleaded guilty in an Australian court to domestic violence charges involving assault and strangulation.",
+        "fr": "L'ancienne personnalité de télé-réalité Sam Wood a plaidé coupable devant un tribunal australien de violences conjugales et d'étranglement sur son épouse."
+      },
+      "summary": {
+        "ar": "اعترف رجل الأعمال والشخصية التلفزيونية الأسترالي سام وود بتهمه في قضايا العنف الأسري أمام محكمة ماروتشيدور. وأقر وود بالاعتداء بالضرب والخنق على زوجته سنيجانا وود خلال تواجدهما في منطقة نوسا في أكتوبر الماضي. وذكرت وثائق الشرطة أن الضحية توقفت عن التنفس لفترة قصيرة بعد الإمساك بعنقها ودفعها أرضاً. وظهر المتهم عبر تقنية الفيديو من محبسه حيث يظل موقوفاً منذ إلقاء القبض عليه. وأدانت المحكمة وود وأمرت ببقائه في الحجز في انتظار صدور الحكم النهائي الشهر القادم.",
+        "en": "Australian reality TV personality Sam Wood pleaded guilty to domestic violence charges in the Maroochydore District Court. Wood admitted to assaulting and strangling his wife, Snezana Wood, during an incident at a property in Noosa on October 3. Police evidence stated that Ms. Wood momentarily stopped breathing after being grabbed by the throat. Wood appeared via video link from Wolston Correctional Centre, where he had been held in custody since his arrest. The judge convicted Wood and remanded him in custody pending a sentencing hearing next month.",
+        "fr": "La personnalité de télé-réalité australienne Sam Wood a plaidé coupable de violences conjugales devant le tribunal de Maroochydore. Wood a reconnu avoir agressé et étranglé son épouse, Snezana Wood, lors d'un séjour à Noosa le 3 octobre. Selon les rapports de police, la victime a brièvement perdu la respiration après avoir été saisie à la gorge. Wood est apparu par visioconférence depuis le centre correctionnel où il est détendu. Le juge l'a déclaré coupable et a maintenu sa détention provisoire avant le délibéré prévu le mois prochain."
       }
     }
   ]
