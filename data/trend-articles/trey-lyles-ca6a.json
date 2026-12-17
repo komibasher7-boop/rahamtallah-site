@@ -65,9 +65,41 @@
       "publisher": "Sports Illustrated"
     }
   ],
-  "image": "assets/photos/13cbf3e74e3847-wide.webp",
+  "image": "assets/photos/5c5741952e6821-wide.webp",
   "news": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-17/trey-lyles-drops-season-high-21-points-vs-lakers",
   "photos": [
+    {
+      "file": "assets/photos/5c5741952e6821.webp",
+      "wide": "assets/photos/5c5741952e6821-wide.webp",
+      "name": {
+        "en": "Trey Lyles",
+        "ar": "تراي ليليس",
+        "fr": "Trey Lyles"
+      },
+      "id": "Q17513432",
+      "title": "Trey Lyles 0 Real Madrid Baloncesto Euroleague 20260409 (4).jpg",
+      "author": "Zafer",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Trey_Lyles_0_Real_Madrid_Baloncesto_Euroleague_20260409_(4).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/0d724c7224c5d5.webp",
+      "wide": "assets/photos/0d724c7224c5d5-wide.webp",
+      "name": {
+        "en": "Rudy Gobert",
+        "ar": "رودي غوبير",
+        "fr": "Rudy Gobert"
+      },
+      "id": "Q3446792",
+      "title": "Rudy Gobert.jpg",
+      "author": "Erik Drost",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rudy_Gobert.jpg",
+      "year": 2022
+    },
     {
       "file": "assets/photos/13cbf3e74e3847.webp",
       "wide": "assets/photos/13cbf3e74e3847-wide.webp",
@@ -89,5 +121,6 @@
         "fr": "Timberwolves du Minnesota"
       }
     }
-  ]
+  ],
+  "photo_checked": "2026-12-17T11:23:43.032Z"
 }

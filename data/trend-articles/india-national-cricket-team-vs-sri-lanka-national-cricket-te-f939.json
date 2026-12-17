@@ -64,6 +64,30 @@
       "publisher": "NewsX"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQueunXp1nk8lwJpaA9kdTDzd8Nck8mIbKKtF1XQ9p1jDbXPHhZ_k95ODdaY1A",
-  "news": "https://sports.yahoo.com/cricket/articles/enjoying-since-lost-captaincy-rohit-082000916.html"
+  "image": "assets/photos/54e158296844ee-wide.webp",
+  "news": "https://sports.yahoo.com/cricket/articles/enjoying-since-lost-captaincy-rohit-082000916.html",
+  "photo_checked": "2026-12-17T11:20:26.421Z",
+  "photos": [
+    {
+      "file": "assets/photos/54e158296844ee.webp",
+      "wide": "assets/photos/54e158296844ee-wide.webp",
+      "name": {
+        "en": "Ishan Kishan",
+        "ar": "Ishan Kishan",
+        "fr": "Ishan Kishan"
+      },
+      "id": "Q21621705",
+      "title": "Ishan Kishan.jpg",
+      "author": "Tata Ipl 2022",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ishan_Kishan.jpg",
+      "year": 2022,
+      "team": {
+        "en": "India national cricket team",
+        "ar": "منتخب الهند للكريكت",
+        "fr": "équipe d'Inde de cricket"
+      }
+    }
+  ]
 }

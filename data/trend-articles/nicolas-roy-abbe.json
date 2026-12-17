@@ -66,6 +66,41 @@
       "publisher": "National Hockey League"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSL-UK5SERrNjjVjiqprxthKg1q9szEDjcnijZdeoQX7qVtneV1gGIMj1AcSgU",
-  "news": "https://www.tsn.ca/nhl/article/islanders-g-varlamov-ejected-after-slashing-avs-kadri/"
+  "image": "assets/photos/f4f16bd32e4595-wide.webp",
+  "news": "https://www.tsn.ca/nhl/article/islanders-g-varlamov-ejected-after-slashing-avs-kadri/",
+  "photo_checked": "2026-12-17T11:23:49.239Z",
+  "photos": [
+    {
+      "file": "assets/photos/f4f16bd32e4595.webp",
+      "wide": "assets/photos/f4f16bd32e4595-wide.webp",
+      "name": {
+        "en": "Nicolas Roy",
+        "ar": "نيكولا روي",
+        "fr": "Nicolas Roy"
+      },
+      "id": "Q16224877",
+      "title": "Nicolas Roy (48039013192).jpg",
+      "author": "TheAHL",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Roy_(48039013192).jpg",
+      "year": 2019
+    },
+    {
+      "file": "assets/photos/4b77508cb8e1fc.webp",
+      "wide": "assets/photos/4b77508cb8e1fc-wide.webp",
+      "name": {
+        "en": "Semyon Varlamov",
+        "ar": "Semyon Varlamov",
+        "fr": "Semion Varlamov"
+      },
+      "id": "Q559886",
+      "title": "Semyon Varlamov 2009.jpg",
+      "author": "Gary McCabe",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Semyon_Varlamov_2009.jpg",
+      "year": 2009
+    }
+  ]
 }

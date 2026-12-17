@@ -75,6 +75,41 @@
       "publisher": "Yahoo"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRynNhZkDDrhSOwo9Xh7kO1mxewf-kblO6mM4053eqsg6YF-cjYWWTjt3Ow-Uo",
-  "news": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-opens-factory-shopping-mall-near-chinese-border-2026-12-16/"
+  "image": "assets/photos/3e9b4463f67967-wide.webp",
+  "news": "https://www.reuters.com/world/asia-pacific/north-koreas-kim-opens-factory-shopping-mall-near-chinese-border-2026-12-16/",
+  "photo_checked": "2026-12-17T11:27:46.242Z",
+  "photos": [
+    {
+      "file": "assets/photos/3e9b4463f67967.webp",
+      "wide": "assets/photos/3e9b4463f67967-wide.webp",
+      "name": {
+        "en": "Kim Jong-un",
+        "ar": "كيم جونغ أون",
+        "fr": "Kim Jong-un"
+      },
+      "id": "Q56226",
+      "title": "Kim Jong-un and Vladimir Putin (2023-09-13) 12 (cropped).jpg",
+      "author": "Владимир Смирнов / ТАСС",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
+      "year": 2023
+    },
+    {
+      "file": "assets/photos/2e25349198729b.webp",
+      "wide": "assets/photos/2e25349198729b-wide.webp",
+      "name": {
+        "en": "Xi Jinping",
+        "ar": "شي جين بينغ",
+        "fr": "Xi Jinping"
+      },
+      "id": "Q15031",
+      "title": "Xi Jinping on August 18, 2026 (cropped).jpg",
+      "author": "Presidencia de la República del Ecuador",
+      "license": "Public domain",
+      "license_url": "",
+      "source": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_August_18,_2026_(cropped).jpg",
+      "year": 2026
+    }
+  ]
 }
