@@ -74,6 +74,46 @@
       "publisher": "GOAL"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT3baOXoi-rto0pe52GkoVDmIHdTuD1RiywcTIrLEXGVB8op02DxTujYpBLapo",
-  "news": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-uefa-women-champions-league-195600148.html"
+  "image": "assets/photos/a012afca325742-w9502.webp",
+  "news": "https://sports.yahoo.com/womens-college-basketball/articles/confirmed-uefa-women-champions-league-195600148.html",
+  "photo_checked": "2026-12-17T13:00:00.054Z",
+  "photos": [
+    {
+      "file": "assets/photos/a012afca325742.webp",
+      "wide": "assets/photos/a012afca325742-w9502.webp",
+      "name": {
+        "en": "Klara Bühl",
+        "ar": "كلارا بوهل",
+        "fr": "Klara Bühl"
+      },
+      "id": "Q27077870",
+      "title": "2023-06-26 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6335 by Stepro.jpg",
+      "author": "Steffen Prößdorf",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2023-06-26_Fussball,_Frauen,_Deutsche_Nationalmannschaft,_Media_Day_1DX_6335_by_Stepro.jpg",
+      "year": 2023
+    },
+    {
+      "file": "assets/photos/c5847526067feb.webp",
+      "wide": "assets/photos/c5847526067feb-w41d4.webp",
+      "name": {
+        "en": "Magdalena Eriksson",
+        "ar": "ماغدالينا أريكسون",
+        "fr": "Magdalena Eriksson"
+      },
+      "id": "Q17296474",
+      "title": "Chelsea FC Women v Everton FC Women, 12 September 2021 (13) (cropped).jpg",
+      "author": "Katie Chan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chelsea_FC_Women_v_Everton_FC_Women,_12_September_2021_(13)_(cropped).jpg",
+      "year": 2021,
+      "team": {
+        "en": "FC Bayern Munich Women",
+        "ar": "بايرن ميونخ للنساء",
+        "fr": "Bayern Munich"
+      }
+    }
+  ]
 }

@@ -69,6 +69,46 @@
       "publisher": "Pro Football Rumors"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRReDwsbezZUDDqFQSdHeRSAjNpvMXGExhBPEhfVYIZFK9eLp1I_ME29Ryeufk",
-  "news": "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/"
+  "image": "assets/photos/49aab0447936d9-w1051.webp",
+  "news": "https://www.nytimes.com/athletic/7868548/2026/12/16/new-york-giants-bench-dominic-zvada-ben-sauls/",
+  "photo_checked": "2026-12-17T13:03:12.137Z",
+  "photos": [
+    {
+      "file": "assets/photos/49aab0447936d9.webp",
+      "wide": "assets/photos/49aab0447936d9-w1051.webp",
+      "name": {
+        "en": "Ben Sauls",
+        "ar": "Ben Sauls",
+        "fr": "Ben Sauls"
+      },
+      "id": "Q131447670",
+      "title": "BenSauls.jpg",
+      "author": "Cramerwiki",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:BenSauls.jpg",
+      "year": 2025
+    },
+    {
+      "file": "assets/photos/4a4ef738b5dea6.webp",
+      "wide": "assets/photos/4a4ef738b5dea6-w8c07.webp",
+      "name": {
+        "en": "Jaxson Dart",
+        "ar": "Jaxson Dart",
+        "fr": "Jaxson Dart"
+      },
+      "id": "Q106993197",
+      "title": "Jaxson Dart 1 31 2025.jpg",
+      "author": "Tennessee Titans",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jaxson_Dart_1_31_2025.jpg",
+      "year": 2025,
+      "team": {
+        "en": "New York Giants",
+        "ar": "نيويورك جاينتس",
+        "fr": "Giants de New York"
+      }
+    }
+  ]
 }

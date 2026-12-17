@@ -64,6 +64,46 @@
       "publisher": "Sportsnet"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7_scYRR2ZIxtM9MPgnVIXnroYWWJc12tsgiVQY6W7PuaQ_iFXN5c4vrYjAtQ",
-  "news": "https://www.nhl.com/canucks/news/canucks-acquire-vincent-iorio-and-a-sixth-round-pick-from-the-new-york-rangers"
+  "image": "assets/photos/97baaae653ab37-w9502.webp",
+  "news": "https://www.nhl.com/canucks/news/canucks-acquire-vincent-iorio-and-a-sixth-round-pick-from-the-new-york-rangers",
+  "photo_checked": "2026-12-17T12:53:29.833Z",
+  "photos": [
+    {
+      "file": "assets/photos/97baaae653ab37.webp",
+      "wide": "assets/photos/97baaae653ab37-w9502.webp",
+      "name": {
+        "en": "Vincent Iorio",
+        "ar": "Vincent Iorio",
+        "fr": "Vincent Iorio"
+      },
+      "id": "Q116972089",
+      "title": "Vincent Iorio (2023).jpg",
+      "author": "TheAHL",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Vincent_Iorio_(2023).jpg",
+      "year": 2023
+    },
+    {
+      "file": "assets/photos/2d165ed228179c.webp",
+      "wide": "assets/photos/2d165ed228179c-w9502.webp",
+      "name": {
+        "en": "Ian Cole",
+        "ar": "يان كول",
+        "fr": "Ian Cole"
+      },
+      "id": "Q1655486",
+      "title": "Ian Cole 2016-03-01.JPG",
+      "author": "Michael Miller",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ian_Cole_2016-03-01.JPG",
+      "year": 2016,
+      "team": {
+        "en": "Vancouver Canucks",
+        "ar": "فانكوفر كاناكس",
+        "fr": "Canucks de Vancouver"
+      }
+    }
+  ]
 }
