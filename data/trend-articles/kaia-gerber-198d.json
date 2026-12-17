@@ -75,6 +75,41 @@
       "publisher": "Us Weekly"
     }
   ],
-  "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrBr2Ug8_Pwf9dW7FFAh9M-jBAB5cdsd67sVa3oYl_fUZkUFTrZxSGiG5pBR4",
-  "news": "https://people.com/kaia-gerber-lewis-pullman-split-after-nearly-2-years-of-dating-12277960"
+  "image": "assets/photos/7506ad9b464bd2-wac10.webp",
+  "news": "https://people.com/kaia-gerber-lewis-pullman-split-after-nearly-2-years-of-dating-12277960",
+  "photo_checked": "2026-12-17T16:51:06.808Z",
+  "photos": [
+    {
+      "file": "assets/photos/7506ad9b464bd2.webp",
+      "wide": "assets/photos/7506ad9b464bd2-wac10.webp",
+      "name": {
+        "en": "Kaia Gerber",
+        "ar": "كايا غربر",
+        "fr": "Kaia Gerber"
+      },
+      "id": "Q22673974",
+      "title": "Kaia Gerber at the 2024 Toronto International Film Festival 01 (Cropped).jpg",
+      "author": "Jay Dixit",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kaia_Gerber_at_the_2024_Toronto_International_Film_Festival_01_(Cropped).jpg",
+      "year": 2024
+    },
+    {
+      "file": "assets/photos/8fdc9413d13936.webp",
+      "wide": "assets/photos/8fdc9413d13936-wa5bd.webp",
+      "name": {
+        "en": "Lewis Pullman",
+        "ar": "لويس بولمان",
+        "fr": "Lewis Pullman"
+      },
+      "id": "Q59830990",
+      "title": "Lewis Pullman at San Diego Comic Con 2026-2.jpg",
+      "author": "Kevin Paul",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lewis_Pullman_at_San_Diego_Comic_Con_2026-2.jpg",
+      "year": 2026
+    }
+  ]
 }

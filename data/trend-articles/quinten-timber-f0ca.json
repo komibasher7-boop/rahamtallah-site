@@ -65,6 +65,67 @@
       "publisher": "101 Great Goals"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRQA9u5tcilnB_nVgGk23SiOhp0Ir-jm4HDSAdnSbvC9c3Ace02ncwJpBT9uA",
-  "news": "https://www.bbc.com/sport/football/live/cq20xjg545d4t"
+  "image": "assets/photos/0ab31ed16a7442-w9502.webp",
+  "news": "https://www.bbc.com/sport/football/live/cq20xjg545d4t",
+  "photo_checked": "2026-12-17T16:54:42.249Z",
+  "photos": [
+    {
+      "file": "assets/photos/0ab31ed16a7442.webp",
+      "wide": "assets/photos/0ab31ed16a7442-w9502.webp",
+      "name": {
+        "en": "Quinten Timber",
+        "ar": "كونتين تيمبير",
+        "fr": "Quinten Timber"
+      },
+      "id": "Q53996595",
+      "title": "Quinten Timber.jpg",
+      "author": "Carlo Bruil Fotografie",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quinten_Timber.jpg",
+      "year": 2024
+    },
+    {
+      "file": "assets/photos/51629a60873f89.webp",
+      "wide": "assets/photos/51629a60873f89-w3b09.webp",
+      "name": {
+        "en": "Daichi Kamada",
+        "ar": "دايتشي كامادا",
+        "fr": "Daichi Kamada"
+      },
+      "id": "Q20039495",
+      "title": "2022128173756 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0725 - AK8I7460 (Daichi Kamada cropped).jpg",
+      "author": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_(Daichi_Kamada_cropped).jpg",
+      "year": 2022,
+      "team": {
+        "en": "Crystal Palace F.C.",
+        "ar": "كريستال بالاس",
+        "fr": "Crystal Palace FC"
+      }
+    },
+    {
+      "file": "assets/photos/d077816e412f57.webp",
+      "wide": "assets/photos/d077816e412f57-w9502.webp",
+      "name": {
+        "en": "Takehiro Tomiyasu",
+        "ar": "تاكيهيرو تومياسو",
+        "fr": "Takehiro Tomiyasu"
+      },
+      "id": "Q21286402",
+      "title": "Takehiro Tomiyasu 2026.JPG",
+      "author": "Hans Reefman",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Takehiro_Tomiyasu_2026.JPG",
+      "year": 2026,
+      "team": {
+        "en": "Crystal Palace F.C.",
+        "ar": "كريستال بالاس",
+        "fr": "Crystal Palace FC"
+      }
+    }
+  ]
 }
