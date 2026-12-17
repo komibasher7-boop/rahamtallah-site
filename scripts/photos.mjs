@@ -176,7 +176,7 @@ async function photosOf(e, context, used) {
 /** Gemini looks at the candidates: which is the clearest respectful news photo, and where the face is. */
 async function look(groups, article) {
   const { title, summary } = asArticle(article);
-  const parts = [{ text: `You are the photo editor of a news site. Article: "${title}" — ${summary}\nPeople in the archive:\n${groups.map((g, i) => `PERSON ${i + 1}: ${g.e.name.en} — ${g.e.desc}`).join('\n')}\nIf that description shows a namesake and not the person of the article, answer 0 for this person. Below are candidate photos from a licensed archive, each with the name the archive gives to its subject. For each PERSON choose the one photo that works best in print: the named person is clearly the main subject, a real photograph (never a statue, painting or lookalike), face visible and sharp, dignified, recent, alone rather than in a group, no collage, no big text, nobody else dominating. Use 0 when none is acceptable. Also give the centre of the face in percent of the picture (x from the left, y from the top).\nReturn JSON only: {"picks":[{"person":1,"photo":2,"x":50,"y":30}]}` }];
+  const parts = [{ text: `You are the photo editor of a news site. Article: "${title}" — ${summary}\nPeople in the archive:\n${groups.map((g, i) => `PERSON ${i + 1}: ${g.e.name.en} — ${g.e.desc}`).join('\n')}\nIf that description shows a namesake and not the person of the article, answer 0 for this person. Below are candidate photos from a licensed archive, each with the name the archive gives to its subject. For each PERSON choose the one photo that works best in print: the named person is clearly the main subject, a real photograph (never a statue, painting or lookalike), face visible and sharp, dignified, recent, alone rather than in a group, no collage, no big text, nobody else dominating. Use 0 when none is acceptable. Also give the bounding box of that person's FACE in the chosen photo as box_2d [ymin, xmin, ymax, xmax], normalised to 0-1000; null when the face cannot be seen.\nReturn JSON only: {"picks":[{"person":1,"photo":2,"box_2d":[120,400,380,600]}]}` }];
   const shots = await Promise.all(groups.flatMap((g, gi) => g.cands.map(async (c, ci) => ({ g, gi, c, ci, r: await wiki(c.thumb.replace(/\/\d+px-/, '/500px-'), { accept: 'image/*' }).catch(() => null) }))));
   for (const { g, gi, c, ci, r } of shots) {
     if (!r) continue;
@@ -187,20 +187,34 @@ async function look(groups, article) {
 
 const webp = (src, out, args) => { execFileSync('cwebp', ['-quiet', '-q', '80', '-m', '6', '-sharp_yuv', ...args, src, '-o', out]); return fs.statSync(out).size > 4000; };
 
+/** Face box [ymin,xmin,ymax,xmax] 0-1000 → checked numbers; null when there is no face big enough for a news picture. */
+export function faceBox(b) {
+  if (!Array.isArray(b) || b.length !== 4) return null;
+  const [y0, x0, y1, x1] = b.map(Number);
+  if (![y0, x0, y1, x1].every((n) => n >= 0 && n <= 1000) || y1 - y0 < 75 || x1 <= x0) return null;
+  return { y0: y0 / 1000, x0: x0 / 1000, y1: y1 / 1000, x1: x1 / 1000 };
+}
+/** The 16:9 window (in pixels) that keeps the whole head; without a box, the upper part of the picture. */
+export function cropWindow(w, h, f) {
+  const cw = Math.min(w, Math.floor(h * 16 / 9)), ch = Math.min(h, Math.floor(w * 9 / 16));
+  const cx = f ? (f.x0 + f.x1) / 2 * w : w / 2, top = f ? f.y0 * h : h * 0.12, fh = f ? (f.y1 - f.y0) * h : h * 0.3;
+  const head = Math.max(0, top - fh * 0.35);   // hair and a little air above the face
+  const mid = top + fh / 2 - ch * 0.47;        // the face in the middle…
+  const want = head < mid && top + fh * 1.05 <= head + ch ? head : mid;   // …higher when the hair fits too
+  return { x: Math.round(Math.min(w - cw, Math.max(0, cx - cw / 2))), y: Math.round(Math.min(h - ch, Math.max(0, want))), w: cw, h: ch };
+}
+const tag = (id, c) => `assets/photos/${id}-w${hash(Object.values(c).join(), 4)}.webp`;   // a new cut gets a new address
+
 /** Downloads a photo → assets/photos/<id>.webp, plus a 16:9 version cut around the face for cards and sharing. */
-async function save(c, e, focus) {
+async function save(c, e, face) {
   fs.mkdirSync(PHOTOS, { recursive: true });
-  const id = hash(c.title, 14), rel = `assets/photos/${id}.webp`, wide = `assets/photos/${id}-wide.webp`;
-  const tmp = path.join(PHOTOS, `${id}.tmp`);
+  const id = hash(c.title, 14), rel = `assets/photos/${id}.webp`;
   const scale = Math.min(1, 1280 / c.w), w = Math.round(c.w * scale), h = Math.round(c.h * scale);
-  const portrait = c.w / c.h < 1.3;
-  const fx = Math.min(100, Math.max(0, focus?.x ?? 50)), fy = Math.min(100, Math.max(0, focus?.y ?? (portrait ? 32 : 42)));
+  const win = cropWindow(w, h, face), wide = tag(id, win), tmp = path.join(PHOTOS, `${id}.tmp`);
   try {
     fs.writeFileSync(tmp, Buffer.from(await (await wiki(c.thumb, { accept: 'image/*' })).arrayBuffer()));
-    webp(tmp, path.join(ROOT, rel), portrait && w > 1000 ? ['-resize', '1000', '0'] : []);
-    const cw = Math.min(w, Math.floor(h * 16 / 9)), ch = Math.min(h, Math.floor(w * 9 / 16));
-    const x = Math.round(Math.min(w - cw, Math.max(0, w * fx / 100 - cw / 2))), y = Math.round(Math.min(h - ch, Math.max(0, h * fy / 100 - ch * 0.45)));
-    webp(tmp, path.join(ROOT, wide), ['-crop', String(x), String(y), String(cw), String(ch)]);
+    webp(tmp, path.join(ROOT, rel), c.w / c.h < 1.3 && w > 1000 ? ['-resize', '1000', '0'] : []);
+    webp(tmp, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
   } finally { fs.rmSync(tmp, { force: true }); }
   return { file: rel, wide, name: e.name, id: e.id, title: c.title, author: c.author, license: c.license, license_url: c.licenseUrl, source: c.page, year: c.year || undefined };
 }
@@ -240,10 +254,12 @@ export async function photosFor(article, subjects, used = new Set()) {
     const p = picks.find((x) => Number(x.person) === gi + 1);
     if (p && Number(p.photo) === 0) { say(`    · ${g.e.name.en}: no good photo`); continue; }
     if (!p && !g.e.sure) { say(`    · ${g.e.name.en}: identity not certain — skipped`); continue; }
+    const face = faceBox(p?.box_2d);
+    if (p && !face) { say(`    · ${g.e.name.en}: face not clear enough`); continue; }
     // nobody looked at the pictures: only the one the encyclopedia itself uses for this person is safe
     const c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
     if (!c) continue;
-    try { out.push({ ...await save(c, g.e, p && { x: Number(p.x) || 50, y: Number(p.y) || 35 }), ...(g.team ? { team: g.team } : {}) }); used.add(c.title); }
+    try { out.push({ ...await save(c, g.e, face), ...(g.team ? { team: g.team } : {}) }); used.add(c.title); }
     catch (err) { say(`    · ${g.e.name.en}: ${err.message.split('\n')[0]}`); }
   }
   return out;
@@ -277,12 +293,47 @@ export function prune() {
   }
 }
 
+/** Checks every saved photo again and cuts it around the face; photos without a clear face are removed. */
+async function recrop() {
+  const files = [ARTICLES, TA_DIR].filter((d) => fs.existsSync(d)).flatMap((d) => fs.readdirSync(d).map((f) => path.join(d, f)));
+  const all = new Map();
+  for (const f of files) for (const p of readJson(f, {}).photos || []) all.set(p.file, p);
+  const list = [...all.values()], cut = new Map();
+  for (let i = 0; i < list.length; i += 8) {
+    const part = list.slice(i, i + 8);
+    const parts = [{ text: 'For each photo, give the bounding box of the FACE of its main subject as box_2d [ymin, xmin, ymax, xmax], normalised to 0-1000. Use null when the face is not clearly visible, or when the photo is a crowded scene where the named person does not stand out.\nReturn JSON only: {"faces":[{"photo":1,"box_2d":[120,400,380,600]}]}' }];
+    part.forEach((p, k) => parts.push({ text: `Photo ${k + 1} (${p.name.en}):` }, { inlineData: { mimeType: 'image/webp', data: fs.readFileSync(path.join(ROOT, p.file)).toString('base64') } }));
+    const out = await gemini(parts);
+    part.forEach((p, k) => { const x = (out.faces || []).find((v) => Number(v.photo) === k + 1); if (x) cut.set(p.file, faceBox(x.box_2d)); });
+  }
+  for (const [file, face] of cut) {
+    if (!face) { say(`✗ ${all.get(file).name.en}: no clear face — removed`); continue; }
+    const [w, h] = execFileSync('webpinfo', [path.join(ROOT, file)]).toString().match(/(?:Canvas size|Width:) (\d+)(?: x (\d+)|[\s\S]*?Height: (\d+))/).slice(1).filter(Boolean).map(Number);
+    const win = cropWindow(w, h, face), wide = tag(path.basename(file, '.webp'), win);
+    const png = path.join(PHOTOS, 'recrop.png.tmp');
+    execFileSync('dwebp', ['-quiet', path.join(ROOT, file), '-o', png]);
+    webp(png, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
+    fs.rmSync(png); all.get(file).newWide = wide;
+    say(`✓ ${all.get(file).name.en} (${Math.round((face.y1 - face.y0) * 100)}%)`);
+  }
+  for (const f of files) {
+    const a = readJson(f, {});
+    if (!a.photos?.length) continue;
+    const first = a.photos[0].wide;
+    a.photos = a.photos.filter((p) => !cut.has(p.file) || cut.get(p.file)).map((p) => ({ ...p, wide: all.get(p.file).newWide || p.wide }));
+    if (a.image === first || a.image?.startsWith('assets/photos/')) a.image = a.photos[0]?.wide || '';
+    if (!a.photos.length) { delete a.photos; delete a.photo_checked; }
+    writeJson(f, a);
+  }
+}
+
 // ---------- CLI ----------
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const args = process.argv.slice(2);
   const val = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : '');
   if (!KEYS().length) { say('GEMINI key missing — skipping photos.'); process.exit(0); }
   const deadline = Date.now() + (Number(val('--minutes')) || 10) * 60000;
+  if (args.includes('--recrop')) { await recrop(); prune(); process.exit(0); }
   const max = Number(val('--max')) || 12, only = val('--slug');
   const files = [ARTICLES, TA_DIR].filter((d) => fs.existsSync(d)).flatMap((d) => fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => path.join(d, f)));
   const todo = files.map((f) => ({ f, a: readJson(f, {}) })).filter(({ f, a }) => a.title && a.body && (only ? path.basename(f, '.json') === only : args.includes('--force') || !a.photo_checked))

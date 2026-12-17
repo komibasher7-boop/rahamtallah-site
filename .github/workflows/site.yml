@@ -73,7 +73,7 @@ jobs:
           POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
         run: |
           command -v cwebp >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq webp >/dev/null; }
-          node scripts/photos.mjs --max 60 --minutes 12 || true
+          node scripts/photos.mjs --max 60 --minutes "$([ "$GITHUB_EVENT_NAME" = push ] && echo 3 || echo 12)" || true   # a push must go live quickly
           [ "$GITHUB_EVENT_NAME" = push ] || node scripts/illustrate.mjs --missing --max 6 || true   # no real person to show: an illustration
       - name: Translate articles
         if: github.event_name != 'push'
