@@ -13,7 +13,9 @@ const BASE = new URL(BASE_URL + '/').pathname;
 // ads: set adsense.client ("ca-pub-…") in config.json → automatic ads; add slots (home, list, article, articleEnd) for fixed places.
 // ADS_PREVIEW=1 node scripts/build.mjs → shows where the ads will be, without Google.
 const PREVIEW = process.env.ADS_PREVIEW === '1';
-const ADS = cfg.adsense?.client?.startsWith('ca-pub-') ? cfg.adsense : PREVIEW ? { client: '', slots: { home: '1', list: '1', article: '1', articleEnd: '1' } } : null;
+// the whole AdSense script, its address or "pub-…" pasted as the client also works: only the number is kept
+const PUB = String(cfg.adsense?.client || '').match(/pub-(\d{10,20})/)?.[1];
+const ADS = PUB ? { ...cfg.adsense, client: `ca-pub-${PUB}` } : PREVIEW ? { client: '', slots: { home: '1', list: '1', article: '1', articleEnd: '1' } } : null;
 const BUILD = new Date().toISOString();
 const EMAIL = cfg.contactEmail || '';
 const WA = String(cfg.contactWhatsapp || '').replace(/[^\d]/g, '');
