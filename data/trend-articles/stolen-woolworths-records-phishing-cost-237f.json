@@ -1,0 +1,79 @@
+{
+  "slug": "stolen-woolworths-records-phishing-cost-237f",
+  "term": "stolen woolworths records phishing cost",
+  "date": "2026-12-17T06:00:50.695Z",
+  "updated": "2026-12-17T06:00:50.695Z",
+  "category": "tech",
+  "countries": [
+    "AU"
+  ],
+  "why": {
+    "ar": "كشف باحثون أن استغلال بيانات عملاء وولورثس المسروقة في عمليات احتيال عبر الذكاء الاصطناعي قد يكلف مبالغ زهيدة.",
+    "en": "Researchers revealed that exploiting stolen Woolworths customer data for AI-driven scam campaigns could cost very little.",
+    "fr": "Des chercheurs ont révélé que l'exploitation de données volées de clients de Woolworths pour des arnaques basées sur l'IA pourrait coûter très peu cher."
+  },
+  "summary": {
+    "ar": "كشفت دراسة جديدة أجرتها شركة الأمن السيبراني «دي فولن» أن المجرمين يمكنهم استخدام الذكاء الاصطناعي لإنشاء عمليات احتيال مخصصة بناءً على بيانات مسروقة بتكلفة منخفضة جداً. بعد سرقة 10.3 مليون سجل لعملاء «وولورثس»، يقدر الخبراء أن إرسال 10 ملايين رسالة احتيال مخصصة قد يكلف حوالي 7,500 دولار فقط. تتضمن هذه التكاليف استخدام رموز الذكاء الاصطناعي وتجهيز البنية التحتية لعمليات التصيد. يتم بيع هذه البيانات المسروقة حالياً على شبكة الإنترنت المظلم، مما يثير مخاوف كبيرة بشأن أمن المعلومات الشخصية للمستهلكين الأستراليين. دعت السلطات المواطنين إلى توخي الحذر الشديد.",
+    "en": "A new study by cyber security firm Dvuln has revealed how cheaply cyber criminals can use AI to turn stolen data into personalized scams. Following the theft of 10.3 million Woolworths customer records, researchers estimated that generating and distributing 10 million tailored phishing messages would cost as little as $7,500. This includes the cost of AI tokens and the necessary phishing infrastructure. The stolen datasets have been circulating on the dark web, prompting heightened warnings for Australians to remain vigilant against increasingly sophisticated scam attempts.",
+    "fr": "Une nouvelle étude de la société de cybersécurité Dvuln a révélé à quel point il est peu coûteux pour les cybercriminels d'utiliser l'IA pour transformer des données volées en arnaques personnalisées. Suite au vol de 10,3 millions de dossiers de clients de Woolworths, les chercheurs ont estimé que la génération et la distribution de 10 millions de messages de phishing personnalisés coûteraient aussi peu que 7 500 dollars. Cela inclut le coût des jetons d'IA et de l'infrastructure de phishing nécessaire. Les ensembles de données volés circulent sur le dark web, ce qui a incité à renforcer les avertissements pour que les Australiens restent vigilants face à des tentatives d'arnaque de plus en plus sophistiquées."
+  },
+  "title": {
+    "ar": "تحذيرات من عمليات احتيال متطورة: تكلفة استغلال بيانات 'وولوورثس' المسروقة ضئيلة",
+    "en": "Warning of Sophisticated Scams: Low Cost to Exploit Stolen Woolworths Data",
+    "fr": "Alerte aux arnaques sophistiquées : Le faible coût d'exploitation des données volées à Woolworths"
+  },
+  "description": {
+    "ar": "كشفت أبحاث أن استغلال البيانات المسروقة من سلسلة 'وولوورثس' الأسترالية لشن حملات احتيال مدعومة بالذكاء الاصطناعي يتطلب تكاليف زهيدة.",
+    "en": "Research reveals that exploiting stolen Woolworths customer data for AI-driven scam campaigns could cost very little.",
+    "fr": "Des recherches révèlent que l'exploitation des données volées de Woolworths pour des campagnes d'escroquerie par IA pourrait coûter très peu."
+  },
+  "key_points": {
+    "ar": [
+      "تعرضت شركة 'وولوورثس' لاختراق بيانات طال نحو 14 مليون سجل للعملاء.",
+      "تكلفة إرسال 10 ملايين رسالة احتيالية مخصصة باستخدام الذكاء الاصطناعي تقدر بـ 7,500 دولار فقط.",
+      "البيانات المسروقة تشمل الأسماء، وتواريخ الميلاد، والعناوين، وأرقام هواتف الولاء.",
+      "البيانات المسروقة لا تتضمن أرقام بطاقات الائتمان أو كلمات المرور."
+    ],
+    "en": [
+      "Woolworths experienced a data breach affecting approximately 14 million customer records.",
+      "The cost to send 10 million AI-tailored scam messages is estimated at only $7,500.",
+      "Stolen data includes names, birthdays, addresses, and loyalty card numbers.",
+      "Credit card details and passwords were not compromised in the breach."
+    ],
+    "fr": [
+      "Woolworths a subi une violation de données touchant environ 14 millions de dossiers clients.",
+      "Le coût d'envoi de 10 millions de messages frauduleux personnalisés par IA est estimé à seulement 7 500 $.",
+      "Les données volées incluent les noms, dates de naissance, adresses et numéros de fidélité.",
+      "Les informations de carte de crédit et les mots de passe n'ont pas été compromis."
+    ]
+  },
+  "body": {
+    "ar": "## خطورة البيانات المسروقة\n\nأثارت أبحاث حديثة قلقاً واسعاً بشأن الأمن السيبراني في أستراليا، بعد الكشف عن مدى سهولة ورخص استغلال بيانات العملاء المسروقة من سلسلة المتاجر الكبرى \"وولوورثس\" (Woolworths). فقد أوضح خبراء شركة \"Dvuln\" للأمن السيبراني أن القراصنة يمكنهم استخدام تقنيات الذكاء الاصطناعي لإنشاء حملات احتيال متطورة بتكلفة منخفضة تصل إلى 7,500 دولار فقط مقابل 10 ملايين رسالة احتيالية.\n\nوتشير النماذج التحليلية إلى أن هؤلاء المهاجمين يحتاجون إلى حوالي 6,000 دولار لتوليد الرسائل المخصصة باستخدام تقنيات الذكاء الاصطناعي، بالإضافة إلى 1,500 دولار لتغطية تكاليف البنية التحتية اللازمة لإرسالها. وبفضل امتلاك بيانات دقيقة عن الضحايا، مثل الاسم وتاريخ الميلاد ورقم عضوية برنامج الولاء، يصبح من السهل إقناع العملاء بأن الرسائل حقيقية وموثوقة.\n\n## تفاصيل الاختراق وتداعياته\n\nبدأت الأزمة عندما أعلنت \"وولوورثس\" عن تعرض قاعدة بياناتها لاختراق غير مصرح به، حيث أشارت التقديرات الأولية إلى احتواء قاعدة البيانات المخترقة على نحو 14 مليون سجل. وعلى الرغم من أن الشركة أكدت عدم سرقة تفاصيل الحسابات المصرفية أو كلمات المرور أو أرقام بطاقات الائتمان، إلا أن البيانات المسروقة -التي تشمل العناوين وأرقام الهواتف- تعد كافية لشن هجمات تصيد متطورة.\n\nوقد أكد خبراء علم النفس السلوكي أن الرسائل التي تحتوي على معلومات شخصية دقيقة ترفع من احتمالية نجاح الاحتيال بشكل كبير، إذ تتجاوز معدلات النقر على الروابط في هذه الحالة 10%، مقارنة بـ 3.9% في الرسائل العامة التقليدية. هذا وقد قامت الشركة لاحقاً بإغلاق تطبيقات ومواقع \"Everyday Rewards\" كإجراء احترازي، بينما تواصل السلطات المعنية تحقيقاتها.\n\n## ما الخطوات التالية؟\n\nفي ظل انتشار عينات من البيانات المسروقة على شبكة الإنترنت المظلم (Dark Web)، حثت \"وولوورثس\" عملاءها على توخي الحذر التام تجاه أي مراسلات مشبوهة. وشددت الشركة على أنها لن تطلب أبداً كلمات المرور أو التفاصيل البنكية عبر الهاتف أو الرسائل النصية. وينصح الخبراء العملاء بتجاهل الرسائل غير المعتادة والتوجه مباشرة إلى القنوات الرسمية للتطبيق أو الموقع الإلكتروني في حال الرغبة في التحقق من الحسابات الشخصية.",
+    "en": "## The Threat of Stolen Data\n\nRecent research has raised significant concerns about cybersecurity in Australia after it was revealed how cheaply stolen \"Woolworths\" customer data can be exploited. Experts from cybersecurity firm \"Dvuln\" have demonstrated that criminals can use AI to launch sophisticated scam campaigns for as little as $7,500 for 10 million personalized messages.\n\nModels suggest that attackers require approximately $6,000 to generate tailored scam content using AI tokens, with an additional $1,500 needed for the infrastructure required to distribute these messages. By leveraging stolen information like names, birthdays, and loyalty card numbers, scammers can create messages that feel highly authentic and trustworthy to the victims.\n\n## Breach Details and Implications\n\nThe crisis began when Woolworths confirmed unauthorized access to a customer database containing approximately 14 million records. While the company stated that credit card details, passwords, and banking information were not compromised, the stolen data—including addresses and phone numbers—remains sufficient to conduct convincing phishing attacks.\n\nBehavioral psychologists note that messages containing accurate personal information significantly increase the success rate of scams, potentially raising click-through rates to 10%, compared to 3.9% for generic messages. Woolworths subsequently took its \"Everyday Rewards\" app and website offline as a precaution while relevant authorities continue their investigations.\n\n## What Comes Next?\n\nFollowing reports that samples of the stolen data appeared on the dark web, Woolworths urged customers to remain vigilant against suspicious communications. The company emphasized that it will never request passwords or banking details via phone or text messages. Experts advise customers to ignore unsolicited messages and to use only official company apps or website channels to verify account information.",
+    "fr": "## La menace des données volées\n\nDes recherches récentes ont suscité de vives inquiétudes en Australie concernant la cybersécurité après qu'il a été révélé à quel point il est peu coûteux d'exploiter les données clients volées à la chaîne \"Woolworths\". Les experts de la société de cybersécurité \"Dvuln\" ont démontré que des criminels pourraient utiliser l'IA pour lancer des campagnes d'escroquerie sophistiquées pour seulement 7 500 $ pour 10 millions de messages personnalisés.\n\nLes modèles suggèrent que les attaquants ont besoin d'environ 6 000 $ pour générer du contenu frauduleux sur mesure via des jetons d'IA, avec 1 500 $ supplémentaires pour l'infrastructure nécessaire à la distribution. En tirant parti d'informations volées telles que les noms, les dates de naissance et les numéros de carte de fidélité, les escrocs peuvent créer des messages qui semblent très authentiques et dignes de confiance pour les victimes.\n\n## Détails et conséquences de la violation\n\nLa crise a débuté lorsque Woolworths a confirmé un accès non autorisé à une base de données clients contenant environ 14 millions d'enregistrements. Bien que la société ait déclaré que les détails des cartes de crédit, les mots de passe et les informations bancaires n'ont pas été compromis, les données volées — incluant adresses et numéros de téléphone — restent suffisantes pour mener des attaques de phishing convaincantes.\n\nLes psychologues comportementaux soulignent que les messages contenant des informations personnelles précises augmentent considérablement le taux de réussite des escroqueries, faisant potentiellement passer les taux de clic à 10 %, contre 3,9 % pour les messages génériques. Woolworths a par la suite mis hors ligne son application et son site web \"Everyday Rewards\" par mesure de précaution, tandis que les autorités compétentes poursuivent leurs enquêtes.\n\n## Quelle est la suite ?\n\nSuite aux signalements selon lesquels des échantillons de données volées sont apparus sur le dark web, Woolworths a exhorté ses clients à rester extrêmement vigilants face aux communications suspectes. L'entreprise a souligné qu'elle ne demanderait jamais de mots de passe ou de détails bancaires par téléphone ou par SMS. Les experts conseillent aux clients d'ignorer les messages non sollicités et de n'utiliser que les applications officielles ou les sites web de l'entreprise pour vérifier les informations de leur compte."
+  },
+  "sources": [
+    {
+      "title": "Researchers show how cheaply AI could turn stolen Woolworths data into scams",
+      "url": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046",
+      "publisher": "ABC (Australian Broadcasting Corporation)"
+    },
+    {
+      "title": "Woolworths, the fresh hacks people, has issued a new statement as stolen customer data surfaces on the dark web",
+      "url": "https://itwire.com/business-it-news/security/woolworths-the-fresh-hacks-people-has-issued-a-new-statement-as-stolen-customer-data-surfaces-on-the-dark-web",
+      "publisher": "iTWire"
+    },
+    {
+      "title": "Giant Woolworths hack announced - 14 million customer records could be affected",
+      "url": "https://www.insurancebusinessmag.com/au/news/breaking-news/giant-woolworths-hack-announced--14-million-customer-records-could-be-affected-599895.aspx",
+      "publisher": "Insurance Business America"
+    },
+    {
+      "title": "Woolworths says its hacked database held 14 million customer records. Here are the scam messages to watch for",
+      "url": "https://www.techcityng.com/woolworths-data-breach/",
+      "publisher": "techcityng"
+    }
+  ],
+  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTgF01v6IJU92o8TnL3HmW5wUe6RSlEWT9xE12uRh5SU9eqS7ZSXgQ3MYK31Cw",
+  "news": "https://www.abc.net.au/news/2026-12-17/inside-a-scam-monetising-woolworths-hack/107478046"
+}

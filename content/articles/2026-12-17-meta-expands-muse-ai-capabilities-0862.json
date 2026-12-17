@@ -1,0 +1,62 @@
+{
+  "slug": "2026-12-17-meta-expands-muse-ai-capabilities-0862",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T06:03:42.226Z",
+  "title": "ميتا توسع قدرات نموذج Muse الذكي: من تحرير الفيديو إلى النظارات التفاعلية",
+  "description": "أعلنت شركة ميتا عن تحديثات جوهرية لنموذج الذكاء الاصطناعي Muse تشمل قدرات توليد وتحرير مقاطع فيديو طويلة، مع دمج المساعد الذكي في نظاراتها المتصلة. يهدف هذا التوسع إلى تعزيز التفاعل مع منظومة تطبيقات ميتا وتسهيل صناعة…",
+  "tags": [
+    "ميتا",
+    "الذكاء_الاصطناعي",
+    "صناعة_المحتوى",
+    "تكنولوجيا",
+    "نظارات_ذكية"
+  ],
+  "category": "tech",
+  "body": "## تحول استراتيجي في أدوات ميتا\nشهدت الأيام الأخيرة خطوة متقدمة لشركة ميتا في سباق الذكاء الاصطناعي التوليدي، حيث كشف مارك زوكربيرغ عن تحديثات واسعة لنموذج \"Muse\". تهدف هذه الإضافات، المتمثلة في نموذجي \"Muse Video 2\" و\"Muse Image 2\"، إلى تحويل التطبيقات التابعة للشركة إلى استوديوهات إبداعية متكاملة، تتيح للمستخدمين إنشاء وتعديل فيديوهات وصور بدقة واقعية أعلى.\n\n## قدرات الفيديو الجديدة\nبحسب TechCrunch وDigital Trends، تتيح النماذج الجديدة توليد مقاطع فيديو تصل مدتها إلى 30 ثانية، مع إمكانية دمج عدة مشاهد في قصة واحدة متسقة الشخصيات والمناظر. كما توفر أدوات التحرير إمكانية إجراء تعديلات دقيقة مثل تغيير الملابس أو العناصر داخل المشهد عبر أوامر نصية بسيطة. وتستهدف هذه الميزة المبدعين والشركات الصغيرة، مع توفير واجهة برمجة تطبيقات (API) تتيح للمطورين الاستفادة من هذه التقنية.\n\n## Muse في نظاراتك الذكية\nعلى صعيد الأجهزة القابلة للارتداء، توسعت ميتا في دمج Muse ضمن نظاراتها الذكية (Ray-Ban Meta وOakley Meta) في الولايات المتحدة. وفقاً لـ 9to5Google وThe Verge، يتيح هذا الدمج للمستخدمين التفاعل مع المساعد الذكي باستخدام \"كلمة إيقاظ\" مخصصة، بدلاً من \"Hey Meta\". ورغم أن هذه الميزة لا تزال في مرحلة تجريبية وتفتقر لبعض تكاملات النظام (مثل التحكم في الموسيقى أو الملاحة)، إلا أنها تمثل نقلة نحو استخدام المساعد في المهام اليومية كتذكيرات التسوق أو إدارة المواعيد.\n\n## التحديات والمسؤولية الأخلاقية\nلا تزال ميتا حذرة في تعاملها مع قضايا الثقة؛ فبعد الجدل الذي أثاره النموذج الأول حول استخدام صور الأشخاص دون موافقة، اعتمدت الشركة تقنية \"Content Seal\"، وهي علامة مائية غير مرئية توضع على المحتوى المولّد لتعريف المستخدمين بطبيعته. وتشير techcityng إلى أن ميتا تفرض تدقيقاً أمنياً على الطلبات، محذرة من ضرورة استخدام تقنيات تبديل الوجوه في الفيديوهات فقط مع الأشخاص الذين وافقوا على ذلك.\n\n## ماذا ننتظر؟\nيأتي هذا التوسع في وقت تحاول فيه ميتا تعميق ارتباط المستخدمين بنظامها البيئي. بينما لا تزال التفاصيل حول التوفر الجغرافي العالمي غير واضحة، تشير المصادر إلى أن المنافسة ستشتد مع تزايد وتيرة التحديثات. يبقى على المستخدمين مراقبة كيفية تطور معايير الجودة والخصوصية في هذه الأدوات خلال الأشهر القادمة، خاصة مع توقعات بانتشار واسع لهذا المحتوى خلال فترات الأعياد والمناسبات.",
+  "sources": [
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "publisher": "TechCrunch"
+    },
+    {
+      "title": "Muse can now create and edit longer videos",
+      "url": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+      "publisher": "Engadget"
+    },
+    {
+      "title": "Muse is finally rolling out to Meta AI Glasses, and it’s giving Meta AI a big upgrade",
+      "url": "https://9to5google.com/2026/12/16/muse-is-finally-rolling-out-to-meta-ai-glasses-and-its-giving-meta-ai-a-big-upgrade/",
+      "publisher": "9to5Google"
+    },
+    {
+      "title": "You can talk to Muse on Meta’s AI smart glasses now",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Muse Video 2 turns rough ideas into polished videos you can keep refining with Muse",
+      "url": "https://www.digitaltrends.com/computing/muse-video-2-turns-rough-ideas-into-polished-videos-you-can-keep-refining-with-muse/",
+      "publisher": "Digital Trends"
+    },
+    {
+      "title": "Meta’s Muse now makes 30-second AI videos. Here’s how to use it",
+      "url": "https://www.techcityng.com/meta-muse-video-2/",
+      "publisher": "techcityng"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.1-flash-lite",
+  "topic": "Meta expands its Muse generative AI model to smart glasses and apps to create and edit long-form videos",
+  "kind": "story",
+  "summary": "أعلنت شركة ميتا عن تحديثات جوهرية لنموذج الذكاء الاصطناعي Muse تشمل قدرات توليد وتحرير مقاطع فيديو طويلة، مع دمج المساعد الذكي في نظاراتها المتصلة. يهدف هذا التوسع إلى تعزيز التفاعل مع منظومة تطبيقات ميتا وتسهيل صناعة المحتوى الإبداعي للمستخدمين والشركات الصغيرة.",
+  "key_points": [
+    "إطلاق نموذجي Muse Video 2 و Muse Image 2 القادرين على توليد مقاطع فيديو تصل إلى 30 ثانية وتحريرها بدقة.",
+    "تكامل تقنية Muse مع نظارات ميتا الذكية (Ray-Ban وOakley) في الولايات المتحدة، مما يسمح بأوامر صوتية مخصصة.",
+    "اعتماد علامة Content Seal المائية غير المرئية للكشف عن المحتوى المولّد بواسطة الذكاء الاصطناعي.",
+    "توفير أدوات الذكاء الاصطناعي عبر تطبيقات واتساب وإنستغرام وتعديلات الفيديو، مع دعم خاص للمطورين عبر واجهة برمجة التطبيقات."
+  ],
+  "verified": 6,
+  "image": "",
+  "image_prompt": "A cinematic, wide-angle shot of a person wearing sleek, modern smart glasses in a brightly lit, contemporary creative studio. The person is interacting with the air in front of them with subtle hand gestures. Holographic-like light streams and translucent icons of video frames, edit tools, and image grids float in the workspace, indicating digital creation. The lighting is warm and professional,…"
+}
