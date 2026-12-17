@@ -75,6 +75,41 @@
       "publisher": "Sports Illustrated"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS02l_TqZxP-wK6IskHo8GCoTesOfQ1DiK8MLY5jz2S1zV7RzmwEn-Xelayu6w",
-  "news": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness"
+  "image": "assets/photos/df248895fd031e-wdf24.webp",
+  "news": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness",
+  "photo_checked": "2026-12-17T11:45:16.089Z",
+  "photos": [
+    {
+      "file": "assets/photos/df248895fd031e.webp",
+      "wide": "assets/photos/df248895fd031e-wdf24.webp",
+      "name": {
+        "en": "Stephen Curry",
+        "ar": "ستيفن كاري",
+        "fr": "Stephen Curry"
+      },
+      "id": "Q352159",
+      "title": "Stephen Curry Shooting (cropped) (cropped).jpg",
+      "author": "Cyrus Saatsaz",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
+      "year": 2017
+    },
+    {
+      "file": "assets/photos/1fdd3ae7c5b5f0.webp",
+      "wide": "assets/photos/1fdd3ae7c5b5f0-webf1.webp",
+      "name": {
+        "en": "Tyrese Haliburton",
+        "ar": "تيريز هاليبورتون",
+        "fr": "Tyrese Haliburton"
+      },
+      "id": "Q63190352",
+      "title": "1 tyrese haliburton 2025 (cropped).jpg",
+      "author": "Chensiyuan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:1_tyrese_haliburton_2025_(cropped).jpg",
+      "year": 2025
+    }
+  ]
 }
