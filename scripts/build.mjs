@@ -355,6 +355,8 @@ const LANG_LIST = [
 ];
 
 // ---------- layout ----------
+// Search Console code(s): the bare code, the whole <meta> tag pasted as is, or several of them
+const VERIFY_G = [].concat(cfg.googleVerification || []).flatMap((v) => { const m = [...String(v).matchAll(/content=["']([^"']+)["']/g)].map((x) => x[1]); return m.length ? m : [String(v).trim()]; }).filter((v) => /^[\w-]{10,100}$/.test(v));
 const CSP = [
   "default-src 'self'",
   // Google's ad code loads from many changing domains, so with ads on any https script is accepted
@@ -392,7 +394,7 @@ ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">
 <meta property="og:image" content="${esc(image || absA('assets/og.png'))}">${image && !/og\.png$/.test(image) ? '<meta property="og:image:type" content="image/webp">' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}<meta property="og:image:alt" content="${esc(title || cfg.name)}">
 <meta name="twitter:card" content="summary_large_image">
 ${extraHead}
-${cfg.googleVerification ? `<meta name="google-site-verification" content="${esc(cfg.googleVerification)}">` : ''}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
+${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
 <meta name="theme-color" content="#0b0a1d" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${ua('assets/logo.svg')}" type="image/svg+xml">
 <link rel="icon" href="${ua('assets/icon-96.png')}" type="image/png" sizes="96x96">
