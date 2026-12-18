@@ -267,24 +267,29 @@ export function livePublish(message = 'Site: new story live') {
   } catch (e) { console.log(`  · live publish skipped: ${String(e.stderr || e.message).slice(0, 160)}`); return false; }
 }
 
-// ---------- languages of each story ----------
-// Besides Arabic, English and French, every story is also published in the languages of the people it
-// concerns: the countries where it trends, where its sources come from, and the usual audience of its kind.
-const CAT_LANGS = {
-  sports: ['es', 'pt', 'it', 'de', 'tr'], tech: ['es', 'de', 'hi', 'id', 'tr'], apps: ['es', 'id', 'hi', 'tr'],
-  guide: ['es', 'id', 'hi', 'tr'], world: ['es', 'de', 'tr', 'ur', 'ru'], business: ['es', 'de', 'zh', 'hi', 'tr'],
-  science: ['es', 'de', 'hi', 'id', 'pt'], health: ['es', 'ur', 'id', 'hi', 'tr'], culture: ['es', 'pt', 'tr', 'id', 'it'],
-  sudan: ['sw', 'tr', 'ur', 'ha'], trends: ['es', 'pt', 'de', 'tr'],
+// ---------- language of each story ----------
+// A story is published in the language of the people it is about: the language of the countries where it
+// trends (Arab countries → Arabic, Brazil → Portuguese, Mexico/Spain → Spanish…) or, when there is no trend
+// country, the language of the sources it quotes. Arabic, English and French stay the site's own languages;
+// audienceLangs() returns only the extra language(s) to publish (usually one, often none).
+const GEO_LANG = {
+  SA: 'ar', EG: 'ar', AE: 'ar', MA: 'ar', DZ: 'ar', IQ: 'ar', JO: 'ar', KW: 'ar', QA: 'ar', BH: 'ar', OM: 'ar', LB: 'ar', TN: 'ar', LY: 'ar', SD: 'ar', SY: 'ar', YE: 'ar', PS: 'ar',
+  US: 'en', GB: 'en', CA: 'en', AU: 'en', NG: 'en', IE: 'en', NZ: 'en', ZA: 'en', PH: 'en', SG: 'en', KE: 'en', GH: 'en', FR: 'fr', SN: 'fr', CI: 'fr',
+  BR: 'pt', PT: 'pt', MX: 'es', ES: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', DE: 'de', AT: 'de', CH: 'de', IT: 'it', TR: 'tr', ID: 'id', IN: 'hi', PK: 'ur',
+  JP: 'ja', KR: 'ko', RU: 'ru', CN: 'zh', TW: 'zh', NL: 'nl', BE: 'nl', PL: 'pl', TZ: 'sw', IR: 'fa', MY: 'ms', BD: 'bn', ET: 'am', SO: 'so',
 };
-const GEO_LANG = { BR: 'pt', PT: 'pt', MX: 'es', ES: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', DE: 'de', AT: 'de', CH: 'de', IT: 'it', TR: 'tr', ID: 'id', IN: 'hi', PK: 'ur', JP: 'ja', KR: 'ko', RU: 'ru', CN: 'zh', TW: 'zh', NL: 'nl', BE: 'nl', PL: 'pl', KE: 'sw', TZ: 'sw', NG: 'ha', IR: 'fa', MY: 'ms', BD: 'bn', ET: 'am', SO: 'so' };
-const TLD_LANG = { de: 'de', at: 'de', es: 'es', mx: 'es', ar: 'es', co: 'es', it: 'it', br: 'pt', pt: 'pt', tr: 'tr', id: 'id', in: 'hi', pk: 'ur', jp: 'ja', kr: 'ko', ru: 'ru', cn: 'zh', nl: 'nl', pl: 'pl', ke: 'sw', ir: 'fa', my: 'ms', bd: 'bn' };
+const TLD_LANG = { sa: 'ar', eg: 'ar', ae: 'ar', ma: 'ar', dz: 'ar', iq: 'ar', sd: 'ar', de: 'de', at: 'de', es: 'es', mx: 'es', ar: 'es', co: 'es', it: 'it', br: 'pt', pt: 'pt', tr: 'tr', id: 'id', in: 'hi', pk: 'ur', jp: 'ja', kr: 'ko', ru: 'ru', cn: 'zh', nl: 'nl', pl: 'pl', ir: 'fa', my: 'ms', bd: 'bn', fr: 'fr', uk: 'en' };
 export const SITE_LANGS = ['ar', 'en', 'fr'];
-export function audienceLangs(a, max = 4) {
+export const langOfCountry = (c) => GEO_LANG[String(c || '').toUpperCase()] || '';
+/** languages of the people concerned, most concerned first (may include ar/en/fr) */
+export function homeLangs(a) {
+  const n = new Map();
+  const add = (l, w) => { if (l) n.set(l, (n.get(l) || 0) + w); };
+  for (const c of a.countries || []) add(langOfCountry(c), 3);
+  if (!n.size) for (const s of a.sources || []) { try { add(TLD_LANG[new URL(s.url).hostname.split('.').pop()], 1); } catch {} }
+  return [...n.entries()].sort((x, y) => y[1] - x[1]).map(([l]) => l);
+}
+export function audienceLangs(a, max = 2) {
   const known = new Set((config().languages || []).map((l) => l.code));
-  const out = [];
-  const add = (l) => { if (l && known.has(l) && !SITE_LANGS.includes(l) && !out.includes(l)) out.push(l); };
-  for (const c of a.countries || []) add(GEO_LANG[String(c).toUpperCase()]);
-  for (const s of a.sources || []) { try { add(TLD_LANG[new URL(s.url).hostname.split('.').pop()]); } catch {} }
-  for (const l of CAT_LANGS[a.category] || CAT_LANGS.world) add(l);
-  return out.slice(0, max);
+  return homeLangs(a).filter((l) => known.has(l) && !SITE_LANGS.includes(l)).slice(0, max);
 }

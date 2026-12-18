@@ -14,6 +14,34 @@
       location.replace(base + (want === 'ar' ? '' : want + '/') + rest + location.search + location.hash);
     }
   } catch (e) {}
+  // a visitor arriving from outside (search, social) sees the story in the language of their country:
+  // country from the device time zone + browser language; only once per visit, never for robots, never
+  // against a language the reader picked; the page must really exist in that language (hreflang)
+  try {
+    var ua = navigator.userAgent;
+    var fromOutside = !document.referrer || document.referrer.indexOf(location.host) < 0;
+    if (fromOutside && !localStorage.getItem('lang') && !sessionStorage.getItem('al') && !/bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|inspectiontool|headless/i.test(ua) && !/[?&]keep\b/.test(location.search)) {
+      sessionStorage.setItem('al', '1');
+      var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
+      var TZ = [
+        [/^(Asia\/(Riyadh|Dubai|Baghdad|Kuwait|Qatar|Bahrain|Muscat|Amman|Beirut|Damascus|Aden|Gaza|Hebron)|Africa\/(Cairo|Casablanca|El_Aaiun|Algiers|Khartoum|Tunis|Tripoli|Nouakchott))$/, 'ar'],
+        [/^(America\/(Sao_Paulo|Fortaleza|Recife|Bahia|Belem|Manaus|Maceio|Cuiaba|Campo_Grande|Porto_Velho|Boa_Vista|Rio_Branco|Araguaina|Santarem|Noronha)|Europe\/Lisbon)$/, 'pt'],
+        [/^(Europe\/Madrid|Atlantic\/Canary|America\/(Mexico_City|Monterrey|Merida|Cancun|Tijuana|Chihuahua|Hermosillo|Mazatlan|Bogota|Lima|Santiago|Caracas|Guayaquil|La_Paz|Asuncion|Montevideo|Argentina\/.+|Guatemala|Havana|Panama|Costa_Rica|El_Salvador|Tegucigalpa|Managua|Santo_Domingo))$/, 'es'],
+        [/^Europe\/(Berlin|Vienna|Zurich)$/, 'de'], [/^Europe\/Rome$/, 'it'], [/^Europe\/Istanbul$/, 'tr'], [/^Asia\/(Jakarta|Makassar|Jayapura|Pontianak)$/, 'id'],
+        [/^Asia\/(Kolkata|Calcutta)$/, 'hi'], [/^Asia\/Karachi$/, 'ur'], [/^Asia\/Tokyo$/, 'ja'], [/^Asia\/Seoul$/, 'ko'], [/^Europe\/(Moscow|Volgograd)$/, 'ru'],
+        [/^Asia\/(Shanghai|Taipei|Hong_Kong)$/, 'zh'], [/^Europe\/(Paris|Brussels)$|^Africa\/(Dakar|Abidjan)$/, 'fr'], [/^Europe\/Amsterdam$/, 'nl'], [/^Europe\/Warsaw$/, 'pl'], [/^Asia\/Tehran$/, 'fa']
+      ];
+      var want2 = [];
+      for (var i = 0; i < TZ.length; i++) if (TZ[i][0].test(tz)) { want2.push(TZ[i][1]); break; }
+      (navigator.languages || [navigator.language || '']).forEach(function (l) { l = String(l).slice(0, 2).toLowerCase(); if (l && want2.indexOf(l) < 0) want2.push(l); });
+      if (want2.length && want2.indexOf(cur) < 0) {
+        var alt = null;
+        for (var k = 0; k < want2.length && !alt; k++) alt = document.querySelector('link[rel="alternate"][hreflang="' + want2[k] + '"]');
+        if (!alt && cur === 'ar' && want2.indexOf('ar') < 0) alt = document.querySelector('link[rel="alternate"][hreflang="en"]');   // no version in their language: English
+        if (alt && alt.href && alt.href !== location.href.split('#')[0]) location.replace(alt.href + location.hash);
+      }
+    }
+  } catch (e) {}
   // before Google's ad code (loaded in <head>): Consent Mode v2 defaults + requests paused until the visitor chooses
   try {
     var c = null; try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
