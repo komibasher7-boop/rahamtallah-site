@@ -362,7 +362,7 @@ const LANG_LIST = [
 
 // ---------- layout ----------
 // Search Console code(s): the bare code, the whole <meta> tag pasted as is, or several of them
-const VERIFY_G = [].concat(cfg.googleVerification || []).flatMap((v) => { const m = [...String(v).matchAll(/content=["']([^"']+)["']/g)].map((x) => x[1]); return m.length ? m : [String(v).trim()]; }).filter((v) => /^[\w-]{10,100}$/.test(v));
+const VERIFY_G = [].concat(cfg.googleVerification || []).flatMap((v) => { const m = [...String(v).matchAll(/content=["']([^"']+)["']/g)].map((x) => x[1]); return m.length ? m : [String(v).trim().replace(/^google-site-verification\s*[=:]\s*/i, '')]; }).filter((v) => /^[\w-]{10,100}$/.test(v));
 const CSP = [
   "default-src 'self'",
   // Google's ad code loads from many changing domains, so with ads on any https script is accepted
