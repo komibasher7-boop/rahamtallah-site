@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify } from './lib.mjs';
+import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs } from './lib.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
@@ -39,6 +39,7 @@ const trendArt = new Map(trendArts.map((a) => [String(a.term).toLowerCase(), a])
 // ---------- languages ----------
 const CORE = ['ar', 'en', 'fr'];
 const PFX = { ar: '', en: 'en/', fr: 'fr/' };
+for (const l of cfg.languages || []) if (!(l.code in PFX)) PFX[l.code] = `${l.code}/`;   // extra story languages: /<lang>/…
 const LOCALE = { ar: 'ar_AR', en: 'en_US', fr: 'fr_FR' };
 const NAME = { ar: 'العربية', en: 'English', fr: 'Français' };
 let L = 'ar', LI = 0;
@@ -184,6 +185,11 @@ const countryT = (c) => esc(COUNTRY[c]?.[LI] || c);
 const TR_DIR = path.join(ROOT, 'content', 'translations');
 const RTL = new Set(['ar', 'ur', 'fa', 'he', 'iw', 'ps', 'ckb', 'sd', 'ug', 'yi']);
 const trLangs = (slug) => { try { return fs.readdirSync(path.join(TR_DIR, slug)).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)); } catch { return []; } };
+// extra languages of a story (its audience: see audienceLangs) that are ready — published as real pages /<lang>/…
+const LNAME = Object.fromEntries((cfg.languages || []).map((l) => [l.code, l.name]));
+const extraOf = (a) => audienceLangs(a).filter((l) => trLangs(a.slug).includes(l));
+const extraT = (ta) => audienceLangs(ta).filter((l) => ta.title?.[l] && ta.body?.[l]);
+const alsoIn = (langs, pathOf, cur) => { const o = langs.filter((l) => l !== cur); return o.length ? `<nav class="also-in" aria-label="languages">${I.globe}${o.map((l) => `<a href="${BASE}${PFX[l] ?? ''}${pathOf}" hreflang="${l}" lang="${l}">${esc(LNAME[l] || NAME[l] || l)}</a>`).join('')}</nav>` : ''; };
 const trCache = new Map();
 function loc(a, l = L) {
   if (l === 'ar') return { ...a, lang: 'ar', ok: true };
@@ -370,15 +376,16 @@ const asset = (p) => `${ua(p)}?v=${VER[p] ||= hash(fs.readFileSync(path.join(ROO
 const minify = (h) => h.replace(/>\s*\n\s*</g, '><').replace(/\n{2,}/g, '\n');
 const pages = [];   // {path, lang, lastmod, alts, image}
 
-function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '', ads = !noindex }) {
+function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '', ads = !noindex, pl = '' }) {
+  const PG = pl || L;   // language of the page itself (an extra language keeps the English menus)
   const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} | ${PL(cfg.tagline)}`;
   const desc = clip(String(description || (typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.[L] || '')), 200);
-  const can = canonical || abs(p);
+  const can = canonical || abs(p, PG);
   const altList = noindex ? [] : alts;
   const theme = `<div class="themes" role="radiogroup" aria-label="${T('theme')}">${[['system', 'sys', 'themeSys'], ['light', 'light', 'themeLight'], ['dark', 'dark', 'themeDark']].map(([v, ic, k]) => `<button role="radio" data-theme-set="${v}">${I[ic]}<span>${T(k)}</span></button>`).join('')}</div>`;
   const coreLinks = `<div class="langs3">${CORE.map((l) => `<a href="${p.endsWith('.html') ? u('', l) : u(p, l)}" hreflang="${l}" lang="${l}" data-core="${l}"${l === L ? ' aria-current="true"' : ''}>${NAME[l]}</a>`).join('')}</div>`;
   const html = `<!doctype html>
-<html lang="${L}" dir="${L === 'ar' ? 'rtl' : 'ltr'}" data-theme="system">
+<html lang="${PG}" dir="${RTL.has(PG) ? 'rtl' : 'ltr'}" data-theme="system">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -469,9 +476,9 @@ ${ADS?.client && ads && !/^(privacy|terms|contact|about|editorial)\//.test(p) ? 
 <script src="${asset('assets/app.js')}" defer></script>
 </body>
 </html>`;
-  const rel = PFX[L] + p;
+  const rel = PFX[PG] + p;
   write(rel.endsWith('/') || rel === '' ? path.join(rel, 'index.html') : rel, minify(html));
-  if (!noindex && !p.endsWith('.html')) pages.push({ p, lang: L, lastmod, alts, image });
+  if (!noindex && !p.endsWith('.html')) pages.push({ p, lang: PG, lastmod, alts, image });
 }
 function write(rel, content) {
   const f = path.join(OUT, rel);
@@ -597,17 +604,18 @@ ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h
     });
   }
 
-  for (const a of articles) {
-    const x = loc(a);
+  for (const a of articles) for (const XL of [L, ...(L === 'en' ? extraOf(a) : [])]) {
+    const PLX = XL === L ? '' : XL;   // an extra language of this story
+    const x = loc(a, XL);
     const related = articles.filter((r) => r.slug !== a.slug && (r.category === a.category)).concat(articles.filter((r) => r.slug !== a.slug && r.category !== a.category)).slice(0, 3);
-    const ok = indexable(a, L);
-    const altsA = CORE.filter((l) => indexable(a, l));
+    const ok = PLX ? true : indexable(a, L);
+    const altsA = [...CORE.filter((l) => indexable(a, l)), ...extraOf(a)];
     const body = md(x.body);
     const bodyAd = adsInText(weave(body, a));
     const ready = trLangs(a.slug);
     page({
       path: `articles/${a.slug}/`, title: x.title, description: summaryOf(x), type: 'article', active: 'news', cls: 'reading', image: absImg(a),
-      noindex: !ok, canonical: ok ? '' : abs(`articles/${a.slug}/`, 'ar'), alts: altsA, lastmod: a.updated || a.date,
+      noindex: !ok, canonical: ok ? '' : abs(`articles/${a.slug}/`, 'ar'), alts: altsA, lastmod: a.updated || a.date, pl: PLX,
       extraHead: `<meta property="article:published_time" content="${esc(pubOf(a))}"><meta property="article:modified_time" content="${esc(a.updated || a.date)}"><meta property="article:section" content="${catT(a.category)}">${(a.tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('')}`,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(x.title, 110), description: summaryOf(x), image: ldImages(a), ...ldAbout(a), thumbnailUrl: absImg(a), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(x.body).split(/\s+/).length, datePublished: pubOf(a), dateModified: a.updated || a.date, inLanguage: x.lang, articleSection: catOf(a.category)[LI], keywords: (a.tags || []).join(', '), author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`articles/${a.slug}/`), isAccessibleForFree: true, citation: (a.sources || []).map((s) => s.url) },
         crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(a.category)[LI], abs(`news/${a.category || 'tech'}/`)], [x.title, abs(`articles/${a.slug}/`)]])],
@@ -619,6 +627,7 @@ ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h
       <span class="chip">${catT(a.category)}</span>
       <h1 class="post-title"${at(x)}>${esc(x.title)}</h1>
       <p class="post-lead"${at(x)}>${esc(summaryOf(x))}</p>
+      ${alsoIn(altsA, `articles/${a.slug}/`, XL)}
       <div class="post-meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
       <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
@@ -661,16 +670,18 @@ ${ad('list')}
 ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('searchTrends')}<div class="panel">${geoBlock()}</div></section>` : ''}</div>`,
   });
 
-  for (const ta of trendArts) {
+  for (const ta of trendArts) for (const XL of [L, ...(L === 'en' ? extraT(ta) : [])]) {
     const has = (l) => Boolean(ta.body?.[l] && ta.title?.[l]);
-    const ok = has(L), x = ok ? L : 'ar';
+    const PLX = XL === L ? '' : XL;
+    const ok = has(XL), x = ok ? XL : 'ar';
+    const altsT = [...CORE.filter(has), ...extraT(ta)];
     const ttl = ta.title[x], desc = ta.description?.[x] || PL(ta.summary) || PL(ta.why);
     const atr = ok ? '' : ' lang="ar" dir="rtl" data-at';
     const kp = ta.key_points?.[x] || [];
     const others = trendArts.filter((o) => o !== ta).slice(0, 6);
     page({
       path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: absImg(ta),
-      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: CORE.filter(has), lastmod: ta.updated || ta.date,
+      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: altsT, lastmod: ta.updated || ta.date, pl: PLX,
       extraHead: `<meta property="article:published_time" content="${esc(ta.date)}"><meta property="article:modified_time" content="${esc(ta.updated || ta.date)}"><meta property="article:section" content="${catT(ta.category)}">`,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, image: ldImages(ta), ...ldAbout(ta), thumbnailUrl: absImg(ta), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, datePublished: ta.date, dateModified: ta.updated || ta.date, inLanguage: x, keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`trends/${ta.slug}/`), isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
         crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, abs(`trends/${ta.slug}/`)]])],
@@ -682,6 +693,7 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
       <span class="chip">${catT(ta.category)}</span>
       <h1 class="post-title"${atr}>${esc(ttl)}</h1>
       <p class="post-lead"${atr}>${esc(desc)}</p>
+      ${alsoIn(altsT, `trends/${ta.slug}/`, XL)}
       <div class="post-meta">${time(ta.updated || ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span><span>${T('trendingIn')} <span class="flags inline">${flags(ta)}</span></span></div>
       <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>

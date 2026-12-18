@@ -494,3 +494,8 @@ html.abw-on,html.abw-on body{overflow:hidden!important}
 .abw-c p{margin:0 0 .9rem;opacity:.85;line-height:1.7}
 .abw-c ol{text-align:start;margin:0 0 1.2rem;padding-inline-start:1.3rem;line-height:1.8;font-size:.95rem}
 .abw-c .btn{width:100%;justify-content:center}
+
+/* the same story in other languages */
+.also-in{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin:.6rem 0 0;font-size:.85rem}
+.also-in svg{width:1rem;height:1rem;fill:none;stroke:currentColor;stroke-width:1.8;opacity:.7}
+.also-in a{padding:.2rem .65rem;border-radius:999px;background:rgba(127,127,127,.14);text-decoration:none}

@@ -9,7 +9,7 @@ const args = process.argv.slice(2);
 const topic = args.includes('--topic') ? args[args.indexOf('--topic') + 1] || '' : '';
 const force = args.includes('--force');
 const cfg = config();
-const key = process.env.GEMINI_API_KEY;
+const key = process.env.GEMINI_API_KEY || String(process.env.GEMINI_API_KEYS || '').split(',')[0].trim() || (process.env.RB27_URL ? 'rb27' : '');
 if (!key) { console.log('GEMINI_API_KEY missing — skipping article.'); process.exit(0); }
 
 const articles = listArticles();

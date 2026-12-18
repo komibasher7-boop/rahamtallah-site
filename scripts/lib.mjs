@@ -266,3 +266,25 @@ export function livePublish(message = 'Site: new story live') {
     return true;
   } catch (e) { console.log(`  · live publish skipped: ${String(e.stderr || e.message).slice(0, 160)}`); return false; }
 }
+
+// ---------- languages of each story ----------
+// Besides Arabic, English and French, every story is also published in the languages of the people it
+// concerns: the countries where it trends, where its sources come from, and the usual audience of its kind.
+const CAT_LANGS = {
+  sports: ['es', 'pt', 'it', 'de', 'tr'], tech: ['es', 'de', 'hi', 'id', 'tr'], apps: ['es', 'id', 'hi', 'tr'],
+  guide: ['es', 'id', 'hi', 'tr'], world: ['es', 'de', 'tr', 'ur', 'ru'], business: ['es', 'de', 'zh', 'hi', 'tr'],
+  science: ['es', 'de', 'hi', 'id', 'pt'], health: ['es', 'ur', 'id', 'hi', 'tr'], culture: ['es', 'pt', 'tr', 'id', 'it'],
+  sudan: ['sw', 'tr', 'ur', 'ha'], trends: ['es', 'pt', 'de', 'tr'],
+};
+const GEO_LANG = { BR: 'pt', PT: 'pt', MX: 'es', ES: 'es', AR: 'es', CO: 'es', CL: 'es', PE: 'es', DE: 'de', AT: 'de', CH: 'de', IT: 'it', TR: 'tr', ID: 'id', IN: 'hi', PK: 'ur', JP: 'ja', KR: 'ko', RU: 'ru', CN: 'zh', TW: 'zh', NL: 'nl', BE: 'nl', PL: 'pl', KE: 'sw', TZ: 'sw', NG: 'ha', IR: 'fa', MY: 'ms', BD: 'bn', ET: 'am', SO: 'so' };
+const TLD_LANG = { de: 'de', at: 'de', es: 'es', mx: 'es', ar: 'es', co: 'es', it: 'it', br: 'pt', pt: 'pt', tr: 'tr', id: 'id', in: 'hi', pk: 'ur', jp: 'ja', kr: 'ko', ru: 'ru', cn: 'zh', nl: 'nl', pl: 'pl', ke: 'sw', ir: 'fa', my: 'ms', bd: 'bn' };
+export const SITE_LANGS = ['ar', 'en', 'fr'];
+export function audienceLangs(a, max = 4) {
+  const known = new Set((config().languages || []).map((l) => l.code));
+  const out = [];
+  const add = (l) => { if (l && known.has(l) && !SITE_LANGS.includes(l) && !out.includes(l)) out.push(l); };
+  for (const c of a.countries || []) add(GEO_LANG[String(c).toUpperCase()]);
+  for (const s of a.sources || []) { try { add(TLD_LANG[new URL(s.url).hostname.split('.').pop()]); } catch {} }
+  for (const l of CAT_LANGS[a.category] || CAT_LANGS.world) add(l);
+  return out.slice(0, max);
+}

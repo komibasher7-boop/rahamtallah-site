@@ -9,7 +9,7 @@
     var base = (document.currentScript && document.currentScript.getAttribute('data-base')) || '/';
     var want = localStorage.getItem('lang'), cur = d.lang;
     if (localStorage.getItem('xl')) d.classList.add('mt-wait');
-    if (!/^404/.test(document.title) && (want === 'ar' || want === 'en' || want === 'fr') && want !== cur && !/[?&]keep\b/.test(location.search)) {
+    if (!/^404/.test(document.title) && (want === 'ar' || want === 'en' || want === 'fr') && (cur === 'ar' || cur === 'en' || cur === 'fr') && want !== cur && !/[?&]keep\b/.test(location.search)) {
       var rest = location.pathname.slice(base.length).replace(/^(en|fr)\//, '');
       location.replace(base + (want === 'ar' ? '' : want + '/') + rest + location.search + location.hash);
     }
