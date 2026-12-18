@@ -77,6 +77,25 @@
       "publisher": "L'Avenir"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2P-LnZrukBr7l0rHDCsYulQpzDEfQEJ0R4tgThvFajrFX0_VOgBCmFbuOd9w",
-  "news": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
+  "image": "assets/photos/dc0c56d27403a4-wb0cd.webp",
+  "news": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
+  "photo_checked": "2026-12-18T13:14:52.403Z",
+  "photos": [
+    {
+      "file": "assets/photos/dc0c56d27403a4.webp",
+      "wide": "assets/photos/dc0c56d27403a4-wb0cd.webp",
+      "name": {
+        "en": "Vladimir Putin",
+        "ar": "فلاديمير بوتين",
+        "fr": "Vladimir Poutine"
+      },
+      "id": "Q7747",
+      "title": "Putin V 2026 08 10.png",
+      "author": "Пресс-служба Президента России",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
+      "year": 2026
+    }
+  ]
 }
