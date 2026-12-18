@@ -8,14 +8,14 @@
     "AU"
   ],
   "why": {
-    "ar": "أبلغت سلسلة متاجر كمارت في أستراليا بعض عملائها بأن بياناتهم تعرضت للاختراق لدى شركة «يوتبو» المزوّدة للخدمات.",
-    "en": "Retailer Kmart told some Australian customers their data was accessed in a breach at third-party provider Yotpo.",
-    "fr": "L'enseigne Kmart a informé des clients en Australie que leurs données avaient été consultées lors d'un piratage chez son prestataire Yotpo."
+    "ar": "كمارت تبلغ بعض عملائها بتسرب بياناتهم في اختراق لدى مزود الخدمة يوتبو.",
+    "en": "Kmart told some customers their data was accessed in a breach at third-party provider Yotpo.",
+    "fr": "Kmart informe certains clients que leurs données ont été consultées lors d'un piratage chez son prestataire Yotpo."
   },
   "summary": {
-    "ar": "أرسلت كمارت رسائل إلكترونية مساء الجمعة تؤكد حصول جهات غير مصرح لها على بيانات محدودة لعملاء. وشملت البيانات الأسماء وعناوين البريد الإلكتروني وأرقام الطلبات وتفاصيل المشتريات، دون معلومات الدفع أو العناوين أو أرقام الهواتف. ويدير «يوتبو» برامج التقييمات والولاء لعلامات تجارية، وأفادت تقارير بتأثر أكثر من 12 متجراً أسترالياً، بينها ديفيد جونز وكاتماندو. ودعت كمارت العملاء إلى الحذر من الرسائل المشبوهة، ولم تكشف عدد المتضررين.",
-    "en": "Kmart emailed customers on Friday night confirming that unauthorised actors had obtained limited customer data. It included names, email addresses, order numbers and purchased products, but not payment details, addresses or phone numbers. Yotpo manages review and loyalty programmes, and more than a dozen Australian retailers, including David Jones and Kathmandu, have reportedly been affected. Kmart urged customers to beware of suspicious emails and links and has not said how many people were affected.",
-    "fr": "Kmart a écrit vendredi soir à des clients pour confirmer que des personnes non autorisées avaient obtenu des données limitées. Il s'agit des noms, adresses e-mail, numéros de commande et produits achetés, mais pas des données de paiement, adresses postales ou numéros de téléphone. Yotpo gère des programmes d'avis et de fidélité, et plus d'une douzaine d'enseignes australiennes, dont David Jones et Kathmandu, seraient touchées. Kmart appelle à la prudence face aux e-mails et liens suspects et n'a pas précisé le nombre de clients concernés."
+    "ar": "أرسلت شركة التجزئة كمارت رسائل إلى بعض عملائها مساء الجمعة تؤكد وصول جهات غير مصرح لها إلى بيانات محدودة لدى يوتبو، وهي منصة تدير التقييمات وبرامج الولاء. وشملت البيانات الأسماء والبريد الإلكتروني وأرقام الطلبات وتفاصيل المشتريات. وقالت الشركة إن معلومات الدفع والعناوين وأرقام الهواتف لم تتأثر. وتفيد تقارير بأن أكثر من اثني عشر متجراً أسترالياً تضرر. ودعت كمارت عملاءها إلى الحذر من الرسائل والروابط المشبوهة، ولم تكشف عدد المتأثرين.",
+    "en": "Retailer Kmart emailed some customers on Friday night confirming that unauthorised actors had obtained limited data held by Yotpo, a platform managing reviews and loyalty programs. Names, email addresses, order numbers and purchase details were exposed. The company said payment information, addresses and phone numbers were not accessed. More than a dozen Australian retailers have reportedly been affected. Kmart urged caution over suspicious emails and links and has not said how many customers were involved.",
+    "fr": "L'enseigne Kmart a écrit vendredi soir à certains clients pour confirmer que des intrus avaient obtenu des données limitées détenues par Yotpo, une plateforme gérant avis et programmes de fidélité. Noms, adresses e-mail, numéros de commande et détails d'achats ont été exposés. Les données de paiement, adresses postales et numéros de téléphone n'ont pas été touchés, selon l'entreprise. Plus d'une douzaine d'enseignes australiennes seraient concernées. Kmart appelle à la prudence face aux e-mails suspects et n'a pas précisé le nombre de clients touchés."
   },
   "title": {
     "ar": "كمارت تبلغ بعض زبائنها بوصول غير مصرح به إلى بياناتهم عبر اختراق لدى «يوتبو»",

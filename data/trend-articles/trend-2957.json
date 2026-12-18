@@ -6,17 +6,18 @@
   "category": "tech",
   "countries": [
     "SA",
-    "EG"
+    "EG",
+    "IQ"
   ],
   "why": {
-    "ar": "تعرضت وكالة ناسا وهيئات حكومية أمريكية أخرى لهجمات سيبرانية معززة بالذكاء الاصطناعي أدت إلى سرقة بيانات دخول وملفات بريد.",
-    "en": "NASA and other US government bodies were hit by AI-enhanced cyberattacks that stole login data and mailbox files.",
-    "fr": "La NASA et d'autres organismes publics américains ont été visés par des cyberattaques dopées à l'IA, avec vol d'identifiants et de boîtes de messagerie."
+    "ar": "هجمات سيبرانية معززة بالذكاء الاصطناعي تستهدف ناسا ووكالات أمريكية أخرى وتسرق بيانات دخول وملفات بريد.",
+    "en": "AI-assisted cyberattacks hit NASA and other US public bodies, stealing login credentials and mailbox files, Reuters reported.",
+    "fr": "Des cyberattaques assistées par l'IA visent la NASA et d'autres organismes publics américains, avec vol d'identifiants et de boîtes mail, selon Reuters."
   },
   "summary": {
-    "ar": "أفاد تقرير لوكالة رويترز بأن هجمات سيبرانية معززة بالذكاء الاصطناعي استهدفت نحو 80 وكالة وهيئة أمريكية، بينها ناسا. ومن الضحايا أيضاً وزارة الطاقة ومكتب براءات الاختراع ومختبر أوك ريدج الوطني وموقع نيفادا للأمن القومي. وانكشفت القائمة لأن القراصنة نشروا سجلاتهم على الإنترنت دون قصد. وقالت ناسا إنها لا تعلق عادة على مثل هذه التقارير، فيما أكدت بعض الجهات حدوث الاختراق بأثر محدود جداً. وقالت وزارة الطاقة إن فرق الأمن السيبراني تقيّم الثغرة.",
-    "en": "According to a Reuters report, AI-enhanced cyberattacks hit about 80 US agencies and public bodies, including NASA. Other victims include the Energy Department, the Patent Office, Oak Ridge National Laboratory and the Nevada National Security Site. The list emerged because the hackers accidentally exposed their records online. NASA said it does not usually comment on such reports, while some victims confirmed the breach but said its impact was very limited. The Energy Department said its cybersecurity teams are assessing the vulnerability.",
-    "fr": "Selon un rapport de Reuters, des cyberattaques renforcées par l'IA ont touché environ 80 agences et organismes publics américains, dont la NASA. Figurent aussi parmi les victimes le ministère de l'Énergie, l'Office des brevets, le laboratoire national d'Oak Ridge et le site de sécurité nationale du Nevada. La liste a été révélée parce que les pirates ont accidentellement exposé leurs journaux en ligne. La NASA dit ne pas commenter habituellement ce type d'informations, tandis que certaines victimes ont confirmé l'intrusion, à l'impact très limité. Le ministère de l'Énergie indique que ses équipes évaluent la faille."
+    "ar": "أفاد تقرير لوكالة رويترز بأن ناسا وهيئات حكومية أمريكية أخرى تعرضت لهجمات سيبرانية معززة بالذكاء الاصطناعي. وتشير سجلات القراصنة، التي كشفوها دون قصد عبر الإنترنت، إلى نحو 80 ضحية. ومن بينها وزارة الطاقة ومكتب براءات الاختراع ومختبر أوك ريدج الوطني وموقع نيفادا للأمن القومي. وقالت ناسا إنها لا تعلق عادة على مثل هذه التقارير، بينما أكد بعض الضحايا الاختراق وقالوا إن أثره محدود جداً. وأوضحت وزارة الطاقة أن فرق الأمن السيبراني تقيّم الثغرة.",
+    "en": "Reuters reported that NASA and other US government bodies were hit by AI-assisted cyberattacks. The hackers inadvertently exposed their own logs online, which pointed to about 80 victims. They include the Energy Department, the Patent Office, Oak Ridge National Laboratory and the Nevada National Security Site. NASA said it does not usually comment on such reports, while some victims confirmed the breach and said its impact was very limited. The Energy Department said its cybersecurity teams are assessing the vulnerability.",
+    "fr": "Selon Reuters, la NASA et d'autres organismes publics américains ont été visés par des cyberattaques assistées par l'IA. Les pirates ont exposé par erreur leurs journaux en ligne, qui désignaient environ 80 victimes. Parmi elles figurent le département de l'Énergie, l'Office des brevets, le laboratoire national d'Oak Ridge et le site de sécurité nationale du Nevada. La NASA dit ne pas commenter habituellement ce type d'informations, tandis que certaines victimes ont confirmé l'intrusion, à l'impact très limité. Le département de l'Énergie indique que ses équipes évaluent la faille."
   },
   "title": {
     "ar": "هجمات معززة بالذكاء الاصطناعي تطال ناسا وهيئات حكومية أمريكية",
