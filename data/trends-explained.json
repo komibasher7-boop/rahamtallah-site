@@ -1,78 +1,211 @@
 {
-  "updated": "2026-12-18T21:38:39.962Z",
+  "updated": "2026-12-18T21:55:56.035Z",
   "items": [
     {
-      "term": "bayern vs werder",
+      "term": "luigi mangione",
+      "countries": [
+        "DE",
+        "MX",
+        "IT",
+        "AU"
+      ],
+      "category": "world",
+      "news": "https://www.br.de/nachrichten/meldung/us-gericht-verurteilt-luigi-mangione-zu-langer-haftstrafe,3008358d9",
+      "why": {
+        "ar": "محكمة اتحادية أمريكية في نيويورك تحكم على لويجي مانجيوني بالسجن أكثر من 35 عاماً لقتله المسؤول التنفيذي في قطاع التأمين براين تومبسون.",
+        "en": "A US federal court in New York sentenced Luigi Mangione to more than 35 years in prison for killing insurance executive Brian Thompson.",
+        "fr": "Un tribunal fédéral de New York a condamné Luigi Mangione à plus de 35 ans de prison pour le meurtre de Brian Thompson, dirigeant dans l'assurance."
+      },
+      "summary": {
+        "ar": "قضت محكمة اتحادية في نيويورك بسجن لويجي مانجيوني أكثر من 35 عاماً، بعد عامين من إطلاق النار الذي أودى بحياة براين تومبسون. وكان مانجيوني قد أقرّ بأنه تعقّب تومبسون إلى اجتماع سنوي للمستثمرين ثم أطلق عليه النار أمام فندق في مانهاتن، وكان الضحية في الخمسين من عمره. وقال أمام المحكمة إن تجاربه المحبطة مع نظام الرعاية الصحية بعد إصابة في ظهره دفعته إلى ارتكاب الجريمة. وكان الادعاء قد طالب بالسجن المؤبد للمتهم البالغ 28 عاماً، بينما طلب الدفاع الحكم عليه بـ25 عاماً.",
+        "en": "A federal court in New York has sentenced Luigi Mangione to more than 35 years in prison, two years after the fatal shooting of US insurance executive Brian Thompson. Mangione had admitted following Thompson to an annual investor meeting and shooting the 50-year-old outside a Manhattan hotel. He told the court that his frustrating experiences with the healthcare system after a back injury had driven him to act. Prosecutors had sought life imprisonment for the 28-year-old, while the defence had asked for 25 years.",
+        "fr": "Un tribunal fédéral de New York a condamné Luigi Mangione à plus de 35 ans de prison, deux ans après la mort par balle de Brian Thompson, dirigeant d'une compagnie d'assurance américaine. Mangione avait reconnu avoir suivi Thompson jusqu'à une réunion annuelle d'investisseurs avant d'abattre cet homme de 50 ans devant un hôtel de Manhattan. Il a déclaré au tribunal que ses expériences frustrantes avec le système de santé, après une blessure au dos, l'avaient poussé à agir. L'accusation avait requis la perpétuité contre le prévenu de 28 ans, tandis que la défense avait plaidé pour 25 ans."
+      }
+    },
+    {
+      "term": "tennis",
+      "countries": [
+        "FR",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.ouest-france.fr/sport/tennis/tennis-lespagnol-martin-landaluce-remporte-le-masters-nextgen-et-rejoint-carlos-alcaraz-au-palmares-39e8d560-f71c-11f1-a42a-9e0dd52ecb90",
+      "why": {
+        "ar": "الإسباني مارتين لاندالوثي يحرز لقب بطولة الجيل القادم للماسترز بفوزه على الأمريكي داروين بلانش في النهائي بمدينة ريدجو كالابريا الإيطالية.",
+        "en": "Spain's Martin Landaluce won the Next Gen ATP Finals in Reggio Calabria, Italy, beating American Darwin Blanch in the final.",
+        "fr": "L'Espagnol Martin Landaluce a remporté le Masters NextGen à Reggio de Calabre en battant l'Américain Darwin Blanch en finale."
+      },
+      "summary": {
+        "ar": "توّج الإسباني مارتين لاندالوثي (20 عاماً) بلقب بطولة الجيل القادم للماسترز التي تجمع أفضل ثمانية لاعبين دون 21 عاماً. وتغلّب في نهائي الأحد في ريدجو كالابريا على الأمريكي داروين بلانش، المصنف 150 عالمياً، بنتيجة 4-0 و4-2 و3-4 و4-2. وكان لاندالوثي، المصنف الأول في البطولة و71 عالمياً، قد هزم بلانش أيضاً في دور المجموعات. وأصبح ثاني إسباني يفوز باللقب بعد كارلوس ألكاراس عام 2021 منذ انطلاق البطولة في 2017. وهو يخلف الأمريكي ليرنر تيين، بطل نسخة 2025.",
+        "en": "Spain's Martin Landaluce, 20, has won the Next Gen ATP Finals, which bring together the eight best players under 21. In Sunday's final in Reggio Calabria he beat American Darwin Blanch, ranked 150th, 4-0, 4-2, 3-4, 4-2. Landaluce, the top seed and world number 71, had also defeated Blanch in the group stage. He is the second Spaniard to take the title, after Carlos Alcaraz in 2021, since the event was created in 2017. He succeeds American Learner Tien, the 2025 champion.",
+        "fr": "L'Espagnol Martin Landaluce, 20 ans, a remporté le Masters NextGen, qui réunit les huit meilleurs joueurs de moins de 21 ans. Dimanche, à Reggio de Calabre, il a battu en finale l'Américain Darwin Blanch, 150e mondial, 4-0, 4-2, 3-4, 4-2. Tête de série n° 1 et 71e mondial, il avait déjà dominé Blanch en phase de poules. Il devient le deuxième Espagnol à s'imposer, après Carlos Alcaraz en 2021, depuis la création de l'épreuve en 2017. Il succède à l'Américain Learner Tien, sacré en 2025."
+      }
+    },
+    {
+      "term": "serie a",
       "countries": [
         "ID",
         "NG"
       ],
       "category": "sports",
-      "news": "https://www.welt.de/sport/fussball/bundesliga/article6b254e454a81c74d09009de8/bundesliga-fc-bayern-muenchen-gegen-werder-bremen-im-liveticker.html",
+      "news": "https://cultofcalcio.com/serie-a-preview-frosinone-vs-lazio-team-news-lineups-prediction/",
       "why": {
-        "ar": "تواجه بايرن ميونخ فيردر بريمن ضمن منافسات الدوري الألماني لكرة القدم (البوندسليغا).",
-        "en": "FC Bayern Munich faces Werder Bremen in a Bundesliga football match.",
-        "fr": "Le FC Bayern Munich affronte le Werder Brême dans le cadre d'un match de Bundesliga."
+        "ar": "لاتسيو متصدر الدوري الإيطالي يحلّ ضيفاً على فروزينوني مساء الجمعة وهو يتقدم بخمس نقاط على إنتر وميلان.",
+        "en": "Serie A leaders Lazio visit Frosinone on Friday evening holding a five-point advantage over Inter and Milan.",
+        "fr": "La Lazio, leader de Serie A, se déplace à Frosinone vendredi soir avec cinq points d'avance sur l'Inter et Milan."
       },
       "summary": {
-        "ar": "يواجه نادي بايرن ميونخ نظيره فيردر بريمن في مباراة حاسمة ضمن الدوري الألماني لكرة القدم. تحظى المباراة بتغطية إعلامية واسعة عبر البث المباشر والتحليلات الفنية. يسعى البايرن لتعزيز موقعه في جدول الترتيب بينما يبحث فيردر بريمن عن نتيجة إيجابية. يتم توفير تحديثات فورية حول أداء اللاعبين وأهم لقطات اللقاء للجماهير. تنتهي المباراة بتسليط الضوء على أبرز الإحصائيات والأحداث التي شهدها اللقاء بين الفريقين.",
-        "en": "FC Bayern Munich takes on Werder Bremen in a significant Bundesliga fixture. The match is receiving extensive coverage through live tickers and professional sports reporting. Bayern looks to secure their position in the standings while Werder Bremen aims for a positive result. Fans are being provided with real-time updates on key highlights and player performances. The event concludes with detailed match statistics and analysis of the tactical encounters between the two German clubs.",
-        "fr": "Le FC Bayern Munich affronte le Werder Brême lors d'une rencontre importante de Bundesliga. Le match bénéficie d'une couverture médiatique approfondie via des suivis en direct et des analyses sportives. Le Bayern cherche à renforcer sa place au classement tandis que le Werder Brême espère obtenir un résultat positif. Les supporters profitent de mises à jour en temps réel sur les temps forts et les performances des joueurs. L'événement se termine par des statistiques détaillées et une analyse des affrontements tactiques entre les deux clubs."
+        "ar": "يخوض لاتسيو مباراة إقليمية على ملعب فروزينوني مساء الجمعة وهو في صدارة الدوري الإيطالي. وكان فريق المدرب جينارو غاتوزو قد فاز على روما 2-1 في ديربي العاصمة بفضل ركلة جزاء حاسمة سجلها ماتيا زاكاني. وحقق الفريق 12 انتصاراً و3 تعادلات في أول 15 مباراة، وهي أفضل بداية له في تاريخ مشاركاته في الدوري. أما فروزينوني العائد إلى دوري الأضواء فيحتل المركز السادس برصيد 27 نقطة، بعد فوزه الأخير على أودينيزي 3-2.",
+        "en": "Lazio travel to Frosinone on Friday evening for a regional clash as leaders of Serie A. Gennaro Gattuso's side beat Roma 2-1 in the Rome derby, with Mattia Zaccagni converting the decisive penalty. They have 12 wins and three draws from 15 games, the best Serie A start in the club's history. Newly returned Frosinone sit sixth with 27 points after a 3-2 win over Udinese.",
+        "fr": "La Lazio, en tête de la Serie A, se rend vendredi soir à Frosinone pour un duel régional. L'équipe de Gennaro Gattuso a battu la Roma 2-1 dans le derby de la capitale grâce à un penalty décisif de Mattia Zaccagni. Avec 12 victoires et trois nuls en 15 matches, elle réalise le meilleur début de saison de son histoire en Serie A. Frosinone, de retour dans l'élite, occupe la sixième place avec 27 points après son succès 3-2 contre Udinese."
+      }
+    },
+    {
+      "term": "bayern munich",
+      "countries": [
+        "NG",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://sports.yahoo.com/soccer/articles/bayern-munich-vs-werder-bremen-163000654.html",
+      "why": {
+        "ar": "بايرن ميونيخ يهزم فيردر بريمن 2-0 في الدوري الألماني بهدفي لويس دياز ودايو أوباميكانو.",
+        "en": "Bayern Munich beat Werder Bremen 2-0 in the Bundesliga with goals from Luis Díaz and Dayot Upamecano.",
+        "fr": "Le Bayern Munich a battu le Werder Brême 2-0 en Bundesliga grâce à Luis Díaz et Dayot Upamecano."
+      },
+      "summary": {
+        "ar": "فاز بايرن ميونيخ على ضيفه فيردر بريمن بهدفين دون رد في الدوري الألماني. وسجل الهدفين لويس دياز ودايو أوباميكانو. ويمرّ النادي البافاري بأزمة إصابات في صفوفه.",
+        "en": "Bayern Munich beat Werder Bremen 2-0 in the Bundesliga. Luis Díaz and Dayot Upamecano sent the Bavarians past their visitors. The club has been dealing with an injury crisis.",
+        "fr": "Le Bayern Munich s'est imposé 2-0 face au Werder Brême en Bundesliga. Luis Díaz et Dayot Upamecano ont permis aux Bavarois de l'emporter. Le club traverse une crise de blessures."
       }
     },
     {
       "term": "lecce vs inter",
       "countries": [
-        "ES",
         "NG"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/cqx2xz4rn868t",
+      "news": "https://sports.yahoo.com/soccer/articles/serie-lecce-vs-inter-confirmed-185200918.html",
       "why": {
-        "ar": "يلتقي فريقا ليتشي وإنتر ميلان في إطار منافسات الجولة السادسة عشرة من الدوري الإيطالي.",
-        "en": "Lecce and Inter Milan meet in the 16th round of the Italian Serie A.",
-        "fr": "Lecce et l'Inter Milan s'affrontent pour le compte de la 16e journée de Serie A italienne."
+        "ar": "إنتر ميلان يكتسح ليتشي 5-1 في الدوري الإيطالي، ونيكولو باريلا يسجل هدفين.",
+        "en": "Inter Milan crushed Lecce 5-1 in Serie A, with Nicolò Barella scoring twice.",
+        "fr": "L'Inter Milan a écrasé Lecce 5-1 en Serie A, avec un doublé de Nicolò Barella."
       },
       "summary": {
-        "ar": "يخوض نادي إنتر ميلان مواجهة ضد فريق ليتشي ضمن مباريات الأسبوع السادس عشر من الدوري الإيطالي. المباراة تحظى باهتمام إعلامي كبير مع توفر إحصائيات دقيقة وسجلات المواجهات المباشرة بين الناديين. يتم عرض التشكيلات الرسمية للفريقين قبل انطلاق صافرة البداية لمتابعة قرارات المدربين. تعتبر هذه المباراة جزءاً من منافسات قوية يشهدها الموسم الحالي من الدوري. يحرص المشجعون على متابعة تفاصيل اللقاء عبر البث المباشر المتاح دولياً.",
-        "en": "Inter Milan faces Lecce in a 16th-round clash of the Italian Serie A. The match is a focal point of sports coverage, with detailed head-to-head statistics and performance data provided for analysis. Starting lineups are being closely monitored to track coaching decisions and tactical setups. This match serves as a crucial fixture in the current season's league standings. Fans are following the action through various live broadcasting channels and real-time updates.",
-        "fr": "L'Inter Milan affronte Lecce lors de la 16e journée de la Serie A italienne. Le match est au cœur de l'actualité sportive, avec des statistiques détaillées et des données sur les confrontations directes fournies pour analyse. Les compositions d'équipe sont scrutées de près pour suivre les choix tactiques des entraîneurs. Ce match représente une étape clé dans le classement de la saison en cours. Les supporters suivent la rencontre via divers canaux de diffusion en direct et des mises à jour en temps réel."
+        "ar": "حقق إنتر ميلان فوزاً عريضاً على مضيفه ليتشي بخمسة أهداف مقابل هدف في الدوري الإيطالي. وقاد نيكولو باريلا فريقه بتسجيله هدفين. وكان بوني من بين المسجلين أيضاً. وشهدت المباراة منح المدرب كيفو اللاعب بوفيو مشاركته الأولى.",
+        "en": "Inter Milan won 5-1 away to struggling Lecce in Serie A. Nicolò Barella led the display with two goals. Bonny was also among the scorers. Coach Chivu handed Bovio his debut during the match.",
+        "fr": "L'Inter Milan s'est imposé 5-1 sur le terrain d'une équipe de Lecce en difficulté, en Serie A. Nicolò Barella a mené les siens avec un doublé. Bonny a également marqué. L'entraîneur Chivu a offert à Bovio ses débuts lors de cette rencontre."
       }
     },
     {
-      "term": "connor wilson masterchef",
+      "term": "바이에른 대 베르더",
       "countries": [
-        "GB"
+        "KR"
       ],
-      "category": "culture",
-      "news": "https://entertainment-focus.com/2026/12/18/masterchef-the-professionals-crowns-connor-wilson-as-its-winner/",
+      "category": "sports",
+      "news": "https://news.jkn.co.kr/post/1177449",
       "why": {
-        "ar": "توج الطاهي كونور ويلسون من نورثمبرلاند بلقب برنامج 'ماستر شيف: المحترفون'.",
-        "en": "Chef Connor Wilson from Northumberland has been crowned the winner of 'MasterChef: The Professionals'.",
-        "fr": "Le chef Connor Wilson, originaire du Northumberland, a remporté le titre de 'MasterChef: The Professionals'."
+        "ar": "المدافع الكوري كيم مين-جاي يلعب المباراة كاملة في فوز بايرن ميونيخ على فيردر بريمن 2-0 بشباك نظيفة.",
+        "en": "South Korean defender Kim Min-jae played the full match as Bayern Munich beat Werder Bremen 2-0 and kept a clean sheet.",
+        "fr": "Le défenseur sud-coréen Kim Min-jae a disputé l'intégralité du succès 2-0 du Bayern Munich contre le Werder Brême, sans but encaissé."
       },
       "summary": {
-        "ar": "حقق كونور ويلسون، الطاهي المقيم في نورثمبرلاند، انتصاراً كبيراً بفوزه في نهائي برنامج المسابقات الشهير 'ماستر شيف: المحترفون'. أعرب ويلسون عن فخره الشديد بهذا الإنجاز الذي جاء بعد منافسة قوية مع طهاة محترفين آخرين. أشاد الحكام بمهاراته الاستثنائية وقدرته على الابتكار في المطبخ طوال حلقات الموسم. يعتبر هذا الفوز خطوة هامة في مسيرة ويلسون المهنية داخل قطاع الطهي. حظيت أخبار تتويجه باحتفاء واسع في وسائل الإعلام المحلية والترفيهية.",
-        "en": "Connor Wilson, a chef based in Northumberland, has secured a major victory by winning the finale of the popular competition series 'MasterChef: The Professionals'. Wilson expressed immense pride in this achievement, which followed intense challenges against other professional chefs. Judges praised his exceptional culinary skills and innovative approach throughout the season. This win marks a significant milestone in Wilson's professional career within the culinary industry. The news of his coronation has been widely celebrated in local and entertainment media.",
-        "fr": "Connor Wilson, chef basé dans le Northumberland, a remporté une victoire majeure en gagnant la finale de la célèbre série de compétition 'MasterChef: The Professionals'. Wilson a exprimé une immense fierté pour cet accomplissement, survenu après des défis intenses contre d'autres chefs professionnels. Les juges ont salué ses compétences culinaires exceptionnelles et son approche innovante tout au long de la saison. Cette victoire marque une étape importante dans la carrière de Wilson au sein de l'industrie culinaire. La nouvelle de son sacre a été largement célébrée dans les médias locaux et spécialisés."
+        "ar": "تغلّب بايرن ميونيخ على فيردر بريمن 2-0 على أرضه. وشارك المدافع الكوري الجنوبي كيم مين-جاي أساسياً ولعب المباراة كاملة. وحافظ الفريق على نظافة شباكه، متجاوزاً مرحلة صعبة. ويدخل بايرن بعد هذا الفوز عطلة عيد الميلاد.",
+        "en": "Bayern Munich beat Werder Bremen 2-0 at home. South Korean defender Kim Min-jae started and played the whole match. The team kept a clean sheet and came through a difficult spell. Bayern now head into the Christmas break.",
+        "fr": "Le Bayern Munich a battu le Werder Brême 2-0 à domicile. Le défenseur sud-coréen Kim Min-jae était titulaire et a joué tout le match. L'équipe n'a pas encaissé de but et a surmonté une passe difficile. Le Bayern part désormais en trêve de Noël."
       }
     },
     {
-      "term": "budget 2027 lecornu",
+      "term": "urbig",
+      "countries": [
+        "DE"
+      ],
+      "category": "sports",
+      "news": "https://fcbinside.de/2026/12/15/gute-nachricht-fuer-bayern-urbig-macht-hoffnung-auf-comeback/",
+      "why": {
+        "ar": "حارس بايرن ميونيخ يوناس أوربيغ يعود إلى التشكيلة الأساسية أمام فيردر بريمن بعد غياب بسبب إصابة في الرأس.",
+        "en": "Bayern Munich goalkeeper Jonas Urbig returned to the starting line-up against Werder Bremen after being sidelined by a head injury.",
+        "fr": "Le gardien du Bayern Munich Jonas Urbig a retrouvé une place de titulaire contre le Werder Brême après une blessure à la tête."
+      },
+      "summary": {
+        "ar": "عاد يوناس أوربيغ (23 عاماً) إلى حراسة مرمى بايرن ميونيخ أساسياً أمام فيردر بريمن. وكان قد تعرض لضربة في الرأس سببت له كدمة في الجمجمة خلال مباراة ثمن نهائي الكأس أمام هيرتا برلين التي انتهت بفوز بايرن 6-1. وحلّ مكانه المخضرم سفين أولرايش، الذي لعب أيضاً في الخسارة 1-3 أمام هوفنهايم. واستأنف أوربيغ التدريبات مع الفريق يوم الثلاثاء قبل المباراة.",
+        "en": "Jonas Urbig, 23, returned to Bayern Munich's starting line-up against Werder Bremen. He had suffered a bruised skull after a blow to the head in the 6-1 cup win over Hertha BSC in the last 16. Veteran Sven Ulreich had stood in, including in the 3-1 defeat at Hoffenheim. Urbig rejoined team training on Tuesday ahead of the match.",
+        "fr": "Jonas Urbig, 23 ans, a retrouvé une place de titulaire dans les buts du Bayern Munich contre le Werder Brême. Il souffrait d'une contusion crânienne après un coup à la tête lors de la victoire 6-1 contre le Hertha BSC en huitièmes de finale de la Coupe. Le vétéran Sven Ulreich l'avait remplacé, notamment lors de la défaite 3-1 à Hoffenheim. Urbig avait repris l'entraînement collectif mardi."
+      }
+    },
+    {
+      "term": "michael olise",
+      "countries": [
+        "MX",
+        "NG"
+      ],
+      "category": "sports",
+      "news": "https://www.fichajes.com/a1404993822167709921-la-recomendacion-de-un-balon-de-oro-a-michael-olise",
+      "why": {
+        "ar": "تقارير: مايكل أوليسي يُبقي بايرن ميونيخ منتظراً رده على عرض بقيمة 25 مليون يورو سنوياً وسط ترقب ريال مدريد.",
+        "en": "Michael Olise is reportedly keeping Bayern Munich waiting on an offer worth 25 million euros a year as Real Madrid watch.",
+        "fr": "Michael Olise ferait patienter le Bayern Munich face à une offre de 25 millions d'euros par an, sous le regard du Real Madrid."
+      },
+      "summary": {
+        "ar": "تفيد تقارير بأن بايرن ميونيخ عرض على لاعبه مايكل أوليسي 25 مليون يورو سنوياً. ولم يحسم اللاعب أمره بعد، بينما يتابع ريال مدريد الوضع.",
+        "en": "Reports say Bayern Munich have offered Michael Olise 25 million euros a year. The player has yet to decide, while Real Madrid are monitoring the situation.",
+        "fr": "Selon la presse, le Bayern Munich aurait proposé 25 millions d'euros par an à Michael Olise. Le joueur n'a pas encore tranché, tandis que le Real Madrid suit la situation."
+      }
+    },
+    {
+      "term": "antwerp fc",
+      "countries": [
+        "MX",
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://1908.nl/artikelen/mogelijke-opvolger-van-bronckhorst-is-in-gesprek-met-antwerp-fc",
+      "why": {
+        "ar": "تقارير: المدرب الهولندي باسكال يانسن يجري محادثات مع نادي أنتويرب البلجيكي الذي يبحث عن مدرب.",
+        "en": "Dutch coach Pascal Jansen is reportedly in talks with Belgian club Royal Antwerp, which is without a head coach.",
+        "fr": "L'entraîneur néerlandais Pascal Jansen serait en discussion avec le Royal Antwerp, club belge sans entraîneur."
+      },
+      "summary": {
+        "ar": "ذكرت صحيفة دي تيليخراف أن باسكال يانسن (53 عاماً) يتفاوض مع أنتويرب، رغم طرح اسمه لخلافة جيوفاني فان برونكهورست في فينورد. ويانسن بلا نادٍ منذ انفصاله الصيف الماضي عن نيويورك سيتي، وسبق أن درّب ألكمار وفيرنتسفاروش. ومن الأسماء المطروحة أيضاً لتدريب أنتويرب عيسامي شرعي، المدرب السابق لويسترلو. وعلى أرض الملعب، تغلّب أنتويرب على لوفان وعاد أخيراً إلى الانتصارات في الدوري البلجيكي.",
+        "en": "Dutch newspaper De Telegraaf reports that Pascal Jansen, 53, is talking to Antwerp, although he has been linked with succeeding Giovanni van Bronckhorst at Feyenoord. Jansen has been without a club since parting ways with New York City FC last summer and previously coached AZ and Ferencváros. Former Westerlo coach Issame Charai is also said to be a candidate for the Antwerp job. On the pitch, Antwerp beat Leuven to finally win again in the Belgian league.",
+        "fr": "Selon le quotidien néerlandais De Telegraaf, Pascal Jansen, 53 ans, discute avec l'Antwerp, alors qu'il est cité pour succéder à Giovanni van Bronckhorst à Feyenoord. Sans club depuis sa séparation avec le New York City FC l'été dernier, il a auparavant entraîné l'AZ et Ferencváros. Issame Charai, ancien entraîneur de Westerlo, serait aussi candidat. Sur le terrain, l'Antwerp a battu Louvain et renoué avec la victoire en championnat."
+      }
+    },
+    {
+      "term": "bayonne foot",
       "countries": [
         "FR"
       ],
-      "category": "world",
-      "news": "https://www.lemonde.fr/politique/live/2026/12/18/en-direct-presidentielle-2027-l-assemblee-adopte-definitivement-les-budgets-de-l-etat-et-de-la-securite-sociale_6822762_823448.html",
+      "category": "sports",
+      "news": "https://www.befoot.net/bayonne-angers-compositions-officielles-coupe-de-france/",
       "why": {
-        "ar": "اعتمدت الجمعية الوطنية الفرنسية الميزانيات الحكومية والاجتماعية لعام 2027 بعد جهود سيباستيان ليكورنو.",
-        "en": "The French National Assembly has definitively adopted the 2027 state and social security budgets led by Sébastien Lecornu.",
-        "fr": "L'Assemblée nationale française a définitivement adopté les budgets de l'État et de la Sécurité sociale pour 2027 sous l'impulsion de Sébastien Lecornu."
+        "ar": "بايون يقصي أنجيه ويحقق تأهلاً تاريخياً في دور الـ32 من كأس فرنسا.",
+        "en": "Bayonne knocked out Angers to secure a historic qualification in the French Cup round of 64.",
+        "fr": "Bayonne a éliminé Angers et signé une qualification historique en 32es de finale de la Coupe de France."
       },
       "summary": {
-        "ar": "نجح سيباستيان ليكورنو في تأمين موافقة الجمعية الوطنية الفرنسية على ميزانيتي الدولة والضمان الاجتماعي لعام 2027. وصف ليكورنو هذه الميزانية بأنها 'صادقة' وتأتي في ظل مشهد سياسي معقد ومضطرب. واجهت الحكومة انتقادات حادة من قبل المعارضة اليسارية التي اتهمتها بالتمهيد لسياسات تقشفية قاسية. رغم التحديات، يعتبر المراقبون إقرار هذه الميزانية انتصاراً سياسياً مهماً لليكورنو. ستدخل هذه القرارات حيز التنفيذ ضمن التخطيط المالي للبلاد للفترة المقبلة.",
-        "en": "Sébastien Lecornu has successfully secured the French National Assembly's approval for the 2027 state and social security budgets. Lecornu defended the draft as a 'sincere' budget presented within a complex and fractured political landscape. The government faced harsh criticism from the left-wing opposition, which accused it of preparing the ground for austerity policies. Despite these challenges, observers view the passage of these budgets as a significant political victory for Lecornu. These decisions will now guide the country's fiscal planning for the upcoming period.",
-        "fr": "Sébastien Lecornu a réussi à obtenir l'approbation de l'Assemblée nationale française pour les budgets de l'État et de la Sécurité sociale pour 2027. Lecornu a défendu le projet comme un budget « sincère », présenté dans un paysage politique complexe et fragmenté. Le gouvernement a fait face à de vives critiques de la part de l'opposition de gauche, qui l'a accusé de préparer le terrain pour des politiques d'austérité. Malgré ces défis, les observateurs considèrent l'adoption de ces budgets comme une victoire politique significative pour Lecornu. Ces décisions guideront désormais la planification budgétaire du pays pour la période à venir."
+        "ar": "أطاح نادي أفيرون بايون بفريق أنجيه من دور الـ32 في كأس فرنسا. ووُصف هذا التأهل بأنه تاريخي للنادي الباسكي. وخرج أنجيه من المسابقة منذ مباراته الأولى.",
+        "en": "Aviron Bayonnais knocked Angers out of the French Cup in the round of 64. The result was described as a historic qualification for the Basque club. Angers were eliminated in their very first match of the competition.",
+        "fr": "L'Aviron Bayonnais a sorti Angers en 32es de finale de la Coupe de France. Ce résultat constitue une qualification historique pour le club basque. Les Angevins sont éliminés dès leur entrée en lice."
+      }
+    },
+    {
+      "term": "west brom vs sheffield united",
+      "countries": [
+        "NG",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.msn.com/en-us/news/other/west-brom-vs-sheffield-united-lineups-live-streaming-how-where-to-watch-on-tv/ar-AA2jT4Jx",
+      "why": {
+        "ar": "وست بروميتش ألبيون يستضيف شيفيلد يونايتد في دوري البطولة الإنجليزية ضمن سباق المراكز المؤهلة للصعود.",
+        "en": "West Bromwich Albion host Sheffield United in the EFL Championship as both chase promotion places.",
+        "fr": "West Bromwich Albion reçoit Sheffield United en Championship, les deux clubs visant les places de promotion."
+      },
+      "summary": {
+        "ar": "يلتقي الفريقان على ملعب ذا هاوثورنز. ويحتل وست بروميتش المركز الرابع برصيد 39 نقطة، بفارق ثلاث نقاط عن الصدارة، بعدما توقفت سلسلة من 11 مباراة دون هزيمة بالخسارة 1-0 أمام ستوك سيتي. ويملك الفريق أفضل دفاع في المسابقة، إذ استقبل 20 هدفاً في 21 مباراة. أما شيفيلد يونايتد فهو ثامن برصيد 32 نقطة، ولم يخسر في آخر ست مباريات، وقد فاز مؤخراً على بيرنلي 3-0.",
+        "en": "The two sides meet at The Hawthorns. Fourth-placed West Brom have 39 points, three off the top, after a 1-0 loss at Stoke ended an 11-game unbeaten league run. They have the division's best defence, conceding 20 goals in 21 games. Eighth-placed Sheffield United have 32 points, are unbeaten in six and recently beat Burnley 3-0.",
+        "fr": "Les deux équipes s'affrontent aux Hawthorns. West Brom, quatrième avec 39 points, à trois longueurs de la tête, a vu sa série de 11 matches sans défaite s'arrêter à Stoke (1-0). Le club possède la meilleure défense du championnat, avec 20 buts encaissés en 21 matches. Sheffield United, huitième avec 32 points, reste sur six matches sans défaite et a récemment battu Burnley 3-0."
       }
     },
     {
@@ -81,52 +214,34 @@
         "BR"
       ],
       "category": "world",
-      "news": "https://g1.globo.com/sp/presidente-prudente-e-regiao/noticia/2026/12/18/deolane-pronto-socorro-tupi-paulista.ghtml",
+      "news": "https://revistaquem.globo.com/noticias/noticia/2026/12/incendio-atinge-cela-de-deolane-bezerra-e-influenciadora-e-levada-ao-hospital-diz-irma.ghtml",
       "why": {
-        "ar": "نُقلت المؤثرة ديولاني بيزيرا إلى المستشفى بعد نشوب حريق في زنزانتها بسجن توبي باوليستا.",
-        "en": "Influencer Deolane Bezerra was taken to the hospital following a fire in her prison cell in Tupi Paulista.",
-        "fr": "L'influenceuse Deolane Bezerra a été transportée à l'hôpital à la suite d'un incendie dans sa cellule de la prison de Tupi Paulista."
+        "ar": "نقل المؤثرة البرازيلية ديولاني بيزيرا إلى المستشفى بعد حريق طال زنزانتها في سجن بولاية ساو باولو، بحسب شقيقتها.",
+        "en": "Brazilian influencer Deolane Bezerra was taken to hospital after a fire hit her prison cell in São Paulo state, her sister said.",
+        "fr": "L'influenceuse brésilienne Deolane Bezerra a été hospitalisée après un incendie dans sa cellule, dans l'État de São Paulo, selon sa sœur."
       },
       "summary": {
-        "ar": "نُقلت المؤثرة البرازيلية ديولاني بيزيرا إلى قسم الطوارئ بعد تعرضها لحادث حريق داخل زنزانتها في سجن توبي باوليستا. وفقاً لتصريحات شقيقتها، اشتعلت النيران في مروحة داخل الزنزانة، مما استدعى التدخل لنقلها إلى المستشفى لتلقي الرعاية اللازمة. أثار الحادث قلق المتابعين وسط ظروف احتجازها التي تحظى باهتمام الرأي العام. لم يتم الإعلان عن تفاصيل إضافية حول حالتها الصحية الدقيقة بعد الحادث. تواصل السلطات التحقيق في أسباب الحريق لضمان سلامة النزلاء.",
-        "en": "Brazilian influencer Deolane Bezerra was rushed to an emergency unit after a fire incident occurred in her prison cell in Tupi Paulista. According to her sister, a fan in the cell caught fire, necessitating her transfer to a hospital for medical attention. The incident has raised concerns among followers regarding the conditions of her incarceration, which has been a topic of public interest. No further details have been disclosed regarding the severity of her health status following the event. Authorities are investigating the cause of the fire to ensure the safety of inmates.",
-        "fr": "L'influenceuse brésilienne Deolane Bezerra a été transportée d'urgence à l'hôpital après un incendie survenu dans sa cellule de la prison de Tupi Paulista. Selon sa sœur, un ventilateur dans la cellule a pris feu, nécessitant son transfert pour recevoir des soins médicaux. L'incident a suscité l'inquiétude de ses abonnés concernant les conditions de son incarcération, qui font l'objet d'un intérêt public. Aucun détail supplémentaire n'a été divulgué concernant son état de santé après l'événement. Les autorités enquêtent sur les causes de l'incendie pour garantir la sécurité des détenus."
+        "ar": "اندلع حريق مساء الخميس في زنزانة ديولاني بيزيرا (39 عاماً) في سجن النساء بمدينة توبي باوليستا داخل ولاية ساو باولو. ونُقلت المؤثرة إلى المستشفى، وفق ما أعلنته شقيقتها ومحاميتها دانييلي بيزيرا يوم الجمعة. وقالت الشقيقة إن الزنزانة طُليت خلال النهار، وإن رائحة الطلاء القوية دفعت ديولاني إلى المبيت في الزنزانة المجاورة. وأضافت أن انفجاراً وقع على ما يبدو بعد ساعات في المكان الذي تقيم فيه عادة.",
+        "en": "A fire hit the cell of Deolane Bezerra, 39, on Thursday night at the women's prison in Tupi Paulista, in the interior of São Paulo state. She was taken to hospital, according to her sister and lawyer Daniele Bezerra, who reported the incident on Friday. Daniele said the cell had been painted during the day and the strong smell led Deolane to sleep in the neighbouring cell. Hours later, an explosion reportedly occurred in the space where she usually stays.",
+        "fr": "Un incendie a touché jeudi soir la cellule de Deolane Bezerra, 39 ans, à la prison pour femmes de Tupi Paulista, dans l'État de São Paulo. Elle a été conduite à l'hôpital, selon sa sœur et avocate Daniele Bezerra, qui a rapporté les faits vendredi. D'après celle-ci, la cellule avait été repeinte dans la journée et la forte odeur avait poussé Deolane à dormir dans la cellule voisine. Des heures plus tard, une explosion se serait produite dans l'espace qu'elle occupe habituellement."
       }
     },
     {
-      "term": "france tv",
+      "term": "clima durango",
       "countries": [
-        "FR"
+        "MX"
       ],
-      "category": "sports",
-      "news": "https://www.lequipe.fr/Football/actu-en-direct/les-32es-de-finale-en-direct-live/22747",
+      "category": "science",
+      "news": "https://www.elsiglodedurango.com.mx/noticia/2026/clima-en-durango-regresaran-las-lluvias-este-viernes-18-de-diciembre-a-la-capital.html",
       "why": {
-        "ar": "مددت شبكة فرانس تيليفيزيون حقوق بث مباريات كأس فرنسا حتى عام 2031.",
-        "en": "France Télévisions has extended its television broadcasting rights for the Coupe de France until 2031.",
-        "fr": "France Télévisions a prolongé ses droits de diffusion télévisuelle pour la Coupe de France jusqu'en 2031."
+        "ar": "الأرصاد تتوقع عودة الأمطار إلى ولاية دورانغو المكسيكية الجمعة مع تحرك الجبهة الباردة رقم 13.",
+        "en": "Rain is forecast to return to Mexico's Durango state on Friday as cold front number 13 moves through.",
+        "fr": "Le retour de la pluie est prévu vendredi dans l'État mexicain de Durango avec l'arrivée du front froid n° 13."
       },
       "summary": {
-        "ar": "أعلنت شبكة 'فرانس تيليفيزيون' عن تمديد تعاقدها لبث مباريات كأس فرنسا لكرة القدم حتى عام 2031. يأتي هذا القرار في وقت تترقب فيه الجماهير مباريات دور الـ32، حيث شهدت المسابقة إثارة مبكرة مع نتائج حماسية في الملاعب. توفر الشبكة تغطية شاملة للبطولة التي تحظى بشعبية كبيرة في أوساط مشجعي كرة القدم الفرنسية. سيسمح هذا التمديد طويل الأمد للمشاهدين بمتابعة تطورات المسابقة عبر القنوات العامة لسنوات قادمة. تستمر التحضيرات التلفزيونية لتقديم أفضل البرامج حول هذا الحدث الرياضي العريق.",
-        "en": "France Télévisions has announced the extension of its contract to broadcast the Coupe de France football matches until 2031. This decision comes as fans look forward to the Round of 32 matches, which have already showcased intense early competition on the pitches. The network provides comprehensive coverage of the tournament, which remains highly popular among French football supporters. This long-term extension will allow viewers to follow the competition's progress through public channels for years to come. Broadcast preparations continue to provide premium coverage of this historic sporting event.",
-        "fr": "France Télévisions a annoncé la prolongation de son contrat de diffusion des matchs de la Coupe de France de football jusqu'en 2031. Cette décision intervient alors que les supporters attendent avec impatience les matchs des 32es de finale, qui ont déjà offert des moments intenses sur les terrains. Le réseau propose une couverture complète du tournoi, qui reste très populaire auprès des amateurs de football français. Cette extension à long terme permettra aux téléspectateurs de suivre l'évolution de la compétition sur les chaînes publiques pour les années à venir. La préparation télévisuelle se poursuit pour offrir une couverture de qualité de cet événement sportif historique."
-      }
-    },
-    {
-      "term": "cuponazo de la once",
-      "countries": [
-        "ES"
-      ],
-      "category": "business",
-      "news": "https://www.elconfidencial.com/sorteos-y-loterias/2026-12-18/comprobar-cuponazo-once-viernes-18-diciembre_4487171/",
-      "why": {
-        "ar": "جرت قرعة 'كوبونازو' التابعة لمنظمة ONCE، مع الإعلان عن تفاصيل الجوائز والضرائب المطبقة.",
-        "en": "The ONCE 'Cuponazo' lottery draw was held, with details released regarding prizes and applicable taxes.",
-        "fr": "Le tirage de la loterie 'Cuponazo' de l'ONCE a eu lieu, avec des détails publiés concernant les prix et les taxes applicables."
-      },
-      "summary": {
-        "ar": "شهد يوم الجمعة إجراء سحب 'كوبونازو' الخاص بمنظمة ONCE، حيث تم الكشف عن الأرقام الفائزة. تبلغ قيمة الجائزة الكبرى ستة ملايين يورو، وهي تخضع لضريبة استقطاع تبلغ قرابة 1.2 مليون يورو، مما يترك للفائز مبلغاً صافياً قدره 4.8 مليون يورو. يتعين على الفائزين المطالبة بجوائزهم في غضون 30 يوماً تقويمياً عبر القنوات المعتمدة. كما أعلنت المنظمة عن موعد السحب القادم الذي سيكون في يوم عيد الميلاد. يمكن للمشاركين شراء القسائم عبر الإنترنت أو من خلال الموزعين الرسميين.",
-        "en": "The ONCE 'Cuponazo' draw took place on Friday, with the winning numbers officially announced. The top prize is six million euros, which is subject to a tax withholding of approximately 1.2 million euros, leaving the winner with a net amount of 4.8 million euros. Winners have 30 calendar days to claim their prizes through authorized channels. The organization also announced that the next draw will be held on Christmas Day. Participants can purchase tickets online or through official vendors.",
-        "fr": "Le tirage du 'Cuponazo' de l'ONCE a eu lieu ce vendredi, avec l'annonce officielle des numéros gagnants. Le prix principal est de six millions d'euros, soumis à une retenue fiscale d'environ 1,2 million d'euros, laissant au gagnant un montant net de 4,8 millions d'euros. Les gagnants disposent de 30 jours calendaires pour réclamer leurs prix par les canaux autorisés. L'organisation a également annoncé que le prochain tirage aura lieu le jour de Noël. Les participants peuvent acheter des billets en ligne ou par l'intermédiaire de vendeurs officiels."
+        "ar": "من المتوقع أن تتغير الأحوال الجوية في دورانغو قبيل بدء الشتاء رسمياً. ويعود ذلك إلى تحرك الجبهة الباردة رقم 13 واقتراب نهر جوي من غرب المكسيك، ما يزيد الرطوبة والغيوم. وتتراوح درجات الحرارة الصغرى في مدينة دورانغو بين 9 و10 درجات مئوية. وتختلف النماذج بشأن العظمى بين 17 و25 درجة. ويقدّر أحد التوقعات احتمال الأمطار بنسبة 84% نهاراً و60% ليلاً.",
+        "en": "Weather conditions in Durango are expected to change shortly before the official start of winter. Cold front number 13 and an approaching atmospheric river over western Mexico will bring more moisture and cloud. Lows in Durango city are forecast at 9 to 10 degrees Celsius. Models differ on the highs, ranging from 17 to 25 degrees. One forecast puts the chance of rain at 84% during the day and 60% at night.",
+        "fr": "Le temps devrait changer à Durango à l'approche du début officiel de l'hiver. Le front froid n° 13 et une rivière atmosphérique approchant de l'ouest du Mexique apporteront humidité et nuages. Les minimales dans la ville de Durango sont attendues entre 9 et 10 degrés. Les modèles divergent sur les maximales, de 17 à 25 degrés. Une prévision évalue le risque de pluie à 84 % le jour et 60 % la nuit."
       }
     },
     {
@@ -135,34 +250,52 @@
         "TR"
       ],
       "category": "tech",
-      "news": "https://www.donanimhaber.com/samsung-galaxy-s27-pro-nun-ekran-boyutu-ve-tasarimi-sizdirildi--214366",
+      "news": "https://www.mynet.com/trend/sizan-olculere-gore-galaxy-s27-pro-nun-ekrani-s27-den-buyuk-s27-tan-kucuk-olacak-190101304034",
       "why": {
-        "ar": "تسربت مواصفات وتصاميم هاتف سامسونج 'غالاكسي إس 27 برو' المرتقب قبل إطلاقه الرسمي.",
-        "en": "Specifications and designs for the upcoming Samsung 'Galaxy S27 Pro' have been leaked ahead of its official launch.",
-        "fr": "Les spécifications et les designs du prochain Samsung 'Galaxy S27 Pro' ont été divulgués avant son lancement officiel."
+        "ar": "تسريبات تشير إلى أن هاتف سامسونغ Galaxy S27 Pro سيأتي بشاشة قياس 6.48 بوصة.",
+        "en": "Leaked measurements indicate Samsung's Galaxy S27 Pro will have a 6.48-inch screen.",
+        "fr": "Des mesures divulguées indiquent que le Galaxy S27 Pro de Samsung aura un écran de 6,48 pouces."
       },
       "summary": {
-        "ar": "بدأت ملامح سلسلة سامسونج 'غالاكسي إس 27' تتضح مع تسريب تفاصيل حول طراز 'برو' الجديد. تشير التقارير إلى أن الهاتف سيأتي بشاشة OLED قياس 6.5 بوصة وبطارية بسعة 5200 مللي أمبير مع تقنية شحن سريع بقدرة 60 واط. تظهر الرسومات المسربة تصميماً بحواف أنحف وأبعاد جسدية تبلغ 154.06 × 73.77 ملم. يتموقع هذا الطراز بين النسخة القياسية ونسخة 'بلس' ليوفر خياراً متوازناً للمستخدمين. يتوقع المراقبون أن تعلن سامسونج رسمياً عن هذه المواصفات في العام المقبل.",
-        "en": "Details regarding the upcoming Samsung 'Galaxy S27 Pro' are emerging following leaked design and specification data. The model is expected to feature a 6.5-inch OLED display, a 5,200 mAh battery, and 60W fast charging capabilities. Leaked sketches reveal a design with thinner bezels and body dimensions of 154.06 x 73.77 mm. This model is positioned between the standard version and the 'Plus' variant, aiming to provide a balanced choice for consumers. Samsung is expected to officially announce these specifications next year.",
-        "fr": "Les détails du prochain Samsung 'Galaxy S27 Pro' commencent à émerger suite à des fuites de données de conception et de spécifications. Le modèle devrait être équipé d'un écran OLED de 6,5 pouces, d'une batterie de 5 200 mAh et d'une capacité de charge rapide de 60 W. Les croquis divulgués révèlent un design avec des bords plus fins et des dimensions corporelles de 154,06 x 73,77 mm. Ce modèle se positionne entre la version standard et la variante 'Plus', visant à offrir un choix équilibré aux consommateurs. Samsung devrait annoncer officiellement ces spécifications l'année prochaine."
+        "ar": "كشف فريق البحث والتطوير في شركة Diamond Glass عن قياسات مستمدة من ملفات التصميم الحاسوبي المستخدمة في الإنتاج، وفق موقع GSMArena. وتشير إلى شاشة قياسها 6.48 بوصة يُرجح أن تسوّقها سامسونغ على أنها 6.5 بوصة. وبذلك تكون أكبر من شاشة S27 وأصغر من شاشة S27+. ومن المنتظر أن يتميز الهاتف بحواف رفيعة جداً شبيهة بطرازات Ultra. وهذه المعلومات تسريبات وليست إعلاناً رسمياً.",
+        "en": "The research team at Diamond Glass has shared measurements taken from computer-aided design files used in production, according to GSMArena. They point to a 6.48-inch display that Samsung will probably market as 6.5 inches. That would make it larger than the S27's screen and smaller than the S27+'s. The phone is expected to have very thin bezels like those on Ultra models. The details are leaks, not an official announcement.",
+        "fr": "L'équipe de recherche de Diamond Glass a communiqué des mesures issues de fichiers de conception utilisés pour la production, rapporte GSMArena. Elles indiquent un écran de 6,48 pouces que Samsung présenterait probablement comme un 6,5 pouces. Il serait plus grand que celui du S27 et plus petit que celui du S27+. L'appareil aurait des bordures très fines, comparables à celles des modèles Ultra. Il s'agit de fuites et non d'une annonce officielle."
       }
     },
     {
-      "term": "serie a",
+      "term": "palworld removed epic games store",
       "countries": [
-        "NG"
+        "US"
       ],
-      "category": "sports",
-      "news": "https://www.gazzetta.it/Calcio/Serie-A/Lazio/18-12-2026/gattuso-dopo-frosinone-lazio-salvezza-raggiunta-scudetto-ora-vediamo-cosa-succede.shtml",
+      "category": "tech",
+      "news": "https://www.polygon.com/palworld-epic-games-store-removed-fortnite-skin-delayed/",
       "why": {
-        "ar": "أشاد المدرب جينارو غاتوزو بأداء فريقه لاتسيو بعد ضمان البقاء في الدوري الإيطالي.",
-        "en": "Coach Gennaro Gattuso praised his Lazio team's performance after securing safety in the Italian Serie A.",
-        "fr": "L'entraîneur Gennaro Gattuso a salué la performance de son équipe, la Lazio, après avoir assuré son maintien en Serie A italienne."
+        "ar": "إزالة لعبة Palworld من متجر Epic Games إلى أجل غير مسمى وإلغاء تعاونها مع Fortnite.",
+        "en": "Palworld has been indefinitely removed from the Epic Games Store and its Fortnite collaboration called off.",
+        "fr": "Palworld a été retiré pour une durée indéterminée de l'Epic Games Store et sa collaboration avec Fortnite annulée."
       },
       "summary": {
-        "ar": "أعرب جينارو غاتوزو، مدرب لاتسيو، عن رضاه التام بعد تحقيق فريقه لهدفه الأساسي المتمثل في ضمان البقاء في الدوري الإيطالي لهذا الموسم. برصيد 42 نقطة، يتطلع الفريق الآن إلى خوض التحديات القادمة بما في ذلك مباراة السوبر ضد إنتر ميلان. أشاد غاتوزو بروح المجموعة والحماس الذي يبديه اللاعبون في التدريبات اليومية. رغم التحديات التي واجهت الفريق سابقاً، أكد المدرب أن التركيز ينصب الآن على كل مباراة على حدة. وعد غاتوزو لاعبيه بوجبة عشاء احتفالية بعد تجاوزهم حاجز الـ40 نقطة.",
-        "en": "Gennaro Gattuso, coach of Lazio, expressed his satisfaction after his team achieved their primary goal of securing safety in the Italian Serie A for this season. With 42 points, the team is now looking forward to upcoming challenges, including the Super Cup match against Inter Milan. Gattuso praised the group's spirit and the enthusiasm shown by players in daily training sessions. Despite earlier difficulties, the coach emphasized that the focus is now on taking each match one at a time. Gattuso promised his players a celebratory dinner after they surpassed the 40-point mark.",
-        "fr": "Gennaro Gattuso, entraîneur de la Lazio, a exprimé sa satisfaction après que son équipe a atteint son objectif principal de garantir son maintien en Serie A italienne pour cette saison. Avec 42 points, l'équipe attend désormais les défis à venir, notamment le match de Supercoupe contre l'Inter Milan. Gattuso a salué l'esprit de groupe et l'enthousiasme montré par les joueurs lors des séances d'entraînement quotidiennes. Malgré des difficultés antérieures, l'entraîneur a souligné que l'accent est désormais mis sur chaque match individuellement. Gattuso a promis à ses joueurs un dîner de célébration après qu'ils aient dépassé la barre des 40 points."
+        "ar": "طُرحت لعبة Palworld من تطوير Pocketpair على متجر Epic Games في 15 ديسمبر تمهيداً لتعاون مع Fortnite. ووعدت Epic بمنح زي Depresso لمن يشتري اللعبة من متجرها، لكنها سُحبت قبل ساعات من موعد إطلاق التعاون. وقالت الشركة إنها ارتكبت خطأً من جانبها ولا يمكنها تسليم الزي كما وعدت، دون تحديد سبب الإزالة أو موعد العودة. وسيسترد المشترون أموالهم ويحتفظون باللعبة في مكتبتهم عند عودتها.",
+        "en": "Pocketpair's Palworld arrived on the Epic Games Store on December 15 ahead of a Fortnite collaboration. Epic had promised a Depresso skin to buyers, but the game was pulled just hours before the crossover was due to go live. Epic said it had messed something up on its end and could not deliver the outfit, without explaining the removal or giving a return date. Buyers will be refunded and will keep the game in their library when it returns.",
+        "fr": "Palworld, du studio Pocketpair, était arrivé sur l'Epic Games Store le 15 décembre en vue d'une collaboration avec Fortnite. Epic avait promis une tenue Depresso aux acheteurs, mais le jeu a été retiré quelques heures avant le lancement de l'opération. L'entreprise a reconnu une erreur de sa part l'empêchant de fournir la tenue, sans expliquer le retrait ni donner de date de retour. Les acheteurs seront remboursés et conserveront le jeu dans leur bibliothèque à son retour."
+      }
+    },
+    {
+      "term": "military draft",
+      "countries": [
+        "US"
+      ],
+      "category": "world",
+      "news": "https://www.usatoday.com/story/news/2026/12/18/us-military-draft-2026-automatic-registration-age-limit-selective-service-exemptions-who-is-exempt/93296905007/",
+      "why": {
+        "ar": "الولايات المتحدة تبدأ في 18 ديسمبر التسجيل التلقائي للرجال بين 18 و26 عاماً في نظام التجنيد العسكري.",
+        "en": "The United States begins automatically registering men aged 18 to 26 for the military draft on December 18.",
+        "fr": "Les États-Unis commencent le 18 décembre à inscrire automatiquement les hommes de 18 à 26 ans sur les listes de conscription."
+      },
+      "summary": {
+        "ar": "من المقرر أن يبدأ يوم الجمعة 18 ديسمبر التسجيل التلقائي في التجنيد العسكري الأمريكي. ويشمل الإجراء الرجال الذين تتراوح أعمارهم بين 18 و26 عاماً. وذكرت صحيفة وول ستريت جورنال أن خطة التنفيذ لا تزال غير واضحة.",
+        "en": "Automatic registration for the US military draft is set to start on Friday, December 18. It covers men aged 18 to 26. The Wall Street Journal reports that the plan for carrying it out remains unclear.",
+        "fr": "L'inscription automatique sur les listes de conscription américaines doit commencer vendredi 18 décembre. Elle concerne les hommes âgés de 18 à 26 ans. Selon le Wall Street Journal, les modalités de mise en œuvre restent floues."
       }
     },
     {
@@ -171,34 +304,16 @@
         "IN"
       ],
       "category": "culture",
-      "news": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
+      "news": "https://www.msn.com/en-in/news/other/worse-than-eternals-and-quantumania-avengers-doomsday-sinks-to-the-bottom-of-marvel-s-rankings/ar-AA2jJECI",
       "why": {
-        "ar": "واجه فيلم 'أفينجرز: دومزداي' استقبالاً نقدياً سلبياً، مما أثار مقارنات مع فيلم 'إيترنلز'.",
-        "en": "The film 'Avengers: Doomsday' has faced negative critical reception, sparking comparisons to 'Eternals'.",
-        "fr": "Le film 'Avengers: Doomsday' a fait face à une réception critique négative, suscitant des comparaisons avec 'Eternals'."
+        "ar": "فيلم Avengers: Doomsday يتراجع إلى 44% على موقع Rotten Tomatoes، ليصبح الأدنى تقييماً بين أفلام عالم مارفل وأقل من Eternals.",
+        "en": "Avengers: Doomsday has fallen to 44% on Rotten Tomatoes, the lowest score of any Marvel Cinematic Universe film and below Eternals.",
+        "fr": "Avengers: Doomsday est tombé à 44 % sur Rotten Tomatoes, la plus mauvaise note de l'univers Marvel, derrière Les Éternels."
       },
       "summary": {
-        "ar": "يواجه فيلم 'أفينجرز: دومزداي' من إنتاج ديزني موجة من النقد السلبي، حيث حصل على أدنى تقييم تاريخي في سلسلة مارفل السينمائية على موقع 'روتن توميتوز'. رغم هذه التقييمات التي بلغت 42%، يشير المحللون إلى أن إقبال الجماهير المسبق قوي جداً، مع توقعات بتحقيق أرقام قياسية في شباك التذاكر خلال عطلة نهاية الأسبوع. حقق الفيلم إيرادات أولية كبيرة من المبيعات المسبقة والأسواق الدولية. يقارن النقاد أداء الفيلم بأعمال سابقة مثل 'إيترنلز' و'كوانتومانيا'. تظل التوقعات المالية للفيلم إيجابية رغم التقييمات النقدية المخيبة.",
-        "en": "The Disney film 'Avengers: Doomsday' is facing a wave of negative criticism, receiving the lowest rating in Marvel Cinematic Universe history on Rotten Tomatoes. Despite these reviews, which currently stand at 42%, analysts note that fan demand is very strong, with expectations of record-breaking box office figures over the opening weekend. The film has already secured substantial revenue from pre-sales and international markets. Critics are comparing the film's performance to previous entries like 'Eternals' and 'Quantumania'. Financial prospects for the film remain positive despite the disappointing critical reviews.",
-        "fr": "Le film 'Avengers: Doomsday' de Disney fait face à une vague de critiques négatives, recevant la note la plus basse de l'histoire de l'univers cinématographique Marvel sur Rotten Tomatoes. Malgré ces critiques, qui se situent actuellement à 42 %, les analystes notent que la demande des fans est très forte, avec des attentes de chiffres record au box-office pendant le week-end d'ouverture. Le film a déjà obtenu des revenus substantiels grâce aux préventes et aux marchés internationaux. Les critiques comparent la performance du film aux précédents volets comme 'Eternals' et 'Quantumania'. Les perspectives financières du film restent positives malgré les critiques décevantes."
-      }
-    },
-    {
-      "term": "michael van gerwen",
-      "countries": [
-        "DE"
-      ],
-      "category": "sports",
-      "news": "https://www.express.co.uk/sport/othersport/2275437/michael-van-gerwens-wife-littler",
-      "why": {
-        "ar": "يعود بطل السهام مايكل فان جيروين للمشاركة في بطولة العالم للسهام في قصر ألكسندرا.",
-        "en": "Darts champion Michael van Gerwen returns to compete in the World Darts Championship at Alexandra Palace.",
-        "fr": "Le champion de fléchettes Michael van Gerwen revient pour concourir au Championnat du monde de fléchettes à Alexandra Palace."
-      },
-      "summary": {
-        "ar": "يعود لاعب السهام الهولندي مايكل فان جيروين للمنافسة في بطولة العالم للسهام، حيث يسعى لتحقيق لقبه الرابع. يواجه فان جيروين، المصنف السادس عالمياً، تحدياً مبكراً ضد البرتغالي خوسيه ماركيز في الجولة الأولى. شهدت حياة فان جيروين المهنية والشخصية محطات عديدة، بما في ذلك انفصاله عن زوجته في عام 2025. كانت البطولة في نسختها السابقة قد شهدت منافسات حادة، ويأمل اللاعب في استعادة مستواه المعهود في قصر ألكسندرا. يظل فان جيروين واحداً من أبرز الشخصيات في عالم السهام رغم التحديات التي واجهته خارج اللعبة.",
-        "en": "Dutch darts player Michael van Gerwen is returning to compete in the World Darts Championship, where he aims to claim his fourth title. Van Gerwen, the world's sixth seed, faces an early challenge against Portugal's Jose Marques in the first round. Van Gerwen's career and personal life have seen several milestones, including his divorce in 2025. The tournament, held at Alexandra Palace, continues to be a high-stakes event, and the player hopes to regain his peak form. Van Gerwen remains a prominent figure in the darts world despite challenges encountered off the board.",
-        "fr": "Le joueur de fléchettes néerlandais Michael van Gerwen revient concourir au Championnat du monde de fléchettes, où il vise un quatrième titre. Van Gerwen, sixième tête de série mondiale, affronte un défi précoce contre le Portugais Jose Marques lors du premier tour. La carrière et la vie personnelle de Van Gerwen ont connu plusieurs étapes, notamment son divorce en 2025. Le tournoi, qui se tient à l'Alexandra Palace, reste un événement à fort enjeu, et le joueur espère retrouver sa forme optimale. Van Gerwen demeure une figure marquante du monde des fléchettes malgré les défis rencontrés hors du jeu."
+        "ar": "يواجه أكبر إصدارات مارفل لهذا العام استقبالاً نقدياً ضعيفاً، إذ بلغ تقييمه 44% استناداً إلى 189 مراجعة. ويأتي خلف Ant-Man and the Wasp: Quantumania وCaptain America: Brave New World بنسبة 46% لكل منهما، وخلف Eternals بنسبة 48%. وهو أول فيلم من سلسلة Avengers يُصنف «فاسداً» على الموقع، بينما حصل Endgame على 94%. ورد المخرج جو روسو بأن الفيلم ليس عملاً يلتزم الحذر، ودعا المشاهدين إلى تكوين رأيهم بأنفسهم. ولا يزال التقييم قابلاً للتغير.",
+        "en": "Marvel's biggest release of the year is struggling with critics, scoring 44% from 189 reviews. That puts it behind Quantumania and Captain America: Brave New World, both at 46%, and Eternals at 48%. It is the first Avengers film branded Rotten, whereas Endgame holds 94%. Director Joe Russo responded that the film is not a safe one and asked viewers to make up their own minds. The score could still change.",
+        "fr": "La plus grosse sortie Marvel de l'année est mal reçue par la critique, avec 44 % sur 189 avis. Le film se classe derrière Quantumania et Captain America: Brave New World, à 46 %, et Les Éternels, à 48 %. C'est le premier Avengers jugé « pourri » par le site, alors qu'Endgame affiche 94 %. Le réalisateur Joe Russo a répondu que le film ne jouait pas la prudence et a invité le public à se faire son propre avis. La note peut encore évoluer."
       }
     },
     {
@@ -207,52 +322,16 @@
         "FR"
       ],
       "category": "business",
-      "news": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/pourquoi-les-carburants-coutent-moins-cher_8334567.html",
+      "news": "https://www.journaldunet.com/patrimoine/finances-personnelles/1560523-les-prix-a-la-pompe-baissent/",
       "why": {
-        "ar": "انخفضت أسعار الوقود في فرنسا بشكل ملحوظ لتصل إلى مستويات أقل من يوروين للتر.",
-        "en": "Fuel prices in France have dropped significantly, falling below two euros per liter.",
-        "fr": "Les prix des carburants en France ont nettement baissé, repassant sous la barre des deux euros le litre."
+        "ar": "سعر لتر الديزل في فرنسا يتراجع إلى ما دون يوروين بعد أشهر من الارتفاع.",
+        "en": "Diesel in France has dropped back below 2 euros a litre after months of soaring prices.",
+        "fr": "En France, le litre de gazole est repassé sous les 2 euros après des mois de flambée."
       },
       "summary": {
-        "ar": "تشهد فرنسا تراجعاً في أسعار الوقود، حيث انخفض سعر لتر الديزل إلى ما دون حاجز اليوروين، بينما استقر البنزين حول 1.90 يورو. يأتي هذا الانخفاض كإغاثة للسائقين خلال موسم الأعياد بعد فترات من التقلبات الحادة. كانت أسعار النفط قد تأثرت في السابق بأزمات إمداد عالمية، مثل أزمة مضيق هرمز. ورغم التفاؤل الحالي، يحذر خبراء من أن هذه الأسعار قد لا تدوم طويلاً. يراقب المستهلكون هذه التطورات في محطات الوقود مع اقتراب عطلة عيد الميلاد.",
-        "en": "France is experiencing a decline in fuel prices, with the price of a liter of diesel dropping below the two-euro mark, while gasoline has stabilized around 1.90 euros. This drop provides relief for drivers during the holiday season after periods of sharp volatility. Oil prices had previously been affected by global supply crises, such as the Hormuz Strait crisis. Despite current optimism, experts warn that these prices may not last for long. Consumers are monitoring these developments at gas stations as the Christmas holiday approaches.",
-        "fr": "La France connaît une baisse des prix du carburant, le prix du litre de gazole passant sous la barre des deux euros, tandis que l'essence s'est stabilisée autour de 1,90 euro. Cette baisse offre un soulagement aux conducteurs pendant la période des fêtes après des périodes de forte volatilité. Les prix du pétrole avaient précédemment été affectés par des crises d'approvisionnement mondiales, telles que la crise du détroit d'Ormuz. Malgré l'optimisme actuel, les experts préviennent que ces prix pourraient ne pas durer longtemps. Les consommateurs surveillent ces évolutions dans les stations-service à l'approche des fêtes de Noël."
-      }
-    },
-    {
-      "term": "아들",
-      "countries": [
-        "KR"
-      ],
-      "category": "culture",
-      "news": "https://www.mk.co.kr/news/hot-issues/12237420",
-      "why": {
-        "ar": "كشف يو جي سانغ، ابن الممثلين يو دونغ غون وتشون إن هوا، عن عمله في وظائف بدوام جزئي للاستقلال المالي.",
-        "en": "Yoo Ji-sang, son of actors Yoo Dong-geun and Jeon In-hwa, revealed working part-time jobs to achieve financial independence.",
-        "fr": "Yoo Ji-sang, fils des acteurs Yoo Dong-geun et Jeon In-hwa, a révélé avoir travaillé à temps partiel pour atteindre l'indépendance financière."
-      },
-      "summary": {
-        "ar": "تحدث يو جي سانغ، نجل الزوجين الشهيرين في التمثيل يو دونغ غون وتشون إن هوا، عن كفاحه من أجل الاستقلال المالي. اعترف جي سانغ بأنه عمل في وظائف شاقة، بما في ذلك تحميل وتفريغ الطرود، لكي لا يعتمد على والديه مادياً. تشون إن هوا، التي كانت على علم بكفاحه، فضلت تركه يعتمد على نفسه لبناء قوته الشخصية. يجمع جي سانغ حالياً بين العمل في شركة والإنتاج الموسيقي، بعد أن بدأ مسيرته في برنامج 'سوبر باند'. أعربت والدته عن احترامها العميق لمسار ابنها الفني وطموحه في بناء مستقبله الخاص.",
-        "en": "Yoo Ji-sang, son of the famous acting couple Yoo Dong-geun and Jeon In-hwa, spoke about his struggle for financial independence. Ji-sang admitted to working laborious jobs, including loading and unloading packages, to avoid relying on his parents for financial support. Jeon In-hwa, who was aware of his struggle, chose to let him fend for himself to help him build personal strength. Ji-sang currently balances working at a company with music production, having previously gained recognition on the program 'Superband'. His mother expressed her deep respect for his artistic path and his ambition to build his own future.",
-        "fr": "Yoo Ji-sang, fils du célèbre couple d'acteurs Yoo Dong-geun et Jeon In-hwa, a parlé de son combat pour l'indépendance financière. Ji-sang a admis avoir occupé des emplois laborieux, notamment le chargement et le déchargement de colis, afin d'éviter de dépendre financièrement de ses parents. Jeon In-hwa, consciente de ses difficultés, a choisi de le laisser se débrouiller seul pour l'aider à bâtir sa force personnelle. Ji-sang concilie actuellement un emploi en entreprise et la production musicale, après s'être fait connaître dans l'émission 'Superband'. Sa mère a exprimé son profond respect pour son parcours artistique et son ambition de construire son propre avenir."
-      }
-    },
-    {
-      "term": "geneviève bujold",
-      "countries": [
-        "ES"
-      ],
-      "category": "culture",
-      "news": "https://www.prnewswire.com/news-releases/iconic-beloved-canadian-actress-genevieve-bujold-passes-302971859.html",
-      "why": {
-        "ar": "رحلت الممثلة الكندية الشهيرة جنيفيف بوجولد عن عمر ناهز 84 عاماً.",
-        "en": "The iconic Canadian actress Geneviève Bujold has passed away at the age of 84.",
-        "fr": "L'actrice canadienne emblématique Geneviève Bujold est décédée à l'âge de 84 ans."
-      },
-      "summary": {
-        "ar": "نعت الأوساط الفنية الكندية والدولية الممثلة البارزة جنيفيف بوجولد التي وافتها المنية عن عمر يناهز 84 عاماً. اشتهرت بوجولد بمسيرتها الفنية الحافلة، بما في ذلك ترشيحها لجائزة الأوسكار عن دورها في فيلم 'آن ذات الألف يوم'. كانت تُعتبر واحدة من أكثر الممثلات الكنديات موهبة وتأثيراً في جيلها. تركت بوجولد بصمة لا تُمحى في السينما العالمية من خلال أدوارها المتنوعة. تلقت عائلتها ومحبوها عبارات التعازي من كافة أنحاء العالم تقديراً لعطائها الفني الكبير.",
-        "en": "The Canadian and international arts community is mourning the death of the prominent actress Geneviève Bujold, who passed away at the age of 84. Bujold was known for her illustrious career, which included an Academy Award nomination for her role in 'Anne of the Thousand Days'. She was considered one of the most talented and influential Canadian actresses of her generation. Bujold left an indelible mark on world cinema through her diverse roles. Her family and fans have received condolences from around the world in recognition of her major artistic contributions.",
-        "fr": "Le milieu artistique canadien et international est en deuil après le décès de l'éminente actrice Geneviève Bujold, survenu à l'âge de 84 ans. Bujold était connue pour sa carrière illustre, incluant une nomination aux Oscars pour son rôle dans 'Anne des mille jours'. Elle était considérée comme l'une des actrices canadiennes les plus talentueuses et influentes de sa génération. Bujold a laissé une empreinte indélébile sur le cinéma mondial grâce à ses rôles diversifiés. Sa famille et ses fans ont reçu des condoléances du monde entier en reconnaissance de ses contributions artistiques majeures."
+        "ar": "بلغ متوسط سعر لتر الديزل 1.96 يورو في 11 ديسمبر، وفق بيانات وزارة الطاقة، بعدما تجاوز 2.36 يورو في نهاية أكتوبر. ويبلغ متوسط سعر بنزين SP95-E10 نحو 1.90 يورو، وSP95 نحو 1.95 يورو. ويُعزى التراجع جزئياً إلى انخفاض أسعار النفط العالمية. كما يستفيد سائقو الديزل من إجراء حكومي استثنائي مطبق منذ 1 نوفمبر يشمل تعبئة 10 ملايين برميل من الديزل. ويُتوقع ألا يدوم هذا الانخفاض طويلاً.",
+        "en": "Diesel averaged 1.96 euros a litre on December 11, according to Energy Ministry data, after topping 2.36 euros in late October. SP95-E10 petrol now averages 1.90 euros and SP95 about 1.95 euros. Lower international oil prices partly explain the fall. Diesel drivers also benefit from an exceptional government measure in place since November 1, which mobilises 10 million barrels of diesel. The relief is not expected to last.",
+        "fr": "Le gazole coûtait en moyenne 1,96 euro le litre le 11 décembre, selon le ministère de l'Énergie, après avoir dépassé 2,36 euros fin octobre. Le SP95-E10 s'affiche à 1,90 euro en moyenne et le SP95 autour de 1,95 euro. Le recul des cours internationaux du pétrole explique en partie cette baisse. Les conducteurs de diesel profitent aussi d'un dispositif exceptionnel en place depuis le 1er novembre, qui mobilise 10 millions de barils de gazole. Cette accalmie ne devrait pas durer."
       }
     }
   ]
