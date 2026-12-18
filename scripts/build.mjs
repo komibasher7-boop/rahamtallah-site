@@ -134,6 +134,12 @@ const S = {
   ckAlways: ['دائماً', 'Always on', 'Toujours actifs'],
   adLabel: ['إعلان', 'Advertisement', 'Publicité'],
   photo: ['الصورة', 'Photo', 'Photo'], archive: ['أرشيف', 'archive', 'archives'],
+  abwTitle: ['يبدو أنك تستخدم مانع إعلانات', 'It looks like you are using an ad blocker', 'Il semble que vous utilisiez un bloqueur de publicités'],
+  abwText: ['الإعلانات هي ما يموّل هذا الموقع ويبقيه مجانياً للجميع. لمتابعة التصفح، أوقف مانع الإعلانات لهذا الموقع ثم أعد التحميل.', 'Ads are what keep this site running and free for everyone. To keep browsing, turn off your ad blocker for this site, then reload.', 'Les publicités financent ce site et le gardent gratuit pour tous. Pour continuer, désactivez votre bloqueur pour ce site, puis rechargez.'],
+  abw1: ['اضغط أيقونة مانع الإعلانات في متصفحك.', 'Tap your ad blocker icon in the browser.', 'Touchez l’icône de votre bloqueur dans le navigateur.'],
+  abw2: ['اختر «إيقاف على هذا الموقع» أو أضفه إلى القائمة المسموحة.', 'Choose “Pause on this site” or add it to the allow list.', 'Choisissez « Désactiver sur ce site » ou ajoutez-le à la liste autorisée.'],
+  abw3: ['في متصفح Brave: اضغط أيقونة الأسد وأوقف الحماية لهذا الموقع.', 'In Brave: tap the lion icon and turn shields off for this site.', 'Dans Brave : touchez l’icône du lion et désactivez les boucliers pour ce site.'],
+  abwBtn: ['أوقفته — أعد التحميل', 'Done — reload', 'C’est fait — recharger'],
   archives: ['الأرشيف', 'Archive', 'Archives'], archivesSub: ['كل ما نشرناه، شهراً بشهر', 'Everything we published, month by month', 'Tout ce que nous avons publié, mois par mois'],
   posts: ['منشور', 'posts', 'articles'],
   moreOn: ['المزيد عن', 'More about', 'En savoir plus sur'],
@@ -397,7 +403,8 @@ ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2'
 <link rel="preload" href="${ua('assets/fonts/DancingScript-name.woff2')}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${asset('assets/fonts.css')}">
 <link rel="stylesheet" href="${asset('assets/style.css')}">
-<script src="${asset('assets/boot.js')}" data-base="${BASE}"></script>
+<script src="${asset('assets/boot.js')}" data-base="${BASE}"></script>${ADS?.client && ads ? `
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous" data-adsense></script>` : ''}
 <script type="speculationrules">{"${ADS ? 'prefetch' : 'prerender'}":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}}]},"eagerness":"moderate"}${ADS ? ',' : '],"prefetch":['}{"urls":${JSON.stringify(NAV.map(([h]) => u(h)))},"eagerness":"eager"}]}</script>
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
@@ -456,6 +463,7 @@ ${body}
   </div>
   <div class="cookie-b"><button class="btn" data-consent="all">${T('cookieAccept')}</button><button class="btn" data-consent="none">${T('cookieRefuse')}</button><button class="btn ghost" data-consent="custom">${T('cookieCustom')}</button><button class="btn" data-consent="save" hidden>${T('cookieSave')}</button></div>
 </section>
+${ADS?.client && ads && !/^(privacy|terms|contact|about|editorial)\//.test(p) ? `<div class="abw" id="abw" hidden role="alertdialog" aria-modal="true" aria-labelledby="abwT" aria-describedby="abwD"><div class="abw-c"><div class="abw-i" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8 8l8 8M16 8l-8 8"/></svg></div><h2 id="abwT">${T('abwTitle')}</h2><p id="abwD">${T('abwText')}</p><ol><li>${T('abw1')}</li><li>${T('abw2')}</li><li>${T('abw3')}</li></ol><button class="btn" type="button" data-abw-retry>${T('abwBtn')}</button></div></div>` : ''}
 <script src="${asset('assets/app.js')}" defer></script>
 </body>
 </html>`;

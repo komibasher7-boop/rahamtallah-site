@@ -14,4 +14,26 @@
       location.replace(base + (want === 'ar' ? '' : want + '/') + rest + location.search + location.hash);
     }
   } catch (e) {}
+  // before Google's ad code (loaded in <head>): Consent Mode v2 defaults + requests paused until the visitor chooses
+  try {
+    var c = null; try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
+    if (!c || c.v !== 2 || Date.now() - c.t > 180 * 864e5) c = null;
+    var a = c && c.ads ? 'granted' : 'denied', st = c && c.stats ? 'granted' : 'denied';
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('consent', 'default', { ad_storage: a, ad_user_data: a, ad_personalization: a, analytics_storage: st, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+    var ag = window.adsbygoogle = window.adsbygoogle || [];
+    if (!c) ag.pauseAdRequests = 1;
+    ag.requestNonPersonalizedAds = c && c.ads ? 0 : 1;
+  } catch (e) {}
+  // never shown inside someone else's frame (clickjacking), except Google's own tools
+  try {
+    if (window.top !== window.self) {
+      var anc = (location.ancestorOrigins && location.ancestorOrigins[0]) || document.referrer || '';
+      if (!/^https?:\/\/([a-z0-9-]+\.)*(google\.[a-z.]+|googleusercontent\.com|googlesyndication\.com|doubleclick\.net|translate\.goog|bing\.com)(\/|$)/i.test(anc)) {
+        d.style.display = 'none';
+        window.top.location.replace(window.self.location.href);
+      }
+    }
+  } catch (e) {}
 })();

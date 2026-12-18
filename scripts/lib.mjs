@@ -5,6 +5,39 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 
+// ---------- rb27: every AI text request goes through the phone's site bridge ----------
+// When RB27_URL is set (the bridge sets it for the scripts it runs), text requests that the scripts send to
+// Gemini are answered by the bridge's own engine chain (Claude Pro → agy → free Gemini API) instead.
+// Picture requests and requests that carry pictures go out unchanged.
+if (process.env.RB27_URL && !globalThis.__rb27) {
+  globalThis.__rb27 = true;
+  const realFetch = globalThis.fetch;
+  let downUntil = 0;
+  globalThis.fetch = async (url, opts = {}) => {
+    const u = String(url);
+    if (Date.now() < downUntil) return realFetch(url, opts);   // bridge unreachable a moment ago: straight to the API
+    if (!/generativelanguage\.googleapis\.com\/.*:generateContent/.test(u) || /image/i.test(u)) return realFetch(url, opts);
+    let body; try { body = JSON.parse(opts.body || '{}'); } catch { return realFetch(url, opts); }
+    const parts = (body.contents || []).flatMap((c) => c.parts || []);
+    if (parts.some((p) => !('text' in p)) || /IMAGE/i.test(JSON.stringify(body.generationConfig?.responseModalities || ''))) return realFetch(url, opts);
+    const prompt = parts.map((p) => p.text).join('\n\n');
+    const json = /json/i.test(body.generationConfig?.responseMimeType || '');
+    try {
+      const r = await realFetch(`${process.env.RB27_URL.replace(/\/$/, '')}/api/ai`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Site-Token': process.env.RB27_TOKEN || '' },
+        body: JSON.stringify({ prompt, json }), signal: AbortSignal.timeout(Number(process.env.RB27_TIMEOUT_MS || 600000)),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.text) throw new Error(j.error || `rb27 HTTP ${r.status}`);
+      return new Response(JSON.stringify({ candidates: [{ content: { parts: [{ text: j.text }] } }] }), { status: 200, headers: { 'Content-Type': 'application/json' } });
+    } catch (e) {
+      console.log(`  · rb27: ${String(e.message).slice(0, 120)} — direct API for 2 min`);
+      downUntil = Date.now() + 120000;
+      return realFetch(url, opts);
+    }
+  };
+}
+
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = path.join(ROOT, 'data');
 export const ARTICLES = path.join(ROOT, 'content', 'articles');

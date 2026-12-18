@@ -15,7 +15,22 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    # safety net only: while the phone's rb27 bridge runs the site (heartbeat < 45 min), the CI does nothing
+    runs-on: ubuntu-latest
+    outputs:
+      skip: ${{ steps.g.outputs.skip }}
+    steps:
+      - id: g
+        run: |
+          BEAT="${{ vars.RB27_BEAT }}"; NOW=$(date +%s)
+          if [ "${{ github.event_name }}" != workflow_dispatch ] && [ -n "$BEAT" ] && [ $((NOW - BEAT)) -lt 2700 ]; then
+            echo "rb27 bridge seen $(( (NOW - BEAT) / 60 )) min ago: it does the work"; echo "skip=1" >> "$GITHUB_OUTPUT"
+          else echo "skip=0" >> "$GITHUB_OUTPUT"; fi
+
   watch:
+    needs: gate
+    if: needs.gate.outputs.skip != '1'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -32,8 +47,8 @@ jobs:
       GITHUB_TOKEN: ${{ github.token }}
       LIVE_PUBLISH: '1'
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: 22 }
       - name: Look for new rising trends
         id: watch

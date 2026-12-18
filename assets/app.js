@@ -454,6 +454,28 @@
   upd();
   if (top) top.addEventListener('click', function () { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 
+  // ---------- ad blocker: the site lives from its ads, so a visitor who blocks them is asked to allow them ----------
+  var abw = $('#abw');
+  if (abw && ADC && !/bot|crawl|spider|slurp|mediapartners|adsbot|google-inspectiontool|lighthouse|pagespeed|headless/i.test(navigator.userAgent)) {
+    var bait = document.createElement('div');
+    bait.className = 'adsbox ad-banner ad-placement pub_300x250 textads banner-ads sponsor-ad';
+    bait.setAttribute('aria-hidden', 'true');
+    bait.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:3px;height:3px';
+    bait.innerHTML = '&nbsp;';
+    document.body.appendChild(bait);
+    var baitHidden = function () { var cs = getComputedStyle(bait); return !document.body.contains(bait) || bait.offsetHeight === 0 || cs.display === 'none' || cs.visibility === 'hidden'; };
+    var probe = function () {
+      return fetch('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADC), { method: 'HEAD', mode: 'no-cors', cache: 'no-store' })
+        .then(function () { return false; }, function () { return navigator.onLine !== false; });
+    };
+    var show = function (on) { abw.hidden = !on; document.documentElement.classList.toggle('abw-on', on); if (on) { var b = $('[data-abw-retry]', abw); if (b) b.focus(); } };
+    var check = function () { probe().then(function (netBlocked) { show(netBlocked || baitHidden()); }); };
+    setTimeout(check, 1200);
+    setInterval(function () { if (!abw.hidden) check(); }, 4000);
+    abw.addEventListener('click', function (e) { if (e.target.closest('[data-abw-retry]')) location.reload(); });
+    abw.addEventListener('keydown', function (e) { if (e.key === 'Escape') e.preventDefault(); });
+  }
+
   // header hides while reading down, comes back on the way up
   var bar = $('.bar'), lastY = scrollY;
   if (bar) addEventListener('scroll', function () { var y = scrollY; bar.classList.toggle('hide', y > lastY && y > 300); lastY = y; }, { passive: true });
