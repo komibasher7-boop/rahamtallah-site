@@ -134,6 +134,8 @@ const S = {
   ckAlways: ['دائماً', 'Always on', 'Toujours actifs'],
   adLabel: ['إعلان', 'Advertisement', 'Publicité'],
   photo: ['الصورة', 'Photo', 'Photo'], archive: ['أرشيف', 'archive', 'archives'],
+  archives: ['الأرشيف', 'Archive', 'Archives'], archivesSub: ['كل ما نشرناه، شهراً بشهر', 'Everything we published, month by month', 'Tout ce que nous avons publié, mois par mois'],
+  posts: ['منشور', 'posts', 'articles'],
   moreOn: ['المزيد عن', 'More about', 'En savoir plus sur'],
   topicSub: ['كل ما نشرناه عن', 'Everything we published about', 'Tous nos articles sur'],
   topics: ['شخصيات في الأخبار', 'People in the news', 'Personnalités à la une'],
@@ -421,13 +423,13 @@ ${body}
     <p>${TL(cfg.tagline)}</p>
     ${contactBtns()}
   </div>
-  <nav class="foot-nav" aria-label="${T('sections')}"><h3>${T('sections')}</h3>${NAV.map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}</nav>
+  <nav class="foot-nav" aria-label="${T('sections')}"><h3>${T('sections')}</h3>${NAV.map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}<a href="${u('archive/')}">${T('archives')}</a></nav>
   <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
   <div class="drawer-h">${brand()}<button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
-  <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}">${I.search}<span>${T('search')}</span></a></nav>
+  <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}">${I.search}<span>${T('search')}</span></a><a href="${u('archive/')}">${I.news}<span>${T('archives')}</span></a></nav>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>
   <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a></p></section>
@@ -553,6 +555,23 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
       path: `news/${c}/`, title: `${catOf(c)[LI]} — ${S.news[LI]}`, active: 'news', description: `${S.latest[LI]}: ${catOf(c)[LI]}`, image: absImg(list[0]),
       jsonld: [itemList(list), crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(c)[LI], abs(`news/${c}/`)]])],
       body: `<div class="wrap"><header class="ph"><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${catT(c)}</h1></header>${catChips(articles, { links: true, cur: c })}<div class="grid g3" id="cards">${list.map((a) => card(a)).join('')}</div>${ad('list')}</div>`,
+    });
+  }
+  // ARCHIVE: every post ever published, month by month — one crawlable page that links to all of them
+  {
+    const all = [
+      ...articles.filter((a) => indexable(a, L)).map((a) => ({ t: loc(a).title, d: a.date, u: `articles/${a.slug}/`, c: a.category || 'tech' })),
+      ...trendArts.filter((ta) => ta.title?.[L] || L === 'ar').map((ta) => ({ t: ta.title[L] || ta.title.ar, d: ta.date, u: `trends/${ta.slug}/`, c: ta.category || 'world' })),
+    ].filter((x) => x.t && !isNaN(new Date(x.d))).sort((a, b) => String(b.d).localeCompare(String(a.d)));
+    const months = new Map();
+    for (const x of all) { const k = String(new Date(x.d).toISOString()).slice(0, 7); if (!months.has(k)) months.set(k, []); months.get(k).push(x); }
+    const mName = (k) => new Intl.DateTimeFormat(L === 'ar' ? 'ar-u-nu-latn' : L, { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${k}-15T00:00:00Z`));
+    page({
+      path: 'archive/', title: S.archives[LI], description: `${S.archivesSub[LI]} — ${all.length} ${S.posts[LI]}`, active: 'news', lastmod: all[0]?.d || BUILD,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: S.archives[LI], url: abs('archive/'), inLanguage: L, mainEntity: { '@type': 'ItemList', numberOfItems: all.length, itemListElement: all.slice(0, 100).map((x, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(x.u) })) } }, crumbs([[S.home[LI], abs()], [S.archives[LI], abs('archive/')]])],
+      body: `<div class="wrap narrow"><header class="ph"><h1>${T('archives')}</h1><p>${T('archivesSub')} · ${all.length} ${T('posts')}</p></header>
+<nav class="arch-months" aria-label="${T('archives')}">${[...months.keys()].map((k) => `<a href="#m-${k}">${esc(mName(k))}</a>`).join('')}</nav>
+${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h2>${esc(mName(k))} <small>${list.length}</small></h2><ol>${list.map((x) => `<li><a href="${u(x.u)}">${esc(x.t)}</a> <span>${catT(x.c)} · ${time(x.d)}</span></li>`).join('')}</ol></section>`).join('')}</div>`,
     });
   }
   // old address of the list → news/
@@ -693,8 +712,8 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 
   });
   write(`${PFX[L]}search.json`, JSON.stringify([
     ...apps.map((a) => ({ t: a.name, d: PL(a.short), u: u(`apps/${a.slug}/`), k: 'app' })),
-    ...articles.map((a) => { const x = loc(a); return { t: x.title, d: summaryOf(x), u: u(`articles/${a.slug}/`), k: 'article' }; }),
-    ...trendArts.map((ta) => ({ t: ta.title[L] || ta.title.ar, d: ta.description?.[L] || ta.term, u: u(`trends/${ta.slug}/`), k: 'article' })),
+    ...articles.map((a) => { const x = loc(a); return { t: x.title, d: summaryOf(x), u: u(`articles/${a.slug}/`), k: 'article', a: String(a.date || '').slice(0, 10), w: [catOf(a.category || 'tech')[LI], ...(a.tags || []), ...(x.key_points || a.key_points || [])].join(' ').slice(0, 600) }; }),
+    ...trendArts.map((ta) => ({ t: ta.title[L] || ta.title.ar, d: ta.description?.[L] || ta.term, u: u(`trends/${ta.slug}/`), k: 'article', a: String(ta.date || '').slice(0, 10), w: [ta.term, catOf(ta.category || 'world')[LI], ...((ta.key_points || {})[L] || ta.key_points?.ar || [])].join(' ').slice(0, 600) })),
     ...explained.map((t) => ({ t: t.term, d: t.why?.[L] || t.why?.ar || '', u: u('trends/'), k: 'news' })),
     ...(news.items || []).slice(0, 160).map((n) => ({ t: n.title, d: n.source, u: n.link, k: 'news' })),
   ]));

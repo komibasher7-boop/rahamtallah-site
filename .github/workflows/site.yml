@@ -1,11 +1,10 @@
 name: Site
 
+# Full newsroom run (news, trends, researched stories, photos, translations) every 3 hours.
+# It does not build the site itself: each finished story is pushed and handed to "Publish" at once (LIVE_PUBLISH).
 on:
-  push:
-    branches: [main]
-    paths-ignore: ['README.md', 'SECURITY.md']
   schedule:
-    - cron: '23 */3 * * *'   # news + trends every 3 hours; one AI article per day
+    - cron: '23 */3 * * *'   # full run every 3 hours (the "Trend watch" workflow checks for new trends every 20 minutes)
   workflow_dispatch:
     inputs:
       topic:
@@ -17,7 +16,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: site
+  group: generate
   cancel-in-progress: false
 
 jobs:
@@ -26,19 +25,22 @@ jobs:
     timeout-minutes: 110
     permissions:
       contents: write     # commit refreshed data/ and new articles
+      actions: write      # start "Publish" after each new story
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LIVE_PUBLISH: '1'
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - name: News + trends
-        if: github.event_name != 'push'
         env: { GITHUB_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
         run: |
           node scripts/fetch-news.mjs
           node scripts/fetch-trends.mjs
           node scripts/fetch-sections.mjs || true
+          node -e "import('./scripts/lib.mjs').then((m) => m.livePublish('Site: news and trends'))"   # fresh news online in ~2 min
       - name: Trends of the moment, each with a complete article
-        if: github.event_name != 'push'
         timeout-minutes: 20
         continue-on-error: true
         env:
@@ -46,7 +48,6 @@ jobs:
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
         run: node scripts/research-stories.mjs --trends --trend-articles 8
       - name: AI newsroom (trending stories, cross-checked, illustrated)
-        if: github.event_name != 'push'
         timeout-minutes: 25
         continue-on-error: true
         env:
@@ -73,10 +74,10 @@ jobs:
           POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
         run: |
           command -v cwebp >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq webp >/dev/null; }
-          node scripts/photos.mjs --max 60 --minutes "$([ "$GITHUB_EVENT_NAME" = push ] && echo 3 || echo 12)" || true   # a push must go live quickly
-          [ "$GITHUB_EVENT_NAME" = push ] || node scripts/illustrate.mjs --missing --max 6 || true   # no real person to show: an illustration
+          node scripts/photos.mjs --max 60 --minutes 12 || true
+          node scripts/illustrate.mjs --missing --max 6 || true   # no real person to show: an illustration
+          LIVE_GAP_MS=0 node -e "import('./scripts/lib.mjs').then((m) => m.livePublish('Site: photos'))"
       - name: Translate articles
-        if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
@@ -84,67 +85,14 @@ jobs:
         continue-on-error: true
         run: |
           node scripts/complete-articles.mjs --max 8 || true
-          node scripts/translate-articles.mjs --max 14
+          node scripts/translate-articles.mjs --max 14 || true
       - name: Save data
-        if: always() && github.event_name != 'push'
+        if: always()
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
           mkdir -p assets/photos && git add -A data content assets/stories assets/photos
           git diff --cached --quiet || { git commit -m "Site: daily refresh [skip ci]" && git pull --rebase -X ours && git push; }
-      - name: Every new post in the same format (summary, key points, cover, English + French)
-        if: github.event_name == 'push'
-        timeout-minutes: 15
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
-          CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
-        run: |
-          command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null
-          node scripts/complete-articles.mjs --max 6 || true
-          node scripts/illustrate.mjs --missing --max 4 || true
-          node scripts/translate-articles.mjs --max 6 --only en,fr || true
-          git config user.name "site-bot"
-          git config user.email "site-bot@users.noreply.github.com"
-          mkdir -p assets/photos && git add -A content/articles content/translations data/trend-articles assets/stories assets/photos
-          git diff --cached --quiet || { git commit -m "Site: AI covers for new posts [skip ci]" && git pull --rebase -X ours && git push; }
-      - name: Build
-        run: |
-          command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true   # lighter pictures for phones
-          node scripts/build.mjs
-      - uses: actions/upload-pages-artifact@v3
-        with: { path: dist }
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-
-  indexnow:
-    # tells Bing, Yandex, Seznam, Naver… about new and updated pages right after each deploy
-    needs: deploy
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    steps:
-      - name: Submit changed pages
-        run: |
-          sleep 45
-          HOST=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/main/config.json" | jq -r '.domain // empty')
-          [ -n "$HOST" ] || { echo "no custom domain"; exit 0; }
-          curl -fsS "https://$HOST/indexnow.json" -o list.json
-          echo "URLs: $(jq '.urlList | length' list.json)"
-          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @list.json
-          # WebSub: tells Google's hub (and every subscribed reader) that the feeds changed
-          for f in feed.xml en/feed.xml fr/feed.xml; do curl -sS -o /dev/null -w "WebSub $f HTTP %{http_code}\n" https://pubsubhubbub.appspot.com/ --data-urlencode hub.mode=publish --data-urlencode "hub.url=https://$HOST/$f"; done
+      - name: Publish
+        if: always()
+        run: gh workflow run publish.yml --ref main

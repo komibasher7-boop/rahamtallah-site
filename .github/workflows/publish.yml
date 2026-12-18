@@ -1,0 +1,64 @@
+name: Publish
+
+# Fast lane: build the static site and put it online (~2 min). Nothing slow (AI, photos) runs here.
+# Started by every push (SiteStudio, the phone's assistant) and by the other workflows after each new story.
+on:
+  push:
+    branches: [main]
+    paths-ignore: ['README.md', 'SECURITY.md', '.github/workflows/site.yml', '.github/workflows/trend-watch.yml', '.github/workflows/enrich.yml']
+  workflow_dispatch:
+  repository_dispatch:
+    types: [publish]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages        # one deploy at a time; a newer request waits and replaces older waiting ones
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Build
+        run: |
+          (command -v cwebp >/dev/null || timeout 60 sudo apt-get install -y -qq webp >/dev/null 2>&1) || true   # lighter pictures for phones
+          node scripts/build.mjs
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
+
+  indexnow:
+    # tells Bing, Yandex, Seznam, Naver… about new and updated pages right after each deploy; WebSub pings Google's hub
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - name: Submit changed pages
+        run: |
+          HOST=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/main/config.json" | jq -r '.domain // empty')
+          [ -n "$HOST" ] || { echo "no custom domain"; exit 0; }
+          for i in 1 2 3 4 5 6; do   # wait until the CDN serves the new list
+            curl -fsS "https://$HOST/indexnow.json?r=$RANDOM" -o list.json && [ "$(jq -r '.urlList | length' list.json)" -gt 0 ] && break; sleep 10
+          done
+          echo "URLs: $(jq '.urlList | length' list.json)"
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' --data @list.json
+          for f in feed.xml en/feed.xml fr/feed.xml; do curl -sS -o /dev/null -w "WebSub $f HTTP %{http_code}\n" https://pubsubhubbub.appspot.com/ --data-urlencode hub.mode=publish --data-urlencode "hub.url=https://$HOST/$f"; done

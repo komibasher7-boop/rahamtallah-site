@@ -1,0 +1,54 @@
+name: Enrich new posts
+
+# A post pushed by hand (SiteStudio) is online at once through "Publish"; meanwhile this completes it in the
+# background (summary, key points, cover, real photos, English + French) and publishes it again.
+on:
+  push:
+    branches: [main]
+    paths: ['content/articles/**', 'assets/stories/**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: enrich
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      actions: write     # starts "Publish" when something changed
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Complete, illustrate, translate
+        continue-on-error: true
+        run: |
+          command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true
+          node scripts/complete-articles.mjs --max 6 || true
+          node scripts/illustrate.mjs --missing --max 4 || true
+          node scripts/photos.mjs --max 20 --minutes 4 || true
+          node scripts/translate-articles.mjs --max 6 --only en,fr || true
+      - name: Save and publish again
+        run: |
+          git config user.name "site-bot"
+          git config user.email "site-bot@users.noreply.github.com"
+          mkdir -p assets/photos && git add -A content data/trend-articles assets/stories assets/photos
+          if ! git diff --cached --quiet; then
+            git commit -m "Site: post completed (cover, translations) [skip ci]"
+            for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done
+            gh workflow run publish.yml --ref main
+          fi

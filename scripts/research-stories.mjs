@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { renderImage, scenePrompt } from './illustrate.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -217,7 +217,7 @@ Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')
       why: { ar: clip(noOpener(t.ar), 240), en: clip(noOpener(t.en), 240), fr: clip(noOpener(t.fr), 240) },
       ...(t.summary_ar ? { summary: { ar: clip(stripHtml(t.summary_ar), 1200), en: clip(stripHtml(t.summary_en || ''), 1200), fr: clip(stripHtml(t.summary_fr || ''), 1200) } } : {}) };
   }).filter((t) => t && t.why.ar).slice(0, 18);
-  if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends written up`); }
+  if (items.length) { writeJson(path.join(DATA, 'trends-explained.json'), { updated: new Date().toISOString(), items }); log(`  ✓ ${items.length} trends written up`); livePublish('Trends: updated'); }
   try { await writeTrendArticles(items, list); } catch (e) { log(`  ✗ trend articles: ${e.message}`); }
 }
 
@@ -266,6 +266,7 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       n++;
       log(`    ✓ ${slug}`);
       try { await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
+      livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
   log(`  ✓ ${n} new trend articles`);
@@ -311,6 +312,7 @@ ${SUBJECT_RULES}`);
     writeJson(file, full);
     written++;
     log(`  ✓ ${full.title} — ${cited.length} sources${image ? ', illustrated' : ''}`);
+    livePublish(`Newsroom: ${clip(full.title, 50)}`);
   } catch (e) { log(`  ✗ ${e.message}`); }
   await sleep(2000);
 }

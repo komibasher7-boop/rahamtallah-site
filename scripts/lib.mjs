@@ -3,6 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
+import { execFileSync } from 'node:child_process';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = path.join(ROOT, 'data');
@@ -208,4 +209,27 @@ ${t || '(لا يوجد)'}
 
 مقالات نُشرت مؤخراً (لا تكرر نفس الموضوع):
 ${r || '(لا يوجد)'}`;
+}
+
+// ---------- live publishing ----------
+// In the CI with LIVE_PUBLISH=1: every finished story is committed, pushed and the fast "Publish" workflow
+// is started at once, so a story goes online ~2 minutes after it is written instead of at the end of the run.
+let lastLive = 0;
+export function livePublish(message = 'Site: new story live') {
+  if (!process.env.LIVE_PUBLISH || !process.env.GITHUB_ACTIONS) return false;
+  if (Date.now() - lastLive < Number(process.env.LIVE_GAP_MS || 45000)) return false;
+  const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: 'pipe' }).toString();
+  try {
+    fs.mkdirSync(path.join(ROOT, 'assets', 'photos'), { recursive: true });
+    git('add', '-A', 'data', 'content', 'assets/stories', 'assets/photos');
+    try { git('diff', '--cached', '--quiet'); return false; } catch { /* something to commit */ }
+    git('-c', 'user.name=site-bot', '-c', 'user.email=site-bot@users.noreply.github.com', 'commit', '-q', '-m', `${message} [skip ci]`);
+    for (let i = 0; i < 3; i++) {
+      try { git('pull', '-q', '--rebase', '-X', 'ours'); git('push', '-q'); break; } catch (e) { if (i === 2) throw e; }
+    }
+    execFileSync('gh', ['workflow', 'run', 'publish.yml', '--ref', 'main'], { cwd: ROOT, stdio: 'pipe' });
+    lastLive = Date.now();
+    console.log('  ⚡ live: pushed and publishing now');
+    return true;
+  } catch (e) { console.log(`  · live publish skipped: ${String(e.stderr || e.message).slice(0, 160)}`); return false; }
 }

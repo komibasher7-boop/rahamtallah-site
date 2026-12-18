@@ -469,3 +469,14 @@ html[dir=rtl] .c>div{border-radius:18px 4px 18px 18px}
 html[dir=ltr] .trend-read span{rotate:180deg}
 .trend-read:hover{filter:brightness(1.1)}
 .flags.inline{display:inline-flex;vertical-align:middle;margin-inline-start:4px}
+
+/* archive */
+.arch-months{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.5rem}
+.arch-months a{padding:.35rem .8rem;border-radius:999px;background:var(--glass,rgba(127,127,127,.12));text-decoration:none;font-size:.9rem}
+.arch{margin:0 0 2rem}
+.arch h2{font-size:1.25rem;margin:0 0 .6rem}
+.arch h2 small{opacity:.6;font-weight:400;font-size:.85rem}
+.arch ol{list-style:none;margin:0;padding:0}
+.arch li{padding:.55rem 0;border-bottom:1px solid rgba(127,127,127,.18);display:flex;flex-wrap:wrap;gap:.25rem .75rem;align-items:baseline}
+.arch li a{font-weight:600;text-decoration:none;flex:1 1 18rem}
+.arch li span{opacity:.65;font-size:.82rem}
