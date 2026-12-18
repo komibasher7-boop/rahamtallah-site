@@ -123,7 +123,7 @@ const S = {
   waChat: ['تحدث معنا على واتساب', 'Chat with us on WhatsApp', 'Discutez avec nous sur WhatsApp'],
   gmail: ['راسلنا عبر Gmail', 'Email us with Gmail', 'Écrivez-nous avec Gmail'],
   cookieTitle: ['خصوصيتك وملفات تعريف الارتباط', 'Your privacy and cookies', 'Votre vie privée et les cookies'],
-  cookieText: ['نحفظ اختياراتك (اللغة والمظهر) على جهازك ليعمل الموقع. وبموافقتك فقط، قد تُستخدم ملفات تعريف الارتباط للإعلانات المخصّصة وقياس الزيارات.', 'We keep your choices (language, theme) on your device so the site works. Only with your consent, cookies may be used for personalised ads and visit statistics.', 'Nous gardons vos choix (langue, thème) sur votre appareil pour faire fonctionner le site. Avec votre accord seulement, des cookies peuvent servir aux publicités personnalisées et aux statistiques.'],
+  cookieText: ['نحفظ اختياراتك (اللغة والمظهر) على جهازك ليعمل الموقع. وبموافقتك فقط، قد تُستخدم ملفات تعريف الارتباط للإعلانات المخصّصة وقياس الزيارات. وقبل اختيارك تظهر إعلانات غير مخصّصة فقط.', 'We keep your choices (language, theme) on your device so the site works. Only with your consent, cookies may be used for personalised ads and visit statistics. Until you choose, only non-personalised ads are shown.', 'Nous gardons vos choix (langue, thème) sur votre appareil pour faire fonctionner le site. Avec votre accord seulement, des cookies peuvent servir aux publicités personnalisées et aux statistiques. Avant votre choix, seules des publicités non personnalisées s’affichent.'],
   cookieAccept: ['قبول الكل', 'Accept all', 'Tout accepter'],
   cookieRefuse: ['رفض الكل', 'Reject all', 'Tout refuser'],
   cookieCustom: ['تخصيص', 'Customise', 'Personnaliser'],
@@ -367,7 +367,8 @@ const CSP = [
   "default-src 'self'",
   // Google's ad code loads from many changing domains, so with ads on any https script is accepted
   `script-src 'self' 'inline-speculation-rules'${ADS ? " 'unsafe-inline' 'unsafe-eval' https:" : ''}`,
-  "style-src 'self' 'unsafe-inline'", "img-src 'self' https: data:", "font-src 'self'",
+  `style-src 'self' 'unsafe-inline'${ADS ? ' https:' : ''}`, `img-src 'self' https: data:${ADS ? ' blob:' : ''}`, `font-src 'self'${ADS ? ' https: data:' : ''}`,
+  ...(ADS ? ["media-src 'self' https: blob:", "worker-src 'self' blob:"] : []),
   `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${COMMUNITY ? ' ' + new URL(COMMUNITY.url).origin : ''}${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
@@ -403,7 +404,9 @@ ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">
 ${extraHead}
 ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
 <meta name="theme-color" content="#0b0a1d" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
+<link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
 <link rel="icon" href="${ua('assets/logo.svg')}" type="image/svg+xml">
+<link rel="icon" href="${ua('assets/icon-192.png')}" type="image/png" sizes="192x192">
 <link rel="icon" href="${ua('assets/icon-96.png')}" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="${ua('assets/icon-180.png')}">
 <link rel="manifest" href="${ua('manifest.webmanifest')}">
@@ -796,8 +799,9 @@ const changed = pages.filter((pg) => LIVE.has(pg.p) || Date.now() - new Date(pg.
 write('indexnow.json', JSON.stringify({ host: new URL(BASE_URL).host, key: INDEXNOW_KEY, keyLocation: absA(`${INDEXNOW_KEY}.txt`), urlList: changed.map(url) }));
 write('llms.txt', `# ${cfg.name}\n\n> ${cfg.tagline.en}. Original news analysis in Arabic, English and French, each story checked against several named sources.\n\n## Sections\n${[['News', 'news/'], ['Trending', 'trends/'], ['Sudan', 'sudan/'], ['Sports', 'sports/'], ['Editorial policy', 'editorial/']].map(([n, p]) => `- [${n}](${abs(p, 'en')})`).join('\n')}\n\n## Latest stories\n${articles.filter((a) => indexable(a, 'en')).slice(0, 30).map((a) => `- [${loc(a, 'en').title}](${abs(`articles/${a.slug}/`, 'en')})`).join('\n')}\n`);
 if (ADS?.client) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
-write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', background_color: '#0b0a1d', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }] }));
+write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', background_color: '#0b0a1d', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }, { src: ua('assets/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
 write('sw.js', fs.readFileSync(path.join(ROOT, 'scripts', 'sw.js'), 'utf8').replace('__V__', hash(BUILD, 8)).replaceAll('__BASE__', BASE));
 if (cfg.domain) write('CNAME', cfg.domain + '\n');
+fs.copyFileSync(path.join(ROOT, 'assets', 'favicon.ico'), path.join(OUT, 'favicon.ico'));   // search engines look for /favicon.ico first
 write('.nojekyll', '');
 console.log(`Built ${BASE_URL}: ${articles.length} stories × ${CORE.length} languages, ${pages.length} indexable pages, ${explained.length} trends, ${(news.items || []).length} headlines, ${apps.length} apps.`);

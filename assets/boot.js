@@ -42,7 +42,7 @@
       }
     }
   } catch (e) {}
-  // before Google's ad code (loaded in <head>): Consent Mode v2 defaults + requests paused until the visitor chooses
+  // before Google's ad code (loaded in <head>): Consent Mode v2 defaults; non-personalised ads until the visitor accepts
   try {
     var c = null; try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
     if (!c || c.v !== 2 || Date.now() - c.t > 180 * 864e5) c = null;
@@ -51,7 +51,6 @@
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('consent', 'default', { ad_storage: a, ad_user_data: a, ad_personalization: a, analytics_storage: st, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
     var ag = window.adsbygoogle = window.adsbygoogle || [];
-    if (!c) ag.pauseAdRequests = 1;
     ag.requestNonPersonalizedAds = c && c.ads ? 0 : 1;
   } catch (e) {}
   // never shown inside someone else's frame (clickjacking), except Google's own tools

@@ -327,7 +327,6 @@
   var ag = window.adsbygoogle = window.adsbygoogle || [];
   function loadAds() {
     if (!ADC || $('script[data-adsense]')) return;
-    if (!choice) ag.pauseAdRequests = 1;
     ag.requestNonPersonalizedAds = choice && choice.ads ? 0 : 1;
     var s = document.createElement('script'); s.async = true; s.crossOrigin = 'anonymous'; s.setAttribute('data-adsense', '');
     s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADC);
@@ -347,6 +346,7 @@
   else if (!ADC) askNow();
   else {
     loadAds();
+    startAds(1);   // ads show at once, non-personalised; personalised only after "Accept"
     var asked = false, t0 = Date.now();
     var iv = setInterval(function () {
       if (choice || asked) return clearInterval(iv);
@@ -426,7 +426,13 @@
   var ac = $('#adChoices');
   if (ac) ac.addEventListener('click', function (e) {
     e.preventDefault();
-    try { window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || []; window.googlefc.callbackQueue.push(function () { window.googlefc.showRevocationMessage(); }); } catch (x) {}
+    var shown = false;
+    // Google's own privacy message (when it is set up in AdSense), otherwise our cookie and ad settings
+    try {
+      window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
+      window.googlefc.callbackQueue.push(function () { if (window.googlefc.showRevocationMessage) { shown = true; window.googlefc.showRevocationMessage(); } });
+    } catch (x) {}
+    setTimeout(function () { if (!shown) { var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (y) {} openCookies(true); } }, 600);
   });
 
   // ---------- offline + instant repeat visits ----------
