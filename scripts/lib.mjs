@@ -287,7 +287,8 @@ export function homeLangs(a) {
   const add = (l, w) => { if (l) n.set(l, (n.get(l) || 0) + w); };
   for (const c of a.countries || []) add(langOfCountry(c), 3);
   if (!n.size) for (const s of a.sources || []) { try { add(TLD_LANG[new URL(s.url).hostname.split('.').pop()], 1); } catch {} }
-  return [...n.entries()].sort((x, y) => y[1] - x[1]).map(([l]) => l);
+  const fromSources = !(a.countries || []).length;
+  return [...n.entries()].filter(([, w]) => !fromSources || w >= 2).sort((x, y) => y[1] - x[1]).map(([l]) => l);   // sources: at least two from that country
 }
 export function audienceLangs(a, max = 2) {
   const known = new Set((config().languages || []).map((l) => l.code));
