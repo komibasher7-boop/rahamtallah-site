@@ -75,22 +75,67 @@
       "publisher": "Fotomaç"
     }
   ],
-  "image": "assets/photos/671688a3f51823-wbf00.webp",
+  "image": "assets/photos/aeac12813011ff-w66cb.webp",
   "news": "https://www.milligazete.com.tr/konyaspor-eyupspor-canli-yayin-bilgileri-mac-ne-zaman-eyupspor-kac-puanda-iki-takim-daha-once-kac-kez-karsilasti",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/671688a3f51823.webp",
-    "wide": "assets/photos/671688a3f51823-wbf00.webp",
-    "name": {
-      "ar": "ملعب طوكيو أرينا، ميدان مباريات فريق قونيا سبور.",
-      "en": "Torku Arena, home stadium of Konyaspor.",
-      "fr": "Torku Arena, stade domicile de Konyaspor."
+  "photo_checked": "2026-12-19T14:07:30.827Z",
+  "photos": [
+    {
+      "file": "assets/photos/aeac12813011ff.webp",
+      "wide": "assets/photos/aeac12813011ff-w66cb.webp",
+      "name": {
+        "en": "İlhan Palut",
+        "ar": "İlhan Palut",
+        "fr": "İlhan Palut"
+      },
+      "id": "Q78498047",
+      "title": "İlhan Palut (Konyaspor vs Antalyaspor 20211218).jpg",
+      "author": "Antalyaspor A.Ş.",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:%C4%B0lhan_Palut_(Konyaspor_vs_Antalyaspor_20211218).jpg",
+      "year": 2021
     },
-    "title": "TORKU ARENA - panoramio.jpg",
-    "author": "Hüseyin Öcal",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:TORKU_ARENA_-_panoramio.jpg",
-    "year": 2015
-  }
+    {
+      "file": "assets/photos/07c112c920b704.webp",
+      "wide": "assets/photos/07c112c920b704-w6724.webp",
+      "name": {
+        "en": "Diogo Gonçalves",
+        "ar": "ديوغو غونسالفيس",
+        "fr": "Diogo Gonçalves"
+      },
+      "id": "Q19282169",
+      "title": "Diogo Gonçalves.jpg",
+      "author": "GabriSouza",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Diogo_Gon%C3%A7alves.jpg",
+      "year": 2023,
+      "team": {
+        "en": "Konyaspor",
+        "ar": "قونية سبور",
+        "fr": "Konyaspor"
+      }
+    },
+    {
+      "file": "assets/photos/f53804e5b4853f.webp",
+      "wide": "assets/photos/f53804e5b4853f-w1937.webp",
+      "name": {
+        "en": "Abdelhamid Sabiri",
+        "ar": "عبد الحميد صابيري",
+        "fr": "Abdelhamid Sabiri"
+      },
+      "id": "Q28549795",
+      "title": "Sabiri.jpg",
+      "author": "Mohammed Ayman Nechchad",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sabiri.jpg",
+      "year": 2022,
+      "team": {
+        "en": "Eyüpspor",
+        "ar": "أيوب سبور",
+        "fr": "Eyüpspor"
+      }
+    }
+  ]
 }
