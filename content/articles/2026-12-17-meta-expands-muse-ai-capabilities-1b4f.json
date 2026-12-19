@@ -68,7 +68,7 @@
       "year": 2025
     }
   ],
-  "image": "assets/stories/2026-12-17-meta-expands-muse-ai-capabilities-1b4f.webp",
+  "image": "assets/photos/f9a7c194275331-wa36b.webp",
   "kind": "story",
   "summary": "أعلنت شركة ميتا عن تحديثات جوهرية لمساعدها الذكي 'ميوز' تتيح توليد وتعديل مقاطع الفيديو والصور بأسلوب أكثر واقعية. تأتي هذه الخطوة لتعزيز مكانة التطبيق ضمن منظومة تطبيقات الشركة، رغم استمرار التحديات المتعلقة بالخصوصية وسلامة المحتوى.",
   "key_points": [
@@ -78,6 +78,20 @@
     "اعتماد تقنية 'Content Seal' كعلامة مائية غير مرئية لتمييز المحتوى المولّد بواسطة الذكاء الاصطناعي وتعزيز الشفافية."
   ],
   "verified": 6,
-  "image_prompt": "A user wearing Ray-Ban Meta smart glasses interacts with a digital holographic interface floating in a modern minimalist office workspace. The person is adjusting video lighting parameters on a virtual timeline for an AI-generated scene. The scene is illuminated by soft ambient daylight streaming through a window, creating a clean, futuristic, and professional mood that emphasizes the integration of advanced creative technology into everyday tasks.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/f9a7c194275331.webp",
+    "wide": "assets/photos/f9a7c194275331-wa36b.webp",
+    "name": {
+      "ar": "لافتة مدخل مجمع شركة ميتا في مينلو بارك، كاليفورنيا.",
+      "en": "Entrance sign at Meta's headquarters complex in Menlo Park, California.",
+      "fr": "Panneau d'entrée du siège social de Meta à Menlo Park, Californie."
+    },
+    "title": "Meta Headquarters Sign.jpg",
+    "author": "Nokia621",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "year": 2022
+  }
 }

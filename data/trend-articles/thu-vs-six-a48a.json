@@ -69,22 +69,46 @@
       "publisher": "khelnow.com"
     }
   ],
-  "image": "assets/photos/e2ebaba8eaf0bb-w2594.webp",
+  "image": "assets/photos/cdbf21f3f91090-w9502.webp",
   "news": "https://khelnow.com/cricket/thu-vs-six-dream11-prediction-match-6-bbl-2026-27-202612",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/e2ebaba8eaf0bb.webp",
-    "wide": "assets/photos/e2ebaba8eaf0bb-w2594.webp",
-    "name": {
-      "ar": "سيدني سيكسرز في مباراة دوري بيغ باش للكريكت.",
-      "en": "Sydney Sixers playing in a Big Bash League cricket match.",
-      "fr": "Les Sydney Sixers lors d'un match de cricket de la Big Bash League."
+  "photo_checked": "2026-12-19T09:19:17.881Z",
+  "photos": [
+    {
+      "file": "assets/photos/cdbf21f3f91090.webp",
+      "wide": "assets/photos/cdbf21f3f91090-w9502.webp",
+      "name": {
+        "en": "David Warner",
+        "ar": "ديفيد وارنر",
+        "fr": "David Warner"
+      },
+      "id": "Q3018962",
+      "title": "David Warner batting.jpg",
+      "author": "paddynapper",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:David_Warner_batting.jpg",
+      "year": 2011
     },
-    "title": "Sydney Sixers v Hobart Hurricanes at the SCG.jpg",
-    "author": "Liani",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Sydney_Sixers_v_Hobart_Hurricanes_at_the_SCG.jpg",
-    "year": 2014
-  }
+    {
+      "file": "assets/photos/e9b29a9bb1e2a5.webp",
+      "wide": "assets/photos/e9b29a9bb1e2a5-wcf5b.webp",
+      "name": {
+        "en": "Daniel Christian",
+        "ar": "دان كريستيان",
+        "fr": "Daniel Christian"
+      },
+      "id": "Q5216804",
+      "title": "Daniel Christian.jpg",
+      "author": "Naparazzi",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Daniel_Christian.jpg",
+      "year": 2011,
+      "team": {
+        "en": "Sydney Sixers",
+        "ar": "Sydney Sixers",
+        "fr": "Sydney Sixers"
+      }
+    }
+  ]
 }

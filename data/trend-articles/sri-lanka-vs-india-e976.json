@@ -76,22 +76,46 @@
       "publisher": "Sporting News"
     }
   ],
-  "image": "assets/photos/88c22360f27157-w684e.webp",
+  "image": "assets/photos/2d7b9021c0df6a-w4ca8.webp",
   "news": "https://www.msn.com/en-in/news/other/india-vs-sri-lanka-3rd-odi-live-updates-everything-to-play-for-in-series-decider-at-ahmedabad/ar-AA2jULiG",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/88c22360f27157.webp",
-    "wide": "assets/photos/88c22360f27157-w684e.webp",
-    "name": {
-      "ar": "ملعب ناريندرا مودي في أحمد آباد، الهند.",
-      "en": "Narendra Modi Stadium in Ahmedabad, India.",
-      "fr": "Stade Narendra Modi à Ahmedabad, Inde."
+  "photo_checked": "2026-12-19T09:17:02.209Z",
+  "photos": [
+    {
+      "file": "assets/photos/2d7b9021c0df6a.webp",
+      "wide": "assets/photos/2d7b9021c0df6a-w4ca8.webp",
+      "name": {
+        "en": "Shubman Gill",
+        "ar": "شوبمان جيل",
+        "fr": "Shubman Gill"
+      },
+      "id": "Q28840013",
+      "title": "Shubman Gill.jpg",
+      "author": "CRICKETNEXT",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Shubman_Gill.jpg",
+      "year": 2019
     },
-    "title": "Narendra Modi Stadium view from the gallery.jpg",
-    "author": "A Cricket Premi",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Narendra_Modi_Stadium_view_from_the_gallery.jpg",
-    "year": 2023
-  }
+    {
+      "file": "assets/photos/54e158296844ee.webp",
+      "wide": "assets/photos/54e158296844ee-wdde1.webp",
+      "name": {
+        "en": "Ishan Kishan",
+        "ar": "Ishan Kishan",
+        "fr": "Ishan Kishan"
+      },
+      "id": "Q21621705",
+      "title": "Ishan Kishan.jpg",
+      "author": "Tata Ipl 2022",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ishan_Kishan.jpg",
+      "year": 2022,
+      "team": {
+        "en": "India national cricket team",
+        "ar": "منتخب الهند للكريكت",
+        "fr": "équipe d'Inde de cricket"
+      }
+    }
+  ]
 }

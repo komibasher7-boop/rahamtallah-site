@@ -68,7 +68,7 @@
       "year": 2014
     }
   ],
-  "image": "assets/stories/2026-12-17-nba-qatar-partnership-2027.webp",
+  "image": "assets/photos/993e34b0104a61-wd8f4.webp",
   "kind": "story",
   "summary": "أعلنت رابطة دوري كرة السلة الأمريكي للمحترفين عن شراكة متعددة السنوات مع قطر للاستثمارات الرياضية، تتضمن تنظيم مباراة تحضيرية سنوية في الدوحة بدءاً من عام 2027. تهدف هذه الخطوة إلى تعزيز شعبية كرة السلة في المنطقة وتطوير المواهب الشابة من خلال برامج تدريبية ومعسكرات عالمية.",
   "key_points": [
@@ -78,6 +78,20 @@
     "تعزيز الحضور الاستراتيجي للرابطة عالمياً في ظل تزايد شعبية كرة السلة في الشرق الأوسط."
   ],
   "verified": 6,
-  "image_prompt": "Young basketball players practice drills on an indoor court inside the modern Lusail Sports Arena in Doha. Photographed from high in the stands, the wide shot captures the distinctive futuristic architectural roof of the Qatari venue, vibrant hardwood markings, and suspended hoops. Anonymous teenage athletes in plain sports jerseys dribble and shoot under bright, crisp stadium floodlights, creating clear reflections on the polished floor and an ambitious, energetic atmosphere.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/993e34b0104a61.webp",
+    "wide": "assets/photos/993e34b0104a61-wd8f4.webp",
+    "name": {
+      "ar": "كرة سلة تحمل شعار الدوري الأمريكي للمحترفين (NBA).",
+      "en": "A basketball featuring the NBA logo.",
+      "fr": "Un ballon de basket portant le logo de la NBA."
+    },
+    "title": "$250 Spalding Game ball Basketball NBA New 600D T3I (52975895249).jpg",
+    "author": "www.derekcrowleyphotography.com",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:$250_Spalding_Game_ball_Basketball_NBA_New_600D_T3I_(52975895249).jpg",
+    "year": 2023
+  }
 }
