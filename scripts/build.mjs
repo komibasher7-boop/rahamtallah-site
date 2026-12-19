@@ -34,6 +34,9 @@ const articles = listArticles();
 const TA_DIR = path.join(DATA, 'trend-articles');
 const trendArts = (fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)) : [])
   .filter((a) => a?.slug && a.body?.ar && a.title?.ar).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+// No AI-made picture is shown: until a real photo is found the story gets the site's own title card.
+// (A picture the owner made or uploaded in SiteStudio carries neither mark and stays.)
+for (const a of [...articles, ...trendArts]) if (String(a.image || '').startsWith('assets/stories/') && (a.image_ai || a.image_prompt)) a.image = '';
 const trendArt = new Map(trendArts.map((a) => [String(a.term).toLowerCase(), a]));
 
 // ---------- languages ----------
@@ -323,9 +326,9 @@ const card = (a, size = '') => {
 <a href="${u(`articles/${a.slug}/`)}"><div class="card-img">${img(a, x.title, { eager: size === 'lead' })}<span class="chip">${catT(a.category)}</span></div>
 <div class="card-b"><h3${at(x)}>${esc(x.title)}</h3>${size === 'mini' ? '' : `<p${at(x)}>${esc(clip(summaryOf(x), size === 'lead' ? 280 : 150))}</p>`}<div class="meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span></div></div></a></article>`;
 };
-const taCard = (ta) => { const ok = Boolean(ta.title?.[L] && ta.body?.[L]), x = ok ? L : 'ar', atr = ok ? '' : ' lang="ar" dir="rtl" data-at'; return `<article class="card" data-cat="${esc(ta.category)}" style="--h:${catOf(ta.category)[3]}">
+const taCard = (ta, size = '') => { const ok = Boolean(ta.title?.[L] && ta.body?.[L]), x = ok ? L : 'ar', atr = ok ? '' : ' lang="ar" dir="rtl" data-at'; return `<article class="card ${size}" data-cat="${esc(ta.category)}" style="--h:${catOf(ta.category)[3]}">
 <a href="${u(`trends/${ta.slug}/`)}"><div class="card-img">${img(ta, ta.title[x])}<span class="chip">${catT(ta.category)}</span></div>
-<div class="card-b"><h3${atr}>${esc(ta.title[x])}</h3><p${atr}>${esc(clip(ta.description?.[x] || PL(ta.why), 150))}</p><div class="meta">${time(ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span></div></div></a></article>`; };
+<div class="card-b"><h3${atr}>${esc(ta.title[x])}</h3>${size === 'mini' ? '' : `<p${atr}>${esc(clip(ta.description?.[x] || PL(ta.why), 150))}</p>`}<div class="meta">${time(ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span></div></div></a></article>`; };
 const flags = (t) => (t.countries || []).map((c) => `<span class="flag" title="${countryT(c)}">${FLAG[c] || c}</span>`).join('');
 const trendCard = (t, i, full = false) => { const ta = trendArt.get(String(t.term).toLowerCase()); return `<li class="trend" style="--h:${catOf(t.category)[3]}">
 ${ta && isLocal(ta.image) ? `<a class="trend-pic" href="${u(`trends/${ta.slug}/`)}" tabindex="-1" aria-hidden="true">${img(ta, '')}</a>` : ''}<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${ta ? `<a href="${u(`trends/${ta.slug}/`)}">${esc(t.term)}</a>` : esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
@@ -532,6 +535,8 @@ function buildLang() {
   const lead = articles.find(isMain) || articles[0];
   const rest = articles.filter((a) => a !== lead);
   const secStories = (k) => articles.filter((a) => a.category === k);
+  // newest first, stories and trend articles together: whatever was just published is at the top of the home page
+  const newest = [...rest.map((a) => ({ at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...trendArts.map((ta) => ({ at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
 
   function sectionBlock(k, newsKey) {
     const st = secStories(k).slice(0, 3), items = (sections[k] || []).slice(0, st.length ? 5 : 8);
@@ -546,10 +551,10 @@ function buildLang() {
     body: `${ticker()}
 <div class="wrap">
   <h1 class="vh">${esc(cfg.name)} — ${TL(cfg.tagline)}</h1>
-  ${lead ? `<section class="lead-grid">${card(lead, 'lead')}<div class="lead-side">${rest.slice(0, 4).map((a) => card(a, 'mini')).join('')}</div></section>` : ''}
+  ${lead ? `<section class="lead-grid">${card(lead, 'lead')}<div class="lead-side">${newest.slice(0, 4).map((n) => n.card('mini')).join('')}</div></section>` : ''}
   ${catChips(articles, { links: true })}
   ${ad('home')}
-  ${rest.length > 4 ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${rest.slice(4, 13).map((a) => card(a)).join('')}</div></section>` : ''}
+  ${newest.length > 4 ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${newest.slice(4, 16).map((n) => n.card('')).join('')}</div></section>` : ''}
   ${trendTerms.length ? `<section class="block">${sh('trendsTitle', 'trends/', 'allTrends')}<ol class="trends">${trendTerms.map((t, i) => trendCard(t, i)).join('')}</ol></section>` : ''}
   ${people.size ? `<section class="block">${sh('topics')}<div class="people">${[...people.values()].sort((a, b) => b.items[0].at.localeCompare(a.items[0].at)).slice(0, 12).map((t) => `<a class="person" href="${u(`topics/${t.slug}/`)}"><img src="${ua(small(t.photo.wide) || t.photo.wide)}" alt="" width="640" height="360" loading="lazy" decoding="async"><b>${esc(PL(t.name))}</b></a>`).join('')}</div></section>` : ''}
   ${sectionBlock('sudan', 'sudanNews')}
@@ -785,7 +790,7 @@ ${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(n
 </urlset>`);
 const fresh = [
   ...articles.flatMap((a) => CORE.filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title }))),
-  ...trendArts.flatMap((a) => CORE.filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: a.date, t: a.title[l] }))),
+  ...trendArts.flatMap((a) => [...CORE, ...extraT(a)].filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: a.date, t: a.title[l] }))),
 ].filter((a) => Date.now() - new Date(a.at) < 2 * 864e5).sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 1000);
 write('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">

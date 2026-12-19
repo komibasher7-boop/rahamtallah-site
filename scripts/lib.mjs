@@ -248,7 +248,13 @@ ${r || '(لا يوجد)'}`;
 // In the CI with LIVE_PUBLISH=1: every finished story is committed, pushed and the fast "Publish" workflow
 // is started at once, so a story goes online ~2 minutes after it is written instead of at the end of the run.
 let lastLive = 0;
+/** Puts a story that was just written into the language of its country (and the site's languages) before it goes online. */
+export function translateNow(slug) {
+  try { execFileSync(process.execPath, [path.join(ROOT, 'scripts', 'translate-articles.mjs'), '--slug', slug, '--max', '5'], { cwd: ROOT, stdio: ['ignore', 'inherit', 'inherit'], timeout: 240_000 }); }
+  catch (e) { console.log(`  · translation later: ${String(e.message).slice(0, 100)}`); }
+}
 export function livePublish(message = 'Site: new story live') {
+  if (process.env.RB27_LIVE) { console.log(`⚡LIVE ${message}`); return true; }   // the phone's bridge reads this line and publishes
   if (!process.env.LIVE_PUBLISH || !process.env.GITHUB_ACTIONS) return false;
   if (Date.now() - lastLive < Number(process.env.LIVE_GAP_MS || 45000)) return false;
   const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: 'pipe' }).toString();

@@ -47,6 +47,9 @@ for (const lang of ['en', 'fr']) if (want(lang)) for (const a of list) tasks.pus
 for (const a of list) for (const lang of audienceLangs(a)) if (want(lang)) tasks.push({ kind: 'a', a, lang });
 for (const t of trends) for (const lang of audienceLangs(t)) if (want(lang)) tasks.push({ kind: 't', t, lang });
 
+const SLUG = args.includes('--slug') ? args[args.indexOf('--slug') + 1] : '';   // only this story
+if (args.includes('--trends-only') || SLUG) tasks.splice(0, tasks.length, ...tasks.filter((t) => (SLUG ? (t.a || t.t).slug === SLUG : t.kind === 't')));
+
 for (const task of tasks) {
   if (done >= MAX) break;
   const { lang } = task, name = NAMES[lang] || lang;

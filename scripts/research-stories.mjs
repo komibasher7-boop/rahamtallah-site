@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, newsroomPause } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -256,6 +256,7 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       let real = false;
       try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
       if (!real && !readJson(file, {}).image) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
+      translateNow(slug);   // online in the language of its country from the first minute
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
@@ -302,6 +303,7 @@ ${SUBJECT_RULES}`);
     if (!real) { try { real = await attachArchive(file); } catch (e) { log(`  · archive: ${e.message}`); } }
     written++;
     log(`  ✓ ${full.title} — ${cited.length} sources${real ? ', real photo' : ', photo at the next check'}`);
+    translateNow(full.slug);
     livePublish(`Newsroom: ${clip(full.title, 50)}`);
   } catch (e) { log(`  ✗ ${e.message}`); }
   await sleep(2000);
