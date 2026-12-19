@@ -70,14 +70,16 @@ async function choose(cands, article, hint) {
 Below are candidate photos from free archives with the archive's own title. Choose up to 3 that could be printed as the FILE PHOTO of this article, best first. A photo qualifies only when:
 - it is a real photograph (not a drawing, 3D render, AI picture, screenshot, map, collage, or a photo that is mostly text);
 - it clearly fits the subject: the same institution, place, team, product, or the same kind of event in the SAME country; never another country's war, disaster, army or people presented as this one;
+- when it shows an institution, building, team, company or public person, it is EXACTLY the one of the story: another ministry, bank, club, company or unrelated officials are wrong even in the same city;
+- a reader would see at once why it goes with this headline;
 - it does not accuse or expose a private person, a victim or a child, shows no gore, and is dignified, sharp and looks like professional news photography.
-For each give a factual caption of what the PHOTO shows (from its archive title and what is visible, max 12 words, never claim it shows the news event itself) in Arabic, English and French, and "focus": the centre of the main subject as [y, x] from 0 to 1000.
-Return JSON only: {"picks":[{"photo":1,"caption":{"ar":"","en":"","fr":""},"focus":[500,500]}]} — "picks": [] when none qualifies.` }];
+For each give a factual caption of what the PHOTO shows (from its archive title and what is visible, max 12 words, never claim it shows the news event itself) in Arabic, English and French, "fit": from 1 to 10, how well it fits this headline (be strict; below 7 is not printed, a broader search follows), and "focus": the centre of the main subject as [y, x] from 0 to 1000.
+Return JSON only: {"picks":[{"photo":1,"caption":{"ar":"","en":"","fr":""},"fit":8,"focus":[500,500]}]} — "picks": [] when none qualifies.` }];
   const shots = await Promise.all(cands.map((c) => wiki(c.small, { accept: 'image/*' }).then(async (r) => ({ type: (r.headers.get('content-type') || 'image/jpeg').split(';')[0], data: Buffer.from(await r.arrayBuffer()).toString('base64') })).catch(() => null)));
   let shown = 0;
   shots.forEach((s, i) => { if (!s || !/^image\//.test(s.type)) return; shown++; parts.push({ text: `PHOTO ${i + 1}: ${cands[i].title}${cands[i].desc ? ` — ${clip(cands[i].desc, 160)}` : ''}${cands[i].year ? ` (${cands[i].year})` : ''}` }, { inlineData: { mimeType: s.type, data: s.data } }); });
   if (!shown) return [];
-  return ((await gemini(parts)).picks || []).filter((p) => shots[Number(p.photo) - 1] && p.caption?.en);
+  return ((await gemini(parts)).picks || []).filter((p) => shots[Number(p.photo) - 1] && p.caption?.en && Number(p.fit) >= 7);
 }
 
 async function save(c, p) {
