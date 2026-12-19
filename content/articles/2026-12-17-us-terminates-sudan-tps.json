@@ -68,7 +68,7 @@
       "year": 2025
     }
   ],
-  "image": "assets/stories/2026-12-17-us-terminates-sudan-tps.webp",
+  "image": "assets/photos/a9dc9557c67394-w6a48.webp",
   "kind": "story",
   "summary": "قررت وزارة الأمن الداخلي الأمريكية إنهاء تصنيف السودان ضمن برنامج الحماية المؤقتة (TPS)، مما يضع أكثر من ألفي مواطن سوداني أمام احتمالية الترحيل. يأتي القرار في ظل استمرار الحرب الأهلية في السودان، وسط جدل بين التوجهات السياسية للإدارة الأمريكية والتقارير الحقوقية التي تحذر من مخاطر أمنية وإنسانية جسيمة.",
   "key_points": [
@@ -78,6 +78,20 @@
     "تحذيرات حقوقية ودولية من استمرار النزاع المسلح، والأزمة الإنسانية الخانقة، والتقارير عن النزوح والتوترات الحدودية."
   ],
   "verified": 6,
-  "image_prompt": "An anonymous person stands dejectedly in front of a cold, grey federal office building in Washington D.C., holding a pile of legal documents and a voided work permit. The atmosphere is tense and somber, captured during a gloomy, overcast late afternoon. In the background, blurred silhouettes of city commuters pass by on a wet sidewalk, symbolizing the legal uncertainty and looming threat of deportation facing thousands of Sudanese individuals following the policy change.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/a9dc9557c67394.webp",
+    "wide": "assets/photos/a9dc9557c67394-w6a48.webp",
+    "name": {
+      "ar": "اجتماع لمسؤولي وزارة الأمن الداخلي الأمريكية في مقر الوزارة بواشنطن.",
+      "en": "Department of Homeland Security officials meet at their headquarters in Washington.",
+      "fr": "Réunion de responsables du département de la Sécurité intérieure à Washington."
+    },
+    "title": "Department of Homeland Security (DHS) component meeting at DHS Headquarters in Washington, D.C., August 27, 2025 - 4.jpg",
+    "author": "DHSgov",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Department_of_Homeland_Security_(DHS)_component_meeting_at_DHS_Headquarters_in_Washington,_D.C.,_August_27,_2025_-_4.jpg",
+    "year": 2025
+  }
 }
