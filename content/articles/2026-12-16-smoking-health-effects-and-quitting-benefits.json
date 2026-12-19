@@ -34,9 +34,7 @@
   "ai": true,
   "engine": "rb27:claude",
   "topic": "اثار التدخين",
-  "image": "assets/stories/2026-12-16-smoking-health-effects-and-quitting-benefits-6ac8.webp",
-  "image_prompt": "Close-up of a man's hand crushing a lit cigarette into a glass ashtray, quitting smoking. The ashtray sits on a wooden table in a modest Arab home, beside a crumpled unmarked cigarette pack. Behind, softly blurred, a child and parent stand by an open window, seen from behind. Warm early morning sunlight, thin fading smoke, hopeful, calm mood, realistic documentary photography.",
-  "image_ai": true,
+  "image": "assets/photos/8a48471035b39a-wbdab.webp",
   "summary": "يتسبب التدخين في وفاة ملايين الأشخاص سنوياً ويؤثر سلباً على مختلف أعضاء الجسم، كما يشكل التدخين السلبي خطراً كبيراً على المحيطين بالمدخن. ورغم صعوبة الإقلاع بسبب إدمان النيكوتين، يبدأ الجسم بالتعافي فور التوقف وتتراكم الفوائد الصحية عبر السنوات مهما كان عمر المدخن.",
   "key_points": [
     "يقتل التبغ أكثر من 7 ملايين شخص سنوياً، ويتسبب التدخين السلبي في أكثر من 1.6 مليون وفاة مبكرة كل عام.",
@@ -45,5 +43,21 @@
     "يبدأ الجسم بالاستفادة بعد 20 دقيقة فقط من الإقلاع عن التدخين، وتقل المخاطر الصحية تدريجياً مع مرور الوقت.",
     "تؤكد منظمة الصحة العالمية أن الاستشارة والأدوية تضاعف فرص نجاح الإقلاع أكثر من مرتين."
   ],
-  "photo_checked": "2026-12-17T16:51:43.750Z"
+  "photo_checked": "2026-12-17T16:51:43.750Z",
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/8a48471035b39a.webp",
+    "wide": "assets/photos/8a48471035b39a-wbdab.webp",
+    "name": {
+      "ar": "علبة سجائر تحمل تحذيراً صحياً مصوراً حول مخاطر التدخين.",
+      "en": "A cigarette pack displaying a graphic health warning about smoking risks.",
+      "fr": "Un paquet de cigarettes affichant un avertissement sanitaire sur les risques du tabagisme."
+    },
+    "title": "Asian cigarette warning label (4284637224).jpg",
+    "author": "eric molina from New York City, United States",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Asian_cigarette_warning_label_(4284637224).jpg",
+    "year": 2009
+  }
 }
