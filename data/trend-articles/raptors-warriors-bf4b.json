@@ -66,67 +66,22 @@
       "publisher": "Sports Illustrated"
     }
   ],
-  "image": "assets/photos/df248895fd031e-w03a0.webp",
+  "image": "assets/photos/2da73702d9e683-w9502.webp",
   "news": "https://www.msn.com/es-mx/noticias/otras/stephen-curry-juega-hoy-esperan-su-regreso-en-warriors-vs-raptors/ar-AA2jTHmW",
-  "photo_checked": "2026-12-19T05:53:12.287Z",
-  "photos": [
-    {
-      "file": "assets/photos/df248895fd031e.webp",
-      "wide": "assets/photos/df248895fd031e-w03a0.webp",
-      "name": {
-        "en": "Stephen Curry",
-        "ar": "ستيفن كاري",
-        "fr": "Stephen Curry"
-      },
-      "id": "Q352159",
-      "title": "Stephen Curry Shooting (cropped) (cropped).jpg",
-      "author": "Cyrus Saatsaz",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
-      "year": 2017
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/2da73702d9e683.webp",
+    "wide": "assets/photos/2da73702d9e683-w9502.webp",
+    "name": {
+      "ar": "ستيفن كاري يستعد لمباراة في كرة السلة.",
+      "en": "Stephen Curry practicing before a basketball game.",
+      "fr": "Stephen Curry s'entraîne avant un match de basket-ball."
     },
-    {
-      "file": "assets/photos/df148ba18ceed4.webp",
-      "wide": "assets/photos/df148ba18ceed4-wcf1c.webp",
-      "name": {
-        "en": "Jimmy Butler",
-        "ar": "جيمي بتلر",
-        "fr": "Jimmy Butler"
-      },
-      "id": "Q498348",
-      "title": "CES 2026 - Jimmy Butler 01 (cropped).jpg",
-      "author": "Xuthoria",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:CES_2026_-_Jimmy_Butler_01_(cropped).jpg",
-      "year": 2026,
-      "team": {
-        "en": "Golden State Warriors",
-        "ar": "غولدن ستايت ووريورز",
-        "fr": "Warriors de Golden State"
-      }
-    },
-    {
-      "file": "assets/photos/d11a223695adb2.webp",
-      "wide": "assets/photos/d11a223695adb2-w05fb.webp",
-      "name": {
-        "en": "Kawhi Leonard",
-        "ar": "كاواي ليونارد",
-        "fr": "Kawhi Leonard"
-      },
-      "id": "Q926248",
-      "title": "1 kawhi leonard 2019 (cropped).jpg",
-      "author": "Chensiyuan",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:1_kawhi_leonard_2019_(cropped).jpg",
-      "year": 2019,
-      "team": {
-        "en": "Toronto Raptors",
-        "ar": "تورنتو رابتورز",
-        "fr": "Raptors de Toronto"
-      }
-    }
-  ]
+    "title": "Golden State Warriors Point Guard Stephen Curry 01.jpg",
+    "author": "Cyrus Saatsaz",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Golden_State_Warriors_Point_Guard_Stephen_Curry_01.jpg",
+    "year": 2017
+  }
 }

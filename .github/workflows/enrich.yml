@@ -40,10 +40,6 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
-      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-      HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -54,7 +50,7 @@ jobs:
         run: |
           command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true
           node scripts/complete-articles.mjs --max 6 || true
-          node scripts/illustrate.mjs --missing --max 4 || true
+          node scripts/illustrate.mjs --missing --max 6 --minutes 5 || true
           node scripts/photos.mjs --max 20 --minutes 4 || true
           node scripts/translate-articles.mjs --max 6 --only en,fr || true
       - name: Save and publish again

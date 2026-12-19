@@ -289,6 +289,23 @@
     });
   });
 
+  // ---------- visit counter (totals only: no cookie, no identifier, nothing about the reader) ----------
+  // The owner's own device is left out: opening the site once with #owner-device marks this browser.
+  (function () {
+    if (location.hash === '#owner-device') { set('owner', '1'); try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+    var host = body.getAttribute('data-host');
+    if (!host || location.hostname.replace(/^www\./, '') !== host || get('owner') || navigator.webdriver || /bot|crawl|spider|slurp|mediapartners|lighthouse|inspectiontool|headless|preview/i.test(navigator.userAgent)) return;
+    var hit = function (k) { try { fetch('https://abacus.jasoncameron.dev/hit/rahamtallah-site/' + k, { keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(function () {}); } catch (e) {} };
+    var count = function () {
+      var day = new Date().toISOString().slice(0, 10), first = false;
+      try { first = !sessionStorage.getItem('seen'); sessionStorage.setItem('seen', '1'); } catch (e) {}
+      hit('views-total'); hit('views-' + day);
+      if (first) { hit('visits-total'); hit('visits-' + day); }
+    };
+    // a page prepared in advance counts only when it is really opened
+    if (document.prerendering) document.addEventListener('prerenderingchange', count, { once: true }); else count();
+  })();
+
   // ---------- consent: asked on the first visit, again after 6 months or when the text changes (CV) ----------
   // Nothing optional runs before a choice. The choice is passed on to Google as Consent Mode v2 signals.
   var CV = 2, ck = $('#cookie'), opts = $('.ck-opts'), choice = null;

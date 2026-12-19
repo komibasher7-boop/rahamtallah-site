@@ -134,7 +134,7 @@ const S = {
   ckStats: ['قياس الزيارات', 'Visit statistics', 'Statistiques de visite'], ckStatsD: ['أرقام مجمّعة تساعدنا على تحسين الموقع.', 'Aggregated numbers that help us improve the site.', 'Des chiffres agrégés qui nous aident à améliorer le site.'],
   ckAlways: ['دائماً', 'Always on', 'Toujours actifs'],
   adLabel: ['إعلان', 'Advertisement', 'Publicité'],
-  photo: ['الصورة', 'Photo', 'Photo'], archive: ['أرشيف', 'archive', 'archives'],
+  photo: ['الصورة', 'Photo', 'Photo'], archPhoto: ['صورة أرشيفية', 'File photo', 'Photo d’archives'], archive: ['أرشيف', 'archive', 'archives'],
   abwTitle: ['يبدو أنك تستخدم مانع إعلانات', 'It looks like you are using an ad blocker', 'Il semble que vous utilisiez un bloqueur de publicités'],
   abwText: ['الإعلانات هي ما يموّل هذا الموقع ويبقيه مجانياً للجميع. لمتابعة التصفح، أوقف مانع الإعلانات لهذا الموقع ثم أعد التحميل.', 'Ads are what keep this site running and free for everyone. To keep browsing, turn off your ad blocker for this site, then reload.', 'Les publicités financent ce site et le gardent gratuit pour tous. Pour continuer, désactivez votre bloqueur pour ce site, puis rechargez.'],
   abw1: ['اضغط أيقونة مانع الإعلانات في متصفحك.', 'Tap your ad blocker icon in the browser.', 'Touchez l’icône de votre bloqueur dans le navigateur.'],
@@ -228,7 +228,7 @@ function coverSvg(a) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720"><defs><filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="80"/></filter><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="hsl(${h} 70% 24%)"/><stop offset="1" stop-color="hsl(${(h + 60) % 360} 70% 12%)"/></linearGradient></defs><rect width="1280" height="720" fill="url(#g)"/><g filter="url(#b)">${blobs}</g></svg>`;
 }
 /** Photo credit when the cover is a real photograph (scripts/photos.mjs). */
-const coverPhoto = (a) => (a.photos || []).find((p) => p.wide === a.image || p.file === a.image) || null;
+const coverPhoto = (a) => [...(a.photos || []), ...(a.archive ? [a.archive] : [])].find((p) => p.wide === a.image || p.file === a.image) || null;
 const isLocal = (x) => Boolean(x) && !/^https?:/.test(x);
 // lighter copies for phones (made at build time when cwebp is there)
 const smallCache = new Map();
@@ -244,7 +244,7 @@ function small(rel) {
   return smallCache.get(rel);
 }
 const srcset = (rel, sizes) => { const s = small(rel); return s ? ` srcset="${ua(s)} 640w, ${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w" sizes="${sizes}"` : ''; };
-const credit = (p) => `${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`;
+const credit = (p) => `${p.archive ? `<b>${T('archPhoto')}</b> · ` : ''}${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`;
 /** Main picture of a page: a tall portrait is shown whole on a blurred copy of itself. */
 function figure(a, alt) {
   const p = coverPhoto(a);
@@ -369,7 +369,7 @@ const CSP = [
   `script-src 'self' 'inline-speculation-rules'${ADS ? " 'unsafe-inline' 'unsafe-eval' https:" : ''}`,
   `style-src 'self' 'unsafe-inline'${ADS ? ' https:' : ''}`, `img-src 'self' https: data:${ADS ? ' blob:' : ''}`, `font-src 'self'${ADS ? ' https: data:' : ''}`,
   ...(ADS ? ["media-src 'self' https: blob:", "worker-src 'self' blob:"] : []),
-  `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net${COMMUNITY ? ' ' + new URL(COMMUNITY.url).origin : ''}${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
+  `connect-src 'self' https://clients5.google.com https://api.mymemory.translated.net https://abacus.jasoncameron.dev${COMMUNITY ? ' ' + new URL(COMMUNITY.url).origin : ''}${ADS ? ' https:' : ''}`, `frame-src ${ADS ? 'https:' : "'none'"}`,
   "object-src 'none'", "base-uri 'self'", "form-action 'self'", 'upgrade-insecure-requests',
 ].join('; ');
 const VER = {};
@@ -420,7 +420,7 @@ ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2'
 <script type="speculationrules">{"${ADS ? 'prefetch' : 'prerender'}":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}}]},"eagerness":"moderate"}${ADS ? ',' : '],"prefetch":['}{"urls":${JSON.stringify(NAV.map(([h]) => u(h)))},"eagerness":"eager"}]}</script>
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
-<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
+<body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${cfg.domain ? ` data-host="${esc(cfg.domain)}"` : ''}${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>

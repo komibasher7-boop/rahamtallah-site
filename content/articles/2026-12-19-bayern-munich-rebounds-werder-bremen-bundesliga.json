@@ -69,7 +69,7 @@
       "year": 2026
     }
   ],
-  "image": "assets/stories/2026-12-19-bayern-munich-rebounds-werder-bremen-bundesliga.webp",
+  "image": "assets/photos/decfc517cbbbe3-w7a65.webp",
   "kind": "story",
   "summary": "نجح بايرن ميونخ في إيقاف نزيف نتائجه السلبية بفوز مستحق على ضيفه فيردر بريمن بهدفين دون رد في افتتاح الجولة الرابعة عشرة من الدوري الألماني، مستفيداً من هدفي لويس دياز ودايوت أوباميكانو. ويضع هذا الانتصار الفريق البافاري على بُعد نقطة واحدة مؤقتاً من المتصدر بوروسيا دورتموند قبل التوقف الشتوي، وسط رقم تهديفي تاريخي وتغييرات فنية لافتة من المدرب فنسنت كومباني.",
   "key_points": [
@@ -80,6 +80,20 @@
     "تتجه الأنظار إلى مواجهة دورتموند أمام لايبزيغ السبت لمعرفة الفارق النهائي في الصدارة قبل استئناف المنافسات بعد العطلة."
   ],
   "verified": 6,
-  "image_prompt": "Dayot Upamecano celebrates a powerful header goal on the pitch at the Allianz Arena in Munich during a night match. The stadium is illuminated by bright floodlights, casting a vibrant glow on the lush green grass. Anonymous Bayern Munich players in red kits gather to celebrate, while the atmosphere is tense and competitive. The scene captures a professional Bundesliga match in mid-winter, emphasizing the high-energy spirit of the game under the stadium lights.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/decfc517cbbbe3.webp",
+    "wide": "assets/photos/decfc517cbbbe3-w7a65.webp",
+    "name": {
+      "ar": "ملعب أليانز أرينا في ميونخ، ألمانيا.",
+      "en": "Allianz Arena stadium in Munich, Germany.",
+      "fr": "Stade Allianz Arena à Munich, Allemagne."
+    },
+    "title": "Allianz arena daylight Richard Bartz.jpg",
+    "author": "Richard Bartz , Munich aka Makro Freak",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "source": "https://commons.wikimedia.org/wiki/File:Allianz_arena_daylight_Richard_Bartz.jpg",
+    "year": 2008
+  }
 }

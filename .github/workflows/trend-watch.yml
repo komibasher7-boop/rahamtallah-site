@@ -39,10 +39,6 @@ jobs:
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
-      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
-      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
-      HF_TOKEN: ${{ secrets.HF_TOKEN }}
-      POLLINATIONS_KEY: ${{ secrets.POLLINATIONS_KEY }}
       GH_TOKEN: ${{ github.token }}
       GITHUB_TOKEN: ${{ github.token }}
       LIVE_PUBLISH: '1'
@@ -63,8 +59,14 @@ jobs:
         run: |
           command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true
           node scripts/research-stories.mjs --trends --trend-articles 4
+      - name: Real photos still missing
+        timeout-minutes: 8
+        continue-on-error: true
+        run: |
+          command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true
+          node scripts/illustrate.mjs --missing --max 6 --minutes 6 || true
       - name: Save and publish
-        if: always() && steps.watch.outputs.run == '1'
+        if: always()
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"

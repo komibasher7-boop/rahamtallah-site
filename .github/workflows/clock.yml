@@ -1,0 +1,55 @@
+name: Clock
+
+# Keeps the site publishing by itself day and night, even when the phone sleeps. GitHub's own timers are often
+# hours late, so this one re-arms itself: it waits 20 minutes in the "clock" environment (a wait timer, no machine
+# running), starts what is due, then starts the next round. The hourly schedule only restarts a broken chain.
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: clock
+  cancel-in-progress: false
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: clock
+    steps:
+      - run: echo "20 minutes passed"
+
+  tick:
+    needs: wait
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write     # starts the other workflows and the next round
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start what is due
+        continue-on-error: true
+        run: |
+          BEAT="${{ vars.RB27_BEAT }}"; NOW=$(date +%s)
+          if [ -n "$BEAT" ] && [ $((NOW - BEAT)) -lt 2700 ]; then echo "the phone does the work (seen $(( (NOW - BEAT) / 60 )) min ago)"; exit 0; fi
+          for w in site.yml trend-watch.yml; do for s in in_progress queued; do
+            [ "$(gh run list -w $w -s $s -L 1 --json databaseId -q length)" = 0 ] || { echo "$w is already running"; exit 0; }
+          done; done
+          LAST=$(gh api "repos/$GH_REPO/contents/data/research-state.json" -H 'Accept: application/vnd.github.raw+json' | jq -r '.lastRun // empty')
+          AGE=$(( NOW - $(date -d "${LAST:-1970-01-01}" +%s) ))
+          if [ "$AGE" -gt 10500 ]; then echo "full newsroom"; gh workflow run site.yml --ref main; else echo "trend watch"; gh workflow run trend-watch.yml --ref main; fi
+      - name: Next round
+        if: always()
+        run: |
+          # without its wait timer the chain would spin: only re-arm after a real wait
+          AGE=$(( $(date +%s) - $(date -d "$(gh run view "$GITHUB_RUN_ID" --json createdAt -q .createdAt)" +%s) ))
+          [ "$AGE" -ge 900 ] || { echo "only ${AGE}s waited: the hourly schedule will start the next round"; exit 0; }
+          for i in 1 2 3 4 5; do gh workflow run clock.yml --ref main && exit 0; sleep 10; done; exit 1

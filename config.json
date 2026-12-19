@@ -245,12 +245,9 @@
     }
   ],
   "storiesPerRun": 3,
-  "researchRunsPerDay": 2,
+  "researchRunsPerDay": 8,
+  "researchGapHours": 2.5,
   "minSources": 3,
-  "imageModels": [
-    "gemini-3.1-flash-image",
-    "gemini-2.5-flash-image"
-  ],
   "sections": {
     "sudan": {
       "feeds": [

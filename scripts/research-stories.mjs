@@ -3,15 +3,15 @@
 // 2. For each story, finds coverage from several independent publishers (Bing News + our feeds),
 //    actually downloads and reads the articles, and keeps the story only if >= minSources publishers confirm it.
 // 3. Gemini writes an ORIGINAL Arabic analysis from those texts only (summary, key points, full article),
-//    with the sources listed; a cover illustration is generated for each story.
+//    with the sources listed; each story gets a REAL photo (people: photos.mjs, places and events: archive.mjs), never an AI picture.
 // 4. Explains in one sentence why each top trend is rising, from the news attached to it.
 // Usage: node scripts/research-stories.mjs [--stories 3] [--force]   (GEMINI_API_KEY or GEMINI_API_KEYS=a,b,c)
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { renderImage, scenePrompt } from './illustrate.mjs';
+import { attachArchive } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, newsroomPause } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -20,7 +20,6 @@ const args = process.argv.slice(2);
 const WANT = Number(args.includes('--stories') ? args[args.indexOf('--stories') + 1] : cfg.storiesPerRun || 3);
 const force = args.includes('--force');
 const MODELS = cfg.geminiModels || ['gemini-3.5-flash', 'gemini-flash-latest', 'gemini-3.5-flash-lite'];
-const IMAGE_MODELS = cfg.imageModels || ['gemini-3.1-flash-image', 'gemini-2.5-flash-image'];
 const MIN_SOURCES = cfg.minSources || 3;
 const STATE = path.join(DATA, 'research-state.json');
 const state = readJson(STATE, {});
@@ -28,7 +27,11 @@ const CATS = ['tech', 'world', 'business', 'science', 'culture', 'sports', 'heal
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const log = (...a) => console.log(...a);
 
-if (!force && !args.includes('--illustrate') && !args.includes('--trends') && state.day === today() && (state.runs || 0) >= (cfg.researchRunsPerDay || 2)) { log('Research already done twice today.'); process.exit(0); }
+// The daily allowance is spread over the day: a minimum gap between two runs, so a burst just after midnight cannot use it all up.
+if (!force && !args.includes('--trends')) {
+  const why = newsroomPause(state, cfg);
+  if (why) { log(why); process.exit(0); }
+}
 
 // ---------- Gemini (rotates keys and models; no search tool needed) ----------
 const dead = new Set();
@@ -115,21 +118,6 @@ async function gatherSources(story, max = 6) {
     if (out.length >= max) break;
   }
   return out;
-}
-
-// ---------- images ----------
-// Faithful photo-style cover, light WebP (shared with the phone app and the push workflow).
-const makeImage = (prompt, slug) => renderImage(prompt, slug);
-
-// --illustrate: only (re)make missing illustrations for existing stories
-if (args.includes('--illustrate')) {
-  for (const a of listArticles().filter((x) => args.includes('--all') || !x.image || !fs.existsSync(path.join(ROOT, x.image)))) {
-    let prompt = a.image_prompt || '';
-    if (!prompt) prompt = await scenePrompt(a);
-    const img = await makeImage(prompt, a.slug);
-    if (img) { const f = path.join(ROOT, 'content', 'articles', `${a.slug}.json`); writeJson(f, { ...readJson(f, {}), image: img }); log(`  ✓ ${a.slug}`); }
-  }
-  process.exit(0);
 }
 
 // ---------- 1. pick stories + explain trends ----------
@@ -265,7 +253,9 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       });
       n++;
       log(`    ✓ ${slug}`);
-      try { await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
+      let real = false;
+      try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
+      if (!real && !readJson(file, {}).image) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
@@ -290,7 +280,7 @@ Write an ORIGINAL Arabic analysis for Arab readers. Rules:
 
 ${sources.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${x.text}`).join('\n\n')}
 
-Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"image_prompt":"English description (60-110 words) of ONE photograph showing exactly this story: the real subject, specific place, exact objects or technology, the action, time of day and mood; no readable text, no logos, no recognizable real person (people only as anonymous figures)","photo_subjects":[]}
+Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"photo_subjects":[]}
 
 ${SUBJECT_RULES}`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
@@ -298,20 +288,20 @@ ${SUBJECT_RULES}`);
     const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });
     const file = path.join(ROOT, 'content', 'articles', `${saved.slug}.json`);
     const full = readJson(file, {});
-    // a story about people or teams shows their real photo; any other story gets an illustration
+    // a story about people or teams shows their real photo; any other story a real archive photo
     log('  … picture');
     let real = false;
     try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`  · photos: ${e.message}`); }
     Object.assign(full, readJson(file, {}));
-    const image = real ? full.image : await makeImage(a.image_prompt || s.topic, saved.slug);
     Object.assign(full, {
       kind: 'story', summary: clip(stripHtml(a.summary || ''), 420),
       key_points: (a.key_points || []).map((p) => clip(stripHtml(p), 220)).filter(Boolean).slice(0, 5),
-      verified: cited.length, image, image_prompt: clip(stripHtml(a.image_prompt || ''), 400),
+      verified: cited.length,
     });
     writeJson(file, full);
+    if (!real) { try { real = await attachArchive(file); } catch (e) { log(`  · archive: ${e.message}`); } }
     written++;
-    log(`  ✓ ${full.title} — ${cited.length} sources${image ? ', illustrated' : ''}`);
+    log(`  ✓ ${full.title} — ${cited.length} sources${real ? ', real photo' : ', photo at the next check'}`);
     livePublish(`Newsroom: ${clip(full.title, 50)}`);
   } catch (e) { log(`  ✗ ${e.message}`); }
   await sleep(2000);

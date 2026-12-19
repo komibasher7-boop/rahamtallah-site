@@ -3,7 +3,7 @@
 // 2. Wikidata confirms the identity; for a team, it gives the team's current best-known players.
 // 3. Wikimedia Commons gives photos with a free licence; Gemini looks at the candidates and picks the clearest.
 // 4. Saved as light WebP in assets/photos/ with author, licence and link (always credited on the page).
-// A real person is never drawn by AI: no suitable photo → the caller falls back to an anonymous illustration.
+// No picture is ever made by AI: without a suitable portrait, scripts/archive.mjs finds a real archive photo of the place or event.
 // Usage: node scripts/photos.mjs [--max 12] [--minutes 10] [--slug <slug>] [--force] [--dry]   (GEMINI_API_KEY or GEMINI_API_KEYS=a,b,c)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -31,7 +31,7 @@ export const SUBJECT_RULES = `"photo_subjects": up to 4 public subjects whose PH
 
 // ---------- Gemini ----------
 const dead = new Set(), busy = new Set();
-async function gemini(parts) {
+export async function gemini(parts) {
   for (const model of MODELS) for (const key of KEYS()) {
     if (busy.has(model) || dead.has(`${key}|${model}`)) continue;
     try {
@@ -50,7 +50,7 @@ async function gemini(parts) {
 }
 
 const textOf = (v) => (typeof v === 'string' ? v : v?.en || v?.ar || '');
-const asArticle = (a) => ({ title: textOf(a.title), summary: textOf(a.summary) || textOf(a.description), body: clip(stripHtml(textOf(a.body)).replace(/\s+/g, ' '), 2200) });
+export const asArticle = (a) => ({ title: textOf(a.title), summary: textOf(a.summary) || textOf(a.description), body: clip(stripHtml(textOf(a.body)).replace(/\s+/g, ' '), 2200) });
 
 /** Subjects of several articles in one request → array of arrays. */
 export async function findSubjects(list) {
@@ -64,7 +64,7 @@ export const cleanSubjects = (l) => (Array.isArray(l) ? l : []).filter((s) => s 
 // service asks to slow down (429) everybody waits.
 const line = { data: { next: 0, gap: 900 }, file: { next: 0, gap: 250 } };
 async function turn(q) { for (;;) { const now = Date.now(); if (now >= q.next) { q.next = now + q.gap; return; } await sleep(q.next - now + 5); } }
-async function wiki(url, { accept = 'application/json', timeout = 25000 } = {}) {
+export async function wiki(url, { accept = 'application/json', timeout = 25000 } = {}) {
   const host = new URL(url).hostname, q = host.startsWith('upload.') ? line.file : line.data;
   for (let i = 0; ; i++) {
     await turn(q);
@@ -134,7 +134,7 @@ async function squad(teamId, n = 4) {
   return [...new Set((j.results?.bindings || []).map((b) => b.p.value.split('/').pop()))].slice(0, n);
 }
 
-const FREE = /^(cc0|cc[ -]by([ -]sa)?([ -]\d|$)|public domain|pd\b|no restrictions)/i;
+export const FREE = /^(cc0|cc[ -]by([ -]sa)?([ -]\d|$)|public domain|pd\b|no restrictions)/i;
 const STATUE = /\b(statue|sculpt\w*|bust|bronze|monument|memorial|wax|mural|figurine|cosplay\w*|impersonator|lookalike)\b/i;
 const NOT_PHOTO = /signature|autogra|logo|statue|wax|mural|graffiti|jersey|shirt|trophy|grave|plaque|poster|painting|drawing|cartoon|caricature|puppet|mugshot|mug shot|deepfake|ai[- ]generated|map|stamp|banner|protest|\.(svg|gif|tiff?|webm|pdf)$/i;
 
@@ -185,7 +185,7 @@ async function look(groups, article) {
   return (await gemini(parts)).picks || [];
 }
 
-const webp = (src, out, args) => { execFileSync('cwebp', ['-quiet', '-q', '80', '-m', '6', '-sharp_yuv', ...args, src, '-o', out]); return fs.statSync(out).size > 4000; };
+export const webp = (src, out, args) => { execFileSync('cwebp', ['-quiet', '-q', '80', '-m', '6', '-sharp_yuv', ...args, src, '-o', out]); return fs.statSync(out).size > 4000; };
 
 /** Face box [ymin,xmin,ymax,xmax] 0-1000 → checked numbers; null when there is no face big enough for a news picture. */
 export function faceBox(b) {
@@ -203,7 +203,7 @@ export function cropWindow(w, h, f) {
   const want = head < mid && top + fh * 1.05 <= head + ch ? head : mid;   // …higher when the hair fits too
   return { x: Math.round(Math.min(w - cw, Math.max(0, cx - cw / 2))), y: Math.round(Math.min(h - ch, Math.max(0, want))), w: cw, h: ch };
 }
-const tag = (id, c) => `assets/photos/${id}-w${hash(Object.values(c).join(), 4)}.webp`;   // a new cut gets a new address
+export const tag = (id, c) => `assets/photos/${id}-w${hash(Object.values(c).join(), 4)}.webp`;   // a new cut gets a new address
 
 /** Downloads a photo → assets/photos/<id>.webp, plus a 16:9 version cut around the face for cards and sharing. */
 async function save(c, e, face) {
@@ -267,7 +267,7 @@ export async function photosFor(article, subjects, used = new Set()) {
 
 export function usedPhotos() {
   const all = [...listArticles(), ...(fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).map((f) => readJson(path.join(TA_DIR, f), {})) : [])];
-  return new Set(all.flatMap((a) => (a.photos || []).map((p) => p.title)));
+  return new Set(all.flatMap((a) => [...(a.photos || []), ...(a.archive ? [a.archive] : [])].map((p) => p.title)));
 }
 
 /** Finds and saves the photos of one article file; true when it now has a real cover. */
@@ -277,7 +277,7 @@ export async function attachPhotos(file, subjects, used = usedPhotos()) {
   const photos = subjects.length ? await photosFor(a, subjects, used) : [];
   const cur = readJson(file, a);
   if (photos.length || !photos.retry) cur.photo_checked = new Date().toISOString();   // otherwise the next run tries again
-  if (photos.length) { cur.photos = photos; cur.image = photos[0].wide; delete cur.image_ai; }
+  if (photos.length) { cur.photos = photos; cur.image = photos[0].wide; delete cur.image_ai; delete cur.image_prompt; delete cur.archive; }
   writeJson(file, cur);
   return photos.length > 0;
 }
@@ -285,7 +285,7 @@ export async function attachPhotos(file, subjects, used = usedPhotos()) {
 /** Deletes pictures no article uses any more. */
 export function prune() {
   const live = new Set();
-  const scan = (f) => { const a = readJson(f, {}); if (a.image) live.add(a.image); (a.photos || []).forEach((p) => live.add(p.file).add(p.wide)); };
+  const scan = (f) => { const a = readJson(f, {}); if (a.image) live.add(a.image); [...(a.photos || []), ...(a.archive ? [a.archive] : [])].forEach((p) => live.add(p.file).add(p.wide)); };
   for (const d of [ARTICLES, TA_DIR]) if (fs.existsSync(d)) fs.readdirSync(d).filter((f) => f.endsWith('.json')).forEach((f) => scan(path.join(d, f)));
   for (const dir of ['photos', 'stories']) {
     const abs = path.join(ROOT, 'assets', dir);

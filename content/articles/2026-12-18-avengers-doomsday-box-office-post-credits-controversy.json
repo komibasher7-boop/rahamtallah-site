@@ -101,7 +101,7 @@
       "year": 2026
     }
   ],
-  "image": "assets/stories/2026-12-18-avengers-doomsday-box-office-post-credits-controversy.webp",
+  "image": "assets/photos/ba6b4546d05d26-wd8f4.webp",
   "kind": "story",
   "summary": "حقق فيلم «أفنجرز: دومزداي» انطلاقة تجارية قياسية في أمريكا الشمالية والأسواق الدولية والعربية، بالتزامن مع منافسة شرسة أمام الجزء الثالث من «دون». في المقابل، أثار قرار ديزني حصر مشهد ما بعد الشارة في قاعات «إنفينيتي فيجن» موجة استياء جماهيرية، بالتوازي مع تراجع حاد في تقييمات النقاد، ما يضع استدامة زخمه التجاري أمام اختبار حاسم.",
   "key_points": [
@@ -111,6 +111,20 @@
     "أشعل حصر مشهد ما بعد الشارة في نحو 5500 شاشة «إنفينيتي فيجن» عالمياً غضباً واسعاً بين المشاهدين، وسط تضارب إعلامي حول مدة المشهد وتفاصيله."
   ],
   "verified": 6,
-  "image_prompt": "Anonymous audience members walk out of a brightly lit, high-end cinema hall under an 'Infinity Vision' sign after the credits roll. The atmosphere is tense and frustrated, with patrons captured from behind in a modern, luxury multiplex theater interior. The scene conveys a sense of collective dissatisfaction during a cold, winter night. The sleek, dark architectural design of the cinema lobby contrasts with the glowing digital displays showing movie schedules and ticket revenue statistics.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/ba6b4546d05d26.webp",
+    "wide": "assets/photos/ba6b4546d05d26-wd8f4.webp",
+    "name": {
+      "ar": "مقاعد صالة عرض سينمائية فارغة.",
+      "en": "Empty rows of cinema theater seats.",
+      "fr": "Rangées vides de sièges de salle de cinéma."
+    },
+    "title": "RZ Metro Movie Theater interior 2023-03 (3).jpg",
+    "author": "Razgrad",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:RZ_Metro_Movie_Theater_interior_2023-03_(3).jpg",
+    "year": 2023
+  }
 }

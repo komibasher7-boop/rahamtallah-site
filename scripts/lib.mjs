@@ -294,3 +294,14 @@ export function audienceLangs(a, max = 2) {
   const known = new Set((config().languages || []).map((l) => l.code));
   return homeLangs(a).filter((l) => known.has(l) && !SITE_LANGS.includes(l)).slice(0, max);
 }
+
+// ---------- newsroom rhythm ----------
+/** '' when the newsroom may research new stories now, else the reason to wait. */
+export function newsroomPause(state, cfg, now = Date.now()) {
+  const day = new Date(now).toISOString().slice(0, 10);
+  const perDay = cfg.researchRunsPerDay || 6, gapH = cfg.researchGapHours || 2.5;
+  if (state.day === day && (state.runs || 0) >= perDay) return `Research already done ${perDay} times today.`;
+  const since = (now - new Date(state.lastRun || 0)) / 3600e3;
+  if (since >= 0 && since < gapH) return `Last research ${since.toFixed(1)} h ago (every ${gapH} h).`;
+  return '';
+}
