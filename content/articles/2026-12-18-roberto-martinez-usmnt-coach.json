@@ -94,7 +94,7 @@
       }
     }
   ],
-  "image": "assets/stories/2026-12-18-roberto-martinez-usmnt-coach.webp",
+  "image": "assets/photos/0f2ba5cebbf06e-w0d6b.webp",
   "kind": "story",
   "summary": "بات المدرب الإسباني روبرتو مارتينيز قاب قوسين أو أدنى من تولي مهمة المدير الفني للمنتخب الأمريكي لكرة القدم. يأتي هذا القرار بعد رحيل الأرجنتيني ماوريسيو بوتشيتينو المفاجئ لتدريب مانشستر يونايتد، وسط تطلعات الاتحاد الأمريكي لتعزيز مشروعه الكروي استعداداً للاستحقاقات القادمة.",
   "key_points": [
@@ -104,6 +104,20 @@
     "تقارير تشير إلى تراجع مارتينيز عن وجهات أخرى مرتبطة به مثل المنتخب القطري."
   ],
   "verified": 6,
-  "image_prompt": "A professional soccer coach stands on the sidelines of an American stadium, observing a training session of anonymous players from behind. The setting is a state-of-the-art stadium in Atlanta, Georgia, during a crisp, clear afternoon with long shadows stretching across the pristine green pitch. The atmosphere is focused and strategic, capturing a moment of professional transition for the U.S. Men's National Team as they prepare for high-stakes international competitions with a new technical vision.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/0f2ba5cebbf06e.webp",
+    "wide": "assets/photos/0f2ba5cebbf06e-w0d6b.webp",
+    "name": {
+      "ar": "المدرب الإسباني روبرتو مارتينيز في صورة أرشيفية.",
+      "en": "Spanish coach Roberto Martinez in an archive photo.",
+      "fr": "L'entraîneur espagnol Roberto Martinez sur une photo d'archive."
+    },
+    "title": "Robert Martínez.jpg",
+    "author": "Joan Bové",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Robert_Mart%C3%ADnez.jpg",
+    "year": 2010
+  }
 }

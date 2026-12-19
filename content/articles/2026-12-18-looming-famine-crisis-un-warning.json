@@ -68,7 +68,7 @@
       "year": 2026
     }
   ],
-  "image": "assets/stories/2026-12-18-looming-famine-crisis-un-warning.webp",
+  "image": "assets/photos/1b8c4335118642-we3e9.webp",
   "kind": "story",
   "summary": "حذر خبراء الأمم المتحدة من تصاعد مخاطر المجاعة في السودان والقرن الأفريقي واليمن نتيجة الحروب والظروف المناخية القاسية. وتطالب المنظمة الدولية بتمويل عاجل وتدخل فوري لضمان وصول المساعدات الإنسانية التي تعيقها النزاعات والقيود الإدارية.",
   "key_points": [
@@ -78,6 +78,20 @@
     "النساء والأطفال هم الأكثر تضرراً، مع تعرضهم لمخاطر العنف والعمالة القسرية في ظل النزوح."
   ],
   "verified": 6,
-  "image_prompt": "An anonymous woman carries an empty metal bucket while walking through a dust-blown, makeshift displacement camp in rural Sudan during a harsh, scorching afternoon. In the background, rows of dilapidated tents made of tattered fabric and plastic tarps stand under a relentless, hazy sun. The atmosphere is heavy with desolation and urgent scarcity, capturing the somber reality of a humanitarian crisis where displaced families struggle to find basic sustenance amidst the dry, arid landscape.",
-  "image_ai": true
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/1b8c4335118642.webp",
+    "wide": "assets/photos/1b8c4335118642-we3e9.webp",
+    "name": {
+      "ar": "وزير بريطاني يتفقد عمليات الإغاثة الإنسانية في اليمن لتقييم الأزمة.",
+      "en": "British Minister inspects humanitarian relief operations in Yemen.",
+      "fr": "Un ministre britannique inspecte les opérations d'aide humanitaire au Yémen."
+    },
+    "title": "18 November 2025, Aden, Yemen. UK Minister for the Middle East, Hamish Falconer MP, visits Yemen - 8.jpg",
+    "author": "Foreign, Commonwealth & Development Office",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:18_November_2025,_Aden,_Yemen._UK_Minister_for_the_Middle_East,_Hamish_Falconer_MP,_visits_Yemen_-_8.jpg",
+    "year": 2025
+  }
 }
