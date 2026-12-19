@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T13:27:01.784Z",
+  "updated": "2026-12-19T13:46:49.227Z",
   "sudan": [
     {
       "id": "350e6fb5",
@@ -27,6 +27,15 @@
       "lang": "ar",
       "image": "https://www.dabangasudan.org/wp-content/uploads/2026/12/Screenshot_20261219_112610_X-300x201.jpg",
       "date": "2026-12-19T10:29:17.000Z"
+    },
+    {
+      "id": "2d6e96bc",
+      "title": "شبكة أطباء السودان تحذر من تدهور أوضاع أكثر من 5600 نازح في النيل الأزرق",
+      "link": "https://sana.sy/international/2669358/",
+      "source": "الوكالة العربية السورية للأنباء",
+      "lang": "ar",
+      "image": "http://www.bing.com/th?id=ONUT.5_ET-JIf7lNqBaWDR_rlBQ&pid=News",
+      "date": "2026-12-18T20:10:00.000Z"
     },
     {
       "id": "1e96362f",
@@ -128,13 +137,13 @@
       "date": "2026-12-18T09:42:00.000Z"
     },
     {
-      "id": "4fea77fc",
-      "title": "السودان يطلب من فيفا \"تأهلاً مباشراً واستثنائياً\" لكأس العالم 2030",
-      "link": "https://sports.asharq.com/football/126213/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B7%D9%84%D8%A8-%D9%85%D9%86-%D9%81%D9%8A%D9%81%D8%A7-%D8%AA%D8%A3%D9%87%D9%84%D8%A7-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A7-%D9%84%D9%83%D8%A3%D8%B3-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-2030/",
-      "source": "الشرق رياضة",
+      "id": "5a1a8531",
+      "title": "رسميًا.. السودان يطالب \"فيفا\" بالتأهل مباشرة لكأس العالم 2030",
+      "link": "https://www.eremnews.com/sports/egdzbee",
+      "source": "إرم نيوز",
       "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.jWpavqx1wXITxDYWQZA7DQ&pid=News",
-      "date": "2026-12-18T07:07:00.000Z"
+      "image": "http://www.bing.com/th?id=ONUT.nxZ07b9QsXcJVMeeTArBHw&pid=News",
+      "date": "2026-12-18T08:48:00.000Z"
     },
     {
       "id": "73bf203b",
@@ -625,6 +634,24 @@
   ],
   "sports": [
     {
+      "id": "c69e1364",
+      "title": "Philipp Köhn gardera le but de Monaco en Coupe de France contre le Riviera FC dimanche",
+      "link": "https://www.lequipe.fr/Football/Actualites/Philipp-kohn-gardera-le-but-de-monaco-en-coupe-de-france-contre-le-riviera-fc-dimanche/1752045#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-19T13:36:03.000Z"
+    },
+    {
+      "id": "ce291a86",
+      "title": "Funeral home worker Sevada aiming to shock Littler",
+      "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "lang": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a19/live/4a57c9d0-fbac-11f1-9e45-9b61e08bd868.jpg",
+      "date": "2026-12-19T13:30:33.000Z"
+    },
+    {
       "id": "5032ec2d",
       "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
       "link": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
@@ -677,6 +704,15 @@
       "lang": "en",
       "image": "",
       "date": "2026-12-19T13:17:16.000Z"
+    },
+    {
+      "id": "89d4792b",
+      "title": "« Une expérience de malade » : l'incroyable première sélection de Prunelle Kingue en demi-finales de l'Euro contre la Norvège",
+      "link": "https://www.lequipe.fr/Handball/Actualites/-une-experience-de-malade-l-incroyable-premiere-selection-de-prunelle-kingue-en-demi-finales-de-l-euro-contre-la-norvege/1752044#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-jpg/prunelle-kingue-ici-au-cote-d-alicia-toublanc-et-de-laura-schneider-a-ete-appelee-a-peine-deux-jours-avant-la-demi-finale-s-mantey-l-equipe/1500000002679607/121:83,1898:1268-828-552-75/77308.jpg",
+      "date": "2026-12-19T13:16:34.000Z"
     },
     {
       "id": "6ac574b4",
@@ -1316,33 +1352,6 @@
       "lang": "fr",
       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
       "date": "2026-12-19T05:51:00.000Z"
-    },
-    {
-      "id": "abe89040",
-      "title": "Vidéo : le résumé de San Antonio Spurs - Chicago Bulls (107-111)",
-      "link": "https://www.lequipe.fr/Basket/Video/Nba-video-le-resume-de-san-antonio-spurs-chicago-bulls-107-111/20247979#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-19T05:46:00.000Z"
-    },
-    {
-      "id": "c5b71e4b",
-      "title": "Sixième défaite de la saison régulière pour les San Antonio Spurs, surpris à domicile par les Chicago Bulls",
-      "link": "https://www.lequipe.fr/Basket/Actualites/Sixieme-defaite-de-la-saison-reguliere-pour-les-san-antonio-spurs-surpris-a-domicile-par-les-chicago-bulls/1751998#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-19T05:44:16.000Z"
-    },
-    {
-      "id": "1a20cd7f",
-      "title": "Russell tosses 4 TDs as Tide put bow on season with Gasparilla Bowl win",
-      "link": "https://www.espn.com/college-football/story/_/id/50821728/keelon-russell-alabama-beat-cincinnati-gasparilla-bowl",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-19T05:40:21.000Z"
     }
   ]
 }
