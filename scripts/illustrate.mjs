@@ -2,7 +2,7 @@
 // 1. Gemini reads the article (title, summary, key points, body) and writes a precise English scene prompt.
 // 2. Image: Gemini → Cloudflare FLUX → Hugging Face FLUX → Pollinations (key) → free Pollinations (optional keys:
 //    GEMINI_API_KEY(S), CF_ACCOUNT_ID + CF_API_TOKEN, HF_TOKEN, POLLINATIONS_KEY).
-// 3. cwebp: 1280 px wide, 16:9, quality tuned to stay light (~80–200 KB).
+// 3. cwebp: always 1280 px wide (Google Discover needs ≥1200), 16:9, quality tuned to stay light (~80–200 KB).
 // Usage:
 //   node scripts/illustrate.mjs --slug <slug> [--force] [--hint "extra wish"] [--prompt "ready scene"]   one article
 //   node scripts/illustrate.mjs --missing [--max 4]                            every article without an image
@@ -80,7 +80,7 @@ function toWebp(buf, out, cropBottom = 0) {
     const d = dims(buf);
     const crop = d && cropBottom ? ['-crop', '0', '0', String(d[0]), String(Math.floor(d[1] * (1 - cropBottom)))] : [];
     for (const q of ['82', '72', '62']) {   // stay light: retry with a lower quality while over 220 KB
-      execFileSync('cwebp', ['-quiet', '-q', q, '-m', '6', '-sharp_yuv', ...crop, ...(d && d[0] < 1280 ? [] : ['-resize', '1280', '0']), tmp, '-o', out]);
+      execFileSync('cwebp', ['-quiet', '-q', q, '-m', '6', '-sharp_yuv', ...crop, '-resize', '1280', '0', tmp, '-o', out]);
       if (fs.statSync(out).size <= 220 * 1024) break;
     }
     fs.rmSync(tmp, { force: true });
@@ -93,6 +93,19 @@ const env = (k) => String(process.env[k] || '').trim();
 
 /** Image engines in order of quality; each returns a Buffer (PNG/JPEG) or null. Keys are optional. */
 const ENGINES = [
+  {
+    // Nano Banana through the phone's rb27 bridge (agy, included in the owner's Pro plan): best quality, ≥1344 px
+    name: 'nano-banana', ready: () => Boolean(env('RB27_URL')),
+    async run(full) {
+      const r = await fetch(`${env('RB27_URL').replace(/\/$/, '')}/api/image`, {
+        method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Site-Token': env('RB27_TOKEN') },
+        body: JSON.stringify({ prompt: full.slice(0, 2500) }), signal: AbortSignal.timeout(330000),
+      });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.image) { say(`  · nano-banana: ${j.error || `HTTP ${r.status}`}`); return null; }
+      return Buffer.from(j.image, 'base64');
+    },
+  },
   {
     name: 'gemini', ready: () => KEYS().length > 0,
     async run(full) {
