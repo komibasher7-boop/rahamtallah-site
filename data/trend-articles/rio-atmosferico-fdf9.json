@@ -87,7 +87,23 @@
       "publisher": "El Heraldo de México"
     }
   ],
-  "image": "",
+  "image": "assets/photos/ee4b6cbc6c98a7-w9502.webp",
   "news": "https://www.elfinanciero.com.mx/nacional/2026/12/18/que-es-un-rio-atmosferico-el-fenomeno-que-empapara-a-mexico-el-fin-de-semana/",
-  "photo_checked": "2026-12-18T22:39:55.709Z"
+  "photo_checked": "2026-12-18T22:39:55.709Z",
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/ee4b6cbc6c98a7.webp",
+    "wide": "assets/photos/ee4b6cbc6c98a7-w9502.webp",
+    "name": {
+      "ar": "صورة قمر صناعي تظهر أنظمة الطقس المتقلبة فوق المكسيك.",
+      "en": "Satellite image showing turbulent weather systems over Mexico.",
+      "fr": "Image satellite montrant des systèmes météorologiques turbulents au-dessus du Mexique."
+    },
+    "title": "Remnants of Lorena Impact Northwestern Mexico (CIRA 2025-09-05).png",
+    "author": "GOES imagery: CSU/CIRA & NOAA",
+    "license": "Public domain",
+    "license_url": "",
+    "source": "https://commons.wikimedia.org/wiki/File:Remnants_of_Lorena_Impact_Northwestern_Mexico_(CIRA_2025-09-05).png",
+    "year": 2025
+  }
 }

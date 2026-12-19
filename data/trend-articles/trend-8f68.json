@@ -59,7 +59,23 @@
       "publisher": "موقع يمنات الأخباري"
     }
   ],
-  "image": "",
+  "image": "assets/photos/acd8de79363b21-w9502.webp",
   "news": "https://yemenat.net/archives/433641",
-  "photo_checked": "2026-12-19T07:07:05.322Z"
+  "photo_checked": "2026-12-19T07:07:05.322Z",
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/acd8de79363b21.webp",
+    "wide": "assets/photos/acd8de79363b21-w9502.webp",
+    "name": {
+      "ar": "مدينة شبام التاريخية في حضرموت ليلاً.",
+      "en": "The historic city of Shibam in Hadhramaut at night.",
+      "fr": "La ville historique de Shibam à Hadhramaut la nuit."
+    },
+    "title": "شبام حضرموت منهاتن الصحراء.jpg",
+    "author": "BasilAlsaidiyemen",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:%D8%B4%D8%A8%D8%A7%D9%85_%D8%AD%D8%B6%D8%B1%D9%85%D9%88%D8%AA_%D9%85%D9%86%D9%87%D8%A7%D8%AA%D9%86_%D8%A7%D9%84%D8%B5%D8%AD%D8%B1%D8%A7%D8%A1.jpg",
+    "year": 2025
+  }
 }
