@@ -24,7 +24,7 @@ async function one(file, opts) {
   const a = readJson(file, {});
   [rel(file), a.archive.file, a.archive.wide].forEach((c) => changed.add(c));
   if (old && !/^https?:/.test(old) && old !== a.image) changed.add(old);
-  console.log(`    ✓ ${a.archive.name.en} — ${a.archive.author} / ${a.archive.license}`);
+  console.log(`    ✓ ${a.archive.related ? '[close] ' : ''}${a.archive.name.en} — ${a.archive.author} / ${a.archive.license}`);
 }
 
 if (val('--slug')) {
@@ -33,7 +33,8 @@ if (val('--slug')) {
   if (args.includes('--force') || needsPhoto(readJson(file, {}))) await one(file, { hint: val('--hint') });
 } else if (args.includes('--missing')) {
   const end = Date.now() + (Number(val('--minutes')) || 12) * 60000;
-  const todo = withoutPhoto().slice(0, Number(val('--max')) || 6);
+  const max = args.includes('--all') ? 1000 : (Number(val('--max')) || 6);
+  const todo = withoutPhoto({ articlesOnly: args.includes('--articles-only') }).slice(0, max);
   if (!todo.length) console.log('Every article has a real photo.');
   const used = usedPhotos();
   for (let i = 0; i < todo.length && Date.now() < end; i += 8) {
@@ -41,9 +42,9 @@ if (val('--slug')) {
     let queries;
     try { queries = await findQueries(batch.map((x) => x.a)); } catch (e) { failed += batch.length; console.log(`✗ searches: ${e.message}`); break; }
     const jobs = [...batch.entries()];
-    await Promise.all([1, 2, 3].map(async () => { for (let j; Date.now() < end && (j = jobs.shift());) if (queries[j[0]].length) await one(j[1].f, { queries: queries[j[0]], used }); }));
+    await Promise.all([1, 2].map(async () => { for (let j; Date.now() < end && (j = jobs.shift());) if (queries[j[0]].length) await one(j[1].f, { queries: queries[j[0]], used }); }));
   }
-} else { console.log('Usage: illustrate.mjs --slug <slug> [--force] [--hint "…"] | --missing [--max N]'); process.exit(2); }
+} else { console.log('Usage: illustrate.mjs --slug <slug> [--force] [--hint "…"] | --missing [--max N | --all] [--articles-only]'); process.exit(2); }
 
 if (changed.size) prune();
 // last line = machine-readable result for the phone bridge

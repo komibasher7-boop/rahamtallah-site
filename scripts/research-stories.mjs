@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { attachArchive } from './archive.mjs';
+import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause } from './lib.mjs';
 
@@ -255,7 +255,7 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       log(`    ✓ ${slug}`);
       let real = false;
       try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
-      if (!real && !readJson(file, {}).image) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
+      if (!real && needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
       translateNow(slug);   // online in the language of its country from the first minute
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
@@ -300,7 +300,7 @@ ${SUBJECT_RULES}`);
       verified: cited.length,
     });
     writeJson(file, full);
-    if (!real) { try { real = await attachArchive(file); } catch (e) { log(`  · archive: ${e.message}`); } }
+    if (!real || needsPhoto(readJson(file, {}))) { try { real = await attachArchive(file); } catch (e) { log(`  · archive: ${e.message}`); } }
     written++;
     log(`  ✓ ${full.title} — ${cited.length} sources${real ? ', real photo' : ', photo at the next check'}`);
     translateNow(full.slug);
