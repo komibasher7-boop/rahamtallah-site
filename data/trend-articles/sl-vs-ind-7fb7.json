@@ -71,41 +71,30 @@
       "publisher": "timesnownews.com"
     }
   ],
-  "image": "assets/photos/2d7b9021c0df6a-wfed3.webp",
+  "image": "assets/photos/54e158296844ee-wefa4.webp",
   "news": "https://www.timesnownews.com/sports/cricket/india-vs-sri-lanka-live-score-latest-updates-3rd-odi-ind-vs-sl-match-scorecard-today-narendra-modi-stadium-liveblog-156697620",
-  "photo_checked": "2026-12-19T14:07:20.036Z",
+  "photo_checked": "2026-12-19T23:05:16.137Z",
   "photos": [
     {
-      "file": "assets/photos/2d7b9021c0df6a.webp",
-      "wide": "assets/photos/2d7b9021c0df6a-wfed3.webp",
+      "file": "assets/photos/54e158296844ee.webp",
+      "wide": "assets/photos/54e158296844ee-wefa4.webp",
       "name": {
-        "en": "Shubman Gill",
-        "ar": "شوبمان جيل",
-        "fr": "Shubman Gill"
+        "en": "Ishan Kishan",
+        "ar": "Ishan Kishan",
+        "fr": "Ishan Kishan"
       },
-      "id": "Q28840013",
-      "title": "Shubman Gill.jpg",
-      "author": "CRICKETNEXT",
+      "id": "Q21621705",
+      "title": "Ishan Kishan.jpg",
+      "author": "Tata Ipl 2022",
       "license": "CC BY 3.0",
       "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Shubman_Gill.jpg",
-      "year": 2019
-    },
-    {
-      "file": "assets/photos/8361eec067353d.webp",
-      "wide": "assets/photos/8361eec067353d-w4d55.webp",
-      "name": {
-        "en": "Virat Kohli",
-        "ar": "فيرات كوهلي",
-        "fr": "Virat Kohli"
-      },
-      "id": "Q213854",
-      "title": "Virat Kohli portrait.jpg",
-      "author": "Anand Anil",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
-      "year": 2017
+      "source": "https://commons.wikimedia.org/wiki/File:Ishan_Kishan.jpg",
+      "year": 2022,
+      "team": {
+        "en": "India national cricket team",
+        "ar": "منتخب الهند للكريكت",
+        "fr": "équipe d'Inde de cricket"
+      }
     }
   ]
 }
