@@ -323,7 +323,8 @@ html[dir=ltr] .prose{line-height:1.8}
 /* ads keep their place before they load, so the text never jumps */
 .ad{margin:28px auto;text-align:center;contain:layout;max-width:100%}
 .ad-l{display:block;margin-bottom:4px;font-size:.7rem;color:var(--muted)}
-.ad .adsbygoogle{display:block;min-height:280px}
+.ad .adsbygoogle{display:block;min-height:100px}
+.ad-articleEnd,.ad-home{min-height:250px}
 .ad:has([data-ad-status=unfilled]){display:none}
 .ad-demo{min-height:280px;border:2px dashed var(--line-2);border-radius:12px}
 

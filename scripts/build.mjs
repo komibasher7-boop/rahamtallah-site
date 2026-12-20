@@ -320,10 +320,15 @@ const I = {
 // the logo is the R; the rest of the name follows it, letter by letter
 const brand = (cls = '', size = 34, lazy = false) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><img class="spin" src="${ua('assets/logo.svg')}" width="${size}" height="${size}" alt=""${lazy ? ' loading="lazy"' : ''}><span class="wm" aria-hidden="true">ahamtallah</span></a>`;
 const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ...(apps.length ? [['apps/', 'apps']] : [])];
+const AD_FMT = {
+  article: 'style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid"',
+  list: 'style="display:block" data-ad-format="fluid" data-ad-layout-key="-c5+bq-5x-en+1d7"',
+};
 const ad = (slot) => {
   const id = ADS?.slots?.[slot] || (slot === 'articleEnd' ? ADS?.slots?.article : '');
   if (!id) return '';
-  return `<aside class="ad ad-${slot}" aria-label="${T('adLabel')}"><span class="ad-l">${T('adLabel')}</span>${PREVIEW ? '<div class="ad-demo"></div>' : `<ins class="adsbygoogle" data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(id)}" data-ad-format="auto" data-full-width-responsive="true"></ins>`}</aside>`;
+  const fmt = AD_FMT[slot] || 'style="display:block" data-ad-format="auto" data-full-width-responsive="true"';
+  return `<aside class="ad ad-${slot}" aria-label="${T('adLabel')}"><span class="ad-l">${T('adLabel')}</span>${PREVIEW ? '<div class="ad-demo"></div>' : `<ins class="adsbygoogle" ${fmt} data-ad-client="${esc(ADS.client)}" data-ad-slot="${esc(id)}"></ins>`}</aside>`;
 };
 /** Ads inside the text: after the 3rd paragraph, then every 6 paragraphs (3 at most), never next to a heading or picture. */
 const adsInText = (html) => {
