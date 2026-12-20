@@ -1,82 +1,61 @@
 {
-  "updated": "2026-12-20T07:33:34.381Z",
+  "updated": "2026-12-20T08:15:52.539Z",
   "items": [
+    {
+      "term": "météo",
+      "countries": [
+        "GB",
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/la-tempete-diane-deferle-sur-le-littoral-atlantique-des-rafales-de-100-km-h-attendues-samedi-soir-sur-l-ouest-de-la-france_8336622.html",
+      "why": {
+        "ar": "العاصفة ديان تضرب السواحل الأطلسية مع توقع رياح تصل سرعتها إلى 100 كيلومتر في الساعة وأمطار غزيرة في فرنسا والبرتغال.",
+        "en": "Storm Diane hits the Atlantic coast, bringing 100 km/h gusts to France and massive 18-meter waves to Portugal.",
+        "fr": "La tempête Diane frappe le littoral atlantique, provoquant des rafales à 100 km/h en France et des vagues de 18 mètres au Portugal."
+      },
+      "summary": {
+        "ar": "تستعد فرنسا والبرتغال لمواجهة اضطرابات جوية شديدة خلال عطلة نهاية الأسبوع الأخيرة قبل عيد الميلاد بسبب المنخفض الجوي ديان. من المتوقع أن تشهد المناطق الغربية في فرنسا رياحاً تصل سرعتها إلى 100 كم/ساعة، مع هطول أمطار تتراوح بين 30 و50 ملم، بينما قد تصل التساقطات في كورسيكا إلى 120 ملم. وفي البرتغال، صدرت إنذارات حمراء بسبب سوء حالة البحر مع توقعات بوصول الأمواج إلى ارتفاع 18 متراً. قامت السلطات في مدن مثل بياريتز بتأمين المناطق الساحلية لحماية الممتلكات من الأمواج القوية. يتوقع خبراء الأرصاد الجوية أن ينتقل المنخفض نحو بحر الشمال بحلول يوم الأحد.",
+        "en": "Storm Diane is moving across the Atlantic coast, creating significant weather hazards for France and Portugal during the final weekend before Christmas. France is bracing for wind gusts of up to 100 km/h along its western coast and heavy rainfall between 30 and 50 mm in most regions, with Corsica seeing up to 120 mm. In Portugal, a red alert has been issued for rough seas as waves are expected to reach heights of 18 meters. Local authorities in Biarritz have already begun coastal protection measures to mitigate damage. The storm system is forecasted to reach the North Sea by Sunday.",
+        "fr": "La dépression Diane traverse le littoral atlantique ce week-end, entraînant des conditions météorologiques sévères en France et au Portugal juste avant Noël. Météo-France prévoit des rafales atteignant 100 km/h sur les côtes ouest et des précipitations intenses, notamment en Corse où l'on attend jusqu'à 120 mm de pluie. Le Portugal a émis une alerte rouge pour la mer, avec des vagues pouvant atteindre 18 mètres de haut samedi. Des mesures de protection ont été mises en place à Biarritz pour sécuriser le front de mer face à la forte houle. Le système dépressionnaire devrait se déplacer vers la mer du Nord d'ici dimanche."
+      }
+    },
     {
       "term": "fc barcelona vs real sociedad standings",
       "countries": [
-        "NG",
         "MA",
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026",
+      "news": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
       "why": {
-        "ar": "برشلونة يهزم ريال سوسيداد بنتيجة 3-0 ليعزز صدارته للدوري الإسباني ويحقق فوزه الثاني عشر على التوالي.",
-        "en": "FC Barcelona defeated Real Sociedad 3-0 to solidify their lead in La Liga and secure their twelfth consecutive victory.",
-        "fr": "Le FC Barcelone a battu la Real Sociedad 3-0 pour consolider sa place de leader de la Liga et signer une douzième victoire consécutive."
+        "ar": "برشلونة يحافظ على صدارة الدوري الإسباني بعد فوزه على ريال سوسيداد بنتيجة 2-1 رغم طرد المدافع جيرارد مارتن.",
+        "en": "FC Barcelona maintains its lead in La Liga following a 2-1 victory over Real Sociedad despite a red card for defender Gerard Martín.",
+        "fr": "Le FC Barcelone conserve sa place de leader en Liga après sa victoire 2-1 contre la Real Sociedad, malgré l'expulsion de Gerard Martín."
       },
       "summary": {
-        "ar": "أنهى نادي برشلونة عام 2026 بفوز كبير على ريال سوسيداد بثلاثية نظيفة في ملعب سبوتيفاي كامب نو. سجل البرازيلي رافينيا هدفين مبكرين في أول خمس دقائق، قبل أن يضيف جواو كانسيلو الهدف الثالث في الشوط الثاني. ورغم طرد اللاعب جيرارد مارتين قبل نهاية الشوط الأول، حافظ الفريق الكتالوني على تفوقه تحت قيادة المدرب هانسي فليك. حضر المباراة أكثر من 54 ألف متفرج شهدوا استمرار السلسلة القياسية للفريق. بهذا الفوز، يبتعد برشلونة في صدارة الترتيب قبل فترة التوقف الشتوي.",
-        "en": "FC Barcelona concluded 2026 with a decisive 3-0 win over Real Sociedad at Spotify Camp Nou. Raphinha secured an early brace within the first five minutes, followed by a spectacular second-half strike from João Cancelo. Despite being reduced to ten men after Gerard Martín's dismissal in the first half, the team maintained control under Hansi Flick's leadership. The victory marks a record-breaking twelfth consecutive win for the club. With over 54,000 fans in attendance, Barcelona heads into the Christmas break firmly at the top of the La Liga standings.",
-        "fr": "Le FC Barcelone a terminé l'année 2026 en beauté avec une victoire 3-0 contre la Real Sociedad au Spotify Camp Nou. Raphinha a marqué un doublé rapide dans les cinq premières minutes, tandis que João Cancelo a scellé le score en seconde période. Malgré l'expulsion de Gerard Martín avant la mi-temps, les Blaugranas ont conservé leur avantage sous la houlette de Hansi Flick. Ce succès représente une douzième victoire consécutive, un nouveau record pour le club. Devant plus de 54 000 spectateurs, Barcelone conforte ainsi sa première place avant la trêve hivernale."
-      }
-    },
-    {
-      "term": "بنيامين نتنياهو",
-      "countries": [
-        "SA",
-        "EG",
-        "AE"
-      ],
-      "category": "world",
-      "news": "https://www.alarabiya.net/arab-and-world/2026/12/20/%D8%AA%D9%84-%D8%A7%D8%A8%D9%8A%D8%A8-%D8%AA%D8%B4%D8%AA%D8%B9%D9%84-%D8%A7%D8%AD%D8%AA%D8%AC%D8%A7%D8%AC%D8%A7%D8%AA-%D8%B9%D9%86%D9%8A%D9%81%D8%A9-%D9%88%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%AA%D9%88%D8%AB%D9%82",
-      "why": {
-        "ar": "بنيامين نتنياهو يتعهد بإسقاط الحكومة الإسرائيلية الجديدة وسط احتجاجات عنيفة اندلعت في تل أبيب.",
-        "en": "Benjamin Netanyahu vowed to bring down Israel's new coalition government as violent protests erupted in Tel Aviv.",
-        "fr": "Benjamin Netanyahu a promis de renverser le nouveau gouvernement de coalition israélien alors que de violentes manifestations ont éclaté à Tel-Aviv."
-      },
-      "summary": {
-        "ar": "توعد رئيس الوزراء الإسرائيلي السابق بنيامين نتنياهو بإسقاط حكومة غادي آيزنكوت الجديدة التي تشكلت بدعم من أحزاب عربية. ووصف نتنياهو الحكومة الحالية بأنها مدعومة من اليساريين والإرهاب، داعياً إلى مواصلة الاحتجاجات حتى استعادة ما وصفه بالأغلبية اليهودية الصلبة. شهدت تل أبيب تظاهرات حاشدة شارك فيها الآلاف من أنصار اليمين، تخللتها أعمال عنف وإلقاء حجارة وألعاب نارية. من جانبه، دعا آيزنكوت إلى الهدوء في ظل تصاعد التوترات الداخلية. تأتي هذه التصريحات بعد خسارة نتنياهو للسلطة في تصويت بالكنيست الأسبوع الماضي.",
-        "en": "Former Prime Minister Benjamin Netanyahu has pledged to dismantle the new coalition government led by Gadi Eisenkot, which includes Arab party support. Netanyahu labeled the administration a 'government of leftists and terrorism supporters,' calling for sustained public opposition to restore a 'solid Jewish majority.' Large-scale right-wing protests turned violent in Tel Aviv, with demonstrators clashing with police and using fireworks. Prime Minister Eisenkot has appealed for calm following the unrest and recent attacks against Arab citizens. This political friction follows Netanyahu's recent ousting via a Knesset vote after years as Israel's longest-serving leader.",
-        "fr": "L'ancien Premier ministre Benjamin Netanyahu a promis de renverser le nouveau gouvernement de coalition de Gadi Eisenkot, formé avec le soutien de partis arabes. Netanyahu a qualifié cette administration de « gouvernement de gauchistes et de partisans du terrorisme », appelant à des manifestations constantes pour restaurer une majorité juive solide. Des milliers de manifestants de droite ont défilé à Tel-Aviv, entraînant des heurts violents avec la police et l'utilisation de feux d'artifice. Le Premier ministre Eisenkot a lancé un appel au calme face à l'escalade des tensions internes. Cette crise politique survient après que Netanyahu a perdu le pouvoir lors d'un vote à la Knesset la semaine dernière."
-      }
-    },
-    {
-      "term": "الطقس",
-      "countries": [
-        "MA",
-        "DZ"
-      ],
-      "category": "science",
-      "news": "https://www.hespress.com/%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-%D8%A8%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-84-1858634.html",
-      "why": {
-        "ar": "توقعات باستمرار الأجواء الباردة ونزول أمطار وثلوج على مرتفعات الأطلس في المغرب.",
-        "en": "Forecasts predict continued cold weather with rain and snow on the Atlas Mountains in Morocco.",
-        "fr": "Les prévisions annoncent la poursuite d'un temps froid avec de la pluie et de la neige sur les sommets de l'Atlas au Maroc."
-      },
-      "summary": {
-        "ar": "تتوقع المديرية العامة للأرصاد الجوية في المغرب استمرار الأجواء الباردة فوق مرتفعات الأطلس والريف والهضاب العليا. من المرتقب نزول أمطار وزخات رعدية محلياً في مناطق السايس والأطلس وهضاب الفوسفاط والمنطقة الشرقية. كما تشير التوقعات إلى تساقط الثلوج فوق القمم التي يتجاوز علوها 1800 متر، مع هبات رياح قوية في طنجة والأقاليم الجنوبية. ستتراوح درجات الحرارة الدنيا بين ناقص 1 و6 درجات في المرتفعات، بينما تصل إلى 17 درجة في الأقاليم الصحراوية. وحذرت السلطات من حالة البحر التي قد تكون قوية الهيجان إلى خطيرة في بعض السواحل الأطلسية.",
-        "en": "Morocco's General Directorate of Meteorology predicts persistent cold weather across the Atlas, Rif, and High Plateau regions. Rainfall and local thunderstorms are expected in areas such as Sais, the Middle and High Atlas, and the Eastern region. Snowfall is likely on peaks exceeding 1,800 meters, accompanied by strong wind gusts in Tangier and the southern provinces. Minimum temperatures are forecast to drop between -1°C and 6°C in mountainous areas, while southern regions may see highs of 17°C. Marine warnings have been issued as sea conditions could become very high or dangerous along certain Atlantic coasts.",
-        "fr": "La Direction générale de la météorologie au Maroc prévoit la persistance d'un temps froid sur les massifs de l'Atlas, du Rif et des hauts plateaux. Des pluies et des averses localement orageuses sont attendues dans les régions du Saïss, de l'Atlas et de l'Oriental. Des chutes de neige sont également prévues sur les sommets dépassant 1 800 mètres, avec des rafales de vent fortes à Tanger et dans les provinces du Sud. Les températures minimales oscilleront entre -1 et 6 degrés dans les montagnes, tandis qu'elles atteindront 17 degrés dans les provinces sahariennes. Les autorités ont mis en garde contre une mer forte à dangereuse sur certaines côtes atlantiques."
+        "ar": "عزز نادي برشلونة صدارته لجدول ترتيب الدوري الإسباني بعد فوز صعب على ريال سوسيداد في ملعب سبوتيفاي كامب نو. انتهت المباراة بنتيجة 2-1، وشهدت طرد مدافع الفريق الكتالوني جيرارد مارتن بعد تدخله العنيف على لاعب سوسيداد جون جوروتشاتيجي. وتعد هذه أول حالة طرد لبرشلونة على ملعبه في الدوري الإسباني منذ مارس 2023، مما أنهى سلسلة من 73 مباراة دون نقص عددي في الليجا. يلاحظ المحللون فارقاً كبيراً في السجل الانضباطي للفريق، حيث سجل 6 حالات طرد في دوري الأبطال مقابل حالة واحدة فقط في الدوري المحلي مؤخراً. بهذا الفوز، يواصل الفريق الكتالوني التحليق في قمة الترتيب.",
+        "en": "FC Barcelona secured its position at the top of the La Liga standings after defeating Real Sociedad 2-1 at Spotify Camp Nou. The match was marked by the expulsion of Barcelona defender Gerard Martín following a high tackle on Jon Gorrotxategi. This red card ended a streak of 73 consecutive home league matches for Barcelona without a sending-off, dating back to March 2023. Statistics highlight a sharp contrast in the team's disciplinary record, with six red cards in recent Champions League home games compared to just one in domestic play. Despite playing with ten men, the Catalans managed to hold onto their lead and secure three points.",
+        "fr": "Le FC Barcelone a conforté sa place de leader de la Liga en s'imposant 2-1 face à la Real Sociedad au Spotify Camp Nou. La rencontre a été marquée par l'expulsion du défenseur barcelonais Gerard Martín après un contact dangereux sur Jon Gorrotxategi. Ce carton rouge met fin à une série exceptionnelle de 73 matchs consécutifs à domicile en championnat sans expulsion pour le Barça, la dernière remontant à mars 2023. Les observateurs notent une disparité disciplinaire, le club ayant reçu six cartons rouges en Ligue des Champions sur la même période. Malgré cette infériorité numérique, les Catalans ont tenu bon pour assurer la victoire."
       }
     },
     {
       "term": "australia vs sri lanka",
       "countries": [
-        "SA",
-        "AE"
+        "GB",
+        "SA"
       ],
       "category": "sports",
-      "news": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026",
+      "news": "https://www.cricbuzz.com/live-cricket-scores/178471/slw-vs-ausw-1st-odi-australia-women-tour-of-sri-lanka-2026",
       "why": {
-        "ar": "الأمطار تتسبب في إلغاء مباراة الكريكيت الدولية الثانية بين سيدات أستراليا وسريلانكا.",
-        "en": "Rain forced the abandonment of the second women's ODI cricket match between Australia and Sri Lanka.",
-        "fr": "La pluie a provoqué l'annulation du deuxième match de cricket ODI féminin entre l'Australie et le Sri Lanka."
+        "ar": "المنتخب الأسترالي للسيدات يواجه نظيره السريلانكي في سلسلة مباريات ودية دولية (ODI) لعام 2026.",
+        "en": "The Australian Women's cricket team faces Sri Lanka in an ODI series during their 2026 tour.",
+        "fr": "L'équipe féminine de cricket d'Australie affronte le Sri Lanka dans une série de matchs ODI lors de sa tournée 2026."
       },
       "summary": {
-        "ar": "أفسدت الأمطار الغزيرة المباراة الدولية الثانية في فئة اليوم الواحد (ODI) ضمن جولة سيدات أستراليا في سريلانكا لعام 2026. بدأت المباراة بشكل واعد للأستراليات حيث تألقت اللاعبتان فيبي ليتشفيلد وكورتني فول في تسجيل النقاط. ورغم الأداء الهجومي القوي من جانب الفريق الأسترالي، تدخلت العوامل الجوية لتوقف اللعب بشكل نهائي. لم يتمكن الحكام من استكمال المواجهة بسبب سوء حالة الملعب الناتجة عن الهطول المستمر للأمطار. تعد هذه المباراة جزءاً من سلسلة تهدف إلى تعزيز التنافس الدولي في كريكيت السيدات.",
-        "en": "Heavy rain disrupted the second women's One Day International (ODI) during Australia's 2026 tour of Sri Lanka. The match saw a strong start from Australian batters Phoebe Litchfield and Courtney Voll, who were both scoring efficiently before the weather turned. Despite their dominant performance, the downpour forced players off the field and eventually led to the match being abandoned. Match officials were unable to resume play due to the waterlogged conditions at the stadium. This encounter is part of a scheduled series between the two nations aimed at strengthening international women's cricket competition.",
-        "fr": "De fortes pluies ont perturbé le deuxième match international d'un jour (ODI) de la tournée féminine de l'Australie au Sri Lanka en 2026. Le match avait pourtant bien commencé pour les Australiennes, Phoebe Litchfield et Courtney Voll s'illustrant par leurs performances à la batte. Malgré cette domination initiale, les précipitations ont forcé l'arrêt du jeu, entraînant finalement l'annulation de la rencontre. Les officiels n'ont pas pu reprendre la partie en raison de l'état du terrain détrempé par les averses continues. Cette confrontation s'inscrit dans une série prévue entre les deux nations pour promouvoir le cricket féminin international."
+        "ar": "يقوم المنتخب الأسترالي للسيدات بجولة رياضية في سريلانكا خلال شهر ديسمبر 2026 لخوض سلسلة من المباريات الدولية ليوم واحد (ODI). بدأت المنافسات بالمباراة الأولى والثانية، حيث تسعى أستراليا لتأكيد تفوقها العالمي في هذه الرياضة. توفر التغطية الإعلامية تحليلات مباشرة وإحصائيات دقيقة لكل جولة من جولات اللعب. تهدف هذه السلسلة إلى تعزيز تصنيف الفرق في المنافسات الدولية وتطوير مهارات اللاعبات في ظروف الملاعب السريلانكية. تحظى المباراة باهتمام جماهيري واسع من محبي الكريكيت في كلا البلدين.",
+        "en": "The Australia Women's cricket team is currently touring Sri Lanka for an international One Day International (ODI) series in December 2026. The tour includes multiple scheduled matches, with live commentary and stats tracking the performance of both sides. Australia, a dominant force in women's cricket, is looking to maintain its ranking, while Sri Lanka aims to leverage home-ground advantage. This series is part of the ongoing international cricket calendar, providing crucial match practice and points for global standings. Fans are following the ball-by-ball updates as the first two matches of the series unfold.",
+        "fr": "L'équipe féminine de cricket d'Australie effectue une tournée au Sri Lanka en décembre 2026 pour disputer une série de matchs One Day International (ODI). Les premières rencontres de la série sont suivies de près par les amateurs de sport, avec des analyses et des statistiques en direct. L'Australie cherche à confirmer son statut de puissance mondiale face à une équipe sri-lankaise déterminée sur son propre terrain. Cette tournée s'inscrit dans le calendrier international de cricket féminin pour l'année 2026. La compétition offre une plateforme importante pour l'évolution des deux sélections nationales."
       }
     },
     {
@@ -88,195 +67,88 @@
       "category": "world",
       "news": "https://www.theatlantic.com/international/2026/12/united-nations-secretary-general/689856/",
       "why": {
-        "ar": "أنطونيو غوتيريش يودع الأمم المتحدة معرباً عن قلقه العميق تجاه حالة العالم وتزايد التحديات الدولية.",
-        "en": "António Guterres bids farewell to the United Nations, expressing deep concern over the state of the world and rising global challenges.",
-        "fr": "António Guterres fait ses adieux aux Nations Unies, exprimant son inquiétude face à l'état du monde et aux défis mondiaux croissants."
+        "ar": "أنطونيو غوتيريش يودع الأمم المتحدة معرباً عن قلقه العميق تجاه حالة العالم الحالية بعد عقد من الزمان في منصبه.",
+        "en": "UN chief António Guterres bids farewell to the organization, expressing deep concern over the troubled state of the world.",
+        "fr": "Le chef de l'ONU, António Guterres, fait ses adieux à l'organisation en se disant « profondément troublé » par l'état actuel du monde."
       },
       "summary": {
-        "ar": "يستعد الأمين العام للأمم المتحدة أنطونيو غوتيريش لمغادرة منصبه بعد عشر سنوات من الخدمة في المنظمة الدولية. في كلمته الوداعية، وصف غوتيريش نفسه بأنه 'قلق للغاية' بشأن الوضع العالمي الراهن والنزاعات المتزايدة. تأتي مغادرته في وقت تشير فيه التقارير إلى احتمال تهميش دور الأمم المتحدة بسبب تحالفات سياسية جديدة بين قوى كبرى. طرحت تساؤلات دولية حول ما إذا كان الكوكب قد أصبح أفضل حالاً خلال فترة ولايته التي اتسمت بتوترات جيوسياسية حادة. يترك غوتيريش المنظمة وسط دعوات لإصلاحات هيكلية لمواجهة الأزمات المستقبلية.",
-        "en": "United Nations Secretary-General António Guterres is preparing to leave his post after serving two terms totaling ten years. In his farewell remarks, Guterres stated he is 'deeply troubled' by the current state of world affairs and escalating conflicts. His departure comes amid reports that major powers may be aligning to sideline the UN's influence in global diplomacy. International observers are reflecting on whether global conditions have improved during his decade-long tenure marked by intense geopolitical tension. Guterres leaves behind an organization facing calls for structural reform to better address future planetary crises.",
-        "fr": "Le Secrétaire général des Nations Unies, António Guterres, s'apprête à quitter ses fonctions après dix ans de service à la tête de l'organisation. Lors de son discours d'adieu, il s'est dit « profondément troublé » par l'état actuel du monde et la multiplication des conflits. Son départ intervient alors que des rapports suggèrent que de grandes puissances pourraient s'allier pour marginaliser l'influence de l'ONU sur la scène internationale. Des observateurs s'interrogent sur l'amélioration de la situation mondiale au cours de sa décennie de mandat, marquée par de fortes tensions géopolitiques. Guterres laisse derrière lui une institution confrontée à des appels à des réformes structurelles pour mieux répondre aux crises futures."
+        "ar": "يستعد الأمين العام للأمم المتحدة، أنطونيو غوتيريش، لمغادرة منصبه بعد عشر سنوات من القيادة. في خطاب الوداع، أعرب غوتيريش عن قلقه البالغ تجاه الانقسامات العالمية المتزايدة والتحديات التي تواجه النظام الدولي. تزامنت فترة ولايته مع أزمات كبرى شملت التغير المناخي والحروب وتهميش دور المنظمة الدولية من قبل قوى عظمى. تساءل مراقبون دوليون عما إذا كان العالم قد أصبح أفضل حالاً عما كان عليه قبل عقد من الزمان تحت قيادته. من المتوقع أن يخلفه قائد جديد في وقت يشهد فيه التعاون الدولي ضغوطاً متزايدة بسبب التحولات السياسية الكبرى.",
+        "en": "United Nations Secretary-General António Guterres is concluding his ten-year tenure at the helm of the international organization. In his farewell remarks, Guterres stated he is 'deeply troubled' by the current state of global affairs and rising geopolitical tensions. His leadership spanned a decade marked by escalating climate crises, major conflicts, and a perceived sideline of UN influence by certain world powers. Analysts are reflecting on his legacy, questioning if the planet's stability has improved since he took office in 2017. As he prepares to depart, the UN faces a pivotal moment of transition under a shifting global political landscape.",
+        "fr": "Le Secrétaire général des Nations Unies, António Guterres, s'apprête à quitter ses fonctions après dix ans à la tête de l'organisation. Lors de ses adieux, il s'est déclaré « profondément troublé » par l'état de fragmentation et d'instabilité du monde actuel. Son mandat a été marqué par des crises climatiques majeures, des conflits persistants et une remise en question croissante de l'influence de l'ONU par certaines grandes puissances. Les experts s'interrogent désormais sur son bilan et sur l'évolution de la diplomatie mondiale depuis son arrivée en 2017. Son départ intervient dans un contexte de transitions politiques internationales incertaines."
       }
     },
     {
-      "term": "israel",
+      "term": "pedro pascal",
       "countries": [
-        "NG",
-        "SA"
+        "US",
+        "MX"
+      ],
+      "category": "culture",
+      "news": "https://www.yahoo.com/entertainment/movies/articles/fallout-meets-mcu-pedro-pascal-170012429.html",
+      "why": {
+        "ar": "الممثل بيدرو باسكال يتصدر شباك التذاكر ومنصات البث مع انطلاق فيلم مارفل الجديد 'Avengers: Doomsday'.",
+        "en": "Actor Pedro Pascal stars in the new Marvel film 'Avengers: Doomsday' while his previous film 'The Fantastic Four' climbs streaming charts.",
+        "fr": "L'acteur Pedro Pascal brille dans le nouveau film Marvel 'Avengers: Doomsday' alors que 'Les Quatre Fantastiques' remonte dans les classements de streaming."
+      },
+      "summary": {
+        "ar": "بدأ عرض فيلم 'Avengers: Doomsday' في دور السينما، حيث يشارك بيدرو باسكال بدور 'ريد ريتشاردز'. يشهد الفيلم تعاون أبطال من ثلاثة أكوان مختلفة لمواجهة 'دكتور دوم'، الذي يؤدي دوره الممثل روبرت داوني جونيور. وبالتزامن مع هذا الإصدار، عاد فيلم 'The Fantastic Four: First Steps' ليتصدر قائمة المشاهدات على منصة ديزني بلس، حيث احتل المرتبة الخامسة عالمياً. يُعتبر هذا الفيلم تمهيداً ضرورياً لفهم دور باسكال في المعركة ضد 'دوم'. تضم قائمة الممثلين نجوماً مثل فانيسا كيربي وكريس إيفانز وفلورنس بيو في هذا العمل الضخم الذي سيستكمل بجزء ثانٍ في عام 2027.",
+        "en": "The highly anticipated Marvel movie 'Avengers: Doomsday' has premiered in theaters, featuring Pedro Pascal as Reed Richards. The film unites heroes from three different universes to battle Doctor Doom, played by Robert Downey Jr. Following the theatrical release, Pascal's previous outing, 'The Fantastic Four: First Steps', has surged back up the Disney+ streaming charts, reaching the fifth-most-watched spot worldwide. Fans are revisiting the earlier film to understand Pascal's character's pivotal role in the fight against Doom. The ensemble cast also includes stars like Vanessa Kirby, Joseph Quinn, and Chris Evans in a spectacle that will conclude with 'Secret Wars' in 2027.",
+        "fr": "Le film 'Avengers: Doomsday' vient de sortir en salles, avec Pedro Pascal dans le rôle de Reed Richards. Ce blockbuster réunit des héros de trois univers différents pour affronter le Docteur Doom, incarné par Robert Downey Jr. Parallèlement à cette sortie, le film 'Les Quatre Fantastiques : First Steps' a fait un retour remarqué dans le top 10 de Disney+, grimpant à la cinquième place mondiale. Ce regain d'intérêt s'explique par l'importance du personnage de Pascal dans l'intrigue contre Doom. Le casting prestigieux comprend également Vanessa Kirby, Chris Evans et Florence Pugh dans cette première partie d'un dyptique qui s'achèvera en 2027."
+      }
+    },
+    {
+      "term": "satya nadella",
+      "countries": [
+        "AU",
+        "AE"
+      ],
+      "category": "business",
+      "news": "https://www.windowslatest.com/2026/12/19/11-people-did-not-build-microsoft-copilot-cowork-counters-satya-nadellas-ex-adviser-as-microsofts-own-blog-says-many-employees-have-contributed/",
+      "why": {
+        "ar": "ساتيا ناديلا يواجه انتقادات بعد ادعائه أن فريقاً من 11 شخصاً فقط قام ببناء نظام 'Microsoft Copilot Cowork'.",
+        "en": "Microsoft CEO Satya Nadella faces internal debate after claiming an 11-person team built 'Copilot Cowork'.",
+        "fr": "Le PDG de Microsoft, Satya Nadella, suscite le débat en affirmant qu'une équipe de 11 personnes a conçu 'Copilot Cowork'."
+      },
+      "summary": {
+        "ar": "صرح ساتيا ناديلا، الرئيس التنفيذي لشركة مايكروسوفت، بأن فريقاً صغيراً مكوناً من 11 مطوراً فقط هو من بنى وكيل 'Copilot Cowork'. وقد استخدم ناديلا هذا النموذج كخطة مستقبلية للشركة، مشيراً إلى أن هذه الكفاءة ساهمت في عرض شراء اختياري لخدمات حوالي 60 ألف موظف. ومع ذلك، عارض مستشار سابق لناديلا وموظفون آخرون هذا الادعاء، مؤكدين أن الفريق اعتمد على تقنيات أساسية طورها آخرون، بما في ذلك شركة Anthropic. وأشار الموظفون إلى أن قائمة المساهمين الفعليين أطول بكثير مما تم الإعلان عنه. يأتي هذا النقاش في وقت تسعى فيه مايكروسوفت لزيادة الإنتاجية من خلال الذكاء الاصطناعي وتقليص القوى العاملة التقليدية.",
+        "en": "Microsoft CEO Satya Nadella has held up an 11-person development team as the ideal model for productivity within the company for building 'Copilot Cowork'. Nadella used this example of high efficiency to explain Microsoft’s decision to offer voluntary buyouts to approximately 60,000 employees. However, former advisor Mat Velloso and other employees have challenged this narrative, stating that the small team built upon massive existing technologies developed by others, including AI firm Anthropic. Critics argue that the official blogs show a much larger group was involved in the product's success. The debate highlights the tension between AI-driven automation and traditional workforce structures at the tech giant.",
+        "fr": "Satya Nadella, PDG de Microsoft, a affirmé qu'une équipe de seulement 11 développeurs avait construit 'Copilot Cowork', érigeant ce groupe en modèle de productivité. Il a utilisé cet argument pour justifier un plan de départs volontaires concernant environ 60 000 employés. Cependant, cette version est contestée par d'anciens conseillers et des employés qui soulignent que ces 11 personnes ont bénéficié de technologies massives développées par d'autres, y compris Anthropic. Les blogs internes de l'entreprise indiqueraient une liste de contributeurs bien plus longue que celle citée par Nadella. Ce débat survient alors que Microsoft tente de restructurer ses effectifs autour de l'efficacité de l'intelligence artificielle."
+      }
+    },
+    {
+      "term": "sscasn",
+      "countries": [
+        "ID"
       ],
       "category": "world",
-      "news": "https://www.bbc.com/news/articles/cqp9d9l7lxr5o",
+      "news": "https://www.cnbcindonesia.com/news/20261218192036-4-795534/persaingan-ketat-cpns-2026-155-orang-berebut-1-kursi-di-instansi-ini",
       "why": {
-        "ar": "إصابة 43 شرطياً واعتقال العشرات في احتجاجات عنيفة بتل أبيب ضد رئيس الوزراء الجديد غادي آيزنكوت.",
-        "en": "43 police officers were injured and dozens arrested during violent protests in Tel Aviv against new Prime Minister Gadi Eisenkot.",
-        "fr": "43 policiers ont été blessés et des dizaines de personnes arrêtées lors de violentes manifestations à Tel-Aviv contre le nouveau Premier ministre Gadi Eisenkot."
+        "ar": "أكثر من 2.1 مليون شخص يتقدمون بطلبات لشغل 154 ألف وظيفة حكومية في إندونيسيا لعام 2026 عبر منصة SSCASN.",
+        "en": "Over 2.1 million people apply for 154,052 government positions in Indonesia for 2026 via the SSCASN portal.",
+        "fr": "Plus de 2,1 millions de personnes postulent pour 154 052 postes gouvernementaux en Indonésie pour 2026 via le portail SSCASN."
       },
       "summary": {
-        "ar": "شهدت مدينة تل أبيب أكبر وأعنف تظاهرة احتجاجية حتى الآن ضد رئيس الوزراء الإسرائيلي الجديد غادي آيزنكوت. استخدم المتظاهرون الحجارة والألعاب النارية، مما أسفر عن إصابة 43 شرطياً ونقل 34 شخصاً إلى المستشفيات. قامت الشرطة باعتقال 45 شخصاً واستخدمت خراطيم المياه والغاز المسيل للدموع لتفريق الحشود. قاد الاحتجاجات أنصار اليمين الذين يعارضون تشكيل حكومة بدعم من الأحزاب العربية. من جانبه، تعهد رئيس الوزراء السابق بنيامين نتنياهو بمواصلة القتال في الشوارع والكنيست لإسقاط ما وصفه بحكومة اليسار.",
-        "en": "Tel Aviv experienced its largest and most violent protest to date against Israel's newly appointed Prime Minister, Gadi Eisenkot. Demonstrators threw stones and set off fireworks, resulting in injuries to 43 police officers and the hospitalization of 34 people. Law enforcement responded with water cannons and tear gas, leading to the arrest of 45 individuals. The rallies were largely comprised of right-wing supporters opposing a government coalition formed with Arab party assistance. Ousted leader Benjamin Netanyahu has vowed to continue the 'fight' in both the streets and the Knesset to bring down the current administration.",
-        "fr": "La ville de Tel-Aviv a été le théâtre de la manifestation la plus importante et la plus violente à ce jour contre le nouveau Premier ministre israélien, Gadi Eisenkot. Les manifestants ont lancé des pierres et des feux d'artifice, blessant 43 policiers et entraînant l'hospitalisation de 34 personnes. La police a utilisé des canons à eau et du gaz lacrymogène pour disperser la foule, procédant à 45 arrestations. Ces rassemblements sont menés par des partisans de droite opposés à une coalition gouvernementale soutenue par des partis arabes. L'ancien dirigeant Benjamin Netanyahu a promis de poursuivre la lutte dans la rue et à la Knesset pour faire chuter l'administration actuelle."
+        "ar": "تشهد إندونيسيا منافسة شديدة على الوظائف الحكومية (CPNS) لعام 2026، حيث تقدم 2.19 مليون شخص للمنافسة على 154,052 وظيفة متاحة فقط. ووفقاً لبيانات هيئة الخدمة المدنية الوطنية (BKN)، فإن نسبة المنافسة تبلغ حوالي 14 مرشحاً لكل وظيفة واحدة، وقد ترتفع في وزارات معينة مثل وزارتي القانون وحقوق الإنسان. تم فتح باب التسجيل في 27 نوفمبر ومن المقرر إغلاقه في 21 ديسمبر 2026. حثت السلطات المتقدمين على إكمال ملفاتهم قبل الموعد النهائي لتجنب المشاكل التقنية. تعكس هذه الأرقام رغبة كبيرة في العمل بالقطاع العام رغم الندرة النسبية للفرص المتاحة.",
+        "en": "Indonesia is experiencing intense competition for civil servant positions (CPNS) for the 2026 period, with 2.19 million applicants registered as of December 18. There are only 154,052 positions available, resulting in a general competition ratio of approximately 1:14. Certain departments, such as the Ministry of Law and the Ministry of Human Rights, are seeing even tighter ratios. The registration process, which opened on November 27, is set to conclude on December 21, 2026. Officials have urged applicants to finalize their submissions through the SSCASN portal before the deadline. The high volume of applicants highlights the continued demand for public sector stability in the country.",
+        "fr": "L'Indonésie connaît une concurrence féroce pour les postes de fonctionnaires (CPNS) en 2026, avec 2,19 millions de candidats enregistrés au 18 décembre. Seuls 154 052 postes sont ouverts, ce qui représente un ratio de sélection d'environ un candidat sur quatorze à l'échelle nationale. Certains ministères, comme ceux de la Justice et des Droits de l'Homme, affichent des taux de compétition encore plus élevés. La période d'inscription, lancée le 27 novembre, doit se clôturer le 21 décembre 2026. Les autorités ont conseillé aux postulants de valider leur dossier sur la plateforme SSCASN avant la date limite. Ces chiffres témoignent de la forte attractivité de la fonction publique dans le pays."
       }
     },
     {
-      "term": "ليفربول – توتنهام",
-      "countries": [
-        "IQ"
-      ],
-      "category": "sports",
-      "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D9%85%D8%B7%D8%A7%D8%B1%D8%AF%D8%A9-%D8%A7%D9%93%D8%B1%D8%B3%D9%86%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%B3%D9%8A%D8%AA%D9%8A-%D8%A8%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1-%D8%AB%D9%85%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85/bltf81795b22b625014",
-      "why": {
-        "ar": "ليفربول يهزم توتنهام بنتيجة 2-1 بفضل ثنائية كودي جاكبو ليعزز مركزه الثالث في الدوري الإنجليزي.",
-        "en": "Liverpool defeated Tottenham 2-1 thanks to a brace from Cody Gakpo, strengthening their third-place position in the Premier League.",
-        "fr": "Liverpool a battu Tottenham 2-1 grâce à un doublé de Cody Gakpo, renforçant sa troisième place en Premier League."
-      },
-      "summary": {
-        "ar": "حقق ليفربول فوزاً ثميناً على ضيفه توتنهام هوتسبير بنتيجة 2-1 على ملعب أنفيلد ضمن الجولة السادسة عشرة من الدوري الإنجليزي. سجل الهولندي كودي جاكبو هدفي ليفربول، حيث افتتح التسجيل في الدقيقة 37 ثم أضاف هدف الفوز في الدقيقة 83 بضربة رأسية. تمكن جيمس ماديسون من إدراك التعادل المؤقت لتوتنهام في الدقيقة 55، لكن فريقه لم ينجح في الحفاظ على النتيجة. بهذا الانتصار، رفع ليفربول رصيده إلى 29 نقطة في المركز الثالث، خلف مانشستر سيتي وآرسنال. في المقابل، تجمد رصيد توتنهام عند 20 نقطة في المركز الثاني عشر.",
-        "en": "Liverpool secured a vital 2-1 victory over Tottenham Hotspur at Anfield during the 16th round of the Premier League. Dutch forward Cody Gakpo was the star of the match, scoring the opening goal in the 37th minute and the winner in the 83rd with a powerful header. James Maddison had temporarily equalized for Tottenham in the 55th minute, but the visitors ultimately rued missed opportunities. This win brings Liverpool to 29 points, maintaining their third-place spot behind Manchester City and Arsenal. Tottenham remains in 12th place with 20 points following the defeat.",
-        "fr": "Liverpool a obtenu une victoire cruciale 2-1 contre Tottenham Hotspur à Anfield lors de la 16e journée de Premier League. L'attaquant néerlandais Cody Gakpo a été l'homme du match en inscrivant l'ouverture du score à la 37e minute, puis le but de la victoire à la 83e minute d'une tête puissante. James Maddison avait égalisé provisoirement pour Tottenham à la 55e minute, mais les visiteurs ont fini par regretter leurs occasions manquées. Grâce à ce succès, Liverpool atteint 29 points et conserve sa troisième place derrière Manchester City et Arsenal. Tottenham stagne à la 12e place avec 20 points après cette défaite."
-      }
-    },
-    {
-      "term": "protect college sports act",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
-      "why": {
-        "ar": "الكونغرس الأمريكي يمنح الموافقة النهائية على قانون حماية الرياضة الجامعية ويرسله إلى الرئيس ترامب.",
-        "en": "The U.S. Congress has given final approval to the Protect College Sports Act, sending the landmark bill to President Trump.",
-        "fr": "Le Congrès américain a donné son approbation finale au Protect College Sports Act, transmettant ce projet de loi historique au président Trump."
-      },
-      "summary": {
-        "ar": "أقر مجلس الشيوخ الأمريكي قانون 'حماية الرياضة الجامعية' التاريخي خلال جلسة ليلية، ليرسل التشريع رسمياً إلى مكتب الرئيس ترامب للتوقيع عليه. يهدف هذا القانون إلى تنظيم المشهد المتغير للرياضة الجامعية في الولايات المتحدة، خاصة في ظل التحديات القانونية والمالية الجديدة. حظي القانون بدعم واسع من المشرعين الذين يسعون لتوفير إطار قانوني مستقر للجامعات والرياضيين. يأتي هذا التحرك البرلماني بعد شهور من المداولات حول حقوق اللاعبين والتعويضات المالية. يتوقع أن يحدث القانون تغييرات جذرية في كيفية إدارة البطولات الجامعية وتوزيع العوائد.",
-        "en": "The U.S. Senate has granted final approval to the landmark Protect College Sports Act during an overnight session, officially sending the bill to President Trump for signing. This legislation aims to regulate the rapidly evolving landscape of collegiate athletics, addressing new legal and financial challenges. The bill received broad support from lawmakers seeking to establish a stable legal framework for universities and student-athletes. This legislative milestone follows months of debate regarding player rights and financial compensation. The act is expected to significantly alter how college sports programs are managed and how revenue is distributed.",
-        "fr": "Le Sénat américain a accordé son approbation finale au projet de loi historique « Protect College Sports Act » lors d'une session nocturne, envoyant officiellement le texte au président Trump pour signature. Cette législation vise à réguler le paysage en pleine mutation du sport universitaire, en répondant aux nouveaux défis juridiques et financiers. Le projet de loi a reçu un large soutien des législateurs souhaitant établir un cadre juridique stable pour les universités et les étudiants-athlètes. Cette étape législative fait suite à des mois de débats sur les droits des joueurs et les compensations financières. La loi devrait modifier considérablement la gestion des programmes sportifs universitaires et la distribution des revenus."
-      }
-    },
-    {
-      "term": "snow",
-      "countries": [
-        "GB"
-      ],
-      "category": "science",
-      "news": "https://www.bbc.co.uk/weather/articles/cq4gnne4p849o",
-      "why": {
-        "ar": "توقعات متباينة حول تساقط الثلوج في المملكة المتحدة خلال يوم عيد الميلاد مع احتمالية تأثر المناطق الشمالية.",
-        "en": "Mixed forecasts for snow in the UK on Christmas Day suggest potential impact in northern areas.",
-        "fr": "Des prévisions divergentes concernant la neige au Royaume-Uni pour Noël suggèrent un impact potentiel dans les régions du nord."
-      },
-      "summary": {
-        "ar": "تتأرجح تنبؤات الطقس في المملكة المتحدة بين الأجواء الباردة والمعتدلة مع اقتراب أعياد الميلاد. تشير بعض النماذج الحاسوبية إلى إمكانية تساقط الثلوج في المناطق الشمالية، بينما تظل التوقعات غير مؤكدة لبقية البلاد. يعرف مكتب الأرصاد الجوية 'عيد الميلاد الأبيض' بسقوط ندفة ثلج واحدة على الأقل في أي محطة مراقبة رسمية. تاريخياً، شهد أكثر من نصف أيام عيد الميلاد منذ عام 2000 تساقطاً للثلوج في مكان ما بالمملكة. حذر خبراء الأرصاد من خليط جليدي خطير قد يحل محل الثلوج الكثيفة في بعض المناطق. وتستمر مراقبة الخرائط الجوية بدقة لتحديد مسار الكتل الهوائية الباردة القادمة.",
-        "en": "Weather predictions for the UK continue to fluctuate between cold and mild as Christmas approaches. Some computer models hint at possible snowfall in northern areas, though certainty remains low for the rest of the country. The Met Office defines a 'White Christmas' as at least one snowflake falling at an official observation station. Historically, over half of all Christmas Days since 2000 have seen snow fall somewhere in the UK. Meteorologists have warned of a 'dangerous icy mix' that could occur instead of traditional heavy snow. Forecasters are closely monitoring weather maps to determine the final path of incoming cold air masses.",
-        "fr": "Les prévisions météorologiques pour le Royaume-Uni oscillent entre froid et douceur à l'approche de Noël. Certains modèles informatiques suggèrent des chutes de neige possibles dans le nord, bien que l'incertitude demeure pour le reste du pays. Le Met Office définit un « Noël blanc » par la chute d'au moins un flocon de neige dans une station d'observation officielle. Historiquement, plus de la moitié des jours de Noël depuis l'an 2000 ont vu de la neige tomber quelque part au Royaume-Uni. Les météorologues ont mis en garde contre un « mélange glacé dangereux » qui pourrait remplacer les fortes chutes de neige. Les experts surveillent de près les cartes météo pour déterminer la trajectoire finale des masses d'air froid."
-      }
-    },
-    {
-      "term": "ski alpin",
+      "term": "gleis",
       "countries": [
         "DE"
       ],
-      "category": "sports",
-      "news": "https://www.eurosport.de/ski-alpin/st.-moritz/2026/super-g-der-frauen_mtc22008974/live-commentary.shtml",
-      "why": {
-        "ar": "إلغاء سباق السوبر جي في سانت موريتز بسبب تساقط الثلوج الكثيفة والعواصف الثلجية.",
-        "en": "The Super-G race in St. Moritz was cancelled due to heavy snowfall and snowstorms.",
-        "fr": "La course de Super-G à Saint-Moritz a été annulée en raison de fortes chutes de neige et de tempêtes de neige."
-      },
-      "summary": {
-        "ar": "أعلن منظمو كأس العالم للتزلج الألبي عن إلغاء سباق السوبر جي المخصص للسيدات في منتجع سانت موريتز بسويسرا. جاء هذا القرار نتيجة لتساقط كميات كبيرة من الثلوج الجديدة التي أعاقت تجهيز المسار بشكل آمن للمتزلجات. تأثرت بهذا الإلغاء نجمات عالميات مثل ميكايلا شيفرين وإيما أيشر اللواتي كن يستعدين للمنافسة. تسببت العاصفة الثلجية في ضعف الرؤية وزيادة مخاطر الانزلاق على المنحدرات. وتعد هذه الإلغاءات شائعة في رياضة التزلج الألبي عندما تصبح الظروف الجوية غير مواتية. يسعى المنظمون الآن لإعادة جدولة السباقات المتأثرة في وقت لاحق من الموسم.",
-        "en": "Organizers of the Alpine Ski World Cup have cancelled the women's Super-G race in St. Moritz, Switzerland. The decision followed heavy fresh snowfall that prevented the safe preparation of the racing course. Global stars including Mikaela Shiffrin and Emma Aicher, who were prepared to compete, were affected by the cancellation. A snowstorm caused poor visibility and increased safety risks on the slopes. Such cancellations are frequent in alpine skiing when weather conditions turn extreme. Officials are now considering how to reschedule the missed events later in the competition season.",
-        "fr": "Les organisateurs de la Coupe du monde de ski alpin ont annulé l'épreuve féminine de Super-G à Saint-Moritz, en Suisse. Cette décision a été prise suite à d'importantes chutes de neige fraîche empêchant la préparation sécurisée de la piste. Des stars mondiales comme Mikaela Shiffrin et Emma Aicher, qui devaient participer à la compétition, ont été impactées par cette annulation. Une tempête de neige a causé une mauvaise visibilité et augmenté les risques sur les pentes. Ces annulations sont courantes en ski alpin lorsque les conditions météorologiques deviennent extrêmes. Les officiels étudient désormais la possibilité de reprogrammer les épreuves manquées plus tard dans la saison."
-      }
-    },
-    {
-      "term": "san jose sharks vs canucks",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.nhl.com/news/san-jose-sharks-vancouver-canucks-game-recap-december-19-2026",
-      "why": {
-        "ar": "سان خوسيه شاركس يهزم فانكوفر كاناكس 2-1 بفضل تألق ماكلين سيليبريني وإيفار ستينبرغ.",
-        "en": "The San Jose Sharks defeated the Vancouver Canucks 2-1, led by the performances of Macklin Celebrini and Ivar Stenberg.",
-        "fr": "Les San Jose Sharks ont battu les Vancouver Canucks 2-1, portés par les performances de Macklin Celebrini et Ivar Stenberg."
-      },
-      "summary": {
-        "ar": "حقق فريق سان خوسيه شاركس فوزاً صعباً على فانكوفر كاناكس بنتيجة 2-1 في دوري الهوكي الوطني (NHL). سجل إيفار ستينبرغ هدفاً، بينما قدم ماكلين سيليبريني تمريرة حاسمة، ليمدد كلاهما سلسلة تسجيل النقاط إلى 12 مباراة متتالية. كما ساهم كام لوند بتسجيل الهدف الثاني للشاركس، مما ساعد الفريق على تحقيق فوزه الرابع على التوالي. تألق الحارس أليكس نيدليكوفيتش في التصدي لهجمات الكاناكس في اللحظات الأخيرة من المباراة. بهذا الفوز، يواصل الشاركس تحسين سجلهم بعد بداية متعثرة للموسم. أعرب سيليبريني عن سعادته بالأداء الجماعي والانسجام المتزايد بين لاعبي الخط الأول.",
-        "en": "The San Jose Sharks secured a narrow 2-1 victory over the Vancouver Canucks in the NHL. Ivar Stenberg scored a goal while Macklin Celebrini provided an assist, with both players extending their personal point streaks to 12 consecutive games. Cam Lund also netted a goal for the Sharks, helping the team achieve its fourth straight win. Goaltender Alex Nedeljkovic played a crucial role, making several key saves during Vancouver's late-game offensive push. This victory marks a significant turnaround for San Jose, who have won six of their last eight games. Celebrini praised the team's growing chemistry and the effectiveness of their top line.",
-        "fr": "Les San Jose Sharks ont remporté une victoire étriquée 2-1 contre les Vancouver Canucks en NHL. Ivar Stenberg a marqué un but tandis que Macklin Celebrini a délivré une passe décisive, prolongeant ainsi leurs séries de points à 12 matchs consécutifs. Cam Lund a également marqué pour les Sharks, aidant l'équipe à décrocher son quatrième succès d'affilée. Le gardien Alex Nedeljkovic a été déterminant avec plusieurs arrêts clés lors de la poussée offensive finale de Vancouver. Cette victoire confirme le redressement de San Jose, qui a remporté six de ses huit derniers matchs. Celebrini s'est félicité de la cohésion croissante de l'équipe et de l'efficacité de leur première ligne."
-      }
-    },
-    {
-      "term": "insurance",
-      "countries": [
-        "US"
-      ],
-      "category": "business",
-      "news": "https://nypost.com/business/how-to-save-on-car-insurance/",
-      "why": {
-        "ar": "ارتفاع تكاليف تأمين السيارات في الولايات المتحدة يدفع المستهلكين للبحث عن حلول لتوفير المال.",
-        "en": "Rising car insurance costs in the United States are prompting consumers to seek money-saving solutions.",
-        "fr": "L'augmentation des coûts de l'assurance automobile aux États-Unis pousse les consommateurs à rechercher des solutions d'économie."
-      },
-      "summary": {
-        "ar": "تشهد أسعار تأمين السيارات في الولايات المتحدة مساراً تصاعدياً رغم تباطؤ التضخم العام. سجلت تكلفة التأمين زيادة بنسبة 0.8% في نوفمبر، بعد ارتفاع بنسبة 0.7% في أكتوبر الماضي وفقاً لبيانات رسمية. يلجأ الأمريكيون بشكل متزايد إلى الذكاء الاصطناعي لمقارنة السياسات والحصول على عروض أفضل دون تقليل مستوى التغطية. ينصح الخبراء بضرورة تحديث البيانات المتعلقة بعدد أميال القيادة السنوية وطبيعة التنقل للعمل لخفض الأقساط. تتيح بعض التقنيات الجديدة للمستهلكين العثور على خصومات كانت مهملة في السابق. يهدف هذا التوجه إلى تخفيف الضغط على ميزانيات الأسر في العام الجديد.",
-        "en": "Car insurance prices in the United States continue to climb despite a general moderation in inflation. According to the Bureau of Labor Statistics, insurance costs rose by 0.8% in November following a 0.7% increase in October. Americans are increasingly utilizing artificial intelligence tools to compare policies and secure lower rates without sacrificing coverage. Financial experts suggest consumers update their annual mileage and commuting information to potentially reduce their premiums. Shopping around and leveraging new technology has become a key strategy for families looking to trim their household budgets. This trend reflects the growing economic pressure on motorists facing rising vehicle maintenance and protection costs.",
-        "fr": "Les tarifs de l'assurance automobile aux États-Unis poursuivent leur ascension malgré une modération générale de l'inflation. Selon le Bureau of Labor Statistics, les coûts d'assurance ont augmenté de 0,8 % en novembre, après une hausse de 0,7 % en octobre. Les Américains se tournent de plus en plus vers les outils d'intelligence artificielle pour comparer les polices et obtenir de meilleurs tarifs sans réduire leur couverture. Les experts conseillent de mettre à jour les informations sur le kilométrage annuel et les trajets domicile-travail pour faire baisser les primes. Cette recherche active d'économies est devenue une stratégie clé pour les ménages souhaitant réduire leur budget. La tendance souligne la pression économique croissante sur les conducteurs américains."
-      }
-    },
-    {
-      "term": "경북매일신문",
-      "countries": [
-        "KR"
-      ],
       "category": "world",
-      "news": "https://www.yonhapnewstv.co.kr/news/AKR20261220121314Oiv",
+      "news": "https://www.ndr.de/nachrichten/niedersachsen/hannover_weser-leinegebiet/ice-unfall-einschraenkungen-im-fernverkehr-von-hannover-nach-berlin,bahnunfall-144.html",
       "why": {
-        "ar": "النائب آهن تشول سو يهاجم الفريق القانوني لعزل تشو ويصفهم بالخيانة الدستورية.",
-        "en": "Lawmaker Ahn Cheol-soo criticizes the legal team for Choo's impeachment, calling them constitutional traitors.",
-        "fr": "Le député Ahn Cheol-soo critique l'équipe juridique pour la destitution de Choo, les qualifiant de traîtres constitutionnels."
+        "ar": "حادث تصادم بين قطار سريع وسيارة عند معبر سكك حديدية بالقرب من بوتسدام في ألمانيا يسفر عن مقتل شخصين.",
+        "en": "A collision between a high-speed ICE train and a car at a railway crossing near Potsdam, Germany, leaves two people dead.",
+        "fr": "Une collision entre un train à grande vitesse ICE et une voiture à un passage à niveau près de Potsdam, en Allemagne, fait deux morts."
       },
       "summary": {
-        "ar": "شن النائب الكوري الجنوبي آهن تشول سو هجوماً لاذعاً على الفريق القانوني المسؤول عن قضية عزل 'تشو'، واصفاً إياهم بأنهم ارتكبوا جريمة كبرى بحق التاريخ الدستوري. طالب آهن بتوثيق أسمائهم لتذكير الأجيال القادمة بما اعتبره تقصيراً أو انحرافاً في أداء مهامهم القانونية. وفي سياق محلي آخر، دعا عضو مجلس المحافظة كوون بايك شين إلى رفع القيود الرباعية المفروضة على سد أندونغ. تهدف هذه الدعوة إلى تطوير المنطقة لتصبح قاعدة للصناعات المتقدمة وتعزيز الاقتصاد المحلي في إقليم جيونغ بوك. تعكس هذه التصريحات حدة السجال السياسي والتنموي في كوريا الجنوبية.",
-        "en": "South Korean lawmaker Ahn Cheol-soo has launched a fierce critique of the legal team representing the impeachment of 'Choo,' labeling them 'constitutional traitors.' Ahn suggested that their names should be permanently recorded to hold them accountable for what he views as a grave historical mistake. In separate local news, provincial council member Kwon Baek-shin has advocated for lifting fourfold regulations surrounding the Andong Dam. The proposal aims to transform the area into a hub for high-tech industries to boost the regional economy of Gyeongbuk. These reports highlight ongoing political tensions and economic development debates within South Korean politics.",
-        "fr": "Le député sud-coréen Ahn Cheol-soo a vivement critiqué l'équipe juridique chargée de la destitution de « Choo », les qualifiant de « traîtres constitutionnels ». Il a suggéré que leurs noms soient gravés dans l'histoire pour les tenir responsables de ce qu'il considère comme une faute grave. Par ailleurs, le conseiller provincial Kwon Baek-shin a plaidé pour la levée des réglementations quadruples autour du barrage d'Andong. Cette proposition vise à transformer la zone en un pôle d'industries de haute technologie afin de dynamiser l'économie régionale de Gyeongbuk. Ces déclarations soulignent les tensions politiques et les débats sur le développement économique en Corée du Sud."
-      }
-    },
-    {
-      "term": "yağmur",
-      "countries": [
-        "TR"
-      ],
-      "category": "science",
-      "news": "https://www.haber7.com/guncel/haber/3686449-meteoroloji-milyonlarin-bekledigi-aciklamayi-yapti-iste-5-gunluk-hava-durumu",
-      "why": {
-        "ar": "توقعات بهطول أمطار غزيرة في المناطق الغربية من تركيا مع انخفاض حاد في درجات الحرارة شرقاً.",
-        "en": "Forecasts predict heavy rain in western Turkey alongside a sharp drop in temperatures in the east.",
-        "fr": "Les prévisions annoncent de fortes pluies dans l'ouest de la Turquie et une chute brutale des températures à l'est."
-      },
-      "summary": {
-        "ar": "أصدرت المديرية العامة للأرصاد الجوية في تركيا تقريراً حول حالة الطقس للأيام الخمسة القادمة، محذرة من تغيرات جوية حادة. من المتوقع أن تضرب أمطار غزيرة وعواصف رعدية مناطق مرمرة وبحر إيجه، بما في ذلك مدن إسطنبول وإزمير ومغلة. في المقابل، تعاني المناطق الشرقية مثل أرضروم وقارص من موجة برد قارسة حيث وصلت درجات الحرارة إلى 24 درجة تحت الصفر. كما حذرت السلطات من 'ربيع كاذب' في المناطق الجنوبية حيث قد تصل الحرارة إلى 22 درجة قبل وصول المنخفض الجوي. يُنصح المواطنون في المدن الكبرى بحمل المظلات استعداداً للموجة المطرية التي ستبدأ يوم الثلاثاء. تتسبب هذه التقلبات الجوية في مخاطر الجليد الخفي في الطرق الشرقية.",
-        "en": "Turkey's General Directorate of Meteorology has released a five-day forecast warning of extreme weather shifts across the country. Heavy rain and thunderstorms are expected to hit the Marmara and Aegean regions, specifically impacting Istanbul, Izmir, and Muğla starting Tuesday. Meanwhile, eastern provinces like Erzurum and Kars are facing freezing conditions with temperatures plunging to -24°C. A brief 'false spring' is anticipated in southern and western areas with highs of 22°C before colder systems arrive. Authorities have warned of 'black ice' hazards on eastern roads due to the extreme cold. Residents in major cities are advised to prepare for significant rainfall later in the week.",
-        "fr": "La Direction générale de la météorologie turque a publié des prévisions sur cinq jours, avertissant de changements météorologiques extrêmes. De fortes pluies et des orages sont attendus dans les régions de la Marmara et de l'Égée, touchant notamment Istanbul et Izmir dès mardi. En revanche, les provinces de l'est comme Erzurum et Kars font face à un froid polaire avec des températures descendant jusqu'à -24°C. Un « faux printemps » est prévu dans le sud et l'ouest avec des maximales de 22°C avant l'arrivée de nouveaux systèmes perturbés. Les autorités mettent en garde contre le risque de verglas sur les routes de l'est. Les citadins sont invités à se munir de parapluies pour faire face aux précipitations annoncées."
-      }
-    },
-    {
-      "term": "snow storm weather forecast",
-      "countries": [
-        "CA"
-      ],
-      "category": "science",
-      "news": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
-      "why": {
-        "ar": "عاصفة شتوية قوية تهدد بتعطيل حركة السفر في 35 ولاية أمريكية خلال أسبوع عيد الميلاد.",
-        "en": "A powerful winter storm threatens to disrupt travel across 35 U.S. states during Christmas week.",
-        "fr": "Une puissante tempête hivernale menace de perturber les déplacements dans 35 États américains durant la semaine de Noël."
-      },
-      "summary": {
-        "ar": "تستعد الولايات المتحدة لمواجهة عاصفة شتوية واسعة النطاق قد تؤدي إلى كابوس في حركة السفر خلال أسبوع عيد الميلاد. من المتوقع أن تؤثر العاصفة على 35 ولاية، جالبة معها ثلوجاً كثيفة في السهول والغرب الأوسط، وأمطاراً غزيرة في الساحل الشرقي. حذر خبراء الأرصاد من مخاطر الفيضانات المفاجئة والطقس القاسي في مناطق الجنوب العميق. قد تشهد مدينة سياتل أول تساقط للثلوج في شهر ديسمبر منذ عام 2022 مع اقتراب المنخفض الجوي. يتوقع أن يتحرك النظام شرقاً بحلول عشية عيد الميلاد، مما قد يؤثر على رحلات الطيران والتنقل البري لملايين المسافرين. تظل السلطات في حالة تأهب لمواجهة الانخفاض الحاد في درجات الحرارة.",
-        "en": "A massive winter storm system is set to impact travel for millions across 35 U.S. states during the busy Christmas week. The storm is expected to deliver heavy snow to the Plains and Midwest while bringing torrential rain to the East Coast. Forecasters have issued warnings for flash flooding and severe weather across the Deep South as the system moves through. Seattle could see its first significant December snowfall in years as cold air pushes into the Pacific Northwest. Travel delays are highly likely on Christmas Eve as the sprawling storm shifts eastward toward the Northeast. Meteorologists are tracking the potential for dramatic temperature drops following the precipitation.",
-        "fr": "Un vaste système tempétueux s'apprête à impacter les déplacements de millions de personnes dans 35 États américains durant la semaine de Noël. La tempête devrait apporter d'éपais manteaux de neige dans les Plaines et le Midwest, ainsi que des pluies torrentielles sur la côte Est. Les météorologues ont émis des alertes pour des inondations éclair et des conditions sévères dans le Grand Sud. Seattle pourrait connaître ses premières chutes de neige importantes en décembre depuis plusieurs années. Des retards importants sont à prévoir pour la veille de Noël alors que le système se déplace vers le Nord-Est. Les autorités surveillent de près la chute brutale des températures prévue après le passage de la tempête."
+        "ar": "لقي شخصان مصرعهما ليلة السبت بعد أن صدم قطار سريع من نوع (ICE) سيارتهما عند معبر للسكك الحديدية بالقرب من مدينة بوتسدام الألمانية. لم يصب أي من ركاب القطار بأذى، لكن القاطرة الأمامية خرجت عن مسارها جزئياً نتيجة الاصطدام. تسبب الحادث في إغلاق المسار المتجه نحو برلين، مما أجبر القطارات القادمة من هانوفر وكاسيل وماغدبورغ على تغيير مساراتها. أعلنت شركة السكك الحديدية الألمانية (Deutsche Bahn) إعادة فتح أحد المسارين للخدمة، بينما لا تزال أعمال الإصلاح مستمرة في المسار الآخر. ورغم الحادث، أكد المسؤولون أن حركة السفر الخاصة بعطلة عيد الميلاد لن تتأثر بشكل كبير، مع تأخيرات طفيفة فقط.",
+        "en": "A tragic accident occurred on Saturday night near Potsdam when a high-speed ICE train collided with a car at a railway crossing, resulting in the deaths of the car's two occupants. While the train's locomotive derailed, none of the passengers on board were injured. The incident caused significant disruptions on the rail line between Hanover and Berlin, with trains being diverted through Golm and Saarmund. Deutsche Bahn reported that one track has been reopened, but repair work on the second track is ongoing. Authorities stated that Christmas holiday travel should not be majorly affected, though minor delays of a few minutes are expected during the diversions. Investigations into the cause of the collision are underway.",
+        "fr": "Un accident mortel s'est produit samedi soir près de Potsdam lorsqu'un train à grande vitesse ICE a percuté une voiture à un passage à niveau, tuant les deux occupants du véhicule. Aucun passager du train n'a été blessé, bien que la motrice ait partiellement déraillé lors de l'impact. Le drame a entraîné la fermeture du tronçon vers Berlin, obligeant les trains en provenance de Hanovre et de Magdebourg à emprunter des déviations. La Deutsche Bahn a annoncé la réouverture d'une des deux voies samedi soir, mais la seconde nécessite encore des réparations importantes. Les autorités prévoient des retards mineurs pour les voyageurs de Noël, mais assurent que le trafic global restera fluide malgré l'incident."
       }
     },
     {
@@ -287,50 +159,176 @@
       "category": "world",
       "news": "https://www.alarabiya.net/saudi-today/2026/12/20/%D8%A7%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%AA%D8%B9%D8%B1%D8%B6-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AE%D8%B2%D9%8A%D9%86-%D9%84%D9%84%D8%BA%D8%A7%D8%B2-%D9%81%D9%8A-%D8%AC%D8%AF%D8%A9-%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1-%D8%A8%D8%B7%D8%A7%D8%A6%D8%B1%D8%A9-%D9%85%D8%B3%D9%8A-%D8%B1%D8%A9-%D8%AD%D9%88%D8%AB%D9%8A%D8%A9-",
       "why": {
-        "ar": "التحالف يعلن تعرض شركة خزين للغاز في جدة لاعتداء بطائرة مسيرة حوثية ويتوعد بالرد بحزم.",
-        "en": "The Coalition announced that the Khazin Gas Company in Jeddah was attacked by a Houthi drone and vowed a firm response.",
-        "fr": "La Coalition a annoncé que la société gazière Khazin à Djeddah a été attaquée par un drone houthi et a promis une réponse ferme."
+        "ar": "التحالف يعلن تعرض شركة خزين للغاز في جدة لهجوم بطائرة مسيرة شنه الحوثيون.",
+        "en": "The Coalition announces that the Khazin Gas Company in Jeddah was attacked by a Houthi drone.",
+        "fr": "La Coalition annonce que la société de gaz Khazin à Djeddah a été la cible d'une attaque de drone menée par les Houthis."
       },
       "summary": {
-        "ar": "أعلن التحالف لدعم الشرعية في اليمن عن تعرض شركة 'خزين' للغاز بمدينة جدة السعودية لاعتداء بطائرة مسيرة أطلقتها الميليشيا الحوثية. أكد التحالف أن هذا الهجوم يستهدف المدنيين والأعيان المدنية بشكل ممنهج ومتعمد. شدد البيان الصادر على أن القوات سترد بحزم على هذه الاعتداءات لحماية المنشآت الحيوية في المملكة. لم ترد تقارير فورية عن وقوع إصابات أو أضرار جسيمة في موقع الهجوم. تأتي هذه الحادثة في سياق تصعيد مستمر من قبل الجماعة الحوثية تجاه الأهداف الاقتصادية. وتستمر الجهود الدولية لتأمين المنطقة ومنع تكرار مثل هذه الهجمات المسيرة.",
-        "en": "The Coalition to Support Legitimacy in Yemen reported that the Khazin Gas Company in Jeddah, Saudi Arabia, was targeted by a drone launched by Houthi militia forces. The Coalition condemned the act, stating that the attack was a systematic attempt to target civilian infrastructure and individuals. Officials vowed to respond firmly to ensure the protection of vital facilities within the Kingdom. No immediate casualties or significant structural damages were reported following the incident. This attack marks another escalation in the ongoing conflict, with Houthi forces targeting economic sites. International security efforts continue to focus on preventing further drone-related threats in the region.",
-        "fr": "La Coalition pour le soutien de la légitimité au Yémen a rapporté que la société gazière Khazin à Djeddah, en Arabie Saoudite, a été la cible d'un drone lancé par les forces miliciennes houthies. La Coalition a condamné cet acte, affirmant que l'attaque visait de manière systématique les infrastructures civiles. Les responsables ont promis de répondre fermement pour assurer la protection des installations vitales du Royaume. Aucune victime ni dommage structurel majeur n'a été signalé immédiatement après l'incident. Cette attaque marque une nouvelle escalade dans le conflit, les Houthis ciblant des sites économiques. Les efforts de sécurité internationale se poursuivent pour prévenir d'autres menaces de drones dans la région."
+        "ar": "أعلن التحالف عن وقوع هجوم استهدف منشآت شركة خزين للغاز في مدينة جدة بالمملكة العربية السعودية. وأوضح التحالف أن الاعتداء تم بواسطة طائرة مسيرة أطلقها الحوثيون تجاه الموقع. يأتي هذا الهجوم في سياق استهداف المنشآت الحيوية والطاقة في المنطقة. لم يتم الإعلان فوراً عن تفاصيل الخسائر المادية أو البشرية الناتجة عن العملية. تتابع الجهات الأمنية والتقنية تقييم الوضع في الموقع المستهدف لضمان سلامة الإمدادات والعاملين. وتثير مثل هذه الحوادث قلقاً دولياً بشأن أمن الطاقة والممرات الملاحية في المنطقة.",
+        "en": "The Coalition has officially announced that the Khazin Gas Company, located in Jeddah, Saudi Arabia, was the target of a drone attack launched by Houthi forces. This incident is part of a broader series of attacks aimed at critical energy infrastructure in the region. No immediate details regarding casualties or the extent of physical damage to the facility have been released. Security and technical teams are currently assessing the impact of the drone strike at the site. Such attacks continue to raise international concerns over the security of global energy supplies and stability in the Middle East. Authorities remain on high alert following the incident.",
+        "fr": "La Coalition a annoncé que les installations de la société de gaz Khazin à Djeddah, en Arabie saoudite, ont été touchées par une attaque de drone lancée par les milices Houthis. Cet incident s'inscrit dans une série d'attaques visant les infrastructures énergétiques critiques du pays. Aucun bilan précis concernant d'éventuelles victimes ou l'ampleur des dégâts matériels n'a été communiqué dans l'immédiat. Les autorités compétentes et les équipes techniques évaluent actuellement la situation sur le site pour sécuriser la zone. Ces hostilités ravivent les inquiétudes internationales sur la sécurité des approvisionnements énergétiques mondiaux. La surveillance des sites stratégiques a été renforcée après cet événement."
       }
     },
     {
-      "term": "كيريو",
+      "term": "منصه كيريو",
       "countries": [
         "EG"
       ],
       "category": "tech",
-      "news": "https://www.youm7.com/story/2026/12/20/%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A3%D9%88%D9%84%D9%89-%D8%AB%D8%A7%D9%86%D9%88%D9%89-%D9%81%D9%89-9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA/7660726",
+      "news": "https://www.youm7.com/story/2026/12/20/%D8%BA%D8%AF%D8%A7-%D8%A7%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%85%D8%AA%D8%AD%D8%A7%D9%86-%D9%85%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%84%D9%84%D8%B5%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D9%84-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%88%D9%89-%D8%A7%D9%84%D9%81%D9%86%D9%89-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/7660735",
       "why": {
-        "ar": "انطلاق امتحانات البرمجة والذكاء الاصطناعي لطلاب الصف الأول الثانوي في 9 محافظات مصرية عبر منصة كيريو.",
-        "en": "Programming and AI exams for 1st-year secondary students began in 9 Egyptian governorates via the Qureo platform.",
-        "fr": "Les examens de programmation et d'IA pour les élèves de première année du secondaire ont débuté dans 9 gouvernorats égyptiens via la plateforme Qureo."
+        "ar": "انطلاق امتحانات البرمجة والذكاء الاصطناعي لطلاب الصف الأول الثانوي الفني في مصر عبر منصة كيريو اليابانية.",
+        "en": "Programming and AI exams for Egyptian vocational high school students begin on the Japanese Kerio platform.",
+        "fr": "Les examens de programmation et d'IA pour les lycéens techniques égyptiens débutent sur la plateforme japonaise Kerio."
       },
       "summary": {
-        "ar": "بدأت وزارة التربية والتعليم المصرية إجراء امتحانات مادة البرمجة والذكاء الاصطناعي لطلاب الصف الأول الثانوي في تسع محافظات. يؤدي الطلاب الامتحان عبر منصة 'كيريو' (QUREO) الإلكترونية، بعد أن تم تأجيله الأسبوع الماضي بسبب سوء الأحوال الجوية. تشمل المحافظات المشاركة القاهرة والقليوبية والغربية وكفر الشيخ والإسماعيلية والبحر الأحمر والسويس وشمال وجنوب سيناء. يهدف هذا الاختبار إلى تزويد الطلاب بمهارات التكنولوجيا الحديثة لمواكبة متطلبات سوق العمل العالمي. أتاحت الوزارة الامتحان داخل المدارس من الساعة التاسعة صباحاً وحتى الخامسة مساءً لضمان وصول الجميع للإنترنت. تأتي هذه الخطوة ضمن خطة الدولة للتحول الرقمي في التعليم وتطوير المناهج الدراسية.",
-        "en": "The Egyptian Ministry of Education has launched programming and artificial intelligence exams for first-year secondary students across nine governorates. Students are taking the assessment through the digital QUREO platform after it was postponed last week due to heavy rainfall. Participating regions include Cairo, Qalyubia, Gharbia, Kafr El-Sheikh, Ismailia, Red Sea, Suez, and North and South Sinai. The exam aims to equip students with modern technological skills to match global labor market demands. The ministry opened testing windows in schools from 9:00 AM to 5:00 PM to ensure reliable internet access for all examinees. This initiative is part of the national strategy for digital transformation and educational curriculum modernization.",
-        "fr": "Le ministère égyptien de l'Éducation a lancé les examens de programmation et d'intelligence artificielle pour les élèves de première année du secondaire dans neuf gouvernorats. Les étudiants passent l'épreuve sur la plateforme numérique QUREO, après son report la semaine dernière en raison de fortes pluies. Les régions participantes incluent le Caire, Qalyubia, Gharbia, Kafr El-Sheikh, Ismaïlia, la Mer Rouge, Suez, ainsi que le Nord et le Sud du Sinaï. L'examen vise à doter les élèves de compétences technologiques modernes pour répondre aux exigences du marché du travail mondial. Le ministère a ouvert des créneaux de test dans les écoles de 9h00 à 17h00 pour garantir un accès internet fiable. Cette initiative s'inscrit dans la stratégie nationale de transformation numérique de l'éducation."
+        "ar": "بدأت وزارة التربية والتعليم والتعليم الفني في مصر عقد امتحانات مادة البرمجة والذكاء الاصطناعي لطلاب الصف الأول الثانوي الفني. تجرى الامتحانات عبر منصة 'كيريو' اليابانية (TOFAS) وتستمر من 21 إلى 23 ديسمبر 2026، مقسمة حسب المحافظات. تتاح الاختبارات داخل المدارس من الساعة التاسعة صباحاً وحتى الخامسة مساءً لضمان توزيع الطلاب وتوافر الإنترنت. وجهت الوزارة تعليمات بضرورة تحديث أجهزة 'التابلت' والتأكد من استقرار الاتصال بالشبكة قبل دخول الاختبار. يشمل اليوم الأول محافظات مثل الدقهلية والبحيرة وسوهاج، بينما تتبعها باقي المحافظات في الأيام التالية. يهدف هذا الاختبار إلى تقييم المهارات الرقمية الأساسية للطلاب في إطار التحول الرقمي للتعليم.",
+        "en": "The Egyptian Ministry of Education has launched programming and artificial intelligence exams for first-year vocational high school students. These assessments are conducted via the Japanese Kerio (TOFAS) platform and are scheduled between December 21 and 23, 2026. The exams are administered in schools during a broad window from 9:00 AM to 5:00 PM to manage student capacity and ensure internet stability. Students have been instructed to update their tablets and maintain regular connection settings for the exam. The rollout is staggered by region, starting with governorates like Dakahlia and Beheira, followed by Cairo and Alexandria. This initiative aims to strengthen digital literacy among technical education students.",
+        "fr": "Le ministère égyptien de l'Éducation a lancé les examens de programmation et d'intelligence artificielle pour les élèves de première année de l'enseignement technique. Ces tests se déroulent sur la plateforme japonaise Kerio (TOFAS) du 21 au 23 décembre 2026. Les épreuves ont lieu au sein des établissements scolaires avec des créneaux horaires élargis de 9h à 17h pour faciliter l'accès aux serveurs. Le ministère a insisté sur la mise à jour des tablettes numériques et la vérification de la connexion internet avant le début des sessions. L'organisation est répartie par zones géographiques, commençant par des gouvernorats comme Dakhliya avant de s'étendre au Caire. Ce programme vise à évaluer et renforcer les compétences numériques des étudiants techniques."
       }
     },
     {
-      "term": "steve mcclaren",
+      "term": "artificial intelligence hacking surge",
       "countries": [
         "GB"
       ],
-      "category": "sports",
-      "news": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o",
+      "category": "tech",
+      "news": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
       "why": {
-        "ar": "إقالة مدرب روذرهام أليكس بروس وتعيين ستيف مكلارين مدرباً مؤقتاً للفريق المتذيل لترتيب الدوري الإنجليزي الدرجة الثانية.",
-        "en": "Rotherham United sacked manager Alex Bruce and appointed Steve McClaren as interim head coach of the League Two club.",
-        "fr": "Rotherham United a licencié son manager Alex Bruce et a nommé Steve McClaren entraîneur par intérim du club de League Two."
+        "ar": "زيادة غير مسبوقة في الهجمات السيبرانية المدعومة بالذكاء الاصطناعي وكوريا الجنوبية تضاعف عقوبات السجن للهكرز.",
+        "en": "Unprecedented surge in AI-enabled cyberattacks prompts South Korea to double prison sentences for hackers.",
+        "fr": "Une hausse sans précédent des cyberattaques dopées à l'IA pousse la Corée du Sud à doubler les peines de prison pour les hackers."
       },
       "summary": {
-        "ar": "أعلن نادي روذرهام يونايتد الإنجليزي عن إقالة مدربه أليكس بروس بعد أقل من ستة أشهر على تعيينه، وذلك بسبب سوء النتائج. تولى ستيف مكلارين، مدرب منتخب إنجلترا السابق ورئيس قطاع كرة القدم بالنادي حالياً، مسؤولية القيادة الفنية مؤقتاً. يتذيل روذرهام ترتيب الدوري الدرجة الثانية (League Two) برصيد ثلاث انتصارات فقط من 19 مباراة. جاء هذا القرار بعد الهزيمة الأخيرة أمام بورت فيل بنتيجة 3-1، وهي الهزيمة الثالثة على التوالي للفريق. سيعاون مكلارين في مهامه ريتشارد وود حتى يتم العثور على بديل دائم. تعد هذه المرة الأولى التي يعود فيها مكلارين للتدريب الفعلي منذ فترة عمله مع كوينز بارك رينجرز.",
-        "en": "Rotherham United has dismissed manager Alex Bruce after less than six months in charge following a string of poor performances. Former England manager Steve McClaren, who serves as the club's head of football, has been appointed as the interim head coach. Rotherham currently sits at the bottom of League Two, having secured only three wins from 19 matches this season. The decision followed a 3-1 loss to Port Vale, marking the team's third consecutive defeat. McClaren will be supported by Richard Wood while the club searches for a permanent successor. This role marks McClaren's first head coaching position since his tenure at Queens Park Rangers concluded in 2019.",
-        "fr": "Rotherham United a licencié son manager Alex Bruce après moins de six mois en poste suite à une série de mauvais résultats. L'ancien sélectionneur de l'Angleterre, Steve McClaren, actuel directeur du football du club, a été nommé entraîneur par intérim. Rotherham occupe actuellement la dernière place de la League Two, avec seulement trois victoires en 19 matchs cette saison. La décision fait suite à une défaite 3-1 contre Port Vale, le troisième revers consécutif de l'équipe. McClaren sera épaulé par Richard Wood en attendant la nomination d'un successeur permanent. Il s'agit du premier poste d'entraîneur principal pour McClaren depuis son départ des Queens Park Rangers en 2019."
+        "ar": "تشهد الساحة الدولية تصاعداً كبيراً في التهديدات السيبرانية نتيجة استخدام تقنيات الذكاء الاصطناعي، مما جعل الشركات والأفراد أهدافاً سهلة لهذه الهجمات. وحذرت تقارير من استخدام أدوات صينية متطورة مثل 'Terminator' في تعزيز الحرب السيبرانية العالمية. ورداً على هذا التهديد، قررت كوريا الجنوبية مضاعفة عقوبات السجن على القراصنة المتورطين في هجمات كبرى. تؤكد شركات الأمن السيبراني أنها تعمل بأقصى طاقتها لمواكبة هذه الزيادة الملحوظة في الاعتداءات. تهدف هذه التحركات التشريعية والتقنية إلى ردع المهاجمين وحماية البنية التحتية الرقمية من الاختراقات المتطورة التي تستغل الذكاء الاصطناعي.",
+        "en": "Cybersecurity experts are reporting an unprecedented rise in global cyber warfare due to AI-enabled tools, making 'everyone a target.' Reports highlight specialized AI weapons, such as the Chinese 'Terminator,' which significantly enhance the scale and complexity of attacks. In response to these growing threats, South Korea has moved to double jail terms for hackers caught in major cyber offenses. Firms specializing in digital security say they are currently 'maxed out' trying to defend against these automated threats. Governments are increasingly looking at both technological and legal measures to protect sensitive data. The focus is shifting toward preventing AI from supercharging traditional hacking methods.",
+        "fr": "Les experts en cybersécurité alertent sur une augmentation sans précédent des attaques mondiales facilitées par l'intelligence artificielle. Des rapports mentionnent notamment des outils sophistiqués comme le système chinois 'Terminator', qui intensifie la cyberguerre à une échelle jamais vue. Face à cette menace, la Corée du Sud a décidé de doubler les peines de prison pour les auteurs de cyberattaques majeures. Les entreprises de sécurité informatique déclarent être à saturation pour contrer ces nouvelles menaces automatisées. Les gouvernements mondiaux tentent de s'adapter en renforçant leur arsenal législatif et technique. L'objectif est de protéger les infrastructures critiques contre ces piratages d'un nouveau genre."
+      }
+    },
+    {
+      "term": "hobart hurricanes vs perth scorchers",
+      "countries": [
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://www.foxsports.com.au/en-AU/news/cricket/bbl16-perth-scorchers-vs-hobart-hurricanes-scores-highlights-videos-blog-match-report/fm3ro2p8tmrt14h7qbdb6ednq",
+      "why": {
+        "ar": "بيرث سكورتشرز يواجه هوبارت هوريكانز في المباراة السابعة من دوري 'Big Bash' للكريكيت لعام 2026 وسط مخاوف من الإصابات.",
+        "en": "Perth Scorchers face Hobart Hurricanes in the 7th match of the 2026 Big Bash League amid injury concerns.",
+        "fr": "Les Perth Scorchers affrontent les Hobart Hurricanes lors du 7ème match de la Big Bash League 2026, malgré plusieurs blessures."
+      },
+      "summary": {
+        "ar": "يلتقي فريقا بيرث سكورتشرز وهوبارت هوريكانز في مواجهة مرتقبة ضمن الجولة السابعة من دوري 'Big Bash' (BBL) في أستراليا. تقام المباراة على ملعب 'أوبتوس' في بيرث، حيث يسعى أصحاب الأرض لاستغلال نقص صفوف الضيوف بسبب الإصابات المتعددة. تشير التوقعات الرياضية إلى أفضلية فريق سكورتشرز، بينما يواجه فريق هوريكانز تحدياً كبيراً لتعويض غياب لاعبيه الأساسيين. يتابع جمهور الكريكيت النتائج المباشرة والتحليلات الفنية لمعرفة تأثير هذه الغيابات على مجريات اللعب. تعتبر هذه المباراة محورية في تحديد ترتيب الفرق المبكر في جدول البطولة.",
+        "en": "The Perth Scorchers are set to host the Hobart Hurricanes at Optus Stadium for the 7th match of the 2026-27 Big Bash League (BBL). The Hurricanes enter the contest facing significant roster challenges due to a series of injuries, which analysts believe could give the Scorchers a clear advantage. Betting tips and player props are currently favoring the Perth side, given their home-ground strength. This matchup is a key highlight of the Australian domestic cricket calendar, drawing substantial attention from sports fans. Cricket enthusiasts are closely monitoring the final lineups and injury reports ahead of the first ball. A win for either team would provide a major boost in the early season standings.",
+        "fr": "Les Perth Scorchers accueillent les Hobart Hurricanes à l'Optus Stadium pour le 7ème match de la saison 2026-27 de la Big Bash League. Les Hurricanes abordent cette rencontre affaiblis par une cascade de blessures, ce qui semble donner l'avantage aux joueurs de Perth. Les analystes sportifs se penchent sur les compositions d'équipes et les cotes, privilégiant largement une victoire des Scorchers à domicile. Ce match constitue un rendez-vous important du calendrier de cricket australien, attirant de nombreux supporters. Les deux équipes cherchent à grimper dans le classement dès ce début de championnat. Le résultat final dépendra en grande partie de la capacité des Hurricanes à surmonter leurs absences."
+      }
+    },
+    {
+      "term": "猫猫",
+      "countries": [
+        "JP"
+      ],
+      "category": "culture",
+      "news": "https://news.yahoo.co.jp/articles/d638e99928a109aa2cecc7b02e8c9198cbf70266",
+      "why": {
+        "ar": "رسامو المانجا المشهورون، بمن فيهم مؤلف 'المحقق كونان'، يشاركون رسومات تكريمية لفيلم 'يوميات الصيدلانية' الجديد.",
+        "en": "Famous manga artists, including the creator of 'Detective Conan', release tribute illustrations for the new 'The Apothecary Diaries' movie.",
+        "fr": "Des mangakas célèbres, dont l'auteur de 'Détective Conan', publient des illustrations en hommage au nouveau film 'Les Carnets de l'Apothicaire'."
+      },
+      "summary": {
+        "ar": "احتفالاً بإطلاق فيلم الأنمي الجديد 'The Apothecary Diaries: The Lost Consort's Treasure'، شارك 22 رساماً من كبار مبدعي المانجا رسومات خاصة لدعم العمل. برز من بينهم غوشو أوياما، مؤلف 'المحقق كونان'، الذي رسم البطلة 'ماوماو' والشخصية الرئيسية 'جينشي' بأسلوبه الفريد، مما أثار إعجاب المعجبين عالمياً. كما ساهمت آبي تسوكاسا، رسامة 'Frieren: Beyond Journey's End'، بلوحة فنية وصفت بأنها تفوق قدرات الذكاء الاصطناعي في تفاصيلها. الفيلم مقتبس من رواية غامضة للكاتبة ناتسو هيوغا، وتدور أحداثه حول صيدلانية تحل ألغازاً في القصر الإمبراطوري. تهدف هذه الحملة الفنية لتعزيز نجاح الفيلم في دور السينما وتكريم شعبية السلسلة.",
+        "en": "To celebrate the release of the animated film 'The Apothecary Diaries: The Lost Consort's Treasure', a group of 22 prominent manga artists have released tribute illustrations. Among the contributors is Gosho Aoyama, the creator of 'Detective Conan', whose depiction of the protagonists Mao Mao and Jinshi went viral for its unique style. Other notable artists, like Abe Tsukasa of 'Frieren: Beyond Journey's End', also provided highly detailed artwork that has been praised by fans worldwide. The franchise, based on a mystery novel series by Natsu Hyuga, follows a young pharmacist solving cases in the imperial palace. This artistic collaboration highlights the massive cultural impact of the series in Japan and abroad. The anime is currently airing its third season concurrently with the theatrical promotion.",
+        "fr": "Pour marquer la sortie du film d'animation 'Les Carnets de l'Apothicaire : Le Trésor de la Concubine Disparue', 22 mangakas renommés ont dévoilé des illustrations spéciales. Gosho Aoyama, le célèbre auteur de 'Détective Conan', a notamment dessiné Mao Mao et Jinshi, suscitant l'admiration des fans pour son style inimitable. Tsukasa Abe, illustratrice de 'Frieren', a également contribué avec une œuvre aux détails impressionnants, saluée pour sa qualité artistique. La saga, adaptée des romans de Natsu Hyuga, suit une jeune apothicaire résolvant des mystères au sein de la cour impériale. Cette campagne promotionnelle unique souligne l'immense popularité de la franchise au Japon. Le film accompagne la diffusion de la troisième saison de la série animée."
+      }
+    },
+    {
+      "term": "kbo 리그",
+      "countries": [
+        "KR"
+      ],
+      "category": "sports",
+      "news": "https://www.kyeonggi.com/article/20261220580120",
+      "why": {
+        "ar": "رابطة الدوري الكوري للبيسبول تعلن عن انطلاق موسم 2027 في 20 مارس، وهو الموعد الأبكر في تاريخ البطولة.",
+        "en": "The Korea Baseball Organization (KBO) announces the 2027 season will start on March 20, its earliest opening day ever.",
+        "fr": "L'Organisation coréenne de baseball (KBO) annonce que la saison 2027 débutera le 20 mars, l'ouverture la plus précoce de son histoire."
+      },
+      "summary": {
+        "ar": "أعلنت رابطة الدوري الكوري للبيسبول (KBO) عن جدول مباريات موسم 2027، والذي سيبدأ في 20 مارس، وهو أبكر موعد افتتاح في تاريخ الدوري الممتد لـ 46 عاماً. جاء هذا القرار لمراعاة مشاركة المنتخب الوطني في بطولة 'Premier12' الدولية والتكيف مع تغيرات المناخ. سيخوض كل فريق 144 مباراة، بإجمالي 720 مباراة طوال الموسم. ستقام مباريات الافتتاح في خمسة ملاعب، حيث يستضيف فريق 'KT Wiz' نظيره 'Doosan Bears' في سوون. كما تقرر إقامة مباريات الصيف في عطلات نهاية الأسبوع في تمام الساعة السادسة مساءً لتجنب موجات الحر. تهدف الرابطة من هذا التنظيم الجديد إلى كسر الرقم القياسي السابق للحضور الجماهيري.",
+        "en": "The Korea Baseball Organization (KBO) has released its 2027 regular season schedule, setting the opening day for March 20. This marks the earliest start in the league's history, moving up two days from the previous record to accommodate the international Premier12 tournament and climate concerns. The season will consist of 144 games per team, totaling 720 games nationwide. Opening matches include matchups such as KT Wiz vs. Doosan Bears and SSG Landers vs. Lotte Giants. To combat summer heat, the league has scheduled weekend and holiday games from June to September to start at 6:00 PM. The 2027 season aims to surpass the record-breaking attendance of over 12 million fans seen in recent years.",
+        "fr": "La KBO (Korea Baseball Organization) a dévoilé son calendrier pour la saison 2027, prévoyant une ouverture record le 20 mars. Ce lancement anticipé, le plus précoce en 46 ans d'histoire, vise à libérer du temps pour le tournoi international Premier12 et à s'adapter au changement climatique. Chaque équipe disputera 144 matchs, pour un total de 720 rencontres sur l'ensemble de la saison régulière. Les matchs d'ouverture se tiendront dans cinq stades différents, dont une affiche entre les KT Wiz et les Doosan Bears à Suwon. Pour protéger les joueurs et le public de la chaleur estivale, les matchs de week-end entre juin et septembre débuteront à 18h00. La ligue espère ainsi maintenir l'engouement historique du public coréen pour le baseball."
+      }
+    },
+    {
+      "term": "ceuta",
+      "countries": [
+        "ES"
+      ],
+      "category": "world",
+      "news": "https://www.elmundo.es/espana/2026/12/19/6b266078e9cf4a307b8b4581.html",
+      "why": {
+        "ar": "الشرطة الإسبانية تشن عملية واسعة في سبتة لضبط شقق تستخدم لإيواء مهاجرين غير نظاميين وتلقي القبض على عدد من الأشخاص.",
+        "en": "Spanish police launch a major operation in Ceuta against 'patera flats' used for housing irregular migrants, resulting in several arrests.",
+        "fr": "La police espagnole lance une opération d'envergure à Ceuta contre des appartements logeant des migrants clandestins, entraînant plusieurs arrestations."
+      },
+      "summary": {
+        "ar": "نفذت الشرطة الوطنية الإسبانية عملية أمنية في حي 'برينسيبي' بمدينة سبتة لتعقب منازل تُستخدم لإيواء المهاجرين الذين دخلوا البلاد بشكل غير قانوني. بدأت المداهمات في ساعات الصباح الأولى، وأسفرت عن اعتقال عدد من الأشخاص وتحديد مواقع عشرات المهاجرين في شقق توصف بـ 'شقق القوارب'. تشمل التحقيقات حالياً حوالي ثلاثين منزلاً يشتبه في تورطها في هذه الأنشطة غير المشروعة. تأتي هذه العملية كجزء من رد الفعل الأمني بعد موجات الهجرة الجماعية التي شهدتها المنطقة في أواخر يوليو الماضي. وتهدف السلطات من خلالها إلى تفكيك شبكات الإيواء غير القانونية ومكافحة تزوير الوثائق المرتبطة بالهجرة.",
+        "en": "Spanish National Police conducted a large-scale operation in the El Príncipe neighborhood of Ceuta to target housing used for irregular migrants. The raids, which began in the early morning hours, focused on so-called 'patera flats' and led to several arrests and the identification of numerous foreign citizens. Approximately 30 properties are currently under investigation as part of a broader crackdown following a surge in mass migration entries recorded in late July. The operation was coordinated by the Central Unit for Illegal Immigration and Document Forgery (UCRIF). Authorities aim to dismantle networks that facilitate illegal stays and investigate illicit activities related to undocumented residents in the city. Public reports indicate that over 50 properties have been searched since the migration crisis began.",
+        "fr": "La police nationale espagnole a mené une vaste opération dans le quartier d'El Príncipe à Ceuta pour localiser des logements clandestins destinés aux migrants en situation irrégulière. L'intervention, qui a débuté à l'aube, a permis de procéder à plusieurs arrestations et d'identifier de nombreux occupants dans des « appartements patera ». Une trentaine de résidences sont actuellement sous enquête judiciaire dans le cadre d'un plan de lutte contre l'immigration clandestine suite aux arrivées massives de fin juillet. Cette opération a été coordonnée par l'Unité centrale contre les réseaux d'immigration illégale (UCRIF). Les autorités cherchent à démanteler les structures qui profitent de l'hébergement irrégulier et à vérifier l'authenticité des documents des résidents."
+      }
+    },
+    {
+      "term": "şehit",
+      "countries": [
+        "TR"
+      ],
+      "category": "world",
+      "news": "https://www.trthaber.com/haber/gundem/vanda-gorevi-basinda-rahatsizlanan-asker-sehit-oldu-967206.html",
+      "why": {
+        "ar": "وزارة الدفاع التركية تعلن استشهاد الجندي محمد أمين توبوز بعد تدهور حالته الصحية أثناء أداء مهامه في ولاية وان.",
+        "en": "The Turkish Ministry of Defense announces the death of soldier Mehmet Emin Topuz after he fell ill while on duty in Van province.",
+        "fr": "Le ministère turc de la Défense annonce le décès du soldat Mehmet Emin Topuz, tombé malade alors qu'il était en service dans la province de Van."
+      },
+      "summary": {
+        "ar": "أعلنت وزارة الدفاع الوطني التركية عن وفاة الجندي محمد أمين توبوز، الذي كان يخدم في مخفر حدودي بمنطقة باشكالي في ولاية وان. تعرض توبوز لوعكة صحية أثناء قيامه بواجبه في 15 ديسمبر، وتم نقله فوراً إلى المستشفى لتلقي العلاج. ورغم كافة المحاولات الطبية لإنقاذه، إلا أنه فارق الحياة في 20 ديسمبر. أصدر وزير الدفاع يشار غولر رسالة تعزية لعائلة الجندي والقوات المسلحة، واصفاً إياه بالبطل. تأتي هذه الحادثة لتؤكد التحديات الصحية والبيئية التي يواجهها الجنود في المناطق الحدودية الجبلية. سيتم تشييع الجثمان في جنازة عسكرية رسمية تخليداً لذكراه.",
+        "en": "The Turkish Ministry of National Defense has confirmed the passing of Private Mehmet Emin Topuz, who was stationed at a border post in the Başkale district of Van province. The soldier reportedly fell ill while on duty on December 15 and was immediately transported to a hospital for medical intervention. Despite the doctors' best efforts, Topuz succumbed to his condition on December 20. Defense Minister Yaşar Güler issued a formal condolence message to the soldier's family and the Turkish Armed Forces, honoring his service as a hero. This incident highlights the rigorous and often difficult conditions faced by military personnel in remote border regions. He is being commemorated as a martyr by the state and his community.",
+        "fr": "Le ministère de la Défense nationale de Turquie a confirmé le décès du soldat Mehmet Emin Topuz, qui servait dans un poste de garde à la frontière dans le district de Başkale, à Van. Le soldat est tombé malade durant son service le 15 décembre et a été hospitalisé d'urgence. Malgré tous les efforts des médecins, il a succombé le 20 décembre. Le ministre de la Défense, Yaşar Güler, a publié un message de condoléances à la famille et aux forces armées, rendant hommage au courage du défunt. Ce décès en mission souligne les conditions difficiles rencontrées par les militaires dans les zones frontalières isolées. Il a été officiellement déclaré martyr par les autorités turques."
+      }
+    },
+    {
+      "term": "snow storm weather forecast",
+      "countries": [
+        "CA"
+      ],
+      "category": "world",
+      "news": "https://www.foxweather.com/weather-news/powerful-christmas-week-storm-threatens-travel-across-35-states",
+      "why": {
+        "ar": "عاصفة ثلجية قوية تهدد بتعطيل خطط السفر لملايين الأشخاص في أمريكا الشمالية خلال أسبوع عيد الميلاد.",
+        "en": "A powerful Christmas week snowstorm threatens to disrupt holiday travel for millions across North America.",
+        "fr": "Une tempête de neige majeure durant la semaine de Noël menace de perturber les voyages de millions de personnes en Amérique du Nord."
+      },
+      "summary": {
+        "ar": "تستعد 35 ولاية أمريكية وأجزاء من كندا لمواجهة عاصفة شتوية قوية تزامناً مع أسبوع عيد الميلاد، مما يهدد بتعطيل حركة السفر بشكل واسع. من المتوقع أن تبدأ العاصفة من شمال غرب المحيط الهادئ، لتجلب الثلوج إلى مناطق السهول والغرب الأوسط، بينما تواجه مناطق الجنوب مخاطر الفيضانات. في كندا، تشير التوقعات إلى هطول ثلوج كثيفة في ألبرتا قد تصل إلى 40 سم. يحذر خبراء الأرصاد الجوية من أن مدينة سياتل قد تشهد أول تساقط للثلوج في شهر ديسمبر منذ عام 2022. قد تستمر هذه الظروف الجوية القاسية حتى يوم عيد الميلاد، مما قد يحول الرحلات إلى كابوس للمسافرين. تنصح السلطات المواطنين بمتابعة التحديثات الجوية وتغيير مواعيد سفرهم إذا لزم الأمر.",
+        "en": "A powerful and sprawling storm system is set to impact 35 states across the U.S. and parts of Canada beginning Tuesday, right as millions start their Christmas holiday travel. The storm is expected to deliver heavy snow to the Plains and Midwest, while the Deep South faces flash flooding and severe thunderstorms. In Canada, Alberta is bracing for up to 40 cm of snow, which could significantly hamper transportation. Seattle may also see its first December snowfall in four years as temperatures plunge in the Pacific Northwest. Forecasters warn that the storm may linger through Christmas Day, creating a potential 'travel nightmare' for families. Airlines and transportation departments are already preparing for widespread delays and cancellations.",
+        "fr": "Un puissant système tempétueux s'apprête à traverser 35 États américains et une partie du Canada à partir de mardi, au moment même des départs en vacances de Noël. La tempête devrait apporter d'épaisses chutes de neige dans les Plaines et le Midwest, tandis que le Sud craint des inondations éclair. Au Canada, l'Alberta pourrait recevoir jusqu'à 40 cm de neige, paralysant ainsi les axes routiers. Seattle se prépare également à ses premières chutes de neige de décembre depuis 2022 sous l'effet d'une chute brutale des températures. Les météorologues préviennent que ces conditions pourraient persister jusqu'au jour de Noël, compliquant les déplacements de millions de voyageurs. Les autorités recommandent la plus grande prudence et le suivi régulier des bulletins d'alerte."
+      }
+    },
+    {
+      "term": "coles christmas gains woolworths aldi",
+      "countries": [
+        "AU"
+      ],
+      "category": "business",
+      "news": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+      "why": {
+        "ar": "متاجر 'كولز' و'ألدي' تشهد زيادة في عدد المتسوقين بعد تعرض شركة 'وولورثس' المنافسة لأزمة اختراق سيبراني.",
+        "en": "Retailers Coles and Aldi see a surge in shoppers following a cyber crisis at rival supermarket Woolworths.",
+        "fr": "Les enseignes Coles et Aldi voient leur fréquentation bondir suite à une cyber-crise touchant leur concurrent Woolworths."
+      },
+      "summary": {
+        "ar": "أدت أزمة اختراق سيبراني تعرضت لها شركة 'وولورثس' في أستراليا إلى تحول كبير في عادات التسوق قبل عيد الميلاد، حيث اتجه المستهلكون نحو المنافسين 'كولز' و'ألدي'. تتوقع شركة 'كولز' زيادة في إيراداتها بنسبة تصل إلى 20% مع تدفق المتسوقين الفارين من مشاكل الأنظمة في 'وولورثس'. حذر مسؤولون سابقون في هيئة حماية المستهلك (ACCC) شركتي كولز وألدي من مغبة تقليل الخصومات في ظل غياب المنافسة الحقيقية خلال هذه الأزمة. يصف الخبراء ما حدث بأنه 'سرقة سيبرانية لعيد الميلاد' أثرت على سلسلة التوريد وثقة المستهلكين. لا تزال 'وولورثس' تعمل على إصلاح أنظمتها التقنية المتضررة لاستعادة خدماتها بالكامل قبل حلول العيد. تسلط هذه الواقعة الضوء على مخاطر الأمن الرقمي في قطاع التجزئة الحيوي.",
+        "en": "A significant cybersecurity crisis at Woolworths has caused a massive shift in Australian holiday shopping, as consumers flock to competitors Coles and Aldi. Coles is anticipating a potential 20% revenue boost as a result of the flood of new shoppers escaping the technical disruptions at Woolworths. Former competition watchdog chief Graeme Samuel has warned the remaining major retailers against reducing discounts during this period of reduced competition. Industry experts are characterizing the event as a 'cyber theft of Christmas,' noting the severe impact on holiday supply chains. Woolworths is currently struggling to restore its systems and regain consumer trust before the holiday peak. The situation underscores the vulnerability of major retail infrastructure to cyber threats during high-demand seasons.",
+        "fr": "Une cyber-crise majeure frappant Woolworths a provoqué un basculement massif des consommateurs australiens vers Coles et Aldi à l'approche de Noël. Coles prévoit une augmentation de 20 % de son chiffre d'affaires grâce à l'afflux de clients fuyant les dysfonctionnements techniques de son concurrent. L'ancien patron de la concurrence australienne a mis en garde Coles et Aldi contre toute tentation de réduire les promotions en profitant de la situation. Les experts qualifient l'événement de « cyber-vol de Noël », soulignant les perturbations dans les chaînes d'approvisionnement. Woolworths tente désespérément de rétablir ses systèmes pour ne pas perdre la totalité de la période des fêtes. Cette affaire illustre la fragilité numérique des géants de la distribution lors des pics de consommation."
       }
     }
   ]
