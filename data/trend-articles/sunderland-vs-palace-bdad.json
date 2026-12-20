@@ -72,6 +72,67 @@
       "publisher": "The Telegraph"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSxm3ntIlNSr8Ponb-OL_JrFISebfP30FjCgOIhOxOYkm-tjSXyVZhug79mcjA",
-  "news": "https://www.bbc.co.uk/sport/football/live/cvy0exr9wpj7t"
+  "image": "assets/photos/c513bc6aa4639a-w9502.webp",
+  "news": "https://www.bbc.co.uk/sport/football/live/cvy0exr9wpj7t",
+  "photo_checked": "2026-12-20T15:30:23.334Z",
+  "photos": [
+    {
+      "file": "assets/photos/c513bc6aa4639a.webp",
+      "wide": "assets/photos/c513bc6aa4639a-w9502.webp",
+      "name": {
+        "en": "Régis Le Bris",
+        "ar": "ريجيس لو بريس",
+        "fr": "Régis Le Bris"
+      },
+      "id": "Q3455749",
+      "title": "Regis Le Bris Leeds v Sunderland 30 July 2026-096 (cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Regis_Le_Bris_Leeds_v_Sunderland_30_July_2026-096_(cropped).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/51629a60873f89.webp",
+      "wide": "assets/photos/51629a60873f89-w1eaf.webp",
+      "name": {
+        "en": "Daichi Kamada",
+        "ar": "دايتشي كامادا",
+        "fr": "Daichi Kamada"
+      },
+      "id": "Q20039495",
+      "title": "2022128173756 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 0725 - AK8I7460 (Daichi Kamada cropped).jpg",
+      "author": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022128173756_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_0725_-_AK8I7460_(Daichi_Kamada_cropped).jpg",
+      "year": 2022,
+      "team": {
+        "en": "Crystal Palace F.C.",
+        "ar": "كريستال بالاس",
+        "fr": "Crystal Palace FC"
+      }
+    },
+    {
+      "file": "assets/photos/1f2cd3ebe95b28.webp",
+      "wide": "assets/photos/1f2cd3ebe95b28-w8588.webp",
+      "name": {
+        "en": "Granit Xhaka",
+        "ar": "غرانيت تشاكا",
+        "fr": "Granit Xhaka"
+      },
+      "id": "Q514427",
+      "title": "Granit Xhaka (cropped).jpg",
+      "author": "@cfcunofficial (Chelsea Debs) London from London, UK",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Granit_Xhaka_(cropped).jpg",
+      "year": 2018,
+      "team": {
+        "en": "Sunderland A.F.C.",
+        "ar": "نادي سندرلاند",
+        "fr": "Sunderland AFC"
+      }
+    }
+  ]
 }
