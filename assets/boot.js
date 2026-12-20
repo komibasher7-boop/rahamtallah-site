@@ -1,7 +1,23 @@
-// Runs before paint: saved theme, saved site language (ar / en / fr), no flash.
+// Runs before paint: owner exclusion, saved theme, saved site language (ar / en / fr), Consent Mode v2.
 (function () {
   var d = document.documentElement; d.classList.add('js');
   try {
+    // Owner device exclusion: persisted immediately BEFORE any language redirect (localStorage + first-party cookie)
+    var qOwner = /[?&]owner=(0|1)\b/.exec(location.search);
+    if (location.hash === '#owner-device' || (qOwner && qOwner[1] === '1')) {
+      localStorage.setItem('rt_owner', '1');
+      localStorage.setItem('owner', '1');
+      document.cookie = 'rt_owner=1; path=/; max-age=315360000; SameSite=Lax' + (location.protocol === 'https:' ? '; Secure' : '');
+      try { sessionStorage.setItem('rt_owner_just_set', '1'); } catch (e) {}
+      var cleanSearch = location.search.replace(/([?&])owner=1(&|$)/, function (_, p1, p2) { return p2 ? p1 : ''; }).replace(/[?&]$/, '');
+      try { history.replaceState(null, '', location.pathname + cleanSearch); } catch (e) {}
+    } else if (location.hash === '#owner-device-off' || (qOwner && qOwner[1] === '0')) {
+      localStorage.removeItem('rt_owner');
+      localStorage.removeItem('owner');
+      document.cookie = 'rt_owner=; path=/; max-age=0; SameSite=Lax';
+      var cleanSearch0 = location.search.replace(/([?&])owner=0(&|$)/, function (_, p1, p2) { return p2 ? p1 : ''; }).replace(/[?&]$/, '');
+      try { history.replaceState(null, '', location.pathname + cleanSearch0); } catch (e) {}
+    }
     var qt = /[?&]theme=(light|dark|system)\b/.exec(location.search); if (qt) localStorage.setItem('theme', qt[1]);
     var t = localStorage.getItem('theme');
     if (t === 'light' || t === 'dark' || t === 'system') d.setAttribute('data-theme', t);
@@ -20,7 +36,7 @@
   try {
     var ua = navigator.userAgent;
     var fromOutside = !document.referrer || document.referrer.indexOf(location.host) < 0;
-    if (fromOutside && !localStorage.getItem('lang') && !sessionStorage.getItem('al') && !/bot|crawl|spider|slurp|mediapartners|adsbot|lighthouse|inspectiontool|headless/i.test(ua) && !/[?&]keep\b/.test(location.search)) {
+    if (fromOutside && !localStorage.getItem('lang') && !sessionStorage.getItem('al') && !/bot|crawl|spider|slurp|mediapartners|adsbot|googleother|google-extended|lighthouse|inspectiontool|headless/i.test(ua) && !/[?&]keep\b/.test(location.search)) {
       sessionStorage.setItem('al', '1');
       var tz = ''; try { tz = Intl.DateTimeFormat().resolvedOptions().timeZone || ''; } catch (e) {}
       var TZ = [
@@ -37,12 +53,12 @@
       if (want2.length && want2.indexOf(cur) < 0) {
         var alt = null;
         for (var k = 0; k < want2.length && !alt; k++) alt = document.querySelector('link[rel="alternate"][hreflang="' + want2[k] + '"]');
-        if (!alt && cur === 'ar' && want2.indexOf('ar') < 0) alt = document.querySelector('link[rel="alternate"][hreflang="en"]');   // no version in their language: English
+        if (!alt && cur === 'ar' && want2.indexOf('ar') < 0) alt = document.querySelector('link[rel="alternate"][hreflang="en"]');
         if (alt && alt.href && alt.href !== location.href.split('#')[0]) location.replace(alt.href + location.hash);
       }
     }
   } catch (e) {}
-  // before Google's ad code (loaded in <head>): Consent Mode v2 defaults; non-personalised ads until the visitor accepts
+  // Single Consent Mode v2 initialization before Google AdSense loads in <head>
   try {
     var c = null; try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
     if (!c || c.v !== 2 || Date.now() - c.t > 180 * 864e5) c = null;
@@ -50,17 +66,8 @@
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     window.gtag('consent', 'default', { ad_storage: a, ad_user_data: a, ad_personalization: a, analytics_storage: st, functionality_storage: 'granted', security_storage: 'granted', wait_for_update: 500 });
+    window.gtag('set', 'ads_data_redaction', true);
     var ag = window.adsbygoogle = window.adsbygoogle || [];
     ag.requestNonPersonalizedAds = c && c.ads ? 0 : 1;
-  } catch (e) {}
-  // never shown inside someone else's frame (clickjacking), except Google's own tools
-  try {
-    if (window.top !== window.self) {
-      var anc = (location.ancestorOrigins && location.ancestorOrigins[0]) || document.referrer || '';
-      if (!/^https?:\/\/([a-z0-9-]+\.)*(google\.[a-z.]+|googleusercontent\.com|googlesyndication\.com|doubleclick\.net|translate\.goog|bing\.com)(\/|$)/i.test(anc)) {
-        d.style.display = 'none';
-        window.top.location.replace(window.self.location.href);
-      }
-    }
   } catch (e) {}
 })();

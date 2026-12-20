@@ -1,5 +1,5 @@
-// RAHAMTALLAH — theme, menu, languages (3 full site languages + live translation of the whole site into any other),
-// filters, times, share, search, reader comfort, consent, ads. No tracking without consent.
+// RAHAMTALLAH — theme, menu, languages (3 full site languages + live translation into 95+ languages),
+// filters, times, share, search, reader comfort, consent, ads, privacy-friendly visitor counter.
 (function () {
   'use strict';
   var d = document.documentElement, body = document.body;
@@ -9,6 +9,14 @@
   var set = function (k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch (e) {} };
   var swap = function (fn) { document.startViewTransition ? document.startViewTransition(fn) : fn(); };
   var PAGE_LANG = d.lang;
+  var toastTimer = null;
+  function showToast(msg) {
+    var t = $('#toast'); if (!t) return;
+    if (msg) t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('show'); }, 2400);
+  }
 
   // ---------- theme ----------
   function setTheme(v) { swap(function () { d.setAttribute('data-theme', v); }); set('theme', v); marks(); }
@@ -37,6 +45,7 @@
     var rtf = window.Intl && Intl.RelativeTimeFormat ? new Intl.RelativeTimeFormat(lang, { numeric: 'auto' }) : null;
     $$('time[data-rel]').forEach(function (t) {
       var dt = new Date(t.getAttribute('datetime'));
+      if (isNaN(dt)) return;
       t.title = dt.toLocaleString(lang);
       var s = (dt - Date.now()) / 1000, a = Math.abs(s);
       if (!rtf || a > 7 * 86400) { t.textContent = dt.toLocaleDateString(lang, { day: 'numeric', month: 'long', year: 'numeric' }); return; }
@@ -73,11 +82,10 @@
   $$('.wire-i img, .card-img img').forEach(function (img) { img.addEventListener('error', function () { img.remove(); }); });
 
   // ---------- share ----------
-  function toast() { var t = $('#toast'); if (!t) return; t.classList.add('show'); setTimeout(function () { t.classList.remove('show'); }, 1800); }
   $$('[data-share]').forEach(function (b) {
     b.addEventListener('click', function () {
       if (navigator.share) navigator.share({ title: document.title, url: location.href }).catch(function () {});
-      else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(toast);
+      else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { showToast(); });
     });
   });
 
@@ -115,19 +123,63 @@
   }
 
   // =====================================================================
-  // Translation. Site languages ar/en/fr are real pages. Any other language: the whole page is
-  // translated live (and every next page too, until "show original"). Texts that are not in the
-  // page language (an untranslated story, a foreign headline) are translated automatically.
+  // Translation. Site languages ar/en/fr are real pages. Any other language is built lazily
+  // inside #langSheet (zero HTML bloat on pages) and translated live on demand.
   // =====================================================================
+  var EXTRA_LANGS = [
+    ['es', 'Español', 'Spanish'], ['de', 'Deutsch', 'German'], ['it', 'Italiano', 'Italian'], ['pt', 'Português', 'Portuguese'],
+    ['ru', 'Русский', 'Russian'], ['tr', 'Türkçe', 'Turkish'], ['fa', 'فارسی', 'Persian'], ['ur', 'اردو', 'Urdu'],
+    ['hi', 'हिन्दी', 'Hindi'], ['bn', 'বাংলা', 'Bengali'], ['id', 'Bahasa Indonesia', 'Indonesian'], ['ms', 'Bahasa Melayu', 'Malay'],
+    ['zh-CN', '中文（简体）', 'Chinese'], ['zh-TW', '中文（繁體）', 'Chinese Traditional'], ['ja', '日本語', 'Japanese'], ['ko', '한국어', 'Korean'],
+    ['nl', 'Nederlands', 'Dutch'], ['pl', 'Polski', 'Polish'], ['uk', 'Українська', 'Ukrainian'], ['sv', 'Svenska', 'Swedish'],
+    ['no', 'Norsk', 'Norwegian'], ['da', 'Dansk', 'Danish'], ['fi', 'Suomi', 'Finnish'], ['el', 'Ελληνικά', 'Greek'],
+    ['iw', 'עברית', 'Hebrew'], ['ro', 'Română', 'Romanian'], ['hu', 'Magyar', 'Hungarian'], ['cs', 'Čeština', 'Czech'],
+    ['sk', 'Slovenčina', 'Slovak'], ['bg', 'Български', 'Bulgarian'], ['sr', 'Српски', 'Serbian'], ['hr', 'Hrvatski', 'Croatian'],
+    ['sl', 'Slovenščina', 'Slovenian'], ['bs', 'Bosanski', 'Bosnian'], ['sq', 'Shqip', 'Albanian'], ['mk', 'Македонски', 'Macedonian'],
+    ['lt', 'Lietuvių', 'Lithuanian'], ['lv', 'Latviešu', 'Latvian'], ['et', 'Eesti', 'Estonian'], ['az', 'Azərbaycan', 'Azerbaijani'],
+    ['kk', 'Қазақ', 'Kazakh'], ['uz', 'Oʻzbek', 'Uzbek'], ['ky', 'Кыргызча', 'Kyrgyz'], ['tg', 'Тоҷикӣ', 'Tajik'],
+    ['tk', 'Türkmen', 'Turkmen'], ['mn', 'Монгол', 'Mongolian'], ['ps', 'پښتو', 'Pashto'], ['ckb', 'کوردی', 'Kurdish Sorani'],
+    ['ku', 'Kurdî', 'Kurdish Kurmanji'], ['hy', 'Հայերեն', 'Armenian'], ['ka', 'ქართული', 'Georgian'], ['th', 'ไทย', 'Thai'],
+    ['vi', 'Tiếng Việt', 'Vietnamese'], ['tl', 'Filipino', 'Filipino'], ['my', 'မြန်မာ', 'Burmese'], ['km', 'ខ្មែរ', 'Khmer'],
+    ['lo', 'ລາວ', 'Lao'], ['ne', 'नेपाली', 'Nepali'], ['si', 'සිංහල', 'Sinhala'], ['ta', 'தமிழ்', 'Tamil'],
+    ['te', 'తెలుగు', 'Telugu'], ['ml', 'മലയാളം', 'Malayalam'], ['kn', 'ಕನ್ನಡ', 'Kannada'], ['mr', 'मराठी', 'Marathi'],
+    ['gu', 'ગુજરાતી', 'Gujarati'], ['pa', 'ਪੰਜਾਬੀ', 'Punjabi'], ['sd', 'سنڌي', 'Sindhi'], ['ug', 'ئۇيغۇرچە', 'Uyghur'],
+    ['sw', 'Kiswahili', 'Swahili'], ['am', 'አማርኛ', 'Amharic'], ['ti', 'ትግርኛ', 'Tigrinya'], ['om', 'Oromoo', 'Oromo'],
+    ['so', 'Soomaali', 'Somali'], ['ha', 'Hausa', 'Hausa'], ['yo', 'Yorùbá', 'Yoruba'], ['ig', 'Igbo', 'Igbo'],
+    ['zu', 'isiZulu', 'Zulu'], ['xh', 'isiXhosa', 'Xhosa'], ['af', 'Afrikaans', 'Afrikaans'], ['mg', 'Malagasy', 'Malagasy'],
+    ['rw', 'Kinyarwanda', 'Kinyarwanda'], ['ln', 'Lingála', 'Lingala'], ['wo', 'Wolof', 'Wolof'], ['ca', 'Català', 'Catalan'],
+    ['eu', 'Euskara', 'Basque'], ['gl', 'Galego', 'Galician'], ['ga', 'Gaeilge', 'Irish'], ['cy', 'Cymraeg', 'Welsh'],
+    ['is', 'Íslenska', 'Icelandic'], ['mt', 'Malti', 'Maltese'], ['lb', 'Lëtzebuergesch', 'Luxembourgish'], ['eo', 'Esperanto', 'Esperanto'],
+    ['la', 'Latina', 'Latin'], ['ht', 'Kreyòl ayisyen', 'Haitian Creole'], ['yi', 'ייִדיש', 'Yiddish']
+  ];
   var sheet = $('#langSheet'), status = sheet && $('.tr-status', sheet), find = $('#langFind');
   var RTL_L = ['ar', 'fa', 'ur', 'he', 'iw', 'ps', 'ckb', 'ug', 'yi', 'sd', 'dv'];
   var dirOf = function (code) { return RTL_L.indexOf(code) > -1 ? 'rtl' : 'ltr'; };
   var say = function (k) { if (status) status.textContent = k ? status.getAttribute('data-' + k) || '' : ''; };
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var unesc = function (s) { var t = document.createElement('textarea'); t.innerHTML = s; return t.value; };
-  var langName = function (code) { var b = sheet && $('button[data-l="' + code + '"]', sheet); return b ? b.textContent : code; };
+  var langName = function (code) {
+    for (var i = 0; i < EXTRA_LANGS.length; i++) if (EXTRA_LANGS[i][0] === code) return EXTRA_LANGS[i][1];
+    return code;
+  };
+  var langGridBuilt = false;
+  function buildLangGrid() {
+    if (langGridBuilt || !sheet) return;
+    var grid = $('.lang-grid', sheet); if (!grid) return;
+    langGridBuilt = true;
+    var frag = document.createDocumentFragment();
+    EXTRA_LANGS.forEach(function (item) {
+      var b = document.createElement('button');
+      b.setAttribute('data-l', item[0]);
+      b.setAttribute('data-en', item[2]);
+      b.setAttribute('lang', item[0]);
+      b.setAttribute('dir', dirOf(item[0]));
+      b.textContent = item[1];
+      frag.appendChild(b);
+    });
+    grid.appendChild(frag);
+  }
 
-  // keep only safe inline markup from a machine translation
   function cleanHtml(html) {
     var doc = new DOMParser().parseFromString('<div>' + html + '</div>', 'text/html');
     var walk = function (node) {
@@ -143,7 +195,6 @@
     var root = doc.body.firstChild; walk(root); return root.innerHTML;
   }
 
-  // a small memory of translations on this device: pages open instantly the second time
   var MEM_MAX = 1500;
   function memLoad(to) { try { return JSON.parse(get('mt:' + to) || '{}'); } catch (e) { return {}; } }
   function memSave(to, m) { var k = Object.keys(m); if (k.length > MEM_MAX) k.slice(0, k.length - MEM_MAX).forEach(function (x) { delete m[x]; }); try { localStorage.setItem('mt:' + to, JSON.stringify(m)); } catch (e) { try { localStorage.removeItem('mt:' + to); } catch (x) {} } }
@@ -173,7 +224,6 @@
     }
     return out;
   }
-  // translate HTML snippets (cached); returns safe HTML
   async function mt(list, to) {
     var mem = memLoad(to), need = [], out = new Array(list.length);
     list.forEach(function (h, i) { if (mem[h] != null) out[i] = mem[h]; else need.push(i); });
@@ -186,10 +236,8 @@
     return out;
   }
 
-  // units of an element: block children for containers (story text, key points), else the element itself
   function units(el) { return /^(DIV|UL|OL|SECTION)$/.test(el.tagName) ? $$(':scope > *', el).filter(function (c) { return !c.classList.contains('ad'); }) : [el]; }
 
-  // texts written in another language than the page: translated when they come into view
   function autoTranslate(to) {
     var todo = $$('[data-at]').filter(function (el) { var l = (el.getAttribute('lang') || '').slice(0, 2); return l && l !== to.slice(0, 2) && !el.hasAttribute('data-done'); });
     if (!todo.length) return;
@@ -215,7 +263,6 @@
     later.forEach(function (el) { io.observe(el); });
   }
 
-  // the whole page in any language
   var SKIP = 'script,style,svg,noscript,code,time,input,textarea,[translate=no],.lang-grid,.langs3';
   function textNodes(root) {
     var out = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: function (n) {
@@ -260,10 +307,19 @@
   if (sheet) {
     $$('.langs3 a[data-core]').forEach(function (a) { a.addEventListener('click', function () { set('xl', null); set('lang', a.getAttribute('data-core')); }); });
     if (find) find.addEventListener('input', function () {
+      buildLangGrid();
       var v = find.value.trim().toLowerCase();
       $$('.lang-grid button', sheet).forEach(function (b) { b.hidden = !!v && (b.textContent + ' ' + b.getAttribute('data-en') + ' ' + b.getAttribute('data-l')).toLowerCase().indexOf(v) < 0; });
     });
-    sheet.addEventListener('toggle', function (e) { if (e.newState === 'open') { say(''); if (find && matchMedia('(hover: hover)').matches) find.focus(); var cur = get('xl'); $$('.lang-grid button', sheet).forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-l') === cur); }); } });
+    sheet.addEventListener('toggle', function (e) {
+      if (e.newState === 'open') {
+        buildLangGrid();
+        say('');
+        if (find && matchMedia('(hover: hover)').matches) find.focus();
+        var cur = get('xl');
+        $$('.lang-grid button', sheet).forEach(function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-l') === cur); });
+      }
+    });
     sheet.addEventListener('click', function (e) {
       var b = e.target.closest('button[data-l]'); if (!b) return;
       var code = b.getAttribute('data-l');
@@ -277,7 +333,7 @@
   if (xl) translatePage(xl).catch(function () { d.classList.remove('mt-wait'); autoTranslate(PAGE_LANG); });
   else autoTranslate(PAGE_LANG);
 
-  // ---------- Gmail button: the address is assembled only on tap (never shown, harder to harvest) ----------
+  // ---------- Gmail button: address assembled only on tap ----------
   $$('[data-mu]').forEach(function (a) {
     var to = function () { return a.getAttribute('data-mu').split('').reverse().join('') + '@' + a.getAttribute('data-md'); };
     a.addEventListener('click', function (e) {
@@ -289,58 +345,87 @@
     });
   });
 
-  // ---------- visit counter (totals only: no cookie, no identifier, nothing about the reader) ----------
-  // The owner's own device is left out: opening the site once with #owner-device marks this browser.
+  // ---------- visit counter v2 (real external human visitors only; owner device & bots excluded) ----------
   (function () {
-    if (location.hash === '#owner-device') { set('owner', '1'); try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
+    try {
+      if (sessionStorage.getItem('rt_owner_just_set') === '1') {
+        sessionStorage.removeItem('rt_owner_just_set');
+        var msg = PAGE_LANG === 'ar'
+          ? 'تم استثناء هذا الجهاز من عدّاد الزيارات ✓'
+          : PAGE_LANG === 'fr'
+            ? 'Cet appareil est exclu du compteur de visites ✓'
+            : 'This device is excluded from visit counting ✓';
+        setTimeout(function () { showToast(msg); }, 350);
+      }
+    } catch (e) {}
+    var isOwner = !!(get('rt_owner') || get('owner') || /(?:^|;\s*)rt_owner=1(?:;|$)/.test(document.cookie || ''));
+    if (isOwner) return;
     var host = body.getAttribute('data-host');
-    if (!host || location.hostname.replace(/^www\./, '') !== host || get('owner') || navigator.webdriver || /bot|crawl|spider|slurp|mediapartners|lighthouse|inspectiontool|headless|preview/i.test(navigator.userAgent)) return;
-    var hit = function (k) { try { fetch('https://abacus.jasoncameron.dev/hit/rahamtallah-site/' + k, { keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(function () {}); } catch (e) {} };
-    var count = function () {
-      var day = new Date().toISOString().slice(0, 10), first = false;
-      try { first = !sessionStorage.getItem('seen'); sessionStorage.setItem('seen', '1'); } catch (e) {}
-      hit('views-total'); hit('views-' + day);
-      if (first) { hit('visits-total'); hit('visits-' + day); }
+    var ua = navigator.userAgent || '';
+    var isBot = navigator.webdriver || window._phantom || window.callPhantom || window.__nightmare ||
+      /bot|crawl|spider|slurp|mediapartners|adsbot|googleother|google-extended|storebot|lighthouse|pagespeed|inspectiontool|headless|preview|whatsapp|telegram|facebook|twitter|linkedin|discord|slack|skype|curl|wget|python|axios|okhttp|go-http|node-fetch|gptbot|claudebot|chatgpt|perplexity|yandex|baidu|sogou|ahrefs|semrush|mj12|dotbot|bytespider|petalbot|amazonbot|applebot|duckduck|bingpreview|scrapy|selenium|puppeteer|playwright/i.test(ua);
+    if (!host || location.hostname.replace(/^www\./, '') !== host || isBot) return;
+
+    var counted = false;
+    var hit = function (k) {
+      try { fetch('https://abacus.jasoncameron.dev/hit/rahamtallah-site/' + k, { keepalive: true, credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(function () {}); } catch (e) {}
     };
-    // a page prepared in advance counts only when it is really opened
-    if (document.prerendering) document.addEventListener('prerenderingchange', count, { once: true }); else count();
+    var countNow = function () {
+      if (counted || document.visibilityState !== 'visible') return;
+      counted = true;
+      var now = Date.now();
+      var day = new Date(now).toISOString().slice(0, 10);
+      // Avoid double counting an immediate reload of the exact same page within 10 s
+      try {
+        var last = JSON.parse(sessionStorage.getItem('rt_vp') || 'null');
+        if (last && last.p === location.pathname && now - last.t < 10000) return;
+        sessionStorage.setItem('rt_vp', JSON.stringify({ p: location.pathname, t: now }));
+      } catch (e) {}
+      // A visit is counted once per 30-minute window across tabs on this browser
+      var lastVisit = parseInt(get('rt_vts') || '0', 10) || 0;
+      var isNewVisit = (now - lastVisit) > 30 * 60 * 1000;
+      set('rt_vts', String(now));
+      hit('v2-views-total');
+      hit('v2-views-' + day);
+      if (isNewVisit) {
+        hit('v2-visits-total');
+        hit('v2-visits-' + day);
+      }
+    };
+    var schedule = function () {
+      if (document.visibilityState === 'visible') {
+        setTimeout(function () { if (document.visibilityState === 'visible') countNow(); }, 1200);
+      } else {
+        document.addEventListener('visibilitychange', function onVis() {
+          if (document.visibilityState === 'visible') {
+            document.removeEventListener('visibilitychange', onVis);
+            setTimeout(function () { if (document.visibilityState === 'visible') countNow(); }, 1200);
+          }
+        });
+      }
+    };
+    if (document.prerendering) document.addEventListener('prerenderingchange', schedule, { once: true });
+    else schedule();
   })();
 
-  // ---------- consent: asked on the first visit, again after 6 months or when the text changes (CV) ----------
-  // Nothing optional runs before a choice. The choice is passed on to Google as Consent Mode v2 signals.
+  // ---------- consent (Consent Mode v2 default already set once in boot.js) ----------
   var CV = 2, ck = $('#cookie'), opts = $('.ck-opts'), choice = null;
   try { choice = JSON.parse(get('consent') || 'null'); } catch (e) {}
   if (!choice || choice.v !== CV || Date.now() - choice.t > 180 * 864e5) choice = null;
   window.dataLayer = window.dataLayer || [];
   var gtag = window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
   var signals = function (c) { var a = c && c.ads ? 'granted' : 'denied', s = c && c.stats ? 'granted' : 'denied'; return { ad_storage: a, ad_user_data: a, ad_personalization: a, analytics_storage: s, functionality_storage: 'granted', security_storage: 'granted' }; };
-  gtag('consent', 'default', Object.assign({ wait_for_update: 500 }, signals(choice)));
-  gtag('set', 'ads_data_redaction', true);
+  var custom = function (on) { if (!ck) return; opts.hidden = !on; $('[data-consent=custom]', ck).hidden = on; $('[data-consent=save]', ck).hidden = !on; };
   var openCookies = function (full) {
     if (!ck) return;
     $$('[data-ck-opt]', ck).forEach(function (i) { i.checked = !!(choice && choice[i.getAttribute('data-ck-opt')]); });
     custom(!!full);
     ck.hidden = false; void ck.offsetWidth; ck.classList.add('show');
   };
-  var custom = function (on) { opts.hidden = !on; $('[data-consent=custom]', ck).hidden = on; $('[data-consent=save]', ck).hidden = !on; };
-  var closeCookies = function () { ck.classList.remove('show'); setTimeout(function () { ck.hidden = true; }, 300); };
-  var choose = function (c) {
-    var before = choice; choice = { v: CV, t: Date.now(), ads: c.ads ? 1 : 0, stats: c.stats ? 1 : 0 };
-    set('consent', JSON.stringify(choice)); gtag('consent', 'update', signals(choice)); closeCookies();
-    // ads already on the page keep the old choice until it reloads
-    if (before && before.ads !== choice.ads && $('script[data-adsense]')) location.reload(); else startAds();
-  };
-  if (ck) ck.addEventListener('click', function (e) {
-    var b = e.target.closest('[data-consent]'); if (!b) return;
-    var k = b.getAttribute('data-consent');
-    if (k === 'custom') return custom(true);
-    choose(k === 'all' ? { ads: 1, stats: 1 } : k === 'none' ? {} : { ads: $('[data-ck-opt=ads]', ck).checked, stats: $('[data-ck-opt=stats]', ck).checked });
-  });
-  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (x) {} openCookies(true); }); });
+  var closeCookies = function () { if (!ck) return; ck.classList.remove('show'); setTimeout(function () { ck.hidden = true; }, 300); };
 
-  // ---------- ads (only when an AdSense account is configured; never before a choice) ----------
-  // In Europe Google's own certified message asks instead: ours steps aside when it is there.
-  var ADC = body.getAttribute('data-ads'), adsOn = false;
+  // ---------- ads (AdSense Auto Ads + optional manual slots, zero obstacles) ----------
+  var ADC = body.getAttribute('data-ads'), adsPushed = false;
   var ag = window.adsbygoogle = window.adsbygoogle || [];
   function loadAds() {
     if (!ADC || $('script[data-adsense]')) return;
@@ -350,20 +435,40 @@
     document.head.appendChild(s);
   }
   function startAds(npa) {
-    if (!ADC || adsOn) return; adsOn = true;
+    if (!ADC) return;
     loadAds();
-    window.adsbygoogle.requestNonPersonalizedAds = npa != null ? npa : choice && choice.ads ? 0 : 1;
-    window.adsbygoogle.pauseAdRequests = 0;
-    var push = function (el) { try { window.adsbygoogle.push({}); } catch (e) {} };
-    $$('.ad ins.adsbygoogle').forEach(push);
+    window.adsbygoogle.requestNonPersonalizedAds = npa != null ? npa : (choice && choice.ads ? 0 : 1);
+    if (adsPushed) return;
+    adsPushed = true;
+    $$('.ad ins.adsbygoogle').forEach(function () { try { window.adsbygoogle.push({}); } catch (e) {} });
   }
+  var choose = function (c) {
+    var prevAds = choice ? !!choice.ads : false;
+    choice = { v: CV, t: Date.now(), ads: c.ads ? 1 : 0, stats: c.stats ? 1 : 0 };
+    set('consent', JSON.stringify(choice));
+    gtag('consent', 'update', signals(choice));
+    closeCookies();
+    if (prevAds !== !!choice.ads && $('script[data-adsense]')) {
+      window.adsbygoogle.requestNonPersonalizedAds = choice.ads ? 0 : 1;
+      location.reload();
+    } else {
+      startAds();
+    }
+  };
+  if (ck) ck.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-consent]'); if (!b) return;
+    var k = b.getAttribute('data-consent');
+    if (k === 'custom') return custom(true);
+    choose(k === 'all' ? { ads: 1, stats: 1 } : k === 'none' ? {} : { ads: $('[data-ck-opt=ads]', ck).checked, stats: $('[data-ck-opt=stats]', ck).checked });
+  });
+  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (x) {} openCookies(true); }); });
+
   function askNow() { if (location.hash !== '#cookies') openCookies(false); }
   if (location.hash === '#cookies') openCookies(true);
   if (choice) startAds();
   else if (!ADC) askNow();
   else {
-    loadAds();
-    startAds(1);   // ads show at once, non-personalised; personalised only after "Accept"
+    startAds(1);
     var asked = false, t0 = Date.now();
     var iv = setInterval(function () {
       if (choice || asked) return clearInterval(iv);
@@ -372,13 +477,13 @@
         window.__tcfapi('addEventListener', 2, function (d2, ok) {
           if (!ok) return askNow();
           if (d2.gdprApplies === false) { if (!choice) askNow(); }
-          else if (d2.eventStatus === 'tcloaded' || d2.eventStatus === 'useractioncomplete') startAds(0);   // Google reads the visitor's answer itself
+          else if (d2.eventStatus === 'tcloaded' || d2.eventStatus === 'useractioncomplete') startAds(0);
         });
       } else if (Date.now() - t0 > 2000) { clearInterval(iv); asked = true; askNow(); }
     }, 150);
   }
 
-  // ---------- ratings + public comments ----------
+  // ---------- ratings + public comments (only when configured) ----------
   var CU = body.getAttribute('data-cu'), CK = body.getAttribute('data-ck');
   if (CU && CK) {
     var api = function (fn, args) {
@@ -422,7 +527,7 @@
       var v = +b.getAttribute('data-star');
       set('rated:' + slug, v);
       $$('[data-star]', rate).forEach(function (x) { x.classList.toggle('on', +x.getAttribute('data-star') <= v); });
-      api('rate', { p_slug: slug, p_voter: voter, p_stars: v }).then(function (m) { paint(m); var t = $('#toast'); if (t) { t.textContent = rate.getAttribute('data-thanks'); t.classList.add('show'); setTimeout(function () { t.classList.remove('show'); }, 1800); } }).catch(function () {});
+      api('rate', { p_slug: slug, p_voter: voter, p_stars: v }).then(function (m) { paint(m); showToast(rate.getAttribute('data-thanks')); }).catch(function () {});
     });
     var form = box && $('.c-form', box);
     if (form) {
@@ -430,7 +535,7 @@
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var st = $('.c-status', form), btn = $('button[type=submit]', form);
-        if (form.elements.website.value) return; // bots fill the hidden field
+        if (form.elements.website.value) return;
         btn.disabled = true; st.textContent = '';
         set('cname', nm.value.trim());
         api('add_comment', { p_slug: slug, p_name: nm.value.trim(), p_body: form.elements.body.value.trim(), p_lang: d.lang, p_voter: voter })
@@ -444,7 +549,6 @@
   if (ac) ac.addEventListener('click', function (e) {
     e.preventDefault();
     var shown = false;
-    // Google's own privacy message (when it is set up in AdSense), otherwise our cookie and ad settings
     try {
       window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
       window.googlefc.callbackQueue.push(function () { if (window.googlefc.showRevocationMessage) { shown = true; window.googlefc.showRevocationMessage(); } });
@@ -452,80 +556,51 @@
     setTimeout(function () { if (!shown) { var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (y) {} openCookies(true); } }, 600);
   });
 
-  // ---------- offline + instant repeat visits ----------
-  if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', function () { navigator.serviceWorker.register(body.getAttribute('data-base') + 'sw.js').catch(function () {}); });
-})();
-
-// ================= reader comfort =================
-(function () {
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var root = document.documentElement;
-  var fs = parseFloat((function () { try { return localStorage.getItem('fs'); } catch (e) { return null; } })() || '1');
-  var setFs = function (v) { fs = Math.min(1.4, Math.max(0.85, Math.round(v * 100) / 100)); root.style.setProperty('--fs', fs); try { localStorage.setItem('fs', fs); } catch (e) {} };
+  // ---------- reader comfort: font size, dock, auto-hide bar, text-to-speech ----------
+  var fs = parseFloat(get('fs') || '1');
+  var setFs = function (v) { fs = Math.min(1.4, Math.max(0.85, Math.round(v * 100) / 100)); d.style.setProperty('--fs', fs); set('fs', String(fs)); };
   setFs(fs);
   $$('[data-fs]').forEach(function (b) { b.addEventListener('click', function () { setFs(fs + 0.075 * +b.getAttribute('data-fs')); }); });
 
-  var dock = $('.dock'), top = $('[data-top]'), busy = false;
+  var dock = $('.dock'), topBtn = $('[data-top]'), bar = $('.bar'), lastY = scrollY, busy = false;
   var upd = function () {
     busy = false;
-    var max = root.scrollHeight - innerHeight, p = max > 0 ? scrollY / max : 0;
-    if (dock) dock.classList.toggle('show', scrollY > innerHeight * 0.6);
-    if (top) top.style.setProperty('--p', Math.round(p * 100));
+    var y = scrollY, max = d.scrollHeight - innerHeight, p = max > 0 ? y / max : 0;
+    if (dock) dock.classList.toggle('show', y > innerHeight * 0.6);
+    if (topBtn) topBtn.style.setProperty('--p', Math.round(p * 100));
+    if (bar) { bar.classList.toggle('hide', y > lastY && y > 300); lastY = y; }
   };
   addEventListener('scroll', function () { if (!busy) { busy = true; requestAnimationFrame(upd); } }, { passive: true });
   upd();
-  if (top) top.addEventListener('click', function () { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
+  if (topBtn) topBtn.addEventListener('click', function () { scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); });
 
-  // ---------- ad blocker: the site lives from its ads, so a visitor who blocks them is asked to allow them ----------
-  var abw = $('#abw');
-  if (abw && ADC && !/bot|crawl|spider|slurp|mediapartners|adsbot|google-inspectiontool|lighthouse|pagespeed|headless/i.test(navigator.userAgent)) {
-    var bait = document.createElement('div');
-    bait.className = 'adsbox ad-banner ad-placement pub_300x250 textads banner-ads sponsor-ad';
-    bait.setAttribute('aria-hidden', 'true');
-    bait.style.cssText = 'position:absolute;left:-9999px;top:-9999px;width:3px;height:3px';
-    bait.innerHTML = '&nbsp;';
-    document.body.appendChild(bait);
-    var baitHidden = function () { var cs = getComputedStyle(bait); return !document.body.contains(bait) || bait.offsetHeight === 0 || cs.display === 'none' || cs.visibility === 'hidden'; };
-    var probe = function () {
-      return fetch('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(ADC), { method: 'HEAD', mode: 'no-cors', cache: 'no-store' })
-        .then(function () { return false; }, function () { return navigator.onLine !== false; });
-    };
-    var show = function (on) { abw.hidden = !on; document.documentElement.classList.toggle('abw-on', on); if (on) { var b = $('[data-abw-retry]', abw); if (b) b.focus(); } };
-    var check = function () { probe().then(function (netBlocked) { show(netBlocked || baitHidden()); }); };
-    setTimeout(check, 1200);
-    setInterval(function () { if (!abw.hidden) check(); }, 4000);
-    abw.addEventListener('click', function (e) { if (e.target.closest('[data-abw-retry]')) location.reload(); });
-    abw.addEventListener('keydown', function (e) { if (e.key === 'Escape') e.preventDefault(); });
-  }
-
-  // header hides while reading down, comes back on the way up
-  var bar = $('.bar'), lastY = scrollY;
-  if (bar) addEventListener('scroll', function () { var y = scrollY; bar.classList.toggle('hide', y > lastY && y > 300); lastY = y; }, { passive: true });
-
-  // listen to the story with the device's own voice
   var btn = $('[data-listen]');
   if (btn) {
-    if (!('speechSynthesis' in window)) { btn.hidden = true; return; }
-    var queue = [], idx = 0, playing = false;
-    var label = function () { $('.lbl', btn).textContent = btn.getAttribute('data-' + (playing ? 'stop' : 'play')); btn.classList.toggle('on', playing); };
-    var mark = function (el) { $$('.reading-now').forEach(function (e) { e.classList.remove('reading-now'); }); if (el) { el.classList.add('reading-now'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } };
-    var voiceFor = function (lang) { return speechSynthesis.getVoices().filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(lang) === 0; })[0] || null; };
-    var speak = function () {
-      if (!playing) return;
-      if (idx >= queue.length) { playing = false; idx = 0; mark(null); label(); return; }
-      var el = queue[idx], lang = ((el.closest('[lang]') || root).getAttribute('lang') || 'ar').slice(0, 2);
-      var ut = new SpeechSynthesisUtterance(el.textContent);
-      ut.lang = lang; var v = voiceFor(lang); if (v) ut.voice = v;
-      ut.onend = ut.onerror = function () { idx++; speak(); };
-      mark(el.closest('.prose') ? el : null);
-      speechSynthesis.speak(ut);
-    };
-    btn.addEventListener('click', function () {
-      if (playing) { playing = false; speechSynthesis.cancel(); mark(null); label(); return; }
-      queue = [$('.post-title'), $('.post-lead')].concat($$('.kp li'), $$('.prose > p, .prose > h2, .prose > h3, .prose > ul > li, .prose > ol > li, .prose > blockquote')).filter(Boolean);
-      playing = true; label(); speechSynthesis.cancel(); speak();
-    });
-    addEventListener('pagehide', function () { speechSynthesis.cancel(); });
+    if (!('speechSynthesis' in window)) { btn.hidden = true; }
+    else {
+      var queue = [], idxS = 0, playing = false;
+      var label = function () { $('.lbl', btn).textContent = btn.getAttribute('data-' + (playing ? 'stop' : 'play')); btn.classList.toggle('on', playing); };
+      var mark = function (el) { $$('.reading-now').forEach(function (e) { e.classList.remove('reading-now'); }); if (el) { el.classList.add('reading-now'); el.scrollIntoView({ block: 'center', behavior: 'smooth' }); } };
+      var voiceFor = function (lang) { return speechSynthesis.getVoices().filter(function (x) { return x.lang && x.lang.toLowerCase().indexOf(lang) === 0; })[0] || null; };
+      var speak = function () {
+        if (!playing) return;
+        if (idxS >= queue.length) { playing = false; idxS = 0; mark(null); label(); return; }
+        var el = queue[idxS], lang = ((el.closest('[lang]') || d).getAttribute('lang') || 'ar').slice(0, 2);
+        var ut = new SpeechSynthesisUtterance(el.textContent);
+        ut.lang = lang; var v = voiceFor(lang); if (v) ut.voice = v;
+        ut.onend = ut.onerror = function () { idxS++; speak(); };
+        mark(el.closest('.prose') ? el : null);
+        speechSynthesis.speak(ut);
+      };
+      btn.addEventListener('click', function () {
+        if (playing) { playing = false; speechSynthesis.cancel(); mark(null); label(); return; }
+        queue = [$('.post-title'), $('.post-lead')].concat($$('.kp li'), $$('.prose > p, .prose > h2, .prose > h3, .prose > ul > li, .prose > ol > li, .prose > blockquote')).filter(Boolean);
+        playing = true; label(); speechSynthesis.cancel(); speak();
+      });
+      addEventListener('pagehide', function () { speechSynthesis.cancel(); });
+    }
   }
+
+  // ---------- offline + instant repeat visits ----------
+  if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', function () { navigator.serviceWorker.register(body.getAttribute('data-base') + 'sw.js').catch(function () {}); });
 })();
