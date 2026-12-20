@@ -66,6 +66,67 @@
       "publisher": "GOAL"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4nNdl1u4Bqi4LxmT0TnkUXqLjwtU2qqehvsonZAdnhB0rH0O7u9CJjpUNpgI",
-  "news": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso"
+  "image": "assets/photos/03ba4e5e5b356d-w050c.webp",
+  "news": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
+  "photo_checked": "2026-12-20T19:08:30.031Z",
+  "photos": [
+    {
+      "file": "assets/photos/03ba4e5e5b356d.webp",
+      "wide": "assets/photos/03ba4e5e5b356d-w050c.webp",
+      "name": {
+        "en": "Quique Sánchez Flores",
+        "ar": "كيكي سانشيز فلوريس",
+        "fr": "Quique Sánchez Flores"
+      },
+      "id": "Q352313",
+      "title": "Quique Flores.JPG",
+      "author": "Ballmonte",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Quique_Flores.JPG",
+      "year": 2010
+    },
+    {
+      "file": "assets/photos/df2f31fb8fd8d7.webp",
+      "wide": "assets/photos/df2f31fb8fd8d7-w9502.webp",
+      "name": {
+        "en": "Denís Suárez",
+        "ar": "دينيس سواريز",
+        "fr": "Denis Suárez"
+      },
+      "id": "Q2092171",
+      "title": "Denis Suárez.jpg",
+      "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez.jpg",
+      "year": 2012,
+      "team": {
+        "en": "Deportivo Alavés",
+        "ar": "ديبورتيفو ألافيس",
+        "fr": "Deportivo Alavés"
+      }
+    },
+    {
+      "file": "assets/photos/6f38913c0ba84c.webp",
+      "wide": "assets/photos/6f38913c0ba84c-we603.webp",
+      "name": {
+        "en": "Ezequiel Ponce",
+        "ar": "إيزيكيل بونسه",
+        "fr": "Ezequiel Ponce"
+      },
+      "id": "Q16554916",
+      "title": "Ezequiel Ponce 2019 (1).jpg",
+      "author": "Антон Зайцев",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Ezequiel_Ponce_2019_(1).jpg",
+      "year": 2019,
+      "team": {
+        "en": "Elche CF",
+        "ar": "نادي إلتشي",
+        "fr": "Elche CF"
+      }
+    }
+  ]
 }

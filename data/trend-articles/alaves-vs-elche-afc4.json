@@ -81,6 +81,62 @@
       "publisher": "Xinhua"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4nNdl1u4Bqi4LxmT0TnkUXqLjwtU2qqehvsonZAdnhB0rH0O7u9CJjpUNpgI",
-  "news": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso"
+  "image": "assets/photos/4436c7ad4e3968-w9c6c.webp",
+  "news": "https://alicanteplaza.es/alicanteplaza/deportesalicante/el-elche-cf-quiere-atragantarse-con-el-turron-y-no-con-el-descenso",
+  "photo_checked": "2026-12-20T19:08:23.009Z",
+  "photos": [
+    {
+      "file": "assets/photos/4436c7ad4e3968.webp",
+      "wide": "assets/photos/4436c7ad4e3968-w9c6c.webp",
+      "name": {
+        "en": "Quique Sánchez Flores",
+        "ar": "كيكي سانشيز فلوريس",
+        "fr": "Quique Sánchez Flores"
+      },
+      "id": "Q352313",
+      "title": "150714 Quique Flores.jpg",
+      "author": "Franziska",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:150714_Quique_Flores.jpg",
+      "year": 2015
+    },
+    {
+      "file": "assets/photos/8271cb91b7b2f1.webp",
+      "wide": "assets/photos/8271cb91b7b2f1-w9502.webp",
+      "name": {
+        "en": "Eduardo Coudet",
+        "ar": "إدواردو جرمان كوديه",
+        "fr": "Eduardo Coudet"
+      },
+      "id": "Q2547652",
+      "title": "Chacho Coudet en San Luis.jpg",
+      "author": "Alihf Esparza from San Luis Potosí, México",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chacho_Coudet_en_San_Luis.jpg",
+      "year": 2009
+    },
+    {
+      "file": "assets/photos/df2f31fb8fd8d7.webp",
+      "wide": "assets/photos/df2f31fb8fd8d7-w3eb0.webp",
+      "name": {
+        "en": "Denís Suárez",
+        "ar": "دينيس سواريز",
+        "fr": "Denis Suárez"
+      },
+      "id": "Q2092171",
+      "title": "Denis Suárez.jpg",
+      "author": "Catherine Kõrtsmik from Tallinn, Estonia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Denis_Su%C3%A1rez.jpg",
+      "year": 2012,
+      "team": {
+        "en": "Deportivo Alavés",
+        "ar": "ديبورتيفو ألافيس",
+        "fr": "Deportivo Alavés"
+      }
+    }
+  ]
 }
