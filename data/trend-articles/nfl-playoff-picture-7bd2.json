@@ -79,6 +79,46 @@
       "publisher": "Miami Herald"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_X_Aus21-hjvsVxT_aI4l97QzPBKQFtrgqKEyKSrXHV0gC3ztrSC1kxLrBmI",
-  "news": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
+  "image": "assets/photos/855cbfe5f48705-w5a6b.webp",
+  "news": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15",
+  "photo_checked": "2026-12-20T22:58:03.990Z",
+  "photos": [
+    {
+      "file": "assets/photos/855cbfe5f48705.webp",
+      "wide": "assets/photos/855cbfe5f48705-w5a6b.webp",
+      "name": {
+        "en": "Bryce Young",
+        "ar": "Bryce Young",
+        "fr": "Bryce Young"
+      },
+      "id": "Q79416176",
+      "title": "Bryce Young at W.P.T. Hill Field - 2024 - 02 (cropped).jpg",
+      "author": "Sgt. Andrew Skiver",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Bryce_Young_at_W.P.T._Hill_Field_-_2024_-_02_(cropped).jpg",
+      "year": 2024
+    },
+    {
+      "file": "assets/photos/6cd724545eaf66.webp",
+      "wide": "assets/photos/6cd724545eaf66-wce36.webp",
+      "name": {
+        "en": "Von Miller",
+        "ar": "فون ميلر",
+        "fr": "Von Miller"
+      },
+      "id": "Q1823140",
+      "title": "Commanders Training Camp - 54752497153.jpg",
+      "author": "All-Pro Reels",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Commanders_Training_Camp_-_54752497153.jpg",
+      "year": 2025,
+      "team": {
+        "en": "Buffalo Bills",
+        "ar": "بوفالو بيلز",
+        "fr": "Bills de Buffalo"
+      }
+    }
+  ]
 }

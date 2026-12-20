@@ -83,6 +83,67 @@
       "publisher": "NBC Sports"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQk_sfEOEMdW3oGZiebJtbOQOYCqQzwW7bKwPr1F7R45ZZd90IyKwLCzIijr4Q",
-  "news": "https://mashable.com/entertainment/cowboys-rams-nfl-2026-live-stream-for-free"
+  "image": "assets/photos/d1eb3d53ed7556-w3dd1.webp",
+  "news": "https://mashable.com/entertainment/cowboys-rams-nfl-2026-live-stream-for-free",
+  "photo_checked": "2026-12-20T22:58:12.872Z",
+  "photos": [
+    {
+      "file": "assets/photos/d1eb3d53ed7556.webp",
+      "wide": "assets/photos/d1eb3d53ed7556-w3dd1.webp",
+      "name": {
+        "en": "Dak Prescott",
+        "ar": "داك بريسكوت",
+        "fr": "Dak Prescott"
+      },
+      "id": "Q16235747",
+      "title": "Dak Prescott WAS @ DAL 2021 (cropped).jpg",
+      "author": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dak_Prescott_WAS_@_DAL_2021_(cropped).jpg",
+      "year": 2021
+    },
+    {
+      "file": "assets/photos/8c04cf79af1200.webp",
+      "wide": "assets/photos/8c04cf79af1200-w7844.webp",
+      "name": {
+        "en": "Odell Beckham Jr.",
+        "ar": "Odell Beckham Jr.",
+        "fr": "Odell Beckham"
+      },
+      "id": "Q16212482",
+      "title": "Odell Beckham Jr. (51402744025) (cropped).jpg",
+      "author": "Erik Drost",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Odell_Beckham_Jr._(51402744025)_(cropped).jpg",
+      "year": 2021,
+      "team": {
+        "en": "Los Angeles Rams",
+        "ar": "لوس أنجيليس رامز",
+        "fr": "Rams de Los Angeles"
+      }
+    },
+    {
+      "file": "assets/photos/c109f0e58446c4.webp",
+      "wide": "assets/photos/c109f0e58446c4-w9502.webp",
+      "name": {
+        "en": "Michael Bennett",
+        "ar": "ميخائيل بينيت",
+        "fr": "Michael Bennett"
+      },
+      "id": "Q7330923",
+      "title": "Michael Bennett.jpg",
+      "author": "All-Pro Reels",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Michael_Bennett.jpg",
+      "year": 2019,
+      "team": {
+        "en": "Dallas Cowboys",
+        "ar": "دالاس كاوبويز",
+        "fr": "Cowboys de Dallas"
+      }
+    }
+  ]
 }

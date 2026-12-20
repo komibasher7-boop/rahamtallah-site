@@ -80,6 +80,41 @@
       "publisher": "Daily Mail"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLXCL1c5rkGA4FeUTAdkonAsmcd0X84Oj4Q5GQQM3D0Ojafx-Anv5185ihOoM",
-  "news": "https://www.skysports.com/darts/live-blog/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace"
+  "image": "assets/photos/1eaf6916539e86-w9af5.webp",
+  "news": "https://www.skysports.com/darts/live-blog/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
+  "photo_checked": "2026-12-20T22:57:49.799Z",
+  "photos": [
+    {
+      "file": "assets/photos/1eaf6916539e86.webp",
+      "wide": "assets/photos/1eaf6916539e86-w9af5.webp",
+      "name": {
+        "en": "Ricky Evans",
+        "ar": "ريكي إيفانز",
+        "fr": "Ricky Evans"
+      },
+      "id": "Q16233126",
+      "title": "Rapid Ricky Evans.png",
+      "author": "Darts Actueel",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rapid_Ricky_Evans.png",
+      "year": 2023
+    },
+    {
+      "file": "assets/photos/830de7a65fe1f4.webp",
+      "wide": "assets/photos/830de7a65fe1f4-weaa4.webp",
+      "name": {
+        "en": "Jermaine Wattimena",
+        "ar": "Jermaine Wattimena",
+        "fr": "Jermaine Wattimena"
+      },
+      "id": "Q18638166",
+      "title": "Jermaine Wattimena 2024.png",
+      "author": "DARTS NOW",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jermaine_Wattimena_2024.png",
+      "year": 2024
+    }
+  ]
 }
