@@ -7,8 +7,9 @@ import path from 'node:path';
 import { ROOT, DATA, config, listArticles, extractJson, readJson, writeJson, audienceLangs } from './lib.mjs';
 
 const cfg = config();
-const key = process.env.GEMINI_API_KEY || String(process.env.GEMINI_API_KEYS || '').split(',')[0].trim() || (process.env.RB27_URL ? 'rb27' : '');
-if (!key) { console.log('GEMINI_API_KEY missing — skipping translations.'); process.exit(0); }
+const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
+if (!KEYS.length && process.env.RB27_URL) KEYS.push('rb27');
+if (!KEYS.length) { console.log('GEMINI_API_KEY missing — skipping translations.'); process.exit(0); }
 const args = process.argv.slice(2);
 const MAX = Number(args.includes('--max') ? args[args.indexOf('--max') + 1] : 24);
 const LANGS = cfg.translateLangs || [];
@@ -16,21 +17,28 @@ const NAMES = Object.fromEntries((cfg.languages || []).map((l) => [l.code, l.en]
 const DIR = path.join(ROOT, 'content', 'translations');
 const models = cfg.geminiModels || ['gemini-3.5-flash', 'gemini-flash-latest'];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const dead = new Set();
 
 async function gemini(prompt) {
-  let last;
+  let last = new Error('no model available');
   for (const model of models) {
-    try {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
-        signal: AbortSignal.timeout(150000),
-      });
-      const j = await r.json();
-      if (!r.ok) throw new Error(`${model}: HTTP ${r.status} ${(j.error?.message || '').slice(0, 120)}`);
-      return extractJson((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
-    } catch (e) { last = e; }
+    for (const key of KEYS) {
+      if (dead.has(`${key}|${model}`)) continue;
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+          body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
+          signal: AbortSignal.timeout(150000),
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) {
+          if (r.status === 429 || r.status === 404 || r.status === 403) dead.add(`${key}|${model}`);
+          throw new Error(`${model}: HTTP ${r.status} ${(j.error?.message || '').slice(0, 120)}`);
+        }
+        return extractJson((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
+      } catch (e) { last = e; }
+    }
   }
   throw last;
 }

@@ -57,7 +57,10 @@ jobs:
         run: |
           git config user.name "site-bot"
           git config user.email "site-bot@users.noreply.github.com"
-          mkdir -p assets/photos && git add -A content data/trend-articles assets/stories assets/photos
+          mkdir -p assets/photos
+          for p in content data/trend-articles assets/stories assets/photos; do
+            { [ -e "$p" ] || git ls-files --error-unmatch "$p" >/dev/null 2>&1; } && git add -A -- "$p"
+          done
           if ! git diff --cached --quiet; then
             git commit -m "Site: post completed (cover, translations) [skip ci]"
             for i in 1 2 3; do git pull -q --rebase -X ours && git push -q && break; sleep 5; done

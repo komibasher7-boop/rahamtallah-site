@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs } from './lib.mjs';
+import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs, licenseUrlOf, safeUrl } from './lib.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
@@ -43,7 +43,7 @@ const trendArt = new Map(trendArts.map((a) => [String(a.term).toLowerCase(), a])
 const CORE = ['ar', 'en', 'fr'];
 const PFX = { ar: '', en: 'en/', fr: 'fr/' };
 for (const l of cfg.languages || []) if (!(l.code in PFX)) PFX[l.code] = `${l.code}/`;   // extra story languages: /<lang>/…
-const LOCALE = { ar: 'ar_AR', en: 'en_US', fr: 'fr_FR' };
+const LOCALE = { ar: 'ar_AR', en: 'en_US', fr: 'fr_FR', es: 'es_ES', de: 'de_DE', tr: 'tr_TR', ur: 'ur_PK', id: 'id_ID', pt: 'pt_BR', it: 'it_IT', ru: 'ru_RU', zh: 'zh_CN', hi: 'hi_IN', fa: 'fa_IR', ms: 'ms_MY', bn: 'bn_BD', ja: 'ja_JP', ko: 'ko_KR', nl: 'nl_NL', pl: 'pl_PL', sw: 'sw_KE', ha: 'ha_NG', so: 'so_SO', am: 'am_ET' };
 const NAME = { ar: 'العربية', en: 'English', fr: 'Français' };
 let L = 'ar', LI = 0;
 const clean = (p) => String(p || '').replace(/^\//, '');
@@ -247,7 +247,7 @@ function small(rel) {
   return smallCache.get(rel);
 }
 const srcset = (rel, sizes) => { const s = small(rel); return s ? ` srcset="${ua(s)} 640w, ${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w" sizes="${sizes}"` : ''; };
-const credit = (p) => `${p.archive ? `<b>${T('archPhoto')}</b> · ` : ''}${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${p.license_url ? `<a href="${esc(p.license_url)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`;
+const credit = (p) => { const lu = licenseUrlOf(p); return `${p.archive ? `<b>${T('archPhoto')}</b> · ` : ''}${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${lu ? `<a href="${esc(lu)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`; };
 /** Main picture of a page: a tall portrait is shown whole on a blurred copy of itself. */
 function figure(a, alt) {
   const p = coverPhoto(a);
@@ -266,11 +266,31 @@ function weave(html, a) {
   return out.join('') + rest.map(inline).join('');
 }
 const inline = (p) => { const [w, h] = webpSize(path.join(ROOT, p.file)) || [1280, 720]; return `<figure class="in-fig${w / h < 1.3 ? ' tall' : ''}"><img src="${ua(p.file)}"${srcset(p.file, '(min-width:840px) 720px, 100vw')} alt="${esc(PL(p.name))}" width="${w}" height="${h}" loading="lazy" decoding="async"><figcaption>${credit(p)}</figcaption></figure>`; };
-const imgObj = (rel, p) => { const [w, h] = webpSize(path.join(ROOT, rel)) || [1280, 720]; return { '@type': 'ImageObject', url: absA(rel), contentUrl: absA(rel), width: w, height: h, ...(p ? { caption: PL(p.name), creditText: `${p.author} / ${p.license}`, creator: { '@type': 'Person', name: p.author }, copyrightNotice: p.author, ...(p.license_url ? { license: p.license_url } : {}), acquireLicensePage: p.source } : {}) }; };
-const ldImages = (a) => { const p = coverPhoto(a); if (p) return [imgObj(p.wide, p), imgObj(p.file, p)]; return isLocal(a.image) ? [imgObj(a.image)] : [absA('assets/og.png')]; };
+const imgObj = (rel, p) => {
+  const [w, h] = rel === 'assets/og.png' ? [1200, 630] : (webpSize(path.join(ROOT, rel)) || [1280, 720]);
+  if (p) {
+    const author = String(p.author || 'Wikimedia Commons').trim();
+    const licName = String(p.license || 'Public domain').trim();
+    const licUrl = licenseUrlOf(p, absA('terms/'));
+    const acqUrl = safeUrl(p.source || '') || licUrl;
+    return { '@type': 'ImageObject', url: absA(rel), contentUrl: absA(rel), width: w, height: h, caption: PL(p.name) || cfg.name, creditText: `${author} / ${licName}`, creator: { '@type': 'Person', name: author }, copyrightNotice: author, license: licUrl, acquireLicensePage: acqUrl };
+  }
+  return { '@type': 'ImageObject', url: absA(rel), contentUrl: absA(rel), width: w, height: h, creditText: cfg.name, creator: { '@type': 'Organization', name: cfg.name, url: absA() }, copyrightNotice: `© ${new Date().getUTCFullYear()} ${cfg.name}`, license: absA('terms/'), acquireLicensePage: absA('contact/') };
+};
+const ldImages = (a) => {
+  const out = [], seen = new Set();
+  const push = (rel, p) => { if (!rel || seen.has(rel)) return; seen.add(rel); out.push(imgObj(rel, p)); };
+  const cp = coverPhoto(a);
+  if (cp) { push(cp.wide, cp); push(cp.file, cp); }
+  else if (isLocal(a.image)) push(a.image, null);
+  for (const p of a.photos || []) if (p !== cp) push(p.file, p);
+  if (!out.length) push('assets/og.png', null);
+  return out;
+};
 const ldAbout = (a) => ((a.photos || []).length ? { about: a.photos.map((p) => ({ '@type': 'Person', name: PL(p.name), sameAs: `https://www.wikidata.org/wiki/${p.id}` })) } : {});
-// first publication with its hour (older stories only kept the day)
-const pubOf = (a) => a.published || (String(a.updated || '').startsWith(String(a.date)) ? a.updated : a.date);
+// first publication with its hour (older stories only kept the day) — normalised to full ISO-8601 UTC
+const isoDate = (v) => { const s = String(v || '').trim(); if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return `${s}T00:00:00.000Z`; const d = new Date(s); return isNaN(d) ? BUILD : d.toISOString(); };
+const pubOf = (a) => isoDate(a.published || (String(a.updated || '').startsWith(String(a.date)) ? a.updated : a.date));
 
 const imgOf = (a) => (a.image ? (isLocal(a.image) ? ua(a.image) : a.image) : ua(`assets/covers/${a.slug}.svg`));
 const absImg = (a) => (isLocal(a.image) ? absA(a.image) : absA('assets/og.png'));
@@ -388,6 +408,10 @@ function page({ path: p, title, description, body, type = 'website', jsonld = []
   const altList = noindex ? [] : alts;
   const theme = `<div class="themes" role="radiogroup" aria-label="${T('theme')}">${[['system', 'sys', 'themeSys'], ['light', 'light', 'themeLight'], ['dark', 'dark', 'themeDark']].map(([v, ic, k]) => `<button role="radio" data-theme-set="${v}">${I[ic]}<span>${T(k)}</span></button>`).join('')}</div>`;
   const coreLinks = `<div class="langs3">${CORE.map((l) => `<a href="${p.endsWith('.html') ? u('', l) : u(p, l)}" hreflang="${l}" lang="${l}" data-core="${l}"${l === L ? ' aria-current="true"' : ''}>${NAME[l]}</a>`).join('')}</div>`;
+  const ogImg = image || absA('assets/og.png');
+  const ogRel = ogImg.startsWith(BASE_URL + '/') ? ogImg.slice(BASE_URL.length + 1) : '';
+  const [ogW, ogH] = ogRel && !/og\.png$/.test(ogRel) ? (webpSize(path.join(ROOT, ogRel)) || [1280, 720]) : [1200, 630];
+  const ogLocale = LOCALE[PG] || LOCALE[L] || 'ar_AR';
   const html = `<!doctype html>
 <html lang="${PG}" dir="${RTL.has(PG) ? 'rtl' : 'ltr'}" data-theme="system">
 <head>
@@ -401,9 +425,9 @@ function page({ path: p, title, description, body, type = 'website', jsonld = []
 <meta name="robots" content="${noindex ? 'noindex,follow' : 'index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1'}">
 <link rel="canonical" href="${can}">
 ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">`).join('')}${altList.includes('ar') ? `<link rel="alternate" hreflang="x-default" href="${abs(p, 'ar')}">` : ''}
-<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title || cfg.name)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${can}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:locale" content="${LOCALE[L]}">${CORE.filter((l) => l !== L).map((l) => `<meta property="og:locale:alternate" content="${LOCALE[l]}">`).join('')}
-<meta property="og:image" content="${esc(image || absA('assets/og.png'))}">${image && !/og\.png$/.test(image) ? '<meta property="og:image:type" content="image/webp">' : '<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'}<meta property="og:image:alt" content="${esc(title || cfg.name)}">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="${type}"><meta property="og:title" content="${esc(title || cfg.name)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${can}"><meta property="og:site_name" content="${esc(cfg.name)}"><meta property="og:locale" content="${ogLocale}">${CORE.filter((l) => l !== PG).map((l) => `<meta property="og:locale:alternate" content="${LOCALE[l]}">`).join('')}
+<meta property="og:image" content="${esc(ogImg)}">${!/og\.png$/.test(ogImg) ? '<meta property="og:image:type" content="image/webp">' : '<meta property="og:image:type" content="image/png">'}<meta property="og:image:width" content="${ogW}"><meta property="og:image:height" content="${ogH}"><meta property="og:image:alt" content="${esc(title || cfg.name)}">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title || cfg.name)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${esc(ogImg)}"><meta name="twitter:image:alt" content="${esc(title || cfg.name)}">
 ${extraHead}
 ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
 <meta name="theme-color" content="#0b0a1d" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
@@ -484,7 +508,7 @@ ${ADS?.client && ads && !/^(privacy|terms|contact|about|editorial)\//.test(p) ? 
 </html>`;
   const rel = PFX[PG] + p;
   write(rel.endsWith('/') || rel === '' ? path.join(rel, 'index.html') : rel, minify(html));
-  if (!noindex && !p.endsWith('.html')) pages.push({ p, lang: PG, lastmod, alts, image });
+  if (!noindex && !p.endsWith('.html')) pages.push({ p, lang: PG, lastmod, alts, image, title: title || cfg.name });
 }
 function write(rel, content) {
   const f = path.join(OUT, rel);
@@ -501,7 +525,7 @@ function copyDir(src, dst) {
 }
 
 // ---------- structured data ----------
-const ORG = { '@type': 'Organization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/icon-512.png'), width: 512, height: 512 }, publishingPrinciples: absA('editorial/'), correctionsPolicy: absA('editorial/'), ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', url: absA('contact/'), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
+const ORG = { '@type': 'NewsMediaOrganization', '@id': absA('#org'), name: cfg.name, url: absA(), logo: { '@type': 'ImageObject', url: absA('assets/icon-512.png'), width: 512, height: 512 }, masthead: absA('about/'), publishingPrinciples: absA('editorial/'), correctionsPolicy: absA('editorial/'), ...(EMAIL || WA_URL ? { contactPoint: [{ '@type': 'ContactPoint', contactType: 'customer support', url: absA('contact/'), availableLanguage: ['ar', 'en', 'fr'] }] } : {}) };
 const crumbs = (items) => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: items.map(([name, url], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url })) });
 const itemList = (list) => ({ '@context': 'https://schema.org', '@type': 'ItemList', itemListElement: list.slice(0, 20).map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: abs(`articles/${a.slug}/`) })) });
 
@@ -606,7 +630,7 @@ ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h
     const n = PL(t.name), ttl = `${n} — ${S.latest[LI]}`;
     page({
       path: `topics/${t.slug}/`, title: ttl, description: `${S.topicSub[LI]} ${n}: ${t.items.slice(0, 3).map(({ kind, x }) => (kind === 'a' ? loc(x).title : x.title[L] || x.title.ar)).join(' · ')}`, active: 'news', image: absA(t.photo.wide), lastmod: t.items[0].at,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: ttl, url: abs(`topics/${t.slug}/`), inLanguage: L, about: { '@type': 'Person', name: n, image: absA(t.photo.file), sameAs: `https://www.wikidata.org/wiki/${t.id}` } }, crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [n, abs(`topics/${t.slug}/`)]])],
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: ttl, url: abs(`topics/${t.slug}/`), inLanguage: L, about: { '@type': 'Person', name: n, image: imgObj(t.photo.file, t.photo), sameAs: `https://www.wikidata.org/wiki/${t.id}` } }, crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [n, abs(`topics/${t.slug}/`)]])],
       body: `<div class="wrap"><header class="ph topic-h"><img src="${ua(t.photo.wide)}"${srcset(t.photo.wide, '160px')} alt="${esc(n)}" width="160" height="90"><div><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${esc(n)}</h1><p class="fine">${T('photo')}: ${credit(t.photo)}</p></div></header>
 <div class="grid g3">${t.items.map(({ kind, x }) => (kind === 'a' ? card(x) : taCard(x))).join('')}</div>${ad('list')}</div>`,
     });
@@ -621,12 +645,14 @@ ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h
     const body = md(x.body);
     const bodyAd = adsInText(weave(body, a));
     const ready = trLangs(a.slug);
+    const artUrl = abs(`articles/${a.slug}/`, XL);
+    const modIso = isoDate(a.updated || a.date);
     page({
       path: `articles/${a.slug}/`, title: x.title, description: summaryOf(x), type: 'article', active: 'news', cls: 'reading', image: absImg(a),
-      noindex: !ok, canonical: ok ? '' : abs(`articles/${a.slug}/`, 'ar'), alts: altsA, lastmod: a.updated || a.date, pl: PLX,
-      extraHead: `<meta property="article:published_time" content="${esc(pubOf(a))}"><meta property="article:modified_time" content="${esc(a.updated || a.date)}"><meta property="article:section" content="${catT(a.category)}">${(a.tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('')}`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(x.title, 110), description: summaryOf(x), image: ldImages(a), ...ldAbout(a), thumbnailUrl: absImg(a), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(x.body).split(/\s+/).length, datePublished: pubOf(a), dateModified: a.updated || a.date, inLanguage: x.lang, articleSection: catOf(a.category)[LI], keywords: (a.tags || []).join(', '), author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`articles/${a.slug}/`), isAccessibleForFree: true, citation: (a.sources || []).map((s) => s.url) },
-        crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(a.category)[LI], abs(`news/${a.category || 'tech'}/`)], [x.title, abs(`articles/${a.slug}/`)]])],
+      noindex: !ok, canonical: ok ? '' : abs(`articles/${a.slug}/`, 'ar'), alts: altsA, lastmod: modIso, pl: PLX,
+      extraHead: `<meta property="article:published_time" content="${esc(pubOf(a))}"><meta property="article:modified_time" content="${esc(modIso)}"><meta property="article:section" content="${catT(a.category)}">${(a.tags || []).slice(0, 6).map((t) => `<meta property="article:tag" content="${esc(t)}">`).join('')}`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(x.title, 110), description: summaryOf(x), url: artUrl, image: ldImages(a), ...ldAbout(a), thumbnailUrl: absImg(a), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(x.body).split(/\s+/).length, datePublished: pubOf(a), dateModified: modIso, inLanguage: x.lang, articleSection: catOf(a.category)[LI], keywords: (a.tags || []).join(', '), author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: { '@type': 'WebPage', '@id': artUrl }, isAccessibleForFree: true, citation: (a.sources || []).map((s) => s.url) },
+        crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(a.category)[LI], abs(`news/${a.category || 'tech'}/`)], [x.title, artUrl]])],
       body: `<div class="progress" aria-hidden="true"></div>
 <article class="post" data-slug="${esc(a.slug)}" data-ready="${esc(ready.join(','))}" data-tr-base="${ua(`articles/${a.slug}/t/`)}" data-src="${x.lang}" style="--h:${catOf(a.category)[3]}">
   <div class="wrap post-wrap">
@@ -687,12 +713,15 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
     const atr = ok ? '' : ' lang="ar" dir="rtl" data-at';
     const kp = ta.key_points?.[x] || [];
     const others = trendArts.filter((o) => o !== ta).slice(0, 6);
+    const taUrl = abs(`trends/${ta.slug}/`, XL);
+    const taPubIso = isoDate(ta.date);
+    const taModIso = isoDate(ta.updated || ta.date);
     page({
       path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: absImg(ta),
-      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: altsT, lastmod: ta.updated || ta.date, pl: PLX,
-      extraHead: `<meta property="article:published_time" content="${esc(ta.date)}"><meta property="article:modified_time" content="${esc(ta.updated || ta.date)}"><meta property="article:section" content="${catT(ta.category)}">`,
-      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, image: ldImages(ta), ...ldAbout(ta), thumbnailUrl: absImg(ta), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, datePublished: ta.date, dateModified: ta.updated || ta.date, inLanguage: x, keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: abs(`trends/${ta.slug}/`), isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
-        crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, abs(`trends/${ta.slug}/`)]])],
+      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: altsT, lastmod: taModIso, pl: PLX,
+      extraHead: `<meta property="article:published_time" content="${esc(taPubIso)}"><meta property="article:modified_time" content="${esc(taModIso)}"><meta property="article:section" content="${catT(ta.category)}">`,
+      jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, url: taUrl, image: ldImages(ta), ...ldAbout(ta), thumbnailUrl: absImg(ta), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(ta.body[x] || '').split(/\s+/).length, datePublished: taPubIso, dateModified: taModIso, inLanguage: x, articleSection: catOf(ta.category)[LI], keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: { '@type': 'WebPage', '@id': taUrl }, isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
+        crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, taUrl]])],
       body: `<div class="progress" aria-hidden="true"></div>
 <article class="post" data-src="${x}" style="--h:${catOf(ta.category)[3]}">
   <div class="wrap post-wrap">
@@ -786,11 +815,11 @@ const xmlEsc = (s) => esc(s);
 const url = (pg) => abs(pg.p, pg.lang);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(new Date(pg.lastmod)) ? BUILD : new Date(pg.lastmod).toISOString())}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && /^(articles|trends|topics)\/./.test(pg.p) && !/og\.png$/.test(pg.image) ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc></image:image>` : ''}</url>`).join('\n')}
+${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(new Date(pg.lastmod)) ? BUILD : new Date(pg.lastmod).toISOString())}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && /^(articles|trends|topics)\/./.test(pg.p) && !/og\.png$/.test(pg.image) ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc><image:title>${xmlEsc(clip(pg.title || cfg.name, 140))}</image:title></image:image>` : ''}</url>`).join('\n')}
 </urlset>`);
 const fresh = [
-  ...articles.flatMap((a) => CORE.filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title }))),
-  ...trendArts.flatMap((a) => [...CORE, ...extraT(a)].filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: a.date, t: a.title[l] }))),
+  ...articles.flatMap((a) => [...CORE, ...extraOf(a)].filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title }))),
+  ...trendArts.flatMap((a) => [...CORE, ...extraT(a)].filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: isoDate(a.date), t: a.title[l] }))),
 ].filter((a) => Date.now() - new Date(a.at) < 2 * 864e5).sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 1000);
 write('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">

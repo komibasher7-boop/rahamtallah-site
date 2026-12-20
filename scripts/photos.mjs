@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { ROOT, DATA, ARTICLES, config, readJson, writeJson, listArticles, extractJson, hash, stripHtml, clip, safeUrl } from './lib.mjs';
+import { ROOT, DATA, ARTICLES, config, readJson, writeJson, listArticles, extractJson, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
 
 const cfg = config();
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
@@ -216,7 +216,7 @@ async function save(c, e, face) {
     webp(tmp, path.join(ROOT, rel), c.w / c.h < 1.3 && w > 1000 ? ['-resize', '1000', '0'] : []);
     webp(tmp, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
   } finally { fs.rmSync(tmp, { force: true }); }
-  return { file: rel, wide, name: e.name, id: e.id, title: c.title, author: c.author, license: c.license, license_url: c.licenseUrl, source: c.page, year: c.year || undefined };
+  return { file: rel, wide, name: e.name, id: e.id, title: c.title, author: c.author, license: c.license, license_url: licenseUrlOf({ license: c.license, licenseUrl: c.licenseUrl, source: c.page }), source: c.page, year: c.year || undefined };
 }
 
 /** Photos for one article; [] when nobody could be shown with certainty. */

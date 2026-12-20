@@ -6,7 +6,7 @@
 // 4. Light WebP in assets/photos/ with author, licence and link. Nothing is ever generated: no photo = tried again later.
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, DATA, ARTICLES, readJson, writeJson, listArticles, hash, stripHtml, clip, safeUrl } from './lib.mjs';
+import { ROOT, DATA, ARTICLES, readJson, writeJson, listArticles, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
 import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos } from './photos.mjs';
 
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
@@ -102,7 +102,7 @@ async function save(c, p) {
     try { execFileSync('dwebp', ['-quiet', path.join(ROOT, rel), '-o', png]); webp(png, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]); }
     finally { fs.rmSync(png, { force: true }); }
     const t = (l) => clip(stripHtml(p.caption[l] || p.caption.en), 140);
-    return { archive: true, file: rel, wide, name: { ar: t('ar'), en: t('en'), fr: t('fr') }, title: c.title, author: c.author, license: c.license, license_url: c.licenseUrl, source: c.page, year: c.year || undefined };
+    return { archive: true, file: rel, wide, name: { ar: t('ar'), en: t('en'), fr: t('fr') }, title: c.title, author: c.author, license: c.license, license_url: licenseUrlOf({ license: c.license, licenseUrl: c.licenseUrl, source: c.page }), source: c.page, year: c.year || undefined };
   } finally { fs.rmSync(tmp, { force: true }); }
 }
 

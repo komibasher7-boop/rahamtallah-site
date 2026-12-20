@@ -260,7 +260,9 @@ export function livePublish(message = 'Site: new story live') {
   const git = (...a) => execFileSync('git', a, { cwd: ROOT, stdio: 'pipe' }).toString();
   try {
     fs.mkdirSync(path.join(ROOT, 'assets', 'photos'), { recursive: true });
-    git('add', '-A', 'data', 'content', 'assets/stories', 'assets/photos');
+    const stage = ['data', 'content', 'assets/stories', 'assets/photos'].filter((p) => fs.existsSync(path.join(ROOT, p)) || git('ls-files', '--', p).trim());
+    if (!stage.length) return false;
+    git('add', '-A', '--', ...stage);
     try { git('diff', '--cached', '--quiet'); return false; } catch { /* something to commit */ }
     git('-c', 'user.name=site-bot', '-c', 'user.email=site-bot@users.noreply.github.com', 'commit', '-q', '-m', `${message} [skip ci]`);
     for (let i = 0; i < 3; i++) {
@@ -271,6 +273,20 @@ export function livePublish(message = 'Site: new story live') {
     console.log('  ⚡ live: pushed and publishing now');
     return true;
   } catch (e) { console.log(`  · live publish skipped: ${String(e.stderr || e.message).slice(0, 160)}`); return false; }
+}
+
+/** Resolves a canonical HTTPS license URL for any photo metadata (never empty when license metadata is present). */
+export function licenseUrlOf(p, fallback = '') {
+  const raw = safeUrl(p?.license_url || p?.licenseUrl || '');
+  if (raw) return raw.replace(/^http:\/\/creativecommons\.org\//i, 'https://creativecommons.org/');
+  const lic = String(p?.license || '').trim();
+  if (/public\s*domain|\bpdm?\b/i.test(lic)) return 'https://creativecommons.org/publicdomain/mark/1.0/';
+  if (/\bcc0\b/i.test(lic)) return 'https://creativecommons.org/publicdomain/zero/1.0/';
+  let m;
+  if ((m = /cc[\s-]*by[\s-]*sa[\s-]*(\d+\.\d+)/i.exec(lic))) return `https://creativecommons.org/licenses/by-sa/${m[1]}/`;
+  if ((m = /cc[\s-]*by[\s-]*(\d+\.\d+)/i.exec(lic))) return `https://creativecommons.org/licenses/by/${m[1]}/`;
+  if (/gfdl|gnu\s+free\s+documentation/i.test(lic)) return 'https://www.gnu.org/licenses/fdl-1.3.html';
+  return safeUrl(p?.source || '') || fallback;
 }
 
 // ---------- language of each story ----------
