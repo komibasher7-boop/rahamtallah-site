@@ -62,19 +62,20 @@
   "verified": 6,
   "archive": {
     "archive": true,
-    "file": "assets/photos/8bd6dd831aa850.webp",
-    "wide": "assets/photos/8bd6dd831aa850-wd8f4.webp",
+    "related": true,
+    "file": "assets/photos/0b661e021d64cb.webp",
+    "wide": "assets/photos/0b661e021d64cb-w9502.webp",
     "name": {
-      "ar": "خوادم تخزين البيانات في مركز بيانات أمراواتي",
-      "en": "Data storage racks at the Amravati Data Center",
-      "fr": "Racks de stockage de données au centre de données d'Amravati"
+      "ar": "صورة أرشيفية لخوادم بيانات ومكتبة رقمية",
+      "en": "University of Miskolc Library Reading Room 2025 01",
+      "fr": "Photo d’archives de serveurs et d’archives numériques"
     },
-    "title": "Racks Amravati Data Center.jpg",
-    "author": "PiDatacenters",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Racks_Amravati_Data_Center.jpg",
-    "year": 2021
+    "title": "University of Miskolc Library Reading Room 2025 01.jpg",
+    "author": "Szalax",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_01.jpg",
+    "year": 2025
   },
-  "image": "assets/photos/8bd6dd831aa850-wd8f4.webp"
+  "image": "assets/photos/0b661e021d64cb-w9502.webp"
 }
