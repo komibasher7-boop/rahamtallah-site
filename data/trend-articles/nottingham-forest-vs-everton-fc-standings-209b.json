@@ -67,6 +67,46 @@
       "publisher": "GOAL"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQF-5RT8RVQAOUKq9dcFVk8hb2WBGTPH7UcpA2zX0xlHOR7AtWI1rUgkACJozY",
-  "news": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt"
+  "image": "assets/photos/1535b84175d613-w5a6b.webp",
+  "news": "https://www.bbc.com/sport/football/live/cmkg5k9r31grt",
+  "photo_checked": "2026-12-20T18:54:42.516Z",
+  "photos": [
+    {
+      "file": "assets/photos/1535b84175d613.webp",
+      "wide": "assets/photos/1535b84175d613-w5a6b.webp",
+      "name": {
+        "en": "Oliver Glasner",
+        "ar": "أوليفر غلاسنر",
+        "fr": "Oliver Glasner"
+      },
+      "id": "Q874777",
+      "title": "2022128173931 2022-05-08 Fussball Eintracht Frankfurt vs Borussia Mönchengladbach - Sven - 1D X MK II - 2395 - B70I8506 (cropped).jpg",
+      "author": "Sven Mandel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2022128173931_2022-05-08_Fussball_Eintracht_Frankfurt_vs_Borussia_M%C3%B6nchengladbach_-_Sven_-_1D_X_MK_II_-_2395_-_B70I8506_(cropped).jpg",
+      "year": 2022
+    },
+    {
+      "file": "assets/photos/a1d05a5b97c661.webp",
+      "wide": "assets/photos/a1d05a5b97c661-wac10.webp",
+      "name": {
+        "en": "Chris Wood",
+        "ar": "كريس وود",
+        "fr": "Chris Wood"
+      },
+      "id": "Q74548",
+      "title": "Chris Wood (cropped).jpg",
+      "author": "Sebalston",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Chris_Wood_(cropped).jpg",
+      "year": 2025,
+      "team": {
+        "en": "Nottingham Forest F.C.",
+        "ar": "نوتينغهام فورست",
+        "fr": "Nottingham Forest FC"
+      }
+    }
+  ]
 }
