@@ -43,5 +43,50 @@
   ],
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
-  "topic": "Hamdok warns of catastrophic famine in Sudan and appeals for urgent international intervention to save lives"
+  "topic": "Hamdok warns of catastrophic famine in Sudan and appeals for urgent international intervention to save lives",
+  "photo_checked": "2026-12-20T19:05:41.380Z",
+  "photos": [
+    {
+      "file": "assets/photos/7741ec0fd01953.webp",
+      "wide": "assets/photos/7741ec0fd01953-w1ece.webp",
+      "name": {
+        "en": "Abdalla Hamdok",
+        "ar": "عبد الله حمدوك",
+        "fr": "Abdallah Hamdok"
+      },
+      "id": "Q27654948",
+      "title": "Mark Green and Abdalla Hamdok at USAID HQ (2) (cropped).jpg",
+      "author": "Office of USAID Administrator",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Mark_Green_and_Abdalla_Hamdok_at_USAID_HQ_(2)_(cropped).jpg",
+      "year": 2019
+    },
+    {
+      "file": "assets/photos/35c74d1b163742.webp",
+      "wide": "assets/photos/35c74d1b163742-w5a6b.webp",
+      "name": {
+        "en": "Cindy McCain",
+        "ar": "سيندي ماكين",
+        "fr": "Cindy McCain"
+      },
+      "id": "Q240628",
+      "title": "Cindy McCain, U.S. Ambassador.jpg",
+      "author": "United States Department of State",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Cindy_McCain,_U.S._Ambassador.jpg",
+      "year": 2021
+    }
+  ],
+  "image": "assets/photos/7741ec0fd01953-w1ece.webp",
+  "kind": "story",
+  "summary": "حذر رئيس الوزراء السوداني السابق عبد الله والأمم المتحدة من تفاقم كارثة المجاعة وانعدام الأمن الغذائي في السودان وسط استمرار الحرب المستمرة والظروف المناخية القاسية، مطالبين بتدخل دولي عاجل لإنقاذ ملايين المدنيين.",
+  "key_points": [
+    "تحذيرات عبد الله حمدوك من انهيار الدولة السودانية وتحولها إلى بيئة خصبة للإرهاب والهجرة غير النظامية.",
+    "إشارة خبراء الأمم المتحدة ومنظمات دولية إلى أن ملايين السودانيين يواجهون مستويات غير مسبوقة من انعدام الأمن الغذائي وسوء التغذية الحاد.",
+    "تأكيد المصادر تداخل تأثيرات الصراع المسلح وظاهرة التغير المناخي (إل نينيو) في تدمير المحاصيل الزراعية وسبل العيش.",
+    "مطالبات بفتح ممرات إنسانية آمنة ووقف استخدام التجويع سلاحاً في الحرب."
+  ],
+  "verified": 5
 }
