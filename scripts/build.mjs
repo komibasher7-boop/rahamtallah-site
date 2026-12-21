@@ -349,7 +349,7 @@ const taCard = (ta, size = '') => { const ok = Boolean(ta.title?.[L] && ta.body?
 <a href="${u(`trends/${ta.slug}/`)}"><div class="card-img">${img(ta, ta.title[x])}<span class="chip">${catT(ta.category)}</span></div>
 <div class="card-b"><h3${atr}>${esc(ta.title[x])}</h3>${size === 'mini' ? '' : `<p${atr}>${esc(clip(ta.description?.[x] || PL(ta.why), 150))}</p>`}<div class="meta">${time(ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span></div></div></a></article>`; };
 const flags = (t) => (t.countries || []).map((c) => `<span class="flag" title="${countryT(c)}">${FLAG[c] || c}</span>`).join('');
-const trendCard = (t, i, full = false) => { const ta = trendArt.get(String(t.term).toLowerCase()); return `<li class="trend" style="--h:${catOf(t.category)[3]}">
+const trendCard = (t, i, full = false) => { const raw = trendArt.get(String(t.term).toLowerCase()); const ta = raw && (raw.title?.[L] && raw.body?.[L]) ? raw : null; return `<li class="trend" style="--h:${catOf(t.category)[3]}">
 ${ta && isLocal(ta.image) ? `<a class="trend-pic" href="${u(`trends/${ta.slug}/`)}" tabindex="-1" aria-hidden="true">${img(ta, '')}</a>` : ''}<div class="trend-top"><span class="trend-n">${i + 1}</span><h3 dir="auto">${ta ? `<a href="${u(`trends/${ta.slug}/`)}">${esc(t.term)}</a>` : esc(t.term)}</h3><span class="chip sm">${catT(t.category)}</span></div>
 <p class="trend-why">${TL(t.why)}</p>${full && t.summary ? `<p class="trend-sum">${TL(t.summary)}</p>` : ''}
 <div class="trend-f"><span class="flags">${flags(t)}</span>${ta ? `<a class="trend-read" href="${u(`trends/${ta.slug}/`)}">${T('readFull')}<span aria-hidden="true">›</span></a>` : t.news ? `<a class="trend-src" href="${esc(t.news)}" target="_blank" rel="noopener nofollow">${T('source')}${I.ext}</a>` : ''}</div></li>`; };
@@ -360,10 +360,10 @@ const geoBlock = () => {
   return `<div class="seg scroll" role="tablist">${geos.map((g, i) => `<button role="tab" aria-selected="${i === 0}" data-tab="geo-${g}">${FLAG[g] || ''} ${countryT(g)}</button>`).join('')}</div>${geos.map((g, i) => `<ol class="rank" id="geo-${g}"${i ? ' hidden' : ''}>${trends.google[g].slice(0, 10).map((t) => `<li><a href="${esc(t.news || `https://www.google.com/search?q=${encodeURIComponent(t.title)}`)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(t.title)}</a><small dir="auto">${esc(t.traffic || '')}${t.newsTitle ? ` — ${esc(clip(t.newsTitle, 90))}` : ''}</small></li>`).join('')}</ol>`).join('')}`;
 };
 function ticker() {
-  const linked = explained.map((t) => ({ w: t.term, ta: trendArt.get(String(t.term).toLowerCase()) })).filter((x) => x.ta);
+  const linked = explained.map((t) => { const raw = trendArt.get(String(t.term).toLowerCase()); const ta = raw && raw.title?.[L] && raw.body?.[L] ? raw : null; return { w: t.term, ta }; }).filter((x) => x.ta);
   const items = linked.length >= 4
     ? linked.slice(0, 14).map((x) => `<a href="${u(`trends/${x.ta.slug}/`)}" dir="auto">${esc(x.w)}</a>`)
-    : articles.slice(0, 10).map((a) => `<a href="${u(`articles/${a.slug}/`)}" dir="auto">${esc(loc(a).title)}</a>`);
+    : articles.filter((a) => indexable(a, L)).slice(0, 10).map((a) => `<a href="${u(`articles/${a.slug}/`)}" dir="auto">${esc(loc(a).title)}</a>`);
   if (!items.length) return '';
   const row = items.join('<i aria-hidden="true"></i>');
   return `<div class="wrap"><div class="ticker"><span class="ticker-l"><span class="live-dot" aria-hidden="true"></span>${T('now')}</span><div class="ticker-track"><div class="ticker-move">${row}<i aria-hidden="true"></i><span aria-hidden="true">${row}</span><i aria-hidden="true"></i></div></div></div></div>`;
@@ -401,14 +401,15 @@ const asset = (p) => `${ua(p)}?v=${VER[p] ||= hash(fs.readFileSync(path.join(ROO
 const minify = (h) => h.replace(/>\s*\n\s*</g, '><').replace(/\n{2,}/g, '\n');
 const pages = [];   // {path, lang, lastmod, alts, image}
 
-function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '', ads = !noindex, pl = '' }) {
+function page({ path: p, title, description, body, type = 'website', jsonld = [], noindex = false, inSitemap = !noindex, active = '', cls = '', image = '', alts = CORE, canonical = '', lastmod = BUILD, extraHead = '', ads = !noindex, pl = '' }) {
   const PG = pl || L;   // language of the page itself (an extra language keeps the English menus)
   const fullTitle = title ? `${title} | ${cfg.name}` : `${cfg.name} | ${PL(cfg.tagline)}`;
   const desc = clip(String(description || (typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.[L] || '')), 200);
   const can = canonical || abs(p, PG);
   const altList = noindex ? [] : alts;
   const theme = `<div class="themes" role="radiogroup" aria-label="${T('theme')}">${[['system', 'sys', 'themeSys'], ['light', 'light', 'themeLight'], ['dark', 'dark', 'themeDark']].map(([v, ic, k]) => `<button role="radio" data-theme-set="${v}">${I[ic]}<span>${T(k)}</span></button>`).join('')}</div>`;
-  const coreLinks = `<div class="langs3">${CORE.map((l) => `<a href="${p.endsWith('.html') ? u('', l) : u(p, l)}" hreflang="${l}" lang="${l}" data-core="${l}"${l === L ? ' aria-current="true"' : ''}>${NAME[l]}</a>`).join('')}</div>`;
+  const coreHref = (l) => (p.endsWith('.html') ? u('', l) : p === 'articles/' ? u('news/', l) : alts.length && !alts.includes(l) ? u('', l) : u(p, l));
+  const coreLinks = `<div class="langs3">${CORE.map((l) => `<a href="${coreHref(l)}" hreflang="${l}" lang="${l}" data-core="${l}"${l === L ? ' aria-current="true"' : ''}>${NAME[l]}</a>`).join('')}</div>`;
   const ogImg = image || absA('assets/og.png');
   const ogRel = ogImg.startsWith(BASE_URL + '/') ? ogImg.slice(BASE_URL.length + 1) : '';
   const [ogW, ogH] = ogRel && !/og\.png$/.test(ogRel) ? (webpSize(path.join(ROOT, ogRel)) || [1280, 720]) : [1200, 630];
@@ -510,7 +511,7 @@ ${body}
 </html>`;
   const rel = PFX[PG] + p;
   write(rel.endsWith('/') || rel === '' ? path.join(rel, 'index.html') : rel, minify(html));
-  if (!noindex && !p.endsWith('.html')) pages.push({ p, lang: PG, lastmod, alts, image, title: title || cfg.name });
+  if (inSitemap && !noindex && !p.endsWith('.html')) pages.push({ p, lang: PG, lastmod, alts, image, title: title || cfg.name });
 }
 function write(rel, content) {
   const f = path.join(OUT, rel);
@@ -552,17 +553,20 @@ for (const [id, t] of people) {
   t.slug = `${slugify(t.name.en) || id.toLowerCase()}`;
   t.items.sort((a, b) => b.at.localeCompare(a.at));
 }
-const topicChips = (a) => { const l = (a.photos || []).map((p) => people.get(p.id)).filter(Boolean); return l.length ? `<nav class="chips topic-chips" aria-label="${T('moreOn')}"><b>${T('moreOn')}:</b>${l.map((t) => `<a href="${u(`topics/${t.slug}/`)}">${esc(PL(t.name))}</a>`).join('')}</nav>` : ''; };
+const topicItemOk = ({ kind, x }, l = L) => (kind === 'a' ? indexable(x, l) : Boolean(x.title?.[l] && x.body?.[l]));
+const topicChips = (a) => { const l = (a.photos || []).map((p) => people.get(p.id)).filter((t) => t && t.items.some((it) => topicItemOk(it, L))); return l.length ? `<nav class="chips topic-chips" aria-label="${T('moreOn')}"><b>${T('moreOn')}:</b>${l.map((t) => `<a href="${u(`topics/${t.slug}/`)}">${esc(PL(t.name))}</a>`).join('')}</nav>` : ''; };
 
 const isMain = (a) => !['sudan', 'sports'].includes(a.category);
 const trendTerms = explained.slice(0, 6);
 
 function buildLang() {
-  const lead = articles.find(isMain) || articles[0];
-  const rest = articles.filter((a) => a !== lead);
-  const secStories = (k) => articles.filter((a) => a.category === k);
+  const langArticles = articles.filter((a) => indexable(a, L));
+  const langTrends = trendArts.filter((ta) => Boolean(ta.title?.[L] && ta.body?.[L]));
+  const lead = langArticles.find(isMain) || langArticles[0];
+  const rest = langArticles.filter((a) => a !== lead);
+  const secStories = (k) => langArticles.filter((a) => a.category === k);
   // newest first, stories and trend articles together: whatever was just published is at the top of the home page
-  const newest = [...rest.map((a) => ({ at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...trendArts.map((ta) => ({ at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
+  const newest = [...rest.map((a) => ({ at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...langTrends.map((ta) => ({ at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
 
   function sectionBlock(k, newsKey) {
     const st = secStories(k).slice(0, 3), items = (sections[k] || []).slice(0, st.length ? 5 : 8);
@@ -570,20 +574,22 @@ function buildLang() {
     return `<section class="block">${sh(k, `${k}/`)}<div class="sec-grid${st.length ? '' : ' only-wire'}">${st.length ? `<div class="grid g3">${st.map((a) => card(a)).join('')}</div>` : ''}${items.length ? `<div class="panel"><h3 class="panel-h">${T(newsKey)}</h3>${wire(items)}</div>` : ''}</div></section>`;
   }
 
+  const langPeople = [...people.values()].filter((t) => t.items.some((it) => topicItemOk(it, L))).sort((a, b) => b.items[0].at.localeCompare(a.items[0].at));
+
   // HOME
   const leadPreload = lead && isLocal(lead.image) ? `<link rel="preload" as="image" href="${ua(small(lead.image) || lead.image)}" fetchpriority="high">` : '';
   page({
     path: '', active: 'home', cls: 'home', description: PL(cfg.tagline), image: lead ? absImg(lead) : '', extraHead: leadPreload,
-    jsonld: [{ '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'WebSite', '@id': absA('#site'), name: cfg.name, url: abs(), inLanguage: L, publisher: { '@id': absA('#org') }, potentialAction: { '@type': 'SearchAction', target: `${abs('search/')}?q={q}`, 'query-input': 'required name=q' } }] }, itemList(articles)],
+    jsonld: [{ '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'WebSite', '@id': absA('#site'), name: cfg.name, url: abs(), inLanguage: L, publisher: { '@id': absA('#org') }, potentialAction: { '@type': 'SearchAction', target: `${abs('search/')}?q={q}`, 'query-input': 'required name=q' } }] }, itemList(langArticles)],
     body: `${ticker()}
 <div class="wrap">
   <h1 class="vh">${esc(cfg.name)} — ${TL(cfg.tagline)}</h1>
   ${lead ? `<section class="lead-grid">${card(lead, 'lead')}<div class="lead-side">${newest.slice(0, 4).map((n) => n.card('mini')).join('')}</div></section>` : ''}
-  ${catChips(articles, { links: true })}
+  ${catChips(langArticles, { links: true })}
   ${ad('home')}
   ${newest.length > 4 ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${newest.slice(4, 16).map((n) => n.card('')).join('')}</div></section>` : ''}
   ${trendTerms.length ? `<section class="block">${sh('trendsTitle', 'trends/', 'allTrends')}<ol class="trends">${trendTerms.map((t, i) => trendCard(t, i)).join('')}</ol></section>` : ''}
-  ${people.size ? `<section class="block">${sh('topics')}<div class="people">${[...people.values()].sort((a, b) => b.items[0].at.localeCompare(a.items[0].at)).slice(0, 12).map((t) => `<a class="person" href="${u(`topics/${t.slug}/`)}"><img src="${ua(small(t.photo.wide) || t.photo.wide)}" alt="${esc(PL(t.name))}" width="640" height="360" loading="lazy" decoding="async"><b>${esc(PL(t.name))}</b></a>`).join('')}</div></section>` : ''}
+  ${langPeople.length ? `<section class="block">${sh('topics')}<div class="people">${langPeople.slice(0, 12).map((t) => `<a class="person" href="${u(`topics/${t.slug}/`)}"><img src="${ua(small(t.photo.wide) || t.photo.wide)}" alt="${esc(PL(t.name))}" width="640" height="360" loading="lazy" decoding="async"><b>${esc(PL(t.name))}</b></a>`).join('')}</div></section>` : ''}
   ${sectionBlock('sudan', 'sudanNews')}
   ${sectionBlock('sports', 'sportsNews')}
   ${(news.items || []).length ? `<section class="block">${sh('wire', 'news/', 'more', 'wireSub')}<div class="panel">${wire((news.items || []).slice(0, 8))}</div></section>` : ''}
@@ -594,26 +600,26 @@ function buildLang() {
   // NEWS (every story + latest 40 headlines from the sources for fast page loads)
   page({
     path: 'news/', title: S.news[LI], active: 'news', description: S.latest[LI],
-    jsonld: [itemList(articles), crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')]])],
+    jsonld: [itemList(langArticles), crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')]])],
     body: `<div class="wrap"><header class="ph"><h1>${T('news')}</h1></header>
-${catChips(articles)}
-<div class="grid g3" id="cards">${articles.map((a) => card(a)).join('')}</div>
+${catChips(langArticles)}
+<div class="grid g3" id="cards">${langArticles.map((a) => card(a)).join('')}</div>
 ${ad('list')}
 ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wireSub')}<div class="seg" data-filter="wire"><button aria-pressed="true" data-v="all">${T('allLangs')}</button><button aria-pressed="false" data-v="ar">العربية</button><button aria-pressed="false" data-v="en">English</button><button aria-pressed="false" data-v="fr">Français</button></div><div class="panel">${wire((news.items || []).slice(0, 40), { filter: true })}</div></section>` : ''}</div>`,
   });
-  for (const c of [...new Set(articles.map((a) => a.category || 'tech'))]) {
-    const list = articles.filter((a) => (a.category || 'tech') === c);
+  for (const c of [...new Set(langArticles.map((a) => a.category || 'tech'))]) {
+    const list = langArticles.filter((a) => (a.category || 'tech') === c);
     page({
       path: `news/${c}/`, title: `${catOf(c)[LI]} — ${S.news[LI]}`, active: 'news', description: `${S.latest[LI]}: ${catOf(c)[LI]}`, image: absImg(list[0]),
       jsonld: [itemList(list), crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [catOf(c)[LI], abs(`news/${c}/`)]])],
-      body: `<div class="wrap"><header class="ph"><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${catT(c)}</h1></header>${catChips(articles, { links: true, cur: c })}<div class="grid g3" id="cards">${list.map((a) => card(a)).join('')}</div>${ad('list')}</div>`,
+      body: `<div class="wrap"><header class="ph"><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${catT(c)}</h1></header>${catChips(langArticles, { links: true, cur: c })}<div class="grid g3" id="cards">${list.map((a) => card(a)).join('')}</div>${ad('list')}</div>`,
     });
   }
   // ARCHIVE: every post ever published, month by month — one crawlable page that links to all of them
   {
     const all = [
-      ...articles.filter((a) => indexable(a, L)).map((a) => ({ t: loc(a).title, d: a.date, u: `articles/${a.slug}/`, c: a.category || 'tech' })),
-      ...trendArts.filter((ta) => ta.title?.[L] || L === 'ar').map((ta) => ({ t: ta.title[L] || ta.title.ar, d: ta.date, u: `trends/${ta.slug}/`, c: ta.category || 'world' })),
+      ...langArticles.map((a) => ({ t: loc(a).title, d: a.date, u: `articles/${a.slug}/`, c: a.category || 'tech' })),
+      ...langTrends.map((ta) => ({ t: ta.title[L], d: ta.date, u: `trends/${ta.slug}/`, c: ta.category || 'world' })),
     ].filter((x) => x.t && !isNaN(new Date(x.d))).sort((a, b) => String(b.d).localeCompare(String(a.d)));
     const months = new Map();
     for (const x of all) { const k = String(new Date(x.d).toISOString()).slice(0, 7); if (!months.has(k)) months.set(k, []); months.get(k).push(x); }
@@ -626,24 +632,32 @@ ${(news.items || []).length ? `<section class="block">${sh('wire', '', '', 'wire
 ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h2>${esc(mName(k))} <small>${list.length}</small></h2><ol>${list.map((x) => `<li><a href="${u(x.u)}">${esc(x.t)}</a> <span>${catT(x.c)} · ${time(x.d)}</span></li>`).join('')}</ol></section>`).join('')}</div>`,
     });
   }
-  // old address of the list → news/
-  page({ path: 'articles/', title: S.news[LI], noindex: true, canonical: abs('news/'), extraHead: `<meta http-equiv="refresh" content="0;url=${u('news/')}">`, body: `<div class="wrap"><p class="panel"><a href="${u('news/')}">${T('allNews')}</a></p></div>` });
+  // old address of the list: canonical to news/, no noindex, no meta refresh redirect
+  page({
+    path: 'articles/', title: S.news[LI], description: S.latest[LI], active: 'news',
+    noindex: false, inSitemap: false, alts: [], canonical: abs('news/'), ads: false,
+    body: `<div class="wrap"><header class="ph"><h1>${T('news')}</h1><p><a class="more" href="${u('news/')}">${T('allNews')}<span aria-hidden="true">›</span></a></p></header><div class="grid g3">${langArticles.slice(0, 12).map((a) => card(a)).join('')}</div></div>`,
+  });
 
   for (const t of people.values()) {
+    const items = t.items.filter((it) => topicItemOk(it, L));
+    if (!items.length) continue;
+    const altsTopic = CORE.filter((l) => t.items.some((it) => topicItemOk(it, l)));
     const n = PL(t.name), ttl = `${n} — ${S.latest[LI]}`;
     page({
-      path: `topics/${t.slug}/`, title: ttl, description: `${S.topicSub[LI]} ${n}: ${t.items.slice(0, 3).map(({ kind, x }) => (kind === 'a' ? loc(x).title : x.title[L] || x.title.ar)).join(' · ')}`, active: 'news', image: absA(t.photo.wide), lastmod: t.items[0].at,
+      path: `topics/${t.slug}/`, title: ttl, description: `${S.topicSub[LI]} ${n}: ${items.slice(0, 3).map(({ kind, x }) => (kind === 'a' ? loc(x).title : x.title[L])).join(' · ')}`, active: 'news', image: absA(t.photo.wide), lastmod: items[0].at, alts: altsTopic,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'CollectionPage', name: ttl, url: abs(`topics/${t.slug}/`), inLanguage: L, about: { '@type': 'Person', name: n, image: imgObj(t.photo.file, t.photo), sameAs: `https://www.wikidata.org/wiki/${t.id}` } }, crumbs([[S.home[LI], abs()], [S.news[LI], abs('news/')], [n, abs(`topics/${t.slug}/`)]])],
       body: `<div class="wrap"><header class="ph topic-h"><img src="${ua(t.photo.wide)}"${srcset(t.photo.wide, '160px')} alt="${esc(n)}" width="160" height="90"><div><nav class="crumbs" aria-label="breadcrumb"><a href="${u()}">${T('home')}</a><span aria-hidden="true">›</span><a href="${u('news/')}">${T('news')}</a></nav><h1>${esc(n)}</h1><p class="fine">${T('photo')}: ${credit(t.photo)}</p></div></header>
-<div class="grid g3">${t.items.map(({ kind, x }) => (kind === 'a' ? card(x) : taCard(x))).join('')}</div>${ad('list')}</div>`,
+<div class="grid g3">${items.map(({ kind, x }) => (kind === 'a' ? card(x) : taCard(x))).join('')}</div>${ad('list')}</div>`,
     });
   }
 
   for (const a of articles) for (const XL of [L, ...(L === 'en' ? extraOf(a) : [])]) {
     const PLX = XL === L ? '' : XL;   // an extra language of this story
-    const x = loc(a, XL);
-    const related = articles.filter((r) => r.slug !== a.slug && (r.category === a.category)).concat(articles.filter((r) => r.slug !== a.slug && r.category !== a.category)).slice(0, 3);
     const ok = PLX ? true : indexable(a, L);
+    if (!ok) continue;
+    const x = loc(a, XL);
+    const related = langArticles.filter((r) => r.slug !== a.slug && (r.category === a.category)).concat(langArticles.filter((r) => r.slug !== a.slug && r.category !== a.category)).slice(0, 3);
     const altsA = [...CORE.filter((l) => indexable(a, l)), ...extraOf(a)];
     const body = md(x.body);
     const bodyAd = adsInText(weave(body, a));
@@ -711,12 +725,14 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
   for (const ta of trendArts) for (const XL of [L, ...(L === 'en' ? extraT(ta) : [])]) {
     const has = (l) => Boolean(ta.body?.[l] && ta.title?.[l]);
     const PLX = XL === L ? '' : XL;
-    const ok = has(XL), x = ok ? XL : 'ar';
+    const ok = has(XL);
+    if (!ok) continue;
+    const x = XL;
     const altsT = [...CORE.filter(has), ...extraT(ta)];
     const ttl = ta.title[x], desc = ta.description?.[x] || PL(ta.summary) || PL(ta.why);
-    const atr = ok ? '' : ' lang="ar" dir="rtl" data-at';
+    const atr = '';
     const kp = ta.key_points?.[x] || [];
-    const others = trendArts.filter((o) => o !== ta).slice(0, 6);
+    const others = trendArts.filter((o) => o !== ta && o.title?.[L] && o.body?.[L]).slice(0, 6);
     const taUrl = abs(`trends/${ta.slug}/`, XL);
     const taPubIso = isoDate(ta.date);
     const taModIso = isoDate(ta.updated || ta.date);
@@ -754,9 +770,11 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 
     });
   }
 
+  const techFallback = langArticles.filter((a) => (a.category || 'tech') === 'tech').slice(0, 6);
+  const appsFallback = techFallback.length ? techFallback : langArticles.slice(0, 6);
   page({
-    path: 'apps/', title: S.apps[LI], active: 'apps', description: S.appsSoonSub[LI], noindex: apps.length === 0, ads: apps.length > 0,
-    body: `<div class="wrap"><header class="ph"><h1>${T('apps')}</h1></header>${apps.length ? `<div class="apps">${apps.map(appTile).join('')}</div>` : appsEmpty()}</div>`,
+    path: 'apps/', title: S.apps[LI], active: 'apps', description: S.appsSoonSub[LI], noindex: false, inSitemap: apps.length > 0, ads: apps.length > 0,
+    body: `<div class="wrap"><header class="ph"><h1>${T('apps')}</h1></header>${apps.length ? `<div class="apps">${apps.map(appTile).join('')}</div>` : `${appsEmpty()}${appsFallback.length ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${appsFallback.map((a) => card(a)).join('')}</div></section>` : ''}`}</div>`,
   });
   for (const a of apps) {
     page({
@@ -776,8 +794,8 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 
   });
   write(`${PFX[L]}search.json`, JSON.stringify([
     ...apps.map((a) => ({ t: a.name, d: clip(PL(a.short), 110), u: u(`apps/${a.slug}/`), k: 'app' })),
-    ...articles.map((a) => { const x = loc(a); return { t: x.title, d: clip(summaryOf(x), 110), u: u(`articles/${a.slug}/`), k: 'article', a: String(a.date || '').slice(0, 10), w: [catOf(a.category || 'tech')[LI], ...(a.tags || [])].join(' ').slice(0, 180) }; }),
-    ...trendArts.map((ta) => ({ t: ta.title[L] || ta.title.ar, d: clip(ta.description?.[L] || ta.term, 110), u: u(`trends/${ta.slug}/`), k: 'article', a: String(ta.date || '').slice(0, 10), w: [ta.term, catOf(ta.category || 'world')[LI]].join(' ').slice(0, 180) })),
+    ...langArticles.map((a) => { const x = loc(a); return { t: x.title, d: clip(summaryOf(x), 110), u: u(`articles/${a.slug}/`), k: 'article', a: String(a.date || '').slice(0, 10), w: [catOf(a.category || 'tech')[LI], ...(a.tags || [])].join(' ').slice(0, 180) }; }),
+    ...langTrends.map((ta) => ({ t: ta.title[L], d: clip(ta.description?.[L] || ta.term, 110), u: u(`trends/${ta.slug}/`), k: 'article', a: String(ta.date || '').slice(0, 10), w: [ta.term, catOf(ta.category || 'world')[LI]].join(' ').slice(0, 180) })),
     ...explained.map((t) => ({ t: t.term, d: clip(t.why?.[L] || t.why?.ar || '', 110), u: u('trends/'), k: 'news' })),
     ...(news.items || []).slice(0, 60).map((n) => ({ t: n.title, d: n.source, u: n.link, k: 'news' })),
   ]));
