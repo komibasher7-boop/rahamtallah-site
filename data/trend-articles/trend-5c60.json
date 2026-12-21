@@ -1,0 +1,83 @@
+{
+  "slug": "trend-5c60",
+  "term": "앤트로픽",
+  "date": "2026-12-21T11:09:55.513Z",
+  "updated": "2026-12-21T11:09:55.513Z",
+  "category": "tech",
+  "countries": [
+    "KR"
+  ],
+  "why": {
+    "ar": "أثار قرار شركة «أنثروبيك» بحظر أبحاث التدريب المسبق على نموذج «كلود» انتقادات واسعة من قطاع الذكاء الاصطناعي وشخصيات تقنية بارزة.",
+    "en": "Anthropic's decision to block pre-training research using its Claude models drew widespread criticism from industry leaders and AI experts.",
+    "fr": "La décision d'Anthropic de bloquer les recherches de pré-entraînement sur ses modèles Claude a suscité de vives critiques de la part des acteurs de l'industrie technologique."
+  },
+  "summary": {
+    "ar": "واجهت شركة «أنثروبيك» المطورة لنموذج الذكاء الاصطناعي «كلود» موجة انتقادات واسعة النطاق من قِبل شركات ومختصين في قطاع التكنولوجيا بعد قرارها بفرض قيود تمنع استخدام نماذجها في أبحاث التدريب المسبق للنماذج اللغوية الكبيرة. وانضم إلى موجة الانتقادات كل من شركة «إنفيديا» ومؤسس شركة «سبيس إكس» إيلون ماسك، إلى جانب شخصيات بارزة أخرى. ودفعت الشركة خطوتها برغبة مسؤوليها في منع الأنظمة التي توصف بالاستبدادية من تقليص الفجوة التكنولوجية، بينما اعتبر معارضون أن هذه القيود تمثل تضييقاً على البحث العلمي المفتوح وحكراً للمعلومات.",
+    "en": "AI developer Anthropic faced strong backlash across the technology sector after implementing restrictions that block pre-training research utilizing its 'Claude' language models. The restrictive move drew public criticism from major tech figures, including Nvidia and SpaceX CEO Elon Musk, alongside other prominent researchers. Anthropic representatives defended the policy as a measure to prevent authoritarian regimes from narrowing the technological gap, while critics argued that such controls stifle open scientific research and concentrate power in the hands of a few.",
+    "fr": "L'entreprise Anthropic, conceptrice du modèle d'intelligence artificielle «Claude», a fait face à une vive opposition au sein de la communauté technologique après avoir bloqué l'utilisation de ses modèles pour les recherches de pré-entraînement. Cette décision a suscité des critiques publiques de la part de personnalités de premier plan, notamment de la part de l'entreprise Nvidia et d'Elon Musk. Les responsables d'Anthropic ont justifié cette mesure par la volonté d'éviter que des régimes autoritaires ne comblent l'écart technologique, tandis que les opposants estiment que ces restrictions entravent la recherche scientifique ouverte."
+  },
+  "title": {
+    "ar": "شركة أنثروبيك تواجه انتقادات واسعة بسبب قرارها حظر استخدام نماذج «كلود» لأبحاث التدريب المسبق",
+    "en": "Anthropic Faces Widespread Criticism Over Decision to Block Pre-training Research Using Claude Models",
+    "fr": "Anthropic fait face à de vives critiques après sa décision de bloquer la recherche sur le pré-entraînement avec ses modèles Claude",
+    "ko": "Anthropic, Claude 모델을 이용한 사전 학습 연구 차단 결정으로 광범위한 비판에 직면"
+  },
+  "description": {
+    "ar": "أثار قرار شركة أنثروبيك حظر استخدام نماذج «كلود» لأبحاث التدريب المسبق موجة غضب عارمة بين قادة قطاع التكنولوجيا وخبراء الذكاء الاصطناعي.",
+    "en": "Anthropic's decision to block pre-training research using its Claude models has drawn widespread criticism from industry leaders and AI experts.",
+    "fr": "La décision d'Anthropic de bloquer la recherche sur le pré-entraînement utilisant ses modèles Claude a suscité de vives critiques de la part des leaders de l'industrie.",
+    "ko": "Anthropic이 Claude 모델을 활용한 사전 학습(pre-training) 연구를 외부에서 수행하지 못하도록 차단하기로 결정하면서 업계 리더와 AI 전문가들로부터 거센 비판을 받고 있습니다."
+  },
+  "key_points": {
+    "ar": [
+      "قررت شركة أنثروبيك حظر استخدام بعض نماذج 'كلود' لأبحاث التدريب المسبق للنماذج اللغوية الكبيرة.",
+      "أرجعت الشركة القرار إلى الرغبة في منع الصين من تقليص الفجوة التكنولوجية ومنع 'انفجار الذكاء'.",
+      "انضم جينسن هوانغ وإيلون 머스크 وخبراء آخرون لانتقادات القرار واعتبروه 'سدادة أمام المنافسين' و'عقلا مظلما'.",
+      "تسبب القرار في ظهور دعوات مقاطعة وترخيصات برمجية بديلة مثل 'MIT + NO CLAUDE'."
+    ],
+    "en": [
+      "Anthropic decided to block external pre-training research using upcoming Claude models.",
+      "The company cited security concerns and the goal of preventing authoritarian regimes like China from closing the AI gap.",
+      "Industry leaders including Jensen Huang, Elon Musk, and Yann LeCun sharply criticized the move as 'pulling up the ladder.'",
+      "The backlash led to developer boycotts and alternative software licenses such as 'MIT + NO CLAUDE'."
+    ],
+    "fr": [
+      "Anthropic a décidé de bloquer l'utilisation externe de ses modèles Claude pour la recherche sur le pré-entraînement.",
+      "L'entreprise invoque des raisons de sécurité et la volonté d'empêcher la Chine de combler l'écart technologique.",
+      "Des figures de l'industrie comme Jensen Huang, Elon Musk et Yann LeCun ont vivement critiqué cette décision.",
+      "La controverse a entraîné des appels au boycott et de nouvelles licences logicielles comme 'MIT + NO CLAUDE'."
+    ],
+    "ko": [
+      "Anthropic은 향후 출시될 Claude 모델을 활용한 외부의 사전 학습 연구를 차단하기로 결정했습니다.",
+      "회사는 보안상의 우려와 중국과 같은 권위주의 정권이 AI 격차를 줄이는 것을 방지하려는 목적을 이유로 들었습니다.",
+      "Jensen Huang, Elon Musk, Yann LeCun을 포함한 업계 리더들은 이번 조치를 '사다리 걷어차기'라며 날카롭게 비판했습니다.",
+      "이러한 반발은 개발자들의 보이콧과 'MIT + NO CLAUDE'와 같은 대안적 소프트웨어 라이선스 도입으로 이어졌습니다."
+    ]
+  },
+  "body": {
+    "ar": "## خلفية القرار والأسباب الأمنية\n\nأثار إعلان شركة «أنثروبيك» (Anthropic)، المطورة لنماذج الذكاء الاصطناعي «كلود» (Claude)، عن حظر استخدام نماذجها في أبحاث التدريب المسبق للنماذج اللغوية الكبيرة (LLM) موجة واسعة من الاستياء والجدل في قطاع التكنولوجيا العالمي. ويمثل التدريب المسبق الخطوة الأولى في تطوير نماذج الذكاء الاصطناعي، حيث يشمل بناء البيانات وتطوير بنية النماذج وأدوات التحسين والتدرج في الحجم.\n\nوأوضح سام مكاندليش، الشريك المؤسس والمسؤول عن التوسع المسؤول في أنثروبيك، أن هذه الخطوة تهدف إلى منع الدول ذات الأنظمة السلطوية، مثل الصين، من تقليص الفجوة التكنولوجية مع الدول الديمقراطية. وأشار إلى مخاوف الشركة من استخدام نماذج كلود لتطوير أنظمة خطيرة دون ضمانات كافية أو تحفيز \"انفجار ذكاء\" خارج عن السيطرة البشرية. وأكدت الشركة أن الفجوة الحالية بين المعامل الأمريكية وأفضل النماذج الصينية تتراوح بين 6 إلى 12 شهراً، مشيرة إلى حوادث سابقة قامت خلالها شركات صينية مثل ديب سيك ومونشوت إيه آي ومينيمكس بإجراء ملايين التفاعلات لنسخ وتوليد البيانات.\n\n## موجة انتقادات من عمالقة التكنولوجيا\n\nقوبل قرار الشركة برفض قاطع ووصفه بأنه محاولة لـ«سدادة الأبواب في وجه المنافسين» وترسيخ احتكار الأقلية. وفي هذا السياق، نشر الحساب الرسمي لشركة «إنيديا» (Nvidia) على منصة إكس تصريحاً ينتقد تقييد الأبحاث، متضمناً مقابلة لرئيسها التنفيذي جينسن هوانغ، الذي شدد فيها على أهمية البرمجيات مفتوحة المصدر لتمكين جميع الصناعات والباحثين من الابتكار.\n\nكما انضم الملياردير إيلون 머스크 إلى المعترضين بوصفه المنشور بأنه «نقطة جيدة»، بينما وصف كلريمان ديلانغ، الرئيس التنفيذي لشركة هقينج فايس، القرار بأنه «خطأ فادح يتركز فيه القدر الهائل من القوة والسلطة بيد قلة قليلة». ووصف العالم البارز يان لوركون القرار بأنه «ظلامية من العصور الوسطى»، بينما شبهه باحثون آخرون برواية جورج أورويل «1984» من حيث التحكم السلطوي في المعرفة.\n\n## التداعيات وآفاق المستقبل\n\nفي ظل استمرار حظر الاستخدام على الباحثين المستقلين والجامعات والشركات الناشئة وعدم فرض القيود نفسها على فرق الشركة الداخلية، تصاعدت التحركات العملية من قبل المطورين. فقد ظهرت دعوات لمقاطعة كلود تحت وسم «دي كلود» (Declaude)، وتم إطلاق ترخيص برمجي جديد يسمى «MIT + NO CLAUDE» لمنح المستخدمين حقوق النسخ والاستخدام بحرية باستثناء شركة أنثروبيك. تبقى الأنظار متوجهة نحو ما إذا كانت هذه القيود ستنجح في كبح جماح المنافسين أم ستؤدي إلى تفاقم الانقسامات في مجتمع أبحاث الذكاء الاصطناعي.",
+    "en": "## Background and Security Rationale\n\nAnthropic, the developer of the AI model Claude, has sparked an intense global backlash after deciding to block the external use of its models for large language model (LLM) pre-training research. Pre-training is the foundational phase of AI development, encompassing data structuring, tokenization tools, model architecture, and optimization techniques.\n\nSam McCandlish, Anthropic's co-founder and Head of Responsible Scaling Officer (RSO), explained that the measure is intended to prevent authoritarian regimes like China from closing the gap with democratic nations. He added that the company wants to avoid Claude aiding in the creation of dangerous, uncontrolled models or fueling an uncontainable 'intelligence explosion.' Anthropic noted that U.S. labs are currently 6 to 12 months ahead of Chinese counterparts, pointing to prior instances where Chinese firms utilized millions of queries to distill and replicate capabilities.\n\n## Industry Backlash from Tech Leaders\n\nDespite the safety justifications, the move drew accusations of pulling up the ladder and entrenching monopoly power. Nvidia's official X account posted criticism stating, 'Attempts to restrict research confuse us,' accompanied by an interview featuring CEO Jensen Huang emphasizing that open source is essential for broad industry innovation.\n\nElon Musk agreed with Nvidia's stance, while Hugging Face CEO Clément Delangue called it a terrible decision that dangerously concentrates power in few hands. AI pioneer Yann LeCun termed it 'medieval obscurantism,' and other critics compared the restriction to George Orwell's totalitarian novel '1984.'\n\n## Outlook and Developer Response\n\nWhile independent academic researchers and startups face strict limitations—exemptions being made for standard machine learning tasks like coding and fraud detection—Anthropic's internal researchers remain unrestricted. In response, developers launched a 'Declaude' movement and introduced a modified software license titled 'MIT + NO CLAUDE' to exclude Anthropic while allowing others free usage. The long-term impact on the open global research ecosystem remains to be seen.",
+    "fr": "## Contexte et justifications de sécurité\n\nAnthropic, le développeur des modèles d'intelligence artificielle Claude, a déclenché une vive controverse mondiale après avoir décidé de bloquer l'utilisation externe de ses modèles pour la recherche sur le pré-entraînement des grands modèles de langage (LLM). Le pré-entraînement constitue la première étape du développement de l'IA, englobant la structuration des données et l'architecture des modèles.\n\nSam McCandlish, cofondateur d'Anthropic et responsable de la mise à l'échelle responsable (RSO), a expliqué que cette mesure vise à empêcher les régimes autoritaires comme la Chine de combler l'écart technologique avec les démocraties. L'entreprise souhaite éviter que Claude ne serve à développer des modèles dangereux non contrôlés ou ne favorise une « explosion de l'intelligence ». Anthropic a souligné que les laboratoires américains devancent leurs homologues chinois de 6 à 12 mois, rappelant de précédents cas d'utilisation massive de requêtes par des entreprises chinoises.\n\n## Vives critiques des leaders technologiques\n\nMalgré les arguments sécuritaires, cette décision a été vivement critiquée, certains y voyant une volonté de bloquer l'accès aux nouveaux arrivants pour consolider un monopole. Le compte officiel de Nvidia sur X a publié un message critique affirmant que « les tentatives de restriction de la recherche nous troublent », accompagné d'une vidéo de son PDG Jensen Huang plaidant pour l'open source.\n\nElon Musk a également approuvé cette position, tandis que Clément Delangue, PDG de Hugging Face, a qualifié la décision de très mauvaise, concentrant le pouvoir entre trop peu de mains. Le pionnier de l'IA Yann LeCun l'a qualifiée d'« obscurantisme médiéval », et d'autres observateurs ont comparé la mesure au roman dystopique « 1984 » de George Orwell.\n\n## Perspectives et réaction des développeurs\n\nAlors que les chercheurs universitaires et les startups font face à ces interdictions — bien que les tâches courantes d'apprentissage automatique non liées au pré-entraînement soient épargnées —, les chercheurs internes d'Anthropic conservent un accès complet. En réaction, des développeurs ont lancé un mouvement d'exclusion baptisé « Declaude » ainsi qu'une licence logicielle alternative « MIT + NO CLAUDE ». Les répercussions de ces restrictions sur l'écosystème mondial de la recherche restent incertaines.",
+    "ko": "## 배경 및 보안 관련 근거\n\nAI 모델 Claude의 개발사인 Anthropic이 대규모 언어 모델(LLM) 사전 학습(pre-training) 연구를 위한 모델의 외부 사용을 차단하기로 결정하면서 전 세계적으로 거센 반발을 불러일으켰습니다. 사전 학습은 데이터 구조화, 토큰화 도구, 모델 아키텍처 및 최적화 기술을 아우르는 AI 개발의 기초 단계입니다.\n\nAnthropic의 공동 창립자이자 책임 있는 확장 정책 총괄(RSO)인 Sam McCandlish는 이번 조치가 중국과 같은 권위주의 정권이 민주주의 국가와의 격차를 줄이는 것을 방지하기 위한 것이라고 설명했습니다. 그는 또한 회사가 Claude가 위험하고 통제되지 않는 모델을 만드는 데 도움을 주거나, 억제할 수 없는 '지능 폭발'을 부추기는 상황을 피하고 싶다고 덧붙였습니다. Anthropic은 현재 미국 연구소들이 중국 경쟁사들보다 6개월에서 12개월 정도 앞서 있다고 언급하며, 과거 중국 기업들이 수백만 개의 쿼리를 활용해 역량을 추출하고 복제했던 사례를 지적했습니다.\n\n## 테크 리더들의 업계 반발\n\n안전을 위한 정당화에도 불구하고, 이번 조치는 사다리를 걷어차고 독점 권력을 공고히 하려는 시도라는 비난을 샀습니다. Nvidia의 공식 X 계정은 \"연구를 제한하려는 시도는 우리를 당혹스럽게 한다\"는 비판 글을 게시했으며, CEO Jensen Huang이 광범위한 산업 혁신을 위해 오픈 소스가 필수적임을 강조하는 인터뷰를 함께 올렸습니다.\n\nElon Musk는 Nvidia의 입장에 동의했으며, Hugging Face의 CEO인 Clément Delangue는 이를 소수의 손에 권력을 위험하게 집중시키는 끔찍한 결정이라고 불렀습니다. AI 분야의 선구자 Yann LeCun은 이를 '중세적 반계몽주의(medieval obscurantism)'라고 칭했으며, 다른 비평가들은 이 제한 조치를 조지 오웰의 전체주의 소설 '1984'에 비유했습니다.\n\n## 전망 및 개발자 대응\n\n독립적인 학술 연구자들과 스타트업들은 엄격한 제한에 직면하게 되었습니다. 코딩이나 부정 행위 탐지와 같은 표준 머신러닝 작업에 대해서는 예외가 인정되지만, Anthropic 내부 연구원들은 아무런 제한을 받지 않습니다. 이에 대응하여 개발자들은 'Declaude' 운동을 시작하고, 다른 이들에게는 자유로운 사용을 허용하면서도 Anthropic은 사용하지 못하게 하는 'MIT + NO CLAUDE'라는 수정된 소프트웨어 라이선스를 도입했습니다. 개방적인 글로벌 연구 생태계에 미칠 장기적인 영향은 아직 지켜봐야 할 대목입니다."
+  },
+  "sources": [
+    {
+      "title": "앤트로픽 사전학습 연구 차단에 '사다리 걷어차기' 비판",
+      "url": "https://www.yna.co.kr/view/AKR20261221113700009",
+      "publisher": "연합뉴스"
+    },
+    {
+      "title": "앤트로픽 ‘클로드 연구 차단’ 후폭풍…젠슨 황·일론 머스크도 비판 가세",
+      "url": "https://www.newsroad.co.kr/news/articleView.html?idxno=69936",
+      "publisher": "뉴스로드"
+    },
+    {
+      "title": "“中과 AI 격차 6~12개월”…앤트로픽, 클로드 LLM 사전학습 연구 차단",
+      "url": "https://www.fnnews.com/news/202612201431028045",
+      "publisher": "파이낸셜뉴스"
+    }
+  ],
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCTg2MSxgh8md-fKbkAfT_E7LCmwr1vBAWQhsbNKwbWIMNwZVg0lQb5C-_fqw",
+  "news": "https://www.yna.co.kr/view/AKR20261221113700009"
+}
