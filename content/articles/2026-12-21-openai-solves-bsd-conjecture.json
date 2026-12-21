@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-21-openai-solves-bsd-conjecture",
+  "date": "2026-12-21",
+  "published": "2026-12-21T15:24:52.284Z",
+  "updated": "2026-12-21T15:24:52.284Z",
+  "title": "الذكاء الاصطناعي يقتحم معاقل الرياضيات: أوبن إيه آي تدعي حل معضلة 'بيرش وسوينرتون-داير'",
+  "description": "أعلنت شركة أوبن إيه آي عن تحقيق اختراق رياضي عبر استخدام الذكاء الاصطناعي لحل حدسية 'بيرش وسوينرتون-داير'، وهي إحدى معضلات الألفية المليونية. يأتي هذا الإنجاز وسط جدل متزايد حول دور الخوارزميات في استبدال الإبداع…",
+  "tags": [
+    "الذكاء الاصطناعي",
+    "رياضيات",
+    "أوبن إيه آي",
+    "معضلات الألفية"
+  ],
+  "category": "tech",
+  "body": "## تحول جذري في تاريخ الرياضيات\nأثارت شركة «أوبن إيه آي» موجة من الجدل العالمي بعد إعلان رئيسها سام ألتمان عن حل واحدة من أكثر المسائل الرياضية تعقيداً في التاريخ: حدسية «بيرش وسوينرتون-داير» (BSD). هذه المعضلة، التي وُضعت في ستينيات القرن الماضي، تعد جزءاً من «مسائل جائزة الألفية» السبع التي حددها معهد كلاي للرياضيات، حيث وعد المعهد بمنح جائزة قدرها مليون دولار لكل مسألة يتم إثباتها.\n\nبحسب ما نُشر على موقع الشركة وفي مستودع «GitHub»، استخدمت أوبن إيه آي نموذجاً متطوراً للذكاء الاصطناعي أنتج وثيقة تزيد عن 800 صفحة، مدعومة بتوثيق برمجي ضخم بلغة «Lean» للتحقق من صحة الخطوات المنطقية. وقد قام عالم الرياضيات من معهد ماساتشوستس للتكنولوجيا، أندرو ساذرلاند، بالتأكد من صحة البرمجة، مشيراً إلى أن هذه الصيغة تعد خطوة هائلة نحو فهم أعمق للمنحنيات الإهليلجية.\n\n## التشكيك والقيود التقنية\nرغم الطابع الاحتفالي للإعلان، تواجه هذه النتائج حذراً أكاديمياً شديداً. فمن جهة، لم يقم معهد كلاي للرياضيات حتى الآن بتبني النتائج، مؤكداً أن عملية التقييم علمية وصارمة وتتطلب وقتاً طويلاً. ومن جهة أخرى، تشير مصادر تقنية مثل «Hoodline» إلى أن البرهان المُقدم لا يغطي سوى جانب «الرتبة» (Rank) من الحدسية، تاركاً جوانب أخرى دون حسم كامل.\n\nلا تقتصر الانتقادات على الجانب العلمي فحسب، بل تمتد لتشمل الجانب الأخلاقي والمهني. فقد أصدر 25 من كبار علماء الرياضيات، بينهم حائزون على ميدالية فيلدز، رسالة تحذيرية يرفضون فيها سباق الشركات التقنية نحو حل المعضلات الرياضية، معتبرين أن هذا التوجه يهدد «العمل الفكري» ويفرغ ممارسة الرياضيات من هدفها الأسمى المتمثل في الفهم النظري والتفاعل البشري، بحسب ما نقلته «DW».\n\n## تداعيات على التشفير والعلوم\nتعد المنحنيات الإهليلجية أساساً لأنظمة التشفير الحديثة التي تحمي العملات الرقمية والبيانات الحساسة. وفي حين لا توجد تبعات مباشرة وفورية على التشفير، إلا أن الأدوات الرياضية التي استحدثها الذكاء الاصطناعي (مثل «الهندسة الموترية الحسابية») قد تمنح الحاسوب قدرات مستقبلية لكسر الأنظمة التقليدية، وهو ما دفع وكالة الأمن القومي الأمريكية مؤخراً لدعوة الجمهور للبحث عن بدائل لأنظمة التشفير القائمة على المنحنيات الإهليلجية.\n\nبينما تواصل الشركات مثل أوبن إيه آي وأنثروبيك التنافس على «حل» مسائل الألفية، يظل المجتمع العلمي في حالة ترقب. فالسؤال ليس فقط حول صحة البرهان، بل حول كيفية تكيف العلم مع عصر يتفوق فيه الذكاء الاصطناعي على أذكى العقول البشرية في مجالات كانت تعتبر قديماً أقصى درجات الإبداع البشري.",
+  "sources": [
+    {
+      "title": "« Trois problèmes du millénaire en trois mois » : après l’hypothèse de Riemann, une autre énigme mathématique à un…",
+      "url": "https://www.numerama.com/sciences/2405239-trois-problemes-du-millenaire-en-trois-mois-apres-lhypothese-de-riemann-une-autre-enigme-mathematique-a-un-million-de-dollars-vacille-face-a-lia-dopenai.html",
+      "publisher": "Numerama"
+    },
+    {
+      "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+      "url": "https://www.yahoo.com/news/science/articles/openai-solves-million-dollar-math-143000078.html",
+      "publisher": "Yahoo"
+    },
+    {
+      "title": "OpenAI just solved another million-dollar math problem",
+      "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+      "publisher": "Scientific American"
+    },
+    {
+      "title": "OpenAI Says Its AI Cracked Another Million-Dollar Math Problem, Experts Urge Caution",
+      "url": "https://hoodline.com/2026/12/openai-says-its-ai-cracked-another-million-dollar-math-problem-experts-urge-caution/",
+      "publisher": "Hoodline"
+    },
+    {
+      "title": "جدل بعد إعلان \"أوبن إيه آي\" حلّ مسألة رياضية حيّرت العلماء",
+      "url": "https://www.alaraby.co.uk/entertainment_media/%D8%AC%D8%AF%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A5%D8%B9%D9%84%D8%A7%D9%86-%D8%A3%D9%88%D8%A8%D9%86-%D8%A5%D9%8A%D9%87-%D8%A2%D9%8A-%D8%AD%D9%84%D9%91-%D9%85%D8%B3%D8%A3%D9%84%D8%A9-%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A9-%D8%AD%D9%8A%D9%91%D8%B1%D8%AA-%D8%A7%D9%84%D8%B9%D9%84%D9%85%D8%A7%D8%A1",
+      "publisher": "alaraby.co.uk"
+    },
+    {
+      "title": "ثورة الذكاء الاصطناعي تُشعل غضب علماء الرياضيات!",
+      "url": "https://www.dw.com/ar/%D8%AB%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%AA%D9%8F%D8%B4%D8%B9%D9%84-%D8%BA%D8%B6%D8%A8-%D8%B9%D9%84%D9%85%D8%A7%D8%A1-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D9%8A%D8%A7%D8%AA/a-79242887",
+      "publisher": "dw"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.1-flash-lite-preview",
+  "topic": "OpenAI claims its AI has successfully solved a complex mathematical problem dating back to the 1960s",
+  "photo_checked": "2026-12-21T15:25:06.663Z",
+  "photos": [
+    {
+      "file": "assets/photos/838b114d7e307a.webp",
+      "wide": "assets/photos/838b114d7e307a-w6ddd.webp",
+      "name": {
+        "en": "Sam Altman",
+        "ar": "سام ألتمان",
+        "fr": "Sam Altman"
+      },
+      "id": "Q7407093",
+      "title": "Sam Altman speaking at TED (cropped).jpg",
+      "author": "Steve Jurvetson",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Sam_Altman_speaking_at_TED_(cropped).jpg",
+      "year": 2025
+    }
+  ],
+  "image": "assets/photos/838b114d7e307a-w6ddd.webp",
+  "kind": "story",
+  "summary": "أعلنت شركة أوبن إيه آي عن تحقيق اختراق رياضي عبر استخدام الذكاء الاصطناعي لحل حدسية 'بيرش وسوينرتون-داير'، وهي إحدى معضلات الألفية المليونية. يأتي هذا الإنجاز وسط جدل متزايد حول دور الخوارزميات في استبدال الإبداع البشري في العلوم الأساسية.",
+  "key_points": [
+    "الذكاء الاصطناعي يدعي حل جزء جوهري من حدسية 'بيرش وسوينرتون-داير' المرتبطة بالمنحنيات الإهليلجية.",
+    "استخدام آلاف الوكلاء الذكيين لإنتاج توثيق برمجي ضخم بلغة 'Lean' للتحقق من صحة البرهان.",
+    "معهد كلاي للرياضيات يؤكد أن عملية التقييم صارمة وتستغرق سنوات، ولم يتم قبول الإعلان رسمياً بعد.",
+    "تحذيرات من 25 حائزاً على ميدالية فيلدز من تهديد نهج شركات التقنية للعمل الفكري والرياضي البشري."
+  ],
+  "verified": 6
+}
