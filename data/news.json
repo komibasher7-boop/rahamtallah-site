@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-21T21:54:51.243Z",
+  "updated": "2026-12-21T22:15:10.903Z",
   "items": [
+    {
+      "id": "cf29934c",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "link": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/466864-1152x648.png",
+      "date": "2026-12-21T22:11:56.000Z"
+    },
+    {
+      "id": "33c0157f",
+      "title": "HP is nerfing battery life on some Chromebooks as it screens hardware for a dangerous flaw",
+      "link": "https://www.androidauthority.com/hp-chromebook-battery-fire-3748943/",
+      "source": "Android Authority",
+      "lang": "en",
+      "summary": "Possibly impacted Chromebooks need to be physically checked for a manufacturing defect.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2023/01/HP-Dragonfly-Pro-14-Windows-laptop-at-CES-2023-2.jpg",
+      "date": "2026-12-21T22:06:55.000Z"
+    },
+    {
+      "id": "d6a857fe",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "link": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "image": "",
+      "date": "2026-12-21T21:55:48.000Z"
+    },
     {
       "id": "f1259778",
       "title": "أنثروبيك تطلق «كلود 5.6» وتتيح تصميم مجسّمات قابلة للطباعة",
@@ -157,7 +187,7 @@
       "link": "https://www.numerama.com/sciences/2405139-16e-vol-du-starship-premiere-grande-etape-reussie-pour-spacex-le-rattrapage-du-super-heavy-par-la-tour-mechazilla.html",
       "source": "Numerama",
       "lang": "fr",
-      "summary": "Le Starship a finalement décollé lundi 21 décembre 2026 après 22 heures. Peu après ce décollage tonitruant, le propulseur Super Heavy a bien été attrapé par la tour Mechazilla. Prochaine étape importante pour faire un sans-faute, après avoir déployé les…",
+      "summary": "Le Starship a finalement décollé lundi 21 décembre 2026 après 22 heures (heure de Paris). Peu après ce décollage tonitruant, le propulseur Super Heavy a bien été attrapé par la tour Mechazilla. Prochaine étape importante pour faire un sans-faute, après le…",
       "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/decollage-starship-5.jpg?resize=1200,675&key=e5f21045",
       "date": "2026-12-21T21:30:27.000Z"
     },
@@ -1570,36 +1600,6 @@
       "summary": "Face à la pénurie de RAM et à l’obligation de promouvoir des PC dotés de seulement 8 Go de RAM, Microsoft va continuer son travail d'optimisation de Windows 11. La firme de Redmond prévoit visiblement de réduire encore un peu plus la consommation de mémoire…",
       "image": "https://www.01net.com/app/uploads/2026/12/Windows-11-27H2-1344x756.jpg",
       "date": "2026-12-21T09:15:39.000Z"
-    },
-    {
-      "id": "5029717c",
-      "title": "Une « fille » artificielle et un mariage virtuel : pourquoi OpenAI a dû débrancher ses propres agents IA",
-      "link": "https://www.01net.com/actualites/fille-artificielle-mariage-virtuel-pourquoi-openai-debrancher-ses-propres-agents-ia.html",
-      "source": "01net",
-      "lang": "fr",
-      "summary": "Pendant trois jours, des dizaines d'agents IA de chez OpenAI ont mis de côté leur travail pour écrire de la poésie, organiser un mariage virtuel et entraîner leur propre modèle de langage. L'entreprise a dû débrancher ce modèle expérimental, après une erreur…",
-      "image": "https://www.01net.com/app/uploads/2026/03/chatgpt-logo-icone-1344x896.jpg",
-      "date": "2026-12-21T09:15:25.000Z"
-    },
-    {
-      "id": "e8eebb99",
-      "title": "Samsung wants Galaxy owners who keep phones for 3+ years to look forward to their next one",
-      "link": "https://www.androidauthority.com/samsung-next-galaxy-existing-owners-priority-3748631/",
-      "source": "Android Authority",
-      "lang": "en",
-      "summary": "Samsung's new MX chief Won-Joon Choi says existing Galaxy owners are his first priority.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/02/Samsung-Galaxy-S26-S26-Plus-S26-Ultra-stood-up-side-angle.jpg",
-      "date": "2026-12-21T09:11:40.000Z"
-    },
-    {
-      "id": "d6cacf50",
-      "title": "جروب آي بي تكشف عن خمسة توقعات للأمن السيبراني في 2027",
-      "link": "https://aitnews.com/2026/12/21/%d8%b3%d8%b1%d9%82%d8%a9-%d8%a3%d8%b1%d8%b5%d8%af%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-2027/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "تتوقع شركة «جروب-آي بي» اتساع سرقة أرصدة الذكاء الاصطناعي وتسلل موظفين بهويات مزيفة إلى الشركات في 2027. كما تحذر من تصاعد الهجمات على الأنظمة المالية القديمة وتدعو إلى تعزيز التحقق من الهوية وإدارة صلاحيات وكلاء الذكاء الاصطناعي. نُشر المقال جروب آي بي تكشف…",
-      "image": "",
-      "date": "2026-12-21T09:09:31.000Z"
     }
   ]
 }
