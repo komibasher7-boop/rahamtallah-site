@@ -70,6 +70,67 @@
       "publisher": "Bolavip"
     }
   ],
-  "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFpM6_rmQGS8fb-vvZZx0qTGMnmG-Tl7VSnJ4ayNYZKqSIyzAgCQaH_dr1jOc",
-  "news": "https://www.reutersconnect.com/item/soccer-laliga-rayo-vallecano-vs-malaga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRVhZM08"
+  "image": "assets/photos/21d3ee3cde88ff-w2001.webp",
+  "news": "https://www.reutersconnect.com/item/soccer-laliga-rayo-vallecano-vs-malaga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRVhZM08",
+  "photo_checked": "2026-12-21T00:54:17.638Z",
+  "photos": [
+    {
+      "file": "assets/photos/21d3ee3cde88ff.webp",
+      "wide": "assets/photos/21d3ee3cde88ff-w2001.webp",
+      "name": {
+        "en": "Kylian Mbappé",
+        "ar": "كيليان مبابي",
+        "fr": "Kylian Mbappé"
+      },
+      "id": "Q21621995",
+      "title": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/cd9ce869f0cac2.webp",
+      "wide": "assets/photos/cd9ce869f0cac2-w7697.webp",
+      "name": {
+        "en": "Jude Bellingham",
+        "ar": "جود بيلينغهام",
+        "fr": "Jude Bellingham"
+      },
+      "id": "Q66241169",
+      "title": "Jude Bellingham England v Ghana 23 June 2026-061 (second cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jude_Bellingham_England_v_Ghana_23_June_2026-061_(second_cropped).jpg",
+      "year": 2026,
+      "team": {
+        "en": "Real Madrid Club de Fútbol",
+        "ar": "ريال مدريد",
+        "fr": "Real Madrid CF"
+      }
+    },
+    {
+      "file": "assets/photos/9dc5482b8e0102.webp",
+      "wide": "assets/photos/9dc5482b8e0102-wcb3b.webp",
+      "name": {
+        "en": "Rodri",
+        "ar": "رودري",
+        "fr": "Rodri"
+      },
+      "id": "Q20994118",
+      "title": "Rodri France v Spain 7.24.26-096.jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Rodri_France_v_Spain_7.24.26-096.jpg",
+      "year": 2026,
+      "team": {
+        "en": "FC Barcelona",
+        "ar": "نادي برشلونة",
+        "fr": "FC Barcelone"
+      }
+    }
+  ]
 }
