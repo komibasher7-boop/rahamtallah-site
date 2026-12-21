@@ -59,22 +59,56 @@
     "تباين في الآراء الإعلامية والجماهيرية الأمريكية بين ترحيب بخبرته وتحفظ لعدم التعاقد مع أسماء بحجم غوارديولا."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/28f378be2d3328.webp",
-    "wide": "assets/photos/28f378be2d3328-w5a6b.webp",
-    "name": {
-      "ar": "صورة أرشيفية تعبيرية من عالم الرياضة",
-      "en": "Crowd at Dora Stadium",
-      "fr": "Photo d’archives illustrant l’actualité sportive"
+  "image": "assets/photos/7d59d044514843-w4333.webp",
+  "photo_checked": "2026-12-21T15:42:31.375Z",
+  "photos": [
+    {
+      "file": "assets/photos/7d59d044514843.webp",
+      "wide": "assets/photos/7d59d044514843-w4333.webp",
+      "name": {
+        "en": "Roberto Martínez",
+        "ar": "روبيرتو مارتينيز",
+        "fr": "Roberto Martínez"
+      },
+      "id": "Q357994",
+      "title": "Roberto Martínez 2026.jpg",
+      "author": "Agencia LUSA",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Roberto_Mart%C3%ADnez_2026.jpg",
+      "year": 2026
     },
-    "title": "Crowd at Dora Stadium.jpg",
-    "author": "TrickyH",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Crowd_at_Dora_Stadium.jpg",
-    "year": 2016
-  },
-  "image": "assets/photos/28f378be2d3328-w5a6b.webp"
+    {
+      "file": "assets/photos/6a0ef815cf756f.webp",
+      "wide": "assets/photos/6a0ef815cf756f-w678a.webp",
+      "name": {
+        "en": "Mauricio Pochettino",
+        "ar": "ماوريسيو بوتشيتينو",
+        "fr": "Mauricio Pochettino"
+      },
+      "id": "Q313000",
+      "title": "Mauricio Pochettino USMNT v Belgium Mar 28 2026-2.jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_USMNT_v_Belgium_Mar_28_2026-2.jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/d3bb0e3e70b378.webp",
+      "wide": "assets/photos/d3bb0e3e70b378-w510b.webp",
+      "name": {
+        "en": "Emma Hayes",
+        "ar": "إيما هايز",
+        "fr": "Emma Hayes"
+      },
+      "id": "Q5372833",
+      "title": "Emma Hayes USWNT v Colombia Mar 7 2026-67.jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Emma_Hayes_USWNT_v_Colombia_Mar_7_2026-67.jpg",
+      "year": 2026
+    }
+  ]
 }
