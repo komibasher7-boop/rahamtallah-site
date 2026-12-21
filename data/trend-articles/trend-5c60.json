@@ -78,6 +78,57 @@
       "publisher": "파이낸셜뉴스"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCTg2MSxgh8md-fKbkAfT_E7LCmwr1vBAWQhsbNKwbWIMNwZVg0lQb5C-_fqw",
-  "news": "https://www.yna.co.kr/view/AKR20261221113700009"
+  "image": "assets/photos/2c1757edcd751c-w7e37.webp",
+  "news": "https://www.yna.co.kr/view/AKR20261221113700009",
+  "photo_checked": "2026-12-21T11:12:46.997Z",
+  "photos": [
+    {
+      "file": "assets/photos/2c1757edcd751c.webp",
+      "wide": "assets/photos/2c1757edcd751c-w7e37.webp",
+      "name": {
+        "en": "Elon Musk",
+        "ar": "إيلون ماسك",
+        "fr": "Elon Musk"
+      },
+      "id": "Q317521",
+      "title": "P20250530MR-1106 President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk.jpg",
+      "author": "The White House",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:P20250530MR-1106_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk.jpg",
+      "year": 2025
+    },
+    {
+      "file": "assets/photos/70554a63cea67e.webp",
+      "wide": "assets/photos/70554a63cea67e-web0f.webp",
+      "name": {
+        "en": "Jensen Huang",
+        "ar": "جنسن هوانغ",
+        "fr": "Jensen Huang"
+      },
+      "id": "Q305177",
+      "title": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/0b08f72bf4041d.webp",
+      "wide": "assets/photos/0b08f72bf4041d-we7e9.webp",
+      "name": {
+        "en": "Yann LeCun",
+        "ar": "يان ليكون",
+        "fr": "Yann Le Cun"
+      },
+      "id": "Q3571662",
+      "title": "Yann LeCun - 2025 (cropped).jpg",
+      "author": "Ecole polytechnique from Paris",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Yann_LeCun_-_2025_(cropped).jpg",
+      "year": 2025
+    }
+  ]
 }
