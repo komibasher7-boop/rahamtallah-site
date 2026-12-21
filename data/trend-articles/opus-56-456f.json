@@ -5,21 +5,19 @@
   "updated": "2026-12-21T21:21:17.441Z",
   "category": "tech",
   "countries": [
-    "IN",
-    "KR",
-    "TR",
-    "AU",
-    "EG"
+    "JP",
+    "EG",
+    "AE"
   ],
   "why": {
-    "ar": "أطلقت شركة أنثروبيك نماذج ذكاء اصطناعي جديدة بعنوان Opus 5.6 و Sonnet 5.6 مع تحسينات كبيرة في القدرات التقنية.",
-    "en": "Anthropic has released new AI models named Opus 5.6 and Sonnet 5.6, featuring significant improvements in technical capabilities.",
-    "fr": "Anthropic a lancé de nouveaux modèles d'IA intitulés Opus 5.6 et Sonnet 5.6, intégrant des améliorations significatives de leurs capacités techniques."
+    "ar": "أعلنت شركة أنثروبيك عن إطلاق نموذجين جديدين للذكاء الاصطناعي هما كلاود أوبوس 5.6 وكلاود سونيت 5.6 بنفس الأسعار السابقة.",
+    "en": "Anthropic announced the launch of two new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, at the same previous pricing.",
+    "fr": "Anthropic a annoncé le lancement de deux nouveaux modèles d'intelligence artificielle, Claude Opus 5.6 et Claude Sonnet 5.6, aux mêmes tarifs précédents."
   },
   "summary": {
-    "ar": "أعلنت شركة أنثروبيك عن إطلاق نموذجي \"Claude Opus 5.6\" و\"Claude Sonnet 5.6\"، وهما نسختان أكثر ذكاءً وقدرة على البرمجة والتحليل والتصميم. تتميز هذه النماذج الجديدة بتحسينات كبيرة في الرؤية والوعي المكاني، مما يساعدها في بناء المحاكاة، قراءة المخططات البيانية، وإنشاء نماذج ثلاثية الأبعاد بدقة أكبر. كما تم دمج هذه النماذج في خدمة \"Claude Duet\" لتسهيل العمل اليومي للمستخدمين. يتضمن التحديث سياسات أمان أقوى للتعامل مع المهام عالية المخاطر. سيتم توفير Sonnet 5.6 كخطة افتراضية مجانية، مع زيادة حدود الاستخدام للمشتركين في الخطط المدفوعة خلال فترة الأعياد.",
-    "en": "Anthropic has launched \"Claude Opus 5.6\" and \"Claude Sonnet 5.6,\" two new, more intelligent models designed for coding, analysis, and design. These models feature significant improvements in vision and spatial awareness, allowing them to better build simulations, read dense charts, and create precise 3D models. They have also been integrated into \"Claude Duet\" to assist users with daily tasks. The update includes stronger safeguards for high-risk areas. Sonnet 5.6 will serve as the default model for free users, and Anthropic is doubling usage limits for paid subscribers during the holiday season.",
-    "fr": "Anthropic a lancé « Claude Opus 5.6 » et « Claude Sonnet 5.6 », deux nouveaux modèles plus intelligents conçus pour le codage, l'analyse et la conception. Ces modèles bénéficient d'améliorations majeures en matière de vision et de conscience spatiale, leur permettant de créer des simulations, de lire des graphiques denses et de générer des modèles 3D plus précis. Ils sont également intégrés à « Claude Duet » pour assister les utilisateurs dans leurs tâches quotidiennes. La mise à jour inclut des protections renforcées pour les domaines à haut risque. Sonnet 5.6 deviendra le modèle par défaut pour les utilisateurs gratuits, et Anthropic double les limites d'utilisation pour les abonnés payants pendant la période des fêtes."
+    "ar": "كشفت شركة أنثروبيك يوم الاثنين عن نموذجي الذكاء الاصطناعي الجديدين «كلاود أوبوس 5.6» و«كلاود سونيت 5.6». يتميز نموذج أوبوس 5.6 بتحسينات كبيرة في القدرات البصرية والمكانية ومهارات البرمجة، مع الحفاظ على نفس سعر الإصدار السابق. بينما أصبح نموذج سونيت 5.6 الخيار الافتراضي الجديد للخطط المجانية للمستخدمين. كما تضمنت التحديثات إطلاق أدوات جديدة لتوليد نماذج ثلاثية الأبعاد عبر الأوامر النصية وتوفير النماذج عبر منصات سحابية كبرى مثل أمازون وگوغل ومايكروسوفت.",
+    "en": "Anthropic unveiled its new artificial intelligence models, Claude Opus 5.6 and Claude Sonnet 5.6, on Monday. Opus 5.6 features major enhancements in visual and spatial reasoning as well as coding capabilities, while maintaining the same pricing structure as its predecessor. Meanwhile, Sonnet 5.6 becomes the new default model for free tier users. The update also introduces new generative artifact tools for creating 3D models from text prompts, with immediate availability across major cloud platforms including Amazon Bedrock.",
+    "fr": "Anthropic a dévoilé lundi ses nouveaux modèles d'intelligence artificielle, Claude Opus 5.6 et Claude Sonnet 5.6. Le modèle Opus 5.6 bénéficie d'améliorations majeures en matière de perception visuelle, spatiale et de programmation, tout en conservant la même grille tarifaire que son prédécesseur. Parallèlement, Sonnet 5.6 devient le nouveau modèle par défaut pour les utilisateurs de l'offre gratuite. Cette mise à jour introduit également des outils de création d'artefeats 3D et une disponibilité immédiate sur les grandes plateformes cloud."
   },
   "title": {
     "ar": "شركة \"أنثروبيك\" تطلق نماذج الذكاء الاصطناعي \"أوبوس 5.6\" و\"سونيت 5.6\"",
