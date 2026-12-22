@@ -68,6 +68,51 @@
       "publisher": "hurriyet.com.tr"
     }
   ],
-  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRkw4xiIF33vPS0I8DmC8pZqwhDTNEFtS61bj2F1NdZJBVeY0wAjgBZrwRS3gg",
-  "news": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-besiktas-fenerbahce-macinin-heyecani-canli-yayin-ile-mislide-43422414"
+  "image": "assets/photos/741ffb8e1e493f-wa36b.webp",
+  "news": "https://www.hurriyet.com.tr/sporarena/euroleaguede-turk-derbisi-besiktas-fenerbahce-macinin-heyecani-canli-yayin-ile-mislide-43422414",
+  "photo_checked": "2026-12-22T17:23:45.832Z",
+  "photos": [
+    {
+      "file": "assets/photos/741ffb8e1e493f.webp",
+      "wide": "assets/photos/741ffb8e1e493f-wa36b.webp",
+      "name": {
+        "en": "Berkan Durmaz",
+        "ar": "Berkan Durmaz",
+        "fr": "Berkan Durmaz"
+      },
+      "id": "Q30077638",
+      "title": "Berkan Durmaz 3 Tofaş SK 20180502 (6).jpg",
+      "author": "Sakhalinio",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Berkan_Durmaz_3_Tofa%C5%9F_SK_20180502_(6).jpg",
+      "year": 2018,
+      "team": {
+        "en": "Beşiktaş men's basketball team",
+        "ar": "بشكتاش لكرة السلة",
+        "fr": "Beşiktaş JK"
+      }
+    },
+    {
+      "file": "assets/photos/599797dabd86fc.webp",
+      "wide": "assets/photos/599797dabd86fc-w9502.webp",
+      "name": {
+        "en": "Nick Calathes",
+        "ar": "نيك كالاثيس",
+        "fr": "Nick Calathes"
+      },
+      "id": "Q932863",
+      "title": "Nick Calathes 33 PAOK BC Eurocup 20261027 (1) (cropped).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Nick_Calathes_33_PAOK_BC_Eurocup_20261027_(1)_(cropped).JPG",
+      "year": 2026,
+      "team": {
+        "en": "Fenerbahçe Men's Basketball",
+        "ar": "نادي فنار باغجه لكرة السلة",
+        "fr": "Fenerbahçe SK"
+      }
+    }
+  ]
 }
