@@ -56,6 +56,46 @@
       "publisher": "lequipe.fr"
     }
   ],
-  "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQbRShEDkiEsixq5H7vmdHirruh0YMfyzXxe4Afd2DdG35nxK_phLHPg_S3Tx4",
-  "news": "https://www.lequipe.fr/Rugby/Article/-les-palois-ont-ete-meilleurs-que-nous-dans-quasiment-tous-les-compartiments-du-jeu-pour-l-ubb-une-lecon-donnee-par-un-rival-qui-fait-mal/1752463"
+  "image": "assets/photos/c44eccbf077eb9-w9502.webp",
+  "news": "https://www.lequipe.fr/Rugby/Article/-les-palois-ont-ete-meilleurs-que-nous-dans-quasiment-tous-les-compartiments-du-jeu-pour-l-ubb-une-lecon-donnee-par-un-rival-qui-fait-mal/1752463",
+  "photo_checked": "2026-12-22T06:41:26.656Z",
+  "photos": [
+    {
+      "file": "assets/photos/c44eccbf077eb9.webp",
+      "wide": "assets/photos/c44eccbf077eb9-w9502.webp",
+      "name": {
+        "en": "Yannick Bru",
+        "ar": "Yannick Bru",
+        "fr": "Yannick Bru"
+      },
+      "id": "Q1613680",
+      "title": "ST vs LOU - Yannick Bru.jpg",
+      "author": "PierreSelim",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:ST_vs_LOU_-_Yannick_Bru.jpg",
+      "year": 2012
+    },
+    {
+      "file": "assets/photos/8a005dd402d606.webp",
+      "wide": "assets/photos/8a005dd402d606-w8d9f.webp",
+      "name": {
+        "en": "Guido Petti Pagadizábal",
+        "ar": "Guido Petti Pagadizábal",
+        "fr": "Guido Petti Pagadizábal"
+      },
+      "id": "Q18637871",
+      "title": "Guido Petti.jpg",
+      "author": "Pablo8100",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Guido_Petti.jpg",
+      "year": 2020,
+      "team": {
+        "en": "Union Bordeaux Bègles",
+        "ar": "Union Bordeaux Bègles",
+        "fr": "Union Bordeaux Bègles"
+      }
+    }
+  ]
 }
