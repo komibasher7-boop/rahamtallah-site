@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-22T20:27:32.104Z",
+  "updated": "2026-12-22T20:47:55.226Z",
   "items": [
+    {
+      "id": "5ba9d45e",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "image": "",
+      "date": "2026-12-22T20:43:51.000Z"
+    },
+    {
+      "id": "f05c85e3",
+      "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+      "link": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "summary": "The privilege escalation flaw dates back to December 2018.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg",
+      "date": "2026-12-22T20:30:45.000Z"
+    },
+    {
+      "id": "6e7783f3",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "image": "",
+      "date": "2026-12-22T20:30:12.000Z"
+    },
     {
       "id": "1346663c",
       "title": "Starship vol 16 : SpaceX réussit la récupération du vaisseau au lendemain de celle du Super Heavy, le premier doublé orbital de l’histoire",
@@ -1570,36 +1600,6 @@
       "summary": "One less place where you need to type your password manually.",
       "image": "https://www.androidauthority.com/wp-content/uploads/2025/03/Google-Play-Services-System-Services-scaled.jpg",
       "date": "2026-12-22T06:44:22.000Z"
-    },
-    {
-      "id": "79898f5a",
-      "title": "Microsoft met un peu de Windows XP dans Windows 11",
-      "link": "https://www.01net.com/actualites/microsoft-met-un-peu-de-windows-xp-dans-windows-11.html",
-      "source": "01net",
-      "lang": "fr",
-      "summary": "Pour célébrer la fin de l’année et exprimer sa reconnaissance envers la communauté d’Insiders, Microsoft vient de mettre en ligne de nouveaux fonds d’écran directement inspirés de Windows XP.",
-      "image": "https://www.01net.com/app/uploads/2026/12/Microsoft-Windows-11-bliss-bloom-1344x756.jpg",
-      "date": "2026-12-22T06:42:40.000Z"
-    },
-    {
-      "id": "78eead50",
-      "title": "Your Meta Muse AI agent can now make plans with your friends’ AI agents",
-      "link": "https://www.androidauthority.com/meta-muse-network-3748978/",
-      "source": "Android Authority",
-      "lang": "en",
-      "summary": "The holiday planning committee just got an AI upgrade.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/meta-muse-ai-voice-conversations-hero-image.jpg",
-      "date": "2026-12-22T06:15:52.000Z"
-    },
-    {
-      "id": "8eba22aa",
-      "title": "Face à l’IA, Microsoft avance le chiffrement post-quantique à 2027",
-      "link": "https://www.01net.com/actualites/face-a-lia-microsoft-avance-le-chiffrement-post-quantique-a-2027.html",
-      "source": "01net",
-      "lang": "fr",
-      "summary": "Microsoft n'attendra pas 2029 pour blinder ses services critiques : la bascule vers le chiffrement post-quantique devra être bouclée fin 2027. Et la menace qui presse le calendrier porte un nom inattendu, l'intelligence artificielle.",
-      "image": "https://www.01net.com/app/uploads/2026/12/download-1344x896.jpg",
-      "date": "2026-12-22T06:12:16.000Z"
     }
   ]
 }
