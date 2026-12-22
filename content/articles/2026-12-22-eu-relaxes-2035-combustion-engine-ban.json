@@ -49,5 +49,34 @@
   ],
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
-  "topic": "Italy and France block EU agreement on 2035 ban on internal combustion engine cars"
+  "topic": "Italy and France block EU agreement on 2035 ban on internal combustion engine cars",
+  "photo_checked": "2026-12-22T06:56:55.397Z",
+  "photos": [
+    {
+      "file": "assets/photos/9d9986b6dfee7b.webp",
+      "wide": "assets/photos/9d9986b6dfee7b-w4ea9.webp",
+      "name": {
+        "en": "Friedrich Merz",
+        "ar": "فريدرش ميرتس",
+        "fr": "Friedrich Merz"
+      },
+      "id": "Q566257",
+      "title": "2025-02-23 Bundestagswahl – Wahlabend CDU by Sandro Halank–070.jpg",
+      "author": "Sandro Halank, Wikimedia Commons",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:2025-02-23_Bundestagswahl_%E2%80%93_Wahlabend_CDU_by_Sandro_Halank%E2%80%93070.jpg",
+      "year": 2025
+    }
+  ],
+  "image": "assets/photos/9d9986b6dfee7b-w4ea9.webp",
+  "kind": "story",
+  "summary": "صوّت البرلمان الأوروبي في 15 ديسمبر 2026 لصالح تخفيف حظر بيع السيارات الجديدة العاملة بمحركات الاحتراق الداخلي بحلول عام 2035، في خطوة تعكس تحولاً عن السياسات المناخية الصارمة السابقة. يأتي هذا التوجه وسط تباين في المقترحات بين البرلمان والمفوضية الأوروبية وفرنسا وألمانيا، وتحت ضغط تكاليف التحول الكهربائي والمنافسة الصينية المتصاعدة.",
+  "key_points": [
+    "صوّت البرلمان الأوروبي في ستراسبورغ بأغلبية 363 صوتاً مقابل 109 على خفض هدف تقليص الانبعاثات إلى 87.5% بحلول 2035 مع إمكانية الوصول إلى 95% عبر الفولاذ منخفض الكربون.",
+    "اقترحت فرنسا وألمانيا خفضاً بنسبة 90% دون تعويضات، مقابل تشديد قواعد التصنيع الأوروبي في الدعم والمشتريات العامة.",
+    "تعود دوافع التراجع إلى ارتفاع تكاليف الإنتاج في أوروبا، وتسريح عشرات الآلاف من العمال في ألمانيا، والمنافسة القوية من شركات صينية مثل بي واي دي وجيلي.",
+    "لا يزال القرار بحاجة إلى مفاوضات نهائية بين البرلمان الأوروبي ومجلس الدول الأعضاء الـ27، ولا يُتوقع التوصل إلى اتفاق نهائي قبل العام المقبل."
+  ],
+  "verified": 6
 }
