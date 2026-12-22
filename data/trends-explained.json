@@ -1,101 +1,6 @@
 {
-  "updated": "2026-12-22T08:31:04.557Z",
+  "updated": "2026-12-22T10:15:19.255Z",
   "items": [
-    {
-      "term": "iran",
-      "countries": [
-        "SA",
-        "AE"
-      ],
-      "category": "world",
-      "news": "https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike",
-      "why": {
-        "ar": "أعلنت إيران مسؤوليتها عن ضربة استهدفت قاعدة أمريكية في الكويت، فيما أسفر هجوم على ميناء سعودي عن مقتل شخص واحد.",
-        "en": "Iran claimed responsibility for a strike on a US base in Kuwait, while an attack on a Saudi port resulted in one fatality.",
-        "fr": "L'Iran a revendiqué une frappe contre une base américaine au Koweït, tandis qu'une attaque contre un port saoudien a fait un mort."
-      },
-      "summary": {
-        "ar": "تصاعدت التوترات في الشرق الأوسط مع إعلان إيران عن استهداف قاعدة عسكرية أمريكية في الكويت. وبالتوازي مع ذلك، وقع هجوم على ميناء سعودي أدى إلى مقتل شخص واحد، مما زاد من حدة القلق الأمني في المنطقة. توعد القائد الإيراني محسن رضائي برد انتقامي مؤلم عقب ضربة سابقة استهدفت مواقع في العراق. تأتي هذه التطورات في سياق صراع إقليمي أوسع تشارك فيه فصائل مسلحة مدعومة من إيران. تراقب القوى الدولية الوضع عن كثب تحسباً لمزيد من التصعيد العسكري الذي قد يهدد استقرار ممرات الطاقة.",
-        "en": "Tensions in the Middle East escalated as Iran claimed responsibility for a strike targeting a United States military base in Kuwait. Simultaneously, an attack on a Saudi Arabian port resulted in the death of one individual, heightening regional security concerns. Iranian leader Mohsen Rezaei has promised a painful revenge following a previous deadly strike in Iraq. These events occur within a broader regional conflict involving various armed groups. International observers are closely monitoring the situation for further military escalation that could threaten the stability of energy corridors.",
-        "fr": "Les tensions au Moyen-Orient se sont intensifiées après que l'Iran a revendiqué une frappe ciblant une base militaire américaine au Koweït. Simultanément, une attaque contre un port saoudien a causé la mort d'une personne, renforçant les inquiétudes sécuritaires régionales. Le dirigeant iranien Mohsen Rezaei a promis une vengeance douloureuse à la suite d'une frappe meurtrière précédente en Irak. Ces événements s'inscrivent dans un conflit régional plus large impliquant divers groupes armés. Les observateurs internationaux surveillent de près la situation face aux risques d'escalade militaire pouvant menacer la stabilité des routes énergétiques."
-      }
-    },
-    {
-      "term": "snap",
-      "countries": [
-        "US",
-        "GB"
-      ],
-      "category": "business",
-      "news": "https://www.espn.com/nfl/recap/_/gameId/401873138",
-      "why": {
-        "ar": "أقر الكونجرس الأمريكي قانون المزارع الذي يتضمن تأجيل التخفيضات الفيدرالية في برنامج المساعدات الغذائية (SNAP) لمدة عامين.",
-        "en": "The US Congress passed a farm bill that includes a two-year delay for scheduled federal cuts to the SNAP food assistance program.",
-        "fr": "Le Congrès américain a adopté une loi agricole qui prévoit un report de deux ans des coupes fédérales dans le programme d'aide alimentaire SNAP."
-      },
-      "summary": {
-        "ar": "صوت الكونجرس الأمريكي لصالح تمرير قانون المزارع الذي طال انتظاره، والذي يتضمن بنداً حيوياً للمواطنين ذوي الدخل المحدود. يقضي هذا القانون بتأجيل التخفيضات الفيدرالية المقررة لبرنامج المساعدات الغذائية المعروف باسم SNAP لمدة عامين. كان هذا البرنامج يواجه ضغوطاً لتقليص الميزانية، وهو ما أثار قلق المدافعين عن الأمن الغذائي. يوفر هذا التأجيل فترة من الاستقرار المالي لملايين العائلات التي تعتمد على هذه القسائم. ويأتي القرار في وقت يواجه فيه قطاع التكنولوجيا والشركات مثل سناب عاماً من الاضطرابات الاقتصادية.",
-        "en": "The United States Congress has passed a long-awaited farm bill that includes a crucial provision for low-income citizens. This legislation mandates a two-year delay for scheduled federal cuts to the Supplemental Nutrition Assistance Program, commonly known as SNAP. The program had been facing significant budgetary pressure, raising concerns among food security advocates. This delay provides a period of financial stability for millions of families who rely on these food vouchers. The decision comes at a time when technology sectors and companies like Snap are also navigating a year of economic upheaval.",
-        "fr": "Le Congrès des États-Unis a adopté une loi agricole attendue depuis longtemps, incluant une disposition cruciale pour les citoyens à faible revenu. Cette législation impose un report de deux ans des coupes fédérales prévues pour le programme d'assistance nutritionnelle supplémentaire, connu sous le nom de SNAP. Le programme faisait l'objet de pressions budgétaires importantes, suscitant l'inquiétude des défenseurs de la sécurité alimentaire. Ce délai offre une période de stabilité financière à des millions de familles dépendant de ces bons alimentaires. Cette décision intervient alors que les secteurs technologiques et des entreprises comme Snap traversent également une année de bouleversements économiques."
-      }
-    },
-    {
-      "term": "nfl playoff picture",
-      "countries": [
-        "MX",
-        "CA"
-      ],
-      "category": "sports",
-      "news": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-      "why": {
-        "ar": "حسمت فرق بوفالو بيلز، وجاكسونفيل جاغوارز، وكارولينا بانثرز ألقاب أقسامها لتنضم إلى سان فرانسيسكو 49ers في تصفيات الدوري الوطني لكرة القدم الأمريكية.",
-        "en": "The Buffalo Bills, Jacksonville Jaguars, and Carolina Panthers clinched their respective division titles, joining the 49ers in the NFL playoffs.",
-        "fr": "Les Buffalo Bills, les Jacksonville Jaguars et les Carolina Panthers ont remporté leurs titres de division respectifs, rejoignant les 49ers en playoffs NFL."
-      },
-      "summary": {
-        "ar": "مع بقاء ثلاث أسابيع على نهاية الموسم العادي، بدأت ملامح تصفيات الدوري الوطني لكرة القدم الأمريكية تتضح. انضم كل من بوفالو بيلز، وجاكسونفيل جاغوارز، وكارولينا بانثرز إلى سان فرانسيسكو 49ers كأبطال للأقسام، مما يضمن لهم استضافة مباراة واحدة على الأقل في الأدوار الإقصائية. في المقابل، بدأت فرق أخرى مثل لوس أنجلوس رامز وغرين باي باكرز صراعاً مريراً على بطاقات الجوكر. انتهت آمال 11 فريقاً رسمياً في بلوغ التصفيات، حيث سيتحول تركيزهم الآن إلى موسم 2027 واختيارات اللاعبين الجدد. يتطلع بوفالو بيلز حالياً إلى انتزاع المركز الأول في المؤتمر الآسيوي بعد فوزهم الأخير على شيكاغو بيرز.",
-        "en": "With three weeks remaining in the regular season, the NFL playoff picture is becoming clearer. The Buffalo Bills, Jacksonville Jaguars, and Carolina Panthers have joined the San Francisco 49ers as division champions, ensuring them at least one home game in the postseason. Conversely, teams like the Los Angeles Rams and Green Bay Packers are in a desperate fight for wild card spots. Eleven teams have officially seen their playoff hopes end, shifting their focus toward the 2027 draft and job security. The Bills are now aiming for the top seed in the AFC following a pivotal victory over the Chicago Bears.",
-        "fr": "À trois semaines de la fin de la saison régulière, le tableau des playoffs de la NFL se précise. Les Buffalo Bills, les Jacksonville Jaguars et les Carolina Panthers ont rejoint les San Francisco 49ers en tant que champions de division, s'assurant ainsi au moins un match à domicile en post-saison. À l'inverse, des équipes comme les Los Angeles Rams et les Green Bay Packers sont engagées dans une lutte désespérée pour les places de wild card. Onze équipes ont officiellement vu leurs espoirs de playoffs s'envoler, tournant leur attention vers la draft 2027. Les Bills visent désormais la première place de l'AFC après une victoire pivot contre les Chicago Bears."
-      }
-    },
-    {
-      "term": "ren vs six",
-      "countries": [
-        "IN",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.cricket.com.au/news/4626749/sydney-sixers-melbourne-renegades-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets",
-      "why": {
-        "ar": "ينضم النجم الدولي كريس جوردان إلى تشكيلة سيدني سيكسرز لمواجهة ميلبورن رينيغيدز في الجولة التاسعة من دوري بيغ باش الأسترالي.",
-        "en": "International star Chris Jordan joins the Sydney Sixers squad to face the Melbourne Renegades in Match 9 of the Big Bash League.",
-        "fr": "La star internationale Chris Jordan rejoint l'équipe des Sydney Sixers pour affronter les Melbourne Renegades lors du 9ème match de la Big Bash League."
-      },
-      "summary": {
-        "ar": "يستعد فريقا سيدني سيكسرز وميلبورن رينيغيدز للمواجهة في المباراة التاسعة من دوري بيغ باش للكريكت لموسم 2026-27. تشهد التشكيلة عودة اللاعب كريس جوردان إلى صفوف السيكسرز بعد مشاركته في بطولة دولية بالإمارات، ليعزز خيارات الفريق في البولينغ. من جهة أخرى، أجرى ميلبورن رينيغيدز تغييراً واحداً باستدعاء مايكل آرتشر ليحل محل بريندان دوغيت. يقود الفريقين كل من جاك إدواردز للسيكسرز وويل ساذرلاند للرينيغيدز. ستقام المباراة مساء الثلاثاء 22 ديسمبر، وسط توقعات بمنافسة قوية بين الفريقين الطامحين لتحسين مراكزهما في الدوري.",
-        "en": "The Sydney Sixers and Melbourne Renegades are preparing to clash in Match 9 of the 2026-27 Big Bash League. The Sixers' lineup features the return of Chris Jordan, who joins the team after a stint in an international tournament in the UAE to strengthen their bowling attack. Meanwhile, the Melbourne Renegades have made one change, bringing in Michael Archer to replace Brendan Doggett. The teams will be captained by Jack Edwards for the Sixers and Will Sutherland for the Renegades. The match is scheduled for Tuesday evening, December 22, with both teams eager to improve their standings in the league.",
-        "fr": "Les Sydney Sixers et les Melbourne Renegades se préparent à s'affronter lors du match 9 de la Big Bash League 2026-27. La composition des Sixers voit le retour de Chris Jordan, qui rejoint l'équipe après un tournoi international aux Émirats Arabes Unis pour renforcer l'attaque. De leur côté, les Melbourne Renegades ont effectué un changement en appelant Michael Archer pour remplacer Brendan Doggett. Les équipes seront capitonnées par Jack Edwards pour les Sixers et Will Sutherland pour les Renegades. Le match est prévu pour le mardi soir 22 décembre, les deux équipes cherchant à améliorer leur position au classement."
-      }
-    },
-    {
-      "term": "lakers vs pacers",
-      "countries": [
-        "NG",
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://www.sportsmole.co.uk/basketball/indiana-pacers/preview/indiana-pacers-vs-los-angeles-lakers-player-props-injury-report-and-prediction--nba_611594.html",
-      "why": {
-        "ar": "قاد لوكا دونتشيتش فريق لوس أنجلوس ليكرز للفوز على إنديانا بيسرز بنتيجة 109-108، ليحقق الفريق انتصاره الخامس على التوالي.",
-        "en": "Luka Doncic led the Los Angeles Lakers to a 109-108 victory over the Indiana Pacers, marking their fifth consecutive win.",
-        "fr": "Luka Doncic a mené les Los Angeles Lakers à une victoire 109-108 contre les Indiana Pacers, signant leur cinquième succès consécutif."
-      },
-      "summary": {
-        "ar": "حقق فريق لوس أنجلوس ليكرز فوزاً مثيراً على إنديانا بيسرز بفارق نقطة واحدة في المباراة التي أقيمت في ملعب كريبتو دوت كوم آرينا. تألق لوكا دونتشيتش في قيادة الليكرز لهذا الانتصار بنتيجة 109-108، وهو الفوز الخامس للفريق على التوالي. هذا هو الموسم الأول لليكرز بدون ليبرون جيمس منذ عام 2017، ويبدو أن الفريق وجد إيقاعه الجديد في المركز الثاني بالقسم الغربي. من جانب البيسرز، سجل باسكال سياكام 24 نقطة وأضاف أندرو نيمبهارد 21 نقطة و10 تمريرات حاسمة، لكن ذلك لم يكن كافياً لتجنب الخسارة. يسعى الليكرز لمواصلة سلسلة انتصاراتهم بينما يبدأ البيسرز رحلة صعبة من خمس مباريات خارج أرضهم.",
-        "en": "The Los Angeles Lakers secured a thrilling one-point victory over the Indiana Pacers at the Crypto.com Arena. Luka Doncic was pivotal in leading the Lakers to a 109-108 win, marking the team's fifth straight victory. This is the Lakers' first season without LeBron James since 2017, and the team currently sits second in the Western Conference. For the Pacers, Pascal Siakam scored 24 points and Andrew Nembhard added 21 points and 10 assists, but it wasn't enough to secure a win. The Lakers aim to extend their streak, while the Pacers continue a challenging five-game Western road trip.",
-        "fr": "Les Los Angeles Lakers ont remporté une victoire palpitante d'un point contre les Indiana Pacers à la Crypto.com Arena. Luka Doncic a joué un rôle déterminant dans ce succès 109-108, marquant la cinquième victoire consécutive de l'équipe. Il s'agit de la première saison des Lakers sans LeBron James depuis 2017, et l'équipe occupe actuellement la deuxième place de la Conférence Ouest. Chez les Pacers, Pascal Siakam a marqué 24 points et Andrew Nembhard a ajouté 21 points et 10 passes décisives, ce qui n'a pas suffi pour s'imposer. Les Lakers cherchent à prolonger leur série, tandis que les Pacers poursuivent un voyage difficile de cinq matchs à l'Ouest."
-      }
-    },
     {
       "term": "أحمد الحميداوي",
       "countries": [
@@ -105,14 +10,14 @@
       "category": "world",
       "news": "https://www.aljazeera.net/encyclopedia/2026/12/22/%D8%A3%D8%A8%D9%88-%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B9%D8%A7%D9%85",
       "why": {
-        "ar": "دخل الأمين العام لكتائب حزب الله العراقية، أحمد الحميداوي، في مواجهة مع الحكومة بشأن حصر السلاح، بعد رصد مكافأة أمريكية للقبض عليه.",
-        "en": "The Secretary-General of Iraqi Kata'ib Hezbollah, Ahmad al-Hamidawi, is in a standoff with the government over weapon control, following a US bounty for his capture.",
-        "fr": "Le secrétaire général des Kata'ib Hezbollah irakiens, Ahmad al-Hamidawi, est en confrontation avec le gouvernement sur le contrôle des armes, suite à une prime américaine pour sa capture."
+        "ar": "رصدت الولايات المتحدة مكافأة قدرها 10 ملايين دولار للحصول على معلومات عن أحمد الحميداوي، الأمين العام لكتائب حزب الله في العراق.",
+        "en": "The United States has offered a $10 million reward for information on Ahmad al-Hamidawi, the Secretary-General of Kataib Hezbollah in Iraq.",
+        "fr": "Les États-Unis ont offert une récompense de 10 millions de dollars pour toute information sur Ahmad al-Hamidawi, le secrétaire général des Kataëb Hezbollah en Irak."
       },
       "summary": {
-        "ar": "يتصدر أحمد محسن فرج الحميداوي، المعروف بـ 'أبو حسين الحميداوي'، المشهد في العراق كأمين عام لكتائب حزب الله. دخل الحميداوي في مواجهة مع الحكومة العراقية مؤخراً بسبب مساعيها لحصر السلاح في جرف الصخر، مما أدى لحل ثلاثة ألوية مرتبطة بفصيله. وكانت الولايات المتحدة قد أدرجته على قائمة الإرهاب ورصدت مكافأة قدرها 10 ملايين دولار للحصول على معلومات تؤدي إليه في أبريل 2026. تولى القيادة بعد مقتل أبو مهدي المهندس في عام 2020، ويحيط تحركاته بسرية أمنية مشددة. تشير التقارير إلى تلقيه تدريبات عسكرية بإشراف فيلق القدس التابع للحرس الثوري الإيراني.",
-        "en": "Ahmad al-Hamidawi, also known as 'Abu Hussein,' is currently central to Iraqi security developments as the Secretary-General of Kata'ib Hezbollah. He recently entered a confrontation with the Iraqi government over efforts to centralize weapon control in Jurf al-Sakhar, resulting in the dissolution of three associated brigades. In April 2026, the United States offered a $10 million reward for information leading to him, having previously designated him a global terrorist. He took over leadership following the death of Abu Mahdi al-Muhandis in 2020 and maintains strict operational security. Reports indicate he received military training under the supervision of the Iranian Quds Force.",
-        "fr": "Ahmad al-Hamidawi, également connu sous le nom d'« Abu Hussein », est au cœur de l'actualité sécuritaire irakienne en tant que secrétaire général des Kata'ib Hezbollah. Il est récemment entré en confrontation avec le gouvernement irakien concernant les efforts de désarmement à Jurf al-Sakhar, entraînant la dissolution de trois brigades associées. En avril 2026, les États-Unis ont offert une prime de 10 millions de dollars pour toute information le concernant, l'ayant déjà désigné terroriste mondial. Il a pris la direction de l'organisation après la mort d'Abu Mahdi al-Muhandis en 2020 et maintient un secret absolu sur ses déplacements. Des rapports indiquent qu'il a reçu une formation militaire sous la supervision de la Force Al-Qods iranienne."
+        "ar": "أدرجت وزارة الخارجية الأمريكية أحمد الحميداوي، المعروف بـ 'أبو حسين الحميداوي'، على قائمة الإرهابيين العالميين منذ عام 2020. يشغل الحميداوي منصب الأمين العام لكتائب حزب الله العراقية، وقد تولى قيادة التنظيم عقب مقتل المؤسس أبو مهدي المهندس في عام 2020. في ديسمبر 2026، دخل فصيله في مواجهات مع الحكومة العراقية بشأن السيطرة على السلاح في منطقة جرف الصخر، مما أدى لانسحاب مقاتليه. كشفت التقارير أن الحميداوي تلقى تدريبات عسكرية من فيلق القدس الإيراني وحزب الله اللبناني، وتحيط تحركاته سرية أمنية مشددة.",
+        "en": "The U.S. State Department has designated Ahmad al-Hamidawi, also known as 'Abu Hussein al-Hamidawi', as a Specially Designated Global Terrorist. He serves as the Secretary-General of Kataib Hezbollah in Iraq, having taken command after the death of founder Abu Mahdi al-Muhandis in 2020. In December 2026, his faction faced a standoff with the Iraqi government over weapons control in Jurf al-Sakhr, resulting in the withdrawal of three linked brigades. Reports indicate al-Hamidawi received military and intelligence training under the supervision of Iran’s Quds Force and Lebanon’s Hezbollah. His operations are characterized by intense secrecy, though recent official photos have been released by U.S. authorities.",
+        "fr": "Le Département d'État américain a désigné Ahmad al-Hamidawi, alias 'Abu Hussein al-Hamidawi', comme terroriste mondial en 2020. Il est le secrétaire général des Kataëb Hezbollah en Irak, ayant pris la tête de l'organisation après la mort de son fondateur Abu Mahdi al-Muhandis. En décembre 2026, son groupe a été impliqué dans une confrontation avec le gouvernement irakien concernant le contrôle des armes à Jurf al-Sakhr, menant au retrait de trois de ses brigades. Selon certaines informations, il aurait reçu une formation militaire de la Force Al-Qods iranienne et du Hezbollah libanais. Malgré le secret entourant ses activités, les autorités américaines ont publié sa première photo officielle pour faciliter sa localisation."
       }
     },
     {
@@ -124,122 +29,268 @@
       "category": "world",
       "news": "https://www.anandabazar.com/world/sheikh-hasina-announces-fresh-dates-about-her-return-to-bangladesh-dgtl/cid/1734674",
       "why": {
-        "ar": "أعلنت رئيسة وزراء بنغلاديش السابقة شيخة حسينة أنها ستعود إلى بلادها في موعد يتراوح بين الجمعة والأحد المقبلين.",
-        "en": "Former Bangladesh Prime Minister Sheikh Hasina announced her intention to return to her country between the coming Friday and Sunday.",
-        "fr": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, a annoncé son intention de retourner dans son pays entre vendredi et dimanche prochains."
+        "ar": "أعلنت رئيسة وزراء بنغلاديش السابقة شيخة حسينة عن خطتها للعودة إلى بلادها بحلول نهاية الأسبوع الجاري رغم رفض طلبها للحصول على جواز سفر.",
+        "en": "Former Bangladeshi Prime Minister Sheikh Hasina announced plans to return to her country by the end of this week despite her passport application being denied.",
+        "fr": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, a annoncé son intention de retourner dans son pays d'ici la fin de la semaine malgré le refus de sa demande de passeport."
       },
       "summary": {
-        "ar": "أعلنت رئيسة وزراء بنغلاديش السابقة شيخة حسينة، خلال كلمة افتراضية لمؤيديها في أمريكا، عن خطتها للعودة إلى بنغلاديش بين 25 و27 ديسمبر. يأتي هذا الإعلان بعد محاولات سابقة للعودة لم تكلل بالنجاح بسبب الظروف السياسية. من جهتها، تصر الحكومة في دكا على أن عودتها يجب أن تكون عبر عملية تسليم قانونية لكي تواجه العدالة، ورفضت منحها جواز سفر جديد. في المقابل، أوضحت السلطات الهندية أن عودتها الطوعية منفصلة تماماً عن طلبات التسليم الرسمية. لم يتضح بعد المسار القانوني أو اللوجستي الذي ستسلكه حسينة لتحقيق هذا الوعد بالعودة. تترقب الأوساط السياسية في بنغلاديش تداعيات هذا الإعلان على الأمن الداخلي.",
-        "en": "Former Bangladesh Prime Minister Sheikh Hasina announced during a virtual address to supporters in the US that she plans to return to Bangladesh between December 25 and 27. This follows previous failed return attempts due to shifting political circumstances. The government in Dhaka insists that her return should occur through a legal extradition process so she can face justice, and they have denied her request for a new passport. Meanwhile, Indian authorities have clarified that a voluntary return is separate from formal extradition requests. It remains unclear what legal or logistical path Hasina will take to fulfill this promise. Political circles in Bangladesh are closely watching the potential impact on internal security.",
-        "fr": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, a annoncé lors d'un discours virtuel à ses partisans aux États-Unis qu'elle prévoyait de retourner au pays entre le 25 et le 27 décembre. Cette annonce fait suite à de précédentes tentatives de retour avortées en raison de la situation politique. Le gouvernement de Dhaka insiste sur le fait que son retour doit se faire par une procédure d'extradition légale afin qu'elle soit jugée, et a refusé de lui délivrer un nouveau passeport. De leur côté, les autorités indiennes ont précisé qu'un retour volontaire est distinct des demandes d'extradition. Le chemin légal ou logistique que prendra Hasina pour concrétiser ce retour reste incertain. Les milieux politiques surveillent l'impact potentiel sur la sécurité intérieure."
+        "ar": "صرحت رئيسة الوزراء السابقة شيخة حسينة في خطاب افتراضي لمؤيديها في الولايات المتحدة بأنها ستعود إلى بنغلاديش بين الجمعة والأحد المقبلين. يأتي هذا الإعلان في ظل تعقيدات قانونية، حيث تصر السلطات الحالية في دكا على ضرورة تسليمها عبر إجراءات قانونية لتعود 'مكبلة اليدين' بدلاً من العودة الطوعية. من جانبه، أكدت وزارة الخارجية الهندية أن خطط العودة الطوعية لا ترتبط بطلبات التسليم الرسمية التي تتطلب إجراءات قانونية منفصلة. يذكر أن طلبها للحصول على جواز سفر قوبل بالرفض من قبل الحكومة المؤقتة في بنغلاديش، مما يجعل آلية دخولها البلاد غير واضحة حتى الآن.",
+        "en": "Former Prime Minister Sheikh Hasina announced during a virtual speech to supporters in the U.S. that she plans to return to Bangladesh between this coming Friday and Sunday. This announcement comes amid legal tensions, as authorities in Dhaka insist she must be extradited to face charges rather than returning voluntarily. The Indian Ministry of External Affairs has clarified that her plans for a voluntary return are distinct from formal extradition requests, which are subject to specific legal processes. Her recent application for a new passport was rejected by the interim government in Bangladesh. Consequently, the exact mechanism and legality of her planned arrival remain uncertain.",
+        "fr": "L'ancienne Première ministre Sheikh Hasina a déclaré, lors d'un discours virtuel à des partisans aux États-Unis, qu'elle prévoyait de rentrer au Bangladesh entre vendredi et dimanche prochains. Cette annonce intervient alors que les autorités de Dacca exigent son extradition pour qu'elle revienne 'menottes aux mains' afin de faire face à la justice. Le ministère indien des Affaires étrangères a précisé que ce projet de retour volontaire est distinct des procédures d'extradition en cours. Le gouvernement intérimaire du Bangladesh a récemment rejeté sa demande de passeport, compliquant les modalités de son voyage. L'incertitude demeure donc sur la manière dont elle compte franchir la frontière sans document de voyage officiel."
       }
     },
     {
-      "term": "foguete starship spacex",
+      "term": "uttar pradesh",
       "countries": [
-        "BR"
-      ],
-      "category": "science",
-      "news": "https://g1.globo.com/pb/paraiba/noticia/2026/12/21/foguete-da-spacex-e-visto-de-cidades-da-paraiba-apos-missao-para-colocar-satelites-em-orbita-video.ghtml",
-      "why": {
-        "ar": "شوهد صاروخ ستارشيب التابع لشركة سبيس إكس في سماء شمال شرق البرازيل خلال مهمة ناجحة لإطلاق أقمار صناعية واختبار استعادة المعزز.",
-        "en": "SpaceX's Starship rocket was spotted in the skies over northeastern Brazil during a mission to launch satellites and test booster recovery.",
-        "fr": "La fusée Starship de SpaceX a été aperçue dans le ciel du nord-est du Brésil lors d'une mission de lancement de satellites et de test de récupération du booster."
-      },
-      "summary": {
-        "ar": "أثارت رؤية صاروخ ستارشيب التابع لشركة سبيس إكس دهشة سكان ولايات شمال شرق البرازيل أثناء مروره في السماء. كانت المهمة تهدف إلى إطلاق أقمار صناعية واختبار تقنيات جديدة، حيث نجحت الشركة في استعادة معزز الصاروخ خلال الاختبار. تم تداول مقاطع فيديو واسعة النطاق على وسائل التواصل الاجتماعي تظهر الوهج الناتج عن الصاروخ في الليل. يمثل هذا الاختبار خطوة إضافية في تطوير المركبة الفضائية التي تأمل سبيس إكس أن تنقل البشر إلى المريخ مستقبلاً. ومن المقرر أن تعود المركبة إلى الأرض يوم الثلاثاء لاستكمال مراحل التجربة. تؤكد هذه المهمة قدرة الشركة على إعادة استخدام مكونات الصاروخ لتقليل تكاليف الرحلات الفضائية.",
-        "en": "The sighting of SpaceX's Starship rocket caused widespread excitement across northeastern Brazilian states as it passed through the sky. The mission's objectives included launching satellites and testing new technologies, with the company successfully recovering the rocket's booster during the test. Videos showing the rocket's nighttime glow were extensively shared on social media. This test represents a further step in the development of the spacecraft that SpaceX hopes will eventually carry humans to Mars. The vehicle is scheduled to return to Earth on Tuesday to complete the experimental phases. This mission underscores the company's progress in reusable rocket technology to reduce spaceflight costs.",
-        "fr": "L'observation de la fusée Starship de SpaceX a suscité l'émerveillement dans les États du nord-est du Brésil lors de son passage dans le ciel. La mission visait à lancer des satellites et à tester de nouvelles technologies, l'entreprise ayant réussi à récupérer le booster de la fusée pendant le test. Des vidéos montrant la lueur nocturne de la fusée ont été largement partagées sur les réseaux sociaux. Ce test représente une étape supplémentaire dans le développement du vaisseau avec lequel SpaceX espère envoyer des humains sur Mars. Le véhicule doit revenir sur Terre mardi pour achever les phases expérimentales. Cette mission souligne les progrès de l'entreprise dans la technologie des fusées réutilisables."
-      }
-    },
-    {
-      "term": "dewa united vs bali united",
-      "countries": [
-        "ID"
-      ],
-      "category": "sports",
-      "news": "https://www.cnnindonesia.com/olahraga/20261221152334-142-1441452/jadwal-super-league-hari-ini-selasa-22-desember-2026",
-      "why": {
-        "ar": "يواجه متصدر الدوري الإندونيسي ديفا يونايتد فريق بالي يونايتد في مباراة حاسمة للحفاظ على قمة الترتيب.",
-        "en": "Indonesian Super League leader Dewa United faces Bali United in a crucial match to maintain their top position in the standings.",
-        "fr": "Le leader de la Super League indonésienne, Dewa United, affronte Bali United dans un match crucial pour conserver sa première place."
-      },
-      "summary": {
-        "ar": "تنطلق مباريات الأسبوع السادس عشر من الدوري الإندونيسي الممتاز بمواجهة قوية تجمع بين ديفا يونايتد وبالي يونايتد. يتصدر ديفا يونايتد حالياً جدول الترتيب برصيد 33 نقطة، لكنه يواجه ملاحقة لصيقة من فريق بيرسيجا جاكرتا الذي يملك 32 نقطة. ستكون هذه المباراة حاسمة لديفا يونايتد للبقاء في القمة، حيث أن أي تعثر قد يمنح الصدارة لمنافسيه. تقام المباراة يوم الثلاثاء 22 ديسمبر في تمام الساعة 15:30 بتوقيت جاكرتا. وفي نفس التوقيت، تقام مباريات أخرى تؤثر على شكل المنافسة في الدوري، بما في ذلك صراع الهروب من منطقة الهبوط الذي يخوضه فريق بيرسيبايا.",
-        "en": "The 16th week of the Indonesian Super League kicks off with a high-stakes match between Dewa United and Bali United. Dewa United currently leads the standings with 33 points, but they are closely followed by Persija Jakarta, who sits just one point behind. This match is critical for Dewa United to maintain their leadership, as any slip-up could allow their rivals to take the top spot. The match is scheduled for Tuesday, December 22, at 15:30 Jakarta time. Simultaneously, other matches will take place that impact the league's competitive landscape, including Persebaya's struggle to exit the relegation zone.",
-        "fr": "La 16ème journée de la Super League indonésienne débute par un match à enjeux élevés entre Dewa United et Bali United. Dewa United occupe actuellement la tête du classement avec 33 points, mais est suivi de près par Persija Jakarta, qui ne compte qu'un point de retard. Ce match est essentiel pour que Dewa United conserve son leadership, car le moindre faux pas pourrait permettre à ses rivaux de s'emparer de la première place. La rencontre est prévue le mardi 22 décembre à 15h30, heure de Jakarta. Simultanément, d'autres matchs influenceront le classement, notamment la lutte de Persebaya pour sortir de la zone de relégation."
-      }
-    },
-    {
-      "term": "sachsen-anhalt",
-      "countries": [
-        "DE"
+        "SA",
+        "AE"
       ],
       "category": "world",
-      "news": "https://www.welt.de/politik/article6b295a209418357c2b2fbb77/sachsen-anhalt-katholische-kirche-verzichtet-auf-sternsinger-aktion-in-staatskanzlei-von-afd-landesregierung.html",
+      "news": "https://www.thehindu.com/news/national/uttar-pradesh/pm-modi-praises-adityanath-for-expanding-health-infra-in-up-says-medical-colleges-rose-to-94-under-him/article71844336.ece",
       "why": {
-        "ar": "ألغت الكنيسة الكاثوليكية في ولاية ساكسونيا آنهالت مشاركتها في احتفالية تقليدية بمقر حكومة الولاية احتجاجاً على سياسات حزب البديل من أجل ألمانيا.",
-        "en": "The Catholic Church in Saxony-Anhalt canceled its participation in a traditional celebration at the state chancellery to protest AfD policies.",
-        "fr": "L'Église catholique de Saxe-Anhalt a annulé sa participation à une célébration traditionnelle à la chancellerie d'État pour protester contre les politiques de l'AfD."
+        "ar": "أشاد رئيس الوزراء ناريندرا مودي بتوسع البنية التحتية الصحية في ولاية أوتار براديش تحت قيادة رئيس الوزراء يوغي أديتياناث.",
+        "en": "Prime Minister Narendra Modi praised the expansion of health infrastructure in Uttar Pradesh under the leadership of Chief Minister Yogi Adityanath.",
+        "fr": "Le Premier ministre Narendra Modi a salué l'expansion de l'infrastructure de santé dans l'Uttar Pradesh sous la direction du ministre en chef Yogi Adityanath."
       },
       "summary": {
-        "ar": "قررت الكنيسة الكاثوليكية في ولاية ساكسونيا آنهالت الألمانية إلغاء فعالية 'منشدو النجوم' التقليدية التي كان من المقرر إقامتها في مستشارية الولاية. يأتي هذا القرار احتجاجاً على سياسات حكومة الولاية التي يقودها حزب البديل من أجل ألمانيا (AfD). كما تثار مخاوف في الولاية بشأن خطط الحزب لتقليص التمويل لبعض المشاريع الاجتماعية والثقافية. وفي سياق منفصل، يواجه المعلمون في الولاية ضغوطاً للصمت بشأن القضايا السياسية المثيرة للجدل. أثارت هذه التطورات جدلاً واسعاً حول تأثير التوجهات السياسية اليمينية على الحياة العامة والمؤسسات الدينية. تعكس هذه الأزمة التوتر المتزايد بين الكنيسة والسلطات المحلية في المنطقة.",
-        "en": "The Catholic Church in the German state of Saxony-Anhalt has decided to cancel the traditional 'Star Singers' event scheduled to take place at the State Chancellery. This decision serves as a protest against the policies of the state government led by the Alternative for Germany (AfD) party. Concerns are also mounting in the state regarding the party's plans to cut funding for various social and cultural projects. Separately, teachers in the region are reportedly facing pressure to remain silent on controversial political issues. These developments have sparked a broad debate on the influence of right-wing political trends on public life and religious institutions. The crisis reflects growing friction between the church and local authorities.",
-        "fr": "L'Église catholique de l'État allemand de Saxe-Anhalt a décidé d'annuler l'événement traditionnel des « Chanteurs à l'étoile » qui devait se tenir à la Chancellerie d'État. Cette décision constitue une protestation contre les politiques du gouvernement régional dirigé par le parti Alternative pour l'Allemagne (AfD). Des inquiétudes grandissent également dans l'État concernant les projets du parti visant à réduire le financement de divers projets sociaux et culturels. Par ailleurs, les enseignants de la région subiraient des pressions pour rester silencieux sur des questions politiques controversées. Ces développements ont déclenché un large débat sur l'influence des tendances politiques de droite sur la vie publique et les institutions religieuses. Cette crise reflète les frictions croissantes entre l'Église et les autorités locales."
+        "ar": "خلال زيارته لمدينة فاراناسي، أشار رئيس الوزراء مودي إلى ارتفاع عدد الكليات الطبية في ولاية أوتار براديش من 36 كلية في عام 2017 إلى 94 كلية حالياً. وذكر أن مقاعد الكليات الطبية في الولاية قد تضاعفت ثلاث مرات تقريباً خلال العقد الماضي، مما حسن من فرص الحصول على التعليم الطبي والخدمات الصحية. كما سلط الضوء على نجاح الحكومة في مكافحة مرض التهاب الدماغ الذي كان يحصد أرواح العديد من الأطفال في المنطقة الشرقية من الولاية. انتقد مودي الإدارات السابقة، مؤكداً أن المرافق الصحية ما كانت لتتحسن لو استمر حزب ساماجوادي في السلطة. اختتم مودي كلمته بالإشادة بالجهود المستمرة لتطوير مراكز الصحة العامة والمراكز الصحية المجتمعية في جميع أنحاء الولاية.",
+        "en": "During a visit to Varanasi, Prime Minister Narendra Modi highlighted that the number of medical colleges in Uttar Pradesh has grown from 36 in 2017 to 94 today. He noted that medical college seats in the state have nearly tripled over the last decade, significantly improving access to healthcare and medical education. Modi also credited the state government for successfully curbing encephalitis, a disease that previously claimed many children's lives in eastern U.P. annually. He criticized previous administrations, claiming health facilities would not have improved under the Samajwadi Party. The Prime Minister emphasized that upgrading primary and community health centers remains a core priority for the current leadership.",
+        "fr": "Lors d'un déplacement à Varanasi, le Premier ministre Narendra Modi a souligné que le nombre d'écoles de médecine en Uttar Pradesh est passé de 36 en 2017 à 94 aujourd'hui. Il a précisé que le nombre de places dans ces établissements a presque triplé en dix ans, améliorant l'accès aux soins et à la formation médicale. Modi a également salué les efforts du gouvernement local pour éradiquer l'encéphalite, une maladie qui faisait autrefois de nombreuses victimes infantiles dans l'est de l'État. Il a critiqué l'opposition, affirmant que le système de santé n'aurait pas progressé si le parti Samajwadi était resté au pouvoir. Le Premier ministre a réaffirmé l'engagement de l'État à moderniser les centres de santé communautaires et primaires."
       }
     },
     {
-      "term": "連続テレビ小説",
+      "term": "jake fraser-mcgurk",
       "countries": [
-        "JP"
+        "SA",
+        "AE"
       ],
-      "category": "culture",
-      "news": "https://news.yahoo.co.jp/expert/articles/29d7e3459e9ff6d99ec540a2544c2c9f0d9c5c1d",
+      "category": "sports",
+      "news": "https://sports.ndtv.com/cricket/psl-star-jake-fraser-mcgurk-who-pulled-out-of-ipl-auction-slams-fastest-big-bash-league-century-in-32-balls-12498557",
       "why": {
-        "ar": "كشفت هيئة الإذاعة اليابانية NHK عن ملصقات ومقاطع جديدة لمسلسلها الصباحي 'بروسام' (Blossom) الذي يشارك في بطولته ريو نيشيكيدو.",
-        "en": "NHK revealed new posters and footage for its morning drama series 'Blossom,' starring Ryo Nishikido.",
-        "fr": "La NHK a dévoilé de nouvelles affiches et images pour sa série dramatique matinale 'Blossom', avec Ryo Nishikido."
+        "ar": "سجل جيك فريزر-مكجورك أسرع قرن في تاريخ دوري بيغ باش للكريكيت خلال 32 كرة فقط لصالح فريق ملبورن رينيغيدز.",
+        "en": "Jake Fraser-McGurk smashed the fastest century in Big Bash League history in just 32 balls for the Melbourne Renegades.",
+        "fr": "Jake Fraser-McGurk a marqué le siècle le plus rapide de l'histoire de la Big Bash League en seulement 32 balles pour les Melbourne Renegades."
       },
       "summary": {
-        "ar": "أصدرت هيئة الإذاعة اليابانية (NHK) تحديثات جديدة تتعلق بمسلسلها الصباحي المستمر 'بروسام' (Blossom)، بما في ذلك ملصقات ترويجية ومقاطع فيديو تلخص أحداث العمل. يركز المسلسل على شخصية 'تاما' التي تؤدي دورها الممثلة شيزوكا إيشيباشي، وتطور علاقتها مع الرسام 'غينجي' الذي يلعب دوره ريو نيشيكيدو. حظي أداء نيشيكيدو بإشادة من المنتجين لقدرته على تجسيد الشخصية بأسلوب طبيعي وجذاب. يتناول السيناريو صراعاً بين التقاليد المتمثلة في الكيمونو والانفتاح الذي تجسده الملابس الغربية. المسلسل من تأليف تسويوشي ساكوراي وتؤدي فرقة YOASOBI أغنيته الرئيسية. يستمر عرض الحلقات يومياً مع ملخص أسبوعي يوم السبت.",
-        "en": "Japan's national broadcaster NHK has released new updates for its ongoing morning drama series 'Blossom,' including promotional posters and recap videos. The series focuses on the character Tama, played by Shizuka Ishibashi, and her evolving relationship with the painter Ginji, portrayed by Ryo Nishikido. Nishikido's performance has received praise from producers for his ability to embody the character with a natural and captivating style. The script explores the contrast between traditions symbolized by the kimono and the modernity represented by Western clothing. Written by Tsuyoshi Sakurai, the series features a theme song by the group YOASOBI. Episodes air daily with a weekly recap on Saturdays.",
-        "fr": "Le diffuseur national japonais NHK a publié de nouvelles mises à jour pour sa série dramatique matinale 'Blossom', notamment des affiches promotionnelles et des vidéos récapitulatives. La série se concentre sur le personnage de Tama, interprété par Shizuka Ishibashi, et sa relation évolutive avec le peintre Ginji, joué par Ryo Nishikido. La performance de Nishikido a été saluée par les producteurs pour sa capacité à incarner le personnage avec un style naturel et captivant. Le scénario explore le contraste entre les traditions symbolisées par le kimono et la modernité représentée par les vêtements occidentaux. Écrite par Tsuyoshi Sakurai, la série propose une chanson thème du groupe YOASOBI. Les épisodes sont diffusés quotidiennement avec un récapitulatif hebdomadaire le samedi."
+        "ar": "حطم اللاعب الأسترالي جيك فريزر-مكجورك البالغ من العمر 24 عاماً الرقم القياسي السابق في دوري 'بيغ باش'، حيث وصل إلى 100 نقطة في 32 كرة فقط. وقع هذا الإنجاز التاريخي خلال مباراة ضد فريق سيدني سيكسرز في ملعب سيدني للكريكيت، حيث أنهى فريزر-مكجورك جولته برصيد 136 نقطة من 50 كرة. شملت جولته 12 ضربة 'أربعة' و11 ضربة 'ستة'، محطماً الرقم القياسي السابق البالغ 39 كرة. يأتي هذا الأداء القوي بعد قراره بالانسحاب من مزاد الدوري الهندي الممتاز (IPL) والتوقيع مع فريق ملتان سلطانز في الدوري الباكستاني للسوبر (PSL). تباينت حظوظه مؤخراً في مباريات T20، حيث عانى من موسم ضعيف في عام 2025 قبل أن يعود للتألق في الموسم الحالي.",
+        "en": "24-year-old Australian batter Jake Fraser-McGurk broke the Big Bash League record by reaching a century in just 32 balls. Playing for the Melbourne Renegades against the Sydney Sixers at the Sydney Cricket Ground, he eventually scored 136 runs off 50 balls. His explosive innings featured 12 fours and 11 sixes, shattering the previous record of 39 balls held jointly by Craig Simmons and Mitchell Owen. This historic performance follows his decision to withdraw from the IPL auction to sign a $300,000 deal with Multan Sultans in the Pakistan Super League. Despite a lean 2025 season, this record-breaking feat marks a significant resurgence in his T20 career.",
+        "fr": "Le batteur australien de 24 ans, Jake Fraser-McGurk, a battu le record de la Big Bash League en atteignant un siècle en seulement 32 balles. Jouant pour les Melbourne Renegades contre les Sydney Sixers au Sydney Cricket Ground, il a terminé avec 136 points sur 50 balles. Son exploit comprenait 12 'fours' et 11 'sixes', effaçant le précédent record de 39 balles. Cette performance exceptionnelle survient après sa décision de se retirer des enchères de l'IPL pour s'engager avec les Multan Sultans au Pakistan. Après une saison 2025 difficile, ce record historique marque un retour fracassant au premier plan dans le format T20."
       }
     },
     {
-      "term": "comisión nacional de los mercados y la competencia",
+      "term": "الطقس",
+      "countries": [
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.elkhabar.com/societe/%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B1%D8%B9%D8%AF%D9%8A%D8%A9-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%88%D8%B1%D9%8A%D8%A7%D8%AD-%D8%A8%D8%B9%D8%AF%D8%A9-%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-277310",
+      "why": {
+        "ar": "حذر الديوان الوطني للأرصاد الجوية في الجزائر من تساقط أمطار رعدية غزيرة وثلوج وهبوب رياح قوية تتجاوز سرعتها 90 كم/ساعة.",
+        "en": "Algeria's National Meteorological Office warned of heavy thunderstorms, snow, and strong winds exceeding 90 km/h in several provinces.",
+        "fr": "L'Office national de météorologie en Algérie a averti de fortes pluies orageuses, de neige et de vents violents dépassant 90 km/h dans plusieurs provinces."
+      },
+      "summary": {
+        "ar": "أصدرت الأرصاد الجوية الجزائرية نشريات خاصة تتوقع تساقط الثلوج على المرتفعات التي يزيد علوها عن 1000 متر في ولايات مثل البليدة والمدية وسطيف وباتنة. ومن المتوقع أن يتراوح سمك الثلوج بين 10 و20 سم، خاصة في جبال بابور وجرجرة، مع استمرار الموجة حتى مساء الأربعاء. كما ستشهد ولايات ساحلية وداخلية أمطاراً غزيرة تتراوح كمياتها بين 30 و60 ملم، مما قد يؤدي لتشكل سيول. وبالتوازي، تشهد مصر ارتفاعاً مؤقتاً في درجات الحرارة لتقترب من 30 مئوية نهاراً، مع توقعات بظهور سحب منخفضة وضباب مائي يؤثر على الرؤية الصباحية في القاهرة والوجه البحري.",
+        "en": "Algeria's meteorological service issued special bulletins predicting snowfall on highlands exceeding 1,000 meters in provinces including Blida, Medea, Setif, and Batna. Snow depth is expected to reach 10 to 20 cm, particularly in the Babor and Djurdjura mountains, with the alert lasting until Wednesday evening. Heavy rainfall between 30 and 60 mm is also forecast for coastal and central regions, raising concerns about local flooding. Simultaneously, Egypt is experiencing a temporary rise in daytime temperatures reaching near 30°C. Weather authorities there warned of low clouds and morning mist affecting visibility in Cairo and the Nile Delta over the coming days.",
+        "fr": "Les services météorologiques algériens ont émis des bulletins spéciaux prévoyant des chutes de neige sur les hauteurs de plus de 1000 mètres, notamment à Blida, Médéa, Sétif et Batna. L'épaisseur de la neige pourrait atteindre 20 cm dans les massifs du Babor et du Djurdjura, l'alerte restant active jusqu'à mercredi soir. Des pluies torrentielles allant jusqu'à 60 mm sont également attendues dans les régions côtières et centrales. Parallèlement, l'Égypte connaît une hausse temporaire des températures diurnes frôlant les 30°C. Les autorités égyptiennes ont mis en garde contre des brouillards matinaux réduisant la visibilité au Caire et dans le delta du Nil."
+      }
+    },
+    {
+      "term": "begoña gómez fernández",
       "countries": [
         "ES"
       ],
-      "category": "business",
-      "news": "https://www.expansion.com/empresas/energia/2026/12/21/enagas-descuenta-ibex-ajuste-baja-remuneracion.html",
+      "category": "world",
+      "news": "https://www.eldebate.com/espana/20261222/begona-gomez-guardo-muebles-casas-padre-almacen-obras-arte-patrimonio-nacional_493429.html",
       "why": {
-        "ar": "تسببت مراجعة مفاجئة من لجنة المنافسة الإسبانية (CNMC) في هبوط أسهم شركة 'إيناجاس' بنسبة 7% بسبب خطأ في الحسابات.",
-        "en": "A surprise review by Spain's competition commission (CNMC) caused Enagás shares to drop 7% due to a calculation error.",
-        "fr": "Une révision surprise de la commission de la concurrence espagnole (CNMC) a provoqué une chute de 7 % des actions d'Enagás en raison d'une erreur de calcul."
+        "ar": "بدأت بيغونيا غوميز، زوجة رئيس الحكومة الإسبانية المنتهية ولايته بيدرو سانشيز، في إخلاء مستودع في قصر المونكلوا كانت تستخدمه لتخزين أثاث عائلتها.",
+        "en": "Begoña Gómez, wife of outgoing Spanish Prime Minister Pedro Sánchez, has begun clearing a storage space at Moncloa Palace used for family furniture.",
+        "fr": "Begoña Gómez, l'épouse du Premier ministre espagnol sortant Pedro Sánchez, a commencé à vider un espace de stockage au Palais de la Moncloa utilisé pour des meubles familiaux."
       },
       "summary": {
-        "ar": "شهدت أسهم شركة الطاقة الإسبانية 'إيناجاس' انخفاضاً تاريخياً بنسبة 7% في يوم واحد بعد إعلان مفاجئ من اللجنة الوطنية للأسواق والمنافسة (CNMC). يتعلق الخلاف بمراجعة نظام تعويضات الغاز لعام 2027، وهو ما سيؤثر بشكل مباشر على إيرادات الشركة المنظمة. وأشارت مصادر مطلعة إلى أن هذا التغيير ناتج عن خطأ حسابي سابق داخل اللجنة، مما أثار استياء المؤسسات البنكية والمستثمرين. تسبب هذا الحدث في توتر العلاقة بين رئيس اللجنة والمسؤول عن قطاع التنظيم. أغلق سهم الشركة عند 17.66 يورو، مما جعلها ثاني أكبر الخاسرين في مؤشر 'إيبكس 35'. ويراقب المحللون الآن تداعيات هذا القرار على المبيعات المستقبلية للشركة.",
-        "en": "Shares of the Spanish energy company Enagás experienced a historic 7% single-day drop following a surprise announcement by the National Commission of Markets and Competition (CNMC). The controversy involves a revision to the gas remuneration system for 2027, which will directly impact the regulated company's income. Sources indicate that this change stemmed from a previous calculation error within the commission, causing frustration among banking institutions and investors. The incident has reportedly strained relations between the commission's president and the head of the regulation department. Enagás stock closed at 17.66 euros, making it the second-largest loser on the IBEX 35 index. Analysts are now monitoring the long-term impact of this regulatory shift on future sales.",
-        "fr": "Les actions de la société énergétique espagnole Enagás ont connu une chute historique de 7 % en une seule journée à la suite d'une annonce surprise de la Commission nationale des marchés et de la concurrence (CNMC). La controverse porte sur une révision du système de rémunération du gaz pour 2027, qui affectera directement les revenus de l'entreprise régulée. Des sources indiquent que ce changement découle d'une erreur de calcul préalable au sein de la commission, provoquant la frustration des institutions bancaires et des investisseurs. L'incident aurait tendu les relations entre le président de la commission et le responsable du département de la régulation. L'action Enagás a clôturé à 17,66 euros, ce qui en fait la deuxième plus forte baisse de l'indice IBEX 35. Les analystes surveillent désormais l'impact à long terme de ce changement réglementaire."
+        "ar": "كشفت تقارير صحفية أن بيغونيا غوميز استخدمت قبوًا بمساحة 300 متر مربع في قصر المونكلوا، مخصصًا في الأصل لحفظ الأعمال الفنية للتراث الوطني، كمخزن خاص منذ عام 2018. تضمن المخزن أثاثًا يعادل محتويات منزلين ونصف، بما في ذلك أثاث من شقتها السابقة في بوزويلو ومنزل والدها الراحل في ماجاداهوندا. تأتي عملية الإخلاء الحالية استعدادًا لمغادرة العائلة للقصر عقب فوز الحزب الشعبي في الانتخابات الأخيرة. كانت غوميز قد انتقلت للعيش في المونكلوا عقب تولي زوجها السلطة في عام 2018، حيث قامت بنقل ممتلكاتها الشخصية إلى القبو الموجود أسفل غرفة اجتماعات مجلس الوزراء. تثير هذه الواقعة انتقادات بشأن استخدام مرافق الدولة لأغراض شخصية خاصة.",
+        "en": "Reports reveal that Begoña Gómez has been using a 300-square-meter basement at the Moncloa Palace, reserved for National Heritage artworks, as a private storage space since 2018. The area reportedly contained furniture from two and a half homes, including items from her former apartment in Pozuelo and her late father's residence in Majadahonda. The clearance process is currently underway as the family prepares to move out following the People's Party's victory in the recent elections. Gómez moved into the official residence after her husband took office in 2018 and allegedly relocated personal belongings to this basement, situated directly beneath the Cabinet meeting room. The situation has sparked discussions regarding the use of official state facilities for private storage purposes.",
+        "fr": "Selon certaines révélations, Begoña Gómez utilisait depuis 2018 un sous-sol de 300 mètres carrés au Palais de la Moncloa, normalement réservé au Patrimoine National, pour stocker des meubles privés. L'espace contenait l'équivalent du mobilier de deux maisons et demie, provenant notamment de son ancien appartement et de la demeure de son défunt père. Le déménagement a commencé suite à la défaite électorale de son mari, Pedro Sánchez, face au Parti Populaire. Les meubles avaient été transférés dans ce sous-sol, situé juste en dessous de la salle du Conseil des ministres, lors de leur arrivée au palais. Cette affaire soulève des questions sur l'usage personnel des infrastructures de l'État pendant le mandat du Premier ministre sortant."
       }
     },
     {
-      "term": "malut united vs pss",
+      "term": "earthquake now",
+      "countries": [
+        "US"
+      ],
+      "category": "world",
+      "news": "https://www.latimes.com/california/story/2026-12-19/two-earthquakes-rattle-los-angeles-area-early-saturday",
+      "why": {
+        "ar": "ضربت ثلاثة زلازل منطقة لوس أنجلوس، مما أدى إلى اهتزاز استوديوهات البث المباشر وإثارة القلق في جنوب كاليفورنيا.",
+        "en": "A trio of earthquakes rattled the Los Angeles area, shaking live broadcast studios and causing concern across Southern California.",
+        "fr": "Trois tremblements de terre ont secoué la région de Los Angeles, faisant vibrer les studios de télévision en direct et semant l'inquiétude en Californie du Sud."
+      },
+      "summary": {
+        "ar": "سجلت المنطقة ثلاث هزات أرضية بدأت بزلزال قوته 3.6 درجة في وادي سيمي في الصباح الباكر، تلاه هزة بقوة 2.6 درجة قبالة ساحل رانشو بالوس فيرديس. ووقع الزلزال الثالث بقوة 2.6 درجة بالقرب من شاطئ مانهاتن على عمق حوالي 6.4 ميل تحت الأرض. شعر السكان في جميع أنحاء جنوب كاليفورنيا بالهزات، كما اهتزت استوديوهات قناة MS Now أثناء بث مباشر للمذيع جاكوب سوبوروف. لم ترد تقارير فورية عن وقوع أضرار مادية جسيمة أو إصابات، لكن هيئة المسح الجيولوجي الأمريكية دعت السكان للإبلاغ عما شعروا به عبر موقعها الإلكتروني. تأتي هذه الزلازل لتذكر سكان المنطقة بالنشاط الزلزالي الدائم في صدوع كاليفورنيا.",
+        "en": "Three distinct earthquakes shook the Los Angeles region, starting with a magnitude 3.6 tremor in Simi Valley early Saturday morning. This was followed about an hour later by a 2.6 magnitude quake off the coast of Rancho Palos Verdes, and a third 2.6 magnitude event near Manhattan Beach. The tremors were strong enough to shake the MS Now studios during a live broadcast featuring Jacob Soboroff. While widespread, the quakes occurred at depths ranging from 1 to 6 miles and caused no immediate reports of major damage or injuries. The U.S. Geological Survey continues to monitor the activity and has encouraged residents to submit 'felt it' reports. These events highlight the ongoing seismic activity common in the Southern California area.",
+        "fr": "Trois séismes successifs ont frappé la région de Los Angeles, débutant par une secousse de magnitude 3,6 à Simi Valley tôt samedi matin. Elle a été suivie d'un séisme de magnitude 2,6 au large de Rancho Palos Verdes, puis d'un troisième de même intensité près de Manhattan Beach. Les vibrations ont été ressenties jusque dans les studios de la chaîne MS Now, perturbant un direct du journaliste Jacob Soboroff. Bien que les secousses aient été notables, aucun dégât majeur ni blessé n'a été signalé dans l'immédiat par les autorités. L'Institut d'études géologiques des États-Unis (USGS) a précisé que les séismes se sont produits à des profondeurs variant entre 1,5 et 10 kilomètres. Ces événements rappellent l'activité sismique constante qui caractérise le sud de la Californie."
+      }
+    },
+    {
+      "term": "tottenham transfer window",
+      "countries": [
+        "GB"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o",
+      "why": {
+        "ar": "وافق نادي توتنهام هوتسبير على بيع المهاجم البرازيلي ريتشارليسون إلى نادي طرابزون سبور التركي في صفقة تبلغ قيمتها حوالي 10 ملايين جنيه إسترليني.",
+        "en": "Tottenham Hotspur has agreed to sell Brazilian forward Richarlison to Turkish club Trabzonspor in a deal worth approximately £10 million.",
+        "fr": "Tottenham Hotspur a accepté de vendre l'attaquant brésilien Richarlison au club turc de Trabzonspor pour un montant d'environ 10 millions de livres sterling."
+      },
+      "summary": {
+        "ar": "توصل توتنهام إلى اتفاق لرحيل ريتشارليسون البالغ من العمر 29 عاماً خلال فترة الانتقالات الشتوية في يناير. شارك المهاجم البرازيلي في مباراة واحدة فقط في الدوري الإنجليزي الممتاز هذا الموسم قبل استبعاده من قائمة الفريق المسجلة. وكان النادي قد تعاقد معه من إيفرتون في عام 2022 مقابل 60 مليون جنيه إسترليني، مما يعني تكبد النادي خسارة مالية كبيرة في هذه الصفقة. تصدر ريتشارليسون قائمة هدافي توتنهام في الدوري الموسم الماضي برصيد 11 هدفاً، وكان له دور حاسم في بقاء الفريق في الدوري الممتاز. يتوقف إتمام الانتقال الآن على موافقة اللاعب على الشروط الشخصية مع النادي التركي، حيث يسعى للعودة للمشاركة بانتظام في المباريات.",
+        "en": "Tottenham Hotspur has reached an agreement to transfer 29-year-old Richarlison to Trabzonspor during the January window. The Brazilian forward has struggled for playing time this season, making only one Premier League appearance before being left out of the registered squad. Spurs originally signed him from Everton in 2022 for a fee estimated at £60 million, representing a significant financial loss on their initial investment. Despite his current situation, Richarlison was the club's top league scorer last season with 11 goals, playing a key role in securing their top-flight status. The completion of the move now depends on the player finalizing personal terms with the Turkish side. He is reportedly open to the transfer to regain consistent first-team football.",
+        "fr": "Tottenham a conclu un accord pour le transfert de l'attaquant brésilien Richarlison, 29 ans, vers le club turc de Trabzonspor dès le mois de janvier. Le joueur n'a fait qu'une seule apparition en Premier League cette saison avant d'être écarté de la liste officielle du club. Recruté en 2022 pour environ 60 millions de livres en provenance d'Everton, son départ pour seulement 10 millions marque une perte financière importante pour les Spurs. Richarlison avait pourtant été le meilleur buteur du club en championnat la saison dernière avec 11 réalisations. Le transfert est désormais suspendu à l'accord du joueur sur ses conditions personnelles avec l'équipe turque. Il chercherait à quitter Londres pour retrouver un temps de jeu régulier qu'il n'a plus sous les ordres de son entraîneur actuel."
+      }
+    },
+    {
+      "term": "నటుడు",
+      "countries": [
+        "IN"
+      ],
+      "category": "culture",
+      "news": "https://www.eenadu.net/telugu-news/andhra-pradesh/general/1799/126232843",
+      "why": {
+        "ar": "توفي الممثل السينمائي الشهير بولو فينكاتا كريشنا راو، المعروف بلقب 'كالو' كريشنا راو، عن عمر يناهز 86 عاماً بعد صراع مع المرض.",
+        "en": "Renowned cinema actor Bollu Venkata Krishna Rao, popularly known as 'Kallu' Krishna Rao, has passed away at the age of 86 after a prolonged illness.",
+        "fr": "L'acteur de cinéma renommé Bollu Venkata Krishna Rao, plus connu sous le nom de 'Kallu' Krishna Rao, est décédé à l'âge de 86 ans des suites d'une longue maladie."
+      },
+      "summary": {
+        "ar": "توفي الممثل المخضرم في سينما 'توليوود' في مستشفى خاص بمدينة ناراساراو بيت في ولاية أندرا براديش. عمل كريشنا راو سابقاً في دائرة الخزانة الحكومية قبل دخوله عالم التمثيل، حيث اشتهر بأدواره المساعدة المتميزة على مدار عقدين من الزمن. حصل في عام 2014 على جائزة لجنة التحكيم الخاصة (ناندي) عن دوره في فيلم 'Adavi Kachina Vennela'. عُرف الفنان بأعماله الخيرية، حيث أسس مؤسسة لمساعدة الطلاب الفقراء تخليداً لذكرى زوجته الراحلة. نعى الوسط الفني الهندي الفقيد، مستذكرين مساهماته الكبيرة في السينما والعمل الاجتماعي في منطقة بالانادو.",
+        "en": "Veteran Tollywood actor Bollu Venkata Krishna Rao passed away at a private hospital in Narasaraopet, Palnadu district. Before his acting career, Krishna Rao served as an Assistant Treasury Officer in the state government's treasury department. He spent over 20 years in the film industry, becoming a respected character actor in numerous Telugu productions. In 2014, he received a Special Jury Nandi Award for his performance in the film 'Adavi Kachina Vennela'. Known for his philanthropy, he established a charitable trust in his wife's memory to support underprivileged students. His death marks the end of a long career dedicated to both public service and the arts.",
+        "fr": "L'acteur vétéran de Tollywood, Bollu Venkata Krishna Rao, s'est éteint dans un hôpital privé de Narasaraopet, dans le district de Palnadu. Avant de se lancer dans le cinéma, il avait travaillé comme fonctionnaire au département du Trésor de l'État. Durant sa carrière de plus de 20 ans, il s'est illustré comme un second rôle apprécié dans de nombreuses productions en langue télougou. En 2014, il a reçu un prix spécial du jury aux Nandi Awards pour son interprétation dans le film 'Adavi Kachina Vennela'. Très engagé socialement, il avait créé une fondation caritative à la mémoire de son épouse pour soutenir les étudiants défavorisés. Sa disparition est saluée par l'ensemble de l'industrie cinématographique indienne."
+      }
+    },
+    {
+      "term": "தமிழ் நாடு",
+      "countries": [
+        "IN"
+      ],
+      "category": "business",
+      "news": "https://www.nakkheeran.in/24-by-7-news/union-ministry-of-finance-inform-gst-rate-is-4-lower-in-tamil-nadu-compared-other-southern-states-12935158",
+      "why": {
+        "ar": "أعلنت وزارة المالية الهندية أن تحصيل ضريبة السلع والخدمات (GST) في ولاية تاميل نادو انخفض بنسبة 4% خلال العام الحالي.",
+        "en": "The Indian Finance Ministry announced that Goods and Services Tax (GST) collection in Tamil Nadu decreased by 4% during the current year.",
+        "fr": "Le ministère indien des Finances a annoncé que la collecte de la taxe sur les produits et services (GST) au Tamil Nadu a diminué de 4 % cette année."
+      },
+      "summary": {
+        "ar": "أفادت بيانات وزارة المالية في البرلمان الهندي بأن صافي تحصيل ضريبة السلع والخدمات في تاميل نادو انخفض إلى 74,345 كرور روبية في عام 2026 مقارنة بـ 77,453 كرور روبية في العام السابق. يأتي هذا الانخفاض بنسبة 4% في الوقت الذي شهدت فيه ولايات جنوبية أخرى زيادات متفاوتة، مثل تيلانجانا (14%) وكيرالا (12%). طرحت وزيرة المالية نيرمالا سيثارامان ثلاثة مشاريع قوانين لتعديل ضريبة السلع والخدمات وسط مناقشات حادة في الجلسة الشتوية للبرلمان. تثير هذه الأرقام تساؤلات حول الأداء الاقتصادي النسبي للولاية مقارنة بجيرانها في جنوب الهند. كما شهدت الجلسة البرلمانية نقاشات حول توزيع الإيرادات الضريبية بين المركز والولايات.",
+        "en": "Data presented by the Finance Ministry in the Indian Parliament shows that net GST collection in Tamil Nadu fell to ₹74,345 crore in 2026, down from ₹77,453 crore in 2025. This 4% decline contrasts with growth in other southern states, such as Telangana and Kerala, which saw increases of 14% and 12% respectively. Finance Minister Nirmala Sitharaman introduced three GST amendment bills during the winter session of Parliament amid heated debates. The figures have sparked discussions regarding the economic performance of Tamil Nadu relative to its neighbors. Additionally, lawmakers raised questions about the net domestic GST collection rates across various southern regions during the legislative session.",
+        "fr": "Les données présentées par le ministère des Finances au Parlement indien révèlent que la collecte nette de la GST au Tamil Nadu est tombée à 74 345 crores de roupies en 2026, contre 77 453 crores l'année précédente. Cette baisse de 4 % tranche avec la progression enregistrée dans d'autres États du sud comme le Telangana (+14 %) ou le Kerala (+12 %). La ministre des Finances, Nirmala Sitharaman, a profité de la session d'hiver du Parlement pour présenter trois projets de loi de modification de la GST. Ces chiffres soulèvent des interrogations sur la dynamique économique de l'État par rapport à ses voisins. Le débat parlementaire a également porté sur la répartition des recettes fiscales entre le gouvernement central et les entités fédérales."
+      }
+    },
+    {
+      "term": "frank carstens",
+      "countries": [
+        "DE"
+      ],
+      "category": "sports",
+      "news": "https://www.bild.de/sport/mehr-sport/hbl-das-ist-sein-neuer-klub-prokop-zurueck-im-handball-6b292dde9418357c2b2fb572",
+      "why": {
+        "ar": "سيتولى مدرب المنتخب الألماني السابق كريستيان بروكوب قيادة فريق لايبزيغ لكرة اليد خلفاً للمدرب الحالي فرانك كارستنز في صيف عام 2027.",
+        "en": "Former German national coach Christian Prokop will take over as head coach of SC DHfK Leipzig, replacing current coach Frank Carstens in summer 2027.",
+        "fr": "L'ancien sélectionneur national allemand Christian Prokop prendra la tête du SC DHfK Leipzig, succédant à l'actuel entraîneur Frank Carstens à l'été 2027."
+      },
+      "summary": {
+        "ar": "أعلن نادي لايبزيغ لكرة اليد عن عودة كريستيان بروكوب بعقد يمتد حتى عام 2030، ليتولى المسؤولية الفنية للفريق في الموسم الجديد. سيحل بروكوب محل فرانك كارستنز الذي ينتهي عقده في نهاية الموسم الحالي، حيث يهدف كارستنز حالياً لقيادة الفريق للعودة إلى الدوري الألماني الدرجة الأولى. كان بروكوب قد حقق نجاحات كبيرة مع النادي بين عامي 2013 و2017، شملت الصعود للدرجة الأولى والوصول للمركز الثامن عالمياً. تأتي هذه الخطوة بالتزامن مع احتفال قسم كرة اليد في النادي بالذكرى العشرين لتأسيسه في الصيف المقبل. أعربت إدارة النادي عن سعادتها باستعادة المدرب الذي يعرف المدينة وطموحات الفريق جيداً.",
+        "en": "SC DHfK Leipzig has announced that Christian Prokop will return as head coach starting next season, signing a contract that runs until 2030. Prokop is set to succeed Frank Carstens, whose current contract expires at the end of the season. Carstens is currently focused on guiding the team back to the Handball Bundesliga from the second division. Prokop previously led the club during its most successful period between 2013 and 2017, achieving promotion and a top-eight finish in the top flight. The managerial change coincides with the 20th anniversary of the handball department's re-founding. Club officials highlighted Prokop's deep familiarity with the team and the city as a key factor in his appointment.",
+        "fr": "Le club de handball SC DHfK Leipzig a annoncé le retour de Christian Prokop au poste d'entraîneur principal pour la saison prochaine, avec un contrat courant jusqu'en 2030. Prokop succédera à Frank Carstens, dont l'engagement se termine à la fin de la saison actuelle. Carstens a pour mission d'ici là de ramener l'équipe en première division allemande. Prokop avait déjà dirigé le club avec succès entre 2013 et 2017, marquant l'histoire de l'équipe par une promotion et de bons résultats en coupe. Ce changement intervient alors que la section handball fêtera son 20e anniversaire l'été prochain. La direction du club s'est réjouie de retrouver un technicien qui partage les ambitions et les valeurs de l'institution."
+      }
+    },
+    {
+      "term": "königin mette-marit von norwegen",
+      "countries": [
+        "DE"
+      ],
+      "category": "culture",
+      "news": "https://www.bild.de/unterhaltung/royals-adel/nach-lungentransplantation-weihnachtsfoto-der-norwegen-royals-ohne-mette-marit-6b2a2c85b3d7a2398e63f539",
+      "why": {
+        "ar": "غابت الملكة ميت ماريت عن الصورة الرسمية لعيد الميلاد للعائلة المالكة النرويجية بسبب استمرار فترة تعافيها من عملية زراعة الرئة.",
+        "en": "Queen Mette-Marit was absent from the Norwegian Royal Family's official Christmas photo as she continues to recover from a lung transplant.",
+        "fr": "La reine Mette-Marit était absente de la photo de Noël officielle de la famille royale norvégienne, poursuivant sa convalescence après une greffe de poumon."
+      },
+      "summary": {
+        "ar": "أظهرت الصور الرسمية لعيد الميلاد في القصر الملكي بأوسلو الملك هاكون والملكة سونيا مع الأميرين إنغريد ألكساندرا وسيفر ماغنوس، مع غياب واضح للملكة ميت ماريت. يعود سبب الغياب إلى الحالة الصحية للملكة البالغة من العمر 53 عاماً، والتي تعاني من تليف رئوي مزمن منذ سنوات. خضعت ميت ماريت لعملية زراعة رئة في يونيو 2026، وهي لا تزال في مرحلة التعافي التي قد تستمر حتى صيف 2027. أعلن القصر أن الملكة لن تشارك في أي التزامات رسمية خلال هذه الفترة، حيث يتولى الملك هاكون معظم المهام الملكية بمفرده. التقطت الصور التقليدية في 17 ديسمبر، وهي تعكس مرحلة انتقالية في الملكية النرويجية بعد وفاة الملك هارالد.",
+        "en": "Official Christmas portraits released by the Royal Palace in Oslo show King Haakon, Queen Mother Sonja, and children Princess Ingrid Alexandra and Prince Sverre Magnus, but Queen Mette-Marit is notably absent. Her absence is due to her ongoing recovery from a lung transplant performed in June 2026 to treat chronic pulmonary fibrosis. The 53-year-old Queen is expected to remain out of the public eye and free of official duties until summer 2027. King Haakon has been handling most royal responsibilities alone during this period, with increasing support from his children. The photos, taken on December 17, mark the first festive season since King Haakon became head of state following the death of King Harald. The palace emphasized that her health remains the priority during this lengthy rehabilitation phase.",
+        "fr": "Les portraits officiels de Noël publiés par le Palais Royal d'Oslo montrent le roi Haakon, la reine mère Sonja et leurs enfants, mais la reine Mette-Marit brille par son absence. Cette absence est justifiée par son état de santé fragile après une transplantation pulmonaire subie en juin 2026 pour soigner une fibrose pulmonaire chronique. À 53 ans, la reine devrait rester en retrait de la vie publique et de ses obligations officielles jusqu'à l'été 2027. Durant cette convalescence, le roi Haakon assure seul la majorité des engagements de la couronne, épaulé par la nouvelle génération. Ces clichés, pris le 17 décembre, sont les premiers depuis l'accession de Haakon au trône après le décès du roi Harald. Le palais a réitéré que la priorité absolue demeure le rétablissement complet de la souveraine."
+      }
+    },
+    {
+      "term": "catherine pollard onu",
+      "countries": [
+        "FR"
+      ],
+      "category": "world",
+      "news": "https://www.lemonde.fr/international/article/2026/12/21/onu-catherine-pollard-proposee-pour-assurer-l-interim-d-antonio-guterres_6824138_3210.html",
+      "why": {
+        "ar": "أوصى مجلس الأمن الدولي بتعيين كاثرين بولارد في منصب الأمين العام للأمم المتحدة بالإنابة خلفاً لأنطونيو غوتيريش.",
+        "en": "The UN Security Council has recommended appointing Catherine Pollard as the acting Secretary-General of the United Nations, succeeding António Guterres.",
+        "fr": "Le Conseil de sécurité de l'ONU a recommandé la nomination de Catherine Pollard au poste de secrétaire générale par intérim des Nations Unies, succédant à António Guterres."
+      },
+      "summary": {
+        "ar": "اقترح مجلس الأمن الدولي الدبلوماسية كاثرين بولارد لتولي قيادة الأمم المتحدة بصفة مؤقتة في مرحلة انتقالية هامة. تُعتبر بولارد شخصية خبيرة ومطلعة من داخل أروقة المنظمة الدولية، حيث تمتلك خبرة واسعة في الشؤون الإدارية والقيادية داخل الأمم المتحدة. يأتي هذا الترشيح لضمان استمرارية العمل في الأمانة العامة بعد انتهاء فترة أنطونيو غوتيريش أو في حالات الشغور المؤقت. وصفتها المصادر الدبلوماسية بأنها 'خبيرة كفؤة' قادرة على إدارة التحديات العالمية الراهنة من مقر المنظمة في نيويورك. تتطلب عملية التعيين النهائية موافقة الجمعية العامة للأمم المتحدة بناءً على توصية مجلس الأمن.",
+        "en": "The United Nations Security Council has formally recommended Catherine Pollard to serve as the interim Secretary-General of the organization. Pollard is regarded as a highly competent UN insider with extensive experience in administrative and management roles within the international body. This proposal aims to ensure leadership continuity at the Secretariat following the tenure of António Guterres. Diplomatic sources describe her as a skilled official capable of navigating the complex global challenges currently facing the UN. The final appointment will require the approval of the UN General Assembly based on the Security Council's recommendation. Her interim leadership would mark a significant transition period for the global organization.",
+        "fr": "Le Conseil de sécurité des Nations Unies a officiellement recommandé Catherine Pollard pour assurer l'intérim du secrétariat général de l'organisation. Diplomate chevronnée et fine connaisseuse des rouages onusiens, elle a occupé plusieurs postes de haute direction administrative au sein de l'institution. Cette proposition vise à garantir la continuité de l'action de l'ONU après le mandat d'António Guterres. Les observateurs la décrivent comme une professionnelle très compétente, apte à gérer les crises internationales actuelles depuis le siège de New York. Sa nomination définitive doit maintenant être validée par l'Assemblée générale des Nations Unies. Cet intérim constitue une étape clé dans la transition de la direction de l'organisation mondiale."
+      }
+    },
+    {
+      "term": "005930",
+      "countries": [
+        "KR"
+      ],
+      "category": "business",
+      "news": "https://www.fool.com/investing/2026/12/21/samsung-and-tsmc-just-shared-great-news-for-this-top-semiconductor-stock/",
+      "why": {
+        "ar": "تخطط شركتا سامسونج وتي إس إم سي لاستثمار حوالي 120 مليار دولار في منشآت تصنيع جديدة للرقائق الإلكترونية في ولاية تكساس الأمريكية.",
+        "en": "Samsung and TSMC plan to invest approximately $120 billion in new semiconductor manufacturing facilities in Texas.",
+        "fr": "Samsung et TSMC prévoient d'investir environ 120 milliards de dollars dans de nouvelles installations de fabrication de semi-conducteurs au Texas."
+      },
+      "summary": {
+        "ar": "تمضي أكبر شركتين لتصنيع الرقائق في العالم، سامسونج الكورية وTSMC التايوانية، قدماً في خطط توسع ضخمة داخل الولايات المتحدة. من المقرر أن تدخل المنشآت الجديدة في تكساس حيز التشغيل اعتباراً من عام 2030، وذلك استجابة للطلب المتزايد على رقائق الذكاء الاصطناعي والذاكرة ذات النطاق العريض. تمثل هذه الاستثمارات رهاناً طويل الأمد على استقرار سلاسل التوريد التكنولوجية بعيداً عن التوترات الجيوسياسية في آسيا. سيستفيد موردو المعدات، مثل شركة ASML الهولندية، بشكل مباشر من هذه المشاريع التي تتطلب تقنيات تصنيع متقدمة. وتأتي هذه التحركات في وقت تشهد فيه الصناعة مخاوف بشأن الرقابة التنظيمية وتحديات تمويل مشاريع الذكاء الاصطناعي.",
+        "en": "The world's two largest chip foundries, Samsung and TSMC, are advancing major expansion plans in the United States with a combined investment approaching $120 billion. These new manufacturing facilities in Texas are scheduled to come online starting in 2030 to meet surging demand for advanced logic and high-bandwidth memory chips used in AI applications. This massive long-term bet reflects a strategic shift to secure semiconductor supply chains amid global regulatory concerns. Equipment providers, such as the Dutch firm ASML, are expected to benefit significantly from these large-scale projects. The move comes as the industry navigates challenges related to AI financing and market volatility that have affected semiconductor stocks since October.",
+        "fr": "Samsung et TSMC, les deux leaders mondiaux de la fonderie de puces, accélèrent leur expansion aux États-Unis avec un investissement cumulé de près de 120 milliards de dollars. Ces nouvelles usines situées au Texas devraient être opérationnelles dès 2030 pour répondre à la demande croissante en puces d'intelligence artificielle et en mémoire haute performance. Ce pari industriel massif vise à sécuriser les chaînes d'approvisionnement technologiques face aux incertitudes géopolitiques mondiales. Des fournisseurs d'équipements spécialisés comme le néerlandais ASML devraient largement profiter de ces chantiers d'envergure. Cette annonce intervient dans un contexte de forte volatilité pour le secteur des semi-conducteurs, marqué par des inquiétudes sur le financement de l'IA et les régulations commerciales."
+      }
+    },
+    {
+      "term": "ponte di crimea",
+      "countries": [
+        "IT"
+      ],
+      "category": "world",
+      "news": "https://www.repubblica.it/esteri/2026/12/22/diretta/guerra_ucraina_russia_news_oggi-425816814/",
+      "why": {
+        "ar": "أعلن الرئيس الأوكراني فولوديمير زيلينسكي عن استهداف جسر القرم بنجاح باستخدام صاروخ باليستي أوكراني الصنع من طراز FP-7.",
+        "en": "Ukrainian President Volodymyr Zelensky announced a successful strike on the Crimea bridge using a domestically produced FP-7 ballistic missile.",
+        "fr": "Le président ukrainien Volodymyr Zelensky a annoncé une frappe réussie sur le pont de Crimée à l'aide d'un missile balistique FP-7 de fabrication nationale."
+      },
+      "summary": {
+        "ar": "شنت القوات الأوكرانية هجوماً ليلياً استهدف أحد الجسور الحيوية التي تربط شبه جزيرة القرم بمنطقة خيرسون، مما أدى لتوقف حركة المرور. وأكد الرئيس زيلينسكي أن الهجوم تم باستخدام صاروخ 'FP-7'، وهو أول صاروخ باليستي أوكراني يحقق ضربة فعالة بنسبة 100%. تسبب الهجوم في تعطل حركة السكك الحديدية على جسر كيرتش، مما دفع السلطات الروسية لتنظيم نظام عبّارات لنقل المسافرين كبديل مؤقت. يهدف هذا الهجوم المتكرر إلى عزل شبه جزيرة القرم وقطع خطوط الإمداد العسكرية الروسية. أشاد زيلينسكي بالمطورين والمنتجين والجنود لدقتهم في تنفيذ هذه الضربة التي وصفها بالناجحة تماماً.",
+        "en": "Ukrainian forces launched a nighttime attack on a bridge connecting Crimea to the Kherson region, successfully disrupting traffic flow. President Volodymyr Zelensky confirmed that the strike utilized the 'FP-7', a domestically developed ballistic missile, marking its first 100% effective military operation. The attack also forced a reduction in rail traffic on the Kerch Bridge, prompting Russian authorities to deploy a ferry system for passenger transport. This strategic move is part of ongoing Ukrainian efforts to isolate the peninsula and hamper Russian military logistics. Zelensky praised the engineers, manufacturers, and soldiers involved for their precision and success in this mission. The use of domestic ballistic technology represents a significant escalation in Ukraine's long-range capabilities.",
+        "fr": "Les forces ukrainiennes ont mené une attaque nocturne contre un pont reliant la Crimée à la région de Kherson, paralysant temporairement le trafic. Le président Volodymyr Zelensky a confirmé l'utilisation du missile balistique ukrainien 'FP-7', affirmant qu'il s'agissait du premier succès total pour cette nouvelle arme de conception nationale. La frappe a également perturbé le trafic ferroviaire sur le pont de Kertch, obligeant les autorités russes à mettre en place un système de ferries pour les passagers. Cette opération s'inscrit dans la stratégie de Kiev visant à isoler la péninsule et à couper les lignes d'approvisionnement militaires russes. Zelensky a félicité les concepteurs et les soldats pour la précision de cette frappe, qualifiée d'efficace à 100 %."
+      }
+    },
+    {
+      "term": "pss sleman",
       "countries": [
         "ID"
       ],
       "category": "sports",
-      "news": "https://www.detik.com/jateng/sepakbola/d-8808307/java-united-makin-pede-setelah-david-da-silva-balik",
+      "news": "https://riau.antaranews.com/berita/462776/ansyari-lubis-kobarkan-kebersamaan-pss-sleman-bidik-kebangkitan-dari-zona-merah",
       "why": {
-        "ar": "حقق فريق مالوت يونايتد فوزاً ثميناً على بي إس إس سليمان بنتيجة 1-0 في الدوري الإندونيسي الممتاز.",
-        "en": "Malut United secured a 1-0 victory over PSS Sleman in the Indonesian Super League.",
-        "fr": "Malut United a remporté une victoire 1-0 contre le PSS Sleman en Super League indonésienne."
+        "ar": "يسعى المدرب المؤقت أنسياري لوبيس لقيادة فريق بي إس إس سليمان للخروج من منطقة الهبوط في الدوري الإندونيسي الممتاز.",
+        "en": "Interim coach Ansyari Lubis is aiming to lead PSS Sleman out of the relegation zone in the BRI Super League.",
+        "fr": "L'entraîneur par intérim Ansyari Lubis cherche à sortir le PSS Sleman de la zone de relégation de la BRI Super League."
       },
       "summary": {
-        "ar": "ضمن منافسات الدوري الإندونيسي لكرة القدم، تمكن فريق مالوت يونايتد من التغلب على منافسه بي إس إس سليمان بهدف دون رد. أقيمت المباراة في ملعب ماناهان، وشهدت أداءً دفاعياً قوياً من جانب مالوت يونايتد الذي نجح في الحفاظ على تقدمه حتى صافرة النهاية. هذا الفوز يمنح مالوت يونايتد نقاطاً مهمة في جدول الترتيب، بينما يزيد من الضغوط على فريق بي إس إس سليمان. وفي مباريات أخرى بالدوري، استعاد فريق جافا يونايتد ثقته بعودة لاعبه ديفيد دا سيلفا. تظل المنافسة في الدوري الإندونيسي محتدمة مع اقتراب نهاية النصف الأول من الموسم، حيث تسعى الفرق لتجنب مناطق الهبوط.",
-        "en": "In the Indonesian Super League, Malut United managed to defeat their opponent PSS Sleman with a single-goal lead. The match was held at the Manahan Stadium and featured a strong defensive performance by Malut United, who successfully maintained their advantage until the final whistle. This victory provides Malut United with crucial points in the league standings, while increasing the pressure on PSS Sleman. In other league action, Java United regained confidence with the return of player David Da Silva. The Indonesian league competition remains intense as the first half of the season nears its end, with teams struggling to avoid the relegation zone.",
-        "fr": "En Super League indonésienne, Malut United a réussi à battre son adversaire, le PSS Sleman, par un but à zéro. Le match s'est déroulé au stade Manahan et a été marqué par une solide performance défensive de Malut United, qui a su préserver son avantage jusqu'au coup de sifflet final. Cette victoire apporte des points cruciaux à Malut United au classement, tout en augmentant la pression sur le PSS Sleman. Par ailleurs, Java United a retrouvé de la confiance avec le retour du joueur David Da Silva. La compétition reste intense alors que la première moitié de la saison touche à sa fin, les équipes luttant pour éviter la zone de relégation."
+        "ar": "أكد أنسياري لوبيس، المدرب المؤقت لفريق بي إس إس سليمان، على أهمية الوحدة والعمل الجاد لاستعادة ثقة اللاعبين وتحسين نتائج الفريق. يقبع الفريق حالياً في 'المنطقة الحمراء' (منطقة الهبوط) في ترتيب الدوري الإندونيسي لموسم 2026/2027. تأتي هذه التصريحات قبيل مباراة هامة في الجولة السادسة عشرة ضد فريق جافا يونايتد، حيث يسعى الفريق للعودة إلى مسار الانتصارات. شدد لوبيس على ضرورة التعاون بين جميع عناصر الفريق لتجاوز مرحلة الانتقال الفني الحالية. يأمل جمهور النادي الملقب بـ 'صقور جاوة الخارقة' أن تساهم هذه الروح الجديدة في الحفاظ على مكانة الفريق في الدرجة الممتازة.",
+        "en": "Interim coach Ansyari Lubis has emphasized unity and hard work as the primary tools to lift PSS Sleman out of the relegation zone in the BRI Super League. Currently languishing in the 'red zone' of the 2026/2027 standings, the team is undergoing a management transition. Lubis spoke ahead of a critical Week 16 match against Java United, highlighting the need to rebuild player confidence and team synergy. He stressed that all members of the squad must share the same vision to ensure stability and performance improvement. The goal is to secure enough points to escape the threat of relegation and return to a winning path. Fans of the 'Super Elang Jawa' are hopeful that this collaborative approach will yield immediate results on the pitch.",
+        "fr": "L'entraîneur intérimaire Ansyari Lubis a mis l'accent sur l'unité et le travail acharné pour sortir le PSS Sleman de la zone rouge de la BRI Super League. Le club indonésien traverse actuellement une phase de transition difficile pour la saison 2026/2027, occupant une place de relégable. Avant le match crucial de la 16e journée contre Java United, Lubis a appelé ses joueurs à retrouver confiance et à travailler en synergie. Il a affirmé que l'objectif principal est de stabiliser les performances de l'équipe pour assurer son maintien dans l'élite. La direction du club compte sur cette mobilisation collective pour inverser la tendance négative des derniers résultats. Les supporters attendent un sursaut immédiat pour quitter les dernières places du classement."
       }
     },
     {
@@ -248,88 +299,16 @@
         "IQ"
       ],
       "category": "world",
-      "news": "https://baghdadtoday.news/308222-.html",
+      "news": "https://www.youm7.com/story/2026/12/19/%D8%A5%D8%AC%D8%A7%D8%B2%D8%A9-%D9%86%D8%B5%D9%81-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%84%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D9%88%D9%87%D9%84-%D9%8A%D8%AA%D9%85-%D9%85%D8%AF%D9%87%D8%A7-%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-%D8%A3%D8%B3%D8%A8%D9%88%D8%B9%D9%8A%D9%86/7661532",
       "why": {
-        "ar": "حددت وزارة التربية العراقية موعداً نهائياً لنقل الطلبة، بينما وافق مجلس الوزراء السعودي على التقويم الدراسي للعشر سنوات القادمة.",
-        "en": "The Iraqi Ministry of Education set a deadline for student transfers, while the Saudi Cabinet approved the academic calendar for the next ten years.",
-        "fr": "Le ministère irakien de l'Éducation a fixé une date limite pour les transferts d'élèves, tandis que le cabinet saoudien a approuvé le calendrier académique pour les dix prochaines années."
+        "ar": "حددت وزارة التربية والتعليم المصرية مواعيد امتحانات الفصل الدراسي الأول وإجازة نصف العام لعام 2027، مؤكدة عدم وجود نية لمد الإجازة بسبب شهر رمضان.",
+        "en": "The Egyptian Ministry of Education set the dates for the first semester exams and mid-year break for 2027, confirming no extension for Ramadan.",
+        "fr": "Le ministère égyptien de l'Éducation a fixé les dates des examens du premier semestre et des vacances de mi-année pour 2027, confirmant qu'il n'y aurait pas de prolongation pour le Ramadan."
       },
       "summary": {
-        "ar": "أصدرت السلطات التعليمية في عدة دول عربية قرارات تنظيمية جديدة بشأن العام الدراسي الحالي والمقبل. في العراق، حددت وزارة التربية موعداً نهائياً لنقل طلبة المدارس الثانوية خلال النصف الأول من العام الدراسي لضمان استقرار العملية التعليمية. وفي المملكة العربية السعودية، وافق مجلس الوزراء على التقويم الدراسي الشامل للسنوات العشر القادمة، مما يوفر رؤية طويلة الأمد للطلاب والمعلمين. في المقابل، تواجه ليبيا أزمة مستمرة حيث لا يزال العام الدراسي معلقاً في بعض المناطق بسبب التوترات السياسية والأمنية. تهدف هذه التحركات التنظيمية إلى تحسين إدارة المؤسسات التعليمية وتوفير بيئة دراسية مستقرة. تتابع الأسر هذه القرارات لتنظيم جداولها السنوية وخطط السفر.",
-        "en": "Educational authorities in several Arab countries have issued new regulatory decisions regarding current and future academic years. In Iraq, the Ministry of Education has set a final deadline for secondary school student transfers during the first half of the term to ensure educational stability. Meanwhile, in Saudi Arabia, the Cabinet has approved a comprehensive academic calendar for the next ten years, providing long-term clarity for students and teachers. Conversely, Libya faces an ongoing crisis with the academic year remaining suspended in certain regions due to political and security tensions. These regulatory moves aim to improve the management of educational institutions and provide a stable learning environment. Families are closely following these announcements to organize their annual schedules.",
-        "fr": "Les autorités éducatives de plusieurs pays arabes ont publié de nouvelles décisions réglementaires concernant les années universitaires actuelles et futures. En Irak, le ministère de l'Éducation a fixé une date limite pour les transferts d'élèves du secondaire afin d'assurer la stabilité pédagogique. Parallèlement, en Arabie saoudite, le Cabinet a approuvé un calendrier académique complet pour les dix prochaines années, offrant une visibilité à long terme. À l'inverse, la Libye est confrontée à une crise persistante avec une année scolaire suspendue dans certaines régions en raison des tensions politiques. Ces mesures visent à améliorer la gestion des établissements et à offrir un environnement d'apprentissage stable. Les familles suivent de près ces annonces pour organiser leur emploi du temps."
-      }
-    },
-    {
-      "term": "أتلتيك بيلباو ضد ريال بتيس",
-      "countries": [
-        "IQ"
-      ],
-      "category": "sports",
-      "news": "https://middle-east-online.com/%D8%B1%D9%8A%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AF%D8%A7-%D8%A8%D9%84%D8%A8%D8%A7%D9%88-%D8%AA%D8%B1%D8%A8%D9%83-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A8%D9%8A%D8%AA%D9%8A%D8%B3-%D9%81%D9%8A-%D8%AE%D8%AA%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D8%B3%D8%A8%D8%A7%D9%86%D9%8A",
-      "why": {
-        "ar": "حول أتلتيك بيلباو تأخره إلى فوز مثير بنتيجة 2-1 على ريال بيتيس رغم لعبه بعشرة لاعبين في الدوري الإسباني.",
-        "en": "Athletic Bilbao overturned a deficit to secure a thrilling 2-1 victory over Real Betis despite playing with ten men in La Liga.",
-        "fr": "L'Athletic Bilbao a renversé la situation pour s'imposer 2-1 face au Real Betis malgré une infériorité numérique en Liga."
-      },
-      "summary": {
-        "ar": "أنهى أتلتيك بيلباو عام 2026 بانتصار مهم على ضيفه ريال بيتيس في ملعب سان ماميس ضمن الجولة السابعة عشرة من الدوري الإسباني. بدأ بيتيس المباراة بقوة وسجل هدف التقدم عبر نيلسون ديوسا في الدقيقة العاشرة. تعقدت مهمة بيلباو بعد طرد مهاجمه إينياكي ويليامز في الدقيقة 44، لكن الفريق الباسكي نجح في العودة في الشوط الثاني. سجل روبرتو نافارو هدف التعادل في الدقيقة 49، قبل أن يضيف الفريق هدف الفوز لاحقاً. بهذا الانتصار، رفع بيلباو رصيده إلى 27 نقطة مقترباً من المراكز الأوروبية، بينما تجمد رصيد بيتيس عند 31 نقطة في المركز الرابع.",
-        "en": "Athletic Bilbao concluded 2026 with a significant victory over Real Betis at the San Mamés stadium during the seventeenth round of La Liga. Betis started strongly, taking the lead through Nelson Deossa in the tenth minute. Bilbao's task became more difficult after striker Iñaki Williams was sent off in the 44th minute, but the Basque team managed a comeback in the second half. Roberto Navarro scored the equalizer in the 49th minute, and the team later secured the winning goal. With this victory, Bilbao increased their tally to 27 points, nearing European qualification spots, while Betis remains at 31 points in fourth place.",
-        "fr": "L'Athletic Bilbao a terminé l'année 2026 par une victoire significative contre le Real Betis au stade San Mamés lors de la 17ème journée de Liga. Le Betis a débuté fort en menant grâce à Nelson Deossa dès la dixième minute. La tâche de Bilbao s'est compliquée après l'expulsion de l'attaquant Iñaki Williams à la 44ème minute, mais l'équipe basque a réussi à revenir en seconde période. Roberto Navarro a égalisé à la 49ème minute, avant que l'équipe n'arrache le but de la victoire. Grâce à ce succès, Bilbao totalise 27 points et se rapproche des places européennes, tandis que le Betis reste à 31 points à la quatrième place."
-      }
-    },
-    {
-      "term": "storm diane spain",
-      "countries": [
-        "GB"
-      ],
-      "category": "world",
-      "news": "https://www.bbc.co.uk/weather/articles/cklylyn7y44eo",
-      "why": {
-        "ar": "ضربت العاصفة 'ديان' سواحل إسبانيا بأمواج وصل ارتفاعها إلى 20 متراً ورياح قوية، مما أثر على مناطق واسعة من غرب أوروبا.",
-        "en": "Storm Diane battered the Spanish coast with 20-meter waves and powerful winds, impacting large areas of Western Europe.",
-        "fr": "La tempête Diane a frappé les côtes espagnoles avec des vagues de 20 mètres et des vents violents, touchant de vastes zones d'Europe occidentale."
-      },
-      "summary": {
-        "ar": "تسببت العاصفة الأطلسية الكبيرة 'ديان' في اضطرابات جوية حادة عبر أجزاء من غرب أوروبا، وخاصة في إسبانيا حيث سجلت السلطات أمواجاً عملاقة بلغ ارتفاعها 20 متراً. أطلقت وكالة الأرصاد الجوية الإسبانية (AEMET) تحذيرات من الرياح القوية والأمطار الغزيرة. في المقابل، يتوقع أن يكون تأثير العاصفة على المملكة المتحدة محدوداً، حيث ستقتصر الظواهر على أمطار متفرقة ورياح نشطة في مناطق ويلز وجنوب إنجلترا. ستتراوح درجات الحرارة في بريطانيا بين 8 و11 درجة مئوية، وهي أعلى قليلاً من المعدل الطبيعي لشهر ديسمبر. من المتوقع أن يتحسن الطقس تدريجياً مع تحرك المنخفض الجوي نحو بحر الشمال. تواصل السلطات في إسبانيا مراقبة السواحل تحسباً لأي أضرار مادية ناتجة عن الأمواج العاتية.",
-        "en": "The large Atlantic system named Storm Diane has caused severe weather disruptions across parts of Western Europe, particularly in Spain where authorities recorded giant waves reaching 20 meters. Spain's meteorological agency, AEMET, issued warnings for powerful winds and heavy rainfall. In contrast, the storm's impact on the United Kingdom is expected to be minimal, with conditions limited to scattered showers and brisk winds in Wales and southern England. UK temperatures will range from 8C to 11C, slightly above the December average. The weather is expected to improve gradually as the low-pressure system moves toward the North Sea. Authorities in Spain continue to monitor coastlines for potential structural damage from the massive waves.",
-        "fr": "Le vaste système atlantique nommé tempête Diane a provoqué de graves perturbations météorologiques dans certaines parties de l'Europe occidentale, notamment en Espagne où des vagues géantes de 20 mètres ont été enregistrées. L'agence météorologique espagnole, AEMET, a émis des alertes pour des vents violents et de fortes précipitations. En revanche, l'impact de la tempête au Royaume-Uni devrait être minime, se limitant à des averses éparses et des vents vifs au Pays de Galles et dans le sud de l'Angleterre. Les températures britanniques oscilleront entre 8°C et 11°C. Le temps devrait s'améliorer progressivement avec le déplacement du système vers la mer du Nord. Les autorités espagnoles surveillent les côtes face aux risques de dégâts matériels."
-      }
-    },
-    {
-      "term": "démolition",
-      "countries": [
-        "FR"
-      ],
-      "category": "business",
-      "news": "https://immobilier.lefigaro.fr/faire-construire/actualites-de-la-construction-immobiliere/3956-article-demolition-chalet/",
-      "why": {
-        "ar": "أمر القضاء الفرنسي بهدم شاليه خشبي بمساحة 80 متراً مربعاً وطرد أصحابه لبنائه بشكل غير قانوني على أرض معرضة لخطر الفيضانات في منطقة دروم.",
-        "en": "A French court ordered the demolition of an 80-square-meter wooden chalet and the eviction of its owners for illegal construction on flood-prone land in Drôme.",
-        "fr": "La justice française a ordonné la démolition d'un chalet de 80 m² et l'expulsion de ses propriétaires pour construction illégale sur un terrain inondable dans la Drôme."
-      },
-      "summary": {
-        "ar": "أصدر القضاء الفرنسي حكماً نهائياً يقضي بهدم شاليه خشبي تم بناؤه دون ترخيص في منطقة دروم بجنوب فرنسا. تعود القضية إلى عام 2019 عندما اشترى زوجان أرضاً غير قابلة للبناء مقابل 20 ألف يورو، ورغم تحذيرات البلدية، قاما ببناء شاليه بمساحة 80 متراً مربعاً. تقع الأرض في منطقة معرضة لخطر الفيضانات بجوار نهر الرون، مما يجعل البناء فيها مخالفاً لقانون التخطيط العمراني. وبسبب تقاعس الملاك عن تنفيذ حكم الهدم، أصدرت المحكمة قراراً إضافياً بطردهم في يناير 2026. تهدف هذه الأحكام إلى حماية السكان من الكوارث الطبيعية والحفاظ على سلامة التخطيط العمراني. تمثل هذه القضية تحذيراً للمشترين بشأن طبيعة الأراضي قبل الشروع في أي استثمار عقاري.",
-        "en": "A French court has issued a final ruling ordering the demolition of a wooden chalet built without authorization in the Drôme region of southern France. The case dates back to 2019 when a couple purchased a non-buildable plot for 20,000 euros and, despite warnings from the municipality, constructed an 80-square-meter chalet. The land is located in a flood-prone zone next to the Rhône River, making the construction a violation of urban planning laws. Due to the owners' failure to comply with the demolition order, the court issued an additional eviction notice for January 2026. These rulings aim to protect residents from natural disasters and maintain the integrity of urban planning. The case serves as a warning to buyers regarding land status before real estate investments.",
-        "fr": "La justice française a rendu un jugement définitif ordonnant la démolition d'un chalet en bois construit sans autorisation dans la Drôme. L'affaire remonte à 2019, lorsqu'un couple a acheté un terrain inconstructible pour 20 000 euros et a construit un chalet de 80 m² malgré les avertissements de la mairie. Le terrain est situé en zone inondable au bord du Rhône, ce qui rend la construction contraire au plan local d'urbanisme. Face à l'inaction des propriétaires, le tribunal a également prononcé leur expulsion pour janvier 2026. Ces décisions visent à protéger les résidents des risques naturels et à maintenir l'intégrité des règles d'urbanisme. Cette affaire sert d'avertissement aux acheteurs sur le caractère inconstructible de certaines parcelles."
-      }
-    },
-    {
-      "term": "erken emeklilik",
-      "countries": [
-        "TR"
-      ],
-      "category": "world",
-      "news": "https://www.cnnturk.com/ekonomi/eytyi-kaciranlara-emeklilik-umudu-1999-2008-arasi-sigortalilar-dikkat-gozler-mecliste-3510176",
-      "why": {
-        "ar": "يناقش البرلمان التركي مقترحاً للتقاعد التدريجي يستهدف الموظفين الذين بدأوا العمل بين عامي 1999 و2008.",
-        "en": "The Turkish Parliament is discussing a proposal for gradual retirement targeting employees who started working between 1999 and 2008.",
-        "fr": "Le Parlement turc discute d'une proposition de retraite progressive destinée aux employés ayant commencé à travailler entre 1999 et 2008."
-      },
-      "summary": {
-        "ar": "عاد الجدل حول نظام 'التقاعد المبكر' أو التدريجي ليتصدر النقاشات في البرلمان التركي خلال عام 2026. يطالب ملايين العاملين الذين سجلوا في الضمان الاجتماعي بين عامي 1999 و2008 بتعديل شروط السن وعدد أيام التأمين. يأتي هذا التحرك بعد استبعاد هذه الفئة من الترتيبات السابقة المعروفة باسم EYT، والتي سمحت للبعض بالتقاعد دون شرط السن. دعا نواب من حزب الحركة القومية إلى ضرورة تلبية توقعات هؤلاء الموظفين لتحقيق العدالة الاجتماعية. ومع ذلك، لا يزال النظام الحالي مطبقاً دون تغيير رسمي حتى الآن، وسط ترقب لإعلانات جديدة من الهيئات المعنية. يبحث المواطنون حالياً عن جداول زمنية محتملة وشروط الحصول على هذه المزايا الجديدة.",
-        "en": "The debate over a 'gradual retirement' system has resurfaced in the Turkish Parliament during 2026. Millions of workers who registered for social security between 1999 and 2008 are demanding adjustments to age requirements and insurance premium days. This movement follows the exclusion of this group from previous arrangements, which allowed some to retire without age restrictions. Members of the Nationalist Movement Party (MHP) have called for meeting these employees' expectations to ensure social justice. However, the current system remains in place without official changes so far, as the public awaits new announcements from relevant bodies. Citizens are currently researching potential timelines and eligibility criteria for these potential new benefits.",
-        "fr": "Le débat sur un système de « retraite progressive » a refait surface au Parlement turc en 2026. Des millions de travailleurs s'étant inscrits à la sécurité sociale entre 1999 et 2008 réclament des ajustements des conditions d'âge et de cotisations. Ce mouvement fait suite à l'exclusion de ce groupe des dispositions précédentes qui permettaient à certains de partir à la retraite sans condition d'âge. Des députés du Parti d'action nationaliste (MHP) ont appelé à répondre aux attentes de ces employés pour garantir la justice sociale. Toutefois, le système actuel reste en vigueur sans changement officiel pour le moment, alors que le public attend de nouvelles annonces. Les citoyens recherchent actuellement des calendriers potentiels et les critères d'éligibilité pour ces nouveaux avantages."
+        "ar": "تبدأ امتحانات الفصل الدراسي الأول في مصر لصفوف النقل في 9 يناير 2027، بينما تعقد امتحانات الشهادة الإعدادية في منتصف الشهر نفسه. ستبدأ إجازة نصف العام لمدة أسبوعين اعتباراً من السبت 23 يناير وحتى 4 فبراير 2027، مع العودة للدراسة في 6 فبراير. نفت الوزارة رسمياً الشائعات حول مد الإجازة تزامناً مع شهر رمضان، مؤكدة الالتزام بالخريطة الزمنية المعتمدة لجميع المدارس. وفي سياق متصل، وافق مجلس الوزراء السعودي على التقويم الدراسي للعشر سنوات القادمة لضمان استقرار العملية التعليمية. بينما لا تزال الأزمة التعليمية مستمرة في ليبيا مع بقاء العام الدراسي معلقاً في بعض المناطق نتيجة الظروف الراهنة.",
+        "en": "The Egyptian Ministry of Education announced that first-semester exams for transition grades will begin on January 9, 2027, followed by middle school certificate exams later in the month. The mid-year break is scheduled for two weeks, running from January 23 to February 4, 2027, with classes resuming on February 6. Officials dismissed rumors that the break would be extended due to the proximity of Ramadan, insisting that the academic calendar remains unchanged for all schools. Meanwhile, the Saudi Cabinet approved a comprehensive academic calendar for the next ten years to enhance educational planning. In contrast, Libya continues to face challenges with a suspended academic year in several regions due to ongoing local crises.",
+        "fr": "Le ministère égyptien de l'Éducation a annoncé que les examens du premier semestre débuteront le 9 janvier 2027 pour les classes de transition. Les vacances de mi-année dureront deux semaines, du 23 janvier au 4 février 2027, avec une reprise des cours fixée au 6 février. Le gouvernement a démenti les rumeurs d'une prolongation des vacances en raison du mois de Ramadan, précisant que le calendrier scolaire serait strictement respecté. Parallèlement, l'Arabie saoudite a adopté un calendrier académique s'étalant sur les dix prochaines années pour stabiliser son système éducatif. En revanche, la Libye fait face à une crise majeure avec une année scolaire suspendue dans plusieurs zones du pays."
       }
     }
   ]
