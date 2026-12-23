@@ -1,0 +1,80 @@
+{
+  "slug": "apple-security-flaw-b172",
+  "term": "apple security flaw",
+  "date": "2026-12-23T07:24:26.537Z",
+  "updated": "2026-12-23T07:24:26.537Z",
+  "category": "tech",
+  "countries": [
+    "US"
+  ],
+  "why": {
+    "ar": "أعلنت شركة أبل عن وجود ثغرة أمنية تم استغلالها في هجوم إلكتروني متطور للغاية.",
+    "en": "Apple has disclosed a security vulnerability that was exploited in an extremely sophisticated cyberattack.",
+    "fr": "Apple a révélé l'existence d'une faille de sécurité qui a été exploitée lors d'une cyberattaque extrêmement sophistiquée."
+  },
+  "summary": {
+    "ar": "حذرت شركة أبل مستخدمي أجهزتها من ثغرة أمنية خطيرة تم استغلالها من قبل جهات خارجية في هجوم إلكتروني وُصف بأنه متطور للغاية. لم تكشف الشركة عن تفاصيل فنية دقيقة للهجوم لحماية المستخدمين، لكنها حثت الجميع على تحديث أنظمة التشغيل الخاصة بهم فوراً لسد الثغرة. يأتي هذا التحذير في إطار سياسة الشفافية الأمنية التي تتبعها الشركة لحماية بيانات مستخدميها من التهديدات المتزايدة. تُعد هذه الثغرة من بين التحديات الأمنية الكبيرة التي تواجهها المنصات التقنية العالمية في الآونة الأخيرة.",
+    "en": "Apple has issued a warning regarding a significant security vulnerability that has been targeted in an 'extremely sophisticated' attack. While specific details about the nature of the exploit have been limited, Apple has urged all users to update their device software immediately to mitigate potential risks. This move reflects the company's ongoing efforts to protect user data from increasingly complex cyber threats. Security researchers emphasize that such updates are critical for maintaining the integrity of devices against unauthorized access.",
+    "fr": "Apple a émis un avertissement concernant une faille de sécurité importante exploitée lors d'une cyberattaque qualifiée d'extrêmement sophistiquée. Bien que les détails techniques sur la nature de l'attaque soient limités, Apple exhorte tous ses utilisateurs à mettre à jour leur système d'exploitation immédiatement afin de se protéger. Cette démarche s'inscrit dans la politique de transparence de l'entreprise face aux menaces numériques croissantes. Les experts en sécurité soulignent l'importance de ces mises à jour pour préserver les données des utilisateurs contre les accès non autorisés."
+  },
+  "title": {
+    "ar": "أبل تكشف عن ثغرة أمنية خطيرة استُغلت في هجمات إلكترونية متطورة",
+    "en": "Apple Discloses Serious Security Vulnerability Exploited in Sophisticated Cyberattacks",
+    "fr": "Apple révèle une faille de sécurité critique exploitée dans des cyberattaques sophistiquées"
+  },
+  "description": {
+    "ar": "أصدرت أبل تحديثات أمنية عاجلة لمعالجة ثغرة برمجية استُغلت في هجمات إلكترونية تستهدف أفراداً بعينهم، وتؤثر على أنظمة التشغيل iOS وiPadOS.",
+    "en": "Apple has released urgent security updates to fix a vulnerability exploited in targeted cyberattacks, affecting iOS and iPadOS devices.",
+    "fr": "Apple a publié des mises à jour de sécurité urgentes pour corriger une faille exploitée dans des cyberattaques ciblées affectant iOS et iPadOS."
+  },
+  "key_points": {
+    "ar": [
+      "إصلاح ثغرة أمنية (CVE-2026-145459) في نظام MobileBackup.",
+      "أبل تؤكد استغلال الثغرة في هجمات متطورة ضد أفراد محددين.",
+      "اكتشاف الثغرة جاء بفضل باحثين من OpenAI وThe Citizen Lab.",
+      "التحديث يعالج أيضاً مشكلتين إضافيتين تتعلقان بخصوصية الشبكة."
+    ],
+    "en": [
+      "Security flaw (CVE-2026-145459) patched in MobileBackup component.",
+      "Apple confirms exploitation in sophisticated, targeted cyberattacks.",
+      "Vulnerability discovered by researchers from OpenAI and The Citizen Lab.",
+      "Update also resolves network privacy and IP address leaks."
+    ],
+    "fr": [
+      "Correction d'une faille de sécurité (CVE-2026-145459) dans MobileBackup.",
+      "Apple confirme l'exploitation lors de cyberattaques ciblées et sophistiquées.",
+      "Faille découverte par des chercheurs d'OpenAI et de The Citizen Lab.",
+      "La mise à jour corrige également des fuites d'adresse IP et de données réseau."
+    ]
+  },
+  "body": {
+    "ar": "## تفاصيل الثغرة الأمنية\nأصدرت شركة أبل تحديثات أمنية طارئة لمعالجة ثغرة برمجية خطيرة تُعرف بـ CVE-2026-145459، والتي كانت تُستخدم في هجمات إلكترونية متطورة. وتؤثر هذه الثغرة بشكل مباشر على مكون MobileBackup، المسؤول عن إدارة النسخ الاحتياطية للبيانات في أجهزة آيفون وآيباد. \n\nوفقاً للتقارير، تسمح هذه الثغرة للمهاجمين بإنشاء قاعدة بيانات خبيثة من نوع SQLite يتم دمجها في النسخة الاحتياطية، مما يمكنهم من تنفيذ تعليمات برمجية غير مصرح بها على الجهاز. وأكدت أبل أنها على علم بتقارير تشير إلى استغلال هذه الثغرة في هجمات استهدفت أفراداً بعينهم ممن يستخدمون إصدارات iOS السابقة لـ 27.3.\n\n## الاكتشاف والتعاون البحثي\nتم اكتشاف الثغرة بفضل جهود مشتركة بين مادي ستون من شركة OpenAI وبيل مارزاك من مختبر \"سيتيزن لاب\" (The Citizen Lab) في جامعة تورنتو. ويُعرف المختبر ببحوثه المستمرة في كشف برمجيات التجسس التي تستهدف الناشطين والصحفيين والمسؤولين الحكوميين. ورغم دقة الهجمات، لم تقدم أبل تفاصيل إضافية حول هوية المهاجمين أو طبيعة البيانات التي قد تكون استُهدفت.\n\n## تحديثات إضافية وأهمية التحصين\nإلى جانب إصلاح الثغرة الرئيسية، عالجت التحديثات الجديدة (iOS 27.3.1) مشكلتين أمنيتين أخريين: الأولى تتعلق باحتمالية اعتراض حركة مرور الشبكة من قبل أطراف ثالثة ذات صلاحيات وصول معينة، والثانية تتعلق بتسريب عنوان IP الخاص بالمستخدم حتى عند تفعيل ميزة \"Private Relay\".\n\nتُنصح أبل جميع المستخدمين بتثبيت التحديث الأخير فوراً عبر قائمة الإعدادات. وعلى الرغم من أن الهجمات الحالية تبدو موجهة ضد فئات محددة، إلا أن خبراء الأمن يحذرون من أن مثل هذه الأدوات قد تتوسع لتشمل نطاقاً أوسع من المستخدمين. وتغطي التحديثات مجموعة واسعة من أجهزة أبل، بما في ذلك طرازات آيفون 11 وما بعدها، بالإضافة إلى أجهزة ماك وساعات أبل وأجهزة تلفاز أبل، مما يوفر حماية لأكثر من 93% من مستخدمي آيفون حول العالم.",
+    "en": "## The Security Vulnerability Explained\nApple has released urgent security updates to address a critical vulnerability, tracked as CVE-2026-145459, which was reportedly exploited in sophisticated cyberattacks. The flaw resides within the MobileBackup component, the system responsible for managing device backups on iPhones and iPads.\n\nAccording to Apple, the vulnerability allows an attacker to create a malicious SQLite database that, once processed during a backup, could enable arbitrary code execution. The company confirmed it is aware of reports that this exploit was used in highly targeted attacks against specific individuals using iOS versions prior to 27.3. While Apple has not disclosed who was targeted or the nature of the campaign, the sophistication of the exploit suggests state-level or advanced actor involvement.\n\n## Discovery and Reporting\nThe vulnerability was identified by security researchers Maddie Stone from OpenAI and Bill Marczak from The Citizen Lab at the University of Toronto. The Citizen Lab is well-regarded for its research into digital surveillance and threats against civil society, including journalists and political activists. \n\n## Broader Security Updates\nIn addition to the primary patch, the iOS 27.3.1 update addresses two other vulnerabilities: one that could allow an attacker with privileged network access to intercept network traffic, and another that could leak a user's IP address even when iCloud Private Relay is enabled. \n\nApple is urging all users to install the latest OS updates immediately via the Settings menu. Security experts emphasize that although the reported attacks were highly targeted, the underlying flaws could easily be repurposed for wider exploitation. The current updates cover a broad range of hardware, including iPhone 11 and later, Macs, and other Apple peripherals, effectively securing the vast majority of active devices worldwide.",
+    "fr": "## La faille de sécurité en détail\nApple a publié des mises à jour de sécurité urgentes pour corriger une vulnérabilité critique, répertoriée sous le nom de CVE-2026-145459, qui a été exploitée dans le cadre de cyberattaques sophistiquées. Cette faille affecte le composant MobileBackup, chargé de gérer les sauvegardes de données sur les iPhone et iPad.\n\nSelon Apple, cette vulnérabilité permet à un attaquant de créer une base de données SQLite malveillante qui, une fois traitée lors d'une sauvegarde, permet l'exécution de code arbitraire sur l'appareil. La société a confirmé avoir connaissance de rapports indiquant que cet exploit a été utilisé dans des attaques hautement ciblées contre des individus spécifiques utilisant des versions d'iOS antérieures à la 27.3. Bien qu'Apple n'ait pas révélé l'identité des cibles ni la nature exacte de l'attaque, la sophistication de la méthode pointe vers des acteurs de premier plan.\n\n## Découverte et recherche\nLa faille a été découverte grâce aux travaux de Maddie Stone (OpenAI) et de Bill Marczak (The Citizen Lab de l'Université de Toronto). Le laboratoire est reconnu pour ses recherches sur la surveillance numérique et les menaces visant la société civile, notamment les journalistes et militants. \n\n## Mises à jour correctives\nOutre le correctif principal, la mise à jour iOS 27.3.1 résout deux autres vulnérabilités : l'une permettant à un attaquant ayant accès au réseau d'intercepter le trafic, et l'autre permettant de divulguer l'adresse IP de l'utilisateur, même lorsque la fonction « Private Relay » est activée.\n\nApple recommande vivement à tous les utilisateurs d'installer ces mises à jour via les réglages du système. Bien que les attaques signalées soient ciblées, les experts en sécurité soulignent que de telles failles peuvent rapidement être détournées pour des campagnes plus larges. Ces mises à jour couvrent une large gamme d'appareils, incluant l'iPhone 11 et les modèles plus récents, ainsi que les Mac, protégeant ainsi la grande majorité des utilisateurs dans le monde."
+  },
+  "sources": [
+    {
+      "title": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+      "url": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+      "publisher": "ZDNET"
+    },
+    {
+      "title": "Apple Warns iPhone Users of Major Security Flaw That May Have Been Exploited in Targeted Attacks",
+      "url": "https://www.ibtimes.sg/apple-warns-iphone-users-major-security-flaw-that-may-have-been-exploited-targeted-attacks-97929",
+      "publisher": "International Business Times Singapore"
+    },
+    {
+      "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+      "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+      "publisher": "Engadget"
+    },
+    {
+      "title": "Apple’s Christmas miracle: Essential security updates for everyone",
+      "url": "https://www.computerworld.com/article/4264344/apples-christmas-miracle-essential-security-updates-for-everyone.html",
+      "publisher": "Computerworld"
+    }
+  ],
+  "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSAg0UV6IMrv55QntjXi3B827ny7JI2C3alh467LaF-byGz5yiz68466lMek3I",
+  "news": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/",
+  "photo_checked": "2026-12-23T07:24:26.615Z"
+}
