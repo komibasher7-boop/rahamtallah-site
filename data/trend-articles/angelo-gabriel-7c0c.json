@@ -70,6 +70,67 @@
       "publisher": "Khel Now"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQabx6bjOg58NEPkrguvwv-MyW74P5zgjfRlLiXVg022BxUC6qHLg2YOVM7EcU",
-  "news": "https://www.goal.com/en/news/video-angelo-leaves-in-tears-as-the-latest-addition-to-al-nassr-s-treatment-room-before-the-al-hilal-derby/blt6ed4bce2d64f70d7"
+  "image": "assets/photos/1fc73870110522-w7f44.webp",
+  "news": "https://www.goal.com/en/news/video-angelo-leaves-in-tears-as-the-latest-addition-to-al-nassr-s-treatment-room-before-the-al-hilal-derby/blt6ed4bce2d64f70d7",
+  "photo_checked": "2026-12-23T19:30:35.939Z",
+  "photos": [
+    {
+      "file": "assets/photos/1fc73870110522.webp",
+      "wide": "assets/photos/1fc73870110522-w7f44.webp",
+      "name": {
+        "en": "Ângelo",
+        "ar": "أنجيلو غابرييل",
+        "fr": "Ângelo Gabriel"
+      },
+      "id": "Q100879633",
+      "title": "Angelo-Santos-Corinthians-jul-2022.jpg",
+      "author": "SOCCER DIGITAL",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Angelo-Santos-Corinthians-jul-2022.jpg",
+      "year": 2022
+    },
+    {
+      "file": "assets/photos/aa1d89f57ca4f1.webp",
+      "wide": "assets/photos/aa1d89f57ca4f1-wcf73.webp",
+      "name": {
+        "en": "Cristiano Ronaldo",
+        "ar": "كريستيانو رونالدو",
+        "fr": "Cristiano Ronaldo"
+      },
+      "id": "Q11571",
+      "title": "Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg",
+      "year": 2026,
+      "team": {
+        "en": "Al-Nassr",
+        "ar": "نادي النصر السعودي",
+        "fr": "Al Nasr Riyad"
+      }
+    },
+    {
+      "file": "assets/photos/5dd8be2077df09.webp",
+      "wide": "assets/photos/5dd8be2077df09-w7b5a.webp",
+      "name": {
+        "en": "Édouard Mendy",
+        "ar": "إدوارد ميندي",
+        "fr": "Édouard Mendy"
+      },
+      "id": "Q27736107",
+      "title": "Edouard Mendy France v Senegal 16 June 2026-375 (cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Edouard_Mendy_France_v_Senegal_16_June_2026-375_(cropped).jpg",
+      "year": 2026,
+      "team": {
+        "en": "Al Ahli FC",
+        "ar": "النادي الأهلي",
+        "fr": "Al-Ahli SC"
+      }
+    }
+  ]
 }
