@@ -1,12 +1,12 @@
 // Headlines for the site's sections (Sudan, Sports): public RSS feeds + Bing News searches.
 // Only title, link, source, picture — every item links to the original publisher.
 import path from 'node:path';
-import { DATA, config, fetchText, parseFeed, readJson, writeJson, clip, hash, decode, stripHtml, safeUrl } from './lib.mjs';
+import { DATA, config, fetchText, parseFeed, readJson, writeJson, clip, hash, decode, stripHtml, safeUrl, normText } from './lib.mjs';
 
 const cfg = config();
 const file = path.join(DATA, 'sections.json');
 const prev = readJson(file, {});
-const KEEP_DAYS = 5;
+const KEEP_DAYS = 4;
 const MAX = 80;
 
 function bing(xml) {
@@ -24,11 +24,15 @@ for (const [key, sec] of Object.entries(cfg.sections || {})) {
     const url = f.bing ? `https://www.bing.com/news/search?q=${encodeURIComponent(f.bing)}&format=rss&setmkt=${f.mkt || 'en-US'}&setlang=${(f.mkt || 'en').slice(0, 2)}` : f.url;
     const xml = await fetchText(url, { headers: { 'User-Agent': 'Mozilla/5.0' } });
     const items = f.bing ? bing(xml) : parseFeed(xml);
-    return items.slice(0, 25).map((it) => ({
-      id: hash(it.link || it.title), title: clip(it.title, 180), link: it.link,
-      source: clip(it.source || f.name, 50), lang: f.lang, image: it.image || '',
-      date: (() => { const d = new Date(it.date); return isNaN(d) ? new Date().toISOString() : d.toISOString(); })(),
-    })).filter((x) => x.title && x.link && !/(^|\.)msn\.com/.test(new URL(x.link).hostname));
+    return items.slice(0, 25).map((it) => {
+      const d = new Date(it.date);
+      if (!it.date || isNaN(d)) return null;   // never stamp undated/old items as "new"
+      return {
+        id: hash(it.link || it.title), title: clip(it.title, 180), link: it.link,
+        source: clip(it.source || f.name, 50), lang: f.lang, image: it.image || '',
+        date: d.toISOString(),
+      };
+    }).filter((x) => x && x.title && x.link && !/(^|\.)msn\.com/.test(new URL(x.link).hostname));
   }));
   const fresh = [];
   results.forEach((r, i) => {
@@ -39,13 +43,13 @@ for (const [key, sec] of Object.entries(cfg.sections || {})) {
   const cutoff = Date.now() - KEEP_DAYS * 864e5;
   const seenId = new Set(), seenTitle = new Set();
   out[key] = [...fresh, ...(prev[key] || [])].filter((x) => {
-    const t = x.title.toLowerCase().replace(/\W+/g, ' ').slice(0, 60);
-    if (seenId.has(x.id) || seenTitle.has(t)) return false;
-    seenId.add(x.id); seenTitle.add(t);
+    const t = normText(x.title).slice(0, 72);
+    if (seenId.has(x.id) || (t && seenTitle.has(t))) return false;
+    seenId.add(x.id); if (t) seenTitle.add(t);
     const d = new Date(x.date).getTime();
-    return d > cutoff && d <= Date.now() + 36e5;
+    return !isNaN(d) && d > cutoff && d <= Date.now() + 36e5;
   }).sort((a, b) => b.date.localeCompare(a.date)).slice(0, MAX);
-  if (!fresh.length && prev[key]?.length) out[key] = prev[key];
+  if (!fresh.length && prev[key]?.length) out[key] = (prev[key] || []).filter((x) => new Date(x.date).getTime() > cutoff);
 }
 writeJson(file, { updated: new Date().toISOString(), ...out });
 console.log(`sections.json: ${Object.entries(out).map(([k, v]) => `${k} ${v.length}`).join(', ')}`);

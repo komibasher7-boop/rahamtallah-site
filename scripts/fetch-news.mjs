@@ -1,26 +1,30 @@
 // Collects tech headlines from public RSS feeds (title, link, short summary only — always linking to the source).
 import path from 'node:path';
-import { DATA, config, fetchText, parseFeed, readJson, writeJson, clip, hash } from './lib.mjs';
+import { DATA, config, fetchText, parseFeed, readJson, writeJson, clip, hash, normText } from './lib.mjs';
 
 const cfg = config();
 const feeds = cfg.newsFeeds || [];
 const file = path.join(DATA, 'news.json');
 const prev = readJson(file, { items: [] });
-const KEEP_DAYS = 7;
+const KEEP_DAYS = 4;
 const MAX = 160;
 
 const results = await Promise.allSettled(feeds.map(async (f) => {
   const xml = await fetchText(f.url);
-  return parseFeed(xml).slice(0, 25).map((it) => ({
-    id: hash(it.link || it.title),
-    title: clip(it.title, 180),
-    link: it.link,
-    source: f.name,
-    lang: f.lang,
-    summary: clip(it.summary, 260),
-    image: it.image,
-    date: (() => { const d = new Date(it.date); return isNaN(d) ? new Date().toISOString() : d.toISOString(); })(),
-  })).filter((x) => x.title && x.link);
+  return parseFeed(xml).slice(0, 25).map((it) => {
+    const d = new Date(it.date);
+    if (!it.date || isNaN(d)) return null;   // never stamp undated/old items as "new"
+    return {
+      id: hash(it.link || it.title),
+      title: clip(it.title, 180),
+      link: it.link,
+      source: f.name,
+      lang: f.lang,
+      summary: clip(it.summary, 260),
+      image: it.image,
+      date: d.toISOString(),
+    };
+  }).filter((x) => x && x.title && x.link);
 }));
 
 const fresh = [];
@@ -31,9 +35,15 @@ results.forEach((r, i) => {
 
 const cutoff = Date.now() - KEEP_DAYS * 864e5;
 const byId = new Map();
-for (const it of [...fresh, ...(prev.items || [])]) if (!byId.has(it.id)) byId.set(it.id, it);
+const seenTitle = new Set();
+for (const it of [...fresh, ...(prev.items || [])]) {
+  const tk = normText(it.title).slice(0, 72);
+  if (byId.has(it.id) || (tk && seenTitle.has(tk))) continue;
+  byId.set(it.id, it);
+  if (tk) seenTitle.add(tk);
+}
 const items = [...byId.values()]
-  .filter((x) => new Date(x.date).getTime() > cutoff && new Date(x.date).getTime() <= Date.now() + 36e5)
+  .filter((x) => { const t = new Date(x.date).getTime(); return !isNaN(t) && t > cutoff && t <= Date.now() + 36e5; })
   .sort((a, b) => b.date.localeCompare(a.date))
   .slice(0, MAX);
 

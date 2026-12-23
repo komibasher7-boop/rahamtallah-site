@@ -4,7 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs, licenseUrlOf, safeUrl } from './lib.mjs';
+import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs, licenseUrlOf, safeUrl, isNoiseTrendTerm } from './lib.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
@@ -23,17 +23,23 @@ const WA_URL = WA ? `https://wa.me/${WA}` : '';
 const COMMUNITY = cfg.community?.url && cfg.community?.anonKey ? cfg.community : null;
 const INDEXNOW_KEY = cfg.indexNowKey || hash(`${cfg.repo}|indexnow`, 32);
 
-const news = readJson(path.join(DATA, 'news.json'), { items: [] });
+const newsRaw = readJson(path.join(DATA, 'news.json'), { items: [] });
+const news = { ...newsRaw, items: (newsRaw.items || []).filter((n) => n.date && !isNaN(new Date(n.date)) && Date.now() - new Date(n.date).getTime() < 4 * 864e5) };
 const trends = readJson(path.join(DATA, 'trends.json'), { google: {} });
-const explained = (readJson(path.join(DATA, 'trends-explained.json'), { items: [] }).items || []).filter((t) => (t.countries || []).some((c) => (cfg.trendGeos || []).includes(c)));
+const explainedRaw = readJson(path.join(DATA, 'trends-explained.json'), { items: [] });
+const explainedIsFresh = explainedRaw.updated && (Date.now() - new Date(explainedRaw.updated).getTime() < 48 * 3600e3);
+const explained = explainedIsFresh
+  ? (explainedRaw.items || []).filter((t) => !isNoiseTrendTerm(t.term) && (t.countries || []).some((c) => (cfg.trendGeos || []).includes(c)))
+  : [];
 const sectionsRaw = readJson(path.join(DATA, 'sections.json'), {});
-const sections = Object.fromEntries(Object.entries(sectionsRaw).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, [...v.filter((n) => n.lang === 'ar'), ...v.filter((n) => n.lang !== 'ar')]]));
+const sections = Object.fromEntries(Object.entries(sectionsRaw).filter(([, v]) => Array.isArray(v)).map(([k, v]) => [k, [...v.filter((n) => n.lang === 'ar' && n.date && Date.now() - new Date(n.date).getTime() < 4 * 864e5), ...v.filter((n) => n.lang !== 'ar' && n.date && Date.now() - new Date(n.date).getTime() < 4 * 864e5)]]));
 const apps = readJson(path.join(DATA, 'apps.json'), { apps: [] }).apps.filter((a) => a.visible);
 const articles = listArticles();
 // a complete article for each trending topic (scripts/research-stories.mjs → data/trend-articles/)
 const TA_DIR = path.join(DATA, 'trend-articles');
 const trendArts = (fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)) : [])
-  .filter((a) => a?.slug && a.body?.ar && a.title?.ar).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  .filter((a) => a?.slug && a.body?.ar && a.title?.ar && !isNoiseTrendTerm(a.term)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+const taIsFresh = (ta) => Boolean(ta?.date && !isNaN(new Date(ta.date)) && Date.now() - new Date(ta.date).getTime() < 7 * 864e5);
 // No AI-made picture is shown: until a real photo is found the story gets the site's own title card.
 // (A picture the owner made or uploaded in SiteStudio carries neither mark and stays.)
 for (const a of [...articles, ...trendArts]) if (String(a.image || '').startsWith('assets/stories/') && (a.image_ai || a.image_prompt)) a.image = '';
@@ -343,7 +349,7 @@ const card = (a, size = '') => {
   const x = loc(a);
   return `<article class="card ${size}" data-cat="${esc(a.category || 'tech')}" style="--h:${catOf(a.category)[3]}">
 <a href="${u(`articles/${a.slug}/`)}"><div class="card-img">${img(a, x.title, { eager: size === 'lead' })}<span class="chip">${catT(a.category)}</span></div>
-<div class="card-b"><h3${at(x)}>${esc(x.title)}</h3>${size === 'mini' ? '' : `<p${at(x)}>${esc(clip(summaryOf(x), size === 'lead' ? 280 : 150))}</p>`}<div class="meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span></div></div></a></article>`;
+<div class="card-b"><h3${at(x)}>${esc(x.title)}</h3>${size === 'mini' ? '' : `<p${at(x)}>${esc(clip(summaryOf(x), size === 'lead' ? 280 : 150))}</p>`}<div class="meta">${time(pubOf(a))}<span>${minutes(x.body)} ${T('minRead')}</span></div></div></a></article>`;
 };
 const taCard = (ta, size = '') => { const ok = Boolean(ta.title?.[L] && ta.body?.[L]), x = ok ? L : 'ar', atr = ok ? '' : ' lang="ar" dir="rtl" data-at'; return `<article class="card ${size}" data-cat="${esc(ta.category)}" style="--h:${catOf(ta.category)[3]}">
 <a href="${u(`trends/${ta.slug}/`)}"><div class="card-img">${img(ta, ta.title[x])}<span class="chip">${catT(ta.category)}</span></div>
@@ -565,8 +571,9 @@ function buildLang() {
   const lead = langArticles.find(isMain) || langArticles[0];
   const rest = langArticles.filter((a) => a !== lead);
   const secStories = (k) => langArticles.filter((a) => a.category === k);
-  // newest first, stories and trend articles together: whatever was just published is at the top of the home page
-  const newest = [...rest.map((a) => ({ at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...langTrends.map((ta) => ({ at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
+  // newest first: real newsroom stories + only fresh trend articles (< 72h) so old trends never crowd the top
+  const freshTrends = langTrends.filter((ta) => Date.now() - new Date(ta.date).getTime() < 72 * 3600e3);
+  const newest = [...rest.map((a) => ({ at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...freshTrends.map((ta) => ({ at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
 
   function sectionBlock(k, newsKey) {
     const st = secStories(k).slice(0, 3), items = (sections[k] || []).slice(0, st.length ? 5 : 8);
@@ -680,7 +687,7 @@ ${[...months.entries()].map(([k, list]) => `<section class="arch" id="m-${k}"><h
       <h1 class="post-title"${at(x)}>${esc(x.title)}</h1>
       <p class="post-lead"${at(x)}>${esc(summaryOf(x))}</p>
       ${alsoIn(altsA, `articles/${a.slug}/`, XL)}
-      <div class="post-meta">${time(a.updated || a.date)}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
+      <div class="post-meta">${time(pubOf(a))}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
       <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
     ${figure(a, x.title)}
@@ -739,7 +746,7 @@ ${Object.keys(trends.google || {}).length ? `<section class="block">${sh('search
     const taPreload = isLocal(ta.image) ? `<link rel="preload" as="image" href="${ua(small(ta.image) || ta.image)}" fetchpriority="high">` : '';
     page({
       path: `trends/${ta.slug}/`, title: ttl, description: desc, type: 'article', active: 'trends', cls: 'reading', image: absImg(ta),
-      noindex: !ok, canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: altsT, lastmod: taModIso, pl: PLX,
+      noindex: !ok, inSitemap: ok && taIsFresh(ta), canonical: ok ? '' : abs(`trends/${ta.slug}/`, 'ar'), alts: altsT, lastmod: taModIso, pl: PLX,
       extraHead: `${taPreload}<meta property="article:published_time" content="${esc(taPubIso)}"><meta property="article:modified_time" content="${esc(taModIso)}"><meta property="article:section" content="${catT(ta.category)}">`,
       jsonld: [{ '@context': 'https://schema.org', '@type': 'NewsArticle', headline: clip(ttl, 110), description: desc, url: taUrl, image: ldImages(ta), ...ldAbout(ta), thumbnailUrl: absImg(ta), speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.post-title', '.post-lead'] }, wordCount: String(ta.body[x] || '').split(/\s+/).length, datePublished: taPubIso, dateModified: taModIso, inLanguage: x, articleSection: catOf(ta.category)[LI], keywords: ta.term, author: { '@type': 'Organization', name: cfg.name, url: absA('about/') }, publisher: ORG, mainEntityOfPage: { '@type': 'WebPage', '@id': taUrl }, isAccessibleForFree: true, citation: (ta.sources || []).map((s) => s.url) },
         crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')], [ttl, taUrl]])],
@@ -801,13 +808,15 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('trendsTitle', 
   ]));
 
   // static pages
-  const pagesSrc = readJson(path.join(ROOT, 'content', 'pages.json'), {});
+  const pagesPath = path.join(ROOT, 'content', 'pages.json');
+  const pagesSrc = readJson(pagesPath, {});
+  const pagesMtime = fs.existsSync(pagesPath) ? fs.statSync(pagesPath).mtime.toISOString() : BUILD;
   for (const [slug, pg] of Object.entries(pagesSrc)) {
     const fill = (s) => String(s).replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo).replaceAll('{{email}}', `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{domain}}', cfg.domain || host(BASE_URL)).replaceAll('{{date}}', BUILD.slice(0, 10));
     const txt = md(fill(pg[L] || pg.ar || '')) + (COMMUNITY && pg[`community_${L}`] ? md(fill(pg[`community_${L}`])) : '') + (ADS && pg[`ads_${L}`] ? md(fill(pg[`ads_${L}`])) : '');
     const title = pg.title?.[L] || pg.title?.ar || slug;
     page({
-      path: `${slug}/`, title, description: pg.description?.[L] || (typeof pg.description === 'string' ? pg.description : '') || title,
+      path: `${slug}/`, title, description: pg.description?.[L] || (typeof pg.description === 'string' ? pg.description : '') || title, lastmod: pagesMtime,
       jsonld: [crumbs([[S.home[LI], abs()], [title, abs(`${slug}/`)]]), ...(slug === 'contact' ? [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: title, url: abs('contact/'), mainEntity: ORG }] : slug === 'about' ? [{ '@context': 'https://schema.org', '@type': 'AboutPage', name: title, url: abs('about/'), mainEntity: ORG }] : [])],
       body: `<div class="wrap narrow"><header class="ph"><h1>${esc(title)}</h1></header><div class="panel">${slug === 'about' ? `<p class="about-sig">${brand('big', 64)}</p>` : ''}${slug === 'contact' ? contactBtns(true) : ''}<div class="prose">${txt}</div></div></div>`,
     });
@@ -836,14 +845,20 @@ page({ path: '404.html', title: '404', noindex: true, body: `<div class="wrap na
 // ---------- sitemaps, robots, indexing ----------
 const xmlEsc = (s) => esc(s);
 const url = (pg) => abs(pg.p, pg.lang);
+const uniquePages = [...new Map(pages.map((pg) => [url(pg), pg])).values()];
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${pages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(new Date(pg.lastmod)) ? BUILD : new Date(pg.lastmod).toISOString())}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && /^(articles|trends|topics)\/./.test(pg.p) && !/og\.png$/.test(pg.image) ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc><image:title>${xmlEsc(clip(pg.title || cfg.name, 140))}</image:title></image:image>` : ''}</url>`).join('\n')}
+${uniquePages.map((pg) => `<url><loc>${xmlEsc(url(pg))}</loc><lastmod>${xmlEsc(isNaN(new Date(pg.lastmod)) ? BUILD : new Date(pg.lastmod).toISOString())}</lastmod>${pg.alts.length > 1 ? pg.alts.map((l) => `<xhtml:link rel="alternate" hreflang="${l}" href="${xmlEsc(abs(pg.p, l))}"/>`).join('') + (pg.alts.includes('ar') ? `<xhtml:link rel="alternate" hreflang="x-default" href="${xmlEsc(abs(pg.p, 'ar'))}"/>` : '') : ''}${pg.image && /^(articles|trends|topics)\/./.test(pg.p) && !/og\.png$/.test(pg.image) ? `<image:image><image:loc>${xmlEsc(pg.image)}</image:loc><image:title>${xmlEsc(clip(pg.title || cfg.name, 140))}</image:title></image:image>` : ''}</url>`).join('\n')}
 </urlset>`);
+// Google News Sitemap: strictly fresh (<48h), original newsroom articles first, deduplicated by URL, capped for quality
+const seenNewsUrl = new Set();
 const fresh = [
-  ...articles.flatMap((a) => [...CORE, ...extraOf(a)].filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title }))),
-  ...trendArts.flatMap((a) => [...CORE, ...extraT(a)].filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: isoDate(a.date), t: a.title[l] }))),
-].filter((a) => Date.now() - new Date(a.at) < 2 * 864e5).sort((a, b) => new Date(b.at) - new Date(a.at)).slice(0, 1000);
+  ...articles.flatMap((a) => [...CORE, ...extraOf(a)].filter((l) => indexable(a, l)).map((l) => ({ p: `articles/${a.slug}/`, l, at: pubOf(a), t: loc(a, l).title, prio: 1 }))),
+  ...trendArts.filter((a) => !isNoiseTrendTerm(a.term)).flatMap((a) => [...CORE, ...extraT(a)].filter((l) => a.title?.[l] && a.body?.[l]).map((l) => ({ p: `trends/${a.slug}/`, l, at: isoDate(a.date), t: a.title[l], prio: 2 }))),
+].filter((a) => Date.now() - new Date(a.at) < 2 * 864e5)
+  .sort((a, b) => a.prio - b.prio || new Date(b.at) - new Date(a.at))
+  .filter((a) => { const locUrl = abs(a.p, a.l); if (seenNewsUrl.has(locUrl)) return false; seenNewsUrl.add(locUrl); return true; })
+  .slice(0, 250);
 write('news-sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
 ${fresh.map((a) => `<url><loc>${xmlEsc(abs(a.p, a.l))}</loc><news:news><news:publication><news:name>${xmlEsc(cfg.name)}</news:name><news:language>${a.l}</news:language></news:publication><news:publication_date>${new Date(a.at).toISOString()}</news:publication_date><news:title>${xmlEsc(a.t)}</news:title></news:news></url>`).join('\n')}

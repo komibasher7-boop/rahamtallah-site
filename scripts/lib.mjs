@@ -183,7 +183,7 @@ export function listArticles() {
   return fs.readdirSync(ARTICLES).filter((f) => f.endsWith('.json'))
     .map((f) => ({ ...readJson(path.join(ARTICLES, f), {}), file: f }))
     .filter((a) => a.title && a.body)
-    .sort((a, b) => String(b.updated || b.date).localeCompare(String(a.updated || a.date)));
+    .sort((a, b) => String(b.published || b.date).localeCompare(String(a.published || a.date)));
 }
 
 export function slugify(s) {
@@ -191,19 +191,91 @@ export function slugify(s) {
     .trim().replace(/[\s_]+/g, '-').replace(/-+/g, '-').slice(0, 60).replace(/^-|-$/g, '');
 }
 
-/** Validate + normalise an article answer from any AI engine and save it. */
-export function saveArticle(a, { engine = 'ai', topic = '' } = {}) {
+// ---------- anti-duplicate & freshness helpers ----------
+const DEDUPE_STOP = new Set([
+  'the', 'a', 'an', 'of', 'in', 'on', 'at', 'to', 'for', 'and', 'or', 'is', 'are', 'was', 'were',
+  'with', 'by', 'as', 'from', 'that', 'this', 'after', 'over', 'amid', 'new', 'its', 'has', 'have',
+  'will', 'more', 'about', 'into', 'between', 'vs', 'de', 'la', 'le', 'les', 'des', 'du', 'un', 'une',
+  'في', 'من', 'على', 'إلى', 'الى', 'عن', 'مع', 'بعد', 'قبل', 'بين', 'حول', 'وسط', 'خلال',
+  'أكثر', 'هذا', 'هذه', 'التي', 'الذي', 'الذين', 'أن', 'ان', 'إن', 'قد', 'كان', 'كانت', 'لكن',
+  'كما', 'حتى', 'ما', 'لا', 'لم', 'لن', 'هو', 'هي', 'هم', 'كل', 'بسبب', 'ضد', 'نحو', 'إثر', 'اثر', 'عقب', 'تحت', 'فوق', 'عند', 'لدى', 'منذ',
+]);
+export const NOISE_TREND_RE = /\b(weather|meteo|météo|clima|wetter|hava durumu|cuaca|forecast|standings|posiciones|classifica|classement|points? table|tabella|schedule|fixtures|results?|scores?|prayer times|مواقيت الصلاة|horaires? de prière|lottery|lotto|powerball|mega millions|horoscope|zodiac|tarot)\b/i;
+export const isNoiseTrendTerm = (term) => NOISE_TREND_RE.test(String(term || '').trim());
+
+export function normText(s) {
+  return String(s || '').toLowerCase()
+    .replace(/[\u064B-\u065F\u0670]/g, '')
+    .replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')
+    .replace(/[^\p{L}\p{N}\s]+/gu, ' ')
+    .replace(/\s+/g, ' ').trim();
+}
+export function textTokens(s) {
+  return new Set(normText(s).split(' ').filter((w) => w.length >= 2 && !DEDUPE_STOP.has(w)));
+}
+export function tokenJaccard(a, b) {
+  if (!a.size || !b.size) return 0;
+  let inter = 0;
+  for (const x of a) if (b.has(x)) inter++;
+  return inter / (a.size + b.size - inter);
+}
+export function canonicalUrlKey(u) {
+  try {
+    const x = new URL(String(u || '').trim());
+    return x.hostname.replace(/^(www|m|amp)\./, '').toLowerCase() + x.pathname.replace(/\/+$/, '').toLowerCase();
+  } catch { return ''; }
+}
+export const slugBaseOf = (s) => String(s || '').replace(/^\d{4}-\d{2}-\d{2}-/, '').replace(/-[0-9a-f]{4}$/, '');
+
+/** Returns the existing article that duplicates `candidate`, or null if genuinely new. */
+export function findDuplicateArticle(candidate, existing = listArticles(), { maxDays = 10 } = {}) {
+  const candSlugBase = slugBaseOf(candidate.slug || '');
+  const candTitleTok = textTokens(candidate.title || '');
+  const candTopicTok = textTokens(candidate.topic || candidate.query || '');
+  const candUrls = new Set((candidate.sources || []).map((s) => canonicalUrlKey(typeof s === 'string' ? s : s?.url)).filter(Boolean));
+  const candTime = new Date(candidate.published || candidate.date || Date.now()).getTime();
+  for (const ex of existing) {
+    const exTime = new Date(ex.published || ex.date || 0).getTime();
+    if (maxDays > 0 && exTime && Math.abs(candTime - exTime) > maxDays * 864e5) continue;
+    const exSlugBase = slugBaseOf(ex.slug || '');
+    if (candSlugBase && exSlugBase && candSlugBase === exSlugBase) return { article: ex, reason: 'same-slug' };
+    const exUrls = new Set((ex.sources || []).map((s) => canonicalUrlKey(typeof s === 'string' ? s : s?.url)).filter(Boolean));
+    let urlOverlap = 0;
+    for (const u of candUrls) if (exUrls.has(u)) urlOverlap++;
+    if (urlOverlap >= 2) return { article: ex, reason: `shared-sources:${urlOverlap}` };
+    const exTitleTok = textTokens(ex.title || '');
+    const tSim = tokenJaccard(candTitleTok, exTitleTok);
+    if (tSim >= 0.55) return { article: ex, reason: `similar-title:${tSim.toFixed(2)}` };
+    const exTopicTok = textTokens(ex.topic || '');
+    const tpSim = (candTopicTok.size && exTopicTok.size) ? tokenJaccard(candTopicTok, exTopicTok) : 0;
+    if (tpSim >= 0.62) return { article: ex, reason: `similar-topic:${tpSim.toFixed(2)}` };
+    if (urlOverlap >= 1 && (tSim >= 0.28 || tpSim >= 0.35)) return { article: ex, reason: `source+topic:${tSim.toFixed(2)}/${tpSim.toFixed(2)}` };
+  }
+  return null;
+}
+
+/** Validate + normalise an article answer from any AI engine and save it (refuses duplicates). */
+export function saveArticle(a, { engine = 'ai', topic = '', allowDuplicate = false } = {}) {
   const date = today();
   const title = String(a.title || '').trim();
   const body = String(a.body_markdown || a.body || '').trim();
   if (title.length < 8 || body.length < 600) throw new Error('article too short');
-  let slug = `${date}-${slugify(a.slug) || hash(title, 6)}`;
-  if (fs.existsSync(path.join(ARTICLES, `${slug}.json`))) slug += `-${hash(title + Date.now(), 4)}`;
   const sources = (Array.isArray(a.sources) ? a.sources : [])
     .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url), ...(s.publisher ? { publisher: clip(stripHtml(s.publisher), 60) } : {}) }))
     .filter((s) => s.url).slice(0, 12);
+  const rawSlug = slugify(a.slug) || hash(title, 6);
+  if (!allowDuplicate) {
+    const dup = findDuplicateArticle({ slug: rawSlug, title, topic, sources, date });
+    if (dup) throw new Error(`duplicate article skipped (${dup.reason}): ${dup.article.slug}`);
+  }
+  let slug = `${date}-${rawSlug}`;
+  if (fs.existsSync(path.join(ARTICLES, `${slug}.json`))) {
+    if (!allowDuplicate) throw new Error(`article slug already exists: ${slug}`);
+    slug += `-${hash(title + Date.now(), 4)}`;
+  }
+  const nowIso = new Date().toISOString();
   const article = {
-    slug, date, published: new Date().toISOString(), updated: new Date().toISOString(), title: clip(title, 140),
+    slug, date, published: nowIso, updated: nowIso, title: clip(title, 140),
     description: clip(stripHtml(a.description || ''), 220),
     tags: (Array.isArray(a.tags) ? a.tags : []).map((t) => clip(stripHtml(t), 30)).filter(Boolean).slice(0, 6),
     category: ['apps', 'tech', 'trends', 'guide', 'world', 'business', 'science', 'culture', 'sports', 'health', 'sudan'].includes(a.category) ? a.category : 'tech',

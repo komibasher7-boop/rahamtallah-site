@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -124,8 +124,12 @@ async function gatherSources(story, max = 6) {
 const noOpener = (x) => stripHtml(x || '').replace(/^(يتصدر|يتصدّر|تتصدر|تصدر)[^،,:]*?(بعد|مع|بسبب|لأن|إثر|عقب)\s+/u, '').replace(/^[^.]*?\b(is trending|trends|trending)\b[^.]*?\b(after|as|because|following)\s+/i, '').replace(/^[^.]*?\btendance\b[^.]*?\b(après|car|suite à)\s+/i, '').replace(/^./u, (c) => c.toUpperCase());
 const news = readJson(path.join(DATA, 'news.json'), { items: [] }).items;
 const trends = readJson(path.join(DATA, 'trends.json'), {});
-const recent = listArticles().filter((a) => Date.now() - new Date(a.updated || a.date) < 5 * 864e5);
-const allTrends = Object.entries(trends.google || {}).flatMap(([geo, l]) => l.slice(0, 12).map((t) => ({ geo, ...t })));
+const recent = listArticles().filter((a) => Date.now() - new Date(a.published || a.date) < 14 * 864e5);
+const allTrends = Object.entries(trends.google || {}).flatMap(([geo, l]) => {
+  const gAt = trends.googleFetched?.[geo] || trends.updated || '';
+  if (gAt && Date.now() - new Date(gAt).getTime() > 24 * 3600e3) return [];   // never use stale trends
+  return (l || []).slice(0, 12).filter((t) => !isNoiseTrendTerm(t.title)).map((t) => ({ geo, ...t }));
+});
 const trendLines = allTrends.map((t) => `${t.geo} | ${t.title} | ${t.traffic || ''} | news: ${t.newsTitle || '-'}`).join('\n');
 const headlines = news.slice(0, 50).map((n) => `- [${n.source}] ${n.title}`).join('\n');
 
@@ -140,8 +144,8 @@ const pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabi
 A) Pick the ${WANT} most important GLOBAL stories of the last 48 hours: prefer topics trending in several countries at once (any language) and big technology stories; at least one technology story. Do not pick a story only because it is big in Arab countries.
 B) Pick the single most important SUDAN story of the last 48 hours from the Sudan headlines.
 C) Pick the single most important SPORTS story of the last 48 hours from the sports headlines (any sport, worldwide).
-Exclude gambling/betting, adult content, hate, partisan propaganda, unverified rumours, private persons and celebrity gossip. Do not repeat these recent topics:
-${recent.map((a) => `- ${a.title}`).join('\n') || '(none)'}
+Exclude gambling/betting, adult content, hate, partisan propaganda, unverified rumours, private persons, weather, sports standings, prayer times and celebrity gossip. NEVER repeat any of these recent topics or events (even with a different title or angle):
+${recent.slice(0, 60).map((a) => `- ${a.title}${a.topic ? ` [${a.topic}]` : ''}`).join('\n') || '(none)'}
 
 Google Trends worldwide (country | search | traffic | attached news):
 ${trendLines || '(none)'}
@@ -209,27 +213,44 @@ Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')
   try { await writeTrendArticles(items, list); } catch (e) { log(`  ✗ trend articles: ${e.message}`); }
 }
 
-// A complete article for every trending topic (the "Now" ticker opens it): written once per topic from real sources, kept 14 days.
-function trendSlug(term) { return `${slugify(term) || 'trend'}-${hash(String(term).toLowerCase(), 4)}`; }
+// A complete article for every trending topic (the "Now" ticker opens it): written once per topic from real sources, kept 7 days.
+function trendSlug(term) { return `${slugify(term) || 'trend'}-${hash(normText(term) || String(term).toLowerCase(), 4)}`; }
 async function writeTrendArticles(items, groups) {
   const TA_DIR = path.join(DATA, 'trend-articles');
   fs.mkdirSync(TA_DIR, { recursive: true });
   for (const f of fs.readdirSync(TA_DIR)) {
-    const a = readJson(path.join(TA_DIR, f), {});
-    if (Date.now() - new Date(a.date || 0) > 14 * 864e5) fs.rmSync(path.join(TA_DIR, f));
+    const fp = path.join(TA_DIR, f);
+    const a = readJson(fp, {});
+    if (Date.now() - new Date(a.date || 0) > 10 * 864e5 || isNoiseTrendTerm(a.term)) fs.rmSync(fp, { force: true });
   }
+  const existingTrends = fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)).filter(Boolean);
+  const existingArticles = listArticles().filter((a) => Date.now() - new Date(a.published || a.date) < 14 * 864e5);
   const MAX = Number(args.includes('--trend-articles') ? args[args.indexOf('--trend-articles') + 1] : cfg.trendArticlesPerRun || 8);
   const pics = new Map(allTrends.filter((t) => t.picture).map((t) => [t.title.toLowerCase(), t.picture]));
   let n = 0;
   for (const t of items) {
+    if (isNoiseTrendTerm(t.term)) continue;
     const slug = trendSlug(t.term), file = path.join(TA_DIR, `${slug}.json`);
-    if (fs.existsSync(file)) { const a = readJson(file, {}); writeJson(file, { ...a, countries: t.countries, why: t.why, summary: t.summary || a.summary }); continue; }
+    if (fs.existsSync(file)) continue;   // already covered — never overwrite or bump an old trend article
+    const tNorm = normText(t.term);
+    const tTok = textTokens(t.term + ' ' + (t.why?.en || ''));
+    const alreadyCovered = existingTrends.some((ex) => normText(ex.term) === tNorm || (tTok.size >= 2 && tokenJaccard(tTok, textTokens((ex.term || '') + ' ' + (ex.title?.en || ''))) >= 0.60))
+      || existingArticles.some((ex) => findDuplicateArticle({ topic: t.term + ' ' + (t.why?.en || ''), title: t.why?.ar || '' }, [ex], { maxDays: 7 }));
+    if (alreadyCovered) { log(`  · trend skipped (already covered): ${t.term}`); continue; }
     if (n >= MAX) continue;
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
     const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 4);
     if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text });
     if (!sources.length) { log('    · no readable source — skipped'); continue; }
+    // Cross-language duplicate guard via shared source URLs before calling Gemini
+    const srcKeys = new Set(sources.map((s) => canonicalUrlKey(s.url)).filter(Boolean));
+    const dupBySrc = existingTrends.find((ex) => {
+      const exKeys = new Set((ex.sources || []).map((s) => canonicalUrlKey(s.url)).filter(Boolean));
+      let hit = 0; for (const u of srcKeys) if (exKeys.has(u)) hit++;
+      return hit >= 2;
+    });
+    if (dupBySrc) { log(`    · trend skipped (same sources as ${dupBySrc.slug})`); continue; }
     try {
       const { out: a } = await gemini(`You are a senior journalist at RAHAMTALLAH, a news site read in Arabic, English and French.
 People in ${t.countries.join(', ')} are searching for "${t.term}" right now. News line: ${t.why?.en || ''}
@@ -269,8 +290,12 @@ let written = 0;
 const queue = [...(pick.stories || []).slice(0, WANT), ...(pick.sudan?.topic ? [{ ...pick.sudan, category: 'sudan' }] : []), ...(pick.sports?.topic ? [{ ...pick.sports, category: 'sports' }] : [])];
 for (const [i, s] of queue.entries()) {
   log(`2/3 [${i + 1}] ${s.topic}`);
+  const preDup = findDuplicateArticle({ topic: s.topic, query: s.query }, listArticles(), { maxDays: 10 });
+  if (preDup) { log(`  · skipped duplicate before fetching (${preDup.reason}): ${preDup.article.slug}`); continue; }
   const sources = await gatherSources(s);
   if (sources.length < MIN_SOURCES) { log(`  ✗ only ${sources.length} publishers could be read — story skipped (needs ${MIN_SOURCES})`); continue; }
+  const srcDup = findDuplicateArticle({ topic: s.topic, sources }, listArticles(), { maxDays: 10 });
+  if (srcDup) { log(`  · skipped duplicate by sources (${srcDup.reason}): ${srcDup.article.slug}`); continue; }
   try {
     const { out: a, model } = await gemini(`You are a senior analyst at RAHAMTALLAH. Below are ${sources.length} articles from different publishers about: "${s.topic}".
 Write an ORIGINAL Arabic analysis for Arab readers. Rules:

@@ -1,11 +1,13 @@
 // Today's trending topics: Google Trends (per country), Wikipedia most read, Hacker News, new GitHub projects.
 import path from 'node:path';
-import { DATA, config, fetchText, fetchJson, parseFeed, xmlTag, readJson, writeJson, clip, decode, stripHtml, safeUrl } from './lib.mjs';
+import { DATA, config, fetchText, fetchJson, parseFeed, xmlTag, readJson, writeJson, clip, decode, stripHtml, safeUrl, isNoiseTrendTerm } from './lib.mjs';
 
 const cfg = config();
 const file = path.join(DATA, 'trends.json');
 const prev = readJson(file, {});
-const out = { updated: new Date().toISOString(), google: {}, wiki: {}, hn: [], github: [] };
+const nowIso = new Date().toISOString();
+const out = { updated: nowIso, google: {}, googleFetched: {}, wiki: {}, hn: [], github: [] };
+const STALE_MS = 24 * 3600e3;
 
 async function google(geo) {
   const xml = await fetchText(`https://trends.google.com/trending/rss?geo=${geo}`);
@@ -15,7 +17,8 @@ async function google(geo) {
     news: safeUrl(decode(xmlTag(it.raw, 'ht:news_item_url'))),
     newsTitle: clip(stripHtml(xmlTag(it.raw, 'ht:news_item_title')), 140),
     picture: safeUrl(decode(xmlTag(it.raw, 'ht:picture'))),
-  })).filter((x) => x.title);
+    pubDate: it.date && !isNaN(new Date(it.date)) ? new Date(it.date).toISOString() : '',
+  })).filter((x) => x.title && !isNoiseTrendTerm(x.title));
 }
 
 async function wiki(lang) {
@@ -51,11 +54,20 @@ const jobs = [
 for (const [kind, key, fn] of jobs) {
   try {
     const v = await fn();
-    if (key) out[kind][key] = v; else out[kind] = v;
+    if (key) {
+      out[kind][key] = v;
+      if (kind === 'google') out.googleFetched[key] = nowIso;
+    } else out[kind] = v;
     console.log(`✓ ${kind}${key ? ':' + key : ''}: ${v.length}`);
   } catch (e) {
     console.log(`✗ ${kind}${key ? ':' + key : ''}: ${e.message}`);
-    if (key) out[kind][key] = prev[kind]?.[key] || []; else out[kind] = prev[kind] || [];
+    if (kind === 'google' && key) {
+      const prevAt = prev.googleFetched?.[key] || prev.updated || '';
+      const isFresh = prevAt && (Date.now() - new Date(prevAt).getTime() < STALE_MS);
+      out.google[key] = isFresh ? (prev.google?.[key] || []).filter((x) => !isNoiseTrendTerm(x.title)) : [];
+      if (isFresh && prevAt) out.googleFetched[key] = prevAt;
+    } else if (key) out[kind][key] = prev[kind]?.[key] || [];
+    else out[kind] = prev[kind] || [];
   }
 }
 writeJson(file, out);
