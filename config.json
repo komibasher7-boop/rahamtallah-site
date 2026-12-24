@@ -2,8 +2,8 @@
   "name": "RAHAMTALLAH",
   "tagline": {
     "ar": "الأخبار، الرائج حول العالم",
-    "en": "News, worldwide trends and apps",
-    "fr": "Actualités, tendances mondiales et applications"
+    "en": "News and worldwide trends",
+    "fr": "Actualités et tendances mondiales"
   },
   "baseUrl": "https://rahamtallah.com",
   "domain": "rahamtallah.com",
@@ -247,6 +247,8 @@
   ],
   "storiesPerRun": 3,
   "researchRunsPerDay": 8,
+  "trendArticlesPerDay": 40,
+  "trendKeepDays": 30,
   "researchGapHours": 2.5,
   "minSources": 3,
   "sections": {

@@ -203,6 +203,19 @@ const DEDUPE_STOP = new Set([
 export const NOISE_TREND_RE = /\b(weather|meteo|météo|clima|wetter|hava durumu|cuaca|forecast|standings|posiciones|classifica|classement|points? table|tabella|schedule|fixtures|results?|scores?|prayer times|مواقيت الصلاة|horaires? de prière|lottery|lotto|powerball|mega millions|horoscope|zodiac|tarot)\b/i;
 export const isNoiseTrendTerm = (term) => NOISE_TREND_RE.test(String(term || '').trim());
 
+/** A trend article good enough for search engines and ads: at least 3 different publishers (our editorial policy) and a real text. */
+export const MIN_TREND_SOURCES = 3, MIN_TREND_WORDS = 200;
+const siteOf = (u) => { try { return new URL(u).hostname.replace(/^(www|m|amp)\./, ''); } catch { return ''; } };
+export const publishersOf = (a) => new Set((a?.sources || []).map((s) => siteOf(s.url)).filter(Boolean)).size;
+export const isStrongTrend = (a) => publishersOf(a) >= MIN_TREND_SOURCES && String(a?.body?.ar || '').trim().split(/\s+/).length >= MIN_TREND_WORDS;
+
+/** Remembers the address of a removed page: the site then sends visitors and search engines to `to` instead of a 404. */
+export function rememberMoved(from, to, langs = SITE_LANGS) {
+  const f = path.join(DATA, 'moved.json'), all = readJson(f, {});
+  all[from] = { to, langs: [...new Set(langs)], at: today() };
+  writeJson(f, all);
+}
+
 export function normText(s) {
   return String(s || '').toLowerCase()
     .replace(/[\u064B-\u065F\u0670]/g, '')

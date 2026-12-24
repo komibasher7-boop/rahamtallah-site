@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, MIN_TREND_WORDS } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -213,7 +213,7 @@ Return JSON: {"trends":[{"term":"exact search term","category":"${CATS.join('|')
   try { await writeTrendArticles(items, list); } catch (e) { log(`  ✗ trend articles: ${e.message}`); }
 }
 
-// A complete article for every trending topic (the "Now" ticker opens it): written once per topic from real sources, kept 7 days.
+// A complete article for every trending topic (the "Now" ticker opens it): written once per topic from real sources, kept a month.
 function trendSlug(term) { return `${slugify(term) || 'trend'}-${hash(normText(term) || String(term).toLowerCase(), 4)}`; }
 async function writeTrendArticles(items, groups) {
   const TA_DIR = path.join(DATA, 'trend-articles');
@@ -221,13 +221,21 @@ async function writeTrendArticles(items, groups) {
   for (const f of fs.readdirSync(TA_DIR)) {
     const fp = path.join(TA_DIR, f);
     const a = readJson(fp, {});
-    if (Date.now() - new Date(a.date || 0) > 10 * 864e5 || isNoiseTrendTerm(a.term)) fs.rmSync(fp, { force: true });
+    // good articles stay a month, weak ones 10 days; the old address then leads to the trends page (never a 404)
+    if (!a.slug || !(Date.now() - new Date(a.date || 0) > (isStrongTrend(a) ? cfg.trendKeepDays || 30 : 10) * 864e5 || isNoiseTrendTerm(a.term))) continue;
+    rememberMoved(`trends/${a.slug}/`, 'trends/', Object.keys(a.body || {}).filter((l) => a.body[l] && a.title?.[l]));
+    for (const p of a.photos || []) if (p.name?.en) rememberMoved(`topics/${slugify(p.name.en)}/`, 'news/');   // only used if that person's page disappears too
+    fs.rmSync(fp, { force: true });
   }
   const existingTrends = fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)).filter(Boolean);
   const existingArticles = listArticles().filter((a) => Date.now() - new Date(a.published || a.date) < 14 * 864e5);
   const MAX = Number(args.includes('--trend-articles') ? args[args.indexOf('--trend-articles') + 1] : cfg.trendArticlesPerRun || 8);
   const pics = new Map(allTrends.filter((t) => t.picture).map((t) => [t.title.toLowerCase(), t.picture]));
   let n = 0;
+  // quality before quantity: a daily limit, then at least 3 readable publishers per article
+  const perDay = cfg.trendArticlesPerDay || 40, day = new Date().toISOString().slice(0, 10);
+  const doneToday = existingTrends.filter((a) => String(a.date).startsWith(day)).length;
+  if (doneToday >= perDay) { log(`  · daily limit of trend articles reached (${doneToday}/${perDay})`); return; }
   for (const t of items) {
     if (isNoiseTrendTerm(t.term)) continue;
     const slug = trendSlug(t.term), file = path.join(TA_DIR, `${slug}.json`);
@@ -237,12 +245,12 @@ async function writeTrendArticles(items, groups) {
     const alreadyCovered = existingTrends.some((ex) => normText(ex.term) === tNorm || (tTok.size >= 2 && tokenJaccard(tTok, textTokens((ex.term || '') + ' ' + (ex.title?.en || ''))) >= 0.60))
       || existingArticles.some((ex) => findDuplicateArticle({ topic: t.term + ' ' + (t.why?.en || ''), title: t.why?.ar || '' }, [ex], { maxDays: 7 }));
     if (alreadyCovered) { log(`  · trend skipped (already covered): ${t.term}`); continue; }
-    if (n >= MAX) continue;
+    if (n >= MAX || doneToday + n >= perDay) continue;
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
-    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 4);
+    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 5);
     if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text });
-    if (!sources.length) { log('    · no readable source — skipped'); continue; }
+    if (publishersOf({ sources }) < MIN_TREND_SOURCES) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${MIN_TREND_SOURCES})`); continue; }
     // Cross-language duplicate guard via shared source URLs before calling Gemini
     const srcKeys = new Set(sources.map((s) => canonicalUrlKey(s.url)).filter(Boolean));
     const dupBySrc = existingTrends.find((ex) => {
@@ -264,12 +272,14 @@ ${SUBJECT_RULES}
 
 ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 3000)}`).join('\n\n')}`);
       const body = a.body || {};
-      if (String(body.ar || '').length < 900 || !a.title?.ar) throw new Error('article too short');
+      if (String(body.ar || '').trim().split(/\s+/).length < MIN_TREND_WORDS || !a.title?.ar) throw new Error('article too short');
+      const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
+      if (used.length && publishersOf({ sources: used }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
       writeJson(file, {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
         title: a.title, description: a.description || {}, key_points: a.key_points || {}, body,
-        sources: (Array.isArray(a.used_sources) && a.used_sources.length ? sources.filter((_, i) => a.used_sources.map(Number).includes(i + 1)) : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher })),
+        sources: (used.length ? used : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher })),
         image: pics.get(t.term.toLowerCase()) || '', news: t.news || '',
       });
       n++;
