@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-24T09:37:46.636Z",
+  "updated": "2026-12-24T09:58:31.023Z",
   "items": [
+    {
+      "id": "74177f15",
+      "title": "T-Mobile’s own app is warning some customers against switching to its new T-Mix plans",
+      "link": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
+      "source": "Android Authority",
+      "lang": "en",
+      "summary": "T-Life told one customer \"We don't recommend this plan for you,\" citing the promotions they could lose.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/t-mobile-logo-pixel-hero-3-scaled.jpg",
+      "date": "2026-12-24T09:48:35.000Z"
+    },
+    {
+      "id": "13db8f99",
+      "title": "T-Mobile confirms its app advises against T-Mix if it thinks you’re already on the best plan",
+      "link": "https://www.androidauthority.com/t-mobile-t-mix-t-life-warning-statement-3749745/",
+      "source": "Android Authority",
+      "lang": "en",
+      "summary": "The carrier tells us the T-Life warning isn't new, and explains when you can keep your phone promotions.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/t-mobile-logo-pixel-hero-1-scaled.jpg",
+      "date": "2026-12-24T09:45:05.000Z"
+    },
+    {
+      "id": "e7ee9d9c",
+      "title": "Vous n'arrivez pas à emballer vos cadeaux ? Ce site vous fait des tutos sur mesure",
+      "link": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
+      "source": "Numerama",
+      "lang": "fr",
+      "summary": "Un ballon, une peluche ou un camion à emballer avant ce soir ? Wrap Math, un site créé avec Muse, l'agent IA de Meta, calcule la quantité de papier à découper et vous guide étape par étape.",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/wrap-math-une.jpg?resize=1200,675&key=b0c6f3d1",
+      "date": "2026-12-24T09:43:00.000Z"
+    },
+    {
+      "id": "d4870851",
+      "title": "Nouvelle alerte de cybersécurité à Beauvau : le ministère de l’Intérieur suspend l’accès aux mails sur les téléphones professionnels de ses agents après des « connexions…",
+      "link": "https://www.numerama.com/cyberguerre/2407915-nouvelle-alerte-de-cybersecurite-a-beauvau-le-ministere-de-linterieur-suspend-lacces-aux-mails-sur-les-telephones-professionnels-de-ses-agents-apres-des-connexions-malveillantes.html",
+      "source": "Numerama",
+      "lang": "fr",
+      "summary": "Le ministère de l'Intérieur a suspendu le système qui gère les téléphones professionnels de ses agents, après la découverte de connexions malveillantes. Dans une alerte interne consultée par Numerama, il leur demande de se rabattre sur Tchap et Olvid.",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2016/11/place-beauvau.jpg?resize=1200,675&key=677a0da3",
+      "date": "2026-12-24T09:39:09.000Z"
+    },
     {
       "id": "4e338320",
       "title": "0 pays sur 27 : l’identité numérique européenne devait arriver aujourd’hui, personne n’est prêt",
@@ -10,6 +50,16 @@
       "summary": "Chaque pays de l'Union européenne devait proposer un portefeuille d'identité numérique au plus tard ce 24 décembre. Aucun n'y est parvenu, même si la France fait partie des plus avancés.",
       "image": "https://www.01net.com/app/uploads/2026/12/eu-digital-identity-wallet-1344x896.jpg",
       "date": "2026-12-24T09:32:12.000Z"
+    },
+    {
+      "id": "c948b535",
+      "title": "Tesla makes its first Cybercab delivery to an external customer",
+      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "Tesla delivered its first Cybercab for personal use, a bit more than a month after it started taking orders.",
+      "image": "https://www.engadget.com/img/gallery/tesla-makes-its-first-cybercab-delivery-to-an-external-customer/l-intro-1798104342.jpg",
+      "date": "2026-12-24T09:29:46.000Z"
     },
     {
       "id": "fb0f4be4",
@@ -1462,16 +1512,6 @@
       "date": "2026-12-23T09:01:01.000Z"
     },
     {
-      "id": "74177f15",
-      "title": "T-Mobile’s own app is warning some customers against switching to its new T-Mix plans",
-      "link": "https://www.androidauthority.com/t-mobile-t-life-app-t-mix-plan-warning-3749529/",
-      "source": "Android Authority",
-      "lang": "en",
-      "summary": "T-Life told one customer \"We don't recommend this plan for you,\" citing the promotions they could lose.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2025/10/t-mobile-logo-pixel-hero-3-scaled.jpg",
-      "date": "2026-12-23T09:00:35.000Z"
-    },
-    {
       "id": "1523d2bc",
       "title": "PS2 emulator ARMSX2 now lets you load an entire game into your Android device’s RAM",
       "link": "https://www.androidauthority.com/armsx2-ps2-emulator-copy-game-to-ram-3749532/",
@@ -1560,46 +1600,6 @@
       "summary": "تعتزم إنفيديا الاحتفاظ بملكية المعدات حين يكتنف الغموض وجهتها النهائية. ويرى جنسن هوانغ أن تأجيرها قد يخفّض رأس المال اللازم لتجهيز مراكز البيانات ويمنح الشركة إيرادات متكررة. نُشر المقال إنفيديا تعتزم تأجير بعض أنظمة الذكاء الاصطناعي لتتبّع رقاقاتها أولًا…",
       "image": "",
       "date": "2026-12-23T07:30:37.000Z"
-    },
-    {
-      "id": "dbaa2a26",
-      "title": "Grammarly agrees to pay up to $3.5 million to settle lawsuit over 'expert review' AI tool",
-      "link": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "Grammarly and its parent company Superhuman are paying between $3 million and $3.5 million to settle the class-action lawsuit.",
-      "image": "https://www.engadget.com/img/gallery/grammarly-agrees-to-pay-up-to-3-5-million-to-settle-lawsuit-over-expert-review-ai-tool/l-intro-1798009739.jpg",
-      "date": "2026-12-23T07:12:08.000Z"
-    },
-    {
-      "id": "9d66fed3",
-      "title": "Hollow Knight: Silksong va avoir une deuxième extension gratuite en 2027",
-      "link": "https://www.numerama.com/pop-culture/2406883-hollow-knight-silksong-va-avoir-une-deuxieme-extension-gratuite-en-2027.html",
-      "source": "Numerama",
-      "lang": "fr",
-      "summary": "Team Cherry termine l'année 2026 en officialisant une nouvelle extension pour Hollow Knight: Silksong. Intitulée Steelslayer, elle sera gratuite pour tout le monde.",
-      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/capture-decran-2026-12-23-a-080618.png?resize=1200,675&key=ddba6e85",
-      "date": "2026-12-23T07:11:03.000Z"
-    },
-    {
-      "id": "b062162d",
-      "title": "سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة",
-      "link": "https://aitnews.com/2026/12/23/%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%b3%d8%b7%d9%88%d8%b9-%d9%84%d9%88%d8%ad%d8%a7%d8%aa-%d8%a7%d9%84%d8%aa%d9%84%d9%81%d8%a7%d8%b2/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "تضيف سامسونج ديسبلاي قياس 83 بوصة إلى لوحات QD-OLED، وتبدأ إنتاج الجيل الجديد في يناير تمهيدًا لطرح أجهزة التلفاز المزوّدة به في النصف الأول من 2027. نُشر المقال سامسونج ديسبلاي ترفع ذروة سطوع لوحات QD-OLED إلى 5200 شمعة أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-23T07:10:09.000Z"
-    },
-    {
-      "id": "628a2835",
-      "title": "سبيس إكس تستعيد مرحلتَي «ستارشيب» في رحلة واحدة للمرة الأولى",
-      "link": "https://aitnews.com/2026/12/23/%d8%a7%d8%b3%d8%aa%d8%b9%d8%a7%d8%af%d8%a9-%d9%85%d8%b1%d8%ad%d9%84%d8%aa%d9%8a-%d8%b3%d8%aa%d8%a7%d8%b1%d8%b4%d9%8a%d8%a8/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "عاد معزّز «سوبر هيفي» بعد ست دقائق ونصف من الإقلاع، وبعد 14 دورة حول الأرض لحقت به «شيب 43». وتعتزم سبيس إكس إطلاق المرحلتين مجددًا. نُشر المقال سبيس إكس تستعيد مرحلتَي «ستارشيب» في رحلة واحدة للمرة الأولى أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-23T07:01:31.000Z"
     }
   ]
 }
