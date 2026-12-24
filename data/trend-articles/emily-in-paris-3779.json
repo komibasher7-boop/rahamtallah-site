@@ -85,6 +85,41 @@
       "publisher": "What's on Netflix"
     }
   ],
-  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2wP6aULleCs-U8ZLQ6ycHNfbvh92oxImdIDU4fCo5glGwpog0m83x6UiE6bs",
-  "news": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl"
+  "image": "assets/photos/6c44e114da9ca9-w9502.webp",
+  "news": "https://www.cnn.com/2026/12/23/business/emily-in-paris-tourism-europe-intl",
+  "photo_checked": "2026-12-24T06:41:05.481Z",
+  "photos": [
+    {
+      "file": "assets/photos/6c44e114da9ca9.webp",
+      "wide": "assets/photos/6c44e114da9ca9-w9502.webp",
+      "name": {
+        "en": "Lily Collins",
+        "ar": "ليلي كولينز",
+        "fr": "Lily Collins"
+      },
+      "id": "Q229184",
+      "title": "Lily Collins Emily in Paris.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lily_Collins_Emily_in_Paris.jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/b8cecd9a117bb1.webp",
+      "wide": "assets/photos/b8cecd9a117bb1-w073e.webp",
+      "name": {
+        "en": "Lucas Bravo",
+        "ar": "لوكاس برافو",
+        "fr": "Lucas Bravo"
+      },
+      "id": "Q99460747",
+      "title": "Lucas Bravo Emily in Paris.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Lucas_Bravo_Emily_in_Paris.jpg",
+      "year": 2026
+    }
+  ]
 }
