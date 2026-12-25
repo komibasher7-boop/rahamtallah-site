@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-25T02:22:49.737Z",
+  "updated": "2026-12-25T02:42:33.702Z",
   "items": [
+    {
+      "term": "jake paul",
+      "countries": [
+        "TR",
+        "NG",
+        "MA",
+        "DZ"
+      ],
+      "category": "sports",
+      "news": "https://www.reutersconnect.com/item/believers-attend-christmas-eve-mass-in-montenegro/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk9FUEFMWk1QNA",
+      "why": {
+        "ar": "تغلب دومبي على جيك بول في نزال مثير بعد عملية وزن صاخبة، بينما احتفظت كاميرات بألقابها ضد ماير.",
+        "en": "Doumbe defeated Jake Paul at a chaotic weigh-in event, while Cameron successfully retained her titles against Mayer.",
+        "fr": "Doumbe a vaincu Jake Paul lors d'une pesée chaotique, tandis que Cameron a conservé ses titres face à Mayer."
+      },
+      "summary": {
+        "ar": "شهدت الأجواء الرياضية أحداثاً صاخبة تمثلت في عملية الوزن التي سبقت المواجهة الكبرى بين جيك بول ودومبي. وانتهى النزال بفوز دومبي على جيك بول بعد أداء قوي. وفي السياق ذاته، خاضت كاميرات مواجهة ناجحة دافعت خلالها عن ألقابها ضد منافستها ماير. حظيت هذه الأحداث بمتابعة واسعة من عشاق رياضات القتال حول العالم. وتأتي هذه النتائج لتضيف فصولاً جديدة في مسيرة المقاتلين وتغير ترتيب المنافسات في فئاتهم.",
+        "en": "The sports world witnessed high-intensity action surrounding the bout between Jake Paul and Doumbe. Following a chaotic weigh-in event, Doumbe managed to defeat Paul in the ring. Meanwhile, in another closely watched matchup, Cameron successfully defended her titles against Mayer. These results mark significant developments in the fighters' respective careers. Fans and analysts continue to discuss the outcomes of both high-profile encounters.",
+        "fr": "Le monde du sport a assisté à des moments intenses autour de l'affrontement entre Jake Paul et Doumbe. Suite à une pesée chaotique, Doumbe a réussi à battre Paul sur le ring. Parallèlement, lors d'un autre combat très suivi, Cameron a défendu avec succès ses titres face à Mayer. Ces résultats marquent des tournants importants dans la carrière des athlètes concernés. Les amateurs continuent de commenter les issues de ces duels très médiatisés."
+      }
+    },
+    {
+      "term": "coach",
+      "countries": [
+        "GB",
+        "FR"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o",
+      "why": {
+        "ar": "أنطوني باري سيبقى مدرباً مساعداً لمنتخب إنجلترا بعد إنهاء محادثاته لتولي تدريب إيبسويتش تاون.",
+        "en": "Anthony Barry will remain as England assistant manager after Ipswich Town ended talks to hire him as head coach.",
+        "fr": "Anthony Barry restera entraîneur adjoint de l'Angleterre après l'échec des discussions avec Ipswich Town."
+      },
+      "summary": {
+        "ar": "أعلن نادي إيبسويتش تاون إنهاء محادثاته مع أنطوني باري بشأن تولي منصب المدير الفني الجديد للفريق. وكان باري مدرجاً على قائمة الهيكلة الفنية لخلافة جاري أونيل الذي أقيل مؤخراً من منصبه. وأكدت المصادر أن باري سيبقى في منصبه كمساعد لمدرب المنتخب الإنجليزي توماس توخيل الذي انضم إليه في أكتوبر 2024. ونتيجة لذلك، سيتولى مدرب الفريق الأول سون أيلوكو قيادة إيبسويتش تاون مؤقتاً في مباراته المقبلة. يأتي هذا القرار بينما يعاني الفريق في المركز التاسع عشر بالدوري الممتاز.",
+        "en": "Ipswich Town ended talks to hire Anthony Barry as their new head coach, ensuring he will remain England's assistant manager. Barry had been on a shortlist to replace the sacked Gary O'Neil at Portman Road. Sources indicated that Barry did not feel the move was right for him, while another noted Ipswich dropped their interest after prolonged discussions. Barry will continue working alongside Thomas Tuchel, whom he joined in October 2024. Meanwhile, first-team coach Sone Aluko will temporarily take charge as the club struggles in 19th place in the Premier League.",
+        "fr": "Ipswich Town a mis fin aux discussions avec Anthony Barry pour le poste d'entraîneur principal, confirmant qu'il restera l'adjoint de l'équipe d'Angleterre. Barry figurait sur une liste restreinte pour succéder à Gary O'Neil, limogé de ses fonctions. Des sources ont indiqué que Barry estimait que ce transfert n'était pas adapté pour lui, tandis qu'une autre a affirmé qu'Ipswich avait abandonné son intérêt. Barry continuera ainsi de travailler aux côtés de Thomas Tuchel. En attendant, l'entraîneur de l'équipe première Sone Aluko assurera l'intérim alors que le club occupe la 19e place de Premier League."
+      }
+    },
     {
       "term": "roblox",
       "countries": [
@@ -10,33 +50,52 @@
       "category": "tech",
       "news": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
       "why": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد شركة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باجوسكي بتهمة تضليل الآباء بشأن سلامة الأطفال.",
-        "en": "The US Federal Trade Commission has filed a lawsuit against popular gaming company Roblox and CEO David Baszucki, alleging they misled parents about child safety.",
-        "fr": "La Commission fédérale du commerce des États-Unis a intenté un procès à la société de jeux Roblox et à son PDG David Baszucki, les accusant d'avoir induit les parents en erreur sur la sécurité des enfants."
+        "ar": "رفعت لجنة التجارة الفيدرالية دعوى قضائية ضد شركة روبلوكس بتهمة تضليل أولياء الأمور بشأن سلامة الأطفال.",
+        "en": "The FTC filed a lawsuit against Roblox and its CEO, alleging they misled parents regarding child safety on the platform.",
+        "fr": "La FTC a intenté un procès contre Roblox, l'accusant d'avoir induit les parents en erreur sur la sécurité des enfants."
       },
       "summary": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، بالاشتراك مع ولايتي بنسلفانيا يوتاه، دعوى قضائية في محكمة اتحادية ضد منصة الألعاب عبر الإنترنت \"روبلوكس\" ورئيسها التنفيذي ديفيد باجوسكي. وتزعم الدعوى أن الشركة فشلت في حماية الأطفال والمراهقين من المخاطر والمتحرشين عبر الإنترنت، وقامت بتضليل أولياء الأمور بشأن فعالية أنظمة الأمان والرقابة الأبوية لديها. وتشير الشكوى إلى أن المنصة، التي تضم ملايين المستخدمين النشطين يومياً وتبلغ أعمار بعضهم خمس سنوات، انتهكت قانون حماية خصوصية الأطفال على الإنترنت (COPPA). واعتبرت الهيئة الفيدرالية أن روبلوكس جعلت أدوات الحذف والرقابة صعبة الاستخدام وضللت المستخدمين بشأن مرشحات المحتوى. ولم يصدر تعليق رسمي فوري من الشركة بانتظار مسار التقاضي في المحاكم الفيدرالية.",
-        "en": "The U.S. Federal Trade Commission, alongside Pennsylvania and Utah, filed a federal lawsuit against the online gaming platform Roblox and CEO David Baszucki. The lawsuit alleges that Roblox failed to protect children and teens from online predators while deceiving parents about the effectiveness of its safety and parental control systems. The complaint states that the platform, which serves millions of daily active users including children as young as five, violated the Children's Online Privacy Protection Rule (COPPA). According to the FTC, the company made parental controls and account deletion settings difficult to find while misrepresenting its content filters. The case is now proceeding in a Utah federal court as regulators push for stricter accountability.",
-        "fr": "La Commission fédérale du commerce des États-Unis, ainsi que les États de Pennsylvanie et de l'Utah, a intenté un procès fédéral contre la plateforme de jeux en ligne Roblox et son PDG David Baszucki. La plainte affirme que Roblox n'a pas protège les enfants et les adolescents contre les prédateurs en ligne tout en trompant les parents sur l'efficacité de ses systèmes de sécurité et de contrôle parental. La plateforme, qui compte des millions d'utilisateurs actifs quotidiens dès l'âge de cinq ans, est accusée d'avoir violé la loi sur la protection de la vie privée des enfants en ligne (COPPA). Selon l'agence fédérale, l'entreprise a rendu les paramètres de suppression de compte et de contrôle parental difficiles d'accès tout en dénaturant ses filtres de contenu. L'affaire se poursuit devant un tribunal fédéral de l'Utah alors que les régulateurs exigent une plus grande responsabilité."
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، إلى جانب ولايتي بنسلفانيا ويوتا، دعوى قضائية ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باجوسكي. تتهم الدعوى الشركة بتضليل أولياء الأمور والمستخدمين بشأن تدابير حماية الأطفال وسلامتهم على المنصة. وتشير الدعوى المقدمة في محكمة اتحادية بيوتا إلى فشل روبلوكس في حماية القصر من المخاطر وانتهاك قانون حماية خصوصية الأطفال على الإنترنت. وتواجه الشركة اتهامات بصعوبة العثور على أدوات الرقابة الأبوية وإعدادات حذف الحساب. وتأتي هذه التطورات وسط انتشار واسع للمنصة التي تضم ملايين المستخدمين النشطين يومياً.",
+        "en": "The Federal Trade Commission, along with the states of Pennsylvania and Utah, has filed a lawsuit against popular gaming platform Roblox and its CEO David Baszucki. The legal action alleges that Roblox misled parents and users regarding safety protections and failed to protect children from online predators. Filed in a Utah federal court, the lawsuit claims the company violated the Children's Online Privacy Protection Rule and state laws. According to the FTC, the platform made parental controls and account deletion settings overly difficult to find and use. This scrutiny comes as the platform maintains a massive user base of millions of daily active players.",
+        "fr": "La Commission fédérale du commerce américaine, ainsi que les États de Pennsylvanie et de l'Utah, ont intenté un procès contre la plateforme de jeux Roblox et son PDG David Baszucki. L'action en justice accuse l'entreprise d'avoir induit les parents en erreur concernant les mesures de sécurité et de ne pas avoir protégé les mineurs contre les prédateurs en ligne. Déposée dans un tribunal fédéral de l'Utah, la plainte affirme que Roblox a violé les lois sur la protection de la vie privée des enfants en ligne. La FTC soutient que les contrôles parentaux et les paramètres de suppression de compte étaient difficiles à trouver et à utiliser. Cette affaire survient alors que la plateforme compte des millions d'utilisateurs actifs quotidiens."
       }
     },
     {
-      "term": "jake paul vs cedric doumbe",
+      "term": "eagles – texans",
       "countries": [
-        "NG",
-        "DZ"
+        "DE",
+        "FR"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
+      "news": "https://www.houstontexans.com/news/houston-texans-at-philadelphia-eagles-on-thursday-night-football-how-to-watch-listen-live-stream",
       "why": {
-        "ar": "اشتبك بطل الكيك بوكسينغ الفرنسي سيدريك دومبي مع اليوتيوبر المبرز جيك بول خلال عملية الوزن الرسمية لقمة الملاكمة المرتقبة في دبي.",
-        "en": "French kickboxing champion Cedric Doumbe charged at YouTuber-turned-boxer Jake Paul during a chaotic and heated ceremonial weigh-in in Dubai.",
-        "fr": "Le champion français de kickboxing Cédric Doumbé a foncé sur le boxeur et vidéaste Jake Paul lors d'une pesée officielle chaotique à Dubaï."
+        "ar": "يواجه هيوستن تكسانز فريق فيلادلفيا إيجلز في مباراة حاسمة ضمن منافسات دوري كرة القدم الأمريكية.",
+        "en": "The Houston Texans face the Philadelphia Eagles in a crucial matchup during Thursday Night Football.",
+        "fr": "Les Houston Texans affronteront les Philadelphia Eagles lors d'un match crucial de football américain."
       },
       "summary": {
-        "ar": "شهدت العاصمة الاماراتية دبي أجواء مشحونة خلال عملية الوزن الرسمية التي سبقت مواجهة الملاكمة المرتقبة في وزن الكروزر بين اليوتيوبر الأمريكي جيك بول ومنافسه الفرنسي سيدريك دومبي. وبعد نجاح الثنائي في بلوغ الوزن المطلوب، أقدم بول على دفع دومبي خلال الوقفة النهائية أمام وسائل الإعلام، مما دفع المقاتل الفرنسي لمحاولة الهجوم عليه وسط فوضى عارمة. وتدخل رجال الأمن فوراً للفصل بين الطرفين وإبعاد دومبي عن المسرح لتفادي تفاقم الشجار. وتأتي هذه المواجهة المقررة من ثماني جولات في ليلة عيد الميلاد لتشكل أول نزال لبول منذ تعرضه لكسر في الفك وهزيمته أمام أنطوني جوشوا، بينما يمتلك دومبي سجلاً حافلاً في الفنون القتالية المختلطة والكيك بوكسينغ مع نزال احترافي وحيد في الملاكمة.",
-        "en": "A heated ceremonial weigh-in in Dubai descended into chaos ahead of the cruiserweight boxing match between American YouTuber-turned-boxer Jake Paul and French kickboxing champion Cedric Doumbe. After both athletes successfully made the weight limit, Paul shoved Doumbe during their final face-off, prompting the Frenchman to charge at his opponent. Security personnel quickly intervened to separate the fighters and escort Doumbe off the stage amid the melee. The eight-round bout, scheduled for Christmas Eve, marks Paul's first return to the ring since suffering a broken jaw and a defeat against Anthony Joshua, while Doumbe enters the ring looking to make a massive statement in professional boxing after dominating kickboxing and mixed martial arts.",
-        "fr": "Une pesée officielle tendue à Dubaï a dégénéré en chaos avant le combat de boxe dans la catégorie des poids lourds-légers entre le vidéaste américain Jake Paul et le champion français de kickboxing Cédric Doumbé. Après avoir tous deux validé la limite de poids, Paul a poussé Doumbé lors de leur ultime face-à-face, incitant le Français à charger son adversaire. Les agents de sécurité sont intervenus rapidement pour séparer les combattants et escorter Doumbé hors de la scène au milieu de la bousculade. Prévu pour la veille de Noël, ce combat en huit rounds marque le premier retour sur le ring de Paul depuis sa fracture de la mâchoire et sa défaite contre Anthony Joshua, tandis que Doumbé cherche à marquer les esprits dans la boxe anglaise après une carrière illustre en kickboxing et en arts martiaux mixtes."
+        "ar": "يلتقي فريق هيوستن تكسانز مع نظيره فيلادلفيا إيجلز في مواجهة مرتقبة ضمن منافسات الأسبوع السادس عشر من دوري كرة القدم الأمريكية. ويدخل الفريقان المباراة بعد سلسلة من النتائج السلبية تمثلت في ثلاث هزائم متتالية لكل منهما. وتتيح شبكات البث المحلية والرقمية تغطية واسعة للمباراة مع توفير تعليق باللغتين الإنجليزية والإسبانية. ويترقب المشجعون معرفة ما إذا كان أي من الفريقين سيتمكن من استعادة مستواه المعهود وتصحيح مساره. وتعتبر هذه المواجهة محطة مهمة لتحديد شكل المنافسة في هذه المرحلة من الموسم.",
+        "en": "The Houston Texans and the Philadelphia Eagles are set to square off in a high-stakes Week 16 matchup on Thursday Night Football. Both teams enter the contest looking to reverse their recent fortunes after experiencing three consecutive losses. Local and digital platforms are providing extensive broadcast coverage, including specialized radio broadcasts in both English and Spanish. Fans are keenly watching to see if either squad can break their slump and salvage momentum. The game serves as a critical test for both franchises as the season progresses toward its climax.",
+        "fr": "Les Houston Texans s'apprêtent à affronter les Philadelphia Eagles lors d'un match de la semaine 16 de la NFL. Les deux équipes aborden cette rencontre dans l'optique de redresser la barre après avoir enchaîné trois défaites consécutives. Des options de diffusion locale et numérique offrent une couverture complète, incluant des commentaires en anglais et en espagnol. Les supporters suivent de près cette confrontation pour voir quelle équipe parviendra à enrayer sa mauvaise passe. Ce match constitue un test crucial pour les deux formations dans cette dernière ligne droite de la saison."
+      }
+    },
+    {
+      "term": "ترتيب الدوري المصري",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.annahar.com/sports/football/378124/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7",
+      "why": {
+        "ar": "حافظ بيراميدز على صدارة الدوري المصري الممتاز بفارق النقاط بعد تعادل الأهلي المثير مع سيراميكا كليوباترا.",
+        "en": "Pyramids maintained their lead in the Egyptian Premier League following Al Ahly's dramatic draw against Ceramica Cleopatra.",
+        "fr": "Pyramids a conservé la tête du championnat égyptien après le match nul dramatique d'Al Ahly contre Ceramica Cleopatra."
+      },
+      "summary": {
+        "ar": "شهد جدول ترتيب الدوري المصري الممتاز تطورات جديدة بعد تعادل الأهلي مع سيراميكا كليوباترا بنتيجة هدفين لكل منهما في الجولة الثانية عشرة. وبهذه النتيجة، نجح بيراميدز في توسيع الفارق في صدارة الترتيب مبتعداً عن الأهلي بفارق سبع نقاط وعن الزمالك بفارق عشر نقاط. وكان سيراميكا كليوباترا متقدماً بهدفين في الشوط الأول قبل أن يحرز أشرف بن شرقي هدفي التعادل للأهلي في الشوط الثاني. وأثارت المباراة نقاشات واسعة حول حظوظ الفرق المنافسة في حجز مراكز متقدمة بالبطولة. وتستمر المنافسة قوية بين أندية المقدمة مع تووالي جولات المسابقة.",
+        "en": "The Egyptian Premier League standings saw significant shifts after Al Ahly secured a dramatic 2-2 draw against Ceramica Cleopatra in Week 12. Following this result, Pyramids extended their lead at the top of the table, pulling seven points ahead of Al Ahly and ten points ahead of Zamalek. Ceramica had initially taken a two-goal lead in the first half before Al Ahly's Ashraf Bencharki scored twice to equalize. The encounter generated extensive discussions regarding the title race and the positioning of top contenders. Competition remains fierce as teams battle through the middle stages of the domestic season.",
+        "fr": "Le classement du championnat égyptien a connu des évolutions notables suite au match nul 2-2 concédé par Al Ahly face à Ceramica Cleopatra lors de la 12e journée. Grâce à ce résultat, Pyramids a consolidé sa place en tête du classement, creusant l'écart avec Al Ahly et Zamalek. Ceramica menait pourtant de deux buts en première mi-temps avant qu'Ashraf Bencharki n'égalise pour Al Ahly grâce à un doublé. Cette rencontre a relancé les débats sur la course au titre et la hiérarchie en haut de tableau. La lutte reste acharnée entre les prétendants au fil des journées."
       }
     },
     {
@@ -48,14 +107,33 @@
       "category": "sports",
       "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%8A%D8%B1%D9%81%D8%B6-%D9%87%D8%AF%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D9%8A%D9%8F%D9%86%D9%87%D9%8A-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%D8%A8%D9%80-%D8%B1%D9%8A%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AF%D8%A7-%D8%BA%D9%8A%D8%B1-%D9%85%D9%83%D8%AA%D9%85%D9%84%D8%A9/blt544b80d7cdb6d22e",
       "why": {
-        "ar": "تعادل النادي الأهلي إيجابياً بنتيجة 2-2 مع سيراميكا كليوباترا بعد ريمونتادا قادها المغربي أشرف بن شرقي ضمن منافسات الدوري المصري الممتاز.",
-        "en": "Al Ahly secured a dramatic 2-2 comeback draw against Ceramica Cleopatra, led by two goals from Moroccan winger Achraf Bencharki in the Egyptian Premier League.",
-        "fr": "Al Ahly a arraché un match nul spectaculaire de 2-2 contre Ceramica Cleopatra, grâce à un doublé de l'ailier marocain Achraf Bencharki en Championnat d'Égypte."
+        "ar": "تعادل الأهلي مع سيراميكا كليوباترا بهدفين لكل فريق في الدوري المصري بعد ريمونتادا قوية بالشوط الثاني.",
+        "en": "Al Ahly drew 2-2 with Ceramica Cleopatra in the Egyptian Premier League following a strong second-half comeback.",
+        "fr": "Al Ahly a fait match nul 2-2 contre Ceramica Cleopatra en championnat égyptien après une belle remontée en seconde période."
       },
       "summary": {
-        "ar": "فشل النادي الأهلي في استغلال تعثر منافسيه ليتوقف قطار انتصاراته بعد تعادله المثير بهدفين لمثلهما أمام سيراميكا كليوباترا على ملعب المقاولون العرب في الجولة الثانية عشرة من الدوري المصري الممتاز. وبدأ سيراميكا اللقاء بقوة وسيطر على مجريات الشوط الأول ليخرج متقدماً بهدفين سجلهما المهاجم السلوفيني نيتس غراديشار في الدقيقتين 24 و29. وفي الشوط الثاني، انتفض الأهلي بقيادة النجم المغربي أشرف بن شرقي الذي أحرز هدف تقليص الفارق في الدقيقة 51 قبل أن يضيف هدف التعادل الثمين في الدقيقة 70 بتسديدة قوية من زاوية ضيقة. وشهدت الدقائق الأخيرة من اللقاء توتراً واشتباكات بين بعض اللاعبين أدت إلى تدخل الحكام وإشهار البطاقات الملونة، ليقتسم الفريقان نقاط المباراة ويواصل الأهلي سعيه في صدارة جدول الترتيب.",
-        "en": "Al Ahly was held to a dramatic 2-2 draw by Ceramica Cleopatra at the Arab Contractors Stadium during the twelfth round of the Egyptian Premier League. Ceramica dominated the first half, taking a comfortable two-goal lead courtesy of Slovenian striker Nits Gradisar in the 24th and 29th minutes. In the second half, Al Ahly staged a strong comeback spearheaded by Moroccan winger Achraf Bencharki, who scored in the 51st minute and followed up with an equalizer in the 70th minute with a powerful strike from a tight angle. The closing moments of the match saw heightened tensions and on-field altercations between players, resulting in disciplinary action from the referee. Both teams ultimately shared the points as Al Ahly's winning streak came to an end in the domestic league.",
-        "fr": "Al Ahly a concédé un match nul haletant de 2-2 face à Ceramica Cleopatra au stade des Entrepreneurs arabes lors de la douzième journée du Championnat d'Égypte. Ceramica a dominé la première mi-temps, prenant une avance de deux buts grâce à l'attaquant slovène Nits Gradisar aux 24e et 29e minutes. En seconde période, Al Ahly a orchestré une remontée spectaculaire menée par l'ailier marocain Achraf Bencharki, qui a réduit l'écart à la 51e minute avant d'égaliser à la 70e minute d'une frappe puissante dans un angle fermé. Les derniers instants du match ont été marqués par des tensions et des échauffourées entre joueurs, entraînant des sanctions arbitrales. Les deux équipes se sont finalement partagées les points, mettant fin à la série de victoires d'Al Ahly dans la compétition nationale."
+        "ar": "تعادل النادي الأهلي مع سيراميكا كليوباترا بنتيجة 2-2 في المباراة التي أقيمت على ملعب المقاولون العرب ضمن الجولة الثانية عشرة من الدوري المصري. أنهى سيراميكا الشوط الأول متقدماً بهدفين سجلهما السلوفيني نيتس غراديشار في الدقيقتين 24 و29. وفي الشوط الثاني، انتفض الأهلي ونجح المغربي أشرف بن شرقي في تسجيل هدفي التعادل في الدقيقتين 51 و70. وشهدت الدقائق الأخيرة توتراً واشتباكات أدت إلى حالات طرد بين اللاعبين. ورغم محاولات الفريقين خطف الفوز، انتهت المواجهة بتقاسم النقاط.",
+        "en": "Al Ahly played out a 2-2 draw against Ceramica Cleopatra at the Arab Contractors Stadium during the 12th round of the Egyptian Premier League. Ceramica dominated the first half, taking a two-goal lead through Slovenian forward Nits Gradisar in the 24th and 29th minutes. In the second half, Al Ahly mounted a comeback as Moroccan winger Ashraf Bencharki scored two goals in the 51st and 70th minutes to level the score. The match's closing moments saw heightened tensions and red cards following an on-field altercation between players. Both teams ultimately had to settle for a point each after failing to find a late winner.",
+        "fr": "Al Ahly a concédé un match nul 2-2 face à Ceramica Cleopatra au stade des Entrepreneurs arabes lors de la 12e journée du championnat égyptien. Ceramica a dominé la première mi-temps, prenant une avance de deux buts grâce à l'attaquant slovène Nits Gradisar aux 24e et 27e minutes. En seconde période, Al Ahly a réagi et l'ailier marocain Ashraf Bencharki a inscrit un doublé aux 51e et 70e minutes pour égaliser. La fin de rencontre a été marquée par des tensions et des cartons rouges à la suite d'un accrochage entre joueurs. Les deux formations ont ainsi partagé les points au terme d'un duel animé."
+      }
+    },
+    {
+      "term": "christmas",
+      "countries": [
+        "GB",
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "why": {
+        "ar": "واصل العاملون في قطاع الصحة البريطاني وخدمات الطوارئ أعمالهم بتقديم الرعاية خلال عطلة عيد الميلاد.",
+        "en": "UK healthcare workers and emergency staff maintained essential services and patient care throughout the Christmas holiday.",
+        "fr": "Les travailleurs de la santé et les services d'urgence au Royaume-Uni ont assuré les soins essentiels pendant Noël."
+      },
+      "summary": {
+        "ar": "شهدت فترة عيد الميلاد استمرار الطواقم الطبية في هيئة الخدمات الصحية الوطنية البريطانية في أداء مهامها وتقديم الرعاية للمرضى. وأعرب عاملون صحيون قضوا عقوداً في خدمة المستشفيات عن التزامهم المهني وروح الزملاء السائدة في هذه الأوقات الاحتفالية. وفي المقابل، تعرضت مناطق واسعة في شمال شرق الولايات المتحدة لعاصفة شتوية قوية أدت إلى انقطاع التيار الكهربائي وتقطّع السبل بالمسافرين. وتسببت الأحوال الجوية القاسية في تعطيل خطط السفر خلال عطلة العيد لملايين المواطنين. وجهت السلطات جهودها للتعامل مع تداعيات العاصفة وتقديم المساعدة للمتضررين.",
+        "en": "Throughout the Christmas holiday, health professionals across the UK's National Health Service continued working to provide essential patient care. Long-serving medical staff shared experiences of spending decades on the wards, highlighting a strong sense of workplace camaraderie during the festive season. Meanwhile, severe winter weather struck the northeastern United States, causing widespread power outages and stranding holiday travelers. The harsh weather conditions disrupted festive travel plans nationwide as emergency crews worked to restore services. Authorities mobilized responses to manage the storm's impact and assist affected populations.",
+        "fr": "Tout au long des fêtes de Noël, les professionnels de la santé du service de santé publique britannique ont poursuivi leur travail pour dispenser les soins nécessaires aux patients. Des soignants de longue date ont partagé leur expérience de permanence dans les services, soulignant la solidarité qui règne durant cette période festive. Parallèlement, une tempête hivernale a frappé le nord-est des États-Unis, provoquant des pannes de courant massives et bloquant des voyageurs. Ces intempéries ont lourdement perturbé les déplacements des fêtes à travers le pays, poussant les autorités à intervenir pour venir en aide aux populations touchées."
       }
     },
     {
@@ -67,70 +145,70 @@
       "category": "science",
       "news": "https://www.bbc.com/arabic/articles/cj93370q2r1wo",
       "why": {
-        "ar": "أضاء آخر وأكبر قمر عملاق لعام 2026 سماء الليل حول العالم تزامناً مع اقترابه لأقرب مسافة من الأرض منذ سنوات.",
-        "en": "The final and largest supermoon of 2026 illuminated the night sky around the globe as it reached its closest point to Earth.",
-        "fr": "La dernière et plus grande superlune de 2026 a illuminé le ciel nocturne du monde entier alors qu'elle atteignait son point le plus proche de la Terre."
+        "ar": "أضاء آخر وأكبر قمر عملاق لعام 2026 سماء الليل حول العالم تزامناً مع عيد الميلاد.",
+        "en": "The final and largest supermoon of 2026 illuminated the night sky around the world during the Christmas period.",
+        "fr": "La dernière et plus grande super lune de 2026 a illuminé le ciel nocturne à travers le monde pendant la période de Noël."
       },
       "summary": {
-        "ar": "شهدت سماء العالم ظهور آخر وأكبر قمر عملاق لعام 2026 بالتزامن مع عشية عيد الميلاد، حيث بلغ بدر ديسمبر المكتمل، المعروف تقليدياً بـ\"القمر البارد\" أو \"قمر الليالي الطويلة\"، ذروة اكتماله. واقترب القمر من كوكب الأرض لمسافة بلغت نحو 357 ألف كيلومتر، ليُعد بذلك أكبر قمر عملاق يُسجل منذ عام 2018 بحسب هيئة الأرصاد الجوية البريطانية. ونتيجة لوقوعه بالقرب من فترة الانقلاب الشتوي، ظهر القمر بحجم أكبر وسطوع أعلى مقارنة بالأشهر السابقة، وبقي مرئياً لفترات أطول في السماء الليلية. وقد أتاح هذا الحدث الفلكي الفرصة لهواة الفلك والمصورين حول العالم لمشاهدة الظاهرة بوضوح في المناطق التي خلت من الغيوم والتقاط صور مميزة للبدر العملاق.",
-        "en": "The final and largest supermoon of 2026 lit up the night sky across the globe on Christmas Eve, as the December full moon, traditionally known as the \"Cold Moon\" or the \"Long Night Moon,\" reached its peak illumination. The moon approached Earth at a distance of approximately 357,000 kilometers, marking the largest supermoon recorded since 2018 according to the UK Meteorological Office. Due to its close alignment with the winter solstice, the lunar body appeared noticeably larger and brighter than usual and remained visible for extended periods during the long hours of darkness. Stargazers and astronomy enthusiasts around the world had the opportunity to observe the phenomenon clearly in areas with favorable weather conditions, capturing striking images of the cosmic event.",
-        "fr": "La dernière et plus grande superlune de 2026 a illuminé le ciel nocturne à travers le monde la veille de Noël, alors que la pleine lune de décembre, traditionnellement appelée la « Lune froide » ou la « Lune des longues nuits », a atteint son apogée. La lune s'est approchée de la Terre à une distance d'environ 357 000 kilomètres, constituant la plus grande superlune enregistrée depuis 2018 selon l'Office météorologique britannique. En raison de sa coïncidence étroite avec le solstice d'hiver, le corps céleste est apparu nettement plus grand et plus lumineux que d'habitude et est resté visible plus longtemps pendant les longues heures d'obscurité. Les passionnés d'astronomie du monde entier ont eu l'occasion d'observer le phénomène dans de bonnes conditions météorologiques et de capturer des images saisissantes de cet événement cosmique."
+        "ar": "شهدت سماء الليل حول العالم ظهور آخر وأكبر قمر عملاق لعام 2026، والذي يتزامن مع اقتراب موعد عيد الميلاد. وبلغ القمر المكتمل، المعروف تقليدياً بـ\"القمر البارد\" أو \"قمر الليالي الطويلة\"، ذروة اكتماله على مسافة قريبة من الأرض بلغ قدرها نحو 357 ألف كيلومتر. وأشارت هيئة الأرصاد الجوية البريطانية إلى أن هذا الحدث الفلكي يمثل أكبر قمر عملاق منذ عام 2018، حيث بدا أكبر حجماً وأكثر سطوعاً. وساعد وضوح السماء في بعض المناطق، ولا سيما شرق وجنوب شرق إنجلترا، هواة الفلك في رصد الظاهرة بوضوح. وفي المقابل، حالت الأجواء الغائمة دون رؤيته بوضوح في مناطق أخرى مثل شمال إنجلترا وإسكتلندا.",
+        "en": "The final and largest supermoon of the year illuminated night skies globally, coinciding with the Christmas holiday. December's full moon, traditionally known as the \"Cold Moon\" or \"Long Night Moon,\" reached peak illumination while approaching its closest point to Earth at approximately 357,000 kilometers. According to meteorological agencies, this astronomical event marked the largest supermoon observed since 2018, appearing significantly larger and brighter than standard full moons. Clear skies in parts of eastern and southeastern England provided stargazers with optimal viewing conditions, whereas cloudy and rainy weather obstructed visibility in northern regions and Scotland.",
+        "fr": "La dernière et plus grande super lune de l'année a illuminé le ciel nocturne à l'échelle mondiale, coïncidant avec les célébrations de Noël. La pleine lune de décembre, traditionnellement appelée « lune froide », a atteint son apogée tout en s'approchant de la Terre à environ 357 000 kilomètres. Selon les services météorologiques, cet événement astronomique constitue la plus grande super lune observée depuis 2018, paraissant nettement plus grande et lumineuse. Des conditions météorologiques claires dans certaines régions ont offert aux observateurs une excellente visibilité, tandis que des cieux couverts ont gêné l'observation dans d'autres secteurs."
       }
     },
     {
-      "term": "christmas tree",
+      "term": "إسرائيل",
       "countries": [
-        "GB",
-        "SA"
+        "DZ",
+        "IQ"
       ],
-      "category": "science",
-      "news": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "category": "world",
+      "news": "https://www.aljazeera.net/news/2026/12/24/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%AA%D8%B1%D9%85%D8%A8-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AA%D9%83%D8%B4%D9%81-%D8%B4%D8%B1%D9%88%D8%B7",
       "why": {
-        "ar": "نشرت وكالة الفضاء الأمريكية ناسا صورة مذهلة لعناقيد نجمية فتية تتخذ شكل شجرة عيد الميلاد على بعد آلاف السنين الضوئية.",
-        "en": "NASA has shared a festive image of a young star cluster resembling a twinkling Christmas tree located about 2,500 light-years from Earth.",
-        "fr": "La NASA a partagé une image festive d'un jeune amas d'étoiles ressemblant à un sapin de Noël scintillant, situé à environ 2 500 années-lومièرة de la Terre."
+        "ar": "كشفت تقارير عن بحث المؤسسة الأمنية الإسرائيلية شروط الانسحاب من أراض سورية محتلة مقابل ترتيبات أمنية.",
+        "en": "Reports revealed that the Israeli security establishment is discussing conditions for withdrawing from occupied Syrian territory.",
+        "fr": "Des rapports ont révélé que l'appareil sécuritaire israélien discute des conditions de retrait de territoires syriens occupés."
       },
       "summary": {
-        "ar": "احتفلت وكالة الفضاء الأمريكية \"ناسا\" بالأجواء الاحتفالية عبر نشر صورة علمية مذهلة لعناقيد نجمية فتية تُعرف باسم \"عنقود شجرة عيد الميلاد النجمي\" (NGC 2264)، والتي تقع على مسافة تقارب 2,500 سنة ضوئية من الأرض في مجرة درب التبانة. وتتكون هذه التشكيلة الكونية من غاز بين النجوم وغبار في كوكبة وحيد القرن، حيث تظهر النجوم الشابة كزينة ملونة متلألئة. واستخدمت ناسا مرصد \"تشاندرا\" الفضائي للأشعة السينية وتقنية الألوان الزائفة لمعالجة الأطوال الموجية غير المرئية بالعين المجردة، مما أتاح للعلماء رصد تفاصيل دقيقة حول تكوين هذه النجوم التي يتراوح عمرها بين مليون وخمسة ملايين سنة. وتساعد هذه الصور الفلكية الباحثين على فهم دورات حياة النجوم وطبيعة الإشعاعات الصادرة عنها في الأعماق السحقيّة للفضاء.",
-        "en": "NASA embraced the festive spirit by releasing a striking astronomical image of a young star cluster known as the Christmas Tree Star Cluster (NGC 2264), located approximately 2,500 light-years from Earth within the Milky Way galaxy. The cosmic formation consists of interstellar gas and dust in the Monoceros constellation, where young stars shine like colorful ornaments. NASA utilized its Chandra X-ray Observatory along with a false-color imaging technique to map invisible wavelengths beyond the visible light spectrum, allowing researchers to study stellar formation. The young stars in the cluster are estimated to be between one and five million years old. These observations provide scientists with valuable data regarding the dynamics of star birth and the behavior of celestial magnetic fields in deep space.",
-        "fr": "La NASA a célébré les fêtes de fin d'année en publiant une image astronomique saisissante d'un jeune amas d'étoiles connu sous le nom d'amas du Sapin de Noël (NGC 2264), situé à environ 2 500 années-lumière de la Terre dans la Voie lactée. Cette formation cosmique est composée de gaz et de poussière interstellaires dans la constellation de la Licorne, où les jeunes étoiles scintillent comme des ornements colorés. La NASA a utilisé son observatoire à rayons X Chandra ainsi qu'une technique de fausses couleurs pour cartographier des longueurs d'onde invisibles au spectre visible, permettant ainsi aux chercheurs d'étudier la formation stellaire. Les jeunes étoiles de cet amas sont estimées âgées d'un à cinq millions d'années. Ces observations fournissent aux scientifiques des données précieuses sur la dynamique de la naissance des étoiles et le comportement des champs magnétiques célestes dans l'espace profond."
+        "ar": "كشفت وسائل إعلام إسرائيلية أن المؤسسة الأمنية تبحث إمكانية الانسحاب من أراض سورية محتلة ضمن شروط تتضمن ترتيبات أمنية وضمانات أمريكية. يأتي ذلك في أعقاب لقاء جمع الرئيس الأمريكي دونالد ترمب ورئيس الوزراء الإسرائيلي غادي آيزنكوت في ولاية فلوريدا. وأعرب ترمب خلال اللقاء عن اعتقاده بأن إسرائيل ستعيد أراضٍ إلى سوريا كجزء من مساعي التوصل إلى اتفاق سلام بين دمشق وتل أبيب. وفي المقابل، أشارت تصريحات مسؤولين محليين إلى تمسك إسرائيل بعدم الانسحاب الفوري من المنطقة العازلة للحفاظ على الأمن القومي. وأثارت هذه التحركات السياسية نقاشات واسعة بشأن مستقبل الترتيبات العسكرية في المنطقة.",
+        "en": "Israeli media reports indicated that the security establishment is examining the possibility of withdrawing from occupied Syrian territory in exchange for security arrangements and American guarantees. This follows a meeting in Florida between US President Donald Trump and Israeli Prime Minister Gadi Eizenkot, during which Trump expressed optimism about a potential land-for-peace agreement between Damascus and Tel Aviv. Conversely, local Israeli officials stated that leadership remains firm on maintaining positions in the buffer zone for the time being to safeguard national security. These diplomatic and political developments have sparked widespread debate over the future of military postures in the region.",
+        "fr": "Des médias israéliens ont rapporté que l'appareil sécuritaire étudie la possibilité d'un retrait de territoires syriens occupés en échange d'arrangements sécuritaires et de garanties américaines. Cette discussion fait suite à une rencontre en Floride entre le président américain Donald Trump et le Premier ministre israélien Gadi Eizenkot, au cours de laquelle Trump s'est dit optimiste quant à un accord potentiel. En revanche, des responsables locaux ont souligné que le pays n'avait pas l'intention de se retirer immédiatement de la zone tampon pour garantir sa sécurité. Ces mouvements diplomatiques suscitent de nombreux débats sur l'avenir militaire de la région."
       }
     },
     {
-      "term": "rob manfred",
+      "term": "nfl games",
       "countries": [
-        "US",
-        "CA"
+        "MX",
+        "AU"
       ],
-      "category": "business",
-      "news": "https://www.espn.com/mlb/story/_/id/50868180/rob-manfred-says-mlb-lost-money-7-straight-seasons",
+      "category": "sports",
+      "news": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
       "why": {
-        "ar": "صرح مفوض دوري البيسبول الرئيسي روب مانفرد في رسالة رسمية للكونغرس أن البطولة تكبدت خسائر مالية لسبعة أعوام متتالية.",
-        "en": "Major League Baseball Commissioner Rob Manfred stated in a congressional letter that the league has operated at a financial loss for seven consecutive years.",
-        "fr": "Le commissaire de la Ligue majeure de baseball, Rob Manfred, a déclaré dans une lettre au Congrès que la ligue avait enregistré des pertes financières pendant sept ans."
+        "ar": "شهد جدول مباريات دوري كرة القدم الأمريكية خلال فترة عيد الميلاد مواجهات حاسمة لسباق الأدوار الإقصائية.",
+        "en": "The NFL Christmas week schedule featured crucial matchups impacting the playoff race across multiple games.",
+        "fr": "Le calendrier des matchs de la NFL pendant la période de Noël a présenté des confrontations cruciales pour les play-offs."
       },
       "summary": {
-        "ar": "أكد مفوض دوري البيسبول الرئيسي (MLB) روب مانفرد، في رسالة وجهها إلى الكونغرس الأمريكي، أن مسابقات الدوري عانت من خسائر مالية صافية طوال السنوات السبع الماضية. وجاءت هذه التصريحات في سياق رد رسمي على استفسارات قانونية وتشريعية تتعلق بالشؤون المالية والاقتصادية للأندية الرياضية الكبرى. وأشارت التقارير المرتبطة بالرسالة إلى النقاشات المستمرة بين المشرعين الاتحاديين وإدارة الدوري حول الوضع المالي العام والضرائب وإدارة حقوق البث والتكاليف التشغيلية للأندية. ولم تُصدر رابطة الدوري تفاصيل إضافية فورية بشأن البيانات المحاسبية المفصلة، إلا أن الكشف أثار جدلاً واسعاً في الأوساط الرياضية والاقتصادية الأمريكية حول استدامة النماذج التجارية الحالية لأندية البيسبول المحترفة.",
-        "en": "Major League Baseball (MLB) Commissioner Rob Manfred stated in an official letter to the U.S. Congress that the league has recorded financial losses for seven consecutive years. The disclosure was part of a formal response to legislative inquiries concerning the economic health and business operations of professional baseball franchises. The letter sheds light on ongoing discussions between federal lawmakers and league executives regarding club revenues, operational costs, and antitrust exemptions. While the league did not immediately release comprehensive financial ledgers to the public, the revelation sparked significant debate among sports economists and fans regarding the long-term financial sustainability of professional sports leagues under current business models.",
-        "fr": "Le commissaire de la Ligue majeure de baseball (MLB), Rob Manfred, a affirmé dans une lettre officielle adressée au Congrès américain que la ligue avait enregistré des pertes financières pendant sept années consécutives. Cette déclaration figurait dans une réponse formelle à des questions législatives concernant la santé économique et la gestion des franchises professionnelles. La lettre met en lumière les discussions en cours entre les législateurs fédéraux et les dirigeants de la ligue au sujet des revenus des clubs, des coûts opérationnels et des exemptions antitrust. Bien que la ligue n'ait pas immédiatement publié les bilans comptables détaillés, cette révélation a suscité un débat nourri parmi les économistes du sport et les supporters sur la viabilité financière à long terme des ligues professionnelles face aux modèles économiques actuels."
+        "ar": "تضمن جدول مباريات دوري كرة القدم الأمريكية خلال فترة عيد الميلاد سلسلة من المواجهات القوية والحاسمة لفرق صدارة الأدوار الإقصائية. وانطلقت مباريات الأسبوع السادس عشر بلقاء يجمع بين هيوستن تكسانز وفيلادلفيا إيجلز في ليلة الخميس. وتلعب عدة فرق بصفوف متغيرة، حيث يعتمد إيجلز على تانر ماكي في مركز قيادة الهجوم بعد إصابة جو ميلتون. وتحمل هذه اللقاءات أهمية كبرى للفرق الساعية لحجز مقاعدها في الأدوار النهائية للموسم الحالي. وتتجه أنظار الجماهير إلى النتائج لتحديد مصير المتنافسين.",
+        "en": "The NFL's Christmas week slate delivered a series of high-profile games featuring teams deeply entrenched in the playoff race. Week 16 action kicked off with a Thursday night clash between the Texans and the Eagles. Several franchises faced roster adjustments, with Philadelphia turning to quarterback Tanner McKee following an injury to Joe Milton III. These holiday matchups carry immense implications for teams fighting to secure postseason berths before the regular season concludes. Fans nationwide tuned in as the playoff picture continued to take shape.",
+        "fr": "Le programme des matchs de la NFL pour la semaine de Noël a proposé des affiches cruciales impliquant des équipes en course pour les phases finales. La 16e semaine a débuté par un affrontement entre les Texans et les Eagles. Plusieurs formations ont dû faire face à des ajustements d'effectif, Philadelphie confiant notamment les rênes de son attaque à Tanner McKee après une blessure. Ces rencontres de fêtes revêtent une importance capitale pour les équipes luttant pour une place en play-offs. Les supporters ont suivi de près ces duels décisifs."
       }
     },
     {
-      "term": "神奈川県地震",
+      "term": "kaan uçak hatıra kartı",
       "countries": [
-        "JP"
+        "TR"
       ],
-      "category": "science",
-      "news": "https://news.yahoo.co.jp/articles/411c4813d9fea058b723ffc8e05c4fd964f199c1",
+      "category": "tech",
+      "news": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html",
       "why": {
-        "ar": "ضرب زلزال بقوة 4.3 درجات شرق محافظة كاناغاوا اليابانية وشعر به سكان طوكيو والمناطق المجاورة دون تسجيل خطر حدوث تسونامي.",
-        "en": "An earthquake of magnitude 4.3 struck eastern Kanagawa Prefecture in Japan, shaking Tokyo and surrounding regions with no tsunami threat issued.",
-        "fr": "Un séisme de magnitude 4,3 a frappé l'est de la préfecture de Kanagawa au Japon, secouant Tokyo et les régions environnantes sans qu'aucune alerte au tsunami ne soit émise."
+        "ar": "احتفل الرئيس التركي بأول رحلة ناجحة للنموذج الأولي لطائرة المقاتلة الوطنية 'kaan' وأطلق بطاقة تذكارية رقمية.",
+        "en": "Turkey's President celebrated the successful maiden flight of the national combat aircraft KAAN's prototype.",
+        "fr": "Le président turc a célébré le premier vol réussi du prototype de l'avion de combat national KAAN."
       },
       "summary": {
-        "ar": "ضرب زلزال بلغت قوته 4.3 درجات على مقياس ريختر شرق محافظة كاناغاوا اليابانية في ساعات الصباح الأولى، وفقاً لما أعلنت عنه وكالة الأرصاد الجوية اليابانية. وبلغ عمق الزلزال نحو 100 كيلومتر تحت سطح الأرض، مما أدى إلى شعور سكان العاصمة طوكيو ومحافظات سايتاما وتوتشيغي وإبار和 ومناطق أخرى بالهزات التي بلغت شدتها القصوى الدرجة الثالثة على مقياس الشدة الياباني. ولم ترد أي تقارير فورية عن وقوع إصابات بشرية أو أضرار مادية جسيمة في البنية التحتية جراء الهزات المتتالية. وأكدت السلطات المختصة عدم وجود أي خطر لتشكيل أمواج مد بحري عالي (تسونامي)، داعية المواطنين إلى توخي الحذر ومتابعة التحديثات الرسمية تحسباً لأي هزات ارتدادية محتملة.",
-        "en": "An earthquake with a preliminary magnitude of 4.3 struck the eastern part of Kanagawa Prefecture in Japan during the morning hours, according to the Japan Meteorological Agency. The hypocenter was located at a depth of approximately 100 kilometers underground. Tremors reaching a maximum intensity of 3 on the Japanese seismic scale were felt in Tokyo as well as neighboring prefectures including Saitama, Tochigi, and Ibaraki. Authorities confirmed that no tsunami threat was posed by the seismic activity, and there were no immediate reports of structural damage or injuries. Transport and utility networks continued operations normally while local officials monitored the situation for potential aftershocks.",
-        "fr": "Un séisme d'une magnitude préliminaire de 4,3 a frappé l'est de la préfecture de Kanagawa, au Japon, dans la matinée, selon l'Agence météorologique japonaise. L'épicentre était situé à une profondeur d'environ 100 kilomètres. Des secousses d'une intensité maximale de 3 sur l'échelle sismique japonaise ont été ressenties à Tokyo ainsi que dans les préfectures voisines de Saitama, Tochigi et Ibaraki. Les autorités ont confirmé qu'aucun risque de tsunami n'était à redouter et aucun dégât matériel majeur ni blessé n'a été signalé dans l'immédiat. Les services de transport et les infrastructures ont fonctionné normalement tandis que les autorités locales surveillaient la zone pour d'éventuelles répliques."
+        "ar": "أعلن الرئيس التركي رجب طيب أردوغان نجاح النموذج الأولي الأول للطائرة المقاتلة الوطنية \"KAAN\" في إتمام رحلته الأولى في أجواء البلاد. ووجه أردوغان الشكر والتقدير للمهندسين والفنيين والعمال و Como طاقم الطيران الذين ساهموا في إنجاز هذا المشروع الدفاعي الاستراتيجي. وأكد أن تركيا ستواصل صعودها في القرن الجديد بفضل قدرات صناعاتها الدفاعية المتطورة. وبهذه المناسبة، أصدرت شركة صناعات الفضاء التركية (توساش) بطاقة تذكارية رقمية خاصة تخليداً لهذه الخطوة الهامة. وحظي الحدث بتفاعل واسع من قبل المواطنين ووسائل الإعلام.",
+        "en": "Turkish President Recep Tayyip Erdogan announced that the first prototype of the national combat aircraft KAAN successfully completed its maiden flight. Erdogan extended his gratitude to the engineers, technicians, workers, and flight crew involved in advancing the strategic defense project. He emphasized that Turkey's century will continue to rise on the wings of domestic defense manufacturing achievements. To commemorate the milestone, Turkish Aerospace Industries released a special digital commemorative card for the public. The achievement drew widespread celebratory attention across the nation's defense sector and media.",
+        "fr": "Le président turc Recep Tayyip Erdogan a annoncé que le premier prototype de l'avion de combat national KAAN avait réussi son vol inaugural. Erdogan a exprimé sa gratitude aux ingénieurs, techniciens et membres de l'équipe de vol pour leur travail sur ce projet de défense stratégique. Il a souligné que le pays poursuivrait son essor grâce aux succès de son industrie de défense. Pour marquer l'événement, les industries aéronautiques turques ont publié une carte souvenir numérique spéciale. Cette étape historique a suscité un vif enthousiasmié dans les médias et le secteur technologique."
       }
     },
     {
@@ -141,14 +219,32 @@
       "category": "sports",
       "news": "https://www.yallakora.com/egyptian-league/3031/news/579462/-%D9%85%D8%AD%D8%AF%D8%B4-%D8%A8%D9%8A%D9%82%D9%88%D9%84-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A3%D9%88%D9%84-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D9%85%D9%86-%D9%8A%D8%A7%D8%B3%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D8%A8%D8%B3%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7",
       "why": {
-        "ar": "رد مدافع الأهلي ياسر إبراهيم على الاتهامات المتبادلة والجدل الواسع عقب واقعة الاشتباك مع حارس سيراميكا محمد بسام بالدوري المصري.",
-        "en": "Al Ahly defender Yasser Ibrahim responded to controversy and mutual accusations following an on-field altercation with Ceramica goalkeeper Mohamed Bassam.",
-        "fr": "Le défenseur d'Al Ahly Yasser Ibrahim a réagi à la polémique suite à son altercation sur le terrain avec le gardien de Ceramica Mohamed Bassam."
+        "ar": "أكد مدافع الأهلي ياسر إبراهيم عدم توجيه ألفاظ نابية لحارس سيراميكا كليوباترا محمد بسام عقب نهاية المباراة.",
+        "en": "Al Ahly defender Yasser Ibrahim denied using offensive language toward Ceramica goalkeeper Mohamed Bassam after their match.",
+        "fr": "Le défenseur d'Al Ahly Yasser Ibrahim a nié avoir insulté le gardien de Ceramica Mohamed Bassam après leur match."
       },
       "summary": {
-        "ar": "خرج مدافع النادي الأهلي ياسر إبراهيم عن صمته ليرد على الجدل الواسع والاتهامات المتبادلة التي أعقبت مباراته فريقه أمام سيراميكا كليوباترا في الدوري المصري الممتاز. وشهدت الثواني الأخيرة من اللقاء اشتباكاً بالأيدي بين إبراهيم وحارس مرمى سيراميكا محمد بسام، مما أدى إلى حصولهما على بطاقة الطرد من حكم اللقاء. وفي بيان عبر حسابه الرسمي على منصات التواصل الاجتماعي، نفى ياسر إبراهيم قطعياً توجيه أي إساءة لفظية لوالدة الحارس المتوفاة كما ادعى الأخير، مؤكداً أن الحقيقة مغايرة لما يتم تداوله. وكان بسام قد صرح في وقت سابق بأن عصبيته جاءت نتيجة رد فعل لاإرادي بعد تعرض والدته للإساءة، بينما تستعد لجان المسابقات لدراسة التقارير الرسمية وفرض العقوبات الانضباطية اللازمة بحق اللاعبين.",
-        "en": "Al Ahly defender Yasser Ibrahim broke his silence to address the widespread controversy surrounding his post-match altercation with Ceramica Cleopatra goalkeeper Mohamed Bassam in the Egyptian Premier League. The dramatic final seconds of the fixture saw both players red-carded following a heated on-field confrontation. In a statement posted on his social media account, Yasser Ibrahim categorically denied hurling verbal insults regarding the goalkeeper's late mother, insisting that public accounts of the incident were inaccurate. Bassam had previously stated to the press that his reaction stemmed from an involuntary emotional outburst over alleged insults. The Egyptian Football Association's disciplinary committees are expected to review official match reports and issue rulings regarding the incident.",
-        "fr": "Le défenseur d'Al Ahly Yasser Ibrahim est sorti de son silence pour répondre à la polémique et aux accusations mutuelles nées de son altercation de fin de match avec le gardien de Ceramica Cleopatra, Mohamed Bassam, en Championnat d'Égypte. Les ultimes secondes de la rencontre ont vu les deux joueurs exclus par l'arbitre après un accrochage physique. Dans un communiqué publié sur ses réseaux sociaux, Yasser Ibrahim a démenti catégoriquement avoir proféré des insultes concernant la mère décédée du gardien, affirmant que les versions relayées étaient fausses. Bassam avait auparavant déclaré aux médias que sa réaction était due à une vive émotion provoquée par des insultes verbales. Les instances disciplinaires de la fédération égyptienne devraient examiner les rapports officiels pour statuer sur l'incident."
+        "ar": "أدلى مدافع النادي الأهلي ياسر إبراهيم بتصريحات عبر حسابه على إنستغرام ليوضح حقيقة اشتباكه مع حارس سيراميكا كليوباترا محمد بسام. ونفى إبراهيم قيامه بسبّ اللاعب أو استخدام أي ألفاظ خادشة، مؤكداً أن الحقيقة غابت عما تم تداوله. وكانت نهاية المباراة قد شهدت أحداث توتر وطرد للاعبين عقب مشادة كلامية وإشتباك بالأيدي. وأوضح بسام في تصريحات سابقة سبب عصبيته مشيراً إلى تعرضه لإهانة لفظية تخص والدته المتوفية. وتنتظر الجماهير القرارات الانضباطية المحتملة من رابطة الأندية المصرية بشأن هذه الواقعة.",
+        "en": "Al Ahly defender Yasser Ibrahim took to social media to clarify his post-match altercation with Ceramica Cleopatra goalkeeper Mohamed Bassam. Ibrahim denied hurling insults or using offensive language, stating that the public accounts of the incident were inaccurate. The end of the Egyptian Premier League fixture had seen heightened tensions and red cards issued following a verbal and physical clash between the two players. Bassam had previously explained his reaction by claiming he was provoked by insults directed at his late mother. Disciplinary reviews from football authorities are anticipated following the heated conclusion to the match.",
+        "fr": "Le défenseur d'Al Ahly, Yasser Ibrahim, s'est exprimé sur les réseaux sociaux pour clarifier son accrochage avec le gardien de Ceramica Cleopatra, Mohamed Bassam. Ibrahim a nié avoir proféré des insultes ou des propos déplacés, affirmant que les versions relayées étaient inexactes. La fin de la rencontre avait été marquée par des tensions et des cartons rouges à la suite d'une altercation physique et verbale entre les deux hommes. Bassam avait auparavant justifié sa réaction en évoquant des propos touchant sa défunte mère. Des sanctions disciplinaires de la part des instances du football sont attendues suite à cet incident."
+      }
+    },
+    {
+      "term": "النادي الأهلي",
+      "countries": [
+        "EG"
+      ],
+      "category": "sports",
+      "news": "https://www.yallakora.com/egyptian-super-cup/3067/news/579386/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A3%D9%85%D8%A7%D9%85-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%B1%D8%B3%D9%85%D9%8A-%D8%A7-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+      "why": {
+        "ar": "أعلن الاتحاد المصري لكرة القدم تفاصيل بطولة كأس السوبر المصري بمشاركة الأهلي والزمالك وبيراميدز والمصري.",
+        "en": "The Egyptian Football Association announced details for the Egyptian Super Cup featuring Al Ahly, Zamalek, Pyramids, and Al Masry.",
+        "fr": "La Fédération égyptienne de football a dévoilé les détails de la Supercoupe d'Égypte avec Al Ahly, Zamalek, Pyramids et Al Masry."
+      },
+      "summary": {
+        "ar": "أعلن الاتحاد المصري لكرة القدم رسمياً تفاصيل بطولة كأس السوبر المصري لموسم 2025-2026. وتضم البطولة أربعة أندية هي الأهلي حامل اللقب، والزمالك بطل الدوري، وبيراميدز بطل كأس مصر، والمصري البورسعيدي بطل كأس الرابطة. وبحسب اللائحة، يلتقي بيراميدز مع الأهلي في نصف النهائي الأول، بينما يواجه الزمالك فريق المصري في نصف النهائي الثاني. وسيتواجه الفائزان في المباراة النهائية لتحديد بطل النسخة الجديدة، في حين يلتقي الخاسران لمراعاة تحديد المركز الثالث. ويأتي هذا الإعلان وسط ترقب جماهيري لمواعيد المباريات وترتيبات استضافتها.",
+        "en": "The Egyptian Football Association officially announced the format and details for the upcoming Egyptian Super Cup tournament. The competition features four participating clubs: league champions Zamalek, Egypt Cup winners Pyramids, League Cup winners Al Masry, and previous Super Cup holders Al Ahly. According to tournament regulations, Pyramids will face Al Ahly in the first semifinal, while Zamalek will take on Al Masry in the second. The respective winners will advance to the final to contest the championship title, with a third-place playoff also scheduled. Fans and clubs are anticipating the official fixture scheduling and operational details.",
+        "fr": "La Fédération égyptienne de football a officialisé les détails de la Supercoupe d'Égypte pour la saison 2025-2026. La compétition réunira quatre clubs de premier plan : le champion de ligue Zamalek, le vainqueur de la Coupe Pyramids, le vainqueur de la Coupe de la Ligue Al Masry, et le tenant du titre Al Ahly. Selon le règlement, Pyramids affrontera Al Ahly en demi-finale, tandis que Zamalek sera opposé à Al Masry. Les vainqueurs s'affronteront en finale pour le trophée, un match pour la troisième place étant également prévu. Ces annonces suscitent un grand intérêt auprès des supporters."
       }
     },
     {
@@ -159,164 +255,32 @@
       "category": "health",
       "news": "https://www.corriere.it/cronache/26_dicembre_24/covid-740-mila-casi-da-meta-novembre-piu-dell-influenza-il-picco-delle-infezioni-respiratorie-atteso-tra-natale-e-capodanno-26d8d87a-b3c9-407b-bab7-57911d586xlk.shtml",
       "why": {
-        "ar": "سجلت إيطاليا أكثر من 740 ألف إصابة بفيروس كورونا منذ منتصف نوفمبر متجاوزة حالات الإنفلونزا وسط توقعات بذروة الإصابات خلال الأعياد.",
-        "en": "Italy has recorded over 740,000 Covid cases since mid-November, surpassing influenza infections as health authorities anticipate a peak during the holidays.",
-        "fr": "L'Italie a enregistré plus de 740 000 cas de Covid depuis la mi-novembre, dépassant les infections grippales alors que les autorités attendent un pic pendant les fêtes."
+        "ar": "سجلت إيطاليا آلاف حالات الإصابة بفيروس كورونا والإنفلونزا وسط توقعات ببلوغ ذروة العدوى خلال فترة الأعياد.",
+        "en": "Italy reported hundreds of thousands of Covid and influenza cases as health authorities anticipate an infection peak over the holidays.",
+        "fr": "L'Italie a enregistré des centaines de milliers de cas de Covid et de grippe, les autorités s'attendant à un pic pendant les fêtes."
       },
       "summary": {
-        "ar": "أعلنت السلطات الصحية في إيطاليا عن تسجيل مستويات مرتفعة من الإصابات التنفسية الحادة، حيث بلغ إجمالي حالات الإصابة بفيروس كورونا نحو 740 ألف حالة منذ منتصف نوفمبر، متجاوزة بذلك حالات الإنفلونزا الموسمية التي قُدرت بنحو 625 ألف إصابة في نفس الفترة. ووفقاً لبيانات نظام المراقبة الصحية (RespiVirNet)، شهدت البلاد نحو 835 ألف حالة إصابة بأمراض تنفسية في غضون أسبوع واحد فقط منتصف ديسمبر. وأرجع خبراء الصحة هذا الارتفاع إلى انتشار متحورات جديدة مثل المتغير المعروف بـ\"الканادي\" وانخفاض معدلات التطعيم الوقائي بين السكان. ويتوقع الأطباء أن تبلغ موجة العدوى ذروتها خلال فترة الأعياد بين عيد الميلاد ورأس السنة الجديدة، مما يشكل ضغطاً إضافياً على المستشفيات وأقسام الطوارئ.",
-        "en": "Health authorities in Italy reported a significant surge in acute respiratory infections, with estimated Covid-19 cases reaching approximately 740,000 since mid-November, surpassing seasonal influenza cases which stood at around 625,000 during the same timeframe. According to the latest bulletins from the RespiVirNet health surveillance system, roughly 835,000 acute respiratory cases were documented across the country within a single week in December. Infectious disease specialists attribute the spread to the circulation of new variants, such as the PJ.2.1 strain, combined with a relatively low public immunization rate. Medical experts warn that the peak of the winter epidemic wave is anticipated between Christmas and New Year's, placing heightened strain on healthcare facilities and emergency departments.",
-        "fr": "Les autorités sanitaires en Italie ont fait état d'une forte augmentation des infections respiratoires aiguës, avec environ 740 000 cas de Covid-19 recensés depuis la mi-novembre, devançant les cas de grippe saisonnière estimés à environ 625 000 sur la même période. Selon les données du système de surveillance RespiVirNet, environ 835 000 cas d'infections respiratoires ont été enregistrés dans le pays en une seule semaine au mois de décembre. Les spécialistes attribuent cette hausse à la circulation de nouveaux variants, ainsi qu'à un taux d'immunisation relativement faible au sein de la population. Les experts médicaux préviennent que le pic de la vague épidémique hivernale est attendu entre Noël et le Nouvel An, ce qui risque d'accroître la pression sur les structures hospitalières."
+        "ar": "أفادت تقارير صحية في إيطاليا بتسجيل آلاف حالات الإصابة بعدوى الجهاز التنفسي منذ منتصف نوفمبر، حيث تجاوزت إصابات كوفيد-19 حالات الإنفلونزا الموسمية. وبلغت التقديرات الإجمالية لمختلف الالتهابات التنفسية ملايين الحالات، مدفوعة بانتشار متحورات جديدة وانخفاض معدلات التطعيم. ويتوقع خبراء الصحة العامة أن تشهد البلاد ذروة موجة العدوى خلال عطلة عيد الميلاد ورأس السنة الجديدة. ودعت السلطات الصحية المواطنين إلى توخي الحذر واتخاذ التدابير الوقائية اللازمة للحد من انتشار الفيروسات. وتستمر مراقبة الوضع الوبائي عن كثب عبر النشرات الصحية الرسمية.",
+        "en": "Health reports from Italy highlighted a surge in respiratory infections since mid-November, with Covid-19 cases surpassing standard seasonal influenza numbers. Estimates indicate millions of acute respiratory infection cases overall, driven by new virus variants and lower population immunity rates. Public health experts anticipate that the peak of the epidemic wave will coincide with the Christmas and New Year holiday period. Authorities have urged citizens to exercise caution and maintain preventive measures to mitigate transmission risks. Health agencies continue to monitor the epidemiological situation closely through weekly surveillance reports.",
+        "fr": "Des rapports sanitaires en Italie ont mis en évidence une augmentation des infections respiratoires depuis la mi-Novembre, les cas de Covid-19 dépassant ceux de la grippe saisonnière. Les estimations font état de millions de cas d'infections respiratoires aiguës, stimulés par de nouveaux variants et un taux d'immunisation insuffisant. Les experts estiment que le pic de la vague épidémique coïncidera avec les fêtes de fin d'année. Les autorités sanitaires ont exhorté la population à la prudence et au respect des mesures préventives. La situation reste étroitement surveillée par les institutions médicales."
       }
     },
     {
-      "term": "kaan uçak hatıra kartı",
+      "term": "norad santa tracker christmas eve",
       "countries": [
-        "TR"
-      ],
-      "category": "business",
-      "news": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html",
-      "why": {
-        "ar": "احتفل الرئيس التركي أردوغان بالنجاح الأول للطائرات الحربية الوطنية \"كان\" وسط إطلاق بطاقات تذكارية رقمية من شركة توساش.",
-        "en": "Turkish President Erdogan celebrated the successful maiden flight of the national combat aircraft KAAN as TUSAŞ released a special digital commemorative card.",
-        "fr": "Le président turc Erdogan a célébré le vol inaugural réussi de l'avion de combat national KAAN tandis que TUSAŞ lançait une carte commémorative numérique."
-      },
-      "summary": {
-        "ar": "عبر الرئيس التركي رجب طيب أردوغان عن فخره بالنجاح الكبير الذي حققته صناعة الدفاع الوطنية عقب إنجاز النموذج الهيكلي الأول للطائرة الحربية الوطنية \"كان\" (KAAN) رحلتها الأولى في أجواء البلاد. وأكد أردوغان في رسالة عبر منصات التواصل الاجتماعي أن تركيا مستمرة في صعودها نحو \"قرن تركيا\" بفضل إنجازات مهندسيها وفنييها المحليين. وتزامناً مع هذا الحدث التاريخي، أعلنت شركة صناعة الفضاء التركية (TUSAŞ) عن إطلاق تطبيق تفاعلي يتيح للمواطنين ومهندسي الدفاع إنشاء بطاقات تذكارية رقمية مخصصة للتوثيق والاحتفال بالرحلة الأولى للطائرة. وقد لاقى هذا الإصدار الرقمي تفاعلاً واسعاً من قبل الجمهور والمهتمين بالصناعات العسكرية، في خطوة تهدف لتعزيز الوعي الشعبي بالإنجازات التكنولوجية المتسارعة للبلاد.",
-        "en": "Turkish President Recep Tayyip Erdogan celebrated a major milestone in national defense as the first prototype of the indigenous combat aircraft KAAN successfully completed its maiden flight in Turkish airspace. In a public statement shared on social media, Erdogan praised the engineers, technicians, and flight crew involved, declaring that the \"Turkish Century\" will continue to rise on the wings of KAAN. Concurrently, Turkish Aerospace Industries (TUSAŞ) released a special interactive digital commemorative card allowing citizens and aviation enthusiasts to generate personalized keepsakes marking the historic flight. The initiative sparked widespread enthusiasm online, serving as a public engagement tool to highlight advances in domestic defense manufacturing and aerospace engineering.",
-        "fr": "Le président turc Recep Tayyip Erdogan a salué une avancée majeure pour l'industrie de défense nationale après que le premier prototype de l'avion de combat national KAAN a réussi son vol inaugural dans l'espace aérien turc. Dans un message publié sur les réseaux sociaux, M. Erdogan a félicité les ingénieurs, techniciens et membres de l'équipage, affirmant que le « Siècle de la Turquie » continuera de s'élever sur les ailes du KAAN. Parallèlement, les Industries aéronautiques et spatiales turques (TUSAŞ) ont lancé une carte commémorative numérique interactive permettant au public et aux passionnés de générer des souvenirs personnalisés pour commémorer ce vol historique. Cette initiative a suscité un vif engouement en ligne, servant d'outil de sensibilisation aux progrès de la fabrication militaire et de l'ingénierie aérospatiale du pays."
-      }
-    },
-    {
-      "term": "foster moreau",
-      "countries": [
-        "MX",
-        "CA",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.reutersconnect.com/item/christmas-lights-in-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDSUVIQUE",
-      "why": {
-        "ar": "تابع المشجعون لقطات مميزة لمباريات كرة القدم الأمريكية وتجهيزات أعياد الميلاد في مدريد ضمن اهتمامات الجمهور الرياضي.",
-        "en": "Sports fans engaged with highlights from NFL matchups and seasonal holiday displays featuring festive lights in Madrid.",
-        "fr": "Les passionnés de sport ont suivi des actualités sur les matchs de football américain et des illuminations festives de Noël à Madrid."
-      },
-      "summary": {
-        "ar": "شهد محرك البحث تفاعلاً واسعاً حول مواضيع متنوعة شملت منافسات دوري كرة القدم الأمريكية (NFL) وتحليلات الفرق الرياضية، بالتزامن مع استعراض صور ترخيصية لمظاهر احتفالات أعياد الميلاد وإضاءة الشوارع في العاصمة الإسبانية مدريد. وركزت المتابعات على المباريات الحاسمة في جدول مسابقات كرة القدم الأمريكية وتغطية أداء النجوم واللاعبين البارزين على الساحة الرياضية الدولية. وتأتي هذه الاهتمامات ضمن التغطيات الإعلامية واسعة النطاق التي ترافق فترة الأعياد السنوية، والتي تجمع بين المحتوى الترفيهي الرياضي والمشاهد البصرية الاحتفالية من مختلف المدن العالمية الكبرى دون تسجيل أحداث استثنائية مرتبطة بالأسماء المدرجة في البحث.",
-        "en": "Internet users engaged with a mix of trending topics spanning National Football League (NFL) matchups and licensed imagery capturing festive Christmas lighting across the streets of Madrid. Coverage focused on competitive athletic updates, team statistics, and player performances amidst the busy holiday sports calendar. These trending searches reflected the seasonal intersection of professional sports reporting and holiday lifestyle content circulating internationally, as followers tracked live broadcasts, game previews, and festive visual displays from major metropolitan areas around the world.",
-        "fr": "Les internautes se sont intéressés à un ensemble de sujets comprenant des actualités sur les matchs de la ligue professionnelle de football américain (NFL) ainsi que des images sous licence illustrant les illuminations de Noël dans les rues de Madrid. La couverture s'est concentrée sur les classements des équipes et les performances des joueurs au milieu du calendrier sportif des fêtes de fin d'année. Ces recherches ont reflété la convergence saisonnière entre l'actualité sportive professionnelle et les contenus festifs partagés à l'international, les abonnés suivant les retransmissions en direct et les décors des grandes métropoles mondiales."
-      }
-    },
-    {
-      "term": "عيد الميلاد",
-      "countries": [
-        "SA",
-        "IQ"
+        "GB"
       ],
       "category": "culture",
-      "news": "https://www.alarabiya.net/last-page/2026/12/25/%D8%A7%D9%84%D8%A8%D8%A7%D8%A8%D8%A7-%D9%84%D9%8A%D9%88-%D9%8A%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85-%D9%85%D8%B9%D9%82%D8%AF-%D9%84%D9%8A%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF",
+      "news": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o",
       "why": {
-        "ar": "شهدت احتفالات عيد الميلاد مواقف متباينة شملت أسف البابا لتعقيدات العالم وتبادل الاتهامات بشأن هدنة الأعياد في أوكرانيا.",
-        "en": "Christmas celebrations saw the Pope expressing regret over global crises while Russia and Ukraine exchanged accusations regarding holiday truce violations.",
-        "fr": "Les célébrations de Noël ont été marquées par les regrets du Pape face aux crises mondiales et par des accusations mutuelles de trêve en Ukraine."
+        "ar": "شارك الرئيس الأمريكي وزوجته في الإجابة على اتصالات الأطفال ضمن برنامج قيادة الدفاع الجوي لتتبع رحلة سانتا.",
+        "en": "The US President and First Lady participated in answering children's calls through the NORAD Santa tracking program.",
+        "fr": "Le président américain et la Première dame ont participé à l'appel d'enfants via le programme de suivi du Père Noël du NORAD."
       },
       "summary": {
-        "ar": "تزامنت احتفالات عيد الميلاد المجيد مع مواقف سياسية ودينية بارزة، حيث أعرب بابا الفاتيكان في قداس العيد عن أسفه الشديد للتعقيدات والنزاعات الكثيرة التي يعاني منها العالم المعاصر، داعياً إلى السلام ونبذ الحروب. وعلى الصعيد الدبلوماسي والميداني، تبادلت روسيا وأوكرانيا الاتهامات بشأن خرق هدنة عيد الميلاد المقترحة، حيث حملت موسكو الجانب الأيوني مسؤولية انتهاك التهدئة المعلنة ومواصلة القصف، في حين نفت كييف تلك المزاعم وأكدت التزامها بالدفاع عن أراضيها. وقد غلبت الأجواء التوتر والأمنية على التغطيات الإخبارية المرافقة للأعياد في عدة مناطق نتيجة استمرار الأزمات الإقليمية والنزاعات المسلحة المستمرة.",
-        "en": "Christmas holiday observances unfolded against a backdrop of global tensions, as the Pope expressed deep regret during Christmas Mass over the multitude of conflicts and complexities plaguing the modern world, calling for peace and humanitarian solidarity. On the geopolitical front, Russia and Ukraine exchanged mutual accusations regarding violations of a proposed Christmas truce. Moscow blamed Ukrainian forces for breaching the holiday ceasefire and launching attacks, while Kyiv rejected the claims and asserted its right to self-defense. The juxtaposition of traditional holiday festivities and ongoing armed conflicts dominated international news reporting as communities marked the seasonal milestone under the shadow of war.",
-        "fr": "Les célébrations de Noël se sont déroulées sur fond de tensions géopolitiques, le Pape ayant exprimé lors de la messe de la Nativité de vifs regrets face aux multiples crises et conflits qui meurtrissent le monde moderne, tout en appelant à la paix. Sur le plan diplomatique et militaire, la Russie et l'Ukraine se sont rejeté la responsabilité de violations d'une trêve de Noël proposée. Moscou a accusé les forces ukrainiennes d'avoir enfreint le cessez-le-feu de circonstance, tandis que Kyiv a rejeté ces allégations en réaffirmant sa légitime défense. La juxtaposition des festivités traditionnelles et des hostilités en cours a dominé l'actualité internationale, de nombreuses communautés célébrant cette période sous l'ombre des conflits armés."
-      }
-    },
-    {
-      "term": "jake paul",
-      "countries": [
-        "TR",
-        "MA"
-      ],
-      "category": "sports",
-      "news": "https://www.espn.com/boxing/story/_/id/50875609/jake-paul-boxing-ko-loss-youtube",
-      "why": {
-        "ar": "استعرض اليوتيوبر والملاكم الأمريكي جake بول مسيرته في عالم القتال استعداداً لمواجهاته القادمة في حلبات الملاكمة الاحترافية.",
-        "en": "American YouTuber-turned-boxer Jake Paul reflected on his combat sports career and roots as he prepared for his high-profile boxing matches.",
-        "fr": "Le vidéaste et boxeur américain Jake Paul est revenu sur son parcours dans les sports de combat en se préparant pour ses prochains combats."
-      },
-      "summary": {
-        "ar": "سلطت التقارير الرياضية الضوء على مسيرة اليوتيوبر الأمريكي جيك بول الذي اختبر حدوده في عالم الملاكمة الاحترافية، متجهاً نحو العودة إلى جذوره الرقمية بعد خوضه نزالات قوية ضد أسماء بارزة. وتأتي هذه التطورات وسط ترقب جماهيري لنتائج نزالاته الكبرى، بما فيها مواجهاته المرتقبة في دبي وسجله المليء بالتحديات منذ انتقاله من صناعة المحتوى على الإنترنت إلى رياضات القتال العنيفة. وقد واجه بول تساؤلات مستمرة حول جاهزيته البدنية وتعافيه من إصابات سابقة في الفك، إلا أنه واصل تأكيد تصميمه على المنافسة بقوة قبل اتخاذ أي قرارات مستقبلية بشأن اعتزال المحترفين في حال تعرضه لأي هزائم جديدة.",
-        "en": "Sports media examined the career trajectory of American YouTuber-turned-boxer Jake Paul as he balanced his high-profile combat sports endeavors with his digital roots. Paul, who has tested his limits inside the boxing ring against formidable opponents, faced continuous scrutiny regarding his physical readiness and recovery following previous jaw injuries. Promoters and sports analysts highlighted his ongoing preparations for major international bouts, including his highly publicized matches in Dubai. While maintaining a competitive record in professional boxing, Paul has addressed media questions about his future in the sport, vowing to remain fully dialed into his training regimen as he navigates the next chapter of his athletic career.",
-        "fr": "Les médias sportifs ont examiné le parcours du vidéaste américain transformé en boxeur Jake Paul alors qu'il concilie ses ambitions dans les sports de combat et ses origines numériques. Paul, qui a testé ses limites sur le ring face à des adversaires redoutables, a fait l'objet d'un examen minutieux concernant sa condition physique et sa guérison après de précédentes blessures à la mâchoire. Les analystes ont mis en avant ses préparatifs pour des combats internationaux d'envergure, notamment ses affrontements très médiatisés à Dubaï. Tout en maintenant un palmarès compétitif en boxe professionnelle, Paul a répondu aux interrogations des médias sur son avenir sportif, affirmant son engagement total dans son entraînement à l'aube d'une nouvelle étape de sa carrière."
-      }
-    },
-    {
-      "term": "harry potter",
-      "countries": [
-        "ES",
-        "DZ"
-      ],
-      "category": "culture",
-      "news": "https://www.nytimes.com/2026/12/24/arts/television/harry-potter-tv-show.html",
-      "why": {
-        "ar": "الإعلان عن تفاصيل ومواعيد إطلاق المسلسل التلفزيوني الجديد المنتظر على منصات البث.",
-        "en": "The Harry Potter franchise captured public interest as new details and release schedules emerged regarding the upcoming television series adaptation.",
-        "fr": "La franchise Harry Potter a captivé l'intérêt du public avec l'annonce de nouveaux détails sur la série télévisée adaptée pour les plateformes de streaming."
-      },
-      "summary": {
-        "ar": "عادت سلسلة الخيال الشهيرة \"هاري بوتر\" لتتصدر واجهة الأحداث الثقافية والترفيهية بالتزامن مع الكشف عن تفاصيل جديدة حول مسلسل الطلفزيون المرتقب استنادا إلى كتب الكروان جي كي رولينغ. وتضمنت التغطيات مواعيد العرض الرسمي عبر منصات البث الرقمي مثل HBO Max في مختلف الدول الأوروبية والعالمية، وسط ترقب واسع من ملايين المعجبين. ويسلط النقاد الضوء على الأبعاد الإنتاجية للمشروع الجديد الذي يهدف إلى إعادة إحياء العالم السحري للطفل الذي نجا من لورد فولدمورت عبر رؤية بصرية معاصرة تمتد لعدة مواسم، مما يجدد شعبية السلسلة الأسطورية لدى أجيال جديدة من المتابعين.",
-        "en": "The beloved fantasy franchise Harry Potter drew widespread public attention as platforms and entertainment outlets released comprehensive details regarding the highly anticipated upcoming television series adaptation. Updates highlighted premiere schedules and streaming details on platforms like HBO Max across global markets, generating immense excitement among the global fan base. Cultural critics and media commentators explored how the multi-season television adaptation aims to faithfully re-adapt J.K. Rowling's literary works, offering a fresh visual interpretation of the magical world for both longtime enthusiasts and a new generation of viewers discovering the boy who lived.",
-        "fr": "La franchise fantastique Harry Potter a captivé l'attention du public alors que de nouveaux détails et calendriers de diffusion ont été révélés concernant la future série télévisée adaptée des romans. Les informations ont mis en avant les horaires de première sur des plateformes telles que HBO Max sur les marchés internationaux, suscitant l'enthousiasme des millions de fans. Les critiques culturels ont analysé la manière dont cette adaptation télévisée multi-saisons vise à restituer fidèlement l'œuvre de J.K. Rowling, offrant une nouvelle interprétation visuelle du monde magique pour les fidèles de la première heure comme pour une nouvelle génération de spectateurs."
-      }
-    },
-    {
-      "term": "إسرائيل",
-      "countries": [
-        "DZ",
-        "IQ"
-      ],
-      "category": "world",
-      "news": "https://www.alquds.co.uk/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B4%D8%A7%D8%A8%D8%A7%D9%83-%D8%A3%D8%B3%D8%A8%D9%82-%D8%A3%D8%B9%D8%B1%D9%81%D9%87%D9%85-%D8%AC%D9%8A%D8%AF%D8%A7%D9%8B-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7/",
-      "why": {
-        "ar": "حذر مسؤولون أمنيون سابقون في إسرائيل من مخاطر الاغتيالات السياسية وتصاعد التوترات الداخلية التي قد تقود إلى حرب أهلية.",
-        "en": "Former security officials in Israel have warned against the looming threat of political assassinations and escalating internal polarization leading toward civil conflict.",
-        "fr": "D'anciens responsables de la sécurité en Israël ont mis en garde contre la menace imminente d'assassinats politiques et de polarisations internes."
-      },
-      "summary": {
-        "ar": "حذر رئيس جهاز الأمن الداخلي الإسرائيلي (الشاباك) الأسبق من مخاطر متزايدة تحيط بالوضع السياسي والأمني الداخلي في إسرائيل، مشيراً إلى أن اغتيالات سياسية محتملة باتت تلوح في الأفق في ظل الاحتقان الشديد. وأوضح المسؤول السابق أن التحريض السياسي المستمر والخطاب العنيف بين الأقطاب السياسية يعيدان إلى الأذهان الأجواء التي سبقت اغتيال رئيس الوزراء الأسبق إسحق رابين عام 1995. وتأتي هذه التحذيرات وسط مناقشات مستمرة حول خطط سياسية وأمنية مستقبلية تشمل تفاهمات ميدانية واستراتيجية طويلة الأمد في ظل التحديات الإقليمية والداخلية المعقدة التي تمر بها البلاد.",
-        "en": "A former head of Israel's Shin Bet internal security agency issued stark warnings regarding the escalating domestic political crisis, asserting that political assassinations are increasingly foreseeable amid a severely toxic public discourse. The former official drew parallels between current rhetoric and the volatile political climate that preceded the assassination of late Prime Minister Yitzhak Rabin in 1995, cautioning that internal polarization could precipitate severe civil strife. These warnings coincide with ongoing political and security debates concerning strategic military phases and long-term security frameworks amid the country's multifaceted domestic and regional challenges.",
-        "fr": "Un ancien chef du service de sécurité intérieure israélien (Shin Bet) a lancé de graves avertissements concernant la crise politique intérieure, affirmant que des assassinats politiques menacent le pays sur fond d'un climat de division prononcé. L'ancien responsable a établi des parallèles entre la rhétorique actuelle et le climat politique toxique qui avait précédé l'assassinat du Premier ministre Yitzhak Rabin en 1995, prévenant qu'une telle polarisation pourrait mener vers de graves troubles civils. Ces mises en garde coïncident avec des débats politiques et sécuritaires continus sur les stratégies militaires et institutionnelles face aux défis complexes de la région."
-      }
-    },
-    {
-      "term": "stop",
-      "countries": [
-        "BR"
-      ],
-      "category": "world",
-      "news": "https://www.cnn.com/2026/12/24/weather/christmas-winter-storm",
-      "why": {
-        "ar": "ضربت عاصفة شتوية قوية شمال شرق الولايات المتحدة مسببة انقطاع الكهرباء وإلغاء مئات الرحلات الجوية خلال فترة الأعياد.",
-        "en": "A powerful winter storm battered the northeastern United States, causing widespread power outages and hundreds of flight cancellations during the holidays.",
-        "fr": "Une puissante tempête hivernale a frappé le nord-est des États-Unis, provoquant des pannes de courant massives et des annulations de vols pendant les fêtes."
-      },
-      "summary": {
-        "ar": "اجتاحت عاصفة شتوية عاتية المناطق الشمالية الشرقية من الولايات المتحدة الأمريكية، مما أدى إلى شلل واسع في حركة السفر وتعطيل خطط ملايين المسافرين خلال عشية عيد الميلاد. وتسببت الرياح العاتية والأمطار الغزيرة والثلوج في انقطاع التيار الكهربائي عن مئات الآلاف من المنازل والشركات في عدة ولايات. وألغت شركات الطيران الكبرى أكثر من 700 رحلة جوية بينما تأجلت آلاف الرحلات الأخرى في المطارات الرئيسية مثل لاغوارديا ونيويورك. وحذرت السلطات المعنية المواطنين من مخاطر الفيضانات والسيول والظروف الجوية الخطرة على الطرق السريعة، داعية إلى توخي الحذر الشديد مع استمرار امتداد العاصفة عبر البلاد.",
-        "en": "A powerful cross-country winter storm battered the northeastern United States, severely disrupting holiday travel and shutting down major transportation arteries ahead of Christmas. Torrential rainfall, flooding, and strong winds caused widespread power outages affecting hundreds of thousands of residents and travelers across multiple states. Major commercial airlines cancelled nearly 700 Christmas Eve flights while thousands of additional departures faced severe delays at busy hubs like LaGuardia Airport in New York. Emergency management authorities issued urgent warnings regarding hazardous road conditions, urban flooding, and transport disruptions, urging the public to exercise extreme caution as the severe weather system swept across the East Coast.",
-        "fr": "Une puissante tempête hivernale a frappé le nord-est des États-Unis, perturbant gravement les déplacements des fêtes et paralysant les axes de transport majeurs avant Noël. Des pluies torrentielles, des inondations et des vents violents ont provoqué des pannes de courant généralisées touchant des centaines de milliers de foyers et de voyageurs dans plusieurs États. Les compagnies aériennes ont annulé près de 700 vols la veille de Noël tandis que des milliers d'autres départs ont subi de graves retards dans des aéroports majeurs tels que LaGuardia à New York. Les autorités de gestion des urgences ont émis des avertissements urgents concernant les conditions routières dangereuses et les inondations urbaines, exhortant le public à faire preuve de la plus grande prudence."
-      }
-    },
-    {
-      "term": "erdbeben türkei",
-      "countries": [
-        "DE"
-      ],
-      "category": "world",
-      "news": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte",
-      "why": {
-        "ar": "أُيواء المئات من متضرري الزلازل في تركيا داخل مراكز إيواء مؤقتة وفنادق بعد تنظيم احتجاجات للمطالبة بتحسين ظروفهم المعيشية.",
-        "en": "Hundreds of earthquake victims in Turkey were accommodated in temporary shelters and hotels following protests demanding better living conditions.",
-        "fr": "Des centaines de victimes de séismes en Turquie ont été logées dans des hébergements d'urgence et des hôtels à la suite de manifestations."
-      },
-      "summary": {
-        "ar": "أعلنت السلطات التركية عن إيواء نحو 800 من متضرري الزلازل في مساكن مؤقتة وفنادق بعد سلسلة من الاحتجاجات الشعبية التي نظمها المتضررون للمطالبة بتوفير حلول سكنية لائقة. وتركزت التحركات الاحتجاجية في مناطق مثل فان، حيث طالب السكان المحليون المتضررون من تداعيات الزلازل المدمرة بتسريع وتيرة تسليم المساكن الدائمة وتحسين الخدمات الإيوائية المقدمة لهم خلال فصل الشتاء القارس. واستجابة لتلك الضغوط، قامت الجهات الرسمية المعنية بتسكين مئات العائلات في مراكز إيواء مجهزة وفنادق متعاقد معها لتخفيف معاناتهم المعيشية وضمان توفير بيئة آمنة ريثما تكتمل مشاريع إعادة الإعمار الإنشائية.",
-        "en": "Turkish authorities have relocated approximately 800 earthquake victims into temporary shelters and designated hotels following protests organized by displaced residents demanding improved living conditions. The demonstrations, notably reported in the eastern region of Van, stemmed from local frustration over delays in permanent housing reconstruction and inadequate winter shelter provisions. In response to the public appeals and demonstrations, regional management agencies arranged emergency accommodation to house hundreds of affected individuals and families, aiming to alleviate hardships during the harsh winter season while long-term housing projects remain underway.",
-        "fr": "Les autorités turques ont relogé environ 800 victimes de séismes dans des hébergements temporaires et des hôtels à la suite de manifestations organisées par des résidents déplacés exigeant de meilleures conditions de vie. Les protestations, signalées notamment dans la région de Van, exprimaient la frustration locale face aux retards dans la reconstruction des logements permanents et aux insuffisances des abris hivernaux. En réponse à ces revendications, les agences de gestion régionales ont organisé des solutions d'hébergement d'urgence pour abriter des centaines de personnes et de familles touchées, afin de soulager leurs difficultés pendant la rude saison hivernale en attendant l'achèvement des chantiers de reconstruction."
+        "ar": "شارك الرئيس الأمريكي دونالد ترمب وزوجته ميلانيا ترمب في الفعالية السنوية لقيادة الدفاع الجوي أمريكي الشمالية (نوراد) لتتبع رحلة سانتا كلوز. وتلقى المسؤولون اتصالات هاتفية من الأطفال عشية عيد الميلاد للإجابة عن أسئلتهم حول موقع سانتا وتحركاته حول العالم. وتعود هذه التقليد السنوي إلى أكثر من سبعة عقود عندما اتصل طفل بالخط العسكري بالخطأ إثر إعلان تجاري. وتعتمد قيادة نوراد في تتبعها على تقنيات رادار متطورة وأقمار صناعية لضمان تقديم تجربة ممتعة للأسر. وتحظى هذه الفعالية بمتابعة واسعة واهتمام إعلامي كبير كل عام.",
+        "en": "US President Donald Trump and First Lady Melania Trump joined the North American Aerospace Defense Command's annual tradition of tracking Santa Claus. Officials answered children's phone calls on Christmas Eve, providing updates on Santa's global journey. The NORAD tradition originated over seven decades ago when a child accidentally dialed a military hotline following a misprinted advertisement. NORAD utilizes advanced satellite technology, fighter jets, and radar systems to monitor and report Santa's movements worldwide. The festive tracking event continues to engage millions of families and children globally every year.",
+        "fr": "Le président américain Donald Trump et la Première dame Melania Trump ont participé à la tradition annuelle du NORAD pour suivre le voyage du Père Noël. Des responsables ont répondu aux appels téléphoniques d'enfants la veille de Noël pour les informer de la position du Père Noël à travers le monde. Cette tradition a débuté il y a plus de soixante-dix ans à la suite d'un appel par erreur vers une ligne militaire. Le NORAD utilise des technologies de pointe, des satellites et des radars pour assurer le suivi de l'événement. Cette initiative festive continue de captiver des millions de familles chaque année."
       }
     },
     {
@@ -327,14 +291,50 @@
       "category": "tech",
       "news": "https://www.phonandroid.com/ps5-ce-brevet-laisse-esperer-une-manette-dualsense-enfin-debarrassee-du-drift-mais-quen-est-il-vraiment.html",
       "why": {
-        "ar": "سجلت شركة سوني براءة اختراع جديدة خاصة بوذع وحدات التحكم لجهاز بلايستيشن وسط تطلعات اللاعبين لحل مشكلة انجراف العصا الأفقية.",
-        "en": "Sony filed a new patent for a PlayStation controller component, sparking player hopes for a future solution to the persistent analog stick drift issue.",
-        "fr": "Sony a déposé un brevet pour une manette de PlayStation, suscitant l'espoir des joueurs quant à une solution future au problème persistant de dérive des sticks."
+        "ar": "سجلت سوني براءة اختراع جديدة لتصميم وحدة تحكم ألعاب بلايستيشن وسط تساؤلات حول معالجة مشكلة انحراف العصا.",
+        "en": "Sony filed a new patent for a PlayStation controller design, sparking discussions regarding potential stick drift solutions.",
+        "fr": "Sony a déposé un nouveau brevet pour une manette de PlayStation, relançant les discussions sur le problème de dérive."
       },
       "summary": {
-        "ar": "تقدمت شركة سوني اليابانية بطلب تسجيل براءة اختراع جديدة لتصميم خاص بوحدة تحكم ألعاب بلايستيشن (PlayStation)، مما أثار تكهنات ونقاشات واسعة بين مجتمع اللاعبين على منصات الإنترنت حول احتمالية تضمنها تقنيات تقضي نهائياً على مشكلة \"الانجراف\" (Stick Drift) الشهيرة التي تواجه ذراعات التحكم DualSense. ورغم أن وثيقة براءة الاختراع الرسمية لا تتضمن ذكراً صريحاً لحل مشكلة الانجراف، إلا أن اللاعبين يترقبون تحديثات تقنية مشابهة لتلك التي تقدمها شركات منافسة باستخدام المستشعرات المغناطيسية لتجنب التآكل الميكانيكي المستمر للمكونات التقليدية. ولم تعلق سوني رسمياً عما إذا كانت هذه التقنية ستُعتمد في أجيال منصات المستقبل مثل بلايستيشن 6.",
-        "en": "Sony filed a new patent application regarding a PlayStation controller component, prompting widespread speculation and discussions on platforms like Reddit among gamers hoping for a permanent solution to the notorious analog stick drift issue affecting DualSense controllers. While the patent documentation does not explicitly mention stick drift resolution, players drew comparisons to competitor technologies utilizing magnetic sensors to prevent mechanical wear and tear over time. Sony has not yet officially confirmed whether this technical design will be integrated into upcoming hardware iterations, keeping the gaming community eager for hardware durability improvements.",
-        "fr": "Sony a déposé une nouvelle demande de brevet concernant un composant de manette PlayStation, suscitant de nombreuses spéculations parmi les joueurs quant à une solution potentielle au problème persistant de la dérive des joysticks (stick drift) qui affecte les manettes DualSense. Bien que le document de brevet ne mentionne pas explicitement la résolution de ce défaut, les utilisateurs font le parallèle avec des technologies concurrentes utilisant des capteurs magnétiques pour éliminer l'usure mécanique. Sony n'a pas encore confirmé officiellement si cette conception technique sera intégrée aux futures générations de consoles, laissant la communauté dans l'attente d'améliorations de la durabilité matérielle."
+        "ar": "قدمت شركة سوني براءة اختراع جديدة لتصميم وحدة تحكم مخصصة لمنصات بلايستيشن، مما أثار تكهنات واسعة بين اللاعبين على منصات التواصل. وتناقش المستخدمون احتمالية أن تسهم التقنية الجديدة في القضاء على مشكلة انحراف العصا (التريفت) التي تواجه وحدات التحكم الحالية. ومع ذلك، لم تشر وثائق براءة الاختراع بشكل صريح إلى حلول مباشرة لهذه المشكلة التقنية. ويعاني العديد من اللاعبين من هذه الظاهرة التي تؤثر على دقة اللعب منذ إصدار الجيل الحالي من الأجهزة. وتبقى تطلعات اللاعبين مرتفعة ترقباً لأي تحسينات معتمدة من الشركات المصنعة.",
+        "en": "Sony filed a new patent application detailing a controller design for PlayStation hardware, sparking speculation among gaming communities on platforms like Reddit. Enthusiasts discussed whether the updated hardware might address the persistent stick drift issue that has affected the DualSense controllers. However, the patent documentation itself did not explicitly mention solutions for stick drift mechanics. Controller drift has been a notable frustration for many players, causing unintended in-game movements. Gamers continue to look toward console manufacturers for hardware innovations that permanently resolve the issue.",
+        "fr": "Sony a déposé une nouvelle demande de brevet pour la conception d'une manette de PlayStation, suscitant des spéculations au sein de la communauté des joueurs. Certains utilisateurs ont évoqué la possibilité que cette conception résolve le problème persistant de dérive des joysticks qui touche les manettes actuelles. Cependant, les documents du brevet ne font aucune mention explicite de solutions à ce défaut technique. Ce problème de dérive constitue une source de frustration pour de nombreux joueurs depuis plusieurs années. Les passionnés attendent des fabricants des innovations matérielles durables."
+      }
+    },
+    {
+      "term": "erdbeben türkei",
+      "countries": [
+        "DE"
+      ],
+      "category": "world",
+      "news": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte",
+      "why": {
+        "ar": "نقل المئات من متضرري الزلازل في تركيا إلى مراكز إيواء مؤقتة وفنادق إثر احتجاجات ومطالبات رسمية.",
+        "en": "Hundreds of earthquake victims in Turkey were accommodated in temporary shelters and hotels following protests.",
+        "fr": "Des centaines de victimes de séismes en Turquie ont été hébergées dans des abris temporaires et des hôtels après des manifestations."
+      },
+      "summary": {
+        "ar": "شهدت عدة مناطق في تركيا، من بينها ولاية فان، توفير مأوى لمئات المتضررين من الزلازل في منشآت إيواء مؤقتة وفنادق. جاءت هذه الإجراءات في أعقاب تنظيم متظاهرين احتجاجات للمطالبة بتأمين سكن ملائم وآمن للعائلات المتضررة. وتعمل السلطات المحلية بالتعاون مع المؤسسات المعنية على توزيع النازحين وتوفير الخدمات الأساسية لهم. وتسعى الحكومة لاحتواء الأزمة وتلبية احتياجات المواطنين الإنسانية في ظل الظروف الجوية القاسية. وتستمر الجهود الرسمية لمتابعة أوضاع الأسر المتضررة وإيجاد حلول سكنية مستدامة.",
+        "en": "In several regions of Turkey, including Van, hundreds of earthquake victims were relocated to temporary shelters and hotels following local protests. Demonstrators had mobilized to demand adequate and secure housing options for families displaced by seismic events. Local authorities and relevant agencies worked to coordinate the accommodation process and distribute essential provisions. The government's efforts aim to address humanitarian needs and alleviate hardships amid harsh seasonal weather. Officials continue to monitor conditions and work toward long-term housing solutions for affected residents.",
+        "fr": "Dans plusieurs régions de Turquie, des centaines de victimes de séismes ont été hébergées dans des abris d'urgence et des hôtels à la suite de manifestations. Les protestataires réclamaient des solutions de logement adéquates et sécurisées pour les familles touchées. Les autorités locales ont collaboré avec les organismes compétents pour coordonner l'accueil des sinistrés et leur fournir l'aide nécessaire. Ces mesures visent à répondre aux urgences humanitaires face à des conditions climatiques rigoureuses. Les services officiels poursuivent leurs efforts pour assurer des solutions durables."
+      }
+    },
+    {
+      "term": "ترتيبات نادي سيراميكا كليوباترا لكرة القدم – النادى الاهلى",
+      "countries": [
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.emaratalyoum.com/sports/arab-and-international/PLWLT6GRFNGDHLARWIHPM2MDVM/",
+      "why": {
+        "ar": "استبعد الجهاز الفني للأهلي اللاعب إمام عاشور من قائمة مباراة سيراميكا كليوباترا مع عودة محمود صلاح.",
+        "en": "Al Ahly's coaching staff excluded Imam Ashour from the squad facing Ceramica Cleopatra, while welcoming back Mahmoud Salah.",
+        "fr": "L'encadrement technique d'Al Ahly a écarté Imam Ashour du groupe affronter Ceramica Cleopatra, enregistrant le retour de Mahmoud Salah."
+      },
+      "summary": {
+        "ar": "أعلن الجهاز الفني للنادي الأهلي بقيادة سامي قمصان عن قائمة الفريق لمواجهة سيراميكا كليوباترا في الدوري الممتاز. وشهدت القائمة استبعاد لاعب الوسط إمام عاشور بقرار فني، مع استمرار غياب المهاجم منصف بقرار. في المقابل، استعاد الفريق خدمات اللاعب محمود صلاح بعد غيابه عن المباراتين السابقتين لتعزيز الخيارات الهجومية. وخاض الفريق المباراة على ملعب المقاولون العرب وسط رغبة في تقليص الفارق مع متصدر الترتيب. وضمت القائمة نخبة من اللاعبين البارزين مثل مروان عطية وأكرم توفيق وحسين الشحات.",
+        "en": "Al Ahly's technical staff announced the squad selection for their Egyptian Premier League fixture against Ceramica Cleopatra. The roster notably excluded midfielder Imam Ashour by coaching decision, alongside the continued absence of striker Monsef Bakrar. Conversely, midfielder Mahmoud Salah returned to the squad after missing the team's previous two matches. The team entered the fixture at the Arab Contractors Stadium aiming to secure a victory and narrow the gap with league leaders. The announced squad featured key players including Marwan Attia, Akram Tawfik, and Hussein El Shahat.",
+        "fr": "L'encadrement technique d'Al Ahly a communiqué le groupe retenu pour affronter Ceramica Cleopatra en championnat. La liste a notamment été marquée par l'écartement du milieu de terrain Imam Ashour, tandis que l'attaquant Monsef Bakrar est resté absent. En revanche, le milieu Mahmoud Salah a fait son retour après avoir manqué les deux dernières rencontres. L'équipe a disputé cette confrontation au stade des Entrepreneurs arabes avec la volonté de se rapprocher de la tête du classement. Le groupe comprenait plusieurs cadres de l'effectif."
       }
     }
   ]
