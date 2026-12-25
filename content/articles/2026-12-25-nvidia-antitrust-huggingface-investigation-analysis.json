@@ -1,0 +1,113 @@
+{
+  "slug": "2026-12-25-nvidia-antitrust-huggingface-investigation-analysis",
+  "date": "2026-12-25",
+  "published": "2026-12-25T10:37:44.376Z",
+  "updated": "2026-12-25T10:37:44.376Z",
+  "title": "نيفيديا في مواجهة السلطات الأمريكية: تفكيك أزمة صفقة الـ 13 مليار دولار وتحقيقات الاحتكار",
+  "description": "تواجه شركة نيفيديا ضغوطاً قانونية وسياسية غير مسبوقة في الولايات المتحدة، تتراوح بين تحقيقات مكافحة الاحتكار في صفقة الاستحواذ على منصة Hugging Face بقيمة 13 مليار دولار، وملاحقات فيدرالية بشأن هيمنتها السوقية وشبهات…",
+  "tags": [
+    "نيفيديا",
+    "الذكاء_الاصطناعي",
+    "مكافحة_الاحاحتار",
+    "الاقتصاد_الرقمي",
+    "جينسن_هوانغ"
+  ],
+  "category": "tech",
+  "body": "## مقدمة: العملاق الذي بات يهدد المنافسة\nلم تعد شركة نيفيديا مجرد منتج للرقائق الإلكترونية، بل تحولت إلى العمود الفقري لثورة الذكاء الاصطناعي العالمية. غير أن هذه الهيمنة المتسارعة وضعتها في مسار تصادمي مع السلطات التنظيمية في الولايات المتحدة وأوروبا. وتتمحور الأزمة الحالية حول صفقة استحواذها الضخمة على منصة \"هاجينج فيس\" (Hugging Face) مقابل نحو 13 مليار دولار، وهي الصفقة التي يراها مشرعون أمريكيون خطوة نحو إحكام القبضة على قنوات توزيع نماذج الذكاء الاصطناعي.\n\n## صفقة الـ 13 مليار دولار: لماذا يخشاها المشرعون؟\nبحسب تقارير \"ديجيتال توداي\" و\"رويترز\"، يقود أربعة سيناتورات ديمقراطيين، من بينهم إليزابيث وارين وتشاك شومر، حملة لحث وزارة العدل على عرقلة استحواذ نيفيديا على Hugging Face. تكمن المخاوف في أن نيفيديا، التي تسيطر بالفعل على حوالي 90% من سوق وحدات معالجة الرسومات (GPU) عالية الأداء، قد تصبح \"المالك والبائع\" في آن واحد. \n\nالسيناتورات حذروا من أن امتلاك نيفيديا لأكبر مستودع مفتوح لنماذج الذكاء الاصطناعي قد يدفعها لتفضيل النماذج المحسنة لشرائحها الخاصة، أو جعل معالجاتها هي الخيار الافتراضي، مما يرفع الحواجز الفنية والتكاليف أمام المنافسين. كما أثيرت مخاوف بشأن \"سلامة الذكاء الاصطناعي\"؛ حيث يرى المنتقدون أن توافق المصالح المالية بين شركات القطاع قد يضعف الرغبة في التبليغ عن الثغرات الأمنية.\n\n## دفاع نيفيديا: الحفاظ على الثقة وقيمة الأصول\nمن جانبها، تسعى نيفيديا لتهدئة هذه المخاوف. وصرح جاستن بويتانو، نائب رئيس الشركة لمنتجات الذكاء الاصطناعي للمؤسسات، في مقابلة مع \"بلومبرغ\"، بأن الشركة تعهدت بالإبقاء على Hugging Face كمنصة مفتوحة ومحايدة. \n\nويستند منطق نيفيديا التجاري، وفقاً لما نقله موقع \"ماني كنترول\"، إلى أن تقويض حيادية المنصة سيؤدي بالضرورة إلى تدمير قيمتها السوقية المعتمدة على مجتمع يضم 18 مليون مستخدم. وتؤكد الشركة أن توفير وصول واسع لنماذج الذكاء الاصطناعي منخفضة التكلفة سيحفز في نهاية المطاف الطلب العالمي على الأجهزة والعتاد، وهو ما يخدم مصلحة الصناعة ككل على المدى الطويل.\n\n## جبهات متعددة: تحقيقات الاحتكار وتحديات التصدير\nلا تقتصر الملاحقات على صفقة Hugging Face فحسب، بل تمتد لتشمل ممارسات نيفيديا التجارية بشكل عام. فبحسب شبكة \"إن بي سي نيوز\"، تتقاسم وزارة العدل وهيئة التجارة الفيدرالية (FTC) المهام للتحقيق في سلوكيات عمالقة التكنولوجيا. تركز وزارة العدل بشكل خاص على ما إذا كانت نيفيديا تمنح أسعاراً تفضيلية أو إمدادات حصرية للعملاء الذين يستخدمون تقنياتها فقط.\n\nعلاوة على ذلك، برزت قضية شركة \"ميغاسبيد\" (Megaspeed) السنغافورية كعامل ضغط إضافي. فوفقاً لتقارير \"بورصوراما\" و\"تليشارجه\"، تشتبه السلطات الأمريكية في أن هذه الشركة سهلت وصول كيانات صينية، مثل \"علي بابا\"، إلى رقائق نيفيديا المتطورة (بما في ذلك جيل Blackwell) في التفات على ضوابط التصدير الأمريكية. وقد كشفت وثائق داخلية عن معاملات بقيمة 13.3 مليار دولار قامت بها ميغاسبيد تتعلق برقائق خاضعة للرقابة.\n\n## الاضطرابات الإدارية والتدخل السياسي\nوسط هذه الزوبعة القانونية، واجه الرئيس التنفيذي جينسن هوانغ أزمة شخصية وإدارية حادة. فبعد الكشف عن علاقة خاصة مع مسؤولة سابقة في شركة ميغاسبيد، استقال هوانغ من منصبه، لكنه عاد بعد 11 يوماً فقط بقرار من مجلس الإدارة عقب تدخل مباشر من الرئيس دونالد ترامب، بحسب ما ذكرته المصادر. \n\nهذا التداخل بين القضايا الشخصية والأمن القومي زاد من تعقيد المشهد، حيث تجري نيفيديا حالياً تحقيقاً مستقلاً في احتمالية وجود عملية استخباراتية أجنبية استهدفت رئيسها التنفيذي، بينما تؤكد الشركة التزامها الكامل بالتعاون مع السلطات.\n\n## ما الذي يجب مراقبته في المرحلة المقبلة؟\nبالنسبة للعالم العربي والأسواق الناشئة، فإن نتائج هذه التحقيقات ستحدد شكل المنافسة في قطاع الذكاء الاصطناعي للسنوات العشر القادمة. فإذا نجحت السلطات الأمريكية أو الأوروبية في فرض قيود على استحواذات نيفيديا، فقد يفتح ذلك الباب أمام منافسين جدد أو يشجع على تبني بنى تحتية بديلة.\n\nمن المتوقع إتمام صفقة Hugging Face في النصف الأول من عام 2027، شريطة الحصول على الموافقات التنظيمية. وحتى ذلك الحين، سيظل الترقب سيد الموقف تجاه:\n1. نتائج تحقيقات وزارة العدل بشأن احتكار نيفيديا لإدارة حوسبة الذكاء الاصطناعي (عبر صفقات مثل Run:ai وGroq).\n2. مآل التحقيقات في سنغافورة بشأن شركة ميغاسبيد وشبكات تهريب الرقائق.\n3. مدى التزام نيفيديا الفعلي بوعود \"المنصة المفتوحة\" لضمان بقاء Hugging Face متاحاً لجميع المطورين بغض النظر عن نوع الرقائق المستخدمة.\n\nخلاصة القول، إن نيفيديا تمر حالياً بأخطر مراحل تاريخها؛ حيث تتقاطع فيها طموحات التوسع التكنولوجي مع صرامة قوانين المنافسة وحساسية التوازنات الجيوسياسية بين واشنطن وبكين.",
+  "sources": [
+    {
+      "title": "Nvidia faces calls for antitrust probe of Hugging Face deal from U.S. Democratic senators",
+      "url": "https://www.digitaltoday.co.kr/en/view/142606/nvidia-democratic-senators-urge-antitrust-probe-of-13-billion-hugging-face-deal",
+      "publisher": "DigitalToday"
+    },
+    {
+      "title": "Nvidia touts $13 billion Hugging Face deal amid Jensen Huang scrutiny",
+      "url": "https://www.moneycontrol.com/world/nvidia-touts-13-billion-hugging-face-deal-amid-jensen-huang-scrutiny-article-14106561.html",
+      "publisher": "Moneycontrol"
+    },
+    {
+      "title": "NVIDIA Defends US$13B Hugging Face Deal Amid Growing Scrutiny",
+      "url": "https://www.analyticsinsight.net/news/nvidia-defends-us13b-hugging-face-deal-amid-growing-scrutiny",
+      "publisher": "Analytics Insight"
+    },
+    {
+      "title": "U.S. regulators to open antitrust probes into Nvidia, Microsoft and OpenAI",
+      "url": "https://www.nbcnews.com/business/business-news/us-regulators-open-antitrust-probes-nvidia-microsoft-openai-rcna155910?os=apprefDapp",
+      "publisher": "NBC News"
+    },
+    {
+      "title": "NVIDIA : la société d'Alice Huang Megaspeed a généré pour 13,3 milliards de dollars de transactions de GPU",
+      "url": "https://www.clubic.com/actualite-642124-nvidia-la-societe-d-alice-huang-megaspeed-a-genere-pour-13-3-milliards-de-dollars-de-transactions-de-gpu.html",
+      "publisher": "Télécharger"
+    },
+    {
+      "title": "Puces, enquête, liaison : Megaspeed au coeur des turbulences de Nvidia",
+      "url": "https://www.boursorama.com/bourse/actualites/puces-enquete-liaison-megaspeed-au-coeur-des-turbulences-de-nvidia-3f9637039176fbb84602f92e1fa40ae2",
+      "publisher": "Boursorama"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3-flash-preview",
+  "topic": "Nvidia faces $13 billion antitrust investigation by US judicial authorities",
+  "photo_checked": "2026-12-25T10:38:34.176Z",
+  "photos": [
+    {
+      "file": "assets/photos/70554a63cea67e.webp",
+      "wide": "assets/photos/70554a63cea67e-w5b12.webp",
+      "name": {
+        "en": "Jensen Huang",
+        "ar": "جنسن هوانغ",
+        "fr": "Jensen Huang"
+      },
+      "id": "Q305177",
+      "title": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "year": 2026
+    },
+    {
+      "file": "assets/photos/f0f8c24d256f13.webp",
+      "wide": "assets/photos/f0f8c24d256f13-w9502.webp",
+      "name": {
+        "en": "Elizabeth Warren",
+        "ar": "إليزابيث وارن",
+        "fr": "Elizabeth Warren"
+      },
+      "id": "Q434706",
+      "title": "Elizabeth Warren, official portrait, 114th Congress.jpg",
+      "author": "United States Senate",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Elizabeth_Warren,_official_portrait,_114th_Congress.jpg",
+      "year": 2016
+    },
+    {
+      "file": "assets/photos/3e1322b984cba6.webp",
+      "wide": "assets/photos/3e1322b984cba6-w7aa2.webp",
+      "name": {
+        "en": "Lina M. Khan",
+        "ar": "لينا خان",
+        "fr": "Lina Khan"
+      },
+      "id": "Q56523534",
+      "title": "Lina Khan, FTC Chair (cropped).jpg",
+      "author": "Federal Trade Commission",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Lina_Khan,_FTC_Chair_(cropped).jpg",
+      "year": 2021
+    }
+  ],
+  "image": "assets/photos/70554a63cea67e-w5b12.webp",
+  "kind": "story",
+  "summary": "تواجه شركة نيفيديا ضغوطاً قانونية وسياسية غير مسبوقة في الولايات المتحدة، تتراوح بين تحقيقات مكافحة الاحتكار في صفقة الاستحواذ على منصة Hugging Face بقيمة 13 مليار دولار، وملاحقات فيدرالية بشأن هيمنتها السوقية وشبهات حول تهريب رقائق متطورة إلى الصين.",
+  "key_points": [
+    "اعتراض أربعة سيناتورات ديمقراطيين على صفقة الاستحواذ على Hugging Face خشية تعزيز هيمنة نيفيديا على سوق توزيع نماذج الذكاء الاصطناعي.",
+    "سيطرة نيفيديا على 90% من سوق المعالجات الرسومية لمراكز البيانات تضعها تحت مجهر وزارة العدل الأمريكية (DOJ).",
+    "تداخل الملفات القانونية مع قضايا شخصية وجيوسياسية تخص الرئيس التنفيذي جينسن هوانغ وعلاقة الشركة بشركة ميغاسبيد السنغافورية.",
+    "تعهدات من إدارة نيفيديا بالحفاظ على حيادية المنصات المفتوحة لتهدئة مخاوف المطورين والمنظمين في واشنطن وبروكسل."
+  ],
+  "verified": 6
+}
