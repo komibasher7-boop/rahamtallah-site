@@ -1,44 +1,99 @@
 {
-  "updated": "2026-12-25T01:41:12.814Z",
+  "updated": "2026-12-25T02:01:44.604Z",
   "items": [
+    {
+      "term": "jake paul vs cedric doumbe",
+      "countries": [
+        "NG",
+        "DZ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
+      "why": {
+        "ar": "تعدى المقاتل سيدريك دومبو على جيك بول خلال عملية وزن صاخبة قبل نزالهما المرتقب في دبي.",
+        "en": "Cedric Doumbe charged at Jake Paul during a chaotic and heated ceremonial weigh-in ahead of their cruiserweight fight in Dubai.",
+        "fr": "Cedric Doumbe a foncé sur Jake Paul lors d'une pesée cérémonielle chaotique avant leur combat en cruiserweight à Dubaï."
+      },
+      "summary": {
+        "ar": "شهدت العاصمة الاماراتية دبي أجواء مشحونة خلال عملية الوزن الرسمية استعداداً لنزال الملاكمة المنتظر في وزن الكروزر بين يوتيوبر التحول إلى ملاكم جيك بول وبطل الكيك بوكسينغ الفرنسي سيدريك دومبو. قام جيك بول بدفع خصمه خلال المواجهة الختامية وجهاً لوجه، مما دفع دومبو لمحاولة الاشتباك معه والهجوم عليه وسط الفوضى قبل أن يتدخل رجال الأمن لإبعاده وإخراجه من المسرح. يأتي هذا النزال المكون من ثماني جولات في ليلة عيد الميلاد بعد أن تعافى بول من كسر في الفك تعرض له خلال هزيمته أمام أنتوني جوشوا في ديسمبر 2025، حيث صرح بول بأنه سيعتزل في حال تلقيه هزيمة أخرى. يمتلك بول سجلاً احترافياً يبلغ 12 فوزاً مقابل هزيمتين، بينما يخوض دومبو نزاله الاحترافي الثاني فقط في مسيرته وسط تحديات كبيرة وتصريحات ساخنة من الطرفين.",
+        "en": "A heated ceremonial weigh-in in Dubai ahead of the cruiserweight bout between YouTuber-turned-boxer Jake Paul and French kickboxing champion Cedric Doumbe turned chaotic when Paul shoved Doumbe during their final face-off. Doumbe attempted to charge at Paul in response, prompting security to step in and escort the French fighter off the stage. The eight-round Christmas Eve match marks Paul's first return to the ring since suffering a broken jaw and a defeat against Anthony Joshua in December 2025, with Paul vowing to retire if he loses this fight. Paul enters the bout with a professional record of 12-2, while Doumbe steps in for only his second professional boxing match. Both fighters exchanged fiery verbal jabs ahead of the highly anticipated clash, drawing intense media and fan attention.",
+        "fr": "La pesée officielle précédant le combat en catégorie cruiserweight à Dubaï entre le YouTuber devenu boxeur Jake Paul et le champion français de kickboxing Cedric Doumbe a dégénéré lorsque Paul a bousculé son adversaire lors du face-à-face final. En réaction, Doumbe a tenté de charger Paul, obligeant la sécurité à intervenir rapidement pour l'escorter hors de la scène. Ce combat de huit ans prévu le soir de la veille de Noël marque le retour de Paul sur le ring après sa fracture de la mâchoire subie lors de sa défaite face à Anthony Joshua en décembre 2025, le combattant américain ayant juré de prendre sa retraite en cas de défaite. Paul affiche un bilan professionnel de 12 victoires et 2 défaites, tandis que Doumbe dispute seulement son deuxième combat professionnel en boxe anglaise, promettant un affrontement explosif."
+      }
+    },
+    {
+      "term": "roblox",
+      "countries": [
+        "FR",
+        "ES"
+      ],
+      "category": "tech",
+      "news": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+      "why": {
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد منصة الألعاب روبلوكس متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال.",
+        "en": "The Federal Trade Commission has filed a lawsuit against gaming platform Roblox, alleging it misled parents regarding child safety protections.",
+        "fr": "La Commission fédérale du commerce américaine a intenté un procès contre la plateforme de jeux Roblox, l'accusant d'avoir induit les parents en erreur sur la sécurité des enfants."
+      },
+      "summary": {
+        "ar": "تقدمت لجنة التجارة الفيدرالية الأمريكية، بالاشتراك مع ولايتي بنسلفانيا يوتا، بدعوى قضائية رسمية أمام محكمة اتحادية في يوتا ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باسزوكتي. تتهم الدعوى الشركة بتضليل أولياء الأمور والمستخدمين بشأن فعالية تدابير حماية الأطفال والمراهقين من المخاطر والمتحرشين على المنصة التي تضم أكثر من 130 مليون مستخدم نشط يومياً بينهم أطفال لا تتجاوز أعمارهم خمس سنوات. وتشير التهم إلى انتهاك قانون حماية خصوصية الأطفال على الإنترنت والقوانين المحلية، فضلاً عن صعوبة العثور على إعدادات الرقابة الأسرية وحذف الحسابات وتوفير تنبيهات كافية للأهالي.",
+        "en": "The Federal Trade Commission, alongside the states of Pennsylvania and Utah, has filed a federal lawsuit against the popular gaming platform Roblox and CEO David Baszucki. The legal action alleges that Roblox misled parents and users about child safety features, failing to adequately protect kids and teens from online predators. With a daily active user base exceeding 130 million players, including children as young as five, the company is accused of violating the Children's Online Privacy Protection Rule and state laws. The lawsuit claims that Roblox made parental controls and account deletion settings difficult to find and use, while neglecting to provide proper notifications to parents regarding their children's platform activities.",
+        "fr": "La Commission fédérale du commerce américaine, ainsi que les États de Pennsylvanie et de l'Utah, ont engagé des poursuites judiciaires devant un tribunal fédéral contre la plateforme de jeux en ligne Roblox et son PDG David Baszucki. La plainte accuse l'entreprise d'avoir trompé les parents concernant la sécurité des enfants et des adolescents en omettant de les protéger adéquatement contre les prédateurs en ligne. Comptant plus de 130 millions d'utilisateurs actifs quotidiens, dont des enfants dès l'âge de cinq ans, Roblox est soupçonné d'avoir violé la loi fédérale sur la protection de la vie privée des enfants en ligne ainsi que des législations locales, en rendant les contrôles parentaux difficiles d'accès et en omettant de notifier les parents des activités de leurs enfants."
+      }
+    },
     {
       "term": "ترتيب الدوري المصري",
       "countries": [
         "SA",
-        "EG",
         "AE"
       ],
       "category": "sports",
       "news": "https://www.annahar.com/sports/football/378124/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7",
       "why": {
-        "ar": "تعادل الأهلي مع سيراميكا كليوباترا بهدفين لمثلهما في الدوري المصري الممتاز.",
-        "en": "Al Ahly drew 2-2 with Ceramica Cleopatra in the Egyptian Premier League.",
-        "fr": "Al Ahly a fait match nul 2-2 contre Ceramica Cleopatra en Championnat d'Égypte."
+        "ar": "تعادل الأهلي مع سيراميكا كليوباترا بهدفين لمثلهما ليبتعد بيراميدز في صدارة الدوري المصري.",
+        "en": "Al Ahly drew 2-2 with Ceramica Cleopatra in the Egyptian Premier League, allowing Pyramids to extend their lead at the top of the table.",
+        "fr": "Al Ahly a fait match nul 2-2 contre Ceramica Cleopatra en championnat égyptien, permettant à Pyramids de conforter sa place de leader."
       },
       "summary": {
-        "ar": "تعادل نادي الأهلي بنتيجة 2-2 مع مضيفه سيراميكا كليوباترا في المباراة التي أقيمت ضمن منافسات المرحلة الثانية عشرة من الدوري المصري الممتاز لكرة القدم. ونجح سيراميكا في إنهاء الشوط الأول متقدماً بهدفين سجلهما السلوفيني نيتس غراديشار، لكن اللاعب المغربي أشرف بن شرقي أحرز هدفي التعادل للأهلي في الشوط الثاني ليمنح فريقه نقطة واحدة. وبهذه النتيجة، رفع الأهلي رصيده إلى 27 نقطة في المركز الثاني بجدول الترتيب بفارق سبع نقاط خلف المتصدر بيراميدز، بينما وصل سيراميكا كليوباترا إلى النقطة 21 في المركز الخامس.",
-        "en": "Al Ahly played to a 2-2 draw against Ceramica Cleopatra during the 12th round of the Egyptian Premier League. Ceramica dominated the first half, taking a two-goal lead through Slovenian forward Nits Gradisar. However, Moroccan player Achraf Bencharki rescued Al Ahly in the second half by scoring two goals to secure a point for his team. With this result, Al Ahly sits in second place with 27 points, seven points behind league leaders Pyramids FC, while Ceramica Cleopatra holds the fifth spot with 21 points.",
-        "fr": "Al Ahly a concédé un match nul 2-2 face à Ceramica Cleopatra lors de la douzième journée du Championnat d'Égypte de football. Ceramica a mené par deux buts en première période grâce à l'attaquant slovène Nits Gradisar, avant que le Marocain Achraf Bencharki n'égalise pour Al Ahly en seconde mi-temps en inscrivant un doublé. Ce résultat laisse Al Ahly à la deuxième place du classement avec 27 points, à sept longueurs du leader Pyramids, tandis que Ceramica occupe la cinquième position avec 21 points."
+        "ar": "نجا النادي الأهلي من خسارة محققة أمام نظيره سيراميكا كليوباترا ليحقق تعادلاً مثيراً بنتيجة 2-2 في اللقاء الذي أقيم على استاد المقاولون العرب ضمن منافسات المرحلة الثانية عشرة من بطولة الدوري المصري الممتاز. أنهى سيراميكا الشوط الأول متقدماً بهدفين سكنها السلوفيني نيتس غراديشار في الدقيقتين 24 و29، قبل أن ينتفض الأهلي في الشوط الثاني ويسجل النجم المغربي أشرف بن شرقي هدفي التعادل في الدقيقتين 51 و70. وبهذه النتيجة، توقفت سلسلة انتصارات الأهلي ورفع رصيده ليظل في المركز الثاني برصيد 26 نقطة بالتساوي مع الزمالك، بينما ابتعد بيراميدز بصدارة جدول الترتيب بفارق سبع نقاط عن الأهلي وعشر نقاط عن الزمالك.",
+        "en": "Al Ahly escaped a defeat against Ceramica Cleopatra, coming from behind to secure a dramatic 2-2 draw at the Arab Contractors Stadium during the 12th round of the Egyptian Premier League. Ceramica dominated the first half, taking a two-goal lead through Slovenian forward Nits Gradisar in the 24th and 29th minutes. However, Moroccan winger Achraf Bencharki spearheaded Al Ahly's comeback in the second half by scoring two goals in the 51st and 70th minutes. The draw halted Al Ahly's winning streak, leaving them tied with Zamalek in second place with 26 points, while Pyramids extended their lead at the summit of the table, sitting seven points clear of Al Ahly and ten points ahead of Zamalek.",
+        "fr": "Al Ahly a arraché un match nul spectaculaire de 2-2 face à Ceramica Cleopatra au stade des Entrepreneurs Arabes, lors de la 12e journée du championnat d'Égypte de football. Ceramica avait pris une large avance en première période grâce à un doublé de l'attaquant slovène Nits Gradisar aux 24e et 51e minutes. En seconde mi-temps, l'ailier marocain Achraf Bencharki a sonné la révolte pour Al Ahly en inscrivant deux buts décisifs aux 51e et 70e minutes. Ce résultat met fin à la série de victoires d'Al Ahly, qui stagne à la deuxième place du classement à égalité avec le Zamalek avec 26 points, tandis que Pyramids conforte sa première place avec une avance de sept points sur son dauphin."
       }
     },
     {
       "term": "سيراميكا كليوباترا ضد الأهلي",
       "countries": [
-        "MA",
         "DZ",
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.hespress.com/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D9%86%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%B2%D9%8A%D9%85%D8%A9-1861154.html",
+      "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88--%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%8A%D8%B1%D9%81%D8%B6-%D9%87%D8%AF%D9%8A%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%88%D9%8A%D9%8F%D9%86%D9%87%D9%8A-%D8%B3%D9%84%D8%B3%D9%84%D8%A9-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7%D8%AA%D9%87-%D8%A8%D9%80-%D8%B1%D9%8A%D9%85%D9%88%D9%86%D8%AA%D8%A7%D8%AF%D8%A7-%D8%BA%D9%8A%D8%B1-%D9%85%D9%83%D8%AA%D9%85%D9%84%D8%A9/blt544b80d7cdb6d22e",
       "why": {
-        "ar": "سقط الأهلي في فخ التعادل الإيجابي بهدفين لمثلهما أمام مضيفه سيراميكا كليوباترا بالدوري المصري.",
-        "en": "Al Ahly were held to a 2-2 draw away against Ceramica Cleopatra in the Egyptian league.",
-        "fr": "Al Ahly a concédé un match nul 2-2 sur la pelouse de Ceramica Cleopatra en championnat égyptien."
+        "ar": "فرط الأهلي في فوز محتمل وتعادل مع سيراميكا كليوباترا بهدفين لكل منهما في الدوري المصري.",
+        "en": "Al Ahly missed a victory and settled for a 2-2 draw against Ceramica Cleopatra in the Egyptian Premier League clash.",
+        "fr": "Al Ahly a manqué l'occasion de l'emporter et a concédé un match nul 2-2 face à Ceramica Cleopatra en championnat égyptien."
       },
       "summary": {
-        "ar": "فشل الأهلي في تقليص الفارق مع المتصدر بسقوطه في فخ التعادل بهدفين لمثلهما أمام سيراميكا كليوباترا في المرحلة الـ12 من الدوري المصري الممتاز. سجل السلوفيني نيتس غراديشار هدفي سيراميكا في الشوط الأول، قبل أن يرد المغربي أشرف بنشرقي بهدفي التعادل للأهلي في الشوط الثاني. ويعد هذا التعثر الأول للأهلي تحت قيادة مديره الفني سامي قمصان. وبات رصيد الأهلي 27 نقطة في المركز الثاني خلف بيراميدز المتصدر، بينما رفع سيراميكا رصيد نقاطه إلى 21 نقطة في المركز الخامس.",
-        "en": "Al Ahly missed the chance to narrow the gap at the top of the Egyptian Premier League after drawing 2-2 with Ceramica Cleopatra in the 12th round. Slovenian striker Nits Gradisar scored twice in the first half for the hosts, but Moroccan winger Achraf Bencharki leveled the score with two goals in the second half. This marked Al Ahly's first stumble under their current coach Sami Komsan. Al Ahly now has 27 points in second place behind Pyramids, while Ceramica moved to 21 points in fifth place.",
-        "fr": "Al Ahly a manqué l'occasion de se rapprocher de la tête du championnat égyptien en faisant match nul 2-2 face à Ceramica Cleopatra lors de la 12e journée. L'attaquant slovène Nits Gradisar a inscrit un doublé en première période pour les locaux, avant que le Marocain Achraf Bencharki n'égalise grâce à deux buts en seconde mi-temps. Il s'agit du premier faux pas d'Al Ahly sous la houlette de son entraîneur Sami Komsan. Al Ahly compte 27 points à la deuxième place derrière Pyramids, tandis que Ceramica se classe cinquième avec 21 points."
+        "ar": "فشل النادي الأهلي في استغلال الفرص المتاحة ورفض هدية منافسيه ليتعادل إيجابياً بنتيجة 2-2 أمام سيراميكا كليوباترا في المباراة التي جمعتهما على ملعب المقاولون العرب لحساب الجولة الثانية عشرة من الدوري المصري الممتاز. باغت سيراميكا ضيفه بتسجيل هدفين متتاليين في الشوط الأول عن طريق مهاجمه السلوفيني نيتس جراديشار في الدقيقتين 24 و29 بعد مجهود جماعي وتمريرة متقنة من أحمد رمضان بيكهام. وفي الشوط الثاني، قاد المغربي أشرف بن شرقي انتفاضة فريقه مسجلاً هدفين متتاليين في الدقيقتين 51 و70 ليعادل النتيجة لفريقه وسط سيطرة ميدانية في الدقائق الأخيرة من اللقاء، قبل أن تشهد اللحظات الأخيرة توتراً واشتباكات أدت إلى قرارات طرد انضباطية.",
+        "en": "Al Ahly squandered an opportunity to secure a victory, settling for a 2-2 draw against Ceramica Cleopatra at the Arab Contractors Stadium in the 12th round of the Egyptian Premier League. Ceramica stunned the Red Giants in the first half by taking a 2-0 lead through Slovenian striker Nits Gradisar, who scored in the 24th and 29th minutes following assists and teamwork orchestrated by Ahmed Ramadan Beckham. Al Ahly mounted a strong response after the break, with Moroccan star Achraf Bencharki scoring twice in the 51st and 70th minutes to level the score. Despite controlling the remainder of the match, Al Ahly failed to find a winner, and the heated encounter ended with late disciplinary expulsions following on-field altercations.",
+        "fr": "Al Ahly a raté l'occasion de s'imposer en concédant un match nul 2-2 contre Ceramica Cleopatra au stade des Entrepreneurs Arabes lors de la 12e journée du championnat d'Égypte. Ceramica a surpris son adversaire en première mi-temps en prenant un avantage de deux buts grâce à l'attaquant slovène Nits Gradisar aux 24e et 29e minutes. En seconde période, l'international marocain Achraf Bencharki a égalisé pour les Rouges en marquant à la 51e et à la 70e minute. Malgré une domination en fin de match, Al Ahly n'a pas pu arracher la victoire, et la rencontre s'est conclue sur des tensions et des cartons rouges suite à des échauffourées de fin de match."
+      }
+    },
+    {
+      "term": "christmas",
+      "countries": [
+        "GB",
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o",
+      "why": {
+        "ar": "واصل العاملون في قطاع الصحة البريطاني تقديم الرعاية الطبية الحيوية خلال عطلة عيد الميلاد وسط استمرار العواصف الثلجية في شمال شرق الولايات المتحدة.",
+        "en": "NHS staff across the UK continued providing essential healthcare during Christmas as severe winter storms impacted the US Northeast.",
+        "fr": "Le personnel du NHS au Royaume-Uni a assuré les soins de santé essentiels pendant Noël tandis que de violentes tempêtes hivernales frappaient le nord-est des États-Unis."
+      },
+      "summary": {
+        "ar": "بينما احتفل ملايين المواطنين في جميع أنحاء العالم بعطلة عيد الميلاد، واصل العاملون في هيئة الخدمات الصحية الوطنية البريطانية \"NHS\" أداء مهامهم الإنسانية والعمل في المستشفيات وأقسام الطوارئ لتقديم الرعاية الطبية الحيوية للمرضى. وفي سياق متصل، تعرضت منطقة الشمال الشرقي في الولايات المتحدة لعاصفة شتوية قوية تسببت في انقطاع التيار الكهربائي على نطاق واسع وتقطعت السبل بالعديد من المسافرين الذين كانوا يرغبون في قضاء العطلة برفقة عائلاتهم. واستذكر العديد من العاملين الصحيين، ومن بينهم ممرضون أمضوا عقوداً طويلة في خدمة المستشفيات، تفاصيل طقوس الاحتفالات داخل الأقسام الطبية خلال فترات المناوبات الليلية الطويلة التي تصادف الأعياد.",
+        "en": "While millions celebrated the festive season, National Health Service staff across the UK worked through Christmas Day to deliver essential medical care to patients in hospitals. Veteran nurses and healthcare professionals shared their experiences of spending decades on the front lines during the holidays. Meanwhile, severe weather disrupted holiday plans across the globe as a powerful winter storm hammered the Northeastern United States, knocking out power grids and stranding numerous holiday travelers nationwide, severely impacting transportation networks.",
+        "fr": "Alors que le reste du pays célébrait les fêtes de fin d'année, le personnel du NHS au Royaume-Uni est resté mobilisé le jour de Noël pour assurer des soins essentiels dans les hôpitaux, perpétuant une tradition de service de longue date pour les soignants. Parallèlement, les conditions météorologiques ont perturbé les déplacements dans d'autres régions du monde, une violente tempête hivernale ayant frappé le nord-est des États-Unis, provoquant des pannes de courant massives et bloquant de nombreux voyageurs en route pour les fêtes."
       }
     },
     {
@@ -50,14 +105,14 @@
       "category": "science",
       "news": "https://www.bbc.com/arabic/articles/cj93370q2r1wo",
       "why": {
-        "ar": "أضاء آخر وأكبر قمر عملاق في عام 2026 سماء الليل حول العالم تزامناً مع اقترابه من الأرض.",
-        "en": "The final and largest supermoon of 2026 illuminated the night sky around the world.",
-        "fr": "La dernière et plus grande super Lune de 2026 a illuminé le ciel nocturne à travers le monde."
+        "ar": "أضاء آخر وأكبر \"قمر عملاق\" لعام 2026 سماء الليل حول العالم تزامناً مع اقترابه لأقرب مسافة من الأرض.",
+        "en": "The final and largest 'supermoon' of 2026 illuminated the night sky around the world as it reached its closest point to Earth.",
+        "fr": "La dernière et plus grande « super pleine lune » de 2026 a illuminé le ciel nocturne du monde entier alors qu'elle atteignait son point le plus proche de la Terre."
       },
       "summary": {
-        "ar": "شهد العالم ظهور آخر وأكبر قمر عملاق لعام 2026، والذي بلغ ذروة اكتماله في سماء الليل بالتزامن مع عشية عيد الميلاد. ووصل القمر المكتمل، المعروف تقليدياً بـ\"القمر البارد\" أو \"قمر الليالي الطويلة\"، إلى مسافة تقارب 357 ألف كيلومتر من الأرض. واعتبره خبراء الأرصاد الجوية الأكبر من نوعه منذ عام 2026، حيث بدا أكثر سطوعاً وحجماً بسبب اقترابه القياسي. وقد اتضح رصد الظاهرة الفلكية بوضوح في مناطق مختلفة حول العالم بفضل مساره المرتفع نسبياً خلال فترة الانقلاب الشتوي.",
-        "en": "The final and largest supermoon of 2026 reached its peak in the night sky coinciding with Christmas Eve. The full moon, traditionally known as the \"Cold Moon\" or the \"Long Night's Moon,\" came within approximately 357,000 kilometers of Earth. Meteorologists noted it was the largest supermoon since 2018, appearing significantly brighter and larger due to its close proximity. Stargazers around the world had clear views of the astronomical event as it followed a high path across the sky during the winter solstice.",
-        "fr": "La dernière et plus grande super Lune de 2026 a atteint son apogée dans le ciel nocturne à l'occasion de la veille de Noël. Cette pleine Lune, traditionnellement appelée « Lune froide » ou « Lune des longues nuits », s'est approchée à environ 357 000 kilomètres de la Terre. Selon les services météorologiques, il s'agit de la plus grande super Lune depuis 2018, paraissant plus brillante et plus grande en raison de sa proximité record avec notre planète. Les observateurs ont pu admirer ce phénomène astronomique favorisé par une trajectoire élevée lors du solstice d'hiver."
+        "ar": "شهدت سماء الليل حول العالم ظهور آخر وأكبر \"قمر عملاق\" لعام 2026، والذي يُعرف تقليدياً باسم \"القمر البارد\" أو \"قمر الليالي الطويلة\" تزامناً مع الانقلاب الشتوي. بلغ القمر المكتمل ذروته في الساعات الأولى من عشية عيد الميلاد، حيث اقترب من كوكب الأرض مسافة تفوق أي وقت مضى خلال العام، ليصل إلى مسافة تقارب 357 ألف كيلومتر. وأوضح مكتب الأرصاد الجوية البريطاني أن هذا البدر كان الأكبر من نوعه منذ عام 2018، وبدا أكبر حجماً وأكثر سطوعاً بشكل ملحوظ نظراً لمساره المرتفع في السماء، مما سمح لهواة الفلك ورصد النجوم بمشاهدته لفترات أطول في المناطق التي شهدت أجواء صافية وخالية من الغيوم.",
+        "en": "The final and largest supermoon of 2026 lit up the night sky globally, coinciding with its closest approach to Earth for the year. Known traditionally as the 'Cold Moon' or 'Long Night Moon' around the winter solstice, December's full moon peaked during the early hours of Christmas Eve at a distance of approximately 357,000 kilometers from Earth. According to the UK Met Office, it marked the largest supermoon since 2018, appearing significantly larger and brighter due to its high trajectory across the sky. Star-gazers and astronomy enthusiasts enjoyed prolonged viewing opportunities in regions with clear skies, though visibility varied due to winter weather conditions in parts of Europe.",
+        "fr": "La dernière et plus grande super pleine lune de l'année 2026 a illuminé le ciel nocturne mondial à l'occasion de son rapprochement maximal avec la Terre. Également appelée « Lune froide » ou « Lune des longues nuits » en raison de sa coïncidence avec le solstice d'hiver, la pleine lune de décembre a atteint son apogée à l'aube de la veille de Noël, se situant à environ 357 000 kilomètres de notre planète. Selon le Met Office britannique, il s'agit de la plus grande super lune observée depuis 2018. Sa trajectoire élevée dans le ciel et sa proximité exceptionnelle ont offert un spectacle visuel saisissant aux passionnés d'astronomie dans les zones dégagées des intempéries hivernales."
       }
     },
     {
@@ -69,177 +124,14 @@
       "category": "science",
       "news": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
       "why": {
-        "ar": "نشرت وكالة ناسا صورة فضائية لعنقود نجمي يشبه شجرة عيد الميلاد المجيد على بعد آلاف السنين الضوئية.",
-        "en": "NASA released a space image of a star cluster shaped like a Christmas tree located thousands of light-years away.",
-        "fr": "La NASA a publié une image spatiale d'un amas d'étoiles en forme de sapin de Noël situé à des milliers d'années-lumière."
+        "ar": "نشرت وكالة ناسا صورة فضائية لعنقود نجمي يحمل شكل شجرة عيد الميلاد ويبعد نحو 2500 سنة ضوئية عن الأرض.",
+        "en": "NASA has released a cosmic image of a star cluster resembling a Christmas tree, located roughly 2,500 light-years from Earth.",
+        "fr": "La NASA a publié une image cosmique d'un amas d'étoiles en forme de sapin de Noël, situé à environ 2 500 années-lumière de la Terre."
       },
       "summary": {
-        "ar": "شاركت وكالة الفضاء الأمريكية \"ناسا\" صورة التقطها مرصد تشاندرا الفضائي لعنقود نجمي صغير يُعرف باسم \"عنقود شجرة عيد الميلاد النجمي\". ويقع هذا التشكيل الفضائي، المكون من غاز بين النجوم وغبار في منطقة إن جي سي 2264، على مسافة نحو 2500 سنة ضوئية من الأرض في كوكبة وحيد القرن. واستخدم العلماء تقنية \"الألوان الزائفة\" لتسليط الضوء على الأطوال الموجية غير المرئية، مما أظهر نجوماً شابة تتراوح أعمارها بين مليون وخمسة ملايين سنة تتلألأ بأضواء زرقاء وردية تشبه زينة الشجرة.",
-        "en": "NASA shared an image captured by the Chandra X-ray Observatory of a young star cluster known as the Christmas Tree Star Cluster. The cosmic formation, consisting of interstellar gas and dust in the NGC 2264 region, is located about 2,500 light-years from Earth in the constellation Monoceros. Scientists used a \"false colour\" technique to map invisible wavelengths, revealing young stars aged one to five million years twinkling like blue and pink ornaments.",
-        "fr": "La NASA a partagé une image capturée par l'observatoire à rayons X Chandra d'un jeune amas d'étoiles appelé l'amas d'étoiles du Sapin de Noël. Cette formation cosmique, composée de gaz et de poussières interstellaires dans la région NGC 2264, est située à environ 2 500 années-lumière de la Terre dans la constellation de la Licorne. Les scientifiques ont utilisé une technique de « fausses couleurs » pour cartographier les longueurs d'onde invisibles, révélant de jeunes étoiles âgées d'un à cinq millions d'années scintillant comme des décorations bleues et roses."
-      }
-    },
-    {
-      "term": "神奈川県地震",
-      "countries": [
-        "JP"
-      ],
-      "category": "world",
-      "news": "https://news.yahoo.co.jp/articles/411c4813d9fea058b723ffc8e05c4fd964f199c1",
-      "why": {
-        "ar": "ضرب زلزال بلغت قوته 4.3 درجات منطقة شرق محافظة كاناغاوا اليابانية دون تسجيل أضرار أو خطر حدوث تسونامي.",
-        "en": "An earthquake with a magnitude of 4.3 struck eastern Kanagawa Prefecture in Japan with no tsunami threat.",
-        "fr": "Un séisme de magnitude 4,3 a frappé l'est de la préfecture de Kanagawa au Japon, sans risque de tsunami."
-      },
-      "summary": {
-        "ar": "تعرضت منطقة كانتو في اليابان لهزات أرضية متتالية كان أبرزها زلزال بلغت مقداره 4.3 درجات على مقياس ريختر وضرب شرق محافظة كاناغاوا صباح الخميس. وأفادت وكالة الأرصاد الجوية اليابانية بأن مركز الزلزال كان على عمق 100 كيلومتر، مسجلاً حدا أقصى للشدة بلغ 3 درجات في طوكيو وبعض المناطق المجاورة مثل سايتاما. ولم يصدر أي تحذير من احتمال حدوث موجات تسونامي نتيجة الهزة، كما لم ترد تقارير فورية عن وقوع أضرار بشرية أو مادية جسيمة.",
-        "en": "The Kanto region in Japan experienced successive earthquakes, most notably a magnitude 4.3 quake that struck eastern Kanagawa Prefecture. According to the Japan Meteorological Agency, the hypocenter was at a depth of 100 kilometers, recording a maximum intensity of 3 in Tokyo and parts of neighboring Saitama. No tsunami threat was issued following the tremors, and there were no immediate reports of major structural damage or casualties.",
-        "fr": "La région de Kanto au Japon a connu des secousses successives, notamment un séisme d'une magnitude de 4,3 dont l'épicentre était situé à l'est de la préfecture de Kanagawa. D'après l'Agence météorologique du Japon, le foyer se trouvait à une profondeur de 100 kilomètres, atteignant une intensité maximale de 3 à Tokyo et dans certaines zones de Saitama. Aucune alerte au tsunami n'a été déclenchée à la suite de cet événement, et aucun dégât majeur ni victime n'a été recensé dans l'immédiat."
-      }
-    },
-    {
-      "term": "masterchef 4. ceketi kim kazandı",
-      "countries": [
-        "TR"
-      ],
-      "category": "culture",
-      "news": "https://www.cumhuriyet.com.tr/tv-rehberi/masterchef-turkiye-de-24-aralik-ta-4-ceketi-kim-kazandi-son-ceketin-sahibi-kim-oldu-2567913",
-      "why": {
-        "ar": "فازت المتسابقة عائشة بالسترة البيضاء الرابعة لتضمن مقعدها في نهائيات مسابقة مستchef تركيا.",
-        "en": "Contestant Ayse won the fourth white jacket to secure her place in the MasterChef Turkey finals.",
-        "fr": "La candidate Ayse a remporté la quatrième veste blanche pour s'assurer une place en finale de MasterChef Turquie."
-      },
-      "summary": {
-        "ar": "شهدت المنافسات الحماسية في برنامج \"مستchef تركيا\" تحديد صاحب السترة البيضاء الرابعة المؤهلة للمرحلة النهائية من المسابقة. وتنافس المتبارسون عبر مرحلتين لتقديم أفضل الأطباق أمام لجنة التحكيم التي تقيّم أداءهم بدقة عالية. وبعد منافسة قوية جمعت الأسماء البقاء الأخيرة في الميدان، استطاعت المتسابقة عائشة حصد السترة الرابعة والانضمام إلى زملائها المتأهلين مسبقاً، بينما يستعد البقية لخوض الفرصة الأخيرة في الحلقات المقبلة.",
-        "en": "The fierce competition on MasterChef Turkey reached a milestone as the fourth white jacket for the finals was awarded. Remaining contestants competed across two stages, presenting their best dishes to a panel of expert judges. After a tough battle among the final hopefuls, contestant Ayse successfully secured the fourth white jacket, joining previously qualified chefs, while the remaining participants prepare for a final chance in upcoming episodes.",
-        "fr": "La compétition acharnée de MasterChef Turquie a désigné le détenteur de la quatrième veste blanche pour la phase finale de l'émission. Les candidats restants se sont affrontés en deux étapes en préparant leurs meilleurs plats pour convaincre le jury. À l'issue d'une rude concurrence entre les derniers prétendants, la candidate Ayse a décroché la quatrième veste, rejoignant ainsi les autres finalistes qualifiés, tandis que les autres participants se préparent pour une dernière chance."
-      }
-    },
-    {
-      "term": "ياسر رضوان",
-      "countries": [
-        "EG"
-      ],
-      "category": "sports",
-      "news": "https://www.yallakora.com/egyptian-league/3031/news/579453/%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D8%A8-%D9%88%D9%86%D8%B5-%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D9%85%D8%A7-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B8%D8%B1%D8%A9-%D9%84%D9%85%D8%AD%D9%85%D8%AF-%D8%A8%D8%B3%D8%A7%D9%85-%D9%88%D9%8A%D8%A7%D8%B3%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B7%D8%B1%D8%AF-",
-      "why": {
-        "ar": "أثار طرد ياسر إبراهيم ومحمد بسام في ختام مباراة الأهلي وسيراميكا كليوباترا جدلاً واسعاً.",
-        "en": "The red cards shown to Yasser Ibrahim and Mohamed Bassam at the end of the Al Ahly and Ceramica match sparked controversy.",
-        "fr": "L'expulsion de Yasser Ibrahim et Mohamed Bassam en fin de match entre Al Ahly et Ceramica a suscité une vive polémique."
-      },
-      "summary": {
-        "ar": "أعقبت صافرة نهاية مبارزة الأهلي وسيراميكا كليوباترا في الدوري المصري الممتاز أحداث مشحونة تمثلت في اشتباك ثنائي بين حارس سيراميكا محمد بسام ومدافع الأهلي ياسر إبراهيم. وأشهر حكم اللقاء البطاقة الحمراء المباشرة للاعبين نتيجة التدخل الخشن والاشتباك اللفظي والبدني الذي وقع في الثواني الأخيرة. وأوضح حارس سيراميكا لاحقاً أن سبب توتره يعود لعبارات مسيئة وجهت له، بينما تترقب الأوساط الرياضية قرارات لجنة المسابقات بشأن العقوبات المنتظرة بحقهما.",
-        "en": "The final whistle of the Egyptian Premier League match between Al Ahly and Ceramica Cleopatra was marred by an altercation between Ceramica goalkeeper Mohamed Bassam and Al Ahly defender Yasser Ibrahim. The referee issued direct red cards to both players following a physical clash and heated exchange in the dying seconds of the match. Bassam later explained that the friction stemmed from offensive remarks, while the sporting community awaits official disciplinary rulings on potential suspensions.",
-        "fr": "Le coup de sifflet final du match de championnat égyptien entre Al Ahly et Ceramica Cleopatra a été entaché par un accrochage entre le gardien de Ceramica, Mohamed Bassam, et le défenseur d'Al Ahly, Yasser Ibrahim. L'arbitre a expulsé les deux joueurs directement après une altercation physique et verbale dans les derniers instants de la rencontre. Bassam a expliqué par la suite que l'incident faisait suite à des propos insultants, tandis que le milieu sportif attend les sanctions disciplinaires à venir."
-      }
-    },
-    {
-      "term": "chanson petit papa noël tino rossi",
-      "countries": [
-        "FR"
-      ],
-      "category": "culture",
-      "news": "https://www.20minutes.fr/societe/4271861-20261223-noel-pretre-ariege-veut-chorale-chante-petit-papa-noel-eglise-concert-annule",
-      "why": {
-        "ar": "أثار قرار كاهن في منطقة أرييج بفرنسا منع أداء أغنية \"بيتي بابا نويل\" في كنيسته جدلاً واسعاً.",
-        "en": "A priest's decision to ban the song 'Petit Papa Noël' in an Ariège church in France sparked debate.",
-        "fr": "La décision d'un prêtre en Ariège d'interdire la chanson 'Petit Papa Noël' dans son église a suscité des débats."
-      },
-      "summary": {
-        "ar": "أعلنت إحدى الكورال الموسيقية في إقليم أرييج جنوب فرنسا إلغاء حفلها الميلادي بعد رفض كاهن الرعية السماح بأداء أغنية عيد الميلاد الشهيرة \"بيتي بابا نويل\". واعتبر الكاهن أن كلمات الأغنية تشكل محاكاة ساخرة ومحرّفة لصيغة الصلاة وليست ترنيمة كنيسة مسيحية أصيلة، مبرراً قراره بضرورة احترام مشاعر المؤمنين داخل دور العبادة. وقد أثار هذا الموقف نقاشاً واسعاً حول حدود الأغاني الاحتفالية داخل الكنائس الفرنسية خلال فترة الأعياد.",
-        "en": "A musical choir in the Ariège region of southern France canceled its Christmas concert after a local parish priest refused to allow the performance of the classic holiday song \"Petit Papa Noël.\" The priest argued that the song's lyrics function as a parody of a prayer rather than a traditional Christian hymn, stating he must protect the sensitivities of churchgoers. The decision sparked widespread discussion across France regarding the boundaries of secular holiday music inside churches.",
-        "fr": "Une chorale de l'Ariège, dans le sud de la France, a annulé son concert de Noël après qu'un prêtre a refusé d'autoriser l'interprétation de la célèbre chanson « Petit Papa Noël ». Le prêtre a estimé que les paroles s'apparentent à une parodie de prière plutôt qu'à un hymne chrétien traditionnel, invoquant le respect de la sensibilité des fidèles. Cette décision a relancé le débat en France sur la place des chansons festives profanes dans les édifices religieux."
-      }
-    },
-    {
-      "term": "covid influenza",
-      "countries": [
-        "IT"
-      ],
-      "category": "health",
-      "news": "https://www.corriere.it/cronache/26_dicembre_24/covid-740-mila-casi-da-meta-novembre-piu-dell-influenza-il-picco-delle-infezioni-respiratorie-atteso-tra-natale-e-capodanno-26d8d87a-b3c9-407b-bab7-57911d586xlk.shtml",
-      "why": {
-        "ar": "سجلت إيطاليا حالات إصابة بكوفيد-19 تفوق الإنفلونزا الموسمية منذ منتصف نوفمبر مع توقع الذروة قريباً.",
-        "en": "Italy recorded more Covid-19 cases than seasonal flu since mid-November, with a peak expected around the holidays.",
-        "fr": "L'Italie a enregistré plus de cas de Covid-19 que de grippe saisonnière depuis mi-novembre, un pic étant attendu."
-      },
-      "summary": {
-        "ar": "أفادت بيانات المراقبة الصحية الرسمية في إيطاليا بأن حالات الإصابة بفيروس كورونا تخطت حصيلة الإنفلونزا الموسمية منذ بداية موجة الانتشار منتصف نوفمبر، مسجلة نحو 740 ألف حالة كوفيد مقابل 625 ألف إصابة بالإنفلونزا. ويُعزى هذا الارتفاع جزئياً إلى تفشي المتحورة الجديدة والمعروفة بالمتحورة الكندية إلى جانب انخفاض معدلات التطعيم. وتتوقع السلطات الصحية والأطباء بلوغ ذروة التهابات الجهاز التنفسي خلال فترة أعياد الميلاد ورأس السنة.",
-        "en": "Official health surveillance data in Italy showed that Covid-19 cases have surpassed seasonal influenza infections since the monitoring began in mid-November, with an estimated 740,000 Covid cases compared to 625,000 for the flu. The surge is largely attributed to the spread of a new variant known as the \"Canadian\" strain and low immunization rates. Health authorities and infectious disease experts expect the peak of respiratory infections to hit during the Christmas and New Year holidays.",
-        "fr": "Les données de surveillance sanitaire en Italie indiquent que les cas de Covid-19 ont dépassé ceux de la grippe saisonnière depuis le début de la campagne de suivi mi-novembre, avec environ 740 000 cas de Covid contre 625 000 cas de grippe. Cette hausse est en partie alimentée par la circulation d'un nouveau variant dit « canadien » et par un faible taux d'immunisation. Les autorités sanitaires s'attendent à ce que le pic des infections respiratoires coïncide avec les fêtes de fin d'année."
-      }
-    },
-    {
-      "term": "ترتيبات نادي سيراميكا كليوباترا لكرة القدم – النادى الاهلى",
-      "countries": [
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://www.emaratalyoum.com/sports/arab-and-international/PLWLT6GRFNGDHLARWIHPM2MDVM/",
-      "why": {
-        "ar": "أعلن الأهلي استبعاد إمام عاشور واستعادة محمود صلاح لقائمته لمواجهة سيراميكا كليوباترا بالدوري.",
-        "en": "Al Ahly announced the exclusion of Imam Ashour and the return of Mahmoud Salah for their league match against Ceramica.",
-        "fr": "Al Ahly a annoncé l'écartement d'Imam Ashour et le retour de Mahmoud Salah pour son match de championnat contre Ceramica."
-      },
-      "summary": {
-        "ar": "كشف النادي الأهلي عن قائمته الرسمية استعداداً لمواجهة فريق سيراميكا كليوباترا ضمن منافسات الجولة الثانية عشرة من بطولة الدوري المصري الممتاز. وشهدت القائمة مفاجأة باستبعاد لاعب الوسط إمام عاشور بقرار من الجهاز الفني المؤقت بقيادة سامي قمصان، بينما شهدت عودة اللاعب محمود صلاح لتدعيم صفوف الفريق. ودخل الأهلي اللقاء باحثاً عن الفوز لتقليص الفارق مع نادي بيراميدز متصدر الترتيب في رحلة الدفاع عن لقبه المحلي.",
-        "en": "Al Ahly released its official squad ahead of the Egyptian Premier League fixture against Ceramica Cleopatra for the 12th round. The squad featured a surprise omission of midfielder Imam Ashour by decision of the coaching staff led by Sami Komsan, alongside the return of Mahmoud Salah to boost the squad's options. Al Ahly entered the match aiming for victory to narrow the gap with league leaders Pyramids FC in their domestic title campaign.",
-        "fr": "Al Ahly a dévoilé son groupe officiel en vue de la rencontre de championnat d'Égypte face à Ceramica Cleopatra comptant pour la 12e journée. La liste a révélé l'absence surprenante du milieu de terrain Imam Ashour, écarté par le staff technique dirigé par Sami Komsan, tandis que Mahmoud Salah a fait son retour dans le groupe. L'équipe aborde ce match avec l'ambition de l'emporter pour se rapprocher du leader Pyramids dans la course au titre national."
-      }
-    },
-    {
-      "term": "ps5",
-      "countries": [
-        "FR"
-      ],
-      "category": "tech",
-      "news": "https://www.phonandroid.com/ps5-ce-brevet-laisse-esperer-une-manette-dualsense-enfin-debarrassee-du-drift-mais-quen-est-il-vraiment.html",
-      "why": {
-        "ar": "سجلت سوني براءة اختراع جديدة تخص وحدة التحكم الخاصة بأجهزة بلايستيشن وسط تساؤلات حول مشكلة الانحراف.",
-        "en": "Sony filed a new patent for a PlayStation controller amid ongoing player discussions regarding stick drift.",
-        "fr": "Sony a déposé un nouveau brevet pour une manette PlayStation au milieu des discussions sur le problème de dérive."
-      },
-      "summary": {
-        "ar": "تقدمت شركة سوني ببراءة اختراع لتصميم جديد خاص بوحدة تحكم ألعاب بلايستيشن، مما أثار تكهنات واسعة بين المستخدمين عبر الإنترنت حول إمكانية حل مشكلة \"الانحراف\" الشهيرة في عصا التحكم. ورغم ربط اللاعبين بين البراءة وتقنيات الاستشعار المغناطيسي الحديثة التي تتجنب التآكل الميكانيكي، إلا أن الوثائق الرسمية المقدمة من الشركة لم تتطرق بشكل مباشر إلى معالجة هذه المشكلة. وتأتي هذه الخطوة في وقت تتطلع فيه أسواق الألعاب إلى حلول جذرية لمشاكل أعطال الأذرع.",
-        "en": "Sony filed a patent application for a new PlayStation controller design, sparking wide speculation online regarding a potential fix for the notorious joystick drift issue. Although gamers linked the filing to modern magnetic sensor technologies that prevent mechanical wear, the official patent documents did not explicitly mention addressing the drift problem. The development comes as the gaming industry continues to seek durable engineering solutions for hardware controllers.",
-        "fr": "Sony a déposé un brevet pour un nouveau design de manette PlayStation, suscitant de nombreuses spéculations en ligne sur une éventuelle résolution du problème de dérive des joysticks. Bien que les joueurs aient associé ce brevet à des technologies de capteurs magnétiques évitant l'usure mécanique, les documents officiels ne mentionnent pas explicitement ce correctif. Cette démarche intervient alors que le secteur recherche des solutions durables pour la fiabilité des accessoires."
-      }
-    },
-    {
-      "term": "김민재",
-      "countries": [
-        "KR"
-      ],
-      "category": "sports",
-      "news": "https://www.chosun.com/sports/world-football/2026/12/25/GJSGEMJVMY4TSOBUGMZWKMJQMI/",
-      "why": {
-        "ar": "تردد أن عدة أندية أوروبية تسعى للتعاقد مع المدافع الكوري الجنوبي مين جاي كيم بينما يتمسك بايرن ميونخ بخدماته.",
-        "en": "Reports indicated that several European clubs are pursuing South Korean defender Kim Min-jae, while Bayern Munich resists a transfer.",
-        "fr": "Des informations indiquent que plusieurs clubs européens s'intéressent au défenseur sud-coréen Kim Min-jae, tandis que le Bayern refuse son départ."
-      },
-      "summary": {
-        "ar": "أفادت تقارير رياضية باهتمام نحو تسعة أندية أوروبية، تضم فرقا كبرى من الدوري الإنجليزي الممتاز مثل مانشستر يونايتد وأرسنال وتوتنهام، بضم المدافع الكوري الجنوبي مين جاي كيم. وفي المقابل، ترفض إدارة نادي بايرن ميونخ الألماني فكرة التخلي عن اللاعب، بل تدرس إمكانية تمديد التعاقد معه لقطع الطريق على الأندية الراغبة في ضمه. وجاءت هذه الأنباء بالتزامن مع مشاركة اللاعب في انتصار فريقه الأخير بالدوري الألماني.",
-        "en": "Sports reports indicated that around nine European clubs, including Premier League giants Manchester United, Arsenal, and Tottenham, are interested in signing South Korean defender Kim Min-jae. Meanwhile, Bayern Munich's management has rejected any transfer offers and is even considering extending his contract to ward off suitors. The news came as the defender continues to feature prominently following his team's recent victories in the German Bundesliga.",
-        "fr": "Des sources sportives ont rapporté qu'environ neuf clubs européens, dont des cadors de Premier League comme Manchester United, Arsenal et Tottenham, convoitent le défenseur sud-coréen Kim Min-jae. En réponse, la direction du Bayern Munich refuse de céder son joueur et envisage même de prolonger son contrat pour repousser les prétendants. Cette actualité intervient alors que le défenseur s'impose régulièrement dans l'effectif bavarois en Bundesliga."
-      }
-    },
-    {
-      "term": "jake paul vs cedric doumbe",
-      "countries": [
-        "NG",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/boxing/articles/c8933y353ygxo",
-      "why": {
-        "ar": "وقع اشتباك بين سايدريك دومبي وجيك بول خلال جلسة الوزن الرسمية لوزن الطراد في دبي.",
-        "en": "Cedric Doumbe and Jake Paul clashed during a heated ceremonial weigh-in for their cruiserweight fight in Dubai.",
-        "fr": "Cedric Doumbe et Jake Paul ont eu une altercation lors de la pesée cérémoniale pour leur combat à Dubaï."
-      },
-      "summary": {
-        "ar": "شهدت جلسة الوزن الرسمية لمواجهة الملاكمة المرتقبة بين الأمريكي جيك بول والفرنسي سايدريك دومبي في دبي توتراً كبيراً واشتباكا لفظياً وبدنياً. ودخل الثنائي الميزان ضمن حدود فئة وزن الطراد قبل أن يدفع بول منافسه خلال الوقفة التقليدية وجهاً لوجه، ليحاول دومبي الهجوم عليه قبل أن يتدخل رجال الأمن لفض الإشكال وإبعاده عن المنصة. ويأتي النزال المنتظر في عشية عيد الميلاد ليشكل أول اختبار لبول منذ هزيمته الأخيرة في ديسمبر 2025.",
-        "en": "The ceremonial weigh-in ahead of the cruiserweight boxing match between American Jake Paul and French star Cedric Doumbe in Dubai turned chaotic following a physical altercation. Both fighters successfully made weight before Paul shoved Doumbe during their final face-off, prompting the Frenchman to charge at him before security guards intervened to separate them. The high-profile bout on Christmas Eve marks Paul's first return to the ring since his defeat in December 2025.",
-        "fr": "La pesée officielle du combat de boxe entre l'Américain Jake Paul et le Français Cedric Doumbe à Dubaï a été marquée par une vive altercation physique. Les deux combattants ont validé leur poids avant que Paul ne bouscule Doumbe lors du face-à-face, poussant le Français à charger avant l'intervention rapide des agents de sécurité pour les séparer. Cet affrontement très attendu prévu la veille de Noël constitue le premier combat de Paul depuis sa défaite en décembre 2025."
+        "ar": "نشرت وكالة الفضاء الأمريكية \"ناسا\" صورة فلكية جديدة لاحتفالها بأجواء الأعياد، تظهر عنقوداً نجمياً شاباً تشكل بطريقة تشبه شجرة عيد الميلاد المتألقة. يقع هذا التكوين الكوني، المعروف علمياً باسم \"إن جي سي 2264\"، على مسافة تقارب 2500 سنة ضوئية عن كوكب الأرض داخل مجرة درب التبانة في كوكبة وحيد القرن. ويتكون العنقود من غازات بين النجوم وغبار كوني تتخلله نجوم شابة تتراوح أعمارها بين مليون وخمسة ملايين سنة تبدو وكأنها أضواء ملونة. واستخدمت ناسا تقنية \"الألوان الزائفة\" عبر تلسكوب شاندرا الفضائي لرصد الأشعة السينية والأطوال الموجية غير المرئية وتجسيدها في صورة طبيعية ومبهرة.",
+        "en": "In celebration of the festive season, NASA has released a striking astronomical image showcasing a young star cluster shaped remarkably like a twinkling Christmas tree. Located about 2,500 light-years from Earth within the Milky Way in the constellation Monoceros, the cosmic formation known as NGC 2264 consists of interstellar gas and dust interacting with young stars aged one to five million years. Resembling pink and blue holiday ornaments, these stars emit X-rays detected by NASA's Chandra X-ray Observatory. Scientists utilized a false-color processing technique to map invisible wavelengths beyond the visible spectrum into vivid natural light, revealing the intricate tree-like structure.",
+        "fr": "Pour célébrer la période des fêtes, la NASA a publié une image spatiale saisissante d'un amas d'étoiles jeunes formant la silhouette d'un sapin de Noël scintillant. Située à environ 2 500 années-lumière de la Terre dans la Voie lactée, la formation cosmique NGC 2264 regroupe du gaz interstellaire et de la poussière au sein de la constellation de la Licorne. Les jeunes étoiles, âgées de un à cinq millions d'années, brillent comme des décorations colorées et émettent des rayons X détectés par l'observatoire Chandra. L'agence spatiale américaine a employé une technique de fausses couleurs pour traduire les longueurs d'onde invisibles en lumière visible, mettant en valeur cette structure stellaire."
       }
     },
     {
@@ -251,54 +143,196 @@
       "category": "world",
       "news": "https://www.alquds.co.uk/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%B4%D8%A7%D8%A8%D8%A7%D9%83-%D8%A3%D8%B3%D8%A8%D9%82-%D8%A3%D8%B9%D8%B1%D9%81%D9%87%D9%85-%D8%AC%D9%8A%D8%AF%D8%A7%D9%8B-%D8%A7%D9%84%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7/",
       "why": {
-        "ar": "حذر رئيس سابق لجهاز الشاباك الإسرائيلي من مخاطر وقوع اغتيالات سياسية واقتتال داخلي في البلاد.",
-        "en": "A former head of Israel's Shin Bet warned against the risks of political assassinations and civil conflict in the country.",
-        "fr": "Un ancien chef du Shin Bet israélien a mis en garde contre les risques d'assassinats politiques et de conflit civil."
+        "ar": "حذر رئيس أسبق لجهاز الشاباك الإسرائيلي من تصاعد التحريض السياسي مؤكداً أن الاغتيالات والحرب الأهلية أصبحت قريبة.",
+        "en": "A former head of Israel's Shin Bet security agency has warned that rising political incitement could lead to political assassinations and civil war.",
+        "fr": "Un ancien chef du Shin Bet israélien a averti que l'escalade de l'incitation politique pourrait mener à des assassinats ciblés et à une guerre civile."
       },
       "summary": {
-        "ar": "أطلق رئيس سابق لجهاز الأمن العام الإسرائيلي \"الشاباك\" تحذيرات شديدة اللهجة من احتمالية وقوع اغتيالات سياسية وانزلاق البلاد نحو حرب أهلية جراء التصعيد السياسي والتحريض المستمر. وأشار المسؤول السابق إلى خبرة رئيس الوزراء بنيامين نتنياهو الطويلة في قيادة الاحتجاجات وتأثير الخطاب المتشدد في تهيئة بيئة ملائمة لأعمال عنف مشابهة لما حدث قبل اغتيال رئيس الوزراء الراحل إسحاق رابين عام 1995، وسط انقسامات حادة تشهدها الساحة السياسية الإسرائيلية.",
-        "en": "A former head of Israel's Shin Bet internal security agency issued strong warnings regarding the rising risks of political assassinations and civil unrest amid severe political polarization and inflammatory rhetoric. Drawing parallels to the atmosphere that preceded the 1995 assassination of late Prime Minister Yitzhak Rabin, the former official highlighted the dangers posed by aggressive political confrontations. The remarks come as domestic tensions continue to mount within Israeli political circles.",
-        "fr": "Un ancien chef du Shin Bet, le service de sécurité intérieure israélien, a mis en garde contre les risques croissants d'assassinats politiques et de troubles civils dans le pays sur fond de polarisation et de rhétorique enflammée. Évoquant le climat qui avait précédé l'assassinat de l'ancien Premier ministre Yitzhak Rabin en 1995, l'ex-responsable a souligné les dangers des confrontations politiques agressives, alors que les divisions internes s'intensifient."
+        "ar": "حذر رئيس أسبق لجهاز الأمن العام الإسرائيلي \"الشاباك\" من مخاطر الانقسام والتحريض السياسي المستمر في إسرائيل، مشيراً إلى أن اغتيالات سياسية قد تلوح في الأفق وأن خطر اندلاع حرب أهلية لم يعد بعيداً. وجاءت هذه التحذيرات في ظل تقارير ونقاشات حول تصاعد الخطاب المتطرف والأساليب العنيفة في التعبير ضد الخصوم السياسيين، وتشبيه الأجواء الحالية بما سبقت عملية اغتيال رئيس الوزراء الأسبق إسحق رابين عام 1995. كما تطرقت النقاشات السياسية إلى الموقف الحكومي الإسرائيلي والضغوط الأمريكية المتعلقة بالانسحاب من جنوب سوريا وترتيبات المنطقة.",
+        "en": "A former director of Israel's Shin Bet internal security agency has issued a stark warning regarding escalating political incitement, stating that political assassinations and civil war are looming threats. The remarks highlight deep-rooted societal divisions and the danger of violent rhetoric targeting political opponents, drawing historical parallels to the atmosphere that preceded the 1995 assassination of former Prime Minister Yitzhak Rabin. Meanwhile, political discussions in Israel continue to address regional developments, including governmental responses to American diplomatic requests regarding military withdrawals from southern Syria and ongoing security challenges.",
+        "fr": "Un ancien chef du service de sécurité intérieur israélien, le Shin Bet, a émis de graves avertissements concernant l'intensification de l'incitation politique, affirmant que des assassinats politiques et une guerre civile menacent le pays. Ces déclarations soulignent les dangers d'une rhétorique violente dirigée contre les opposants politiques, rappelant le climat délétère qui avait précédé l'assassinat de l'ancien Premier ministre Yitzhak Rabin en 1995. Parallèlement, le débat politique en Israël reste focalisé sur les pressions diplomatiques américaines concernant un éventuel retrait du sud de la Syrie et la gestion des tensions sécuritaires."
       }
     },
     {
-      "term": "ترتيب الدوري المصري",
+      "term": "eagles – texans",
       "countries": [
-        "SA",
-        "EG",
-        "AE"
+        "DE",
+        "FR"
       ],
       "category": "sports",
-      "news": "https://www.annahar.com/sports/football/378124/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B9%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7-%D9%83%D9%84%D9%8A%D9%88%D8%A8%D8%A7%D8%AA%D8%B1%D8%A7",
+      "news": "https://www.houstontexans.com/news/houston-texans-at-philadelphia-eagles-on-thursday-night-football-how-to-watch-listen-live-stream",
       "why": {
-        "ar": "يبتعد فريق بيراميدز بصدارة الدوري المصري بفارق نقاط عن الأهلي والزمالك بعد تعادل الأهلي مع سيراميكا.",
-        "en": "Pyramids FC leads the Egyptian Premier League standings ahead of Al Ahly and Zamalek following Al Ahly's recent draw.",
-        "fr": "Pyramids FC est en tête du championnat égyptien avec une avance sur Al Ahly et Zamalek après le nul d'Al Ahly."
+        "ar": "يلتقي فريقا هيوستن تكسانز وفيلادلفيا إيجلز في مواجهة مرتقبة ضمن منافسات دوري كرة القدم الأمريكية.",
+        "en": "The Houston Texans are scheduled to face the Philadelphia Eagles in a Thursday Night Football matchup.",
+        "fr": "Les Houston Texans s'apprêtent à affronter les Philadelphia Eagles dans le cadre d'un match de football américain."
       },
       "summary": {
-        "ar": "حافظ نادي بيراميدز على صدارة جدول ترتيب الدوري المصري الممتاز بفارق مريح عن منافسيه، مستفيداً من تعثر النادي الأهلي وتعادله الإيجابي أمام سيراميكا كليوباترا في الجولة الثانية عشرة. ويحتل بيراميدز المركز الأول في قمة الترتيب، بينما يأتي الأهلي في المركز الثاني برصيد 27 نقطة بفارق سبع نقاط عن الصدارة، ويقبع الزمالك في المراكز المتقدمة بفارق عشر نقاط عن المتصدر، وسط تنافس محتدم على المراكز الأولى في المسابقة.",
-        "en": "Pyramids FC maintained its position at the top of the Egyptian Premier League standings, benefiting from Al Ahly's recent draw against Ceramica Cleopatra in the 12th round. Pyramids sits comfortably in first place, while Al Ahly occupies second place with 27 points, trailing the leaders by seven points, with Zamalek further down in the top tier. The competition remains intense as teams battle for supremacy in the domestic league table.",
-        "fr": "Pyramids FC conserve la tête du classement du championnat égyptien, profitant du faux pas d'Al Ahly tenu en échec par Ceramica Cleopatra lors de la 12e journée. Pyramids trône en première position, tandis qu'Al Ahly occupe la deuxième place avec 27 points, à sept longueurs du leader, et que Zamalek se maintient dans le groupe de tête. La lutte pour le sommet du championnat reste particulièrement serrée cette saison."
+        "ar": "يستعد فريق هيوستن تكسانز لمواجهة نظيره فيلادلفيا إيجلز في مباراة حماسية تقام ضمن منافسات الأسبوع السادس عشر من دوري كرة القدم الأمريكية \"NFL\" على شاشات البث المباشر والإذاعات المحلية. يدخل الفريقان اللقاء في ظل سعي كل منهما لتحسين مساره بعد فترة صعبة شهدت تعرضهما لسلسلة من الهزائم في الأسابيع الأخيرة من الموسم المنتظم. وتوفر شبكات البث المختلفة تغطية شاملة للمباراة مع مؤتمرات صحفية تلت اللقاء مباشرة عبر المنصات الرقمية وقنوات الأندية الرسمية للوقوف على آخر الاستعدادات والجاهزية البدنية للاعبين.",
+        "en": "The Houston Texans are set to square off against the Philadelphia Eagles in a Week 16 Thursday Night Football matchup, broadcasted across multiple television and radio platforms. Both teams enter the crucial contest looking to reverse recent struggles and recover from successive defeats in the closing stretch of the NFL regular season. Broadcasters and team affiliates have organized extensive coverage, including live audio streams and postgame press conferences accessible through official mobile applications and digital channels, as coaching staffs address player injuries and roster adjustments.",
+        "fr": "Les Houston Texans affronteront les Philadelphia Eagles lors d'une rencontre de football américain comptant pour la 16e semaine de la saison régulière de la NFL. Les deux formations abordent ce match avec l'ambition de stopper une série de défaites consécutives et de redresser la barre en cette fin de saison. Une couverture médiatique complète est assurée par les diffuseurs officiels, incluant des flux audio en direct et des conférences de presse d'après-match accessibles en ligne pour suivre l'évolution des effectifs et la gestion des blessures au sein des deux équipes."
       }
     },
     {
-      "term": "سيراميكا كليوباترا ضد الأهلي",
+      "term": "emma watson",
       "countries": [
-        "MA",
-        "DZ",
-        "IQ"
+        "GB",
+        "CA"
       ],
-      "category": "sports",
-      "news": "https://www.hespress.com/%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9-%D8%A8%D9%86%D8%B4%D8%B1%D9%82%D9%8A-%D8%AA%D9%86%D9%82%D8%B0-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D8%B2%D9%8A%D9%85%D8%A9-1861154.html",
+      "category": "culture",
+      "news": "https://www.oxfordmail.co.uk/news/26847301.emma-watson-graduates-oxford-university-christmas/",
       "why": {
-        "ar": "تعادل الأهلي مع سيراميكا كليوباترا بهدفين لمثلهما في مباراة مثيرة شهدت تألق أشرف بنشرقي.",
-        "en": "Al Ahly drew 2-2 with Ceramica Cleopatra in an exciting match featuring goals from Achraf Bencharki.",
-        "fr": "Al Ahly a fait match nul 2-2 contre Ceramica Cleopatra dans un match animé marqué par les buts d'Achraf Bencharki."
+        "ar": "أعلنت الممثلة إيما واتسون تخرجها رسمياً وحصولها على درجة الماجستير في الكتابة الإبداعية من جامعة أكسفورد.",
+        "en": "Actress Emma Watson has announced her official graduation with a Master's degree in Creative Writing from Oxford University.",
+        "fr": "L'actrice Emma Watson a annoncé avoir officiellement obtenu son diplôme de master en écriture créative de l'Université d'Oxford."
       },
       "summary": {
-        "ar": "فشل الأهلي في الحفاظ على تقدمه وسقط في فخ التعادل الإيجابي بنتيجة 2-2 أمام مضيفه سيراميكا كليوباترا في لقاء مثير ضمن المرحلة الثانية عشرة من الدوري المصري. وأنهى سيراميكا الشوط الأول متقدماً بهدفين حملا توقيع المهاجم نيتس غراديشار، قبل أن ينتفض الأهلي في الشوط الثاني بفضل ثنائية النجم المغربي أشرف بنشرقي. وأسفرت هذه النتيجة عن حصول كل فريق على نقطة واحدة ليرتفع رصيد الأهلي إلى 27 نقطة في وصافة الترتيب خلف بيراميدز المتصدر.",
-        "en": "Al Ahly failed to secure a win and settled for a 2-2 draw against hosts Ceramica Cleopatra in a thrilling Egyptian Premier League encounter for round 12. Ceramica finished the first half with a two-goal lead scored by striker Nits Gradisar, before Al Ahly mounted a comeback in the second half thanks to a brace from Moroccan star Achraf Bencharki. The result earned both teams a point, taking Al Ahly to 27 points in second place behind leaders Pyramids.",
-        "fr": "Al Ahly n'a pu faire mieux qu'un match nul 2-2 sur la pelouse de Ceramica Cleopatra lors de la 12e journée du championnat égyptien. Ceramica a conclu la première période en menant par deux buts inscrits par l'attaquant Nits Gradisar, avant qu'Al Ahly ne réagisse en seconde mi-temps grâce à un doublé de la star marocaine Achraf Bencharki. Ce partage des points permet à Al Ahly de totaliser 27 points à la deuxième place du classement derrière le leader Pyramids."
+        "ar": "أعلنت الممثلة البريطانية إيما واتسون، نجمة سلسلة أفلام \"هاري بوتر\"، عن تخرجها رسمياً من جامعة أكسفورد في ليلة عيد الميلاد، بعد إكمالها متطلبات درجة الماجستير في الكتابة الإبداعية. وشاركت واتسون البالغة من العمر 36 عاماً الخبر مع متابعيها على منصات التواصل الاجتماعي إلى جانب صورة شخصية التقطت لها يوم تخرجها في الحرم الجامعي. وكانت الممثلة قد ابتعدت مؤقتاً عن الأضواء والتمثيل في سبتمبر 2023 للتركيز على طموحاتها الأكاديمية والعودة إلى مسقط رأسها في مدينة أكسفورد لتلقي تعليمها والتفاعل مع زملائها والأساتذة كطالبة عادية.",
+        "en": "British actress Emma Watson, best known for her role in the Harry Potter film series, has officially graduated from Oxford University with a Master's degree in Creative Writing. Watson, 36, shared the milestone with her millions of followers on social media alongside a photograph taken on her graduation day. Having stepped away from mainstream acting in September 2023, Watson returned to her childhood hometown of Oxford to focus on her academic pursuits, expressing deep gratitude to her fellow students, teachers, and university staff for allowing her to experience student life normally.",
+        "fr": "L'actrice britannique Emma Watson, célèbre pour son rôle dans la saga Harry Potter, a annoncé avoir officiellement obtenu son diplôme de master en écriture créative de l'Université d'Oxford la veille de Noël. Âgée de 36 ans, l'actrice a partagé l'heureuse nouvelle avec ses abonnés sur les réseaux sociaux en publiant une photo prise le jour de sa remise de diplôme. S'étant éloignée des plateaux de tournage en septembre 2023 pour se consacrer à ses ambitions académiques, Watson est retournée dans sa ville d'enfance pour mener à bien ses études universitaires aux côtés d'autres étudiants."
+      }
+    },
+    {
+      "term": "神奈川県地震",
+      "countries": [
+        "JP"
+      ],
+      "category": "world",
+      "news": "https://news.yahoo.co.jp/articles/411c4813d9fea058b723ffc8e05c4fd964f199c1",
+      "why": {
+        "ar": "ضرب زلزال بقوة 4.3 درجات منطقة شرق محافظة كاناغاوا اليابانية وشعر به سكان طوكيو والمناطق المجاورة.",
+        "en": "An earthquake with a magnitude of 4.3 struck eastern Kanagawa Prefecture in Japan, shaking Tokyo and surrounding areas.",
+        "fr": "Un séisme d'une magnitude de 4,3 a frappé l'est de la préfecture de Kanagawa au Japon, secouant Tokyo et les régions avoisinantes."
+      },
+      "summary": {
+        "ar": "ضرب زلزال بلغت قوته 4.3 درجات على مقياس ريختر منطقة شرق محافظة كاناغاوا اليابانية في الصباح الباكر، على عمق بلغ نحو 100 كيلومتر تحت سطح الأرض. ووفقاً لوكالة الأرصاد الجوية اليابانية، فقد بلغت شدة الزلزال الحد الأقصى عند الدرجة الثالثة في بعض مناطق العاصمة طوكيو، إضافة إلى تسجيل هزات متفاوتة تراوحت بين الدرجة الأولى والثانية في محافظات سايتاما وإيباراكي وتوتشيغي وسايتاما وقونما وتشيبا وياماناشي. ولم تصدر السلطات أي تحذيرات من احتمال حدوث أمواج مد عالي \"تسونامي\" جراء الهמزات الأرضية المتعاقبة التي شهدتها منطقة كانتو.",
+        "en": "An earthquake measuring 4.3 on the Richter scale struck the eastern part of Kanagawa Prefecture in Japan at a depth of approximately 100 kilometers. According to the Japan Meteorological Agency, the tremor registered a maximum intensity of 3 in parts of Tokyo and was felt across neighboring prefectures including Saitama, Ibaraki, Tochigi, Gunma, Chiba, and Yamanashi. Authorities confirmed that there was no threat of a tsunami resulting from the morning earthquake and subsequent tremors recorded across the Kanto region.",
+        "fr": "Un séisme d'une magnitude de 4,3 s'est produit dans l'est de la préfecture de Kanagawa, au Japon, à une profondeur d'environ 100 kilomètres. Selon l'Agence météorologique du Japon, la secousse a atteint une intensité maximale de 3 dans certaines zones de Tokyo et a été ressentie dans plusieurs préfectures voisines, notamment à Saitama, Ibaraki, Tochigi et Chiba. Les autorités ont confirmé qu'aucune alerte au tsunami n'a été émise à la suite de cet événement sismique qui a secoué la région de Kanto."
+      }
+    },
+    {
+      "term": "ياسر رضوان",
+      "countries": [
+        "EG"
+      ],
+      "category": "sports",
+      "news": "https://www.yallakora.com/egyptian-league/3031/news/579462/-%D9%85%D8%AD%D8%AF%D8%B4-%D8%A8%D9%8A%D9%82%D9%88%D9%84-%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D8%A9-%D8%A3%D9%88%D9%84-%D8%AA%D8%B9%D9%84%D9%8A%D9%82-%D9%85%D9%86-%D9%8A%D8%A7%D8%B3%D8%B1-%D8%A5%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85-%D8%B9%D9%84%D9%89-%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D8%A8%D8%B3%D8%A7%D9%85-%D9%81%D9%8A-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%B3%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D9%83%D8%A7",
+      "why": {
+        "ar": "علق مدافع الأهلي ياسر إبراهيم على واقعة اشتباكه مع حارس سيراميكا محمد بسام عقب نهاية المباراة في الدوري المصري.",
+        "en": "Al Ahly defender Yasser Ibrahim has commented on his post-match altercation with Ceramica Cleopatra goalkeeper Mohamed Bassam.",
+        "fr": ""
+      },
+      "summary": {
+        "ar": "خرج مدافع النادي الأهلي ياسر إبراهيم بتعليق رسمي عبر حسابه على موقع \"إنستغرام\" للرد على ملابسات اشتباكه المثير للجدل مع محمد بسام حارس مرمى سيراميكا كليوباترا، عقب صافرة نهاية المباراة التي جمعت الفريقين بالتعادل 2-2 في الجولة الثانية عشرة من الدوري المصري. وأكد إبراهيم أنه لم يوجه أي سباب أو ألفاظ نابية لحارس المرمى كما أُشيع، مشيراً إلى أن الحقيقة غائبة عما حدث وسط تبادل الاتهامات. وكان محمد بسام قد صرح في وقت سابق بأن الاشتباك حدث نتيجة تفوه مدافع الأهلي بألفاظ تخص والدته المتوفية، وهو ما أثار عصبيته ودفع الحكم لإشهار البطاقة الحمراء في وجه الثنائي قبل مواجهة الأهلي القادمة أمام الاتحاد السكندري.",
+        "en": "Al Ahly defender Yasser Ibrahim took to social media to address the controversial post-match altercation with Ceramica Cleopatra goalkeeper Mohamed Bassam following their 2-2 draw in the Egyptian Premier League. Ibrahim denied hurling insults or using offensive language against the goalkeeper, stating that public reactions were based on misinformation. The incident had previously prompted Mohamed Bassam to explain that the clash occurred after receiving inappropriate comments regarding his late mother, leading the referee to issue red cards to both players in the final moments of the heated encounter ahead of Al Ahly's upcoming fixture against Al Ittihad.",
+        "fr": "Le défenseur d'Al Ahly Yasser Ibrahim s'est exprimé via les réseaux sociaux pour clarifier les circonstances de son accrochage avec le gardien de Ceramica Cleopatra, Mohamed Bassam, à l'issue du match nul 2-2 en championnat égyptien. Ibrahim a nié avoir insulté le gardien de but, affirmant que les critiques étaient infondées et que la vérité avait été déformée. De son côté, Mohamed Bassam avait justifié sa réaction en expliquant que le défenseur adverse s'en était pris verbalement à sa mère décédée, un incident qui avait poussé l'arbitre à expulser les deux joueurs dans les derniers instants de la rencontre."
+      }
+    },
+    {
+      "term": "ઈશાન કિશન",
+      "countries": [
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://www.divyabhaskar.co.in/sports/cricket/news/abhishek-sharma-surya-kumar-yadav-record-india-vs-sri-lanka-t20-140078062.html",
+      "why": {
+        "ar": "قاد اللاعب إيشان كيشام المنتخب الهندي لتحقيق فوز ساحق على سريلانكا وتأمين سلسلة مباريات التو بي عشرين.",
+        "en": "Ishan Kishan starred with an 82-run knock as India defeated Sri Lanka by 30 runs to secure their fourth consecutive T20 series win.",
+        "fr": "Ishan Kishan a brillé avec une manœuvre de 82 courses lors de la victoire de l'Inde sur le Sri Lanka par 30 points en T20."
+      },
+      "summary": {
+        "ar": "قاد اللاعب إيشان كشان المنتخب الهندي لتحقيق فوز مهم بفارق 30 رن على نظيره السريلانكي في المباراة الثانية، ليضمن الفريق الهندي حسم سلسلة مباريات التو بي عشرين بالفوز للمرة الرابعة على التوالي ومتقدماً بنتيجة 2-0 في السلسلة المؤلفة من ثلاث مباريات. قدم إيشان كشان أداءً استثنائياً مسجلاً 82 رناً تضمنت سبع كرات ساحقة وحدودية وثلاث ضربات ناجحة، ومساهمة بارزة من اللاعب الشاب فيبهاف سوريافانشي بتسجيله 26 رناً، ليضع الفريق مجموع 191 رناً. وفي الشوط الثاني، عجز الفريق السريلانكي عن تجاوز الحاجز واكتفى بتسجيل 161 رناً بفضل جهود ثاريندو رثناياكي، وسط تألق لافت لبولار البيك للبولار الهيمنة الهندية.",
+        "en": "Ishan Kishan played a stellar innings of 82 runs to guide the Indian cricket team to a 30-run victory over Sri Lanka, securing India's fourth consecutive T20 series triumph and taking a 2-0 lead in the three-match series. Batting first in Cuttack, India posted a competitive total of 191 runs for 8 wickets in 20 overs, bolstered by explosive contributions from Kishan and young prodigy Vaibhav Suryavanshi. In response, Sri Lanka was restricted to 161 runs for 7 wickets, with Tharindu Rathnayake remaining unbeaten on 50 runs. Indian bowlers Arshdeep Singh and Shivam Dube claimed two wickets each to seal the historic consecutive series win over Sri Lanka.",
+        "fr": "Ishan Kishan a réalisé une performance remarquable en marquant 82 courses pour mener l'équipe de l'Inde à une victoire de 30 points contre le Sri Lanka, s'assurant ainsi la victoire dans la série de matchs T20. En inscrivant un total de 191 courses en 20 overs lors du premier acte à Cuttack, l'équipe indienne a pris l'ascendant grâce au brio de Kishan et au jeune talent Vaibhav Suryavanshi. En réponse, la formation sri-lankaise n'a pu totaliser que 161 courses malgré la résistance de Tharindu Rathnayake, permettant à l'Inde de conforter sa domination dans cette confrontation internationale."
+      }
+    },
+    {
+      "term": "macaulay culkin kevin",
+      "countries": [
+        "DE"
+      ],
+      "category": "culture",
+      "news": "https://www.stern.de/panorama/verbrechen/stern-crime/prominente/-kevin---allein-zu-haus--star-macaulay-culkin---ein-prominenter-fall-38679652.html",
+      "why": {
+        "ar": "تقارير فنية حول مسيرته وأعماله.",
+        "en": "Actor Macaulay Culkin, star of 'Home Alone', drew attention following entertainment reports regarding his career and upcoming projects.",
+        "fr": "L'acteur Macaulay Culkin, vedette de « Maman, j'ai raté l'avion ! », a fait parler de lui à la suite de rapports sur sa carrière et ses projets."
+      },
+      "summary": {
+        "ar": "عاد اسم الممثل الأمريكي ماكولي كولكين، الذي اشتهر ببطولته المطلقة في طفولته لسلسلة الأفلام الكلاسيكية الشهيرة \"وحيد في المنزل\" (Home Alone)، ليتصدر عناوين الصحف والمنصات الرقمية. وتناولت التقارير الفنية أحدث تطورات مسيرته الفنية والتغيرات في حياته بعد مرور أكثر من ثلاثة عقود على عرض الفيلم الأول الذي حقق نجاحاً عالمياً هائلاً. كما ناقشت الأخبار تفاصيل احتمالية مشاركته في مشاريع سينمائية جديدة ومتابعة الجمهور المستمرة لما آلت إليه مسيرة النجم الذي تركه الفيلم محفوراً في ذاكرة السينما العالمية لأجواء الأعياد.",
+        "en": "American actor Macaulay Culkin, globally renowned for his childhood role as Kevin McCallister in the iconic holiday film franchise 'Home Alone', has drawn significant media attention. Entertainment updates highlighted reflections on his life and career over three decades after the release of the original blockbuster. Reports also touched upon discussions regarding potential new film projects and sequels associated with the beloved character, as fans continue to celebrate his legacy during the festive winter season.",
+        "fr": "L'acteur américain Macaulay Culkin, mondialement connu pour son rôle d'enfant star dans la célèbre franchise cinématographique des fêtes « Maman, j'ai raté l'avion ! », a attiré l'attention des médias. Les publications culturelles sont revenues sur son parcours et sur l'évolution de sa carrière plus de trente ans après le succès planétaire du premier long-métrage. Des articles ont également évoqué de potentiels projets de suite et son empreinte indélébile dans la culture populaire de fin d'année."
+      }
+    },
+    {
+      "term": "erdbeben türkei",
+      "countries": [
+        "DE"
+      ],
+      "category": "world",
+      "news": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/erdbeben-tuerkei-van-provinz-unterkunft-kaelte",
+      "why": {
+        "ar": "تم إيواء نحو 800 متضرر من الزلزال في تركيا داخل فنادق مؤقتة إثر احتجاجات ومطالبات بتوفير ملاجئ آمنة.",
+        "en": "Around 800 earthquake victims in Turkey have been accommodated in hotels following protests demanding proper temporary shelter.",
+        "fr": "Environ 800 victimes de séisme en Turquie ont été hébergées dans des hôtels à la suite de manifestations exigeant des abris temporaires."
+      },
+      "summary": {
+        "ar": "تم إيواء نحو 800 شخص من المتضررين جراء الزلزال الأخير في تركيا داخل غرف فنادق مخصصة، وذلك عقب احتجاجات ومطالبات شعبية واسعة بتوفير سكن وملاجئ آمنة للعائلات التي فقدت منازلها. وقد تدخلت السلطات المحلية وفرق الإغاثة لتنظيم عملية نقل المتضررين إلى مراكز إيواء مؤقتة تضمن لهم ظروفاً ملائمة وسط درجات الحرارة الباردة. كما نشرت الجهات المعنية إرشادات وتوجيهات أمنية ووقائية للسائحين والمواطنين حول كيفية التصرف السليم وتجنب الذعر في حال حدوث هزات أرضية جديدة طارئة.",
+        "en": "Approximately 800 victims of a recent earthquake in Turkey have been temporarily housed in hotels following public protests demanding adequate shelter for displaced families. Local authorities and emergency response teams intervened to relocate the affected individuals to secure accommodations amidst freezing winter temperatures. Meanwhile, safety agencies and tourism boards issued instructional guidelines for travelers and residents on how to respond correctly and remain safe in the event of future seismic activity.",
+        "fr": "Environ 800 personnes touchées par un récent séisme en Turquie ont été hébergées dans des hôtels à la suite de manifestations réclamant des logements d'urgence adéquats. Les autorités locales et les équipes de secours sont intervinrent pour reloger les familles déplacées dans des conditions de sécurité et de confort face au froid hivernal. Par ailleurs, des consignes de sécurité ont été diffusées à l'intention des résidents et des touristes sur les bons réflexes à adopter en cas de nouvelles répliques sismiques."
+      }
+    },
+    {
+      "term": "covid influenza",
+      "countries": [
+        "IT"
+      ],
+      "category": "health",
+      "news": "https://www.corriere.it/cronache/26_dicembre_24/covid-740-mila-casi-da-meta-novembre-piu-dell-influenza-il-picco-delle-infezioni-respiratorie-atteso-tra-natale-e-capodanno-26d8d87a-b3c9-407b-bab7-57911d586xlk.shtml",
+      "why": {
+        "ar": "سجل فيروس كورونا إصابات في إيطاليا تجاوزت حالات الإنفلونزا الموسمية، مع توقعات بذروة الإصابات خلال عطلة الأعياد.",
+        "en": "COVID-19 cases in Italy have surpassed seasonal influenza infections, with health experts anticipating a peak during the holiday season.",
+        "fr": "Les cas de COVID-19 en Italie ont dépassé les infections de grippe saisonnière, les experts anticipant un pic durant la période des fêtes."
+      },
+      "summary": {
+        "ar": "شهدت إيطاليا ارتفاعاً ملحوظاً في الإصابات التنفسية الحادة، حيث تجاوزت حالات الإصابة بفيروس كورونا نظيرتها الناتجة عن الإنفلونزا الموسمية منذ منتصف شهر نوفمبر. وبحسب بيانات المعهد العالي للصحة وبيانات المراقبة الصحية، تم تسجيل نحو 740 ألف إصابة بكورونا مقابل 625 ألف إصابة بالإنفلونزا، وسط تقديرات بأن إجمالي الإصابات التنفسية قد بلغ ملايين الحالات. وعزا الخبراء تفشي العدوى إلى المتحور الجديد المعروف بـ \"الكندي\" وانخفاض معدلات التطعيم، مع ترجيح وصول المنحنى الوبائي إلى ذروته خلال فترة الأعياد بين عيد الميلاد ورأس السنة.",
+        "en": "Italy has recorded a surge in acute respiratory infections, with COVID-19 cases surpassing seasonal influenza numbers since mid-November. According to health surveillance data from the Superior Institute of Health, approximately 740,000 COVID-19 cases have been estimated compared to 625,000 influenza cases, with total respiratory illness figures reaching millions. Health experts attribute the accelerated viral circulation to the 'Canadian' variant and low vaccination rates, warning that the epidemic peak is expected to hit between Christmas and New Year's Day, placing additional strain on medical facilities.",
+        "fr": "L'Italie fait face à une augmentation des infections respiratoires aiguës, les cas de COVID-19 dépassant ceux de la grippe saisonnière depuis la mi-novembre. D'après les rapports de l'Institut supérieur de la santé, environ 740 000 cas de Covid ont été estimés contre 625 000 pour la grippe, les chiffres totaux des syndromes respiratoires atteignant des millions. Les autorités sanitaires attribuent cette propagation au variant dit « canadien » et à un taux de vaccination insuffisant, tout en prévoyant un pic épidémique critique entre Noël et le Nouvel An."
+      }
+    },
+    {
+      "term": "kaan uçak hatıra kartı",
+      "countries": [
+        "TR"
+      ],
+      "category": "tech",
+      "news": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogan-turkiye-yuzyili-kaanin-kanatlarinda-yukselisini-surdurecek-967800.html",
+      "why": {
+        "ar": "أعلن الرئيس التركي رجب طيب أردوغان نجاح أول رحلة تجريبية لطائرة المعركة الوطنية \"قان\"، تزامناً مع إصدار بطاقة تذكارية رقمية.",
+        "en": "Turkish President Recep Tayyip Erdogan has celebrated the successful maiden flight of the national combat aircraft KAAN, alongside a digital commemorative card.",
+        "fr": "Le président turc Recep Tayyip Erdogan a salué le premier vol réussi de l'avion de combat national KAAN, accompagné d'une carte commémorative numérique."
+      },
+      "summary": {
+        "ar": "أشاد الرئيس التركي رجب طيب أردوغان بالنجاح التاريخي لأول رحلة تجريبية للنموذج الأولي لطائرة المعركة الوطنية التركية \"قان\" المخصصة للإنتاج التسلسلي، مؤكداً أن مستقبل الصناعات الدفاعية التركية مستمر في الصعود. ونشرت شركة صناعة الطيران والفضاء التركية \"توساش\" بطاقة تذكارية رقمية خاصة بمناسبة الرحلة الأولى لتخليد هذا الإنجاز الهام الذي يتيح للمواطنين والمهتمين التفاعل عبر الإنترنت ومشاركة هذه اللحظة الفارقة في تاريخ التكنولوجيا العسكرية التركية.",
+        "en": "Turkish President Recep Tayyip Erdogan has publicly praised the successful maiden flight of the first serial production prototype of Turkey's national combat aircraft, KAAN. Highlighting the engineering milestone on social media, Erdogan congratulated the engineers, technicians, and flight crew involved in the defense project. Concurrently, Turkish Aerospace Industries released a special digital commemorative card allowing citizens and aviation enthusiasts to celebrate and generate customized memories of KAAN's historic first flight in the nation's skies.",
+        "fr": "Le président turc Recep Tayyip Erdogan a salué le premier vol inaugural réussi du prototype de série de l'avion de combat national turc KAAN. Exprimant sa fierté sur les réseaux sociaux, il a félicité les ingénieurs, techniciens et pilotes ayant contribué à ce jalon de l'industrie de défense nationale. Parallèlement, les industries aérospatiales turques ont mis en ligne une carte commémorative numérique spéciale pour permettre au public de marquer cet événement historique de l'aviation militaire."
+      }
+    },
+    {
+      "term": "jake paul",
+      "countries": [
+        "MA"
+      ],
+      "category": "sports",
+      "news": "https://www.espn.com/boxing/story/_/id/50861824/jake-paul-cedric-doumbe-live-updates-results-analysis",
+      "why": {
+        "ar": "تعرض الملاكم جيك بول لهزيمة قاسية بالضربة القاضية أمام منافسه سيدريك دومبو في نزال مثير.",
+        "en": "Boxer Jake Paul suffered a stunning knockout defeat against Cedric Doumbe in a high-profile boxing match.",
+        "fr": "Le boxeur Jake Paul a subi une défaite brutale par KO face à son adversaire Cedric Doumbe lors d'un combat très médiatisé."
+      },
+      "summary": {
+        "ar": "تجرع اليوتيوبر الملاكم جيك بول هزيمة قاسية ومفاجئة بالضربة القاضية أمام بطل الكيك بوكسينغ الفرنسي سيدريك دومبو في نزالهما الاحترافي الذي تابعه جمهور غفير. وفقد بول السيطرة خلال اللقاء الحاسم بعد سلسلة من الضربات القوية التي وجهها خصمه، ليثير النزال تساؤلات واسعة حول مستقبل مسيرته الرياضية في عالم الملاكمة والخطوات التالية التي سيتخذها بعد هذه السقوط المدوّي الذي حظي بتغطية واسعة من وسائل الإعلام الرياضية العالمية ومتابعي الفنون القتالية.",
+        "en": "YouTuber-turned-boxer Jake Paul suffered a stunning and brutal knockout defeat at the hands of French fighter Cedric Doumbe in their high-profile boxing clash. The decisive knockout loss left Paul's boxing career at a major crossroads, sparking widespread media reaction and intensive discussion regarding his future in the sport following the dramatic stoppage. Combat sports analysts and fans closely followed the aftermath of the fight, evaluating the implications of the defeat on Paul's athletic ambitions.",
+        "fr": "Le boxeur et vidéaste Jake Paul a subi une défaite retentissante par KO face au combattant français Cedric Doumbe lors d'un affrontement très attendu sur le ring. Ce revers brutal place la carrière pugilistique de Paul à un tournant critique, suscitant de nombreuses réactions dans les médias sportifs internationaux et relançant les interrogations sur ses ambitions futures dans la discipline après cette mise hors-combat décisive."
       }
     }
   ]
