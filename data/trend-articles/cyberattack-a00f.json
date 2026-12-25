@@ -1,0 +1,85 @@
+{
+  "slug": "cyberattack-a00f",
+  "term": "cyberattack",
+  "date": "2026-12-25T05:06:55.760Z",
+  "updated": "2026-12-25T05:06:55.760Z",
+  "category": "tech",
+  "countries": [
+    "AU"
+  ],
+  "why": {
+    "ar": "أعلنت علامة الأزياء الأسترالية سوبري عن تعرضها لهجوم سيبراني استهدف سرقة بيانات بطاقات الائتمان لأكثر من 32 ألف عميل.",
+    "en": "Australian fashion brand Supré confirmed a major cyberattack that may have compromised 32,000 customer credit card details.",
+    "fr": "La marque de mode australienne Supré a confirmé une cyberattaque majeure ayant compromis les données bancaires de 32 000 clients."
+  },
+  "summary": {
+    "ar": "كشفت علامة الأزياء الأسترالية سوبري أن قراصنة الإنترنت استطاعوا جمع تفاصيل بطاقات الائتمان والمعلومات الشخصية لأكثر من 32 ألف عميل عبر هجوم احتيالي. وعمل الهجوم، الذي مر دون ملاحظة لأكثر من ستة أسابيع عبر متجرها الإلكتروني، من خلال إنشاء نافذة دفع مزيفة تحاكي نظام الدفع الحقيقي لسرقة البيانات. واكتشف باحثون مستقلون الثغرة وأبلغوا عنها، مما دفع الشركة إلى تحذير المشترين الذين استخدموا الموقع خلال تلك الفترة لمراقبة حساباتهم المصرفية واستبدال بطاقاتهم.",
+    "en": "Australian fashion brand Supré revealed that hackers may have stolen credit card and personal details from over 32,000 customers in a mass skimming attack. The malicious code operated undetected on the online store's checkout page for over six weeks, using a fake payment window designed to harvest customer data directly. Independent researchers uncovered the breach and alerted authorities, prompting warnings for shoppers to monitor their bank statements and request replacement cards if affected.",
+    "fr": "La marque de mode australienne Supré a révélé que des pirates informatiques avaient pu dérober les données bancaires de plus de 32 000 clients lors d'une cyberattaque. Le code malveillant a fonctionné sans être détecté sur la page de paiement en ligne pendant plus de six semaines, récoltant les informations des acheteurs via une fausse interface. Des chercheurs indépendants ont découvert l'incident, poussant la marque à conseiller aux clients de surveiller leurs comptes et de remplacer leurs cartes."
+  },
+  "title": {
+    "ar": "هجوم إلكتروني يستهدف شركة \"سوبري\" الأسترالية ويُعرض بيانات 32 ألف بطاقة ائتمانية للخطر",
+    "en": "Australian Fashion Retailer Supré Hit by Cyberattack Compromising 32,000 Customer Cards",
+    "fr": "La marque australienne Supré victime d'une cyberattaque visant 32 000 cartes bancaires"
+  },
+  "description": {
+    "ar": "أكدت شركة سوبري الأسترالية تعرض موقعها لهجوم إلكتروني أدى إلى كشف بيانات أكثر من 32 ألف بطاقة ائتمانية لعملاء التسوق عبر الإنترنت.",
+    "en": "Australian fashion brand Supré confirmed a card-skimming cyberattack that exposed the credit card details of more than 32,000 online shoppers over six weeks.",
+    "fr": "La marque australienne Supré a confirmé une cyberattaque par piratage de cartes bancaires ayant exposé les données de plus de 32 000 clients en ligne pendant six semaines."
+  },
+  "key_points": {
+    "ar": [
+      "تعرضت شركة \"سوبري\" الأسترالية لهجوم سيبراني استهدف صفحة الدفع واستمر من 10 نوفمبر إلى 24 ديسمبر.",
+      "احتمال سرقة بيانات البطاقات الائتمانية لأكثر من 32 ألف عميل عبر نافذة دفع مزيفة.",
+      "باحثون مستقلون اكتشفوا الثغرة الأمنية في 23 ديسمبر وأبلغوا عنها.",
+      "خبراء الأمن ينصحون العملاء المتأثرين بمراقبة حساباتهم واستبدال بطاقاتهم المصرفية."
+    ],
+    "en": [
+      "Australian brand Supré suffered a card-skimming cyberattack between Nov 10 and Dec 24.",
+      "Credit card details of over 32,000 online customers may have been compromised via a fake checkout window.",
+      "Independent security researchers detected the breach on Dec 23.",
+      "Cybersecurity experts advise affected shoppers to monitor bank statements and request replacement cards."
+    ],
+    "fr": [
+      "La marque australienne Supré a subi un piratage de cartes bancaires entre le 10 novembre et le 24 décembre.",
+      "Les données bancaires de plus de 32 000 clients en ligne ont pu être compromises via un faux guichet de paiement.",
+      "Des chercheurs indépendants ont découvert la vulnérabilité le 23 décembre.",
+      "Les experts conseillent aux clients touchés de surveiller leurs comptes et de demander de nouvelles cartes."
+    ]
+  },
+  "body": {
+    "ar": "أكدت شركة الأزياء الأسترالية \"سوبري\" (Supré) تعرض موقعها الإلكتروني التجاري لهجوم إلكتروني واسع النطاق استهدف سرقة بيانات بطاقات الائتمان الخاصة بالعملاء، مما قد يكون أدى إلى كشف معلومات أكثر من 32 ألف عميل تسوقوا عبر الإنترنت.\n\nواستمر الهجوم السيبراني، الذي يُصنف ضمن هجمات \"قشط البطاقات\"، دون اكتشافه داخل أنظمة الشركة في الفترة الممتدة من 10 نوفمبر حتى 24 ديسمبر، بعدما رصد باحثون مستقلون في مجال الأمن الرقمي الثغرة في 23 ديسمبر وأبلغوا عنها.\n\n## آلية الخرق واستغلال شاشة الدفع المزيفة\n\nأوضحت التحقيقات الأمنية أن القراصنة نجحوا في التسلل إلى موقع \"سوبري\" وزرع رمز برمجي خبيث مصمم خصيصاً لاستخلاص بيانات الدفع والمعلومات الشخصية للمتسوقين. وعملت هذه البرمجية على إخفاء الحقول الحقيقية المخصصة لإدخال بيانات البطاقات الائتمانية عند محاولة الشراء، واستبدالها بنموذج دفع مزيف يماثل التصميم الأصلي للموقع.\n\nونتيجة لعملية الخداع هذه، قام الزوار بإدخال أرقام بطاقاتهم وبياناتهم الخاصة في النافذة المزيفة، والتي قامت بدورها بإرسال المعلومات مباشرة إلى شبكات المخترقين. وقال جيميصون أورايلي، الرئيس التنفيذي لشركة الأمن السيبراني \"دفولن\" (Dvuln) الذي قام بالتحقق من الهجوم، إن الشيفرة الخبيثة كُتبت خصيصاً لاستهداف عملاء موقع \"سوبري\" واستخلاص معلوماتهم المالية دون إثارة الشبهات.\n\n## موجة هجمات عالمية وزيادة الضغوط على قطاع الأمن\n\nيأتي حادث \"سوبري\" بالتزامن مع ارتفاع حاد في الهجمات السيبرانية التي تستهدف القطاعات المالية والتجارية والصحية عالمياً. وأفادت شركة \"كلود فلير\" (Cloudflare) بأن وحدة الاستجابة للحوادث لديها سجلت قفزة بنسبة 3000% في اتصالات الاستجابة للهجمات منذ الأول من ديسمبر، مشيرة إلى أن أدوات الذكاء الاصطناعي أسرعت من حملات المهاجمين واستهداف المواقع غير الإنتاجية وتطويرها.\n\nكما شهدت الفترة نفسها حوادث أمنية متعددة، حيث تعرض بنك \"كايشا جيرال دي ديبوزيتوس\" (CGD) الحكومي في البرتغال لهجوم أجبره على إيقاف موقعه وتطبيقه، وشهدت شركة \"يوروستار\" حادثاً أمنياً مرتبطاً بتطبيق أحد الموردين. وفي المملكة المتحدة، أكدت مجموعة \"سي دي إس سوبرستورز\" الوصول إلى بيانات بعض العملاء، كما أعلنت شركة \"سينسبري\" عن احتمال الوصول إلى بيانات عبر موقع طلبات الطعام. وفي الولايات المتحدة، تعرضت مؤسسة \"أورلاندو هيلث\" الصحية لهجوم تسبب في انقطاع شبكاتها وتلفوناتها، وأدى إلى رفع دعوى قضائية جماعية من قِبل إحدى الممرضات، بينما أثر انقطاع في شركة \"برينسيبال فاينانشال جروب\" على وصول موظفي شركات كبرى لحساباتهم التقاعدية.\n\nوأمام هذه الضغوط، تواصل شركات الأمن الرقمي مثل \"سوفوس\" (Sophos) زيادة طواقمها وتمديد ساعات العمل للتعامل مع الطلب التراكمي، وسط تحذيرات من وكالة الأمن القومي الأمريكية وشركات تقنية كبرى مثل \"أبل\" و\"جوجل\" و\"أمازون\" و\"أوبن إيه آي\" بضرورة تعزيز التشفير وتأمين البنى التحتية.\n\n## توصيات للعملاء وخطوات الحماية\n\nأوصى خبراء الأمن السيبراني عملاء \"سوبري\" الذين أجروا عمليات شراء عبر موقع الشركة خلال فترة الهجوم بمتابعة كشوف حساباتهم المصرفية بدقة، والتحقق من عدم وجود أي سحوبات أو معاملات غير مصرح بها.\n\nونصح الخبراء المستهلكين الذين يشكون في تعرض بياناتهم للاختراق بالتواصل الفوري مع البنوك المصدرة لبطاقاتهم لطلب إصدار بطاقات جديدة وإلغاء البطاقات القديمة، بالإضافة إلى توخي الحذر الشديد من أي اتصالات أو رسائل غير متوقعة تطلب معلومات شخصية أو كلمات مرور تحت ذريعة المتابعة الأمنية.",
+    "en": "Australian fashion brand Supré has confirmed that its e-commerce website was hit by a large-scale cyberattack aimed at stealing customer credit card details, potentially compromising the information of more than 32,000 online shoppers.\n\nThe cyber incident, classified as a mass card-skimming attack, went undetected within the company's internal systems from November 10 until December 24, after independent cybersecurity researchers identified the vulnerability on December 23 and alerted authorities.\n\n## Breach Mechanism and Exploitation of Fake Checkout\n\nSecurity investigations revealed that hackers managed to penetrate Supré's website and inject malicious code specifically designed to harvest shoppers' payment and personal information. The malware hid the genuine entry fields for credit card details during checkout and replaced them with a look-alike payment window mimicking the site's original design.\n\nAs a result of this deception, visitors entered their card numbers and personal details into the fake window, which transmitted the data directly to the attackers' networks. Jamieson O'Reilly, CEO of cybersecurity firm Dvuln who verified the attack, explained that the malicious code was specifically built to target Supré website customers and harvest their financial information without raising suspicion.\n\n## Global Surge in Cyber Threats and Industry Strain\n\nThe Supré incident comes amid a sharp rise in cyberattacks targeting financial, retail, and healthcare sectors globally. Cybersecurity infrastructure provider Cloudflare reported a 3,000% jump in incident response calls since December 1, noting that artificial intelligence tools have accelerated attacker campaigns, targeting non-production environments and development sites.\n\nSeveral other organizations reported security incidents during the same period. Portugal's state-owned bank Caixa Geral de Depósitos (CGD) was forced to take its website and mobile app offline, while rail operator Eurostar experienced a security breach involving a supplier app. In the United Kingdom, CDS Superstores confirmed access to some customer information, and Sainsbury's reported potential data access on its food-to-order website. In the United States, healthcare system Orlando Health suffered an attack that knocked out communications and prompted a class-action lawsuit from a nurse, while an outage at Principal Financial Group disrupted access to retirement accounts for employees at major firms.\n\nIn response to the surge, cybersecurity firms such as Sophos are expanding teams and logging overtime to handle client demand, alongside warnings from the U.S. National Security Agency and tech leaders including Apple, Google, Amazon, and OpenAI urging stronger encryption and infrastructure defense.\n\n## Customer Recommendations and Protection Steps\n\nCybersecurity experts have advised Supré customers who made online purchases during the breach period to closely monitor their bank statements for any unauthorized transactions or suspicious activity.\n\nExperts recommended that consumers who suspect their card details were compromised contact their issuing banks immediately to request replacement cards and cancel existing ones. Customers are also urged to exercise caution regarding unexpected calls or messages requesting personal details or passwords under the guise of security follow-up.",
+    "fr": "La marque de mode australienne Supré a confirmé que son site de vente en ligne a été frappé par une cyberattaque à grande échelle visant à voler les coordonnées bancaires des clients, ce qui pourrait avoir compromis les informations de plus de 32 000 acheteurs en ligne.\n\nL'incident informatique, classé comme une attaque de piratage massif de cartes (\"card-skimming\"), est passé inaperçu au sein des systèmes internes de l'entreprise du 10 novembre au 24 décembre, après que des chercheurs indépendants en cybersécurité ont détecté la vulnérabilité le 23 décembre et donné l'alerte.\n\n## Mécanisme de la fuite et exploitation d'un faux guichet de paiement\n\nLes enquêtes de sécurité ont révélé que les pirates ont réussi à s'infiltrer sur le site de Supré et à y injecter un code malveillant spécialement conçu pour collecter les données de paiement et les informations personnelles des clients. Le logiciel malveillant masquait les véritables champs de saisie des cartes bancaires lors du paiement pour les remplacer par une fenêtre factice imitant le design original du site.\n\nÀ la suite de cette tromperie, les visiteurs ont saisi leurs numéros de carte et leurs données personnelles dans la fenêtre falsifiée, qui transmettait directement les informations aux réseaux des pirates. Jamieson O'Reilly, PDG de la société de cybersécurité Dvuln ayant vérifié l'attaque, a expliqué que le code malveillant avait été spécialement conçu pour cibler les clients du site de Supré et récolter leurs données financières sans éveiller les soupçons.\n\n## Vague mondiale de cybermenaces et pression sur le secteur\n\nL'incident chez Supré intervient dans un contexte d'augmentation marquée des cyberattaques visant les secteurs financier, commercial et de la santé à l'échelle mondiale. Le fournisseur d'infrastructures Cloudflare a signalé une hausse de 3 000 % des appels d'intervention d'urgence depuis le 1er décembre, notant que les outils d'intelligence artificielle ont accéléré les campagnes des attaquants en ciblant notamment les environnements hors production et les sites de développement.\n\nPlusieurs autres organisations ont signalé des incidents de sécurité au cours de la même période. La banque publique portugaise Caixa Geral de Depósitos (CGD) a été contrainte de suspendre son site et son application mobile, tandis que l'opérateur ferroviaire Eurostar a subi un incident lié à l'application d'un fournisseur. Au Royaume-Uni, CDS Superstores a confirmé l'accès à certaines données clients, et Sainsbury's a fait état d'un accès potentiel via son site de commande de nourriture. Aux États-Unis, le réseau de santé Orlando Health a été frappé par une attaque ayant coupé ses communications et provoqué un recours collectif de la part d'une infirmière, tandis qu'une panne chez Principal Financial Group a bloqué l'accès aux comptes de retraite des employés de grandes entreprises.\n\nFace à cette pression, les entreprises de cybersécurité comme Sophos renforcent leurs équipes et accumulent les heures supplémentaires pour répondre à la demande, alors que l'Agence de sécurité nationale américaine (NSA) et des géants technologiques tels qu'Apple, Google, Amazon et OpenAI appellent à renforcer le chiffrement et la sécurité des infrastructures.\n\n## Recommandations pour les clients et mesures de protection\n\nLes experts en cybersécurité ont conseillé aux clients de Supré ayant effectué des achats en ligne durant la période du piratage de surveiller attentivement leurs relevés bancaires afin de détecter toute transaction non autorisée ou activité suspecte.\n\nLes experts recommandent aux consommateurs qui suspectent la compromission de leurs données de contacter immédiatement leur banque afin de solliciter une nouvelle carte et d'annuler l'ancienne. Les clients sont également invités à faire preuve d'une grande prudence face à tout appel ou message inattendu demandant des informations personnelles ou des mots de passe sous prétexte de suivi de sécurité."
+  },
+  "sources": [
+    {
+      "title": "cyberattack",
+      "url": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+      "publisher": "abc.net.au"
+    },
+    {
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "publisher": "TechCrunch"
+    },
+    {
+      "title": "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
+      "url": "https://www.yahoo.com/news/us/articles/orlando-health-confirms-cyberattack-nurse-044129834.html",
+      "publisher": "Yahoo"
+    },
+    {
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "publisher": "CNBC"
+    },
+    {
+      "title": "Portugal’s Largest Bank Hit by Cyberattack Ahead of Holidays",
+      "url": "https://www.gadgetreview.com/portugals-largest-bank-hit-by-cyberattack-ahead-of-holidays",
+      "publisher": "Gadget Review"
+    }
+  ],
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTl-Kr8aDNjTqWopNFz1fDVnHgefYNkPDbKclwlpNc1ExLH6oZphq032yvVm7I",
+  "news": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
+  "photo_checked": "2026-12-25T05:06:55.850Z"
+}
