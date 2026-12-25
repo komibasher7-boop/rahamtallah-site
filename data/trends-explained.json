@@ -1,25 +1,6 @@
 {
-  "updated": "2026-12-25T06:47:55.911Z",
+  "updated": "2026-12-25T07:08:23.880Z",
   "items": [
-    {
-      "term": "خادم الحرمين الشريفين",
-      "countries": [
-        "SA",
-        "AE"
-      ],
-      "category": "world",
-      "news": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
-      "why": {
-        "ar": "وصل وزير الدفاع السعودي الأمير خالد بن سلمان إلى العاصمة الصينية بكين في زيارة رسمية لبحث العلاقات الثنائية.",
-        "en": "Saudi Defense Minister Prince Khalid bin Salman arrived in Beijing for an official visit to discuss bilateral relations and cooperation.",
-        "fr": "Le ministre saoudien de la Défense, le prince Khaled ben Salmane, est arrivé à Pékin pour une visite officielle afin de discuter des relations bilatérales."
-      },
-      "summary": {
-        "ar": "وصل الأمير خالد بن سلمان بن عبدالعزيز، وزير الدفاع السعودي، والوفد المرافق له إلى العاصمة الصينية بكين في زيارة رسمية بتوجيه من القيادة السعودية. وأعلنت وزارة الدفاع أن الزيارة تهدف إلى بحث علاقات التعاون الثنائية ومجالات العمل المشترك بين البلدين الصديقين، ومناقشة الموضوعات ذات الاهتمام المشترك. وتأتي هذه التحركات الدبلوماسية في وقت تشهد فيه المنطقة تصعيداً عسكرياً حاداً ومستمرًّا منذ أشهر بين السعودية وجماعة الحوثي المدعومة من إيران في اليمن. كما بعث خادم الحرمين الشريفين خلال هذه الفترة برسالة خطية إلى رئيس جمهورية الصين الشعبية.",
-        "en": "Saudi Defense Minister Prince Khalid bin Salman and his accompanying delegation arrived in Beijing for an official visit directed by the Saudi leadership. The Ministry of Defense stated that the visit aims to discuss bilateral cooperation and areas of joint action between the two friendly countries, alongside discussing topics of mutual interest. These diplomatic moves come amid a sharp and ongoing military escalation between Saudi Arabia and the Iran-backed Houthi group in Yemen. Additionally, the Custodian of the Two Holy Mosques recently sent a written message to the President of the People's Republic of China.",
-        "fr": "Le ministre saoudien de la Défense, le prince Khaled ben Salmane, et sa délégation sont arrivés à Pékin pour une visite officielle sur instructions de la direction saoudienne. Le ministère de la Défense a indiqué que cette visite vise à examiner la coopération bilatérale et les domaines d'action commune entre les deux pays amis. Ces démarches diplomatiques interviennent dans un contexte d'escalade militaire aiguë et persistante entre l'Arabie saoudite et le groupe des Houthis, soutenus par l'Iran auodite a également adressé un message écrit au président de la République populaire de Chine."
-      }
-    },
     {
       "term": "roblox",
       "countries": [
@@ -29,52 +10,52 @@
       "category": "tech",
       "news": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
       "why": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد شركة الألعاب روبلوكس ورئيسها التنفيذي متهمة إياهم بتضليل الآباء بشأن سلامة الأطفال.",
-        "en": "The FTC and state regulators sued gaming platform Roblox and its CEO, alleging they misled parents regarding child safety protections.",
-        "fr": "La FTC américaine et plusieurs États ont poursuivi la plateforme de jeux Roblox et son PDG, l'accusant d'avoir induit les parents en erreur sur la sécurité des enfants."
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية ووليتاه بنسلفانيا在ويوتا دعوى قضائية ضد شركة الألعاب روبلوكس ورئيسها التنفيذي ديفيد باجوسكي بتهمة تضليل أولياء الأمور بشأن حماية الأطفال.",
+        "en": "The FTC, along with Pennsylvania and Utah, has sued gaming company Roblox and its CEO David Baszucki, alleging they misled parents regarding child safety on the platform.",
+        "fr": "La FTC, ainsi que la Pennsylvanie et l'Utah, poursuit en justice la société de jeux Roblox et son PDG David Baszucki, les accusant d'avoir trompé les parents sur la sécurité des enfants."
       },
       "summary": {
-        "ar": "أقامت لجنة التجارة الفيدرالية الأمريكية، بالاشتراك مع ولايتي بنسلفانيا يوتا، دعوى قضائية أمام محكمة اتحادية ضد شركة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باجوزوكي. تتهم الدعوى المنصة، التي تضم أكثر من 130 مليون مستخدم نشط يومياً وتسمح لمن هم في سن الخامسة بالاستخدام، بتضليل الآباء والمستخدمين بشأن تدابير حماية الأطفال والمراهقين من المخاطر والمفترسين على الخدمة. وتشير الاتهاكات إلى أن الشركة انتهكت قانون حماية خصوصية الأطفال على الإنترنت \"كوبا\" والقوانين الولائية عبر جعل أدوات الرقابة الأبوية وحذف الحسابات صعبة الاستخدام.",
-        "en": "The U.S. Federal Trade Commission, joined by Pennsylvania and Utah, filed a federal lawsuit against popular gaming company Roblox and CEO David Baszucki. The lawsuit alleges that the platform, which boasts over 130 million daily active users and allows children as young as five to participate, misled parents and users regarding safety protections against predators. Regulators claim Roblox violated the Children's Online Privacy Protection Rule (COPPA) and state laws by failing to properly notify parents and making parental controls and account deletion settings difficult to find and use.",
-        "fr": "La Commission fédérale du commerce des États-Unis (FTC), ainsi que la Pennsylvanie et l'Utah, ont intenté un procès devant un tribunal fédéral contre la plateforme de jeux Roblox et son PDG David Baszucki. La plainte affirme que la plateforme, comptant plus de 130 millions d'utilisateurs actifs quotidiens, a trompé les parents et les utilisateurs concernant la protection des enfants contre les prédateurs. Les autorités estiment que l'entreprise a violé la loi COPPA et les réglementations des États en rendant les contrôles parentaux et la suppression des comptes difficiles d'accès."
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، إلى جانب ولايتي بنسلفانيا ويوتا، دعوى قضائية أمام محكمة فيدرالية في يوتا يوم الإثنين ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باجوسكي. تتهم الدعوى الشركة بتضليل أولياء الأمور والمستخدمين بشأن تدابير حماية الأطفال والمراهقين من المخاطر والمفترسين على المنصة التي تضم ما لا يقل عن 130 مليون نشط يومياً، ويستخدمها أطفال تبلغ أعمارهم 5 سنوات. كما تشمل الاتهامات انتهاك قانون حماية خصوصية الأطفال على الإنترنت والقوانين الحكومية ذات الصلة. وأشارت الوكالة الفيدرالية إلى أن روبلوكس أعاقت قدرة الآباء على حماية أطفالهم من خلال عدم إخطارهم بالاستخدام أو فرض متطلبات الأبوة، فضلاً عن جعل أدوات الرقابة وإلغاء الحسابات صعبة الاستخدام وتضليل المستخدمين بشأن كفاءة مرشحات المحتوى.",
+        "en": "The U.S. Federal Trade Commission, joined by Pennsylvania and Utah, filed a lawsuit in a Utah federal court on Monday against popular gaming platform Roblox and CEO David Baszucki. The lawsuit alleges that Roblox deceived parents and users regarding child safety protections, failing to protect children and teens from online predators and violating the Children's Online Privacy Protection Rule (COPPA) and state laws. Roblox, which boasts at least 130 million daily active users and allows children as young as 5 to play, was accused of hindering parental involvement, making account deletion and parental controls difficult to navigate, and misrepresenting the effectiveness of its content filters. The platform has previously faced scrutiny regarding child safety measures across its global user base.",
+        "fr": "La Commission fédérale du commerce des États-Unis (FTC), ainsi que les États de Pennsylvanie et de l'Utah, a déposé une plainte lundi dans un tribunal fédéral de l'Utah contre la plateforme de jeux Roblox et son PDG David Baszucki. La plainte affirme que l'entreprise a trompé les parents et les utilisateurs concernant la sécurité des enfants, omettant de protéger les mineurs contre les prédateurs en ligne et enfreignant la loi sur la protection de la vie privée des enfants en ligne (COPPA). Roblox, qui compte au moins 130 millions d'utilisateurs actifs quotidiens et autorise les enfants dès l'âge de 5 ans, est accusée d'avoir rendu les contrôles parentaux et la suppression des comptes difficiles d'accès, tout en exagérant l'efficacité de ses filtres de contenu."
       }
     },
     {
-      "term": "elon musk",
+      "term": "قمر عملاق",
       "countries": [
-        "GB",
-        "CA"
+        "MA",
+        "IQ"
+      ],
+      "category": "science",
+      "news": "https://www.bbc.com/arabic/articles/cj93370q2r1wo",
+      "why": {
+        "ar": "أضاء آخر وأكبر قمر عملاق لعام 2026، والمعروف بـ«القمر البارد»، سماء الليل حول العالم مع بلوغه أقرب مسافة له من كوكب الأرض.",
+        "en": "The final and largest 'supermoon' of 2026, known as the 'Cold Moon', lit up the night sky worldwide as it reached its closest point to Earth.",
+        "fr": "La dernière et la plus grande « super lune » de 2026, connue sous le nom de « Lune froide », a illuminé le ciel nocturne du monde entier en s'approchant au plus près de la Terre."
+      },
+      "summary": {
+        "ar": "أضاء القمر العملاق الأخير والأكبر لهذا العام سماء الليل حول العالم تزامناً مع اقترابه إلى أقرب نقطة له من كوكب الأرض. وبلغ قمر ديسمبر المكتمل، المعروف تقليدياً باسم «القمر البارد»، ذروة اكتماله في الساعات الأولى من عشية عيد الميلاد، وظهر أكبر وأكثر سطوعاً لأنه كان على مسافة تقارب 357 ألف كيلومتر من الأرض. ووفقاً لهيئة الأرصاد الجوية البريطانية، يُعد هذا أكبر قمر عملاق منذ عام 2018. ويعكس اسم «القمر البارد» ظروف الشتاء القاسية في نصف الكرة الشمالي، ويُعرف أيضاً بـ«قمر الليالي الطويلة» تزامناً مع الانقلاب الشتوي. واستمتع هواة رصد النجوم بمشاهدة الظاهرة في الأماكن ذات السماء الصافية، بينما تأثرت بعض المناطق بأجواء غائمة وممطرة.",
+        "en": "The final and largest supermoon of 2026 illuminated the night sky globally as it reached its closest approach to Earth. The December full moon, traditionally called the 'Cold Moon', peaked in the early hours of Christmas Eve, appearing larger and brighter due to being approximately 357,000 kilometers from Earth. According to the UK Met Office, it marked the largest supermoon since 2018. The traditional name reflects the harsh winter conditions in the Northern Hemisphere, and it is also known as the 'Long Night Moon' around the winter solstice. Stargazers enjoyed the spectacle where skies were clear, though parts of Europe experienced cloudy and rainy weather conditions during the event.",
+        "fr": "La dernière et plus grande super lune de l'année a illuminé le ciel nocturne mondial alors qu'elle s'approchait au plus près de la Terre. La pleine lune de décembre, traditionnellement appelée « Lune froide », a atteint son apogée à la veille de Noël, paraissant plus grande et plus lumineuse en se trouvant à environ 357 000 kilomètres de la Terre. Selon le service météorologique britannique, il s'agit de la plus grande super lune depuis 2018. Ce nom traditionnel reflète les conditions hivernales de l'hémisphère nord, la lune étant également connue sous le nom de « Lune des longues nuits » en raison du solstice d'hiver. Les passionnés d'astronomie ont pu observer le phénomène dans les régions au ciel dégagé."
+      }
+    },
+    {
+      "term": "nintendo",
+      "countries": [
+        "US",
+        "GB"
       ],
       "category": "tech",
-      "news": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
+      "news": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
       "why": {
-        "ar": "أكدت شركة سبيس إكس التابعة لإيلون ماسك فرض قيود على سرعة إنترنت الأقمار الصناعية في أوكرانيا بسبب استخدامها في حروب الطائرات بدون طيار.",
-        "en": "SpaceX confirmed it imposed speed restrictions on its satellite internet service in Ukraine due to unauthorized drone warfare usage.",
-        "fr": "SpaceX a confirmé avoir imposé des limites de vitesse sur son service Internet par satellite en Ukraine en raison de son utilisation pour la guerre des drones."
+        "ar": "أعلنت شركة نينتندو عن نيتها الاستحواذ على أسهم إضافية في شركة «بوكس» لتصبح رسمياً شركة تابعة بهدف تعزيز بنيتها التحتية لتطوير البرمجيات.",
+        "en": "Nintendo announced its intention to acquire additional shares in PUX Corporation to officially make it a subsidiary and strengthen its software development infrastructure.",
+        "fr": "Nintendo a annoncé son intention d'acquérir des actions supplémentaires de PUX Corporation pour en faire officiellement une filiale afin de renforcer son infrastructure de développement de logiciels."
       },
       "summary": {
-        "ar": "أكدت شركة \"سبيس إكس\" المملوكة لإيلون ماسك أنها فرضت حدوداً للسرعة على خدمة الإنترنت عبر الأقمار الصناعية في أوكرانيا في شهر أكتوبر الماضي. وبررت الشركة القرار بأن كييف انتهكت شروط التعاقد عبر استخدام الخدمة في حرب الطائرات بدون طيار بشكل موسع وغير مبرر. وقد تسببت القيود، التي لا تزال سارية في الأقاليم الأوكرانية التي تحتلها روسيا، في اضطرابات مستمرة لخدمات \"ستارلينك\" والخدمة العسكرية المرتبطة بها \"ستارشيلد\". وأكدت كييف أنها طلبت توضيحات رسمية من الشركة والجيش الأمريكي بشأن هذه القيود التي جاءت دون سابق إنذار.",
-        "en": "Elon Musk's SpaceX confirmed it imposed speed limits on its satellite internet service in Ukraine in October, alleging Kyiv violated contract terms by using it for extensive drone warfare. The disruptions have affected both the civilian Starlink network and the military-grade Starshield service utilized by Ukraine since Russia's 2022 invasion. Restrictions remain active in Russian-occupied Ukrainian territories according to both sides. Kyiv stated it has requested clarity from SpaceX and the U.S. military regarding the unannounced restrictions, which coincided with an escalation of aerial attacks.",
-        "fr": "La société SpaceX d'Elon Musk a confirmé avoir imposé des limites de vitesse sur son service Internet par satellite en Ukraine en octobre, affirmant que Kiev avait violé les conditions contractuelles en l'utilisant pour la guerre des drones. Ces restrictions ont perturbé les services Starlink et Starshield, dont l'Ukraine dépend depuis l'invasion russe de 2022. Des limites restent en vigueur dans les territoires ukrainiens occupés par la Russie. Kiev a déclaré avoir demandé des explications à SpaceX et à l'armée américaine face à ces restrictions soudaines."
-      }
-    },
-    {
-      "term": "frank ocean",
-      "countries": [
-        "BR",
-        "CA"
-      ],
-      "category": "culture",
-      "news": "https://www.yahoo.com/entertainment/music/new-albums/articles/frank-ocean-fuels-christmas-release-012140790.html",
-      "why": {
-        "ar": "أثار الفنان فرانك أوشن تكهنات جمهوره حول قرب إصداره الفني الجديد عبر منشور على حساباته.",
-        "en": "Singer Frank Ocean sparked new rumors of a long-awaited comeback release following a mysterious social media post.",
-        "fr": "Le chanteur Frank Ocean a relancé les rumeurs d'un retour très attendu après une publication énigmatique sur les réseaux sociaux."
-      },
-      "summary": {
-        "ar": "نشر المغني فرانك أوشن صورة لشتلة ورد تحمل عبارة \"تذكرني\" على قصصه في إنستغرام، مما أشعل تكهنات جديدة بين محبيه بشأن عودته المرتقبة. وتتزامن هذه الخطوة مع شوامخ وشائعات متزايدة تشير إلى احتمال إصدار ألبوم جديد وفلم مرافق له في يوم عيد الميلاد. وتضمنت الشائعات المتداولة على منصات التواصل الاجتماعي ومواقع التذاكر أحاديث عن مشروع يتبع شركة \"إيه 24\" وعروضاً سينمائية محتملة، فضلاً عن تقارير غير مؤكدة تفيد بأن الألبوم يضم 16 أغنية ومشاركة فنانات أخرات. ولم يصدر أي تأكيد رسم من المغني أو شركة \"أبل\" حول هذه المزاعم.",
-        "en": "Singer Frank Ocean gave fans another reason to anticipate his long-awaited return by sharing an Instagram Stories photo of a rose bush featuring the sign \"Remember Me.\" The post amplified widespread rumors circulating online that he could release a new album and an accompanying feature film on Christmas Day. Speculation has been fueled by unverified reports of a completed album, AMC Theaters listings for an untitled A24 project, and claims of exclusive distribution by Apple Music. Neither Ocean nor Apple has issued an official confirmation regarding these claims.",
-        "fr": "Le chanteur Frank Ocean a alimenté les rumeurs d'un retour très attendu en partageant sur Instagram la photo d'un rosier avec l'inscription « Souviens-toi de moi ». Cette publication coïncide avec des spéculations croissantes sur la sortie potentielle d'un nouvel album et d'un film le jour de Noël. Des rumeurs non confirmées évoquent un projet associé à A24 et une distribution exclusive via Apple. Ni le chanteur ni Apple n'ont toutefois confirmé ces informations."
+        "ar": "أعلنت شركة نينتندو عن خططها للاستحواذ على أسهم إضافية في شركة «بوكس كورپوریشن» من شركة «مورفو»، لتصبح رسمياً شركة تابعة لها. وكانت الشركتان قد دخلتا في تحالف رأسمالي سابق في عام 2013 بعد تأسيس «بوكس» كجزء من برنامج فenture داخل شركة باناسونيك. وتعتزم نينتندو رفع حصتها من الأسهم إلى 70% بصفقة قيمتها نحو 210 ملايين ين ياباني (حوالي 1.3 مليون دولار)، على أن تحتفظ باناسونيك بالنسبة الباقية. ومن المقرر إتمام عملية الاستحواذ في الأول من أبريل 2027. وتأتي هذه الخطوة بهدف إرساء أساس صلب لتطوير البرمجيات وتعزيز بنية تطوير التكنولوجيا لدى مجموعة نينتندو، رغم أن الشركة أشارت إلى أن التأثير على نتائجها المالية سيكون طفيفاً.",
+        "en": "Nintendo has announced plans to acquire additional shares of PUX Corporation from Morpho Inc. to officially bring it in as a subsidiary. The two entities previously formed a capital alliance in 2013 after PUX was established through Panasonic's internal venture program. Nintendo intends to increase its stake to 70% through an acquisition priced at approximately 210 million yen (just under $1.3 million), with Panasonic Holdings retaining the remaining 30%. The acquisition is scheduled to take place on April 1, 2027. Nintendo stated that the move aims to establish a solid foundation for software development and further strengthen the technology development structure of the Nintendo Group, though it will have a minor impact on financial results.",
+        "fr": "Nintendo a annoncé son intention d'acquérir des actions supplémentaires de PUX Corporation auprès de Morpho Inc. pour en faire officiellement une filiale. Les deux entités avaient conclu une alliance financière en 2013, suite à la création de PUX dans le cadre du programme de capital-risque interne de Panasonic. Nintendo prévoit de porter sa participation à 70 % pour un montant d'environ 210 millions de yens (un peu moins de 1,3 million de dollars), Panasonic Holdings conservant les 30 % restants. L'acquisition doit avoir lieu le 1er avril 2027. Nintendo a précisé que cette démarche vise à établir des bases solides pour le développement de logiciels et à renforcer sa structure technologique."
       }
     },
     {
@@ -86,33 +67,33 @@
       "category": "sports",
       "news": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
       "why": {
-        "ar": "تعرض اليوتيوبر وتحول إلى الملاكمة جيك بول لخسارة بالضربة القاضية أمام بطل العالم السابق في الكيك بوكسينغ سيدريك دومبي في دبي.",
-        "en": "Jake Paul suffered a sixth-round knockout loss against former kickboxing world champion Cedric Doumbe in a boxing match in Dubai.",
-        "fr": "Jake Paul a subi une défaite par KO au sixième round face à l'ancien champion du monde de kickboxing Cédric Doumbé lors d'un combat à Dubaï."
+        "ar": "خسر اليوتูปير المتحول للملاكمة جيك بول بالضربة القاضية في الجولة السادسة أمام بطل الكيك بوكسينغ السابق سيدريك دومبو في دبي.",
+        "en": "YouTuber-turned-boxer Jake Paul suffered a sixth-round knockout loss to former kickboxing world champion Cedric Doumbe in Dubai.",
+        "fr": "Le YouTuber devenu boxeur Jake Paul a subi une défaite par KO au sixième tour face à l'ancien champion du monde de kickboxing Cedric Doumbe à Dubai."
       },
       "summary": {
-        "ar": "تعرض اليوتيوبر الملاكم جيك بول لهزيمة قاسية بالضربة القاضية في الجولة السادسة أمام بطل العالم السابق في الكيك بوكسينغ سيدريك دومبي، وذلك في نزالهما الذي أقيم على صالة كوكاكولا أرينا في دبي. وجاءت القاضية إثر خطافية يسارية مدمرة أطاحت ببول وأنهت النزال لصالح دومبي الذي يخوض نزاله الاحترافي الثاني فقط. ورغم إعلان بول السابق عن نيته الاعتزال في حال خسارته، شهدت الأمسية مواجهة درامية ساخنة في الحلبة مع اليوتيوبر البريطاني كاي إس آي تم فيها تبادل الشتائم والتحديات، مما أثار مشهداً أشبه بعروض المصارعة الترفيهية.",
-        "en": "YouTuber-turned-boxer Jake Paul suffered a sixth-round knockout defeat against former two-time kickboxing world champion Cedric Doumbe at the Coca-Cola Arena in Dubai. Doumbe landed a devastating left hook that sent Paul crashing to the canvas, unable to beat the count in just his second professional boxing match. Despite Paul's prior vow to retire if he lost, the post-fight scene took a farcical turn when British YouTuber KSI entered the ring to trade insults and set up a potential future fight, mirroring professional wrestling theatrics.",
-        "fr": "Le YouTubeur devenu boxeur Jake Paul a été mis KO au sixième round par l'ancien champion du monde de kickboxing Cédric Doumbé lors d'un combat à la Coca-Cola Arena de Dubaï. Doumbe a terrassé son adversaire grâce à un crochet du gauche dévastateur lors de son deuxième combat professionnel seulement. Malgré la promesse de Paul de prendre sa retraite en cas de défaite, la fin de soirée a été marquée par une confrontation théâtrale sur le ring avec le Britannique KSI en vue d'un prochain affrontement."
+        "ar": "تعرض اليوتูปير المتحول للملاكمة جيك بول لهزيمة قاسية بالضربة القاضية في الجولة السادسة على يد بطل العالم السابق في الكيك بوكسينغ سيدريك دومبو، وذلك خلال نزال أقيم في صالة «كوكاكولا أرينا» بدبي. واجه بول صعوبات بالغة طوال النزال بسبب قوة لكمات دومبو، قبل أن يوجه الأخير خطافية اليسرى حاسمة أسقطت بول أرضاً دون أن ينجح في النهوض قبل العد. وعقب الهزيمة التي جاءت في ثاني نزالات دومبو الاحترافية فقط، تراجع بول ظاهرياً عن تعهده السابق بالاعتزال عندما دخل زميله اليوتูปير البريطاني كي إس آي إلى الحلبة وتبادل معه المشادة الكلامية في مشاهد أشبه بالعروض الترفيهية للمصارعة. وتعتبر هذه الخسارة هي الأولى لبول منذ سقوطه بكسر في الفك أمام البريطاني أنتوني جوشوا العام الماضي.",
+        "en": "YouTuber-turned-boxer Jake Paul was knocked out in the sixth round by former two-time kickboxing world champion Cedric Doumbe during a boxing event at the Coca-Cola Arena in Dubai. Paul struggled throughout the bout against Doumbe's punching power before a devastating left hook ended the contest. The 29-year-old American appeared to backtrack on a previous vow to retire if he lost, as fellow British YouTuber KSI entered the ring shortly after for a verbal altercation that resembled professional wrestling. The defeat marked Paul's first outing since suffering a broken jaw in a sixth-round loss to Anthony Joshua a year prior, while Doumbe celebrated a major victory in just his second professional boxing match.",
+        "fr": "Le YouTuber devenu boxeur Jake Paul a été mis KO au sixième tour par l'ancien champion du monde de kickboxing Cedric Doumbe lors d'un combat organisé à la Coca-Cola Arena de Dubai. Paul a été mis en difficulté à plusieurs reprises par la puissance de frappe de son adversaire, avant qu'un crochet du gauche dévastateur ne mette fin au combat. L'Américain de 29 ans, qui avait juré de prendre sa retraite en cas de défaite, s'est retrouvé au centre d'une mise en scène théâtrale lorsque le vidéaste britannique KSI est entré sur le ring pour échanger des provocations. Cette défaite marque le premier combat de Paul depuis sa fracture de la mâchoire subie face à Anthony Joshua l'année précédente."
       }
     },
     {
-      "term": "google",
+      "term": "землетрясение",
       "countries": [
-        "ES",
-        "NG"
+        "DE",
+        "IT"
       ],
-      "category": "tech",
-      "news": "https://www.phonearena.com/news/rumor-says-google-will-soon-do-something-unusual-to-the-pixel-11-line_id185779",
+      "category": "science",
+      "news": "https://tsn.ua/ru/ukrayina/v-ukraine-proizoshlo-vtoroe-za-neskolko-dney-zemletryasenie-gde-zafiksirovali-tolchki-3251683.html",
       "why": {
-        "ar": "تناقلت تقارير أخباراً وتحديثات متعلقة بشركة غوغل ومنتجاتها مثل متجر التطبيقات وخطوط هواتف بيكسل.",
-        "en": "Reports and updates circulated regarding Google, its application store, and upcoming hardware lines.",
-        "fr": "Des rapports et des actualités ont circulé concernant Google, sa boutique d'applications et ses gammes de produits."
+        "ar": "سُجل هطول زلزال بقوة 2.1 درجات في مقاطعة إيفانو فرانكيفسك بأوكرانيا، وهو الثاني من نوعه خلال أيام قليلة.",
+        "en": "An earthquake with a magnitude of 2.1 was recorded in the Ivano-Frankivsk region of Ukraine, marking the second such tremor in a few days.",
+        "fr": "Un séisme d'une magnitude de 2,1 a été enregistré dans la région d'Ivano-Frankivsk en Ukraine, marquant la deuxième secousse de ce type en quelques jours."
       },
       "summary": {
-        "ar": "شهدت محركات البحث تداول تقارير وأخبار متنوعة ترتبط بشركة غوغل ومنتجاتها المختلفة. وتضمنت التغطيات إشارات إلى متجر التطبيقات \"غوغل بلاي\"، إضافة إلى تسريبات وشائعات حول خطط غير معتادة تعتزم الشركة تطبيقها على هواتف \"بيكسل 11\" المستقبلية. كما شملت الأخبار ذات الصلة اتفاقيات وتطورات تنظيمية وتقنية تخص خدمات الشركة حول العالم.",
-        "en": "Various reports and updates circulated regarding Google and its ecosystem of products, including the Google Play Store and upcoming hardware developments. Discussions focused on rumored unusual strategies for the future Pixel 11 smartphone lineup, alongside software updates and regulatory developments concerning the tech giant's operations across different regions.",
-        "fr": "Diverses actualités et rapports ont circulé au sujet de Google et de ses produits, incluant le Google Play Store et les futures gammes de smartphones Pixel 11. Les discussions ont porté sur des stratégies inhabituelles prêtées à l'entreprise pour ses prochains appareils, ainsi que sur des mises à jour logicielles et des développements réglementaires."
+        "ar": "شهدت منطقة كالوش في مقاطعة إيفانو فرانكيفسك بأوكرانيا زلزالاً بلغت قوته 2.1 درجة على مقياس ريختر، بمركز عمق بلغ 7 كيلومترات. ويُعد هذا الزلزال الثاني من نوعه خلال أيام قليلة، حيث سبق أن سجلت مقاطعة زكارباتيا زلزالاً بالقوة ذاتها في 21 ديسمبر، بينما رُصد زلزال آخر في مقاطعة ترنوبل في الثامن من الشهر نفسه. ووفقاً للتصنيف المتبع، تُعتبر هذه الهزات الأرضية غير محسوسة ولما تسفر عن أضرار، إلا أنها تأتي ضمن سلسلة من النشاطات الزلزالية الطفيفة المتتالية التي تم رصدها في مناطق متعددة من البلاد مؤخراً.",
+        "en": "An earthquake measuring 2.1 on the Richter scale was recorded in the Kalush district of Ukraine's Ivano-Frankivsk region, with its epicenter at a depth of 7 kilometers. This marks the second such seismic event in the area within a few days, following a similar 2.1-magnitude tremor in the Zakarpattia region on December 21, and another in the Ternopil region earlier in the month. According to classification standards, these minor tremors are generally imperceptible and cause no damage. However, they highlight a brief sequence of localized seismic activity detected across various parts of Ukraine during the month of December.",
+        "fr": "Un séisme de magnitude 2,1 a été enregistré dans le district de Kalouch, dans la région d'Ivano-Frankivsk en Ukraine, avec un épicentre situé à 7 kilomètres de profondeur. Il s'agit de la deuxième secousse de ce type enregistrée en quelques jours, après un tremblement de terre similaire dans la région de Transcarpatie le 21 décembre, et un autre dans la région de Ternopil au début du mois. Selon les classifications en vigueur, ces petits séismes sont considérés comme imperceptibles et n'ont provoqué aucun dégât, mais ils s'inscrivent dans une série d'activités sismiques mineures observées récemment dans le pays."
       }
     },
     {
@@ -123,50 +104,14 @@
       "category": "world",
       "news": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
       "why": {
-        "ar": "شهدت أجزاء واسعة من أستراليا أحوال جوية قاسية وعواصف مطرية تسببت بانقطاع الكهرباء وإصدار تحذيرات ساحلية.",
-        "en": "Severe weather and heavy rainfall struck parts of Australia on Christmas Day, causing power outages and coastal warnings.",
-        "fr": "Des conditions météorologiques extrêmes et des pluies torrentielles ont frappé certaines régions d'Australie le jour de Noël, provoquant des pannes de courant."
+        "ar": "تعرضت ولاية نيو ساوث ويلز الأسترالية لأحوال جوية سيئة وأمطار غزيرة تسببت في انقطاع الكهرباء عن آلاف المنازل والشركات عشية عيد الميلاد.",
+        "en": "The Australian state of New South Wales was hit by severe weather and heavy rain, causing power outages for thousands of homes and businesses on Christmas Eve.",
+        "fr": "L'État australien de Nouvelle-Galles du Sud a été frappé par des intempéries et de fortes pluies, provoquant des pannes de courant pour des milliers de foyers à la veille de Noël."
       },
       "summary": {
-        "ar": "استيقظ آلاف السكان في سيدني ومناطق واسعة من ولاية نيو ساوث ويلز الأسترالية يوم عيد الميلاد على وقع طقس سيء وعواصف مطرية قوية. وأدت الأمطار الغزيرة والرياح المدمرة الناجمة عن منخفض جوي عميق قبالة الساحل إلى انقطاع التيار الكهربائي عن أكثر من 6000 منزل وشركة. وتلقت خدمات الطوارئ أكثر من 180 بلاغاً للمساعدة، بينما صدرت تحذيرات ساحلية للسكان بالابتعاد عن الاحتفالات الساحلية بسبب الأمواج العالية والأمطار الغزيرة. وفي المقابل، شهدت مدن أخرى مثل بيرث وأديلايد أجواء حارة وممشمسة.",
-        "en": "Thousands of residents across greater Sydney and New South Wales woke up to severe weather and heavy rainfall on Christmas Day. A deep low-pressure system off the coast brought damaging winds, torrential rain, and dangerously high surf, leaving over 6,000 homes and businesses without power. The State Emergency Service received more than 180 calls for assistance as coastal hazard warnings remained in place. Meanwhile, contrasting weather brought hot and sunny conditions to cities like Perth and Adelaide.",
-        "fr": "Des milliers de résidents de Sydney et de la Nouvelle-Galles du Sud en Australie ont connu un jour de Noël perturbé par des conditions météorologiques violentes. Un système de basse pression au large de la côte a provoqué de fortes pluies, des vents destructeurs et des vagues dangereuses, privant plus de 6 000 foyers d'électricité. Les services d'urgence ont reçu de nombreux appels d'assistance, tandis que des alertes côtières ont été émises. À l'inverse, d'autres régions du pays ont profité d'un temps chaud et ensoleillé."
-      }
-    },
-    {
-      "term": "papa leão xiv missa do galo",
-      "countries": [
-        "BR"
-      ],
-      "category": "culture",
-      "news": "https://g1.globo.com/mundo/noticia/2026/12/24/papa-leao-xiv-celebra-segunda-missa-do-galo-de-seu-pontificado-nesta-quinta-feira-24-no-vaticano.ghtml",
-      "why": {
-        "ar": "ترأس البابا ليو الرابع عشر قداس المنتصف الليل في الفاتيكان داعياً لأن تصل سلام عيد الميلاد إلى جميع أنحاء العالم.",
-        "en": "Pope Leo XIV celebrated the traditional Midnight Mass at the Vatican, praying for Christmas peace to reach the entire world.",
-        "fr": "Le pape Léon XIV a célébré la traditionnelle messe de minuit au Vatican, appelant à ce que la paix de Noël atteigne le monde entier."
-      },
-      "summary": {
-        "ar": "ترأس البابا ليو الرابع عشر قداس عيد الميلاد التقليدي في الفاتيكان، وسط حضور غفير من المؤمنين والزوار. وخلال العظة، وجه البابا دعوة صريحة لكي تصل \"سلام عيد الميلاد\" ونعمه إلى كافة أنحاء العالم، معرباً عن أمله في زوال الصراعات والأزمات التي تعصف بالبشرية. وتطرق الحبر الاعظم إلى تعقيدات العالم المعاصر ومآسيه، داعياً إلى التضامن والمحبة والأخوة الإنسانية في هذه المناسبة الدينية.",
-        "en": "Pope Leo XIV celebrated the traditional Midnight Mass at the Vatican, addressing a large gathering of faithful and visitors. During the service, the Pope delivered a heartfelt appeal for the \"peace of Christmas\" to reach every corner of the world, expressing hope for an end to ongoing global conflicts and humanitarian crises. He reflected on the complex struggles and hardships facing humanity, urging compassion, solidarity, and universal brotherhood on the sacred occasion.",
-        "fr": "Le pape Léon XIV a célébré la traditionnelle messe de minuit au Vatican devant une foule de fidèles. Au cours de son homélie, le souverain pontife a lancé un appel vibrant pour que la paix de Noël s'étende au monde entier, exprimant l'espoir de voir cesser les conflits et les crises qui secouent la planète. Il a également évoqué les difficultés du monde moderne, appelant à la solidarité et à la fraternité en cette période de fête."
-      }
-    },
-    {
-      "term": "25 aralık ne günü",
-      "countries": [
-        "TR"
-      ],
-      "category": "world",
-      "news": "https://www.hurriyet.com.tr/yerel-haberler/izmir/izmir-icin-saganak-uyarisi-43425595",
-      "why": {
-        "ar": "أصدرت مديرية الأرصاد الجوية التركية تحذيرات من هطول أمطار غزيرة وعواصف رعدية في إزمير، بالتزامن مع حركة الأسواق المالية.",
-        "en": "Turkish meteorology issued heavy rain warnings for Izmir as local markets tracked currency and gold price movements.",
-        "fr": "Les services météorologiques turcs ont émis des alertes aux fortes pluies pour Izmir, tandis que les marchés suivaient les fluctuations de l'or."
-      },
-      "summary": {
-        "ar": "أعلنت المديرية الثانية للأرصاد الجوية التركية عن تحذير عاجل لهطول أمطار غزيرة وعواصف رعدية تبدأ في وقت متأخر من الليل في عموم مدينة إزمير. ودعت السلطات المواطنين إلى توخي الحذر والحيطة ضد المخاطر المحتملة مثل الفيضانات والسيول والرياح القوية والصواعق المتوقعة. وفي ذات السياق، شهدت الأسواق المحلية اهتماماً واسعاً بمتابعة أسعار الذهب والعملات الأجنبية في التداولات اليومية تزامناً مع عطلة ونشاط نهاية العام.",
-        "en": "Turkey's 2nd Regional Directorate of Meteorology issued an urgent heavy rain and thunderstorm warning for the city of Izmir. Authorities urged residents to take precautions against potential risks, including flash floods, localized landslides, and strong winds. Concurrently, local financial markets experienced high activity as investors tracked daily fluctuations in gold and currency prices amid the holiday season.",
-        "fr": "La direction météorologique turque a émis une alerte urgente aux fortes pluies et aux orages pour la ville d'Izmir, appelant la population à se prémunir contre les risques d'inondations et de vents violents. Parallèlement, les marchés locaux ont suivi de près l'évolution des cours de l'or et des devises en cette période de fin d'année."
+        "ar": "استيقظ آلاف السكان عبر مناطق واسعة من سيدني وولاية نيو ساوث ويلز الأسترالية عشية عيد الميلاد دون طاقة كهربائية، وسط تحذيرات للمواطنين بتجنب الاحتفالات الساحلية بسبب الطقس السيئ. وتأثرت أكثر من 6000 منزل ومنشأة تجارية بانقطاعات غير مخطط لها للتيار الكهربائي امتدت من الجبال الزرقاء وصولاً إلى الساحل الجنوبي. وأصدرت هيئة الطوارئ وتحذيرات الأرصاد تقارير تفيد بأن منخفضاً جوياً عميقاً قبالة الساحل يتسبب في هطول أمطار غزيرة، ورياح عاتية، وأمواج مدمرة، مما استدعى تلقي فرق الإنقاذ مئات بلاغات الاستغاثة. وفي المقابل، شهدت مدن أخرى مثل بيرث وأديلايد طقساً حاراً ومشمساً، بينما سادت أجواء معتدلة أو رطبة في بقية المناطق.",
+        "en": "Thousands of residents across greater Sydney and New South Wales woke up on Christmas Day without power as severe weather battered Australia's east coast. Over 6,000 homes and businesses, stretching from the Blue Mountains to the south coast, suffered unplanned power outages. A deep low-pressure system spinning off the coast generated heavy rainfall, damaging winds, and abnormal tides, prompting the State Emergency Service to handle numerous calls for assistance. Coastal hazard warnings remained in place for large parts of the state's east coast. Meanwhile, other parts of the country experienced contrasting weather, with Perth and Adelaide enjoying hot, sunny conditions, and Darwin seeing typical humid weather with showers.",
+        "fr": "Des milliers de personnes à travers Sydney et la Nouvelle-Galles du Sud se sont réveillées le jour de Noël sans électricité en raison d'intempéries violentes ayant touché la côte est de l'Australie. Plus de 6 000 foyers et entreprises ont été touchés par des pannes de courant imprévues s'étendant des Blue Mountains jusqu'à la côte sud. Un système de basse pression profond au large des côtes a provoqué de fortes pluies, des vents destructeurs et des vagues anormalement hautes, poussant les services d'urgence à traiter de nombreuses demandes d'assistance. Des avertissements de risques côtiers sont restés en vigueur, tandis que d'autres régions du pays profitaient d'un temps chaud et ensoleillé."
       }
     },
     {
@@ -177,14 +122,32 @@
       "category": "world",
       "news": "https://www.kurdistan24.net/ar/story/962637/%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%AA%D8%B5%D9%85%D8%AF-%D9%86%D8%B3%D8%A8%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AE%D8%B1%D9%82%D9%87%D8%A7-%D9%88%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%D9%87%D8%A7",
       "why": {
-        "ar": "صمدت هدنة عيد الميلاد المؤقتة في أوكرانيا نسبياً رغم اتهامات متبادلة بخرقها، فيما رفعت صلوات السلام لأطفال غزة.",
-        "en": "A temporary Christmas truce held largely in Ukraine despite mutual violation claims, while prayers for peace were held for Gaza.",
-        "fr": "Une trêve de Noël temporaire a globalement tenu en Ukraine malgré des accusations mutuelles de violation, tandis que des prières pour Gaza ont eu lieu."
+        "ar": "صمدت هدنة عيد الميلاد بين أوكرانيا وروسيا إلى حد كبير رغم تبادل الاتهامات بوقوع خروقات ميدانية وسط دعوات دولية لتمديدها.",
+        "en": "The Christmas truce between Ukraine and Russia largely held despite mutual accusations of frontline violations and calls for an extension.",
+        "fr": "La trêve de Noël entre l'Ukraine et la Russie a largement tenu malgré des accusations mutuelles de violations sur la ligne de front et des appels à sa prolongation."
       },
       "summary": {
-        "ar": "صمدت هدنة عيد الميلاد المؤقتة بين أوكرانيا وروسيا إلى حد كبير، رغم تبادل الطرفين الاتهامات بارتكاب انتهاكات ميدانية على خطوط الجبهة. وتأتي هذه التهدئة ضمن اتفاق ترعاه الولايات المتحدة يشمل ثلاث هدن قصيرة خلال موسم الأعياد، حيث دعا الرئيس الأوكراني فولوديمير زيلينسكي إلى تمديدها لأسبوعين. وفي غزة، تركزت احتفالات عيد الميلاد على إقامة الصلوات من أجل السلام والأمل في مستقبل آمن للأطفال وسط الظروف الإنسانية الصعبة.",
-        "en": "A temporary Christmas truce between Ukraine and Russia held largely across frontlines, despite mutual accusations of field violations. The pause is part of a U.S.-brokered agreement encompassing three short holiday truces, prompting Ukrainian President Volodymyr Zelenskyy to propose an extended two-week ceasefire. Meanwhile, in Gaza, Christmas commemorations centered on prayers for peace and a secure future for children amidst ongoing humanitarian hardships.",
-        "fr": "Une trêve de Noël temporaire a globalement tenu entre l'Ukraine et la Russie malgré des accusations mutuelles de violations sur les lignes de front. Cette accalmie s'inscrit dans le cadre d'un accord parrainé par les États-Unis prévoyant plusieurs cessez-le-feu de courte durée, incitant Kiev à en demander la prolongation. Parallèlement, à Gaza, les célébrations de Noël ont été marquées par des prières pour la paix et un avenir sûr pour les enfants au milieu des difficultés."
+        "ar": "أعلن رئيسا روسيا وأوكرانيا أن هدنة عيد الميلاد صمدت إلى حد كبير، الخميس، رغم اتهامات متبادلة بوقوع انتهاكات ميدانية طفيفة على خطوط المواجهة. وجاءت هذه التهدئة ضمن اتفاق توسطت فيه الولايات المتحدة يشمل ثلاث هدن قصيرة خلال موسم الأعياد، تمتد الأولى حتى 26 ديسمبر. وأكد الرئيس الأوكراني فولوديمير زيلينسكي هدوء معظم الجبهات وغياب الغارات الصاروخية أو هجمات المسيرات الواسعة، مع تسجيل بعض الخروقات الروسية ومقتل عدد من الجنود. من جانبه، أقر الرئيس الروسي فلاديمير بوتين بالالتزام العام للهدنة رغم رصد وزارة دفاعه مئات الانتهاكات الطفيفة. وقد دفع هذا الصمود النسبي زيلينسكي وحلفاءه الأوروبيين إلى الدعوة لتمديد الهدنة لأسبوعين كاملين.",
+        "en": "The Christmas truce between Ukraine and Russia held largely intact on Thursday, according to both nations' leaders, despite mutual accusations of localized frontline violations. The temporary ceasefire was brokered by the United States as part of a series of short holiday truces running through late December and early January. Ukrainian President Volodymyr Zelenskyy reported that the situation remained mostly quiet across major fronts with no major missile or drone strikes, though he noted some Russian violations and casualties. Meanwhile, Russian President Vladimir Putin acknowledged that both sides were largely adhering to the truce despite hundreds of minor infractions reported by the defense ministry. The relative calm prompted calls from Kyiv and European allies to extend the cessation of hostilities.",
+        "fr": "La trêve de Noël convenue entre l'Ukraine et la Russie a largement tenu jeudi, selon les déclarations des dirigeants des deux pays, malgré des accusations mutuelles de violations sur la ligne de front. Cette accalmie s'inscrit dans le cadre d'un accord parrainé par les États-Unis prévoyant plusieurs courtes trêves durant la période des fêtes. Le président ukrainien Volodymyr Zelensky a indiqué que la situation était globalement calme sur la plupart des fronts, sans frappes de missiles ni attaques massives de drones, tout en signalant quelques violations russes. De son côté, le président russe Vladimir Poutine a confirmé que les parties respectaient globalement le cessez-le-feu, en dépit de signalements d'infractions mineures par le ministère de la Défense."
+      }
+    },
+    {
+      "term": "papa leão xiv missa do galo",
+      "countries": [
+        "BR"
+      ],
+      "category": "culture",
+      "news": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
+      "why": {
+        "ar": "ترأس البابا ليون الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بالفاتيكان داعياً إلى السلام.",
+        "en": "Pope Leo XIV presided over the traditional Christmas Midnight Mass at St. Peter's Basilica in the Vatican, calling for peace.",
+        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de Noël à la basilique Saint-Pierre au Vatican, appelant à la paix."
+      },
+      "summary": {
+        "ar": "ترأس البابا ليون الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بدولة الفاتيكان. وخلال العظة، دعا البابا جموع المؤمنين إلى الاقتداء برعاة بيت لحم، أول من رأوا يسوع الرضيع، والتخلي عما يعيقهم عن سماع صوت الله وخدمة القريب ولا سيما في الأماكن التي تُهان فيها الإنسانية وتتعرض للجروح. كما أشار الحبر الأعظم إلى رسائل البابوات السابقين للتأكيد على معاني السلام والمحبة في عالم وصفه بالمعقد والمثقل بالأزمات. ومن المقرر أن يقم البابا قداساً آخر ويطرح رسالة عيد الميلاد التقليدية المتبوعة ببركة «المدينة والعالم» (أوربي وتوربي) من روما.",
+        "en": "Pope Leo XIV presided over the traditional Christmas Midnight Mass at St. Peter's Basilica in the Vatican. During his homily, the pontiff urged the faithful to emulate the shepherds of Bethlehem—the first to witness the newborn Jesus—and to set aside distractions to serve others, particularly where humanity is wounded and humiliated. The Pope reflected on messages of peace and hope amidst a complex and troubled world. Following the Christmas Eve service, the Vatican schedule includes an additional mass and the traditional Christmas message, concluded by the Urbi et Orbi blessing delivered from the central balcony in Rome.",
+        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de Noël en la basilique Saint-Pierre au Vatican. Dans son homélie, le souverain pontife a invité les fidèles à imiter les bergers de Bethléem, premiers témoins de la naissance de Jésus, et à se consacrer au service du prochain, en particulier là où l'humanité est blessée et humiliée. Le pape a également rappelé l'importance de la paix et de la solidarité face aux complexités et aux tourments du monde actuel. Le programme de Noël du Vatican se poursuit avec une messe supplémentaire et la traditionnelle bénédiction Urbi et Orbi depuis Rome."
       }
     },
     {
@@ -195,86 +158,32 @@
       "category": "culture",
       "news": "https://www.programme-tv.net/news/tv/412914-les-12-coups-de-noel-2026-qui-a-gagne-le-prime-de-jean-luc-reichmann-sur-tf1/",
       "why": {
-        "ar": "تجمعت أبرز وجوه برنامج \"ليه دوز كوب دو ميدي\" في سهرة خاصة بمناسبة عيد الميلاد على قناة تي إف 1.",
-        "en": "Prominent champions of the game show 'Les 12 coups de midi' competed in a special Christmas prime-time broadcast on TF1.",
-        "fr": "Les figures emblématiques du jeu 'Les 12 coups de midi' se sont affrontées lors d'une émission spéciale de Noël en prime time sur TF1."
+        "ar": "شهدت سهرة عيد الميلاد الخاصة ببرنامج المسابقات الفرنسي «الـ 12 حركة» مواجهة حماسية بين أربعة من أبرز أبطال البرنامج رفقة مشاهير.",
+        "en": "The special Christmas prime-time edition of the French game show 'Les 12 coups de midi' featured a competitive showdown among four of its top champions alongside celebrities.",
+        "fr": "L'émission spéciale de prime time de Noël du jeu français « Les 12 coups de midi » a mis en scène une confrontation entre quatre grands champions accompagnés de personnalités."
       },
       "summary": {
-        "ar": "شهدت شاشة قناة \"تي إف 1\" الفرنسية بث السهرة الاحتفالية التقليدية لبرنامج المسابقات الشهير بمناسبة ليلة عيد الميلاد. وجمع المنشط جان ليوك ريكمان أربعة من أعظم أبطال اللعب التاريخيين وهم إميلين، كابريان، كزافييه وسيباستيان للتنافس في مسابقة كبرى جرت أجواؤها تحت طابع عيد الميلاد في باريس. وشهدت الحلقة تعاون الأبطال مع شخصيات فنية ومعروفة مثل الممثلة ليتيشيا ميلو والمغني صوبرانو، مما أضفى أجواء من الحماس والمنافسة بين المتابعين.",
-        "en": "French television channel TF1 broadcast its traditional Christmas prime-time special edition of the hit game show hosted by Jean-Luc Reichmann. The festive evening brought together four of the show's greatest historical champions—Émilien, Xavier, Cyprien, and Sébastien—in a high-stakes competition themed around Christmas in Paris. The champions teamed up with prominent celebrities and artists, including actress Laëtitia Milot and rapper Soprano, to entertain viewers on Christmas Eve.",
-        "fr": "La chaîne française TF1 a diffusé sa traditionnelle émission spéciale de Noël du jeu télévisé animé par Jean-Luc Reichmann. Cette soirée de réveillon a réuni quatre des plus grands maîtres de midi de l'histoire du programme — Émilien, Xavier, Cyprien et Sébastien — pour une grande compétition sur le thème de Noël à Paris. Les champions ont fait équipe avec des personnalités et artistes invités, offrant un divertissement familial très attendu."
+        "ar": "جمع مقدم البرامج جان-لوك ريشارمان أربعة من أبرز أبطال برنامج المسابقات الشهير «الـ 12 حركة في الظهيرة» للمشاركة في سهرة عيد الميلاد الخاصة على قناة «تي إف 1». وتنافس في هذه المواجهة الكبرى كل من إميليان، كسافيه، سيباستيان وسيباستيان، حيث شارك كل بطل إلى جانب شخصية مشهورة لدعم فريقه في أجواء احتفالية حملت طابع العيد في العاصمة باريس. واستقطبت السهرة اهتمام المشاهدين لمتابعة أداء أبطال البرنامج التاريخيين، خصوصاً مع مشاركة إميليان في أول سهرة مسائية له منذ انطلاق مسيرته الحافلة بالانتصارات في البرنامج.",
+        "en": "Host Jean-Luc Reichmann brought together four iconic champions of the popular French daily game show 'Les 12 coups de midi' for a special Christmas prime-time broadcast on TF1. The festive evening featured a high-stakes competition between legendary contestants Emilien, Xavier, Cyprien, and Sébastien, each teamed up with well-known personalities including actors and singers. The special episode, themed around Christmas in Paris, drew significant viewer attention as the famous Masters of Noon tested their skills in prime time, marking Emilien's first-ever holiday prime appearance since joining the show earlier in the year.",
+        "fr": "L'animateur Jean-Luc Reichmann a réuni quatre figures emblématiques du jeu télévisé quotidien « Les 12 coups de midi » à l'occasion de la soirée spéciale de Noël diffusée sur TF1. Cette compétition de fin d'année a opposé les grands maîtres du jeu — Émilien, Xavier, Cyprien et Sébastien — associés pour l'occasion à des personnalités du monde du spectacle et de la chanson. Placée sous le thème de Noël à Paris, cette émission événement a offert aux téléspectateurs une confrontation inédite entre les plus grands champions de l'histoire du programme."
       }
     },
     {
-      "term": "astrologie",
+      "term": "torino",
       "countries": [
-        "FR"
-      ],
-      "category": "culture",
-      "news": "https://www.noovomoi.ca/horoscope/traditionnel/article/voici-les-3-signes-astrologiques-les-plus-chanceux-du-24-decembre-2026/",
-      "why": {
-        "ar": "حملت التوقعات الفلكية لليلة عيد الميلاد طاقات إيجابية وحظوظاً وفيرة لبعض الأبراج بحسب خبراء الأبراج.",
-        "en": "Daily astrological forecasts for Christmas Eve highlighted favorable planetary alignments and good fortune for specific zodiac signs.",
-        "fr": "Les prévisions astrologiques du réveillon de Noël ont mis en avant des configurations favorables et de belles opportunités pour certains signes du zodiaque."
-      },
-      "summary": {
-        "ar": "أشارت التوقعات الفلكية الخاصة بليلة عيد الميلاد إلى تأثيرات إيجابية وحظوظ وفيرة لعدد من الأبراج، أبرزها الدلو والحمل والبرج. وبحسب الخبراء، تميزت هذه الليلة بأجواء عائلية دافئة وتسهيل للمساعي المهنية والمادية، إضافة إلى احتمالية تحقق بعض الأمنيات والمفاجآت العاطفية السارة. وركزت القراءات على كيفية استغلال هذه الطاقات الفلكية لتحقيق الاستقرار والسعادة الشخصية.",
-        "en": "Daily astrological forecasts for Christmas Eve highlighted exceptionally favorable planetary alignments and good fortune for specific zodiac signs, notably Aquarius, Aries, and Virgo. According to astrologers, the period brought warm family reunions, promising financial prospects, and potential breakthroughs in professional or romantic endeavors. Observers examined how these energetic vibrations could foster personal fulfillment and positive surprises during the holiday season.",
-        "fr": "Les prévisions astrologiques du réveillon de Noël ont mis en avant des configurations planétaires particulièrement favorables pour certains signes du zodiaque, notamment le Verseau, le Bélier et la Vierge. Selon les astrologues, cette période a favorisé les réunions familiales chaleureuses, les perspectives financières positives ainsi que de belles surprises sur les plans sentimental et professionnel."
-      }
-    },
-    {
-      "term": "begoña villacís",
-      "countries": [
-        "ES"
+        "IT"
       ],
       "category": "world",
-      "news": "https://www.abc.es/opinion/chapu-apaolaza-zagalon-vestido-chandal-tribuna-congreso-20261225013646-nt.html",
+      "news": "https://www.lastampa.it/torino/2026/12/24/news/marco_pantaleone_trovato_morto_dora_torino-15836153/",
       "why": {
-        "ar": "أثار ارتداء نائب شاب لملابس رياضية في البرلمان الإسباني نقاشاً واسعاً وسط استمرار الجدل السياسي حول شخصيات بارزة.",
-        "en": "A young Spanish lawmaker's casual tracksuit attire in parliament sparked debate, alongside ongoing news regarding political figures.",
-        "fr": "Le port d'un survêtement par un jeune député au Parlement espagnol a suscité des débats, tandis que l'actualité politique se poursuivait."
+        "ar": "عُثر على جثة الأستاذ الجامعي ماركو بانتالوني البالغ من العمر 42 عاماً ميتة في نهر دورا بمدينة تورينو الإيطالية بعد اختفائه منذ 8 ديسمبر.",
+        "en": "The lifeless body of 42-year-old university professor Marco Pantaleone was found in the Dora river in Turin, Italy, after he went missing on December 8.",
+        "fr": "Le corps sans vie du professeur d'université Marco Pantaleone, âgé de 42 ans, a été retrouvé dans le fleuve Dora à Turin, en Italie, après sa disparition le 8 décembre."
       },
       "summary": {
-        "ar": "شهد البرلمان الإسباني نقاشاً وجدلاً بعد أن ظهر نائب شاب من حزب اليسار الجمهوري في قاعة البرلمان مرتدياً ملابس رياضية وسطحية تخلت عن الأعراف المعتادة في اللباس الرسمي. وتزامن ذلك مع استمرار التغطيات والتقارير المتعلقة بشخصيات سياسية بارزة مثل بيغونيا فيلاثيس، التي شغلت وسائل الإعلام سابقاً بأحداث سياسية وشخصية مختلفة وتفاصيل تزيين منزلها بمناسبة الأعياد.",
-        "en": "The Spanish Parliament drew attention and debate after a young lawmaker from Esquerra Republicana appeared in the chamber wearing casual tracksuit attire, breaking standard dress protocols. Concurrently, news and commentary continued to focus on prominent political figures such as Begoña Villacís, whose past political controversies and recent holiday home features have kept her in the public eye.",
-        "fr": "Le Parlement espagnol a fait l'objet de débats après qu'un jeune député d'Esquerra Republicana est apparu dans l'hémicycle en survêtement décontracté, rompant avec les codes vestimentaires traditionnels. Parallèlement, l'actualité a continué de s'intéresser à des personnalités politiques en vue telles que Begoña Villacís, dont la vie personnelle et les récentes apparitions ont suscité des commentaires dans les médias."
-      }
-    },
-    {
-      "term": "kastamonu",
-      "countries": [
-        "TR"
-      ],
-      "category": "world",
-      "news": "https://www.trthaber.com/haber/gundem/mulki-idare-amirleri-atamasi-yapildi-967816.html",
-      "why": {
-        "ar": "أصدرت الرئاسة التركية قرارات تنقلات وتعيينات جديدة لمسؤولي الإدارة المحلية والمديريات العامة في عدة ولايات.",
-        "en": "The Turkish presidency issued new administrative appointments and decrees affecting local government officials across various provinces.",
-        "fr": "La présidence turque a publié de nouveaux décrets portant sur des nominations administratives et des mutations de fonctionnaires locaux."
-      },
-      "summary": {
-        "ar": "أصدر الرئيس التركي رجب طيب أردوغان مراسيم رئاسية تتضمن تعيينات واسعة النطاق لعدد من كبار المسؤولين في الإدارة المحلية والمديريات العامة بمختلف الولايات التركية. وشملت التنقلات والتعيينات الجديدة مناصب في وزارة الداخلية وإدارات الهجرة والمقاطعات، بالإضافة إلى تعيين نواب للمديريات العامة وقائمقامين جدد في عدة مناطق، وذلك في إطار تنظيم وتحديث الهيكل الإداري للدولة.",
-        "en": "Turkish President Recep Tayyip Erdogan signed and published a series of official decrees detailing new administrative appointments for senior local government officials and general directorates across various provinces. The reshuffle included new assignments within the Ministry of Interior, provincial governorates, and district offices, aimed at restructuring and optimizing the country's public administration framework.",
-        "fr": "Le président turc Recep Tayyip Erdogan a signé et publié une série de décrets officiels annonçant de nouvelles nominations administratives concernant des hauts fonctionnaires locaux et des directions générales dans plusieurs provinces. Ces mesures visent à restructurer et à optimiser le cadre de l'administration publique à travers le pays."
-      }
-    },
-    {
-      "term": "mohamed bin zayed al nahyan",
-      "countries": [
-        "AE"
-      ],
-      "category": "world",
-      "news": "https://www.khaleejtimes.com/uae/president-sheikh-mohamed-shares-christmas-greetings-2026",
-      "why": {
-        "ar": "قدم رئيس دولة الإمارات الشيخ محمد بن زايد التهاني بمناسبة عيد الميلاد للمحتفلين داخل الدولة وحول العالم.",
-        "en": "UAE President Sheikh Mohamed bin Zayed extended warm Christmas greetings to all those celebrating in the UAE and globally.",
-        "fr": "Le président des Émirats arabes unis, Cheikh Mohamed ben Zayed, a adressé ses vœux de Noël à toutes les personnes célébrant cette fête aux EAU et dans le monde."
-      },
-      "summary": {
-        "ar": "تقدم الشيخ محمد بن زايد آل نهيان، رئيس دولة الإمارات العربية المتحدة، بخالص التهاني والتبريكات بمناسبة عيد الميلاد المجيد إلى جميع المحتفلين بهذه المناسبة داخل الدولة وفي مختلف أنحاء العالم. وتمنى رئيس الدولة، في رسالته، أن يحمل هذا الموسم الخير والسلام والبركات للجميع. كما شارك نائب رئيس الدولة الشيخ منصور بن زايد وحاكم دبي الشيخ محمد بن راشد بتهاني مماثلة، مؤكدين على قيم التسامح والتعايش والمحبة الإنسانية.",
-        "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan extended warm Christmas greetings to all those celebrating the occasion within the UAE and across the globe, wishing everyone peace, prosperity, and blessings. Similar greetings were shared by UAE Vice President Sheikh Mansour bin Zayed and Dubai Ruler Sheikh Mohammed bin Rashid Al Maktoum, who emphasized the core values of compassion, coexistence, and tolerance for all humanity.",
-        "fr": "Le président des Émirats arabes unis, Cheikh Mohamed ben Zayed Al Nahyan, a adressé ses vœux chaleureux à l'occasion de Noël à toutes les personnes célébrant cette fête aux EAU et dans le monde entier, souhaitant paix et prospérité. Des messages similaires ont été partagés par le vice-président Cheikh Mansour ben Zayed et le souverain de Dubaï Cheikh Mohammed ben Rashid Al Maktoum, mettant en avant les valeurs de tolérance et de coexistence."
+        "ar": "عُثر على جثة الأستاذ الجامعي باليرمي الأصل ماركو بانتالوني، البالغ من العمر 42 عاماً، هامدة في مياه نهر دورا بمدينة تورينو الإيطالية. وكان الأستاذ قد انقطعت أنباره واختفت آثاره منذ المساء المتأخر من يوم 8 ديسمبر، إثر إجراء آخر اتصال هاتفي بوالدته في صقلية، وتخلفه عن الذهاب إلى عمله في اليوم التالي دون إشعار مسبق. وأدى إغلاق هاتفه وعدم الرد إلى إثارة قلق عائلته وزملائه ومباشرة أعمال البحث. وأعلنت شقيقته خبر العثور على جثته عبر وسائل التواصل الاجتماعي، مقدمة الشكر لكل من شارك في عمليات التفتيش والبحث طوال الأيام الماضية.",
+        "en": "The lifeless body of 42-year-old university professor Marco Pantaleone was recovered from the waters of the Dora river in Turin, Italy. Pantaleone had been missing since the evening of December 8, when he made his last phone call to his mother in Sicily before failing to show up for work the following day without explanation. His phone had remained switched off, prompting widespread concern and search efforts by authorities and volunteers. His sister announced the tragic discovery on social media, thanking everyone who participated in the search operations during the agonizing days following his disappearance.",
+        "fr": "Le corps sans vie du professeur originaire de Palerme Marco Pantaleone, âgé de 42 ans, a été retrouvé dans les eaux du fleuve Dora à Turin, en Italie. L'enseignant n'avait plus donné de signes de vie depuis le 8 décembre au soir, date de son dernier appel téléphonique avec sa mère en Californie, et ne s'était pas présenté à son travail le lendemain. Son téléphone portable était éteint et ses proches avaient immédiatement signalé sa disparition, déclenchant des recherches approfondies. Sa sœur a confirmé la triste nouvelle sur les réseaux sociaux, exprimant sa gratitude envers toutes les personnes mobilisées pour les recherches."
       }
     },
     {
@@ -285,32 +194,14 @@
       "category": "culture",
       "news": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
       "why": {
-        "ar": "أعلنت الممثلة البريطانية فلورنس بيغ رسمياً عن علاقتها العاطفية مع الممثل فين كول بعد فترة من التكتم.",
-        "en": "British actress Florence Pugh officially confirmed her low-key romantic relationship with fellow actor Finn Cole.",
-        "fr": "L'actrice britannique Florence Pugh a officialisé sa relation amoureuse discrète avec son homologue Finn Cole."
+        "ar": "أكدت الممثلة البريطانية فلورنس بيغ في مقابلة صحفية علاقتها العاطفية الهادئة مع مواطنها الممثل فين كول بعيداً عن أضواء الإعلام.",
+        "en": "British actress Florence Pugh discussed her quiet and private romantic relationship with fellow British actor Finn Cole in a recent interview.",
+        "fr": "L'actrice britannique Florence Pugh a évoqué sa relation amoureuse discrète avec son compatriote l'acteur Finn Cole dans une récente interview."
       },
       "summary": {
-        "ar": "أكدت الممثلة البريطانية فلورنس بيغ تفاصيل علاقتها العاطفية المستمرة مع الممثل فين كول، نجم مسلسل \"بيكي بلايندرز\". ورغم ظهورهما معاً على السجادة الحمراء في وقت ساب، حرص الثنائي على إبقاء تفاصيل حياتهما الخاصة بعيدة عن أضواء الإعلام قدر الإمكان. وفي مقابلات حديثة، أوضحت بيغ أنها تفضل حماية خصوصيتها دون إخفاء علاقتها، مؤكدة شعورها بالاستقرار والأمان، وذلك تزامناً مع انتشار أخبار أعمالها الفنية السينمائية الجديدة.",
-        "en": "British actress Florence Pugh opened up about keeping her relationship with fellow actor and Peaky Blinders star Finn Cole relatively low-key. After sparking romance rumors and later making their red carpet debut, the couple has chosen to maintain a private profile. In recent interviews, Pugh explained that while she does not want to keep the romance a secret, safeguarding her personal peace and stability remains a priority, alongside buzz surrounding her upcoming cinematic projects.",
-        "fr": "L'actrice britannique Florence Pugh s'est confiée sur sa relation amoureuse discrète avec l'acteur Finn Cole, connu pour son rôle dans Peaky Blinders. Après avoir officialisé leur couple sur tapis rouge, les deux acteurs ont fait le choix de préserver leur vie privée des projecteurs. Pugh a expliqué qu'elle préférait trouver un équilibre entre transparence et protection de sa vie personnelle, tout en poursuivant ses projets cinématographiques."
-      }
-    },
-    {
-      "term": "अवकाळी",
-      "countries": [
-        "IN"
-      ],
-      "category": "world",
-      "news": "https://marathi.ndtv.com/videos/wardha-experiences-sharp-drop-in-temperature-to-9-9-c-with-local-bonfires-amid-cold-wave-1212100",
-      "why": {
-        "ar": "شهدت عدة مناطق في ولاية ماهاراشترا الهندية انخفاضاً ملحوظاً في درجات الحرارة وهطول أمطار غير موسمية.",
-        "en": "Parts of Maharashtra, India experienced plunging temperatures and unseasonal rainfall, prompting weather alerts.",
-        "fr": "Plusieurs régions du Maharashtra, en Inde, ont enregistré une baisse des températures et des précipitations hors saison, déclmettant des alertes."
-      },
-      "summary": {
-        "ar": "سجلت مناطق مختلفة في ولاية ماهاراشترا الهندية، بما فيها مدينة وردة، انخفاضاً ملحوظاً وحاداً في درجات الحرارة التي وصلت إلى نحو 9.9 درجة مئوية، مما دفع السكان لإشعال النيران للتدفئة. وتزامنت موجة البرد القارس هذه مع تحذيرات مستمرة من هطول أمطار غير موسمية وعواصف أثرت على المحاصيل الزراعية وإزهار فاكهة المانجو، وسط إبقاء السلطات حالة الينبة في عدة مقاطعات.",
-        "en": "Various regions across the Indian state of Maharashtra, including Wardha, experienced a sharp drop in temperatures reaching down to 9.9 degrees Celsius, prompting residents to light bonfires for warmth. This intensifying cold wave coincided with unseasonal rainfall warnings issued across multiple districts, threatening local agricultural crops and mango blossoms as authorities maintained weather alerts.",
-        "fr": "Plusieurs régions de l'État indien du Maharashtra, notamment Wardha, ont connu une baisse spectaculaire des températures descendant jusqu'à 9,9 degrés Celsius, incitant les habitants à allumer des feux de bois pour se réchauffer. Cette vague de froid s'est accompagnée d'alertes aux pluies hors saison dans plusieurs districts, menaçant les cultures agricoles et la floraison des manguiers."
+        "ar": "تحدثت الممثلة البريطانية فلورنس بيغ عن تفاصيل علاقتها العاطفية بالممثل البريطاني فين كول، نجم مسلسل «بيكي بلايندرز»، مؤكدة حرص الثنائي على إبقاء تفاصيل حياتهما الخاصة بعيدة عن صخب الأضواء. بدأت الشائعات تحوم حول علاقة الثنائي منذ عام 2024، قبل أن تعلن بيغ رسمياً عن العلاقة عبر حسابها على إنستغرام بصورة التقطت لهما على السجادة الحمراء في مارس 2026. وفي مقابلة حديثة مع مجلة «فانيتي فير»، أوضحت بيغ أنها لا تسعى لإخفاء العلاقة تماماً ولكنها تفضل ألا يكون كل شيء مباحاً للعلن، مشددة على شعورها بالاستقرار والأمان في هذه العلاقة.",
+        "en": "British actress Florence Pugh opened up about her relationship with fellow British actor Finn Cole, explaining her choice to keep their romance largely private. Rumors linking the pair first surfaced in 2024, and Pugh made their relationship Instagram official in March 2026 by sharing a red carpet photograph. In a recent interview with Vanity Fair, Pugh elaborated on her stance, stating she does not wish to keep the relationship a complete secret but prefers to avoid excessive public exposure, emphasizing that she feels safe and secure. Cole is widely recognized for his role as Michael Gray in the hit crime drama series Peaky Blinders.",
+        "fr": "L'actrice britannique Florence Pugh s'est confiée sur sa relation avec l'acteur britannique Finn Cole, expliquant son choix de préserver l'intimité de leur couple. Les rumeurs concernant les deux acteurs avaient débuté en 2024, avant que Pugh ne 공식ise leur relation sur Instagram en mars 2026 par le biais d'une photo de tapis rouge. Dans une interview accordée au magazine Vanity Fair, Pugh a expliqué qu'elle ne cherchait pas à garder le secret absolu, mais qu'elle préférait éviter de tout étaler sur la place publique, trouvant dans cette relation un sentiment de sécurité et de stabilité."
       }
     },
     {
@@ -321,14 +212,122 @@
       "category": "world",
       "news": "https://actu.fr/occitanie/portet-sur-garonne_31433/un-important-incendie-se-declare-dans-une-maison-de-150-m2-pres-de-toulouse-un-homme-evacue_65218853.html",
       "why": {
-        "ar": "اندلع حريق ضخم في منزل بمقاطعة بورت سور غارون قرب تولوز الفرنسية أدى إلى نقل شخص للمستشفى.",
-        "en": "A major fire broke out in a residential home near Toulouse, France, resulting in the hospital ization of one person.",
-        "fr": "Un important incendie s'est déclaré dans une maison près de Toulouse, en France, entraînant l'évacuation d'une personne vers l'hôpital."
+        "ar": "تدخل رجال الإطفاء للسيطرة على حريق شب في منزل بمساحة 150 متراً مربعاً قرب مدينة تولوز الفرنسية، مما أسفر عن إجلاء شاب وشكوى صحية.",
+        "en": "Firefighters intervened to tackle a major house fire in a 150-square-meter home near Toulouse, France, resulting in the evacuation of a 25-year-old man.",
+        "fr": "Les pompiers sont intervenus pour maîtriser un important incendie dans une maison de 150 mètres carrés près de Toulouse, entraînant l'évacuation d'un homme de 25 ans."
       },
       "summary": {
-        "ar": "تدخلت فرق الإطفاء الفرنسية بشكل عاجل للسيطرة على حريق ضخم اندلع في منزل بمساحة 150 متراً مربعاً يقع في بلدة بورت سور غارون قرب مدينة تولوز. وأسفر الحريق الذي أتى على سقف المبنى عن إصابة شاب يبلغ من العمر 25 عاماً بحالة اختناق جراء استنشاق الدخان، ليتم نقله على الفور إلى المستشفى لتلقي العلاج. ونجح رجال الإطفاء بفضل سرعة التدخل في تطويق النيران ومنع امتدادها إلى الطابق الأرضي والمنازل المجاورة.",
-        "en": "French firefighters intervened rapidly to control a major fire that broke out in a 150-square-meter residential home in Portet-sur-Garonne, near Toulouse. The blaze, which breached the roof of the isolated building before being contained by emergency crews using water hoses, left a 25-year-old man hospitalized due to smoke inhalation. Firefighters successfully preserved the ground floor and prevented the flames from spreading to neighboring structures.",
-        "fr": "Les sapeurs-pompiers français sont intervenus pour maîtriser un important incendie qui s'est déclaré dans une maison de 150 mètres carrés à Portet-sur-Garonne, près de Toulouse. Le feu, qui avait percé la toiture du bâtiment avant l'arrivée des secours, a nécessité l'évacuation vers l'hôpital d'un homme de 25 ans intoxiqué par les fumées. L'intervention rapide des équipes a permis de préserver le rez-de-chaussée et d'éviter toute propagation."
+        "ar": "تدخلت فرق الإطفاء بسرعة للسيطرة على حريق كبير اندلع في منزل مساحته نحو 150 متراً مربعاً يقع في بلدة بورتيه سور غارون الواقعة إلى الجنوب من مدينة تولوز الفرنسية. ووصلت فرق الإنقاذ إلى موقع الحادث فور تلقي البلاغات في ساعة مبكرة من مساء الأربعاء، لتجد أن النيران قد اخترقت سقف المبنى المعزول نسبياً. وبفضل استخدام خراطيم المياه، تمكن رجال الإطفاء من إخماد النيران وحماية الطابق الأرضي من التلف الكامل. وأسفر الحادث عن إجلاء شاب يبلغ من العمر 25 عاماً ونقله إلى المستشفى لتلقي العلاج بعد استنشاقه كمية من الدخان.",
+        "en": "Firefighters responded quickly to control a significant house fire that broke out in a 150-square-meter home in Portet-sur-Garonne, south of Toulouse, France. Emergency services arrived on Wednesday evening to find flames had already pierced the roof of the relatively isolated residential building. Utilizing water hoses, firefighters managed to contain the blaze and preserve the ground floor from total destruction. A 25-year-old man inside the home was treated by paramedics for smoke inhalation and subsequently transported to the hospital for medical care.",
+        "fr": "Les sapeurs-pompiers sont intervenus rapidement pour maîtriser un important incendie qui s'est déclaré dans une maison d'environ 150 mètres carrés à Portet-sur-Garonne, au sud de Toulouse. Les secours sont arrivés sur les lieux mercredi en début de soirée, constatant que les flammes avaient déjà percé la toiture du bâtiment résidentiel. Grâce à l'utilisation de lances à eau, les équipes de secours ont réussi à circonscrire l'incendie et à préserver le rez-de-chaussée. Un homme de 25 ans se trouvant à l'intérieur a été pris en charge par les secours pour inhalation de fumée et transporté à l'hôpital."
+      }
+    },
+    {
+      "term": "오픈ai",
+      "countries": [
+        "KR"
+      ],
+      "category": "tech",
+      "news": "https://www.sedaily.com/article/20131073",
+      "why": {
+        "ar": "تستعد شركة «أوبن إيه آي» لإطلاق أول جهاز ذكاء اصطناعي لها عبر إنشاء شبكات توزيع وتوظيف فرق تسويق في الولايات المتحدة وكوريا الجنوبية.",
+        "en": "OpenAI is preparing to launch its first AI device by establishing retail distribution networks and hiring marketing personnel in the U.S. and South Korea.",
+        "fr": "OpenAI se prépare à lancer son premier appareil d'intelligence artificielle en mettant en place des réseaux de distribution et en recrutant du personnel marketing aux États-Unis et en Corée du Sud."
+      },
+      "summary": {
+        "ar": "تستعد شركة «أوبن إيه آي» لإطلاق أول جهاز ذكاء اصطناعي لها في الأسواق خلال الفترة بين مارس وأبريل المقبلين، حيث بدأت في بناء شبكات توزيع غير متصلة بالإنترنت وتوظيف كوادر تسويقية في كل من الولايات المتحدة وكوريا الجنوبية واليابان. ونشرت الشركة إعلانات توظيف في مقرها بسان فرانسيسكو لشغل مناصب مسؤولة عن استراتيجيات البيع بالتجزئة والعروض داخل المتاجر بأجور مرتفعة، إضافة إلى مسؤولي تسويق الأجهزة في سيول لتعزيز القيمة لدى العملاء. وتأتي هذه التحركات بالتزامن مع إقامة فعاليات ترويجية وتجريبية سابقة في كوريا، بينما تشير التوقعات إلى أن الجهاز المنتظر، الذي صممه المصمم الشهير جوني إيف، سيكون عبارة عن مكبر صوت ذكي محمول يعمل بالبطارية ويحتوي على كاميرات ومستشعرات بسعر يتراوح بين 300 و400 دولار.",
+        "en": "OpenAI is gearing up to launch its very first artificial intelligence hardware device around March or April of next year, establishing offline retail channels and hiring marketing teams in the U.S., South Korea, and Japan. The company posted job openings at its San Francisco headquarters for retail strategy and visual merchandising roles, alongside hardware marketing positions in Seoul to target local consumer bases. These recruitment efforts follow experiential pop-up events hosted in Seoul. Reports indicate the upcoming device, spearheaded by legendary designer Jony Ive, is expected to be a screenless, battery-powered donut-shaped AI speaker equipped with cameras and sensors, priced between $300 and $400.",
+        "fr": "OpenAI se prépare au lancement de son tout premier appareil d'intelligence artificielle prévu pour mars ou avril prochains, en mettant en place des réseaux de distribution physique et en recrutant des équipes marketing aux États-Unis et en Corée du Sud. L'entreprise a publié des offres d'emploi pour son siège social de San Francisco concernant la stratégie de vente au détail et le marchandisage visuel, tout en cherchant des responsables marketing hardware à Séoul. Ces préparatifs interviennent après des événements pop-up organisés en Corée. Selon les indications, le futur appareil, dont la conception est menée par le designer Jony Ive, devrait prendre la forme d'un haut-parleur intelligent doté d'une batterie, de capteurs et d'un prix estimé entre 300 et 400 dollars."
+      }
+    },
+    {
+      "term": "árbol",
+      "countries": [
+        "MX"
+      ],
+      "category": "science",
+      "news": "https://www.infobae.com/america/ciencia-america/2026/12/24/asi-es-el-arbol-de-navidad-que-brilla-a-2500-anos-luz-de-la-tierra/",
+      "why": {
+        "ar": "نشرت وكالة ناسا صورة جديدة لمجموعة النجوم الفتية «NGC 2264» التي تشابه في تكوينها شكل شجرة عيد الميلاد المجيد على بعد 2500 سنة ضوئية.",
+        "en": "NASA published a new composite image of the young star cluster NGC 2264, resembling a cosmic Christmas tree located 2,500 light-years from Earth.",
+        "fr": "La NASA a publié une nouvelle image composite du jeune amas d'étoiles NGC 2264, qui ressemble à un arbre de Noël cosmique situé à 2 500 années-lumière de la Terre."
+      },
+      "summary": {
+        "ar": "كشفت وكالة الفضاء الأمريكية «ناسا» عن صورة مركبة جديدة لمجموعة النجوم الفتية المعروفة باسم «NGC 2264» والتي تبدو أشبه بشجرة عيد الميلاد كونية مضاءة على بعد 2,500 سنة ضوئية من كارض. وتتكون هذه التشكيلة الفضائية من نجوم شابة تتراوح أعمارها بين مليون و5 ملايين سنة، وتضيء بفضل سحب الغاز والنقاط الزرقاء والبيضاء التي تصدر الأشعة السينية والتي رصدها مرصد تشاندرا التابع لناسا. ولإبراز هذا التشابه مع شجرة الاحتفالات، تم تدوير الصورة المركبة بنحو 160 درجة عن الاتجاه الفلكي المعتاد لتظهر قمة الهيكل نحو الأعلى، بينما تومض النجوم الشابة في الرسوم المتحركة تماماً كأضواء زينة العيد.",
+        "en": "NASA has released a new composite image of the young star cluster NGC 2264, located roughly 2,500 light-years from Earth, which bears a striking resemblance to a cosmic Christmas tree. The cluster consists of young stars ranging from one to five million years old, illuminated alongside gas clouds. Blue and white spots represent young stars emitting X-rays detected by NASA's Chandra X-ray Observatory. To accentuate the festive resemblance, the image was rotated approximately 160 degrees from standard astronomical orientation, positioning the peak of the structure near the top edge and creating an effect where the stars twinkle like holiday lights in animated versions.",
+        "fr": "La NASA a publié une nouvelle image composite du jeune amas d'étoiles NGC 2264, situé à environ 2 500 années-lumière de la Terre, qui évoque la forme d'un arbre de Noël cosmique. Cet amas est composé de jeunes étoiles âgées d'un à cinq millions d'années, illuminées par des nuages de gaz. Les points bleus et blancs correspondent à de jeunes étoiles émettant des rayons X captés par l'observatoire Chandra de la NASA. Pour mettre en valeur cette ressemblance, l'image a été tournée d'environ 160 degrés par rapport à l'orientation astronomique habituelle, plaçant le sommet de la structure vers le haut."
+      }
+    },
+    {
+      "term": "marruecos",
+      "countries": [
+        "ES"
+      ],
+      "category": "sports",
+      "news": "https://www.marca.com/futbol/futbol-femenino/2026/12/24/marruecos-oficial-salida-jorge-vilda.html",
+      "why": {
+        "ar": "أضفت الجامعة الملكية المغربية لكرة القدم الطابع الرسمي على إنهاء مهام المدرب الإسباني خورخي فيلدا على رأس الإدارة الفنية لمنتخب السيدات.",
+        "en": "The Royal Moroccan Football Federation officially confirmed the departure of Spanish coach Jorge Vilda as manager of the women's national team.",
+        "fr": "La Fédération royale marocaine de football a officialisé le départ de l'entraîneur espagnol Jorge Vilda de son poste de sélectionneur de l'équipe féminine."
+      },
+      "summary": {
+        "ar": "أضفت الجامعة الملكية المغربية لكرة القدم رسمياً الطابع الرسمي على إنهاء عقد المدرب الإسباني خورخي فيلدا كمدير فني لمنتخب السيدات المغربي، بعد شهرين من تولي الفرنسي إيريك بلاهيك المسؤولية بديلاً له. وعبرت الجامعة في بيان رسمي عن شكرها وتقديرها العميق للجهود التي بذلها فيلدا طوال فترة توليه منصبه، متمنية له التوفيق في مسيرته المهنية. وكان فيلدا قد تولى تدريب «لبؤات الأطلس» في عام 2003 بعد فترة قصيرة من قيادته للمنتخب الإسباني لتحقيق لقب كأس العالم. وتحت قيادته، بلغ المنتخب المغربي الدور نصف نهائي كأس أمم إفريقيا الأخيرة، محققاً تأهلاً تاريخياً إلى بطولة كأس العالم للسيدات المقررة في البرازيل عام 2027.",
+        "en": "The Royal Moroccan Football Federation (FRMF) has officially formalized the dismissal of Jorge Vilda as manager of the Moroccan women's national team, two months after French coach Eric Blahic took over the role. In an official statement, the federation expressed sincere gratitude and deep appreciation for Vilda's efforts during his tenure, wishing him success in his future professional career. Vilda had assumed leadership of the Atlas Lionesses in 2023, shortly after winning the Women's World Cup with the Spanish national team. Under his guidance, Morocco reached the semifinals of the Africa Women Cup of Nations and secured qualification for the 2027 Women's World Cup in Brazil.",
+        "fr": "La Fédération royale marocaine de football (FRMF) a officialisé le départ de Jorge Vilda du poste de sélectionneur de l'équipe féminine du Maroc, deux mois après son remplacement par le technicien français Eric Blahic. Dans un communiqué, la FRMF a exprimé sa sincère gratitude envers l'entraîneur espagnol pour les efforts fournis durant sa mission. Vilda avait pris les commandes des Lionnes de l'Atlas en 2023, peu de temps après avoir remporté la Coupe du monde avec la sélection féminine espagnole. Sous sa houlette, l'équipe marocaine a atteint les demi-finales de la dernière Coupe d'Afrique des Nations et a décroché sa qualification pour la Coupe du monde féminine 2027 au Brésil."
+      }
+    },
+    {
+      "term": "famiglia",
+      "countries": [
+        "IT"
+      ],
+      "category": "world",
+      "news": "https://www.repubblica.it/cronaca/2026/12/23/news/famiglia_nel_bosco_i_bambini_a_casa_solo_per_natale_capodanno_e_befana_nessun_rientro_definitivo-425822231/",
+      "why": {
+        "ar": "قررت السلطات الإيطالية السماح لأطفال عائلة الغابة بالعودة إلى منزل العائلة مؤقتاً خلال أيام الأعياد فقط دون إقرار عودة نهائية.",
+        "en": "Italian authorities allowed the children of the 'forest family' to return home temporarily for the Christmas and New Year holidays without a permanent return.",
+        "fr": "Les autorités italiennes ont autorisé les enfants de la « famille de la forêt » à rentrer chez eux temporairement pour les fêtes de fin d'année, sans retour définitif."
+      },
+      "summary": {
+        "ar": "أثارت قضية العائلة الإيطالية المعروفة إعلامياً بـ«عائلة الغابة» اهتماماً واسعاً، بعدما سُمح للأطفال بالعودة إلى المنزل العائلي بشكل مؤقت فقط خلال فترة أعياد الميلاد ورأس السنة وعيد الغطاس، مع استبعاد وجود أي قرار بعودة نهائية في الوقت الحالي. وتتابع الجهات المعنية هذه القضية التي شغلت الرأي العام حول ظروف معيشة الأطفال وتربيتهم خارج النظم التقليدية، وسط متابعة إعلامية وقانونية مستمرة لمصير الأسرة وتطورات الوضع القانوني والاجتماعي للأطفال المعنيين.",
+        "en": "Italian authorities have permitted the children of the so-called 'forest family' to return to their family home temporarily exclusively for the Christmas, New Year, and Epiphany holidays, with no permanent return approved. The high-profile case, which captured public attention regarding the unconventional lifestyle and rearing of the children away from standard societal structures, continues to be monitored closely by social services and legal authorities as evaluations regarding the children's living arrangements proceed.",
+        "fr": "Les autorités italiennes ont autorisé les enfants de la « famille de la forêt » à regagner leur foyer familial à titre temporaire uniquement pour les fêtes de Noël, du Nouvel An et de l'Épiphanie, excluant pour l'instant tout retour définitif. Cette affaire, qui a suscité un vif émoi dans l'opinion publique en raison du mode de vie marginal de la famille, fait l'objet d'un suivi strict de la part des services sociaux et des autorités judiciaires compétentes."
+      }
+    },
+    {
+      "term": "indonesia",
+      "countries": [
+        "ID"
+      ],
+      "category": "business",
+      "news": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
+      "why": {
+        "ar": "تشير تقارير إعلامية إلى استعداد تركيا لبدء عملية نقل منظومة الدفاع الجوي الروسية S-400 إلى إندونيسيا خلال الساعات المقبلة.",
+        "en": "Media reports indicate that Turkey is set to begin transferring Russian S-400 defense systems to Indonesia in the coming hours.",
+        "fr": "Des sources indiquent que la Turquie s'apprête à entamer le transfert de systèmes de défense russes S-400 vers l'Indonésie dans les prochaines heures."
+      },
+      "summary": {
+        "ar": "نقلت مصادر مطلعة أن تركيا تستعد لبدء عملية نقل منظومة الصواريخ الروسية المضادة للطائرات من طراز S-400 إلى إندونيسيا خلال الساعات المقبلة. وتأتي هذه الخطوة في ظل مباحثات عسكرية استراتيجية وتعاون دفاعي متنامٍ بين الأطراف المعنية، بينما تواصل إندونيسيا جهودها لتعزيز قدراتها العسكرية والأمنية، بما في ذلك التخطيط لمضاعفة الاحتياطي العسكري وتتبع مؤشرات التضخم المحلي التي بلغت نسبتها 3.01% خلال شهر نوفمبر الماضي مدفوعة بعوامل اقتصادية متعددة.",
+        "en": "Sources indicate that Turkey is preparing to begin the transfer of Russian S-400 defense systems to Indonesia within the coming hours. This development coincides with strategic military discussions and evolving defense cooperation involving the nations. Meanwhile, Indonesia has been actively pursuing measures to strengthen its military posture, including efforts to nearly double its military reserves, while also managing domestic economic indicators such as a November inflation rate hitting 3.01% driven by various consumer and market factors.",
+        "fr": "Selon des sources concordantes, la Turquie s'apprête à entamer le transfert des systèmes de défense antimissile russes S-400 vers l'Indonésie dans les prochaines heures. Cette démarche s'inscrit dans le cadre de discussions stratégiques et de partenariats de défense en développement. Parallèlement, l'Indonésie poursuit ses efforts pour moderniser ses capacités militaires et accroître ses réserves de défense, tout en gérant sa situation économique intérieure marquée par une inflation en novembre atteignant 3,01 % sous l'effet de divers facteurs de marché."
+      }
+    },
+    {
+      "term": "تمثال",
+      "countries": [
+        "DZ"
+      ],
+      "category": "culture",
+      "news": "https://www.alarabiya.net/north-africa/algeria/2026/12/24/%D8%A7%D8%B7%D9%88%D9%84-%D9%85%D9%86-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AE%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1",
+      "why": {
+        "ar": "أعلنت الجزائر عن خطوة لتخليد ذكرى الأمير عبد القادر بإقامة تمثال عملاق يتجاوز طوله تمثال المسيح الفادي في البرازيل.",
+        "en": "Algeria announced plans to honor Emir Abdelkader by erecting a massive statue surpassing the height of Brazil's Christ the Redeemer.",
+        "fr": "L'Algérie a annoncé son intention d'honorer l'émir Abdelkader en érigeant une statue monumentale surpassant la hauteur du Christ Rédempteur au Brésil."
+      },
+      "summary": {
+        "ar": "أعلنت السلطات في الجزائر عن مشروع لإقامة تمثال تذكاري ضخم للأمير عبد القادر، بحيث يفوق في طوله تمثال المسيح الفادي الشهير في البرازيل، تخليداً لدوره التاريخي والوطني البارز. وفي سياق متصل بالشأن الثقافي والفني، قررت وزارة الثقافة إقامة تمثال للفنان المصري الراحل محمد منير في ساحة دار الأوبرا، ليصبح بذلك ضمن كبار الفنانين الذين يحظون بهذا التكريم الخاص في صرح دار الأوبرا المصرية.",
+        "en": "Algeria has announced plans to commemorate Emir Abdelkader by constructing a monumental statue designed to surpass the height of Brazil's famous Christ the Redeemer statue, honoring his historical and national legacy. In a separate cultural development, the Ministry of Culture decided to commission a statue of the renowned Egyptian singer Mohamed Mounir to be placed in the Cairo Opera House plaza, joining a select group of legendary artists previously honored with statues at the prestigious cultural institution.",
+        "fr": "L'Algérie a annoncé un projet visant à immortaliser la figure historique de l'émir Abdelkader à travers l'érection d'une statue monumentale qui dépassera en hauteur la célèbre statue du Christ Rédempteur au Brésil. Parallèlement, dans le domaine culturel, le ministère de la Culture a approuvé la conception d'un buste ou d'une statue en hommage au célèbre chanteur égyptien Mohamed Mounir sur la place de l'Opéra, rejoignant ainsi d'autres grands noms de l'art honorés par l'institution."
       }
     }
   ]
