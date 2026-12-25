@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, MIN_TREND_WORDS } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, MIN_TREND_WORDS } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -233,7 +233,7 @@ async function writeTrendArticles(items, groups) {
   const pics = new Map(allTrends.filter((t) => t.picture).map((t) => [t.title.toLowerCase(), t.picture]));
   let n = 0;
   // quality before quantity: a daily limit, then at least 3 readable publishers per article
-  const perDay = cfg.trendArticlesPerDay || 40, day = new Date().toISOString().slice(0, 10);
+  const perDay = limitOf(cfg.trendArticlesPerDay, 40), day = new Date().toISOString().slice(0, 10);
   const doneToday = existingTrends.filter((a) => String(a.date).startsWith(day)).length;
   if (doneToday >= perDay) { log(`  · daily limit of trend articles reached (${doneToday}/${perDay})`); return; }
   for (const t of items) {

@@ -19,7 +19,7 @@
       "articleEnd": "4451372434"
     }
   },
-  "articlesPerDay": 1,
+  "articlesPerDay": 0,
   "geminiModels": [
     "gemini-3-flash-preview",
     "gemini-3.5-flash-lite",
@@ -246,10 +246,10 @@
     }
   ],
   "storiesPerRun": 3,
-  "researchRunsPerDay": 8,
-  "trendArticlesPerDay": 40,
+  "researchRunsPerDay": 0,
+  "trendArticlesPerDay": 0,
   "trendKeepDays": 30,
-  "researchGapHours": 2.5,
+  "researchGapHours": 1,
   "minSources": 3,
   "sections": {
     "sudan": {
@@ -315,5 +315,6 @@
     }
   },
   "googleVerification": "86fP2lHU0zaHHBy4QHp8iEWVes0MeY9RBwRjJ6Suv1I",
-  "bingVerification": ""
+  "bingVerification": "",
+  "watchRunsPerDay": 0
 }

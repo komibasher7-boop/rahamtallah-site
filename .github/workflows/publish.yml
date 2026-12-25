@@ -5,7 +5,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths-ignore: ['README.md', 'SECURITY.md', '.github/workflows/site.yml', '.github/workflows/trend-watch.yml', '.github/workflows/enrich.yml', '.github/workflows/clock.yml']
+    paths-ignore: ['README.md', 'SECURITY.md', '.github/workflows/site.yml', '.github/workflows/trend-watch.yml', '.github/workflows/enrich.yml', '.github/workflows/clock.yml', '.github/workflows/seo.yml', 'data/seo-report.json']
   workflow_dispatch:
   repository_dispatch:
     types: [publish]
@@ -25,10 +25,16 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: 22 }
+      - uses: actions/cache@0057852bfaa89a56745cba8c7296529d2fc39830 # v4
+        with:   # pictures already resized for phones: a publication takes seconds instead of minutes
+          path: .cache/s
+          key: small-${{ hashFiles('assets/photos/**') }}
+          restore-keys: small-
       - name: Build
         run: |
           (command -v cwebp >/dev/null || timeout 60 sudo apt-get install -y -qq webp >/dev/null 2>&1) || true   # lighter pictures for phones
           node scripts/build.mjs
+          node scripts/seo-daily.mjs --gate   # a broken site is never put online: the previous one stays
       - name: Smaller scripts
         continue-on-error: true
         run: for f in dist/assets/app.js dist/assets/boot.js dist/sw.js; do [ -f "$f" ] && npx -y esbuild@0.24.2 "$f" --minify --allow-overwrite --outfile="$f" --log-level=warning; done

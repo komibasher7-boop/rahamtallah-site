@@ -11,6 +11,10 @@ on:
         description: 'Write an extra article now about this topic (empty = no extra article)'
         required: false
         default: ''
+      auto:
+        description: '1 = leave it to the phone when it is on'
+        required: false
+        default: '0'
 
 permissions:
   contents: read
@@ -29,7 +33,7 @@ jobs:
       - id: g
         run: |
           BEAT="${{ vars.RB27_BEAT }}"; NOW=$(date +%s)
-          if [ "${{ github.event_name }}" != workflow_dispatch ] && [ -n "$BEAT" ] && [ $((NOW - BEAT)) -lt 2700 ]; then
+          if { [ "${{ github.event_name }}" != workflow_dispatch ] || [ "${{ github.event.inputs.auto }}" = 1 ]; } && [ -n "$BEAT" ] && [ $((NOW - BEAT)) -lt 2700 ]; then
             echo "rb27 bridge seen $(( (NOW - BEAT) / 60 )) min ago: it does the work"; echo "skip=1" >> "$GITHUB_OUTPUT"
           else echo "skip=0" >> "$GITHUB_OUTPUT"; fi
 

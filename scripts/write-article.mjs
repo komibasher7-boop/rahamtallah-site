@@ -14,7 +14,7 @@ if (!key) { console.log('GEMINI_API_KEY missing — skipping article.'); process
 
 const articles = listArticles();
 const doneToday = articles.filter((a) => a.date === today() && a.engine?.startsWith('gemini')).length;
-if (!force && doneToday >= (cfg.articlesPerDay ?? 1)) { console.log(`Daily article limit reached (${doneToday}).`); process.exit(0); }
+if (!force && doneToday >= limitOf(cfg.articlesPerDay, 1)) { console.log(`Daily article limit reached (${doneToday}).`); process.exit(0); }
 
 const prompt = articlePrompt({
   news: readJson(path.join(DATA, 'news.json'), { items: [] }).items,

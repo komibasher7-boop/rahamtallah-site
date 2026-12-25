@@ -294,6 +294,7 @@ async function save(c, p, { related = false } = {}) {
 
 /** Finds an existing validated local archive photo from the same category as last-resort offline safety net. */
 function localCategoryFallback(article) {
+  if (!process.env.REUSE_PHOTOS) return null;   // a picture of another subject misleads the reader: better none, the page then opens with its title
   const cat = String(article.category || 'world').toLowerCase();
   const dirs = [ARTICLES, TA_DIR].filter((d) => fs.existsSync(d));
   const same = [], any = [];

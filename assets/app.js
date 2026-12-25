@@ -61,25 +61,40 @@
       $$('button', tabs).forEach(function (x) { var on = x === b; x.setAttribute('aria-selected', on); var p = document.getElementById(x.getAttribute('data-tab')); if (p) p.hidden = !on; });
     });
   });
-  var chips = $('[data-catfilter]');
-  function filterCat(c) {
-    if (!chips) return;
-    $$('button', chips).forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-c') === c); });
-    swap(function () { $$('#cards > .card').forEach(function (el) { el.hidden = !!c && el.getAttribute('data-cat') !== c; }); });
-  }
-  if (chips) {
-    chips.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; var c = b.getAttribute('data-c'); filterCat(c); history.replaceState(null, '', c ? '#' + c : location.pathname); });
-    var h = location.hash.slice(1); if (h && $('button[data-c="' + h + '"]', chips)) filterCat(h);
-  }
-  $$('.seg[data-filter=wire]').forEach(function (c) {
-    c.addEventListener('click', function (e) {
-      var b = e.target.closest('button'); if (!b) return;
-      var v = b.getAttribute('data-v');
-      $$('button', c).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
-      $$('#wireList > li').forEach(function (li) { li.hidden = v !== 'all' && li.getAttribute('data-lang') !== v; });
-    });
+  $$('.card-img img').forEach(function (img) { img.addEventListener('error', function () { img.remove(); }); });
+
+  // ---------- live line: looks for something new every minute while the page is in view ----------
+  $$('.live').forEach(function (ol) {
+    var max = +ol.getAttribute('data-live') || 40, own = ol.hasAttribute('data-own'), btn = ol.previousElementSibling, waiting = [], lastAsk = Date.now();
+    var known = {}; $$('main a').forEach(function (a) { known[a.getAttribute('href')] = 1; });
+    var line = function (x) {
+      var li = document.createElement('li'), t = document.createElement('time'), a = document.createElement('a'), s = document.createElement('small');
+      li.className = (x.c ? 'own ' : '') + 'fresh'; if (x.h != null) li.style.setProperty('--h', x.h);
+      t.dateTime = x.at; t.setAttribute('data-rel', '');
+      a.href = x.u; a.textContent = x.t; if (!x.c) { a.target = '_blank'; a.rel = 'noopener nofollow'; }
+      s.textContent = x.c ? x.cn : x.s;
+      li.appendChild(t); li.appendChild(a); li.appendChild(s); return li;
+    };
+    var show = function () {
+      waiting.sort(function (a, b) { return a.at < b.at ? -1 : 1; }).forEach(function (x) { ol.insertBefore(line(x), ol.firstChild); });
+      waiting = []; btn.hidden = true;
+      while (ol.children.length > max) ol.removeChild(ol.lastChild);
+      times();
+    };
+    btn.addEventListener('click', show);
+    var ask = function () {
+      if (document.hidden || Date.now() - lastAsk < 55000 || d.lang !== PAGE_LANG) return;
+      lastAsk = Date.now();
+      fetch(body.getAttribute('data-base') + body.getAttribute('data-pfx') + 'live.json?t=' + Math.floor(lastAsk / 60000)).then(function (r) { return r.ok ? r.json() : []; }).then(function (list) {
+        list.forEach(function (x) { if (known[x.u] || (own && !x.c) || !/^(https?:\/\/|\/)/.test(x.u)) return; known[x.u] = 1; waiting.push(x); });
+        if (!waiting.length) return;
+        // at the top of the list the lines simply arrive; a reader further down decides
+        if (ol.getBoundingClientRect().top > 0) show(); else btn.hidden = false;
+      }).catch(function () {});
+    };
+    setInterval(ask, 60000); document.addEventListener('visibilitychange', ask);
   });
-  $$('.wire-i img, .card-img img').forEach(function (img) { img.addEventListener('error', function () { img.remove(); }); });
+  setInterval(function () { if (!document.hidden) try { times(); } catch (e) {} }, 60000);
 
   // ---------- share ----------
   $$('[data-share]').forEach(function (b) {

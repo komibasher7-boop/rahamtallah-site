@@ -46,7 +46,10 @@ jobs:
           for w in site.yml trend-watch.yml; do for s in in_progress queued; do
             [ "$(gh run list -w $w -s $s -L 1 --json databaseId -q length)" = 0 ] || { echo "$w is already running"; exit 0; }
           done; done
-          if [ "$AGE" -gt 10500 ]; then echo "full newsroom"; gh workflow run site.yml --ref main; else echo "trend watch"; gh workflow run trend-watch.yml --ref main; fi
+          # "auto": the started workflow reads the phone's heartbeat again (the one seen here can be 20 minutes old) and
+          # leaves the work to the phone when it is back. Only a phone that is on but silent for 5 hours is replaced.
+          AUTO=1; [ "$AGE" -ge 18000 ] && AUTO=0
+          if [ "$AGE" -gt 10500 ]; then echo "full newsroom"; gh workflow run site.yml --ref main -f auto=$AUTO; else echo "trend watch"; gh workflow run trend-watch.yml --ref main -f auto=$AUTO; fi
       - name: Next round
         if: always()
         run: |

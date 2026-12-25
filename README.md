@@ -5,6 +5,10 @@ Apps + tech news + today's trends. Static site (zero dependencies) built and dep
 - `scripts/fetch-news.mjs` — headlines from `config.json` → `newsFeeds` (title, short summary, link to the source).
 - `scripts/fetch-trends.mjs` — Google Trends per country, Wikipedia most read, Hacker News, rising GitHub projects.
 - `scripts/write-article.mjs` — one original AI article per day (secret `GEMINI_API_KEY`), labelled as AI-assisted.
+- `scripts/similar.mjs`: stories about the same event become one page, the others redirect to it (no file is deleted; `"keep": true` in `data/merged.json` brings one back).
+- `scripts/seo-daily.mjs`: `--gate` before each publication, `--daily` every morning (`.github/workflows/seo.yml`), report in `data/seo-report.json`.
+- Limits in `config.json` (`researchRunsPerDay`, `trendArticlesPerDay`, `watchRunsPerDay`): `0` = none.
+- `/live/` + `live.json`: the minute by minute line, refreshed every minute in the reader’s browser.
 - `scripts/build.mjs` — generates `dist/` (AR/EN/FR interface, light/dark/system, RSS, sitemap, search).
 - `data/apps.json` — the apps shown on the site; filled by the rb27 bridge on the phone (`site sync-apps`).
 - `.github/workflows/site.yml` — every 3 hours + on every push.

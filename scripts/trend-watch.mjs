@@ -3,7 +3,7 @@
 // Prints run=1|0 (and appends it to $GITHUB_OUTPUT). Daily cap keeps the AI quota for the full runs.
 import fs from 'node:fs';
 import path from 'node:path';
-import { DATA, config, readJson, writeJson, today, listArticles, isNoiseTrendTerm, normText, textTokens, tokenJaccard } from './lib.mjs';
+import { DATA, config, readJson, writeJson, today, listArticles, isNoiseTrendTerm, limitOf, normText, textTokens, tokenJaccard } from './lib.mjs';
 
 const cfg = config();
 const trends = readJson(path.join(DATA, 'trends.json'), {});
@@ -11,7 +11,7 @@ const STATE = path.join(DATA, 'trend-watch.json');
 const st = readJson(STATE, {});
 const seen = st.seen || {};
 const runsToday = st.day === today() ? st.runs || 0 : 0;
-const CAP = cfg.watchRunsPerDay || 24;
+const CAP = limitOf(cfg.watchRunsPerDay, 24);
 const traffic = (t) => { const m = String(t || '').replace(/[,\s]/g, '').match(/([\d.]+)([KM])?/i); return m ? Number(m[1]) * ({ k: 1e3, m: 1e6 }[String(m[2] || '').toLowerCase()] || 1) : 0; };
 
 // Never trigger on stale trend snapshots older than 24 h
