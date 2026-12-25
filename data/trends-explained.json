@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-25T06:07:32.858Z",
+  "updated": "2026-12-25T06:27:29.733Z",
   "items": [
+    {
+      "term": "jake paul",
+      "countries": [
+        "NG",
+        "SA",
+        "EG",
+        "DZ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
+      "why": {
+        "ar": "تعرض اليوتيوبر الأمريكي وتحول إلى ملاكم جيك بول لخسارة بالضربة القاضية في الجولة السادسة أمام بطل الكيك بوكسينغ السابق سيدريك دومبي في دبي.",
+        "en": "YouTuber-turned-boxer Jake Paul was knocked out in the sixth round by former kickboxing world champion Cedric Doumbe in Dubai.",
+        "fr": "Le youtubeur devenu boxeur Jake Paul a été mis KO au sixième round par l'ancien champion du monde de kickboxing Cedric Doumbe à Dubaï."
+      },
+      "summary": {
+        "ar": "تعرض اليوتيوبر الأمريكي المتحول إلى الملاكمة جيك بول لهزيمة قاسية بالضربة القاضية في الجولة السادسة أمام بطل العالم السابق في الكيك بوكسينغ سيدريك دومبي، خلال نزال أقيم في صالة كوكاكولا أرينا بدبي. وجاءت هذه الخسارة في ثاني نزال احترافي لدومبي، لتتسبب في إسقاط بول أرضاً وعدم قدرته على مواصلة العد. وكان بول قد تعهد مسبقاً بالاعتزال في حال خسارته أمام دومبي، إلا أن الأجواء شهدت منعطفاً غريباً بعد النزال عندما صعد البريطاني كيسي إلى الحلبة ودخل في مشادة كلامية وتحدٍ علني مع بول تمهيداً لنزال محتمل بينهما. وتأتي هذه المواجهة بعد عام كامل من تعرض بول لكسر في الفك وهزيمة بالضربة القاضية على يد البريطاني أنتوني جوشوا.",
+        "en": "American YouTuber-turned-boxer Jake Paul suffered a sixth-round knockout defeat against former kickboxing world champion Cedric Doumbe at the Coca-Cola Arena in Dubai. The bout, which marked just the second professional boxing contest for Doumbe, ended abruptly when a powerful left hook sent Paul crashing to the canvas, unable to beat the count. Although Paul had previously vowed to retire from boxing if he lost the match, the dramatic evening took a farcical turn when fellow YouTuber KSI entered the ring to trade insults and square up for a potential future fight. The post-fight confrontation detracted from Doumbe's major victory, marking Paul's first return to the ring since suffering a broken jaw in a defeat by Anthony Joshua a year prior.",
+        "fr": "Le youtubeur devenu boxeur Jake Paul a subi une défaite par KO au sixième round face à l'ancien champion du monde de kickboxing Cedric Doumbe lors d'un combat organisé à la Coca-Cola Arena de Dubaï. Ce combat, le deuxième seulement de la carrière professionnelle de Doumbe, s'est achevé lorsque ce dernier a terrassé Paul d'un crochet du gauche dévastateur, l'empêchant de se relever avant le compte. Bien que Paul eût promis de prendre sa retraite en cas de défaite, la soirée a pris une tournure inattendue avec l'irruption de son homologue britannique KSI sur le ring, les deux hommes échangeant des provocations en vue d'un prochain combat. Cette confrontation théâtrale a éclipsé la performance de Doumbe, un an après la défaite de Paul contre Anthony Joshua."
+      }
+    },
     {
       "term": "roblox",
       "countries": [
@@ -8,56 +29,17 @@
         "GB",
         "CA"
       ],
-      "category": "tech",
+      "category": "business",
       "news": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
       "why": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية وعدد من الولايات دعوى قضائية ضد شركة الألعاب الشهيرة «روبلوكس» متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال.",
-        "en": "The US Federal Trade Commission and several states filed a lawsuit against popular gaming company Roblox, alleging it misled parents regarding child safety on its platform.",
-        "fr": "La Commission fédérale du commerce des États-Unis et plusieurs États ont poursuivi en justice la société de jeux Roblox, l'accusant d'avoir induit les parents en erreur sur la sécurité des enfants."
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية وعدد من الولايات دعوى قضائية ضد شركة الألعاب عبر الإنترنت روبلوكس متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال.",
+        "en": "The FTC, alongside Pennsylvania and Utah, filed a lawsuit against gaming company Roblox, accusing it of misleading parents regarding child safety.",
+        "fr": "La Commission fédérale du commerce américaine, ainsi que l'Utah et la Pennsylvanie, ont poursuivi en justice la société de jeux Roblox pour avoir trompé les parents sur la sécurité des enfants."
       },
       "summary": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، بالاشتراك مع ولايتي بنسلفانيا يوتاه، دعوى قضائية في محكمة اتحادية ضد منصة الألعاب الشهيرة «روبلوكس» CEO ديفيد بازوتسكي. وتستضيف المنصة التي تسمح للأطفال من سن الخامسة بالاستخدام أكثر من 130 مليون مستخدم نشط يومياً. وتزعم الدعوى أن الشركة فشلت في حماية الأطفال والمراهقين من المخاطر والمتحرشين، وقامت بخداع أولياء الأمور والعملاء بخصوص تدابير الحماية المتاحة. كما اتهمت السلطات الشركة بانتهاك قانون حماية خصوصية الأطفال على الإنترنت المعروف بـ «كوبا»، عبر إخفاء إعدادات الرقابة الأبوية وصعوبة الوصول إليها. من جانبها، تواجه الشركة ضغوطاً متزايدة لتعديل سياساتها الأمنية وسط تحقيقات تنظيمية مستمرة.",
-        "en": "The US Federal Trade Commission, alongside Pennsylvania and Utah, filed a federal lawsuit against popular gaming platform Roblox and CEO David Baszucki. The platform, which allows users as young as five, boasts over 130 million daily active users. The lawsuit alleges that Roblox failed to protect children and teens from predators, deceived parents regarding its safety protections, and violated the Children's Online Privacy Protection Rule (COPPA). Authorities claim the company made parental controls and account deletion settings difficult to find and use. The legal action marks a major escalation in regulatory scrutiny over child safety on online gaming platforms.",
-        "fr": "La Commission fédérale du commerce des États-Unis, ainsi que la Pennsylvanie et l'Utah, ont intenté une action en justice contre la plateforme de jeux Roblox et son PDG David Baszucki. La plateforme, accessible dès l'âge de 5 ans, compte plus de 130 millions d'utilisateurs actifs quotidiens. L'action en justice affirme que Roblox n'a pas protégé les enfants et les adolescents contre les prédateurs et a trompé les parents concernant ses protections de sécurité. Les autorités soutiennent également que l'entreprise a violé la loi COPPA et rendu les contrôles parentaux difficiles d'accès. Cette affaire intensifie la pression réglementaire sur la sécurité des enfants dans le secteur des jeux en ligne."
-      }
-    },
-    {
-      "term": "jake paul",
-      "countries": [
-        "NG",
-        "SA",
-        "EG"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
-      "why": {
-        "ar": "تعرض اليوتูبر واللاعب الأمريكي جيك بول لخسارة مدوية بالضربة القاضية في الجولة السادسة أمام بطل العالم السابق للكيك بوكسينغ سيدريك دومبي في دبي.",
-        "en": "YouTuber-turned-fighter Jake Paul suffered a stunning knockout loss in the sixth round against former kickboxing world champion Cedric Doumbe in Dubai.",
-        "fr": "Le YouTubeur devenu combattant Jake Paul a subi une spectaculaire défaite par KO au sixième tour face à l'ancien champion du monde de kickboxing Cedric Doumbe à Dubai."
-      },
-      "summary": {
-        "ar": "تعرض اليوتูبر الأمريكي المبدل مساره إلى الملاكمة جيك بول لهزيمة قاسية بالضربة القاضية في الجولة السادسة أمام بطل العالم السابق للكيك بوكسينغ الفرنسي الكاميروني سيدريك دومبي. أقيمت المواجهة في حلبة كوكاكولا أرينا بدبي، في ثاني نزال احترافي فقط لدومبي، حيث عانى بول مراراً من قوة لكمات منافسه قبل أن يسقط أرضاً. وكان بول قد تعهد سابقاً بالاعتزال في حال هزيمته، لكن الأمسية شهدت فصلاً عبثياً عندما اقتحم البريطاني KSI الحلبة وتبادل مع بول الإهانة والتراشق اللفظي في مشاهد أشبه بالعروض الترفيهية المحترفة قبل أن يتم فصلهما. وتعد هذه الخسارة هي الأولى لبول منذ سقوطه بكسر في الفك أمام بشنق بريطاني آخر في العام السابق.",
-        "en": "YouTuber-turned-boxer Jake Paul suffered a devastating sixth-round knockout defeat against former kickboxing world champion Cedric Doumbe in Dubai. The bout took place at the Coca-Cola Arena, marking just the second professional boxing match for Doumbe, whose punching power troubled Paul throughout the contest. Although Paul had previously pledged to retire from boxing if he lost, the evening took a farcical turn when fellow internet personality KSI entered the ring to trade insults and set up a potential future fight. The post-fight confrontation detracted from Doumbe's victory and added a theatrical, wrestling-like spectacle to the event following Paul's previous jaw-breaking defeat a year prior.",
-        "fr": "Le YouTubeur devenu boxeur Jake Paul a subi une défaite par KO au sixième tour face à l'ancien champion du monde de kickboxing Cedric Doumbe à Dubai. Le combat s'est déroulé à la Coca-Cola Arena, lors du deuxième combat professionnel seulement de Doumbe, dont la puissance de frappe a mis en difficulté Paul tout au long de la rencontre. Bien que Paul ait juré de prendre sa retraite en cas de défaite, la soirée a pris une tournure absurde lorsque le Britannique KSI est entré sur le ring pour échanger des insultes en vue d'un futur combat. Cette confrontation théâtrale a éclipsé la performance de Doumbe, un an après la précédente défaite par KO de l'Américain."
-      }
-    },
-    {
-      "term": "ترتيبات نادي سيراميكا كليوباترا لكرة القدم – النادى الاهلى",
-      "countries": [
-        "AE",
-        "IQ"
-      ],
-      "category": "sports",
-      "news": "https://www.emaratalyoum.com/sports/arab-and-international/PLWLT6GRFNGDHLARWIHPM2MDVM/",
-      "why": {
-        "ar": "استبعد الجهاز الفني للأهلي اللاعب إمام عاشور من قائمة الفريق لمواجهة سيراميكا كليوباترا في الدوري المصري الممتاز.",
-        "en": "Al Ahly's coaching staff excluded midfielder Imam Ashour from the squad to face Ceramica Cleopatra in the Egyptian Premier League.",
-        "fr": "L'encadrement technique d'Al Ahly a écarté le milieu de terrain Imam Ashour de l'effectif devant affronter Ceramica Cleopatra en Premier League égyptienne."
-      },
-      "summary": {
-        "ar": "أعلن الجهاز الفني المؤقت للنادي الأهلي بقيادة سامي قمصان عن قائمة الفريق لمواجهة نادي سيراميكا كليوباترا ضمن منافسات الجولة الثانية عشرة من بطولة الدوري المصري الممتاز لكرة القدم. وشهدت القائمة مفاجأة باستبعاد لاعب الوسط الدولي إمام عاشور لأسباب لم يتم توضيحها رسمياً، بالتزامن مع عودة اللاعب محمود صلاح لتعزيز خيارات الفريق الهجومية. ويسعى الأهلي، الذي يحتل المركز الثاني برصيد 26 نقطة بالتساوي مع الزمالك، لتحقيق الفوز على استاد المقاولون العرب لتقليص الفارق مع المتصدر بيراميدز إلى خمس نقاط. ويخوض الفريق الأحمر اللقاء مدعوماً بنتائجه الإفريقية الأخيرة، وسط ترقب جماهيري كبير لموقفه في صراع المنافسة على قمة الدوري.",
-        "en": "Al Ahly's coaching staff, led by Sami Qumsan, announced the squad to face Ceramica Cleopatra in the 12th round of the Egyptian Premier League. The roster featured a surprise omission of international midfielder Imam Ashour for undisclosed reasons, alongside the return of Mahmoud Salah to bolster attacking options. Al Ahly enters the match at the Arab Contractors Stadium sitting second in the table with 26 points, level with Zamalek and trailing leaders Pyramids. The team aims to secure a victory to narrow the gap at the top of the domestic standings following their recent continental campaign.",
-        "fr": "Le staff technique d'Al Ahly, dirigé par Sami Qumsan, a dévoilé le groupe retenu pour affronter Ceramica Cleopatra lors de la 12e journée du championnat égyptien. La liste a révélé l'absence surprenante du milieu international Imam Ashour pour des raisons non précisées, tandis que Mahmoud Salah fait son retour. Al Ahly, qui occupe la deuxième place du classement avec 26 points à égalité avec le Zamalek, cherche à l'emporter au stade des Entrepreneurs Arabes pour réduire l'écart avec le leader Pyramids. L'équipe aborde cette rencontre après ses récents succès continentaux, sous le regard attentif de ses supporters."
+        "ar": "أقامت لجنة التجارة الفيدرالية الأمريكية، إلى جانب ولايتي بنسلفانيا يوتاه، دعوى قضائية في محكمة اتحادية بيوتاه ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد بازوتسكي. وتضمنت الاتهامات إخفاق الشركة في حماية الأطفال والمراهقين من المخاطر والمفترسين على المنصة، وتضليل أولياء الأمور بشأن فاعلية أنظمة الحماية وتدابير الرقابة الأبوية. وذكرت الدعوى أن المنصة، التي يرتادها أكثر من 130 مليون مستخدم يومياً بينهم أطفال لا تتجاوز أعمارهم خمس سنوات، انتهكت قاعدة حماية خصوصية الأطفال على الإنترنت وقوانين الولاية. كما أشارت الوكالة إلى أن إعدادات الأمان وحذف الحسابات صُممت بطريقة معقدة تصعب على الأهالي استخدامها لمراقبة أطفالهم بفعالية.",
+        "en": "The U.S. Federal Trade Commission, joined by the states of Pennsylvania and Utah, filed a lawsuit in a federal court against online gaming giant Roblox and CEO David Baszucki. The legal action alleges that Roblox failed to protect children and teenagers from platform predators while actively deceiving parents and users about the adequacy of its safety protections. According to the complaint, the platform—which boasts at least 130 million daily active users, including children as young as five—violated the Children's Online Privacy Protection Rule and various state laws. Regulators stated that Roblox hindered parental supervision by making account controls and deletion settings difficult to find and use, while neglecting to require proper parental consent for young users.",
+        "fr": "La Commission fédérale du commerce des États-Unis, ainsi que les États de l'Utah et de la Pennsylvanie, ont intenté une action en justice devant un tribunal fédéral contre la plateforme de jeux en ligne Roblox et son PDG David Baszucki. La plainte accuse l'entreprise d'avoir failli à la protection des enfants et des adolescents contre les prédateurs en ligne et d'avoir trompé les parents concernant l'efficacité de ses dispositifs de sécurité. Selon l'agence fédérale, Roblox, qui compte au moins 130 millions d'utilisateurs quotidiens dont certains dès l'âge de cinq ans, a violé la législation sur la protection de la vie privée des enfants en ligne. La plainte souligne également que la société a rendu les contrôles parentaux et les paramètres de suppression de compte délibérément difficiles d'accès pour les familles."
       }
     },
     {
@@ -69,14 +51,14 @@
       "category": "science",
       "news": "https://www.bbc.com/arabic/articles/cj93370q2r1wo",
       "why": {
-        "ar": "أضاء آخر وأكبر قمر عملاق لعام 2026 سماء الليل حول العالم تزامناً مع اقترابه لأقرب مسافة من الأرض.",
-        "en": "The final and largest supermoon of 2026 illuminated the night skies around the world as it reached its closest point to Earth.",
-        "fr": "La dernière et la plus grande super Lune de 2026 a illuminé le ciel nocturne à travers le monde alors qu'elle s'approchait au plus près de la Terre."
+        "ar": "أضاء آخر وأكبر قمر عملاق في عام 2026 سماء الليل حول العالم بعد اقترابه من كوكب الأرض مسافة غير معهودة.",
+        "en": "The final and largest supermoon of 2026 illuminated the night sky around the globe after approaching its closest point to Earth.",
+        "fr": "La dernière et plus grande super Lune de 2026 a illuminé le ciel nocturne du monde entier après s'être approchée au plus près de la Terre."
       },
       "summary": {
-        "ar": "شهد هواة الفلك حول العالم ظهور آخر وأكبر قمر عملاق لعام 2026، والذي تزامن مع اقترابه إلى مسافة تقارب 357 ألف كيلومتر من كوكب الأرض. وبلغ القمر المكتمل، المعروف تقليدياً بـ «القمر البارد» أو «قمر الليالي الطويلة»، ذروة سطوعه وحجمه الاستثنائي خلال الساعات الأولى من عشية عيد الميلاد. ووفقاً لهيئة الأرصاد الجوية البريطانية، يُعد هذا البدر العملاق الأكبر من نوعه منذ عام 2018 نظراً لمساره المرتفع ووقوعه بالتزامن مع فترة الانقلاب الشتوي. وقد تمكن الملايين من رؤية الظاهرة بوضوح في المناطق التي سادت فيها أجواء صحوة وخالية من السحب، مثل أجزاء من شرق وجنوب شرق إنجلترا، بينما حجبت الغيوم الرؤية في مناطق أخرى.",
-        "en": "Stargazers worldwide witnessed the final and largest supermoon of 2026 as it approached to within approximately 357,000 kilometers of Earth. The full moon, traditionally known as the 'Cold Moon' or 'Long Night Moon,' reached its peak illumination and exceptional apparent size during the early hours of Christmas Eve. According to the UK Met Office, this marked the largest supermoon since 2018 due to its high trajectory around the winter solstice. Millions enjoyed clear views of the astronomical event in regions with favorable weather conditions, though clouds and rain obscured visibility in parts of northern England and Scotland.",
-        "fr": "Les passionnés d'astronomie du monde entier ont assisté à l'apparition de la dernière et de la plus grande super Lune de 2026, s'étant approchée à environ 357 000 kilomètres de la Terre. La pleine Lune, traditionnellement appelée « Lune froide », a atteint son pic de luminosité et de taille dans les premières heures de la veille de Noël. Selon les services météorologiques britanniques, il s'agit de la plus grande super Lune depuis 2018 en raison de sa trajectoire élevée coïncidant avec le solstice d'hiver. Des millions de personnes ont pu admirer le phénomène sous un ciel dégagé dans plusieurs régions, tandis que des nuages ont gêné l'observation ailleurs."
+        "ar": "شهد هواة الفلك حول العالم ظهور آخر وأكبر \"قمر عملاق\" خلال عام 2026، والذي تزامن مع بلوغه أقرب مسافة له من كوكب الأرض. وبلغ القمر المكت لشهر ديسمبر، المعروف تقليديياً بـ \"القمر البارد\" أو \"قمر الليالي الطويلة\"، ذروة اكتماله في الساعات الأولى من عشية عيد الميلاد، مسجلاً مسافة تقارب 357 ألف كيلومتر عن الأرض. وأكدت هيئة الأرصاد الجوية البريطانية أن هذا البدر هو الأكبر من نوعه منذ عام 2018، حيث بدا أكبر حجماً وأكثر سطوعاً بسبب مساره المرتفع في السماء خلال فترة الانقلاب الشتوي. واستمتع الملايين بمشاهدة الظاهرة الفلكية في الأجزاء التي خلت من الغيوم، بينما حجبت الغيوم والأمطار الرؤية في مناطق أخرى.",
+        "en": "Skywatchers around the world witnessed the final and largest supermoon of 2026 as it reached its closest proximity to Earth. The December full moon, traditionally known as the \"Cold Moon\" or \"Long Night Moon,\" reached peak illumination during the early hours around Christmas Eve, coming within approximately 357,000 kilometers of the planet. According to the UK Meteorological Office, it marked the largest supermoon event since 2018, appearing significantly larger and brighter due to its close distance and high trajectory during the winter solstice. Clear skies in various regions allowed stargazers to observe the phenomenon clearly, whereas overcast and rainy weather obstructed views in parts of northern Europe.",
+        "fr": "Les observateurs du ciel du monde entier ont assisté à l'apparition de la dernière et plus grande super Lune de l'année 2026, au moment où elle s'approchait au plus près de la planète Terre. La pleine lune du mois de décembre, traditionnellement appelée « Lune froide » ou « Lune des longues nuits », a atteint son apogée à l'approche de la veille de Noël, se situant à environ 357 000 kilomètres de la Terre. Selon les services météorologiques britanniques, il s'agit de la plus grande super Lune observée depuis 2018, paraissant beaucoup plus grande et lumineuse en raison de sa proximité record et de sa trajectoire élevée dans le ciel lors du solstice d'hiver. Les amateurs d'astronomie ont pu admirer le spectacle dans les zones dégagées, tandis que la météo nuageuse a gêné l'observation dans d'autres régions."
       }
     },
     {
@@ -89,32 +71,13 @@
       "news": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
       "why": {
         "ar": "وصل وزير الدفاع السعودي الأمير خالد بن سلمان إلى العاصمة الصينية بكين في زيارة رسمية لبحث علاقات التعاون الثنائي.",
-        "en": "Saudi Defense Minister Prince Khalid bin Salman arrived in Beijing for an official visit to discuss bilateral cooperation and relations.",
-        "fr": "Le ministre de la Défense saoudien, le prince Khaled ben Salmane, est arrivé à Pékin pour une visite officielle visant à examiner la coopération bilatérale."
+        "en": "Saudi Defense Minister Prince Khalid bin Salman arrived in Beijing for an official visit to discuss bilateral cooperation and ties.",
+        "fr": "Le ministre saoudien de la Défense, le prince Khaled ben Salmane, est arrivé à Pékin pour une visite officielle visant à discuter de la coopération bilatérale."
       },
       "summary": {
-        "ar": "وصل الأمير خالد بن سلمان بن عبد العزيز، وزير الدفاع السعودي، والوفد المرافق له إلى العاصمة الصينية بكين في زيارة رسمية بناءً على توجيهات القيادة السعودية. وأعلنت وزارة الدفاع أن الزيارة تهدف إلى بحث علاقات التعاون الثنائي ومجالات الشراكة الاستراتيجية بين البلدين الصديقين، فضلاً عن مناقشة القضايا الإقليمية والدولية ذات الاهتمام المشترك. وتأتي هذه التحركات الدبلوماسية رفيعة المستوى في وقت تشهد فيه المنطقة تصعيداً عسكرياً مستمراً وتوترات مرتبطة بالملف اليمني وتصعيد جماعة الحوثي، وسط مساعٍ سعودية لتعزيز التنسيق مع القوى الكبرى.",
-        "en": "Saudi Defense Minister Prince Khalid bin Salman and an accompanying delegation arrived in Beijing on an official visit directed by the kingdom's leadership. The Saudi Ministry of Defense stated that the visit aims to explore bilateral relations, strategic cooperation fields, and discuss regional and international issues of mutual interest. This high-level diplomatic outreach comes amid ongoing military escalation and tensions regarding the situation in Yemen involving the Houthi movement, as Riyadh seeks to strengthen coordination with major global powers.",
-        "fr": "Le ministre de la Défense saoudien, le prince Khaled ben Salmane, est arrivé à Pékin à la tête d'une délégation officielle sur directives de la direction du royaume. Le ministère de la Défense a indiqué que cette visite vise à examiner la coopération bilatérale et les domaines de partenariat stratégique, ainsi qu'à discuter des questions d'intérêt commun. Ce déplacement diplomatique intervient dans un contexte de tensions régionales persistantes et d'escalade militaire liée au dossier yéménite, Riyad cherchant à renforcer sa coordination avec les grandes puissances."
-      }
-    },
-    {
-      "term": "frank ocean",
-      "countries": [
-        "BR",
-        "CA"
-      ],
-      "category": "culture",
-      "news": "https://www.yahoo.com/entertainment/music/new-albums/articles/frank-ocean-fuels-christmas-release-012140790.html",
-      "why": {
-        "ar": "أثار المغني الأمريكي فرانك أوشن تكهنات واسعة بين معجبيه حول قرب إصداره ألبوماً جديداً بمناسبة عيد الميلاد.",
-        "en": "American singer Frank Ocean fueled widespread speculation among fans regarding a potential new album release around Christmas.",
-        "fr": "Le chanteur américain Frank Ocean a alimenté de nombreuses spéculations parmi ses fans concernant la sortie éventuelle d'un nouvel album pour Noël."
-      },
-      "summary": {
-        "ar": "أشعل الفنان الأمريكي فرانك أوشن شائعات عودة مرتقبة بعد نشره صورة لورود تحمل عبارة «تذكرني» على حسابه في إنستغرام، متزامنة مع تكهنات متداولة بشأن طرح عمل فني جديد في يوم عيد الميلاد. وتداولت منصات التواصل الاجتماعي ومواقع الإنترنت تقارير تفيد بأن أوشن قد يعود بفيلم طويل وعمل غنائي يوزع حصرياً عبر منصات أبل، مستندة إلى إشارات غير مؤكدة وظهور عروض سينمائية غامضة لشركة «إيه 24» في دور السينما. ورغم تداول تفاصيل حول احتواء الألبوم المزعوم على 16 أغنية ومشاركة فنانين بارزين، إلا أن أوشن أو شركاته المنتجة لم يصدروا أي تأكيد رسمي حتى الآن.",
-        "en": "American singer Frank Ocean sparked renewed rumors of a long-awaited return after sharing a photo of roses bearing the words 'Remember Me' on Instagram, coinciding with rampant online speculation about a Christmas Day release. Fans and social media accounts circulated unverified reports that Ocean might drop a full-length visual album exclusively via Apple Music, pointing to mysterious A24 theatrical listings and whispered preview sessions with friends. While online rumors suggested a 16-track project featuring guest artists, neither Ocean nor any distributor has issued an official confirmation regarding the claims.",
-        "fr": "Le chanteur américain Frank Ocean a relancé les rumeurs d'un retour très attendu après avoir partagé une photo de roses portant la mention « Remember Me » sur Instagram, coïncidant avec des spéculations sur une sortie de nouvel album le jour de Noël. Des fans et des comptes spécialisés ont relayé des informations non confirmées selon lesquelles l'artiste préparerait un projet visuel et musical distribué par Apple, s'appuyant sur des programmations énigmatiques de salles de cinéma. Bien que des rumeurs évoquent un album de 16 titres, ni Ocean ni ses représentants n'ont confirmé ces informations."
+        "ar": "وصل وزير الدفاع السعودي الأمير خالد بن سلمان بن عبد العزيز على رأس وفد رسمي إلى العاصمة الصينية بكين، وذلك بتوجيه من القيادة السعودية. وأعلنت وزارة الدفاع أن الزيارة تهدف إلى بحث علاقات التعاون الثنائي ومجالات الشراكة المشتركة بين البلدين الصديقين، إضافة إلى مناقشة عدد من الموضوعات ذات الاهتمام المتبادل. وتأتي هذه التحركات الدبلوماسية والعسكرية الرفيعة في وقت تشهد فيه المنطقة تصعيداً عسكرياً مستمراً جراء المواجهات مع جماعة الحوثي في اليمن. وفي سياق متصل، افتتح وزير الصناعة والثروة المعدنية معرضاً صناعياً نيابةً وتحت رعاية خادم الحرمين الشريفين.",
+        "en": "Saudi Defense Minister Prince Khalid bin Salman arrived in the Chinese capital, Beijing, leading an official delegation upon the directives of the kingdom's leadership. The Saudi Ministry of Defense stated that the visit aims to explore bilateral relations, enhance cooperation in various fields, and discuss issues of mutual interest between the two nations. This high-level diplomatic engagement takes place amid ongoing military escalation and tensions involving the Houthi movement in Yemen. Meanwhile, domestic activities continued under the auspices of the Custodian of the Two Holy Mosques, with the Minister of Industry and Mineral Resources inaugurating a major national industrial event on his behalf.",
+        "fr": "Le ministre saoudien de la Défense, le prince Khaled ben Salmane, est arrivé à la tête d'une délégation officielle dans la capitale chinoise, Pékin, sur instructions de la direction du royaume. Le ministère saoudien de la Défense a indiqué que cette visite vise à examiner les relations bilatérales, à renforcer la coopération dans divers domaines et à discuter de questions d'intérêt commun. Ce déplacement diplomatique intervient dans un contexte de tensions et d'escalade militaire persistante face aux Houthis au Yémen. Parallèlement, les activités nationales se sont poursuivies sous le haut patronage du Serviteur des Deux Saintes Mosquées, avec notamment l'inauguration d'un grand événement industriel par le ministre de l'Industrie et des Ressources minérales en son nom."
       }
     },
     {
@@ -126,143 +89,33 @@
       "category": "tech",
       "news": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo",
       "why": {
-        "ar": "أكدت شركة سبيس إكس التابعة لإيلون ماسك فرض قيود على سرعات إنترنت الأقمار الصناعية في أوكرانيا بسبب استخدامها العسكري في حرب المسيرات.",
-        "en": "Elon Musk's SpaceX confirmed it imposed speed restrictions on satellite internet services in Ukraine due to military drone usage.",
-        "fr": "La société SpaceX d'Elon Musk a confirmé avoir imposé des restrictions de vitesse sur ses services internet par satellite en Ukraine en raison de leur usage militaire."
+        "ar": "أكدت شركة سبيس إكس المملوكة لإيلون ماسك أنها فرضت قيوداً على سرعات الإنترنت الفضائي في أوكرانيا بسبب استخدام كييف للخدمة في العمليات العسكرية ضد الطائرات المسيّرة.",
+        "en": "Elon Musk's SpaceX confirmed it imposed speed restrictions on satellite internet in Ukraine over Kyiv's unauthorized use of the service for drone warfare.",
+        "fr": "La société SpaceX d'Elon Musk a confirmé avoir imposé des restrictions de vitesse sur son service Internet par satellite en Ukraine en raison de son utilisation militaire pour des drones."
       },
       "summary": {
-        "ar": "أكدت شركة «سبيس إكس» المملوكة لريادي الأعمال إيلون ماسك أنها فرضت حدوداً على سرعة خدمات الإنترنت عبر الأقمار الصناعية «ستارلينك» في أوكرانيا، متهمة كييف بانتهاك شروط العقد عبر استخدامها في حرب الطائرات بدون طيار. وأوضحت الشركة أن القيود التي فُرضت منذ شهر أكتوبر تشمل الأراضي الأوكرانية الخاضعة للسيطرة الروسية، جاءت رداً على عمليات استخدام واسعة وغير مأذونة للمعدات العسكرية. ومن جهتها، طالبت كييف بتوضيحات رسمية مشيرة إلى أن التخفيض المفاجئ للسرعة ترافق مع تصاعد في الهجمات الجوية الروسية. وقد أثارت هذه التطورات جدلاً سياسياً واسعاً في الولايات المتحدة، تخللته اتقادات متبادلة بين ماسك ونواب في الكونغرس.",
-        "en": "Elon Musk's SpaceX confirmed it imposed speed limits on its Starlink satellite internet service in Ukraine, alleging that Kyiv breached contract terms by utilizing the network for unauthorized drone warfare. SpaceX stated that restrictions, in place since October, apply particularly to Ukrainian territories occupied by Russia and follow extensive military deployments. Ukraine requested formal clarification from the company and the White House, noting that the unannounced speed reductions coincided with intense Russian aerial strikes. The move sparked intense political fallout in the US, including sharp exchanges between Musk and congressional lawmakers over the satellite network's military usage.",
-        "fr": "La société SpaceX d'Elon Musk a confirmé avoir imposé des limites de vitesse sur son service internet par satellite Starlink en Ukraine, accusant Kiev d'avoir violé les termes du contrat en l'utilisant pour des attaques de drones. SpaceX a précisé que ces restrictions, appliquées depuis octobre dans les zones ukrainiennes occupées par la Russie, faisaient suite à un usage militaire non autorisé. Kiev a demandé des explications, soulignant que ces baisses de débit non annoncées ont coïncidé avec une recrudescence des frappes aériennes russes. Cette controverse a également suscité des tensions politiques aux États-Unis entre Musk et des parlementaires."
+        "ar": "أعلنت شركة \"سبيس إكس\" الفضائية أنها فرضت قيوداً وتقييدات على سرعة خدمات الإنترنت الفضائي في الأراضي الأوكرانية خلال شهر أكتوبر الماضي. وأوضحت الشركة أن القرار جاء على خلفية انتهاك كييف لبنود التعاقد واستخدامها المكثف وغير المصرح به للشبكة في حرب الطائرات المسيّرة ضد القوات الروسية. وأشارت الشركة إلى أن القيود لا تزال سارية في المناطق الأوكرانية الخاضعة للسيطرة الروسية. ومن جهتها، طالبت الحكومة الأوكرانية كلاً من الشركة وواشنطن بتوضيحات رسمية حول هذه القيود المفاجئة، التي تزامنت مع تصاعد الهجمات الجوية الروسية، مؤكدة اعتمادها الحيوي على شبكتي \"ستارلينك\" و\"ستارشيلد\" منذ اندلاع النزاع.",
+        "en": "SpaceX confirmed that it imposed speed restrictions on its satellite internet service in Ukraine, citing contract violations stemming from Kyiv's extensive and unauthorized use of the network for drone warfare against Russia. According to SpaceX, the measures—which have caused periodic disruptions since October—remain in place in Ukrainian territories occupied by Russian forces. Ukraine stated it requested formal clarification from both SpaceX and the U.S. military regarding the unannounced throttling, which coincided with an escalation in Russian aerial bombardments. Ukrainian military units have heavily relied on both the civilian Starlink network and the military-grade Starshield service since the onset of the full-scale invasion in February 2022.",
+        "fr": "La société spatiale SpaceX a confirmé avoir mis en place des limitations de vitesse sur son service Internet par satellite en Ukraine, invoquant des violations contractuelles liées à l'utilisation intensive et non autorisée du réseau pour la guerre des drones contre la Russie. D'après l'entreprise, ces restrictions entrées en vigueur en octobre restent appliquées dans les territoires ukrainiens occupés par les forces russes. L'Ukraine a fait savoir qu'elle avait demandé des explications à SpaceX et à l'armée américaine suite à ces ralentissements imprévus, survenus au moment d'une recrudescence des attaques aériennes. Les forces ukrainiennes dépendent fortement des réseaux civils Starlink et militaires Starshield depuis le début du conflit à grande échelle."
       }
     },
     {
-      "term": "nike",
+      "term": "frank ocean",
       "countries": [
-        "GB",
-        "DE"
-      ],
-      "category": "business",
-      "news": "https://www.forbes.com/sites/siladityaray/2026/12/24/lebron-james-gives-up-stake-in-rival-basketball-league-to-keep-lifetime-nike-deal/",
-      "why": {
-        "ar": "تخلى نجم كرة السلة الأمريكي ليبرون جيمس عن حصته الاستثمارية في دوري ناشئين منافس بعد ضغوط من شركة نايكي.",
-        "en": "NBA star LeBron James divested his stake in a youth basketball league after sportswear giant Nike raised concerns over competition.",
-        "fr": "La star de la NBA LeBron James a cédé sa participation dans une ligue de jeunes après que l'équipementier Nike a soulevé des inquiétudes concernant la concurrence."
-      },
-      "summary": {
-        "ar": "أكدت شركة «نايكي» للملابس الرياضية أن نجم دوري كرة السلة الأمريكي للمحترفين ليبرون جيمس قام بالتخلي عن حصته الاستثمارية في «دوري ناشئي كرة السلة المستقبلية». وجاء هذا القرار بعد أن أبدت الشركة مخاوفها من استثمار جيمس في بطولة تنافس برنامجها الخاص للشباب، وبعد أيام قليلة فقط من إنهاء نايكي لعقد رعاية طويل الأمد مع النجم كيفن دورانت. وأوضح جيمس في منشور له عبر منصة إكس أنه أبلغ فريقه بضرورة بيع أسهمه في الدوري الجديد لتفادي أي تعارض مع شريكه التاريخي، مؤكداً استمراره كرياضي مدعوم مدى الحياة من شركة نايكي التي يتعاون معها منذ عام 2003.",
-        "en": "Sportswear giant Nike confirmed that NBA star LeBron James has divested his equity stake in the upcoming Futures Basketball League. The decision came after Nike raised concerns over James investing in a competitor to its own youth basketball program, following the company's abrupt termination of a lifetime endorsement deal with Kevin Durant. James clarified in a social media post that he instructed his team to sell his shares to avoid any conflict with Nike, confirming he remains a lifetime Nike athlete after partnering with the brand since 2003. Industry reports noted that Nike had previously held discussions regarding potential contract repercussions.",
-        "fr": "L'équipementier sportif Nike a confirmé que la star de la NBA LeBron James s'est retirée de son capital dans une nouvelle ligue de basketball pour jeunes. Cette décision intervient après que Nike a exprimé des inquiétudes concernant cet investissement concurrent de son propre programme, quelques jours seulement après la fin du contrat de Kevin Durant. James a précisé sur les réseaux sociaux avoir vendu ses parts pour éviter tout conflit avec Nike, tout en confirmant qu'il demeure un athlète sous contrat à vie avec la marque. Des sources industrielles avaient auparavant rapporté des discussions tendues entre la firme et le joueur."
-      }
-    },
-    {
-      "term": "إسرائيل",
-      "countries": [
-        "DZ",
-        "IQ"
-      ],
-      "category": "world",
-      "news": "https://www.aljazeera.net/news/2026/12/24/%D8%A8%D8%B9%D8%AF-%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD%D8%A7%D8%AA-%D8%AA%D8%B1%D9%85%D8%A8-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8%D8%A7%D8%AA-%D8%AA%D9%83%D8%B4%D9%81-%D8%B4%D8%B1%D9%88%D8%B7",
-      "why": {
-        "ar": "كشفت تقارير إسرائيلية عن مباحثات أمنية لبحث شروط الانسحاب من أراض سورية محتلة مقابل ضمانات وترتيبات أمنية.",
-        "en": "Israeli reports revealed security discussions regarding potential withdrawal conditions from occupied Syrian territory in exchange for security guarantees.",
-        "fr": "Des rapports israéliens ont révélé des discussions sécuritaires sur les conditions d'un retrait potentiel de territoires syriens occupés en échange de garanties."
-      },
-      "summary": {
-        "ar": "كشفت وسائل إعلام إسرائيلية أن المؤسسة الأمنية تبحث إمكانية الانسحاب من مناطق سورية محتلة بشرط الحصول على ترتيبات أمنية وضمانات أمريكية، وذلك في أعقاب لقاء جمع الرئيس الأمريكي دونالد ترمب برئيس الوزراء الإسرائيلي غادي آيزنكوت في فلوريدا. ونقلت الصحف عن مسؤولين محليين وعسكريين تأكيدهم على رفض العودة إلى عقيدة ما قبل حرب أكتوبر وتشديدهم على حماية أمن إسرائيل، وسط مخاوف من إعادة تسليح الجيش السوري وانتشار قوات جنوب دمشق. وتأتي هذه التطورات وسط تصريحات أمريكية مرنة بشأن إعادة أراضي لسوريا كجزء من اتفاق سلام إقليمي شامل، يقابلها تحفظات إسرائيلية صارمة حيال المنطقة العازلة.",
-        "en": "Israeli media outlets reported that the country's security establishment is evaluating the possibility of withdrawing from occupied Syrian territory in exchange for security arrangements and US guarantees. This follows a meeting in Florida between US President Donald Trump and Israeli Prime Minister Gadi Eisenkot, where Trump expressed optimism about territorial returns as part of a regional deal. However, local Israeli officials voiced strong opposition, stressing the need to protect national security and expressing deep concern over Syrian military deployments south of Damascus. The discussions highlight ongoing diplomatic friction between Washington's push for agreements and Israel's strict security demands.",
-        "fr": "Des médias israéliens ont rapporté que l'appareil sécuritaire évalue la possibilité de se retirer de territoires syriens occupés en contrepartie d'arrangements de sécurité et de garanties américaines. Cette démarche fait suite à une rencontre en Floride entre le président américain Donald Trump et le Premier ministre israélien Gadi Eisenkot, au cours de laquelle Trump a évoqué de possibles restitutions territoriales. Cependant, des responsables israéliens ont exprimé de fortes réserves, insistant sur la protection de la sécurité nationale face aux déploiements militaires syriens au sud de Damas. Ces pourparlers illustrent les divergences entre les ambitions diplomatiques de Washington et les exigences sécuritaires d'Israël."
-      }
-    },
-    {
-      "term": "uber",
-      "countries": [
-        "DE",
-        "ES"
-      ],
-      "category": "world",
-      "news": "https://www.sportschau.de/fussball/bundesliga/die-neue-konstellation-im-keller,abstiegskampf-mit-zwei-klaren-verlierern-vor-dem-jahreswechsel-100.html",
-      "why": {
-        "ar": "حُكم على سائق تابع لشركة أوبر في جنوب كاليفورنيا بالسجن لمؤاخذته باغتصاب راكبة كانت في حالة سكر.",
-        "en": "A Southern California Uber driver was sentenced to prison after being convicted of raping an intoxicated passenger.",
-        "fr": "Un chauffeur Uber du sud de la Californie a été condamné à une peine de prison après avoir été reconnu coupable du viol d'une passagère en état d'ivresse."
-      },
-      "summary": {
-        "ar": "أصدرت محكمة أمريكية حكماً بالسجن بحق سائق يعمل لصالح شركة التوصيل «أوبر» في جنوب كاليفورنيا، وذلك إثر إدانته باغتصاب راكبة كانت تحت تأثير الكحول بعد توصيلها. وأظهرت التحقيقات القضائية أن السائق استغل حالة الضحية وعدم قدرتها على المقاومة لارتكاب جريمته، مما دفع السلطات القضائية إلى توقيع عقوبة قاسية بحقه. وأثار الحادث ردود فعل واسعة حول قضايا الأمان في خدمات النقل التشاركي، وسط مطالبات مستمرة من المستخدمين بتشديد الإجراءات الأمنية وفحص السجلات الجنائية للسائقين بشكل دوري لحماية الركاب.",
-        "en": "A court in Southern California sentenced an Uber driver to a term in prison after he was convicted of raping an intoxicated passenger following a ride. Court documents and investigative findings revealed that the driver took advantage of the victim's incapacitated state to commit the assault. The case sparked renewed scrutiny regarding safety measures within ride-hailing platforms, with advocates and users calling for stricter background checks and enhanced protective features to ensure passenger safety during trips.",
-        "fr": "Un tribunal du sud de la Californie a condamné un chauffeur Uber à une peine de prison ferme après l'avoir reconnu coupable du viol d'une passagère en état d'ivresse. L'enquête a établi que le conducteur avait profité de l'état d'affaiblissement de la victime pour commettre l'agression. Cette affaire a ravivé les inquiétudes concernant la sécurité au sein des applications de transport partagé, incitant à des appels répétés en faveur de vérifications d'antécédents plus strictes pour protéger les usagers."
-      }
-    },
-    {
-      "term": "マイナポータル",
-      "countries": [
-        "JP"
-      ],
-      "category": "tech",
-      "news": "https://news.yahoo.co.jp/pickup/6607560",
-      "why": {
-        "ar": "أعلنت السلطات اليابانية عن احتمال تسرب معلومات شخصية تخص نحو 300 ألف مواطن من النظام المرتبط ببوابة الخدمات الرقمية.",
-        "en": "Japanese authorities announced that personal data concerning roughly 300,000 citizens may have leaked from systems linked to the digital portal.",
-        "fr": "Les autorités japonaises ont annoncé que des données personnelles concernant environ 300 000 citoyens auraient pu fuiter du système lié au portail numérique."
-      },
-      "summary": {
-        "ar": "صرح وزير الشؤون الرقمية الياباني توموهارو فوروكاوا خلال مؤتمر صحفي أعقب جلسة لمجلس الوزراء أن النظام المرتبط ببوابة الخدمات الإدارية الإلكترونية «ماينا بورتال» تعرض لعملية دخول غير autorisée. وأوضح الوزير أن التحقيقات الأولية تشير إلى احتمالية تسرب معلومات شخصية تخص نحو 300 ألف شخص، من بينها أجزاء تتضمن أرقام التعريف الفردية «ماي نمبر». وأثارت هذه الحادثة قلقاً واسعاً بشأن أمن البيانات الحكومية الرقمية، مما دفع الوزارة إلى فتح تحقيق عاجل لاحتواء الثغرات وتأمين الأنظمة الإلكترونية لمنع تكرار الاختراقات.",
-        "en": "Japanese Digital Minister Tomoharu Furukawa revealed during a post-cabinet press conference that systems related to the administrative online portal 'Myna Portal' experienced unauthorized access. The minister stated that personal information belonging to approximately 300,000 individuals may have been compromised, with leaked data including certain individual My Number identification details. The security breach triggered widespread concern regarding government digital data protection, prompting officials to launch an urgent investigation to address system vulnerabilities and prevent further leaks.",
-        "fr": "Le ministre japonais du Numérique, Tomoharu Furukawa, a déclaré lors d'une conférence de presse que le système lié au portail de services administratifs « Myna Portal » a subi un accès non autorisé. Le ministre a précisé que des informations personnelles concernant environ 300 000 personnes pourraient avoir fui, incluant certaines données d'identification numérique. Cet incident a soulevé de vives inquiétudes quant à la sécurité des données publiques, incitant les autorités à ouvrir une enquête urgente pour colmater les failles et sécuriser les plateformes en ligne."
-      }
-    },
-    {
-      "term": "canada cash",
-      "countries": [
+        "BR",
         "CA"
       ],
-      "category": "business",
-      "news": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
+      "category": "culture",
+      "news": "https://www.yahoo.com/entertainment/music/new-albums/articles/frank-ocean-fuels-christmas-release-012140790.html",
       "why": {
-        "ar": "شهدت بعض البنوك الكندية نقصاً مؤقتاً في السيولة النقدية وزيادة في الطلب على الأوراق المالية بعد توصيات حكومية بالاحتفاظ بالطوارئ.",
-        "en": "Some Canadian banks experienced temporary cash shortages and surging demand following government advisories to keep emergency funds on hand.",
-        "fr": "Certaines banques canadiennes ont connu des pénuries temporaires de liquidités et une demande accrue après des recommandations gouvernementales."
+        "ar": "أثار المغني الأمريكي فرانك أوشن تكهنات واسعة بين معجبيه حول قرب إصداره لفني جديد بعد منشور غامض على إنستغرام.",
+        "en": "American singer Frank Ocean fueled widespread speculation among fans regarding a long-awaited musical return after sharing a cryptic Instagram post.",
+        "fr": "Le chanteur américain Frank Ocean a relancé les spéculations de ses fans quant à un retour musical très attendu en publiant un message énigmatique sur Instagram."
       },
       "summary": {
-        "ar": "شهدت عدة مصارف ومؤسسات مالية في كندا نقصاً مؤقتاً في الأوراق النقدية وزيادة ملحوظة في طوابير سحب الأموال من أجهزة الصراف الآلي. وجاءت هذه الأزمة المصغرة في أعقاب توصيات أصدرتها الحكومة الفدرالية للمواطنين بالاحتفاظ بسيولة نقدية تكفي لتغطية النفقات الأساسية لمدة 72 ساعة تحسباً لأي طارئ سيبراني. وأكدت مجموعة «ديجاردان» المالية حدوث ارتفاع كبير في الطلب أدى إلى توقف مؤقت لبعض أجهزة الصراف في مقاطعة كيبيك قبل أن تتم تسارع معالجة المشكلة واستعادة الخدمات الطبيعية، وسط تساؤلات الخبراء حول جاهزية البنية التحتية المصرفية.",
-        "en": "Several banks and financial institutions across Canada experienced temporary cash shortages and surging withdrawal demands at automated teller machines. The localized crunch followed federal government advisories urging citizens to keep at least three days' worth of physical cash on hand to cover essentials in case of cyber disruptions. The Desjardins Group confirmed a spike in demand that temporarily halted cash availability at certain Quebec branches before services were fully restored. The episode prompted discussions among cybersecurity and financial experts regarding consumer preparedness and digital banking resilience.",
-        "fr": "Plusieurs banques et institutions financières au Canada ont fait face à des pénuries temporaires de liquidités et à une forte demande de retraits aux distributeurs automatiques. Cette situation fait suite aux recommandations du gouvernement fédéral incitant les citoyens à conserver des espèces pour couvrir leurs besoins essentiels pendant 72 heures en cas d'incident cybernétique. Le groupe Desjardins a confirmé une hausse de la demande ayant entraîné des interruptions temporaires dans certaines agences du Québec avant le rétablissement de la situation, suscitant des réflexions sur la résilience du système."
-      }
-    },
-    {
-      "term": "hacker",
-      "countries": [
-        "AU"
-      ],
-      "category": "tech",
-      "news": "https://www.abc.net.au/news/2026-12-24/supre-card-details-skimming-attack/107535746",
-      "why": {
-        "ar": "تعرض متجر «سوبري» للأزياء في أستراليا لاختراق سيبراني أدى إلى سرقة بيانات البطاقات الائتمانية لأكثر من 32 ألف زبون.",
-        "en": "Australian fashion brand Supré suffered a major cyberattack compromising the credit card details of more than 32,000 customers.",
-        "fr": "La marque de mode australienne Supré a subi une cyberattaque majeure compromettant les coordonnées bancaires de plus de 32 000 clients."
-      },
-      "summary": {
-        "ar": "كشفت تقارير أسترالية أن قراصنة معلوماتية نجحوا في سرقة تفاصيل البطاقات الائتمانية والبيانات الشخصية لأكثر من 32 ألف زبون لمتجر الأزياء الشهير «سوبري». وتم تنفيذ الهجوم السيبراني عبر زرع واجهة دفع مزيفة على الموقع الإلكتروني للمتجر استمرت في جمع البيانات سرا لأكثر من ستة أسابيع دون أن يتم اكتشافها منذ 10 نوفمبر وحتى عشية عيد الميلاد. وأكدت شركة الأمن السيبراني «دفولن» أن البرمجيات الخبيثة صُممت خصيصاً لإخفاء حقول الدفع الحقيقية وخداع المتسوقين، مما دفع الخبراء إلى حث المتضررين على مراقبة حساباتهم المصرفية واستبدال بطاقاتهم فوراً.",
-        "en": "Australian fashion retailer Supré confirmed that hackers compromised its online check-out system, potentially stealing the credit card and personal details of over 32,000 customers. Independent cybersecurity researchers discovered that a sophisticated card-skimming malware had been embedded in a fake payment window on the retailer's website, operating undetected from November 10 until Christmas Eve. Experts from cyber firm Dvuln verified that the malicious code specifically intercepted payment inputs, prompting warnings for affected shoppers to monitor their bank statements and request replacement cards immediately.",
-        "fr": "L'enseigne de mode australienne Supré a confirmé que des pirates informatiques avaient compromis son système de paiement en ligne, volant potentiellement les coordonnées bancaires de plus de 32 000 clients. Des chercheurs en cybersécurité ont découvert qu'un logiciel malveillant de type « skimming » était caché dans une fausse page de paiement sur le site web de la marque, opérant sans être détecté depuis le 10 novembre jusqu'à la veille de Noël. Les experts ont invité les clients concernés à surveiller leurs relevés bancaires et à demander de nouvelles cartes."
-      }
-    },
-    {
-      "term": "عيد الميلاد",
-      "countries": [
-        "IQ"
-      ],
-      "category": "world",
-      "news": "https://www.kurdistan24.net/ar/story/962637/%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%AA%D8%B5%D9%85%D8%AF-%D9%86%D8%B3%D8%A8%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AE%D8%B1%D9%82%D9%87%D8%A7-%D9%88%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%D9%87%D8%A7",
-      "why": {
-        "ar": "صمدت هدنة عيد الميلاد المؤقتة في أوكرانيا بشكل نسبى وسط تبادل الاتهامات بوقوع خروقات ميدانية ودعوات لتمديدها.",
-        "en": "A temporary Christmas truce largely held in Ukraine amid mutual accusations of frontline violations and calls for its extension.",
-        "fr": "Une trêve de Noël temporaire a globalement tenu en Ukraine malgré des accusations mutuelles de violations sur la ligne de front et des appels à sa prolongation."
-      },
-      "summary": {
-        "ar": "أعلن رئيسا أوكرانيا وروسيا عن صمود هدنة عيد الميلاد المؤقتة إلى حد كبير على خطوط المواجهة، رغم تبادل الطرفين الاتهامات بارتكاب عشرات الخروقات الميدانية. وجاءت التهدئة ضمن اتفاق توسطت فيه الولايات المتحدة يشمل ثلاث هدن قصيرة الأمد خلال موسم الأعياد وتمتد حتى مطلع يناير. وأكد الرئيس الأوكراني فولوديمير زيلينسكي غياب الضربات الصواريخية الكبرى، داعياً إلى جانب الحلفاء الأوروبيين لتمديد الهدنة لأسبوعين كاملين، بينما أشار نظيره الروسي فلاديمير بوتين إلى رصد انتهاكات طفيفة لا تؤثر جوهرياً على مسار الوقف المؤقت لإطلاق النار.",
-        "en": "The presidents of Ukraine and Russia confirmed that a temporary Christmas truce largely held across frontline positions, despite mutual accusations of numerous field violations. The ceasefire is part of a US-brokered agreement encompassing three short holiday truces extending into early January. Ukrainian President Volodymyr Zelensky noted the absence of major missile strikes and joined European allies in calling for a two-week extension of the pause, while Russian President Vladimir Putin stated that minor infractions had been recorded without significantly disrupting the overall cessation of hostilities.",
-        "fr": "Les présidents de l'Ukraine et de la Russie ont confirmé qu'une trêve de Noël temporaire a globalement tenu sur la ligne de front, malgré des accusations mutuelles de violations. Ce cessez-le-feu s'inscrit dans le cadre d'un accord parrainé par les États-Unis prévoyant trois trêves de courte durée pendant les fêtes. Le président ukrainien Volodymyr Zelensky a souligné l'absence de frappes de missiles majeures et a demandé, avec ses alliés européens, une prolongation de deux semaines, tandis que Vladimir Putin a fait état d'infractions mineures n'altérant pas globalement l'accord."
+        "ar": "نشر المغني الأمريكي فرانك أوشن صورة لشتلة ورود تحمل لافتة كتب عليها \"تذكرني\" على حسابه في إنستغرام، مما أثار موجة جديدة من الشائعات حول احتمال إصداره الفني الوشيك. وتزامن منشور أوشن مع تداول تقارير غير مؤكدة تتحدث عن اعتزامه إطلاق ألبوم جديد وفلم مرافق له في يوم عيد الميلاد. وتضمنت الشائعات المستمرة منذ عام 2022 مزاعم عن تعاون محتمل مع شركة الإنتاج \"إيه 24\"، بالإضافة إلى إدراج دور سينما لعروض سرية مرتبطة بمشاريع غامضة. ورغم ترجيح بعض الحسابات المهتمة بالفن طرح الألبوم حصرياً عبر منصة أبل ميوزك مع تعاونات نسائية بارزة، إلا أن أوشن أو الشركة لم يصدروا أي تأكيد رسمي بشأن هذه الأنباء.",
+        "en": "American singer Frank Ocean sparked renewed speculation among his fan base about a potential long-awaited comeback after sharing a photo of a rose bush with a \"Remember Me\" sign on his Instagram Stories. The timing of the post coincided with viral rumors claiming that Ocean might surprise fans with a new album and an accompanying feature-length film on Christmas Day. Rumors regarding a visual project in collaboration with production company A24 have circulated since 2022, fueled further by unverified theater listings and social media claims about exclusive distribution via Apple Music. Neither the singer nor representatives from Apple have issued any official confirmation or comment regarding the alleged 16-track release.",
+        "fr": "Le chanteur américain Frank Ocean a ravivé les spéculations de ses fans sur un retour discographique imminent en partageant la photo d'un rosier orné d'un écriteau « Remember Me » sur ses réseaux sociaux. La publication est intervenue en pleine circulation de rumeurs affirmant que l'artiste s'apprêterait à sortir un nouvel album accompagné d'un film pour le jour de Noël. Des bruits de couloir concernant un projet cinématographique avec la société A24 persistent depuis 2022, alimentés par des annonces de salles de cinéma et des publications en ligne évoquant une sortie exclusive sur Apple Music. Ni le chanteur ni les plateformes concernées n'ont confirmé ces informations."
       }
     },
     {
@@ -270,71 +123,197 @@
       "countries": [
         "BR"
       ],
-      "category": "culture",
+      "category": "world",
       "news": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
       "why": {
-        "ar": "ترأس البابا ليو الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بالفاتيكان.",
-        "en": "Pope Leo XIV presided over the traditional midnight Christmas Eve Mass at St. Peter's Basilica in the Vatican.",
-        "fr": "Le pape Léon XIV a présidé la messe traditionnelle de minuit de la veille de Noël à la basilique Saint-Pierre au Vatican."
+        "ar": "ترأس البابا ليو الرابع عشر قداس منتصف الليل التقليدي في كاتدرائية القديس بطرس بالفاتيكان داعياً إلى السلام ومعالجة جراحات البشرية.",
+        "en": "Pope Leo XIV presided over the traditional Christmas Eve Midnight Mass at St. Peter's Basilica in the Vatican, calling for peace and healing for humanity.",
+        "fr": "Le pape Léon XIV a présidé la messe traditionnelle de minuit de la veille de Noël à la basilique Saint-Pierre au Vatican, appelant à la paix et à la guérison de l'humanité."
       },
       "summary": {
-        "ar": "ترأس البابا ليو الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بالفاتيكان، وسط حضور جمع غفير من المؤمنين. واستحضر الحبر الأعظم خلال عظته رمزية رعاة بيت لحم، داعياً الملايين من أتباع الكنيسة الكاثوليكية حول العالم إلى التخلي عن كل ما يعيقهم عن سماع صوت الله وخدمة الإنسانية الجريحة والمهمشة. ومن المقرر أن يترأس البابا قداساً إضافياً ويلقي رسالة عيد الميلاد السنوية ويعطي بركة «المدينة والعالم» الشهيرة من شرفة الكاتدرائية.",
-        "en": "Pope Leo XIV presided over the traditional midnight Christmas Eve Mass inside St. Peter's Basilica at the Vatican, addressing a large gathering of the faithful. During his homily, the pontiff drew inspiration from the shepherds of Bethlehem, urging millions of Catholics worldwide to set aside distractions and dedicate themselves to serving humanity, particularly where people are wounded and marginalized. The Pope is scheduled to celebrate another service and deliver his traditional Christmas message followed by the Urbi et Orbi blessing from St. Peter's balcony.",
-        "fr": "Le pape Léon XIV a présidé la messe traditionnelle de minuit de la veille de Noël dans la basilique Saint-Pierre au Vatican, devant une foule de fidèles. Dans son homélie, le souverain pontife s'est inspiré des bergers de Bethléem, appelant les fidèles à écarter les obstacles pour écouter la voix de Dieu et se consacrer au service des plus vulnérables. Le pape doit également célébrer un autre office et prononcer son message de Noël traditionnel suivi de la bénédiction Urbi et Orbi depuis le balcon de la basilique."
+        "ar": "ترأس البابا ليو الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد المجيد في كاتدرائية القديس بطرس بدولة الفاتيكان للعام الثاني على التوالي. ودعا الحبر الأعظم في عظته الملايين من الكاثوليك حول العالم إلى الاقتداء برعاة بيت لحم، والتخلي عن العراقيل التي تمنعهم من سماع صوت الله والانخراط في خدمة القريب، لاسيما في الأماكن التي تتعرض فيها الإنسانية للجرح والاضطهاد. وأعرب البابا عن أمله في انتشار سلام عيد الميلاد في عالم اثقلته الصراعات والنزاعات الإقليمية، على أن يلقي رسالة وعظة أخرى تليها مباركة مدينة روم و العالم في اليوم التالي.",
+        "en": "Pope Leo XIV presided over the traditional Christmas Eve Midnight Mass at St. Peter's Basilica in the Vatican for the second consecutive year. During his homily, the pontiff addressed the faithful, urging them to imitate the shepherds of Bethlehem and set aside anything hindering them from heeding the voice of God in order to serve humanity, especially where it is wounded and humiliated. The head of the global Catholic Church prayed for the peace of Christmas to spread across a world gripped by regional conflicts and tensions. The Christmas celebrations continue with a subsequent mass and the traditional Urbi et Orbi message and blessing delivered from Rome.",
+        "fr": "Le pape Léon XIV a présidé la messe traditionnelle de minuit de la veille de Noël en la basilique Saint-Pierre au Vatican pour la deuxième année consécutive. Dans son homélie, le souverain pontife a exhorté les fidèles à imiter les bergers de Bethléem et à écarter les obstacles qui les empêchent d'entendre la voix de Dieu afin de se consacrer au service du prochain, en particulier là où l'humanité est meurtrie et humiliée. Le chef de l'Église catholique a également prié pour que la paix de Noël se répande à travers le monde, marqué par de vives tensions géopolitiques. Les célébrations se poursuivent avec une messe matinale et le message de Noël traditionnel suivi de la bénédiction Urbi et Orbi."
       }
     },
     {
-      "term": "bbc news",
+      "term": "hacker",
+      "countries": [
+        "AU"
+      ],
+      "category": "business",
+      "news": "https://www.smh.com.au/business/companies/customer-card-details-exposed-in-cyberattack-on-popular-fashion-label-20261225-p61ory.html",
+      "why": {
+        "ar": "تعرضت سلسلة متاجر الأزياء الأسترالية الشهيرة سوبری لاختراق إلكتروني أسفر عن احتمال سرقة بيانات بطاقات الائتمان والمعلومات الشخصية لعشرات الآلاف من العملاء.",
+        "en": "Popular Australian fashion retailer Supré suffered a cyberattack that may have compromised the payment card and personal details of tens of thousands of customers.",
+        "fr": "La célèbre chaîne de mode australienne Supré a subi une cyberattaque ayant potentiellement compromis les données bancaires et personnelles de dizaines de milliers de clients."
+      },
+      "summary": {
+        "ar": "أعلنت شركة الأزياء النسائية الأسترالية \"سوبْري\" عن تعرضها لهجوم سيبراني استهدف خدمة تحليلات تابعة لجهة خارجية مرتبطة بموقعها الإلكتروني. وأسفر الاختراق، الذي اكتشفته الشركة، عن احتمال تمكن المخترقين من الاستيلاء على بيانات الدفع بالبطاقات الائتمانية والمعلومات الشخصية لـ 32,462 عميلاً ممن أجروا عمليات شراء عبر الإنترنت منذ العاشر من نوفمبر. وقدمت الشركة اعتذارها للعملاء المتضررين عبر إشعارات مباشرة، مؤكدة أنها قامت بتعطيل الخدمة المخترقة فور اكتشاف الثغرة. كما أكد خبراء الأمن السيبراني الداخليون والمستقلون أن الموقع بات يعمل بشكل آمن قبيل انطلاق موسم التخفيضات الكبرى، وتم إبلاغ السلطات الرسمية الأسترالية المختصة بالواقعة.",
+        "en": "Australian women's fashion retailer Supré issued an apology after discovering that hackers breached an external website analytics service, potentially compromising the payment card and personal information of tens of thousands of shoppers. The cyberattack affected customers who placed online orders dating back to November 10, with notifications sent directly to 32,462 impacted individuals. Supré stated that the compromised analytics service was disabled immediately upon detecting the breach, and both internal and independent cybersecurity specialists verified the site was operating securely ahead of major upcoming holiday sales. The company also formally notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre.",
+        "fr": "L'enseigne de mode féminine australienne Supré a présenté ses excuses après avoir découvert qu'un service d'analyse web externe avait été piraté, exposant potentiellement les données de cartes bancaires et les informations personnelles de dizaines de milliers de clients. L'incident a touché les acheteurs ayant passé des commandes en ligne depuis le 10 novembre, touchant environ 32 462 personnes qui ont été directement informées. La marque a indiqué que le prestataire en question avait été désactivé dès la découverte de l'attaque et que des experts en cybersécurité avaient certifié la sécurité du site avant les soldes de fin d'année. Les autorités réglementaires et de cybersécurité australiennes ont été tenues informées de l'incident."
+      }
+    },
+    {
+      "term": "qui a gagné les 12 coups de noël 2026",
       "countries": [
         "FR"
       ],
-      "category": "world",
-      "news": "https://www.bbc.com/news/articles/crn44yd9q1d5o",
+      "category": "culture",
+      "news": "https://www.programme-tv.net/news/tv/412914-les-12-coups-de-noel-2026-qui-a-gagne-le-prime-de-jean-luc-reichmann-sur-tf1/",
       "why": {
-        "ar": "تثير تصريحات رئيسة وزراء بنغلاديش السابقة الشيخ حسينة بشأن عودتها الوشيكة انقسامات حادة وسط تحذيرات أمنية باعتقالها.",
-        "en": "Former Bangladeshi Prime Minister Sheikh Hasina's announcement of her impending return is sparking fierce divisions and arrest warnings.",
-        "fr": "L'annonce du retour imminent de l'ancienne Première ministre bangladaise Sheikh Hasina suscite de vives divisions et des avertissements d'arrestation."
+        "ar": "بث قناة تي إف 1 الفرنسية سهرتها الخاصة لعيد الميلاد ضمن برنامج المسابقات الشهير \"Les 12 coups de midi\" بمشاركة نخبة من أبطال البرنامج.",
+        "en": "French television channel TF1 broadcasted its traditional Christmas prime-time special of the popular gameshow \"Les 12 coups de midi\" featuring top champions.",
+        "fr": "La chaîne de télévision française TF1 a diffusé sa traditionnelle émission spéciale de fin d'année du jeu télévisé à succès « Les 12 coups de midi » avec ses plus grands maîtres."
       },
       "summary": {
-        "ar": "أعلنت رئيسة وزراء بنغلاديش السابقة الشيخ حسينة عن نيتها العودة إلى البلاد بين 25 و27 ديسمبر، رغم مواجهتها حكماً بالإعدام على خلفية قمع الاحتجاجات الدموية في عام 2024. وحذرت السلطات في دكا من أنها ستُعتقل فور وصولها، مما أثار حالة من الانقسام الحاد بين مؤيديها الذين يترقبون وصولها بحذر ومعارضيها المطالبين بمحاكمتها وتنفيذ العقوبة. وكانت حسينة البالغة من العمر 79 عاماً قد فرت إلى الهند إثر الانتفاضة الطلابية التي أطاحت بحكومتها في أغسطس 2024، وسط توقعات باضطرابات واسعة في حال اتمت رحلة عودتها.",
-        "en": "Former Bangladeshi Prime Minister Sheikh Hasina announced her intention to return to the country between December 25 and 27, despite facing a death sentence over a deadly 2024 protest crackdown. Authorities in Dhaka warned she would be arrested upon arrival, deeply dividing public opinion between loyal supporters anticipating her return and opponents demanding her execution. The 79-year-old former leader fled to India following a student-led mass uprising that toppled her government in August 2024, raising widespread security concerns over potential unrest if she follows through with her travel plans.",
-        "fr": "L'ancienne Première ministre bangladaise Sheikh Hasina a annoncé son intention de rentrer dans le pays entre le 25 et le 27 décembre, malgré une condamnation à mort liée à la répression des manifestations de 2024. Les autorités de Dacca ont averti qu'elle serait arrêtée dès son arrivée, provoquant de profondes divisions entre ses partisans et ses opposants. Âgée de 79 ans, elle avait fui en Inde après le soulèvement mené par des étudiants qui avait renversé son gouvernement en août 2024, faisant craindre des troubles majeurs en cas de concrétisation de son retour."
+        "ar": "نظمت قناة \"تي إف 1\" الفرنسية سهرتها التلفزيونية الاحتفالية الخاصة عشية عيد الميلاد، والتي قدمها الإعلامي جان لوك ريشمان ضمن نسخة خاصة من برنامجه الشهير \"Les 12 coups de midi\". وشهدت هذه السهرة منافسة كبرى جمعت بين أربعة من أبرز أبطال اللعبة التاريخيين وهم إميلين، وسيباستيان، وكزافييه، وسيباستيان في مواجهة تترقبها الجماهير بشغف. وتنافس الأبطال رفقة شخصيات فنية ومعروفة في فرق مشتركة، حيث شكل إميلين ثنائياً مع الممثلة ليتيسيا ميلو، بينما تعاون بقية الأبطال مع مغنّين ومشاهير وسط أجواء احتفالية اتسمت بالندية والإثارة على شاشة القناة.",
+        "en": "French broadcaster TF1 aired its traditional Christmas prime-time special edition of the hit daily game show \"Les 12 coups de midi,\" hosted by Jean-Luc Reichmann. The festive holiday special brought together four of the program's most iconic former champions—Émilien, Cyprien, Xavier, and Sébastien—for a highly anticipated showdown on Christmas Eve. The master contestants teamed up with various celebrities and artists, including actress Laëtitia Milot and rapper Soprano, to compete through rounds of trivia in a festive Parisian-themed setting, thrilling loyal viewers of the long-running television show.",
+        "fr": "La chaîne française TF1 a diffusé sa traditionnelle soirée spéciale de Noël de l'émission de jeux quotidienne « Les 12 coups de midi », présentée par Jean-Luc Reichmann. Cette édition de prime time a réuni quatre des plus grands maîtres de midi de l'histoire du jeu, à savoir Émilien, Cyprien, Xavier et Sébastien, pour une confrontation très attendue par les téléspectateurs la veille de Noël. Les champions ont fait équipe avec des personnalités du monde artistique et de la télévision, telles que l'actrice Laëtitia Milot ou le rappeur Soprano, lors d'une compétition placée sous le signe du divertissement festif."
       }
     },
     {
-      "term": "natasha akpoti-uduaghan interrogated efcc",
+      "term": "astrologie",
       "countries": [
-        "NG"
+        "FR"
       ],
-      "category": "world",
-      "news": "https://www.premiumtimesng.com/news/top-news/934587-efcc-quizzes-senator-natasha-akpoti-uduaghan-for-alleged-money-laundering.html",
+      "category": "culture",
+      "news": "https://www.noovomoi.ca/horoscope/traditionnel/article/voici-les-3-signes-astrologiques-les-plus-chanceux-du-24-decembre-2026/",
       "why": {
-        "ar": "خضعت السناتور النيجيرية ناتاشا أكپوتي-أودواغان للتحقيق من قبل هيئة مكافحة الجرائم المالية بشأن شبهات غسيل أموال.",
-        "en": "Nigerian Senator Natasha Akpoti-Uduaghan was interrogated by the Economic and Financial Crimes Commission over alleged money laundering.",
-        "fr": "La sénatrice nigériane Natasha Akpoti-Uduaghan a été interrogée par la commission de lutte contre les crimes économiques et financiers pour blanchiment d'argent présumé."
+        "ar": "شهدت التوقعات الفلكية اهتماماً واسعاً مع صدور قراءات الأبراج ليوم 24 ديسمبر 2026 والتي أشارت إلى تأثيرات إيجابية لبعض الأبراج.",
+        "en": "Astrological forecasts drew attention with daily horoscope readings for December 24, 2026, highlighting favorable celestial influences for several zodiac signs.",
+        "fr": ""
       },
       "summary": {
-        "ar": "خضعت السناتور النيجيرية ناتاشا أكپوتي-أودواغان لجولة استجواب مكثفة من قبل هيئة مكافحة الجرائم المالية واختلاس الأموال (EFCC) على خلفية مزاعم تتعلق بغسيل الأموال. وأثارت التحقيقات مع البرلمانية البارزة حالة من التوتر والترقب السياسي في البلاد، وسط اهتمام إعلامي واسع بتفاصيل الاتحادات المالية الموجهة ضدها. ولم تصدر الهيئة الرقابية بياناً تفصيلياً نهائياً بشأن ما إذا كانت القضية ستتطور إلى توجيه اتهامات رسمية أمام القضاء أو الإفراج عنها بكفالة، بينما يتابع أنصارها ومنافسوها التطورات عن قُرب.",
-        "en": "Nigerian Senator Natasha Akpoti-Uduaghan was questioned by the Economic and Financial Crimes Commission (EFCC) in connection with alleged money laundering. The interrogation of the prominent lawmaker generated considerable political tension and widespread media attention across the country. The anti-corruption agency has yet to release a comprehensive final statement regarding whether formal charges will be filed or if administrative bail will be granted, while supporters and political observers closely monitor the ongoing legal proceedings.",
-        "fr": "La sénatrice nigériane Natasha Akpoti-Uduaghan a été soumise à des interrogatoires par la commission de lutte contre les crimes économiques et financiers (EFCC) concernant des soupçons de blanchiment d'argent. Cette convocation de la parlementaire a provoqué des tensions politiques et un important écho médiatique dans le pays. L'agence anticorruption n'a pas encore communiqué de détails définitifs sur d'éventuelles poursuites judiciaires formelles, tandis que l'évolution de l'affaire est suivie de près par l'opinion publique."
+        "ar": "سلطت التوقعات الفلكية اليومية الضوء على الأجواء الإيجابية التي رافقت بعض مواليد الأبراج عشية عيد الميلاد لعام 2026. وبحسب قراءات الخبراء، تميزت ليالي العيد بتأثيرات فلكية داعمة لمواليد أبراج الدلو والحمل والوزراء المائيين والهوائيين، حيث أشارت التوقعات إلى احتمالية تلقي مكاسب مالية إضافية، وتحقيق نجاحات عاطفية ومهنية مفاجئة. وركزت التحليلات على الفرص المتاحة لتعزيز الروابط الأسرية والعائلية، إلى جانب توقعات إيجابية تمتد نحو العام الجديد 2027.",
+        "en": "Daily astrological forecasts for December 24, 2026, highlighted favorable celestial alignments bringing positive vibrations and unexpected surprises to several zodiac signs ahead of Christmas. According to astrologers, signs such as Aquarius, Aries, and Virgo experienced particularly auspicious influences, enjoying harmonious family reunions, unexpected financial inflows, and promising developments in personal and professional projects. The horoscopes emphasized moments of emotional connection and optimism as people looked forward to the holiday celebrations and the upcoming year.",
+        "fr": "Les prévisions astrologiques quotidiennes ont mis en avant les influences planétaires particulièrement favorables pour plusieurs signes du zodiaque à la veille de Noël 2026. Selon les analyses des astrologues, des signes tels que le Verseau, le Bélier et la Vierge ont bénéficié d'ondes positives propices aux retrouvailles familiales, aux rentrées d'argent inattendues ainsi qu'à la concrétisation de projets personnels et professionnels. Ces tendances astrologiques ont offert aux adeptes de l'horoscope des perspectives réjouissantes pour les fêtes de fin d'année et la transition vers 2027."
       }
     },
     {
-      "term": "furto",
+      "term": "begoña villacís",
       "countries": [
-        "IT"
+        "ES"
       ],
-      "category": "world",
-      "news": "https://www.foggiatoday.it/cronaca/foggia-furti-auto-via-nedo-nadi-viale-francia.html",
+      "category": "culture",
+      "news": "https://www.20minutos.es/nacional/alex-ramon-ironiza-con-gente-con-traje-congreso-sube-una-foto-grupal-erc-que-aparece-junto-un-rufian-trajeado_7077500_0.html",
       "why": {
-        "ar": "شهدت مدينة فودجا الإيطالية موجة سرقات سيارات مفاجئة عشية أعياد الميلاد طالت مركبات تحتوي على هدايا الأطفال.",
-        "en": "The Italian city of Foggia experienced a sudden wave of car thefts ahead of Christmas, targeting vehicles containing children's gifts.",
-        "fr": "La ville italienne de Foggia a connu une vague soudaine de vols de véhicules à la veille de Noël, ciblant des voitures contenant des cadeaux pour enfants."
+        "ar": "برزت السياسية الإسبانية بيغونيا فيلاثيس في تغطيات إعلامية متعددة شملت ظهورها في فعاليات الموضة واستعراض منزلها بمناسبة عيد الميلاد.",
+        "en": "Spanish politician Begoña Villacís featured in media coverage ranging from her festive holiday home decorations to appearances at fashion events.",
+        "fr": ""
       },
       "summary": {
-        "ar": "ضربت موجة مقلقة من سرقات السيارات مدينة فودجا الإيطالية في الأيام القليلة التي سبقت عيد الميلاد، حيث سُجلت سرقة ثلاث سيارات على الأقل خلال أقل من 48 ساعة. ووصفت وسائل إعلام محلية الحوادث بالمؤلمة بعد أن طالت السرقة سيارات عائلية كانت محملة بمقاعد الأطفال وهدايا عيد الميلاد المخصصة لهم والتي تم شراؤها حديثاً. وتحركت السلطات الأمنية واعتقلت بعض المشتبه بهم إثر حوادث مطاردة واصطدام، بينما جددت هذه السلسلة من الجرائم مخاوف السكان بشأن الأمن المحلي وتأمين الممتلكات الشخصية خلال فترة الأعياد.",
-        "en": "An alarming wave of car thefts struck the Italian city of Foggia in the days leading up to Christmas, with at least three vehicles stolen within a 48-hour window. Local reports highlighted the distressing nature of the incidents, as thieves targeted family cars containing newly purchased children's gifts and car seats. Law enforcement authorities intervened, arresting suspects following vehicle crashes and pursuits, while the crime spree renewed local residents' concerns over property security and public safety during the holiday festive season.",
-        "fr": "Une vague inquiétante de vols de voitures a frappé la ville italienne de Foggia à l'approche de Noël, avec au moins trois véhicules dérobés en l'espace de 48 heures. Les médias locaux ont souligné le caractère dramatique de ces vols, les criminels ayant ciblé des voitures familiales contenant des cadeaux de Noël tout juste achetés pour les enfants. Les forces de l'ordre sont interpellées pour renforcer la sécurité, ayant procédé à des arrestations à la suite de courses-poursuites, tandis que ces délits ont ravivé les craintes des habitants en matière de sécurité."
+        "ar": "تصدرت السياسية الإسبانية البارزة بيغونيا فيلاثيس واجهات الصحف والمجلات من خلال مشاركاتها المتنوعة في الفعاليات الاجتماعية والثقافية. واستعرضت فيلاثيس أجواء احتفالاتها المنزلية بعيد الميلاد، متضمنة زينة شجرة العيد والمدفأة الدافئة، بالتزامن مع حضورها حفلات لجوائز الموضة إلى جانب شخصيات عامة أخرى. وفي شأن سياسي متصل، شهد البرلمان الإسباني نقاشات ساخرة وتبادل تعليقات بشأن قواعد اللباس الرسمي بعد حضور أحد النواب الشباب بزي رياضي وسلسلة.",
+        "en": "Prominent Spanish politician Begoña Villacís attracted media attention through various public appearances and lifestyle features showcasing her cozy Christmas home decor, complete with a festive tree and fireplace, alongside her attendance at high-profile fashion awards. Meanwhile, parliamentary discussions in Spain also focused on clothing standards following a viral incident where a young regional lawmaker attended a congressional session wearing a tracksuit and chains, prompting humorous commentary and debates among politicians over dress codes in the lower house.",
+        "fr": "La femme politique espagnole Begoña Villacís a fait parler d'elle dans les médias à travers des reportages présentant sa décoration chaleureuse de Noël et ses apparitions remarquées lors d'événements de mode et de remises de prix. Parallèlement, l'actualité politique en Espagne a été marquée par des débats au Congrès concernant le code vestimentaire des parlementaires, après qu'un jeune député s'est présenté à l'hémicycle en survêtement, suscitant de nombreuses réactions et ironies parmi les représentants politiques."
+      }
+    },
+    {
+      "term": "kastamonu",
+      "countries": [
+        "TR"
+      ],
+      "category": "world",
+      "news": "https://www.diken.com.tr/resmi-gazetede-cok-sayida-atama-ve-gorevden-alma/",
+      "why": {
+        "ar": "أصدر الرئيس التركي رجب طيب أردوغان قرارات جديدة تضمنت تعيينات وإعفاءات واسعة في الإدارة المحلية والوظائف المركزية.",
+        "en": "Turkish President Recep Tayyip Erdogan issued decrees carrying numerous appointments and dismissals across central and local administrative bodies.",
+        "fr": "Le président turc Recep Tayyip Erdogan a émis de nouveaux décrets portant sur de nombreuses nominations et destitutions au sein des administrations locales et centrales."
+      },
+      "summary": {
+        "ar": "أصدر الرئيس التركي رجب طيب أردوغان حزمة قرارات جديدة نُشرت في الجريدة الرسمية، تضمنت تعيينات وإعفاءات واسعة شملت عدداً من المسؤولين في الإدارة المحلية، والمديريات المركزية التابعة لوزارة الداخلية، ورئاسة إدارة الكوارث والطوارئ \"آفاد\". وشملت التنقلات الإدارية تعيين نواب جدد للمدير العام لإدارة المقاطعات، ومديرين للمعلومات والتقنية، إضافة إلى تعيين قائمّقامين ورؤساء دوائر فرعية في عدة ولايات تركية تشمل قونية وأنطاليا وبالق أسير، وذلك في إطار إعادة هيكلة الإدارات الإقليمية.",
+        "en": "Turkish President Recep Tayyip Erdogan issued new decrees published in the Official Gazette, carrying numerous administrative appointments and removals across local government bodies, central units of the Ministry of the Interior, and the Disaster and Emergency Management Presidency. The reshuffle included appointing new deputy general directors for provincial administration, technology heads, and district governors across various Turkish provinces, including Konya, Antalya, and Balikesir, as part of routine structural adjustments within regional governance frameworks.",
+        "fr": "Le président turc Recep Tayyip Erdogan a signé de nouveaux décrets, publiés au Journal officiel, portant sur un vaste mouvement de nominations et de destitutions au sein des administrations locales, des services centraux du ministère de l'Intérieur et de la direction des situations d'urgence. Les modifications administratives incluent la désignation de nouveaux directeurs adjoints de l'administration provinciale et de responsables de district dans plusieurs provinces du pays, dont Konya et Antalya, dans le cadre de la gestion courante des structures administratives."
+      }
+    },
+    {
+      "term": "mohamed bin zayed al nahyan",
+      "countries": [
+        "AE"
+      ],
+      "category": "world",
+      "news": "https://www.khaleejtimes.com/uae/president-sheikh-mohamed-shares-christmas-greetings-2026",
+      "why": {
+        "ar": "قدم رئيس دولة الإمارات الشيخ محمد بن زايد آل نهيان تهانيه بمناسبة عيد الميلاد للمحتفلين في الدولة وحول العالم.",
+        "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan extended warm Christmas greetings to those celebrating in the UAE and globally.",
+        "fr": "Le président des Émirats arabes unis, Cheikh Mohamed ben Zayed Al Nahyan, a adressé ses vœux de Noël aux personnes célébrant l'événement aux EAU et dans le monde."
+      },
+      "summary": {
+        "ar": "وجه رئيس دولة الإمارات العربية المتحدة الشيخ محمد بن زايد آل نهيان تهاني بمناسبة عيد الميلاد إلى جميع المحتفلين بهذه المناسبة داخل الدولة وفي مختلف أنحاء العالم. وأعرب الشيخ محمد بن زايد في رسالته عن أمنياته بأن يحمل هذا الموسم السلام والازدهار والبركات للجميع ولأسرهم. ومن جانبه، شارك نائب رئيس الدولة الشيخ منصور بن زايد تهانياً مماثلة مؤكداً على أهمية قيم المحبة والتسامح والتعايش المشترك بين الشعوب. وتأتي هذه الاحتفالات وسط أجواء بهيجة عمت الكنائس والمراكز التجارية بالدولة بمشاركة واسعة من المقيمين المسيحيين.",
+        "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan extended his greetings to all those celebrating Christmas in the United Arab Emirates and globally. In his message, Sheikh Mohamed wished that the season would bring peace, prosperity, and blessings to individuals and their loved ones. UAE Vice President Sheikh Mansour bin Zayed also shared similar greetings, emphasizing the enduring values of goodwill, coexistence, and bringing people closer together. The festive period saw Christian expatriates and citizens participating in traditional Christmas Eve masses across various churches throughout the emirates amid a joyful holiday atmosphere.",
+        "fr": "Le président des Émirats arabes unis, Cheikh Mohamed ben Zayed Al Nahyan, a adressé ses vœux chaleureux à l'occasion de Noël à toutes les personnes célébrant cette fête aux EAU et à travers le monde. Il a exprimé le souhait que cette période apporte paix, prospérité et bénédictions à chacun et à ses proches. Le vice-président émirach, Cheikh Mansour ben Zayed, a également partagé des vœux similaires, soulignant l'importance de la coexistence et de la bienveillance. Ces célébrations se sont déroulées dans un climat de ferveur, avec la participation de nombreux résidents chrétiens aux messes de Noël dans tout le pays."
+      }
+    },
+    {
+      "term": "florence pugh",
+      "countries": [
+        "US"
+      ],
+      "category": "culture",
+      "news": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
+      "why": {
+        "ar": "كشفت تقارير فنية عن تفاصيل علاقة عاطفية تجمع الممثلة البريطانية فلورنس بيو بمواطنها الممثل فين كول.",
+        "en": "Entertainment reports shed light on British actress Florence Pugh's low-key romantic relationship with fellow British actor Finn Cole.",
+        "fr": "Des rapports médiatiques ont mis en lumière la relation amoureثة discrète entre l'actrice britannique Florence Pugh et l'acteur Finn Cole."
+      },
+      "summary": {
+        "ar": "أوضحت تقارير فنية حديثة تفاصيل العلاقة العاطفية التي تربط الممثلة البريطانية فلورنس بيو بمواطنها الممثل فين كول، نجم مسلسل \"بيكي بلايندرز\". ورغم رصد الثنائي معاً للمرة الأولى قبل عامين وإعلان ارتباطهما رسمياً عبر إنستغرام في وقت سابق من عام 2026، فقد حرص الثنائي على إبقاء تفاصيل حياتهما الخاصة بعيدة عن الأضواء الإعلامية. وفي حوار صحفي سابق، بررت بيو تفضيلها للخصوصية برغبتها في حماية استقرار علاقتها العاطفية وشعورها بالطمأنينة والأمان بعيداً عن صخب الشهرة، بعد علاقات سابقة جذبت اهتمام وسائل الإعلام.",
+        "en": "Recent entertainment profiles provided insight into British actress Florence Pugh's relatively private relationship with fellow British actor Finn Cole, best known for his role in Peaky Blinders. Although the couple first sparked dating rumors years prior and made their romance Instagram official earlier in 2026, they have largely maintained a low profile regarding their personal lives. In a recent interview, Pugh explained her preference for keeping the relationship understated, emphasizing that feeling secure, stable, and happy in private is exceptionally valuable in the public eye, following high-profile past relationships.",
+        "fr": "De récents rapports de presse ont donné des détails sur la relation amoureuse que l'actrice britannique Florence Pugh entretient discrètement avec l'acteur Finn Cole, connu pour son rôle dans Peaky Blinders. Bien que les rumeurs aient circulé depuis plusieurs années et que le couple ait officialisé sa relation sur Instagram, les deux acteurs ont veillé à préserver leur vie privée loin des projecteurs. Dans une récente interview, Pugh a expliqué ce choix en soulignant l'importance de la stabilité et de la sérénité au sein de leur couple face à la surexposition médiatique."
+      }
+    },
+    {
+      "term": "plesio",
+      "countries": [
+        "FR"
+      ],
+      "category": "business",
+      "news": "https://www.lsa-conso.fr/distributeurs-alimentaires/grande-distribution-daniel-kretinsky-va-detenir-plus-de-90-de-plesio-ex-groupe-casino-et-envisage-de-retirer-le-groupe-de-la-bourse.WBIJANTA4VAPFM3U4CPJCRRJRE.html",
+      "why": {
+        "ar": "يعتزم رجل الأعمال دانيال كريسيتينسكي الاستحواذ على أكثر من 90 بالمئة من مجموعة كازينو الفرنسية السابقة \"بلسيو\" مع دراسة شطبها من البورصة.",
+        "en": "Businessman Daniel Kretinsky plans to hold over 90% of the former Casino group, Plesio, and is considering delisting the company from the stock exchange.",
+        "fr": "L'homme d'affaires Daniel Kretinsky s'apprête à détenir plus de 90 % du groupe Plesio (ex-Casino) et envisage de retirer l'entreprise de la Bourse."
+      },
+      "summary": {
+        "ar": "أعلنت مجموعة التجزئة الفرنسية الكبرى \"بلسيو\"، المعروفة سابقاً باسم مجموعة كازينو، أن المستثمر دانيال كريسيتينسكي يستعد للاستحواذ على حصة تزيد عن 90 بالمئة من رأس مال الشركة. وفي إطار إعادة الهيكلة المالية الجارية، تدرس إدارة الشركة بجدية خيار شطب أسهم المجموعة من التداول في بورصة باريس عقب توقيع اتفاقيات الضمان والترتيبات مع الجهات الدائنة والمساهمين الرئيسيين، لطي صفحة الأزمات المالية السابقة التي عصفت بقطاع التجزئة الفرنسي.",
+        "en": "French retail group Plesio, formerly known as the Casino group, announced that businessman Daniel Kretinsky is poised to hold a stake exceeding 90% of the company following ongoing financial restructuring agreements. As part of the transition, the group's leadership is actively considering withdrawing the company from the stock exchange. The corporate moves follow extensive negotiations regarding lock-up agreements with financial creditors and investors aimed at stabilizing the large retailer's long-term operations after previous debt challenges.",
+        "fr": "Le groupe de grande distribution Plesio, anciennement connu sous le nom de groupe Casino, a annoncé que l'homme d'affaires Daniel Kretinsky s'apprête à détenir plus de 90 % du capital de l'entreprise à l'issue de la restructuration financière. Dans ce contexte, la direction envisage sérieusement de retirer le groupe de la cote boursière parisienne. Cette décision intervient après la finalisation des accords de verrouillage négociés avec les créanciers et les investisseurs afin d'assurer la pérennité financière de l'entreprise de distribution."
+      }
+    },
+    {
+      "term": "stock market today",
+      "countries": [
+        "GB"
+      ],
+      "category": "business",
+      "news": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
+      "why": {
+        "ar": "أغلقت الأسهم الأمريكية على ارتفاع في جلسة تداول قصيرة، معززة الآمال باستمرار موجة صعود بابا نويل الموسمية في أواخر العام.",
+        "en": "U.S. stocks closed higher in a shortened trading session, fueling investors' hopes for a seasonal year-end Santa Claus rally.",
+        "fr": "Les actions américaines ont clôturé en hausse lors d'une séance écourtée, renforçant les espoirs d'un rallye boursier de fin d'année."
+      },
+      "summary": {
+        "ar": "سجلت الأسهم الأمريكية مكاسب ملحوظة في ختام جلسة تداول قصيرة سبقت عطلة عيد الميلاد، مما عزز تفاؤل المستثمرين باستمرار الانتعاش المعروف بموجة \"بابا نويل\" لأسواق المال. وارتفع مؤشر داو جونز الصناعي بنسبة 0.86 بالمئة ليغلق عند مستوى 50,539 نقطة، كما صعد مؤشر ستاندرد آند بورز 500 ومؤشر ناسداك المركب بدعم من أسهم قطاع التكنولوجيا وتفاؤل المستثمرين بتجاوز مستويات المقاومة الفنية الهامة في الأيام الأخيرة من السنة.",
+        "en": "U.S. equities closed higher during a shortened trading session ahead of the Christmas holiday, boosting investor confidence that the seasonal \"Santa Claus rally\" would persist through the final trading days of the year. The Dow Jones Industrial Average gained 432.69 points, or 0.86%, to finish at 50,539.15, while both the S&P 500 and the tech-heavy Nasdaq Composite posted solid gains. Driven by rebounding technology stocks and positive technical indicators, market participants eyed potential year-end momentum following a volatile period earlier in the quarter.",
+        "fr": "Les actions américaines ont terminé la séance en hausse lors d'une journée de cotation écourtée avant les fêtes de Noël, renforçant l'optimisme des investisseurs quant à la poursuite du traditionnel rallye boursier de fin d'année. L'indice Dow Jones a progressé de 0,86 % pour clôturer à 50 539,15 points, tandis que le S&P 500 et le Nasdaq Composite ont également enregistré des gains notables, soutenus par la bonne tenue des valeurs technologiques et le franchissement de seuils techniques clés par les marchés."
+      }
+    },
+    {
+      "term": "షేక్ హసీనా",
+      "countries": [
+        "IN"
+      ],
+      "category": "world",
+      "news": "https://www.eenadu.net/telugu-news/world/hasina-may-reach-kolkata-on-dec-26-return-to-bangladesh-by-air-or-land-route/0801/126235383",
+      "why": {
+        "ar": "تتواصل التكهنات بشأن خطط رئيسة وزراء بنغلاديش السابقة شيخة حسينة للعودة إلى بلادها وسط استعدادات حزبية وتحذيرات حكومية بالاعتقال.",
+        "en": "Speculation persists surrounding former Bangladeshi Prime Minister Sheikh Hasina's reported plans to return home amid party preparations and government warnings of arrest.",
+        "fr": "Les spéculations persistent autour des projets de retour de l'ancienne première ministre bangladaise Sheikh Hasina dans son pays, malgré les menaces d'arrestation des autorités."
+      },
+      "summary": {
+        "ar": "تستمر حالة من الترقب الشديد في بنغلاديش حيال إعلان رئيسة الوزراء السابقة شيخة حسينة نيتها العودة إلى البلاد خلال الفترة الممتدة بين 25 و27 ديسمبر، رغم مواجهتها حكماً بالإعدام على خلفية قمع الاحتجاجات عام 2024. وفي الوقت الذي تستعد فيه قيادات حزب رابطة عوامي لاستقبالها عبر رحلات جوية أو خطط بديلة للدخول البري عبر الحدود الهندية، أكدت السلطات في ढाكا جهوزيتها لتوقيفها فور وصولها. ويُذكر أن حسينة كانت قد فرت إلى الهند إثر انتفاضة شعبية أطاحت بحكومتها في أغسطس 2024، مما يثير مخاوف من وقوع اضطرابات واسعة حال عودتها.",
+        "en": "Speculation and tension continued regarding former Bangladeshi Prime Minister Sheikh Hasina's announced plans to return to the country between December 25 and 27. Despite facing a death sentence related to the deadly crackdown on anti-government protests in August 2024, Hasina stated her intention to travel home from India. While Awami League supporters have made arrangements for her arrival via commercial flights or alternative overland routes across the border, authorities in Dhaka have explicitly warned that she will be arrested immediately upon arrival, raising concerns of widespread civil unrest.",
+        "fr": "Les spéculations et les tensions se sont poursuivies concernant l'intention annoncée de l'ancienne première ministre du Bangladesh, Sheikh Hasina, de regagner son pays entre le 25 et le 27 décembre. Bien qu'elle risque une condamnation à mort pour la répression sanglante des manifestations de 2024, Hasina a affirmé vouloir quitter l'Inde pour rentrer chez elle. Alors que les partisans de la Ligue Awami se préparent à l'accueillir par voie aérienne ou par la route à travers la frontière, les autorités de Dacca ont averti qu'elle serait immédiatement interpellée dès son arrivée, faisant redouter de nouvelles vagues de troubles."
       }
     }
   ]
