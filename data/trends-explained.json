@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-25T07:08:23.880Z",
+  "updated": "2026-12-25T07:29:30.514Z",
   "items": [
+    {
+      "term": "jake paul",
+      "countries": [
+        "NG",
+        "MA"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
+      "why": {
+        "ar": "تغلب مقاتل الكيك بوكسينغ السابق سيدريك دومبي على جيك بول بالضربة القاضية في الجولة السادسة خلال نزالهما في دبي.",
+        "en": "Former kickboxing world champion Cedric Doumbe knocked out Jake Paul in the sixth round of their boxing match in Dubai.",
+        "fr": "L'ancien champion du monde de kickboxing Cédric Doumbé a mis KO Jake Paul au sixième round de leur combat à Dubaï."
+      },
+      "summary": {
+        "ar": "خسر الأمريكي جيك بول نزاله أمام مقاتل الكيك بوكسينغ الفرنسي الكاميروني سيدريك دومبي بالضربة القاضية في الجولة السادسة على أرضكوكا كولا أرينا في دبي. وتعرض بول للعديد من اللكمات القوية طوال النزال قبل أن تسقطه لكمة يسارية قاضية أرضاً عاجزاً عن مواصلة اللقاء. وكان بول قد صرح مسبقاً برغبته في الاعتزال حال خسارته، لكنه واجه تحدياً ساخناً داخل الحلبة من البريطاني كي إس آي فور انتهاء النزال. ويمثل هذا النزال الهزيمة الأولى لبول منذ تعافيه من كسر في الفك تعرض له إثر خسارته أمام البريطاني أنتوني جوشوا العام الماضي.",
+        "en": "American YouTuber-turned-boxer Jake Paul was knocked out in the sixth round by former kickboxing world champion Cedric Doumbe at the Coca-Cola Arena in Dubai. Paul struggled with Doumbe's punching power throughout the scrappy contest before a devastating left hook ended the bout. Although Paul had previously vowed to retire if he lost, the post-fight scene turned bizarre when fellow British YouTuber KSI entered the ring to trade insults and challenge him to a future fight. This marked Paul's first outing since suffering a jaw fracture in a defeat to Anthony Joshua a year prior.",
+        "fr": "Le boxeur américain Jake Paul a été mis KO au sixième round par l'ancien champion de kickboxing Cédric Doumbé lors d'un combat organisé à la Coca-Cola Arena de Dubaï. Paul a été mis en difficulté par la puissance de son adversaire avant de s'effondrer sous un crochet du gauche décisif. Bien qu'il ait promis de prendre sa retraite en cas de défaite, le spectacle a pris une tournure surprenante avec l'entrée sur le ring du Britannique KSI pour le défier. Il s'agissait du premier combat de Paul depuis sa défaite contre Anthony Joshua un an plus tôt."
+      }
+    },
+    {
+      "term": "خادم الحرمين الشريفين",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "world",
+      "news": "https://arabic.cnn.com/middle-east/article/2026/12/24/saudi-minister-of-defense-visits-china",
+      "why": {
+        "ar": "وصل وزير الدفاع السعودي الأمير خالد بن سلمان إلى بكين في زيارة رسمية لبحث علاقات التعاون الثنائي.",
+        "en": "Saudi Defense Minister Prince Khalid bin Salman arrived in Beijing on an official visit to discuss bilateral cooperation.",
+        "fr": "Le ministre de la Défense saoudien, le prince Khaled ben Salmane, est arrivé à Pékin pour une visite officielle visant à discuter de la coopération bilatérale."
+      },
+      "summary": {
+        "ar": "وصل الأمير خالد بن سلمان بن عبد العزيز وزير الدفاع السعودي والوفد المرافق له إلى العاصمة الصينية بكين في زيارة رسمية بتوجيه من القيادة السعودية. وتهدف الزيارة إلى بحث العلاقات الثنائية ومجالات التعاون المشترك بين البلدين الصديقين ومناقشة الموضوعات ذات الاهتمام المشترك. وتأتي هذه الخطوة وسط تصعيد عسكري مستمر منذ أشهر بين السعودية وجماعة الحوثي المدعومة من إيران في اليمن.",
+        "en": "Saudi Defense Minister Prince Khalid bin Salman and his accompanying delegation arrived in Beijing on an official visit directed by the kingdom's leadership. The visit aims to explore bilateral relations, areas of joint cooperation, and topics of mutual interest between the two countries. The trip takes place amid a persistent military escalation between Saudi Arabia and the Iran-backed Houthi group in Yemen that has continued for months.",
+        "fr": "Le ministre saoudien de la Défense, le prince Khaled ben Salmane, est arrivé à Pékin pour une visite officielle sur directive de la direction du royaume. Cette visite vise à examiner les relations bilatérales, la coopération mutuelle et divers sujets d'intérêt commun. Ce déplacement intervient dans un contexte d'escalade militaire persistante entre l'Arabie saoudite et le groupe houthis soutenu par l'Iran au Yémen."
+      }
+    },
     {
       "term": "roblox",
       "countries": [
@@ -10,33 +48,14 @@
       "category": "tech",
       "news": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
       "why": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية ووليتاه بنسلفانيا在ويوتا دعوى قضائية ضد شركة الألعاب روبلوكس ورئيسها التنفيذي ديفيد باجوسكي بتهمة تضليل أولياء الأمور بشأن حماية الأطفال.",
-        "en": "The FTC, along with Pennsylvania and Utah, has sued gaming company Roblox and its CEO David Baszucki, alleging they misled parents regarding child safety on the platform.",
-        "fr": "La FTC, ainsi que la Pennsylvanie et l'Utah, poursuit en justice la société de jeux Roblox et son PDG David Baszucki, les accusant d'avoir trompé les parents sur la sécurité des enfants."
+        "ar": "أقامت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد شركة الألعاب روبلوكس متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال.",
+        "en": "The FTC and several U.S. states sued gaming platform Roblox, alleging it misled parents regarding child safety protections.",
+        "fr": "La Commission fédérale du commerce américaine a poursuivi la plateforme Roblox en justice, l'accusant d'avoir trompé les parents sur la sécurité des enfants."
       },
       "summary": {
-        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، إلى جانب ولايتي بنسلفانيا ويوتا، دعوى قضائية أمام محكمة فيدرالية في يوتا يوم الإثنين ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد باجوسكي. تتهم الدعوى الشركة بتضليل أولياء الأمور والمستخدمين بشأن تدابير حماية الأطفال والمراهقين من المخاطر والمفترسين على المنصة التي تضم ما لا يقل عن 130 مليون نشط يومياً، ويستخدمها أطفال تبلغ أعمارهم 5 سنوات. كما تشمل الاتهامات انتهاك قانون حماية خصوصية الأطفال على الإنترنت والقوانين الحكومية ذات الصلة. وأشارت الوكالة الفيدرالية إلى أن روبلوكس أعاقت قدرة الآباء على حماية أطفالهم من خلال عدم إخطارهم بالاستخدام أو فرض متطلبات الأبوة، فضلاً عن جعل أدوات الرقابة وإلغاء الحسابات صعبة الاستخدام وتضليل المستخدمين بشأن كفاءة مرشحات المحتوى.",
-        "en": "The U.S. Federal Trade Commission, joined by Pennsylvania and Utah, filed a lawsuit in a Utah federal court on Monday against popular gaming platform Roblox and CEO David Baszucki. The lawsuit alleges that Roblox deceived parents and users regarding child safety protections, failing to protect children and teens from online predators and violating the Children's Online Privacy Protection Rule (COPPA) and state laws. Roblox, which boasts at least 130 million daily active users and allows children as young as 5 to play, was accused of hindering parental involvement, making account deletion and parental controls difficult to navigate, and misrepresenting the effectiveness of its content filters. The platform has previously faced scrutiny regarding child safety measures across its global user base.",
-        "fr": "La Commission fédérale du commerce des États-Unis (FTC), ainsi que les États de Pennsylvanie et de l'Utah, a déposé une plainte lundi dans un tribunal fédéral de l'Utah contre la plateforme de jeux Roblox et son PDG David Baszucki. La plainte affirme que l'entreprise a trompé les parents et les utilisateurs concernant la sécurité des enfants, omettant de protéger les mineurs contre les prédateurs en ligne et enfreignant la loi sur la protection de la vie privée des enfants en ligne (COPPA). Roblox, qui compte au moins 130 millions d'utilisateurs actifs quotidiens et autorise les enfants dès l'âge de 5 ans, est accusée d'avoir rendu les contrôles parentaux et la suppression des comptes difficiles d'accès, tout en exagérant l'efficacité de ses filtres de contenu."
-      }
-    },
-    {
-      "term": "قمر عملاق",
-      "countries": [
-        "MA",
-        "IQ"
-      ],
-      "category": "science",
-      "news": "https://www.bbc.com/arabic/articles/cj93370q2r1wo",
-      "why": {
-        "ar": "أضاء آخر وأكبر قمر عملاق لعام 2026، والمعروف بـ«القمر البارد»، سماء الليل حول العالم مع بلوغه أقرب مسافة له من كوكب الأرض.",
-        "en": "The final and largest 'supermoon' of 2026, known as the 'Cold Moon', lit up the night sky worldwide as it reached its closest point to Earth.",
-        "fr": "La dernière et la plus grande « super lune » de 2026, connue sous le nom de « Lune froide », a illuminé le ciel nocturne du monde entier en s'approchant au plus près de la Terre."
-      },
-      "summary": {
-        "ar": "أضاء القمر العملاق الأخير والأكبر لهذا العام سماء الليل حول العالم تزامناً مع اقترابه إلى أقرب نقطة له من كوكب الأرض. وبلغ قمر ديسمبر المكتمل، المعروف تقليدياً باسم «القمر البارد»، ذروة اكتماله في الساعات الأولى من عشية عيد الميلاد، وظهر أكبر وأكثر سطوعاً لأنه كان على مسافة تقارب 357 ألف كيلومتر من الأرض. ووفقاً لهيئة الأرصاد الجوية البريطانية، يُعد هذا أكبر قمر عملاق منذ عام 2018. ويعكس اسم «القمر البارد» ظروف الشتاء القاسية في نصف الكرة الشمالي، ويُعرف أيضاً بـ«قمر الليالي الطويلة» تزامناً مع الانقلاب الشتوي. واستمتع هواة رصد النجوم بمشاهدة الظاهرة في الأماكن ذات السماء الصافية، بينما تأثرت بعض المناطق بأجواء غائمة وممطرة.",
-        "en": "The final and largest supermoon of 2026 illuminated the night sky globally as it reached its closest approach to Earth. The December full moon, traditionally called the 'Cold Moon', peaked in the early hours of Christmas Eve, appearing larger and brighter due to being approximately 357,000 kilometers from Earth. According to the UK Met Office, it marked the largest supermoon since 2018. The traditional name reflects the harsh winter conditions in the Northern Hemisphere, and it is also known as the 'Long Night Moon' around the winter solstice. Stargazers enjoyed the spectacle where skies were clear, though parts of Europe experienced cloudy and rainy weather conditions during the event.",
-        "fr": "La dernière et plus grande super lune de l'année a illuminé le ciel nocturne mondial alors qu'elle s'approchait au plus près de la Terre. La pleine lune de décembre, traditionnellement appelée « Lune froide », a atteint son apogée à la veille de Noël, paraissant plus grande et plus lumineuse en se trouvant à environ 357 000 kilomètres de la Terre. Selon le service météorologique britannique, il s'agit de la plus grande super lune depuis 2018. Ce nom traditionnel reflète les conditions hivernales de l'hémisphère nord, la lune étant également connue sous le nom de « Lune des longues nuits » en raison du solstice d'hiver. Les passionnés d'astronomie ont pu observer le phénomène dans les régions au ciel dégagé."
+        "ar": "رفعت لجنة التجارة الفيدرالية الأمريكية، إلى جانب ولايتي بنسلفانيا يوتاه، دعوى قضائية أمام محكمة اتحادية ضد منصة الألعاب الشهيرة روبلوكس ورئيسها التنفيذي ديفيد بازوتسكي. تتهم الدعوى الشركة بتضليل أولياء الأمور بشأن تدابير حماية الأطفال والمراهقين على المنصة التي تضم نحو 130 مليون مستخدم نشط يومياً. وأشارت الدعوى إلى أن روبلوكس فشلت في حماية القصر من المخاطر وانتهكت قوانين حماية خصوصية الأطفال على الإنترنت من خلال جعل أدوات الرقابة الأبوية وإعدادات الحذف صعبة الاستخدام.",
+        "en": "The U.S. Federal Trade Commission, alongside Pennsylvania and Utah, filed a federal lawsuit against popular gaming platform Roblox and CEO David Baszucki. The complaint alleges that Roblox misled parents and users about child safety protections on its platform, which boasts at least 130 million daily active users. The lawsuit claims the company failed to protect minors from online predators and violated the Children's Online Privacy Protection Rule by making parental controls and account settings difficult to locate and use.",
+        "fr": "La Commission fédérale du commerce des États-Unis, ainsi que les États de Pennsylvanie et de l'Utah, ont intenté une action en justice contre la plateforme de jeux Roblox et son PDG David Baszucki. L'action en justice accuse l'entreprise d'avoir trompé les parents et les utilisateurs concernant la sécurité des enfants sur la plateforme, qui compte au moins 130 millions d'utilisateurs actifs quotidiens. Les autorités affirment que Roblox n'a pas protégé les mineurs contre les prédateurs en ligne et a violé les règles de protection de la vie privée des enfants."
       }
     },
     {
@@ -48,52 +67,33 @@
       "category": "tech",
       "news": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development",
       "why": {
-        "ar": "أعلنت شركة نينتندو عن نيتها الاستحواذ على أسهم إضافية في شركة «بوكس» لتصبح رسمياً شركة تابعة بهدف تعزيز بنيتها التحتية لتطوير البرمجيات.",
-        "en": "Nintendo announced its intention to acquire additional shares in PUX Corporation to officially make it a subsidiary and strengthen its software development infrastructure.",
-        "fr": "Nintendo a annoncé son intention d'acquérir des actions supplémentaires de PUX Corporation pour en faire officiellement une filiale afin de renforcer son infrastructure de développement de logiciels."
+        "ar": "تعتزم شركة نينتندو الاستحواذ على حصة إضافية في شركة بيوكس لتعزيز بنيتها التحتية لتطوير البرمجيات.",
+        "en": "Nintendo announced plans to acquire a controlling stake in software company PUX Corporation to strengthen its game development.",
+        "fr": "Nintendo a annoncé son intention d'acquérir une participation majoritaire dans la société de logiciels PUX Corporation pour renforcer son développement de jeux."
       },
       "summary": {
-        "ar": "أعلنت شركة نينتندو عن خططها للاستحواذ على أسهم إضافية في شركة «بوكس كورپوریشن» من شركة «مورفو»، لتصبح رسمياً شركة تابعة لها. وكانت الشركتان قد دخلتا في تحالف رأسمالي سابق في عام 2013 بعد تأسيس «بوكس» كجزء من برنامج فenture داخل شركة باناسونيك. وتعتزم نينتندو رفع حصتها من الأسهم إلى 70% بصفقة قيمتها نحو 210 ملايين ين ياباني (حوالي 1.3 مليون دولار)، على أن تحتفظ باناسونيك بالنسبة الباقية. ومن المقرر إتمام عملية الاستحواذ في الأول من أبريل 2027. وتأتي هذه الخطوة بهدف إرساء أساس صلب لتطوير البرمجيات وتعزيز بنية تطوير التكنولوجيا لدى مجموعة نينتندو، رغم أن الشركة أشارت إلى أن التأثير على نتائجها المالية سيكون طفيفاً.",
-        "en": "Nintendo has announced plans to acquire additional shares of PUX Corporation from Morpho Inc. to officially bring it in as a subsidiary. The two entities previously formed a capital alliance in 2013 after PUX was established through Panasonic's internal venture program. Nintendo intends to increase its stake to 70% through an acquisition priced at approximately 210 million yen (just under $1.3 million), with Panasonic Holdings retaining the remaining 30%. The acquisition is scheduled to take place on April 1, 2027. Nintendo stated that the move aims to establish a solid foundation for software development and further strengthen the technology development structure of the Nintendo Group, though it will have a minor impact on financial results.",
-        "fr": "Nintendo a annoncé son intention d'acquérir des actions supplémentaires de PUX Corporation auprès de Morpho Inc. pour en faire officiellement une filiale. Les deux entités avaient conclu une alliance financière en 2013, suite à la création de PUX dans le cadre du programme de capital-risque interne de Panasonic. Nintendo prévoit de porter sa participation à 70 % pour un montant d'environ 210 millions de yens (un peu moins de 1,3 million de dollars), Panasonic Holdings conservant les 30 % restants. L'acquisition doit avoir lieu le 1er avril 2027. Nintendo a précisé que cette démarche vise à établir des bases solides pour le développement de logiciels et à renforcer sa structure technologique."
+        "ar": "أعلنت شركة نينتندو عن خططها للاستحواذ على أسهم إضافية في شركة بيوكس لتصبح تابعة لها بشكل رسمي بحلول أبريل 2027. وتعتزم نينتندو رفع حصتها الحالية إلى 70 بالمئة بقيمة نحو 1.3 مليون دولار، بينما تحتفظ باناسونيك بالنسب الباقية. وتختص بيوكس بتكنولوجيا التعرف على الصور، وقد عملت شريكاً مهماً لنينتندو في اختبار الأنظمة والبرمجيات لتأسيس قاعدة صلبة لتطوير الألعاب.",
+        "en": "Nintendo announced its intention to acquire additional shares in PUX Corporation to make it an official subsidiary by April 2027. Nintendo plans to increase its stake to 70 percent at an acquisition price of nearly $1.3 million, with Panasonic Holdings retaining the remaining 30 percent. PUX specializes in image recognition technology and has served as a key partner for Nintendo in testing systems and software to build a solid foundation for game development.",
+        "fr": "Nintendo a annoncé son intention d'acquérir des parts supplémentaires dans PUX Corporation pour en faire une filiale officielle d'ici avril 2027. Nintendo prévoit de porter sa participation à 70 pour cent pour un montant d'environ 1,3 million de dollars, Tandis que Panasonic conservera les 30 pour cent restants. PUX est spécialisée dans la technologie de reconnaissance d'images et a été un partenaire clé pour Nintendo dans le test de systèmes et de logiciels."
       }
     },
     {
-      "term": "jake paul",
+      "term": "frank ocean",
       "countries": [
-        "NG",
-        "SA"
+        "BR",
+        "CA"
       ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/boxing/articles/cq4gg74kz9eyo",
+      "category": "culture",
+      "news": "https://www.yahoo.com/entertainment/music/new-albums/articles/frank-ocean-fuels-christmas-release-012140790.html",
       "why": {
-        "ar": "خسر اليوتูปير المتحول للملاكمة جيك بول بالضربة القاضية في الجولة السادسة أمام بطل الكيك بوكسينغ السابق سيدريك دومبو في دبي.",
-        "en": "YouTuber-turned-boxer Jake Paul suffered a sixth-round knockout loss to former kickboxing world champion Cedric Doumbe in Dubai.",
-        "fr": "Le YouTuber devenu boxeur Jake Paul a subi une défaite par KO au sixième tour face à l'ancien champion du monde de kickboxing Cedric Doumbe à Dubai."
+        "ar": "أثار المغني فرانك أوشن تكهنات جديدة بشأن احتمال عودته الفنية وإصدار عمل جديد خلال عطلة عيد الميلاد.",
+        "en": "Singer Frank Ocean sparked renewed rumors regarding a long-awaited comeback with a Christmas Day release.",
+        "fr": "Le chanteur Frank Ocean a relancé les rumeurs concernant un retour très attendu avec une sortie le jour de Noël."
       },
       "summary": {
-        "ar": "تعرض اليوتูปير المتحول للملاكمة جيك بول لهزيمة قاسية بالضربة القاضية في الجولة السادسة على يد بطل العالم السابق في الكيك بوكسينغ سيدريك دومبو، وذلك خلال نزال أقيم في صالة «كوكاكولا أرينا» بدبي. واجه بول صعوبات بالغة طوال النزال بسبب قوة لكمات دومبو، قبل أن يوجه الأخير خطافية اليسرى حاسمة أسقطت بول أرضاً دون أن ينجح في النهوض قبل العد. وعقب الهزيمة التي جاءت في ثاني نزالات دومبو الاحترافية فقط، تراجع بول ظاهرياً عن تعهده السابق بالاعتزال عندما دخل زميله اليوتูปير البريطاني كي إس آي إلى الحلبة وتبادل معه المشادة الكلامية في مشاهد أشبه بالعروض الترفيهية للمصارعة. وتعتبر هذه الخسارة هي الأولى لبول منذ سقوطه بكسر في الفك أمام البريطاني أنتوني جوشوا العام الماضي.",
-        "en": "YouTuber-turned-boxer Jake Paul was knocked out in the sixth round by former two-time kickboxing world champion Cedric Doumbe during a boxing event at the Coca-Cola Arena in Dubai. Paul struggled throughout the bout against Doumbe's punching power before a devastating left hook ended the contest. The 29-year-old American appeared to backtrack on a previous vow to retire if he lost, as fellow British YouTuber KSI entered the ring shortly after for a verbal altercation that resembled professional wrestling. The defeat marked Paul's first outing since suffering a broken jaw in a sixth-round loss to Anthony Joshua a year prior, while Doumbe celebrated a major victory in just his second professional boxing match.",
-        "fr": "Le YouTuber devenu boxeur Jake Paul a été mis KO au sixième tour par l'ancien champion du monde de kickboxing Cedric Doumbe lors d'un combat organisé à la Coca-Cola Arena de Dubai. Paul a été mis en difficulté à plusieurs reprises par la puissance de frappe de son adversaire, avant qu'un crochet du gauche dévastateur ne mette fin au combat. L'Américain de 29 ans, qui avait juré de prendre sa retraite en cas de défaite, s'est retrouvé au centre d'une mise en scène théâtrale lorsque le vidéaste britannique KSI est entré sur le ring pour échanger des provocations. Cette défaite marque le premier combat de Paul depuis sa fracture de la mâchoire subie face à Anthony Joshua l'année précédente."
-      }
-    },
-    {
-      "term": "землетрясение",
-      "countries": [
-        "DE",
-        "IT"
-      ],
-      "category": "science",
-      "news": "https://tsn.ua/ru/ukrayina/v-ukraine-proizoshlo-vtoroe-za-neskolko-dney-zemletryasenie-gde-zafiksirovali-tolchki-3251683.html",
-      "why": {
-        "ar": "سُجل هطول زلزال بقوة 2.1 درجات في مقاطعة إيفانو فرانكيفسك بأوكرانيا، وهو الثاني من نوعه خلال أيام قليلة.",
-        "en": "An earthquake with a magnitude of 2.1 was recorded in the Ivano-Frankivsk region of Ukraine, marking the second such tremor in a few days.",
-        "fr": "Un séisme d'une magnitude de 2,1 a été enregistré dans la région d'Ivano-Frankivsk en Ukraine, marquant la deuxième secousse de ce type en quelques jours."
-      },
-      "summary": {
-        "ar": "شهدت منطقة كالوش في مقاطعة إيفانو فرانكيفسك بأوكرانيا زلزالاً بلغت قوته 2.1 درجة على مقياس ريختر، بمركز عمق بلغ 7 كيلومترات. ويُعد هذا الزلزال الثاني من نوعه خلال أيام قليلة، حيث سبق أن سجلت مقاطعة زكارباتيا زلزالاً بالقوة ذاتها في 21 ديسمبر، بينما رُصد زلزال آخر في مقاطعة ترنوبل في الثامن من الشهر نفسه. ووفقاً للتصنيف المتبع، تُعتبر هذه الهزات الأرضية غير محسوسة ولما تسفر عن أضرار، إلا أنها تأتي ضمن سلسلة من النشاطات الزلزالية الطفيفة المتتالية التي تم رصدها في مناطق متعددة من البلاد مؤخراً.",
-        "en": "An earthquake measuring 2.1 on the Richter scale was recorded in the Kalush district of Ukraine's Ivano-Frankivsk region, with its epicenter at a depth of 7 kilometers. This marks the second such seismic event in the area within a few days, following a similar 2.1-magnitude tremor in the Zakarpattia region on December 21, and another in the Ternopil region earlier in the month. According to classification standards, these minor tremors are generally imperceptible and cause no damage. However, they highlight a brief sequence of localized seismic activity detected across various parts of Ukraine during the month of December.",
-        "fr": "Un séisme de magnitude 2,1 a été enregistré dans le district de Kalouch, dans la région d'Ivano-Frankivsk en Ukraine, avec un épicentre situé à 7 kilomètres de profondeur. Il s'agit de la deuxième secousse de ce type enregistrée en quelques jours, après un tremblement de terre similaire dans la région de Transcarpatie le 21 décembre, et un autre dans la région de Ternopil au début du mois. Selon les classifications en vigueur, ces petits séismes sont considérés comme imperceptibles et n'ont provoqué aucun dégât, mais ils s'inscrivent dans une série d'activités sismiques mineures observées récemment dans le pays."
+        "ar": "نشر المغني فرانك أوشن صورة لشتلة ورد تحمل عبارة تذكّرني على خاصية القصص بحسابه على إنستغرام، مما أشعل تكهنات المعجبين بشأن قرب عودته الفنية. وتتزامن هذه الخطوة مع تداول شبكات التواصل الاجتماعي شؤوناً حول احتمالية إصدار ألبوم غنائي جديد وفيلم مرفق به في يوم عيد الميلاد. ورغم تداول شائعات عن توزيع العمل عبر أبل وتضمنه ست عشرة أغنية، إلا أن أياً من الجهات الرسمية لم تؤكد تلك المزاعم.",
+        "en": "Singer Frank Ocean fueled fan speculation about a long-awaited music comeback by sharing an image of a rose bush with a 'Remember Me' sign on his Instagram Stories. The post coincided with widespread online rumors suggesting he could be releasing a new album and an accompanying feature film on Christmas Day. While social media accounts claimed the project would feature 16 tracks and exclusive distribution, neither Ocean nor official distributors have confirmed the claims.",
+        "fr": "Le chanteur Frank Ocean a alimenté les spéculations des fans sur un retour musical en partageant une photo d'un rosier avec l'inscription 'Remember Me' sur ses réseaux sociaux. Cette publication coïncide avec des rumeurs persistantes selon lesquelles il pourrait sortir un nouvel album et un film le jour de Noël. Bien que des comptes en ligne aient affirmé que le projet comprendrait seize pistes, aucune confirmation officielle n'a été apportée par le chanteur."
       }
     },
     {
@@ -104,14 +104,50 @@
       "category": "world",
       "news": "https://www.abc.net.au/news/2026-12-25/christmas-weather-wrap/107536434",
       "why": {
-        "ar": "تعرضت ولاية نيو ساوث ويلز الأسترالية لأحوال جوية سيئة وأمطار غزيرة تسببت في انقطاع الكهرباء عن آلاف المنازل والشركات عشية عيد الميلاد.",
-        "en": "The Australian state of New South Wales was hit by severe weather and heavy rain, causing power outages for thousands of homes and businesses on Christmas Eve.",
-        "fr": "L'État australien de Nouvelle-Galles du Sud a été frappé par des intempéries et de fortes pluies, provoquant des pannes de courant pour des milliers de foyers à la veille de Noël."
+        "ar": "شهدت أجزاء واسعة من ولاية نيو ساوث ويلز الأسترالية طقساً سيئاً وهطول أمطار غزيرة أدت إلى انقطاع الكهرباء عن آلاف المنازل.",
+        "en": "Severe weather and heavy rainfall struck New South Wales in Australia on Christmas Day, leaving thousands of homes without power.",
+        "fr": "Des conditions météorologiques violentes et de fortes pluies ont frappé la Nouvelle-Galles du Sud en Australie le jour de Noël, privant des milliers de foyers d'électricité."
       },
       "summary": {
-        "ar": "استيقظ آلاف السكان عبر مناطق واسعة من سيدني وولاية نيو ساوث ويلز الأسترالية عشية عيد الميلاد دون طاقة كهربائية، وسط تحذيرات للمواطنين بتجنب الاحتفالات الساحلية بسبب الطقس السيئ. وتأثرت أكثر من 6000 منزل ومنشأة تجارية بانقطاعات غير مخطط لها للتيار الكهربائي امتدت من الجبال الزرقاء وصولاً إلى الساحل الجنوبي. وأصدرت هيئة الطوارئ وتحذيرات الأرصاد تقارير تفيد بأن منخفضاً جوياً عميقاً قبالة الساحل يتسبب في هطول أمطار غزيرة، ورياح عاتية، وأمواج مدمرة، مما استدعى تلقي فرق الإنقاذ مئات بلاغات الاستغاثة. وفي المقابل، شهدت مدن أخرى مثل بيرث وأديلايد طقساً حاراً ومشمساً، بينما سادت أجواء معتدلة أو رطبة في بقية المناطق.",
-        "en": "Thousands of residents across greater Sydney and New South Wales woke up on Christmas Day without power as severe weather battered Australia's east coast. Over 6,000 homes and businesses, stretching from the Blue Mountains to the south coast, suffered unplanned power outages. A deep low-pressure system spinning off the coast generated heavy rainfall, damaging winds, and abnormal tides, prompting the State Emergency Service to handle numerous calls for assistance. Coastal hazard warnings remained in place for large parts of the state's east coast. Meanwhile, other parts of the country experienced contrasting weather, with Perth and Adelaide enjoying hot, sunny conditions, and Darwin seeing typical humid weather with showers.",
-        "fr": "Des milliers de personnes à travers Sydney et la Nouvelle-Galles du Sud se sont réveillées le jour de Noël sans électricité en raison d'intempéries violentes ayant touché la côte est de l'Australie. Plus de 6 000 foyers et entreprises ont été touchés par des pannes de courant imprévues s'étendant des Blue Mountains jusqu'à la côte sud. Un système de basse pression profond au large des côtes a provoqué de fortes pluies, des vents destructeurs et des vagues anormalement hautes, poussant les services d'urgence à traiter de nombreuses demandes d'assistance. Des avertissements de risques côtiers sont restés en vigueur, tandis que d'autres régions du pays profitaient d'un temps chaud et ensoleillé."
+        "ar": "استيقظ آلاف السكان في مدينة سيدني وولاية نيو ساوث ويلز الأسترالية يوم عيد الميلاد على انقطاع التيار الكهربائي بسبب طقس سيئ ضرب المنطقة. وتسبب منخفض جوي عميق قبالة الساحل في هطول أمطار غزيرة وهبوب رياح مدمرة وأمواج عالية أدت إلى إصدار تحذيرات من مخاطر ساحلية. وتلقت خدمات الطوارئ مئات المكالمات طلباً للمساعدة، في وقت شهدت فيه مدن أخرى درجات حرارة متباينة بين البرودة في ملبورن والحرارة المرتفعة في بيرث.",
+        "en": "Thousands of residents across greater Sydney and New South Wales woke up on Christmas Day without power as severe weather battered the region. A deep low-pressure system off the coast brought heavy rainfall, damaging winds, and enormous waves, prompting severe weather and coastal hazard warnings. The State Emergency Service received hundreds of calls for assistance, while other parts of Australia experienced contrasting weather conditions ranging from chilly mornings in Melbourne to hot and sunny days in Perth.",
+        "fr": "Des milliers de résidents de Sydney et de la Nouvelle-Galles du Sud se sont réveillés le jour de Noël sans électricité en raison de conditions météorologiques extrêmes. Un système de basse pression au large de la côte a entraîné de fortes pluies, des vents destructeurs et des vagues géantes, déclenchant des alertes aux risques côtiers. Les services d'urgence ont reçu des centaines d'appels à l'aide, tandis que d'autres régions du pays connaissaient des conditions plus ensoleillées."
+      }
+    },
+    {
+      "term": "canada banks",
+      "countries": [
+        "CA"
+      ],
+      "category": "business",
+      "news": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491",
+      "why": {
+        "ar": "واجه بعض الكامديين صعوبات في سحب الأموال النقدية من البنوك بعد توصيات حكومية بالاحتفاظ بسيولة للطوارئ.",
+        "en": "Some Canadians experienced difficulties withdrawing cash from banks following federal government advice to keep emergency funds on hand.",
+        "fr": "Certains Canadiens ont rencontré des difficultés pour retirer de l'argent dans les banques à la suite des recommandations du gouvernement fédéral."
+      },
+      "summary": {
+        "ar": "واجه بعض المواطنين في كندا صعوبات مؤقتة في سحب الأموال النقدية من أجهزة الصراف الآلي والفروع المصرفية هذا الأسبوع. وجاءت هذه الصعوبات نتيجة تزايد الطلب على السيولة بعد توصية أصدرتها الحكومة الفدرالية تحث الكنديين على الاحتفاظ بمبلغ نقدية يكفي لتغطية النفقات الأساسية لمدة اثنين وسبعين ساعة تحسباً لأي طوارئ. وأكدت مجموعة ديجاردان حدوث زيادة استثنائية في سحب الأموال ببعض المواقع في كيبيك قبل أن يتم حل الإشكالية واستعادة الخدمة بشكل طبيعي.",
+        "en": "Some citizens in Canada encountered temporary difficulties withdrawing cash from bank branches and ATMs. The cash shortages followed recent federal government recommendations advising Canadians to keep enough physical currency on hand to cover essentials for 72 hours in case of emergencies. The Desjardins Group confirmed an increase in cash demand after a temporary surge in withdrawals in Quebec, though officials noted the situations were quickly resolved and normal operations resumed.",
+        "fr": "Certains citoyens au Canada ont rencontré des difficultés temporaires pour retirer de l'argent dans les agences bancaires et aux distributeurs automatiques. Ces tensions sur les espèces font suite aux recommandations du gouvernement fédéral invitant la population à conserver des liquidités pour couvrir les besoins essentiels pendant soixante-douze heures en cas d'urgence. Le groupe Desjardins a confirmé une hausse de la demande dans certaines succursales avant que la situation ne soit régularisée."
+      }
+    },
+    {
+      "term": "mohamed bin zayed al nahyan",
+      "countries": [
+        "AE"
+      ],
+      "category": "world",
+      "news": "https://gulfnews.com/uae/government/uae-president-wishes-peace-and-prosperity-to-all-celebrating-christmas-1.500795783",
+      "why": {
+        "ar": "بعث رئيس دولة الإمارات العربية المتحدة الشيخ محمد بن زايد آل نهيان تهاني بمناسبة عيد الميلاد للمحتفلين محلياً وعالمياً.",
+        "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan extended warm Christmas greetings to people celebrating in the UAE and worldwide.",
+        "fr": "Le président des Émirats arabes unis, Cheikh Mohammed ben Zayed Al Nahyan, a adressé ses vœux de Noël aux personnes célébrant l'occasion aux Émirats et dans le monde."
+      },
+      "summary": {
+        "ar": "قدم رئيس دولة الإمارات العربية المتحدة الشيخ محمد بن زايد آل نهيان تهانيه بمناسبة عيد الميلاد إلى جميع المحتفلين بهذه المناسبة داخل الدولة وفي مختلف أنحاء العالم. وعبر في رسالة عبر حسابه الرسمي على منصة إكس عن أمنياته بأن يحمل هذا الموسم السلام والازدهار والبركات للجميع ولأحبائهم، مؤكداً قيم التسامح والتعايش السلمي.",
+        "en": "UAE President Sheikh Mohamed bin Zayed Al Nahyan extended festive greetings to all individuals celebrating Christmas within the United Arab Emirates and globally. In a message shared on his official X account, the UAE leader wished everyone and their loved ones peace, prosperity, and blessings during the festive season, highlighting the country's values of coexistence.",
+        "fr": "Le président des Émirats arabes unis, Cheikh Mohammed ben Zayed Al Nahyan, a adressé ses vœux chaleureux à l'occasion de Noël à toutes les personnes célébrant l'événement aux Émirats et à travers le monde. Dans un message publié sur ses réseaux sociaux, le dirigeant émirati a formulé des vœux de paix, de prospérité et de bénédiction pour l'ensemble des communautés et leurs proches."
       }
     },
     {
@@ -122,14 +158,14 @@
       "category": "world",
       "news": "https://www.kurdistan24.net/ar/story/962637/%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%AA%D8%B5%D9%85%D8%AF-%D9%86%D8%B3%D8%A8%D9%8A%D8%A7-%D9%81%D9%8A-%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D9%88%D8%B3%D8%B7-%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%AE%D8%B1%D9%82%D9%87%D8%A7-%D9%88%D8%AF%D8%B9%D9%88%D8%A7%D8%AA-%D9%84%D8%AA%D9%85%D8%AF%D9%8A%D8%AF%D9%87%D8%A7",
       "why": {
-        "ar": "صمدت هدنة عيد الميلاد بين أوكرانيا وروسيا إلى حد كبير رغم تبادل الاتهامات بوقوع خروقات ميدانية وسط دعوات دولية لتمديدها.",
-        "en": "The Christmas truce between Ukraine and Russia largely held despite mutual accusations of frontline violations and calls for an extension.",
-        "fr": "La trêve de Noël entre l'Ukraine et la Russie a largement tenu malgré des accusations mutuelles de violations sur la ligne de front et des appels à sa prolongation."
+        "ar": "صمدت هدنة عيد الميلاد جزئياً في أوكرانيا وسط اتباع متبادل بوقوع خروقات ميدانية ودعوات لتمديدها.",
+        "en": "A Christmas truce largely held in Ukraine amid mutual accusations of frontline violations and calls for extension.",
+        "fr": "Une trêve de Noël a largement tenu en Ukraine malgré des accusations mutuelles de violations sur la ligne de front et des appels à sa prolongation."
       },
       "summary": {
-        "ar": "أعلن رئيسا روسيا وأوكرانيا أن هدنة عيد الميلاد صمدت إلى حد كبير، الخميس، رغم اتهامات متبادلة بوقوع انتهاكات ميدانية طفيفة على خطوط المواجهة. وجاءت هذه التهدئة ضمن اتفاق توسطت فيه الولايات المتحدة يشمل ثلاث هدن قصيرة خلال موسم الأعياد، تمتد الأولى حتى 26 ديسمبر. وأكد الرئيس الأوكراني فولوديمير زيلينسكي هدوء معظم الجبهات وغياب الغارات الصاروخية أو هجمات المسيرات الواسعة، مع تسجيل بعض الخروقات الروسية ومقتل عدد من الجنود. من جانبه، أقر الرئيس الروسي فلاديمير بوتين بالالتزام العام للهدنة رغم رصد وزارة دفاعه مئات الانتهاكات الطفيفة. وقد دفع هذا الصمود النسبي زيلينسكي وحلفاءه الأوروبيين إلى الدعوة لتمديد الهدنة لأسبوعين كاملين.",
-        "en": "The Christmas truce between Ukraine and Russia held largely intact on Thursday, according to both nations' leaders, despite mutual accusations of localized frontline violations. The temporary ceasefire was brokered by the United States as part of a series of short holiday truces running through late December and early January. Ukrainian President Volodymyr Zelenskyy reported that the situation remained mostly quiet across major fronts with no major missile or drone strikes, though he noted some Russian violations and casualties. Meanwhile, Russian President Vladimir Putin acknowledged that both sides were largely adhering to the truce despite hundreds of minor infractions reported by the defense ministry. The relative calm prompted calls from Kyiv and European allies to extend the cessation of hostilities.",
-        "fr": "La trêve de Noël convenue entre l'Ukraine et la Russie a largement tenu jeudi, selon les déclarations des dirigeants des deux pays, malgré des accusations mutuelles de violations sur la ligne de front. Cette accalmie s'inscrit dans le cadre d'un accord parrainé par les États-Unis prévoyant plusieurs courtes trêves durant la période des fêtes. Le président ukrainien Volodymyr Zelensky a indiqué que la situation était globalement calme sur la plupart des fronts, sans frappes de missiles ni attaques massives de drones, tout en signalant quelques violations russes. De son côté, le président russe Vladimir Poutine a confirmé que les parties respectaient globalement le cessez-le-feu, en dépit de signalements d'infractions mineures par le ministère de la Défense."
+        "ar": "صمدت هدنة عيد الميلاد المؤقتة بين أوكرانيا وروسيا بشكل ملحوظ رغم تبادل الاتهامات بين الطرفين بارتكاب انتهاكات ميدانية على خطوط المواجهة. وأكد الرئيس الأوكراني فولوديمير زيلينسكي هدوء معظم الجبهات غياب الغارات الجوية الكبرى، مشيراً في الوقت ذاته إلى رصد عشرات الانتهاكات الروسية. من جانبه، أقر الرئيس الروسي فلاديمير بوتين بالتزام الطرفين بالهدنة رغم تسجيل بعض الخروقات الطفيفة. وتأتي هذه التهدئة ضمن اتفاق توسطت فيه واشنطن يشمل عدة هدن قصيرة الأمد خلال موسم الأعياد، وسط مطالبات أوكرانية وأوروبية بتمديدها لفترة أطول.",
+        "en": "A temporary Christmas truce between Ukraine and Russia largely held despite mutual accusations of localized frontline violations. Ukrainian President Volodymyr Zelenskyy noted that the situation remained mostly quiet across major combat zones with no heavy missile or drone attacks, though he reported numerous Russian breaches. Meanwhile, Russian President Vladimir Putin acknowledged ongoing compliance with minor infractions. The ceasefire was brokered by Washington as part of a series of short-term holiday truces, drawing calls from Kyiv and European allies for an extended period.",
+        "fr": "Une trêve de Noël temporaire convenue entre l'Ukraine et la Russie a globalement tenu malgré des accusations mutuelles de violations sur les lignes de front. Le président ukrainien Volodymyr Zelensky a souligné le calme relatif sur la plupart des fronts sans frappes aériennes majeures, tout en signalant des infractions russes. De son côté, le président russe Vladimir Poutine a confirmé le respect général du cessez-le-feu malgré de petits incidents. Cette trêve s'inscrit dans le cadre d'un accord négocié par Washington pour la période des fêtes."
       }
     },
     {
@@ -140,50 +176,32 @@
       "category": "culture",
       "news": "https://g1.globo.com/mundo/ao-vivo/papa-leao-xiv-celebra-missa-do-galo.ghtml",
       "why": {
-        "ar": "ترأس البابا ليون الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بالفاتيكان داعياً إلى السلام.",
-        "en": "Pope Leo XIV presided over the traditional Christmas Midnight Mass at St. Peter's Basilica in the Vatican, calling for peace.",
-        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de Noël à la basilique Saint-Pierre au Vatican, appelant à la paix."
+        "ar": "ترأس البابا ليو الرابع عشر قداس المنتصف الليل التقليدي لعيد الميلاد في كنيسة القديس بطرس بالفاتيكان.",
+        "en": "Pope Leo XIV presided over the traditional midnight Christmas Eve Mass at St. Peter's Basilica in the Vatican.",
+        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de la veille de Noël en la basilique Saint-Pierre au Vatican."
       },
       "summary": {
-        "ar": "ترأس البابا ليون الرابع عشر قداس منتصف الليل التقليدي لعيد الميلاد في كاتدرائية القديس بطرس بدولة الفاتيكان. وخلال العظة، دعا البابا جموع المؤمنين إلى الاقتداء برعاة بيت لحم، أول من رأوا يسوع الرضيع، والتخلي عما يعيقهم عن سماع صوت الله وخدمة القريب ولا سيما في الأماكن التي تُهان فيها الإنسانية وتتعرض للجروح. كما أشار الحبر الأعظم إلى رسائل البابوات السابقين للتأكيد على معاني السلام والمحبة في عالم وصفه بالمعقد والمثقل بالأزمات. ومن المقرر أن يقم البابا قداساً آخر ويطرح رسالة عيد الميلاد التقليدية المتبوعة ببركة «المدينة والعالم» (أوربي وتوربي) من روما.",
-        "en": "Pope Leo XIV presided over the traditional Christmas Midnight Mass at St. Peter's Basilica in the Vatican. During his homily, the pontiff urged the faithful to emulate the shepherds of Bethlehem—the first to witness the newborn Jesus—and to set aside distractions to serve others, particularly where humanity is wounded and humiliated. The Pope reflected on messages of peace and hope amidst a complex and troubled world. Following the Christmas Eve service, the Vatican schedule includes an additional mass and the traditional Christmas message, concluded by the Urbi et Orbi blessing delivered from the central balcony in Rome.",
-        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de Noël en la basilique Saint-Pierre au Vatican. Dans son homélie, le souverain pontife a invité les fidèles à imiter les bergers de Bethléem, premiers témoins de la naissance de Jésus, et à se consacrer au service du prochain, en particulier là où l'humanité est blessée et humiliée. Le pape a également rappelé l'importance de la paix et de la solidarité face aux complexités et aux tourments du monde actuel. Le programme de Noël du Vatican se poursuit avec une messe supplémentaire et la traditionnelle bénédiction Urbi et Orbi depuis Rome."
+        "ar": "ترأس البابا ليو الرابع عشر قداس منتصف الليل التقليدي المعروف بـمسا دو غال في كاتدرائية القديس بطرس بالفاتيكان بمناسبة الاحتفال بعيد الميلاد. ودعا البابا في عظته المؤمنين إلى الاقتداء برعاة بيت لحم، وترك ما يعيقهم عن سماع صوت الله، والتفاني في خدمة المحتاجين والضعفاء في مجتمعنا المعاصر. ومن المقرر أن يترأس البابا قداساً إضافياً ويلقي رسالة عيد الميلاد السنوية ويعطي البركة البابوية للمؤمنين في روما.",
+        "en": "Pope Leo XIV presided over the traditional Christmas Eve midnight Mass at St. Peter's Basilica in the Vatican. During his homily, the pontiff urged the faithful to imitate the shepherds of Bethlehem, cast aside distractions preventing them from hearing God's voice, and dedicate themselves to serving the vulnerable and marginalized. The pope is scheduled to hold another Mass and deliver his traditional Christmas message followed by the Urbi et Orbi blessing in Rome.",
+        "fr": "Le pape Léon XIV a présidé la traditionnelle messe de minuit de la veille de Noël en la basilique Saint-Pierre au Vatican. Dans son homélie, le souverain pontife a invité les fidèles à imiter les bergers de Bethléem, à se détourner de ce qui les empêche d'entendre la voix divine et à se consacrer au service des plus démunis. Le pape doit également célébrer une autre messe et prononcer son message de Noël traditionnel suivi de la bénédiction Urbi et Orbi à Rome."
       }
     },
     {
-      "term": "qui a gagné les 12 coups de noël 2026",
-      "countries": [
-        "FR"
-      ],
-      "category": "culture",
-      "news": "https://www.programme-tv.net/news/tv/412914-les-12-coups-de-noel-2026-qui-a-gagne-le-prime-de-jean-luc-reichmann-sur-tf1/",
-      "why": {
-        "ar": "شهدت سهرة عيد الميلاد الخاصة ببرنامج المسابقات الفرنسي «الـ 12 حركة» مواجهة حماسية بين أربعة من أبرز أبطال البرنامج رفقة مشاهير.",
-        "en": "The special Christmas prime-time edition of the French game show 'Les 12 coups de midi' featured a competitive showdown among four of its top champions alongside celebrities.",
-        "fr": "L'émission spéciale de prime time de Noël du jeu français « Les 12 coups de midi » a mis en scène une confrontation entre quatre grands champions accompagnés de personnalités."
-      },
-      "summary": {
-        "ar": "جمع مقدم البرامج جان-لوك ريشارمان أربعة من أبرز أبطال برنامج المسابقات الشهير «الـ 12 حركة في الظهيرة» للمشاركة في سهرة عيد الميلاد الخاصة على قناة «تي إف 1». وتنافس في هذه المواجهة الكبرى كل من إميليان، كسافيه، سيباستيان وسيباستيان، حيث شارك كل بطل إلى جانب شخصية مشهورة لدعم فريقه في أجواء احتفالية حملت طابع العيد في العاصمة باريس. واستقطبت السهرة اهتمام المشاهدين لمتابعة أداء أبطال البرنامج التاريخيين، خصوصاً مع مشاركة إميليان في أول سهرة مسائية له منذ انطلاق مسيرته الحافلة بالانتصارات في البرنامج.",
-        "en": "Host Jean-Luc Reichmann brought together four iconic champions of the popular French daily game show 'Les 12 coups de midi' for a special Christmas prime-time broadcast on TF1. The festive evening featured a high-stakes competition between legendary contestants Emilien, Xavier, Cyprien, and Sébastien, each teamed up with well-known personalities including actors and singers. The special episode, themed around Christmas in Paris, drew significant viewer attention as the famous Masters of Noon tested their skills in prime time, marking Emilien's first-ever holiday prime appearance since joining the show earlier in the year.",
-        "fr": "L'animateur Jean-Luc Reichmann a réuni quatre figures emblématiques du jeu télévisé quotidien « Les 12 coups de midi » à l'occasion de la soirée spéciale de Noël diffusée sur TF1. Cette compétition de fin d'année a opposé les grands maîtres du jeu — Émilien, Xavier, Cyprien et Sébastien — associés pour l'occasion à des personnalités du monde du spectacle et de la chanson. Placée sous le thème de Noël à Paris, cette émission événement a offert aux téléspectateurs une confrontation inédite entre les plus grands champions de l'histoire du programme."
-      }
-    },
-    {
-      "term": "torino",
+      "term": "la stampa",
       "countries": [
         "IT"
       ],
       "category": "world",
       "news": "https://www.lastampa.it/torino/2026/12/24/news/marco_pantaleone_trovato_morto_dora_torino-15836153/",
       "why": {
-        "ar": "عُثر على جثة الأستاذ الجامعي ماركو بانتالوني البالغ من العمر 42 عاماً ميتة في نهر دورا بمدينة تورينو الإيطالية بعد اختفائه منذ 8 ديسمبر.",
-        "en": "The lifeless body of 42-year-old university professor Marco Pantaleone was found in the Dora river in Turin, Italy, after he went missing on December 8.",
-        "fr": "Le corps sans vie du professeur d'université Marco Pantaleone, âgé de 42 ans, a été retrouvé dans le fleuve Dora à Turin, en Italie, après sa disparition le 8 décembre."
+        "ar": "عُثر على جثة الأستاذ الجامعي الإيطالي ماركو بانتاليوني في مياه نهر دورا بمدينة تورينو.",
+        "en": "The lifeless body of 42-year-old Italian university professor Marco Pantaleone was found in the Dora river in Turin.",
+        "fr": "Le corps sans vie du professeur universitaire italien Marco Pantaleone a été retrouvé dans les eaux de la rivière Dora à Turin."
       },
       "summary": {
-        "ar": "عُثر على جثة الأستاذ الجامعي باليرمي الأصل ماركو بانتالوني، البالغ من العمر 42 عاماً، هامدة في مياه نهر دورا بمدينة تورينو الإيطالية. وكان الأستاذ قد انقطعت أنباره واختفت آثاره منذ المساء المتأخر من يوم 8 ديسمبر، إثر إجراء آخر اتصال هاتفي بوالدته في صقلية، وتخلفه عن الذهاب إلى عمله في اليوم التالي دون إشعار مسبق. وأدى إغلاق هاتفه وعدم الرد إلى إثارة قلق عائلته وزملائه ومباشرة أعمال البحث. وأعلنت شقيقته خبر العثور على جثته عبر وسائل التواصل الاجتماعي، مقدمة الشكر لكل من شارك في عمليات التفتيش والبحث طوال الأيام الماضية.",
-        "en": "The lifeless body of 42-year-old university professor Marco Pantaleone was recovered from the waters of the Dora river in Turin, Italy. Pantaleone had been missing since the evening of December 8, when he made his last phone call to his mother in Sicily before failing to show up for work the following day without explanation. His phone had remained switched off, prompting widespread concern and search efforts by authorities and volunteers. His sister announced the tragic discovery on social media, thanking everyone who participated in the search operations during the agonizing days following his disappearance.",
-        "fr": "Le corps sans vie du professeur originaire de Palerme Marco Pantaleone, âgé de 42 ans, a été retrouvé dans les eaux du fleuve Dora à Turin, en Italie. L'enseignant n'avait plus donné de signes de vie depuis le 8 décembre au soir, date de son dernier appel téléphonique avec sa mère en Californie, et ne s'était pas présenté à son travail le lendemain. Son téléphone portable était éteint et ses proches avaient immédiatement signalé sa disparition, déclenchant des recherches approfondies. Sa sœur a confirmé la triste nouvelle sur les réseaux sociaux, exprimant sa gratitude envers toutes les personnes mobilisées pour les recherches."
+        "ar": "عُثر على جثة الأستاذ الجامعي ماركو بانتاليوني البالغ من العمر اثنتين وأربعين سنة في مياه نهر دورا بمدينة تورينو الإيطالية. وكانت أثار المعلم البالغ من العمر قد انقطعت منذ الثامن من شهر ديسمبر الجاري عقب آخر اتصال هاتفي مع والدته في صقلية، وتخلفه المفاجئ عن العمل دون سابق إنذار. وأكدت شقيقته خبر العثور على جثمانه عبر وسائل التواصل الاجتماعي، مقدمة الشكر لكل من شارك في أعمال البحث والتفتيش خلال الأيام الماضية.",
+        "en": "The lifeless body of 42-year-old Italian university professor Marco Pantaleone was recovered from the waters of the Dora river in Turin. Pantaleone had been missing since December 8 following a final phone call with his mother in Sicily and an unexplained absence from work the following day. His family confirmed his death on social media, expressing gratitude to all authorities and volunteers who participated in the extensive search efforts throughout the ordeal.",
+        "fr": "Le corps sans vie du professeur de 42 ans Marco Pantaleone a été retrouvé dans les eaux de la rivière Dora à Turin, en Italie. L'enseignant n'avait plus donné de signes de vie depuis le 8 décembre après un dernier appel téléphonique avec sa mère en Sicile et une absence remarquée sur son lieu de travail. Sa famille a confirmé la triste nouvelle sur les réseaux sociaux, remerciant toutes les personnes qui s'étaient mobilisées pour participer aux recherches menées ces derniers jours."
       }
     },
     {
@@ -194,50 +212,68 @@
       "category": "culture",
       "news": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html",
       "why": {
-        "ar": "أكدت الممثلة البريطانية فلورنس بيغ في مقابلة صحفية علاقتها العاطفية الهادئة مع مواطنها الممثل فين كول بعيداً عن أضواء الإعلام.",
-        "en": "British actress Florence Pugh discussed her quiet and private romantic relationship with fellow British actor Finn Cole in a recent interview.",
-        "fr": "L'actrice britannique Florence Pugh a évoqué sa relation amoureuse discrète avec son compatriote l'acteur Finn Cole dans une récente interview."
+        "ar": "أكدت الممثلة البريطانية فلورنس بيو ارتباطها العاطفي بزميلها الممثل فن كول بعيداً عن أضواء الإعلام.",
+        "en": "British actress Florence Pugh opened up about keeping her low-key romantic relationship with fellow actor Finn Cole private.",
+        "fr": "L'actrice britannique Florence Pugh s'est confiée sur sa relation amoureuse discrète avec l'acteur Finn Cole."
       },
       "summary": {
-        "ar": "تحدثت الممثلة البريطانية فلورنس بيغ عن تفاصيل علاقتها العاطفية بالممثل البريطاني فين كول، نجم مسلسل «بيكي بلايندرز»، مؤكدة حرص الثنائي على إبقاء تفاصيل حياتهما الخاصة بعيدة عن صخب الأضواء. بدأت الشائعات تحوم حول علاقة الثنائي منذ عام 2024، قبل أن تعلن بيغ رسمياً عن العلاقة عبر حسابها على إنستغرام بصورة التقطت لهما على السجادة الحمراء في مارس 2026. وفي مقابلة حديثة مع مجلة «فانيتي فير»، أوضحت بيغ أنها لا تسعى لإخفاء العلاقة تماماً ولكنها تفضل ألا يكون كل شيء مباحاً للعلن، مشددة على شعورها بالاستقرار والأمان في هذه العلاقة.",
-        "en": "British actress Florence Pugh opened up about her relationship with fellow British actor Finn Cole, explaining her choice to keep their romance largely private. Rumors linking the pair first surfaced in 2024, and Pugh made their relationship Instagram official in March 2026 by sharing a red carpet photograph. In a recent interview with Vanity Fair, Pugh elaborated on her stance, stating she does not wish to keep the relationship a complete secret but prefers to avoid excessive public exposure, emphasizing that she feels safe and secure. Cole is widely recognized for his role as Michael Gray in the hit crime drama series Peaky Blinders.",
-        "fr": "L'actrice britannique Florence Pugh s'est confiée sur sa relation avec l'acteur britannique Finn Cole, expliquant son choix de préserver l'intimité de leur couple. Les rumeurs concernant les deux acteurs avaient débuté en 2024, avant que Pugh ne 공식ise leur relation sur Instagram en mars 2026 par le biais d'une photo de tapis rouge. Dans une interview accordée au magazine Vanity Fair, Pugh a expliqué qu'elle ne cherchait pas à garder le secret absolu, mais qu'elle préférait éviter de tout étaler sur la place publique, trouvant dans cette relation un sentiment de sécurité et de stabilité."
+        "ar": "تحدثت الممثلة البريطانية فلورنس بيو في لقاء صحفي عن أسباب حرصها على إبقاء علاقتها العاطفية مع زميلها الممثل فن كول بعيدة عن الأضواء. وكانت النجمة قد أعلنت ارتباطها رسمياً بزميلها نجم مسلسل بيكي بلايندرز عبر منصات التواصل الاجتماعي في وقت سابق من العام. وأوضحت بيو أنها تفضل عدم مشاركة كل تفاصيل حياتها الخاصة علناً، مشيرة إلى شعورها بالاستقرار والأمان في علاقتها الحالية.",
+        "en": "British actress Florence Pugh shared insights into her decision to maintain a low-key romantic relationship with fellow actor Finn Cole. After first sparking romance rumors and later making their relationship official on social media earlier in the year, Pugh explained that she prefers to keep her private life balanced rather than divulging every detail to the public. She emphasized that feeling secure and grounded in her personal life is invaluable, following previous high-profile relationships.",
+        "fr": "L'actrice britannique Florence Pugh s'est confiée lors d'un entretien sur sa décision de garder sa relation amoureuse avec l'acteur Finn Cole relativement discrète. Après avoir officialisé leur couple sur les réseaux sociaux plus tôt dans l'année, la comédienne a expliqué qu'elle préférait ne pas étaler tous les détails de sa vie privée sur la place publique. Elle a souligné à quel point il était précieux de se sentir en sécurité et stable dans sa vie personnelle."
       }
     },
     {
-      "term": "la dépêche",
+      "term": "motor center heinen gmbh",
+      "countries": [
+        "DE"
+      ],
+      "category": "business",
+      "news": "https://www.bild.de/regional/nordrhein-westfalen/autohaus-kette-mit-9-standorten-meldet-insolvenz-an-6b2664477609bcda37716ab3",
+      "why": {
+        "ar": "أعلنت مجموعة شركات السيارات الألمانية موتور سنتر هاينن إفلاسها بسبب ديون تتجاوز خمسة وخمسين مليون يورو.",
+        "en": "German car dealership chain Motor Center Heinen filed for insolvency due to mounting debts exceeding 51 million euros.",
+        "fr": "Le groupe de concessionnaires automobiles allemand Motor Center Heinen s'est déclaré en insolvabilité en raison de dettes dépassant les 51 millions d'euros."
+      },
+      "summary": {
+        "ar": "تقدمت مجموعة سيارات موتور سنتر هاينن العائلية في ألمانيا بطلب لإشهار الإفلاس وإعادة الهيكلة بعد تراكم ديون بقيمة تتجاوز إجمالي واحد وخمسين مليون يورو. وتدير الشركة تسعة فروع في سبعة مدن مختلفة بولاية شمال الراين وستفاليا، وتوظف مئتين وثمانية وعشرين عاملاً. وأوضحت المحكمة المختصة في مدينة دورتموند أن العمليات التجارية ستستمر بشكل طبيعي في الوقت الحالي، بينما تضمن الوكالة الفدرالية للعمل أجور العاملين خلال مرحلة الإجراءات المؤقتة.",
+        "en": "Traditional German family-owned car dealership group Motor Center Heinen filed for preliminary insolvency proceedings after accumulating debts exceeding 51 million euros. The company operates nine locations across seven cities in North Rhine-Westphalia, employing 228 workers and selling brands such as Seat, Cupra, and Kia. The Dortmund district court ordered self-administration insolvency to restructure the business, while management confirmed that operations will continue and employee wages are secured through federal agency funds.",
+        "fr": "Le groupe de concessions automobiles familial allemand Motor Center Heinen s'est placé sous le régime de l'insolvabilité provisoire en raison de dettes s'élevant à plus de 51 millions d'euros. L'entreprise exploite neuf sites dans sept villes de Rhénanie-du-Nord-Westphalie et emploie 228 salariés. Le tribunal d'instance de Dortmund a ordonné une procédure d'insolvabilité autogérée pour restructurer la société, tandis que les activités se poursuivent normalement et que les salaires sont garantis par l'agence fédérale pour l'emploi."
+      }
+    },
+    {
+      "term": "tadej pogačar",
       "countries": [
         "FR"
       ],
-      "category": "world",
-      "news": "https://actu.fr/occitanie/portet-sur-garonne_31433/un-important-incendie-se-declare-dans-une-maison-de-150-m2-pres-de-toulouse-un-homme-evacue_65218853.html",
+      "category": "sports",
+      "news": "https://www.lequipe.fr/Cyclisme-sur-route/Actualites/Comment-nino-seixas-le-frere-de-paul-se-retrouve-en-stage-avec-uae-emirates/1752512",
       "why": {
-        "ar": "تدخل رجال الإطفاء للسيطرة على حريق شب في منزل بمساحة 150 متراً مربعاً قرب مدينة تولوز الفرنسية، مما أسفر عن إجلاء شاب وشكوى صحية.",
-        "en": "Firefighters intervened to tackle a major house fire in a 150-square-meter home near Toulouse, France, resulting in the evacuation of a 25-year-old man.",
-        "fr": "Les pompiers sont intervenus pour maîtriser un important incendie dans une maison de 150 mètres carrés près de Toulouse, entraînant l'évacuation d'un homme de 25 ans."
+        "ar": "شارك نين سيكساس، شقيق بول، في معسكر تدريبي مع فريق الإمارات للدراجات الهوائية.",
+        "en": "Nino Seixas, the brother of Paul, participated in a training camp with the UAE Emirates cycling team.",
+        "fr": "Nino Seixas, le frère de Paul, a participé à un stage d'entraînement avec l'équipe cycliste UAE Emirates."
       },
       "summary": {
-        "ar": "تدخلت فرق الإطفاء بسرعة للسيطرة على حريق كبير اندلع في منزل مساحته نحو 150 متراً مربعاً يقع في بلدة بورتيه سور غارون الواقعة إلى الجنوب من مدينة تولوز الفرنسية. ووصلت فرق الإنقاذ إلى موقع الحادث فور تلقي البلاغات في ساعة مبكرة من مساء الأربعاء، لتجد أن النيران قد اخترقت سقف المبنى المعزول نسبياً. وبفضل استخدام خراطيم المياه، تمكن رجال الإطفاء من إخماد النيران وحماية الطابق الأرضي من التلف الكامل. وأسفر الحادث عن إجلاء شاب يبلغ من العمر 25 عاماً ونقله إلى المستشفى لتلقي العلاج بعد استنشاقه كمية من الدخان.",
-        "en": "Firefighters responded quickly to control a significant house fire that broke out in a 150-square-meter home in Portet-sur-Garonne, south of Toulouse, France. Emergency services arrived on Wednesday evening to find flames had already pierced the roof of the relatively isolated residential building. Utilizing water hoses, firefighters managed to contain the blaze and preserve the ground floor from total destruction. A 25-year-old man inside the home was treated by paramedics for smoke inhalation and subsequently transported to the hospital for medical care.",
-        "fr": "Les sapeurs-pompiers sont intervenus rapidement pour maîtriser un important incendie qui s'est déclaré dans une maison d'environ 150 mètres carrés à Portet-sur-Garonne, au sud de Toulouse. Les secours sont arrivés sur les lieux mercredi en début de soirée, constatant que les flammes avaient déjà percé la toiture du bâtiment résidentiel. Grâce à l'utilisation de lances à eau, les équipes de secours ont réussi à circonscrire l'incendie et à préserver le rez-de-chaussée. Un homme de 25 ans se trouvant à l'intérieur a été pris en charge par les secours pour inhalation de fumée et transporté à l'hôpital."
+        "ar": "شارك الدراج الشاب نين سيكساس، شقيق بول سيكساس البالغ من العمر سبعة عشر عاماً، في معسكر تدريبي مع فريق الإمارات للدراجات الهوائية. ولا تعتبر هذه الخطوة الأولى من نوعها ضمن برنامج المتابعة الذي يخصصه الفريق الإماراتي لاكتشاف المواهب الشابة ورعايتها مبكراً. ويأتي هذا التدريب في وقت تستمر فيه التكهنات حول مستقبل شقيقه الأكبر بول سيكساس وسط اهتمام عدة فرق عالمية بضم النجم الصاعد.",
+        "en": "Seventeen-year-old cyclist Nino Seixas, the younger brother of Paul, participated in a training camp with the UAE Emirates cycling team. The participation is part of a regular development program utilized by the Emirati WorldTour squad to scout and nurture young talents. The camp comes amid widespread speculation regarding the future career path of his older brother, Paul, who remains one of the most sought-after young prospects pursued by multiple top-tier cycling teams.",
+        "fr": "Le jeune cycliste Nino Seixas, âgé de 17 ans et frère de Paul, a pris part à un stage d'entraînement avec l'équipe UAE Emirates. Cette participation s'inscrit dans le cadre d'un programme régulier mis en place par la formation émiratie pour repérer et accompagner les jeunes talents. Ce stage intervient alors que l'avenir de son frère Paul suscite de nombreuses discussions et convoitises au sein du peloton professionnel international."
       }
     },
     {
-      "term": "오픈ai",
+      "term": "今村聖奈",
       "countries": [
-        "KR"
+        "JP"
       ],
-      "category": "tech",
-      "news": "https://www.sedaily.com/article/20131073",
+      "category": "sports",
+      "news": "https://news.yahoo.co.jp/articles/4a8fa62434cccb6a1e43edc8c8b3d5c12ee57a71",
       "why": {
-        "ar": "تستعد شركة «أوبن إيه آي» لإطلاق أول جهاز ذكاء اصطناعي لها عبر إنشاء شبكات توزيع وتوظيف فرق تسويق في الولايات المتحدة وكوريا الجنوبية.",
-        "en": "OpenAI is preparing to launch its first AI device by establishing retail distribution networks and hiring marketing personnel in the U.S. and South Korea.",
-        "fr": "OpenAI se prépare à lancer son premier appareil d'intelligence artificielle en mettant en place des réseaux de distribution et en recrutant du personnel marketing aux États-Unis et en Corée du Sud."
+        "ar": "حضرت الفارسة اليابانية سينا إمامورا حفل القرعة العلنية لسباق كأس أريما كينن مرتدية ملابس أنيقة.",
+        "en": "Japanese female jockey Sena Imamura attended the public barrier draw for the Arima Kinen horse race in formal attire.",
+        "fr": "La jockey japonaise Sena Imamura a assisté au tirage au sort public des couloirs pour la course hippique Arima Kinen dans une tenue élégante."
       },
       "summary": {
-        "ar": "تستعد شركة «أوبن إيه آي» لإطلاق أول جهاز ذكاء اصطناعي لها في الأسواق خلال الفترة بين مارس وأبريل المقبلين، حيث بدأت في بناء شبكات توزيع غير متصلة بالإنترنت وتوظيف كوادر تسويقية في كل من الولايات المتحدة وكوريا الجنوبية واليابان. ونشرت الشركة إعلانات توظيف في مقرها بسان فرانسيسكو لشغل مناصب مسؤولة عن استراتيجيات البيع بالتجزئة والعروض داخل المتاجر بأجور مرتفعة، إضافة إلى مسؤولي تسويق الأجهزة في سيول لتعزيز القيمة لدى العملاء. وتأتي هذه التحركات بالتزامن مع إقامة فعاليات ترويجية وتجريبية سابقة في كوريا، بينما تشير التوقعات إلى أن الجهاز المنتظر، الذي صممه المصمم الشهير جوني إيف، سيكون عبارة عن مكبر صوت ذكي محمول يعمل بالبطارية ويحتوي على كاميرات ومستشعرات بسعر يتراوح بين 300 و400 دولار.",
-        "en": "OpenAI is gearing up to launch its very first artificial intelligence hardware device around March or April of next year, establishing offline retail channels and hiring marketing teams in the U.S., South Korea, and Japan. The company posted job openings at its San Francisco headquarters for retail strategy and visual merchandising roles, alongside hardware marketing positions in Seoul to target local consumer bases. These recruitment efforts follow experiential pop-up events hosted in Seoul. Reports indicate the upcoming device, spearheaded by legendary designer Jony Ive, is expected to be a screenless, battery-powered donut-shaped AI speaker equipped with cameras and sensors, priced between $300 and $400.",
-        "fr": "OpenAI se prépare au lancement de son tout premier appareil d'intelligence artificielle prévu pour mars ou avril prochains, en mettant en place des réseaux de distribution physique et en recrutant des équipes marketing aux États-Unis et en Corée du Sud. L'entreprise a publié des offres d'emploi pour son siège social de San Francisco concernant la stratégie de vente au détail et le marchandisage visuel, tout en cherchant des responsables marketing hardware à Séoul. Ces préparatifs interviennent après des événements pop-up organisés en Corée. Selon les indications, le futur appareil, dont la conception est menée par le designer Jony Ive, devrait prendre la forme d'un haut-parleur intelligent doté d'une batterie, de capteurs et d'un prix estimé entre 300 et 400 dollars."
+        "ar": "حضرت الفارسة اليابانية سينا إمامورا البالغة من العمر ثلاثة وعشرين عاماً حفل القرعة العلنية لتحديد خانات الانطلاق للنسخة المرتقبة من سباق كأس أريما كينن الشهير. وتستعد إمامورا لتصبح أول فارسة تشارك في هذا الحدث الكبير كقائدة للفرس المتميزة. وأثارت إطلالتها الرسمية بارتدائها بدلة أنيقة وربطة عنق فاخرة تفاعلاً واسعاً وإعجاب محبي رياضة سباق الخيل على منصات التواصل الاجتماعي.",
+        "en": "Twenty-three-year-old Japanese jockey Sena Imamura attended the public barrier draw event for the prestigious Arima Kinen horse racing championship in Tokyo. Imamura made headlines as the first female jockey to ever ride in the historic year-end G1 race, partnering with the three-year-old filly Juriyoku Piero. Dressed in a formal suit paired with a high-end designer tie, Imamura drew the 14th stall in the outer gate, capturing significant attention and praise from racing fans online.",
+        "fr": "La jockey japonaise Sena Imamura, âgée de 23 ans, a assisté à la cérémonie de tirage au sort des couloirs pour la prestigieuse course hippique Arima Kinen. Imamura s'apprête à devenir la première femme jockey à participer à cette épreuve reine de fin d'année. Vêtue d'un costume élégant et arborant une cravate de grande marque, elle a sélectionné la quatorzième stalle de départ, suscitant de nombreux commentaires positifs de la part des passionnés de courses hippiques."
       }
     },
     {
@@ -248,86 +284,50 @@
       "category": "science",
       "news": "https://www.infobae.com/america/ciencia-america/2026/12/24/asi-es-el-arbol-de-navidad-que-brilla-a-2500-anos-luz-de-la-tierra/",
       "why": {
-        "ar": "نشرت وكالة ناسا صورة جديدة لمجموعة النجوم الفتية «NGC 2264» التي تشابه في تكوينها شكل شجرة عيد الميلاد المجيد على بعد 2500 سنة ضوئية.",
-        "en": "NASA published a new composite image of the young star cluster NGC 2264, resembling a cosmic Christmas tree located 2,500 light-years from Earth.",
-        "fr": "La NASA a publié une nouvelle image composite du jeune amas d'étoiles NGC 2264, qui ressemble à un arbre de Noël cosmique situé à 2 500 années-lumière de la Terre."
+        "ar": "نشرت وكالة ناسا صورة جديدة لمجموعة نجوم ناشئة تشبه في شكلها وألوانها شجرة عيد الميلاد.",
+        "en": "NASA released a composite image of a young star cluster known as the Christmas Tree Cluster located in our galaxy.",
+        "fr": "La NASA a publié une image composite d'un jeune amas d'étoiles qui rappelle la forme d'un arbre de Noël dans notre galaxie."
       },
       "summary": {
-        "ar": "كشفت وكالة الفضاء الأمريكية «ناسا» عن صورة مركبة جديدة لمجموعة النجوم الفتية المعروفة باسم «NGC 2264» والتي تبدو أشبه بشجرة عيد الميلاد كونية مضاءة على بعد 2,500 سنة ضوئية من كارض. وتتكون هذه التشكيلة الفضائية من نجوم شابة تتراوح أعمارها بين مليون و5 ملايين سنة، وتضيء بفضل سحب الغاز والنقاط الزرقاء والبيضاء التي تصدر الأشعة السينية والتي رصدها مرصد تشاندرا التابع لناسا. ولإبراز هذا التشابه مع شجرة الاحتفالات، تم تدوير الصورة المركبة بنحو 160 درجة عن الاتجاه الفلكي المعتاد لتظهر قمة الهيكل نحو الأعلى، بينما تومض النجوم الشابة في الرسوم المتحركة تماماً كأضواء زينة العيد.",
-        "en": "NASA has released a new composite image of the young star cluster NGC 2264, located roughly 2,500 light-years from Earth, which bears a striking resemblance to a cosmic Christmas tree. The cluster consists of young stars ranging from one to five million years old, illuminated alongside gas clouds. Blue and white spots represent young stars emitting X-rays detected by NASA's Chandra X-ray Observatory. To accentuate the festive resemblance, the image was rotated approximately 160 degrees from standard astronomical orientation, positioning the peak of the structure near the top edge and creating an effect where the stars twinkle like holiday lights in animated versions.",
-        "fr": "La NASA a publié une nouvelle image composite du jeune amas d'étoiles NGC 2264, situé à environ 2 500 années-lumière de la Terre, qui évoque la forme d'un arbre de Noël cosmique. Cet amas est composé de jeunes étoiles âgées d'un à cinq millions d'années, illuminées par des nuages de gaz. Les points bleus et blancs correspondent à de jeunes étoiles émettant des rayons X captés par l'observatoire Chandra de la NASA. Pour mettre en valeur cette ressemblance, l'image a été tournée d'environ 160 degrés par rapport à l'orientation astronomique habituelle, plaçant le sommet de la structure vers le haut."
+        "ar": "نشرت وكالة الفضاء الأمريكية ناسا صورة مركبة جديدة لمجموعة نجمية حديثة التكوين تقع على مسافة نحو ألفين وخمسمائة سنة ضوئية من الأرض وتعرف باسم إن جي سي ألفين ومائتين وستين الأربعة. وأظهرت المعالجة اللونية والدوران المتعمد للصورة شبهاً ملحوظاً بشجرة عيد الميلاد مزينة بأضواء متلألئة. وتتكون هذه التشكيلة الفلكية من نجوم فتية تتراوح أعمارها بين مليون وخمسة ملايين سنة تصدر أشعة سينية رصدها مرصد تشاندرا التابع لناسا.",
+        "en": "NASA released a new composite image of a young star cluster in the Milky Way known as NGC 2264, located roughly 2,500 light-years from Earth. Through intentional color selection and rotation, the cosmic structure resembles a decorated Christmas tree adorned with glowing lights. The cluster consists of young stars ranging from one to five million years old, with their X-ray emissions captured by NASA's Chandra X-ray Observatory appearing to twinkle like holiday decorations.",
+        "fr": "L'agence spatiale américaine NASA a publié une nouvelle image composite d'un amas de jeunes étoiles de la Voie lactée, désigné sous le nom de NGC 2264, situé à environ 2 500 années-lumière de la Terre. Grâce à un traitement visuel spécifique et une rotation de l'image, la nébuleuse présente une ressemblance frappante avec un arbre de Noël illuminé. Cet ensemble cosmique est composé d'étoiles jeunes âgées de un à cinq millions d'années dont les émissions de rayons X ont été captées par l'observatoire Chandra."
       }
     },
     {
-      "term": "marruecos",
+      "term": "vivienda",
       "countries": [
         "ES"
       ],
-      "category": "sports",
-      "news": "https://www.marca.com/futbol/futbol-femenino/2026/12/24/marruecos-oficial-salida-jorge-vilda.html",
-      "why": {
-        "ar": "أضفت الجامعة الملكية المغربية لكرة القدم الطابع الرسمي على إنهاء مهام المدرب الإسباني خورخي فيلدا على رأس الإدارة الفنية لمنتخب السيدات.",
-        "en": "The Royal Moroccan Football Federation officially confirmed the departure of Spanish coach Jorge Vilda as manager of the women's national team.",
-        "fr": "La Fédération royale marocaine de football a officialisé le départ de l'entraîneur espagnol Jorge Vilda de son poste de sélectionneur de l'équipe féminine."
-      },
-      "summary": {
-        "ar": "أضفت الجامعة الملكية المغربية لكرة القدم رسمياً الطابع الرسمي على إنهاء عقد المدرب الإسباني خورخي فيلدا كمدير فني لمنتخب السيدات المغربي، بعد شهرين من تولي الفرنسي إيريك بلاهيك المسؤولية بديلاً له. وعبرت الجامعة في بيان رسمي عن شكرها وتقديرها العميق للجهود التي بذلها فيلدا طوال فترة توليه منصبه، متمنية له التوفيق في مسيرته المهنية. وكان فيلدا قد تولى تدريب «لبؤات الأطلس» في عام 2003 بعد فترة قصيرة من قيادته للمنتخب الإسباني لتحقيق لقب كأس العالم. وتحت قيادته، بلغ المنتخب المغربي الدور نصف نهائي كأس أمم إفريقيا الأخيرة، محققاً تأهلاً تاريخياً إلى بطولة كأس العالم للسيدات المقررة في البرازيل عام 2027.",
-        "en": "The Royal Moroccan Football Federation (FRMF) has officially formalized the dismissal of Jorge Vilda as manager of the Moroccan women's national team, two months after French coach Eric Blahic took over the role. In an official statement, the federation expressed sincere gratitude and deep appreciation for Vilda's efforts during his tenure, wishing him success in his future professional career. Vilda had assumed leadership of the Atlas Lionesses in 2023, shortly after winning the Women's World Cup with the Spanish national team. Under his guidance, Morocco reached the semifinals of the Africa Women Cup of Nations and secured qualification for the 2027 Women's World Cup in Brazil.",
-        "fr": "La Fédération royale marocaine de football (FRMF) a officialisé le départ de Jorge Vilda du poste de sélectionneur de l'équipe féminine du Maroc, deux mois après son remplacement par le technicien français Eric Blahic. Dans un communiqué, la FRMF a exprimé sa sincère gratitude envers l'entraîneur espagnol pour les efforts fournis durant sa mission. Vilda avait pris les commandes des Lionnes de l'Atlas en 2023, peu de temps après avoir remporté la Coupe du monde avec la sélection féminine espagnole. Sous sa houlette, l'équipe marocaine a atteint les demi-finales de la dernière Coupe d'Afrique des Nations et a décroché sa qualification pour la Coupe du monde féminine 2027 au Brésil."
-      }
-    },
-    {
-      "term": "famiglia",
-      "countries": [
-        "IT"
-      ],
       "category": "world",
-      "news": "https://www.repubblica.it/cronaca/2026/12/23/news/famiglia_nel_bosco_i_bambini_a_casa_solo_per_natale_capodanno_e_befana_nessun_rientro_definitivo-425822231/",
+      "news": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html",
       "why": {
-        "ar": "قررت السلطات الإيطالية السماح لأطفال عائلة الغابة بالعودة إلى منزل العائلة مؤقتاً خلال أيام الأعياد فقط دون إقرار عودة نهائية.",
-        "en": "Italian authorities allowed the children of the 'forest family' to return home temporarily for the Christmas and New Year holidays without a permanent return.",
-        "fr": "Les autorités italiennes ont autorisé les enfants de la « famille de la forêt » à rentrer chez eux temporairement pour les fêtes de fin d'année, sans retour définitif."
+        "ar": "أيدت المحكمة العليا الإسبانية قرار طرد عائلة ورثت إشغال منزل كان قد سلمه مصارع ثيران لمساعده في عام 1971.",
+        "en": "The Spanish Supreme Court upheld an eviction order for a property originally lent by a bullfighter to his assistant in 1971.",
+        "fr": "La Cour suprême espagnole a confirmé une ordonnance d'expulsion concernant un logement prêté à l'origine par un torero à son assistant en 1971."
       },
       "summary": {
-        "ar": "أثارت قضية العائلة الإيطالية المعروفة إعلامياً بـ«عائلة الغابة» اهتماماً واسعاً، بعدما سُمح للأطفال بالعودة إلى المنزل العائلي بشكل مؤقت فقط خلال فترة أعياد الميلاد ورأس السنة وعيد الغطاس، مع استبعاد وجود أي قرار بعودة نهائية في الوقت الحالي. وتتابع الجهات المعنية هذه القضية التي شغلت الرأي العام حول ظروف معيشة الأطفال وتربيتهم خارج النظم التقليدية، وسط متابعة إعلامية وقانونية مستمرة لمصير الأسرة وتطورات الوضع القانوني والاجتماعي للأطفال المعنيين.",
-        "en": "Italian authorities have permitted the children of the so-called 'forest family' to return to their family home temporarily exclusively for the Christmas, New Year, and Epiphany holidays, with no permanent return approved. The high-profile case, which captured public attention regarding the unconventional lifestyle and rearing of the children away from standard societal structures, continues to be monitored closely by social services and legal authorities as evaluations regarding the children's living arrangements proceed.",
-        "fr": "Les autorités italiennes ont autorisé les enfants de la « famille de la forêt » à regagner leur foyer familial à titre temporaire uniquement pour les fêtes de Noël, du Nouvel An et de l'Épiphanie, excluant pour l'instant tout retour définitif. Cette affaire, qui a suscité un vif émoi dans l'opinion publique en raison du mode de vie marginal de la famille, fait l'objet d'un suivi strict de la part des services sociaux et des autorités judiciaires compétentes."
+        "ar": "أصدرت المحكمة العليا الإسبانية حكماً نهائياً يقضي بتأييد إخلاء منزل ملك لمصارع ثيران محترف كان قد سمح لمساعده بالسكن فيه مجاناً منذ عام 1971. ورفضت المحكمة دعاوى أبناء المساعد الراحل الذين طالبوا بملكية العقار استناداً إلى مرور سنوات طويلة على إقامتهم فيه. وتعود فصول القضية إلى عام 2022 عندما لجأ المالك إلى القضاء لاستعادة منزله بعد وفاة أرملة مساعده، ليحسم القضاء النزاع لصالح حق الملكية الفردية.",
+        "en": "The Spanish Supreme Court ruled in favor of a professional bullfighter, confirming the eviction order for a home he originally permitted his assistant to live in rent-free starting in 1971. The court rejected claims from the assistant's adult children who argued they acquired ownership through long-term habitation. The legal battle began in 2022 when the property owner filed an eviction lawsuit following the death of the assistant's widow, ultimately restoring possession rights to the original owner.",
+        "fr": "La Cour suprême espagnole a donné raison à un torero en confirmant l'expulsion d'un logement qu'il avait prêté à titre gracieux à son assistant en 1971. La haute juridiction a rejeté les prétentions des enfants de l'ancien assistant qui revendiquaient la propriété du bien après y avoir résidé pendant de nombreuses décennies. L'affaire avait débuté en 2022 lorsque le propriétaire avait entamé des démarches judiciaires pour récupérer son bien immobilier à la suite du décès de la veuve de son collaborateur."
       }
     },
     {
-      "term": "indonesia",
-      "countries": [
-        "ID"
-      ],
-      "category": "business",
-      "news": "https://www.reuters.com/world/asia-pacific/turkey-set-transfer-russian-s-400-missile-systems-indonesia-sources-say-2026-12-24/",
-      "why": {
-        "ar": "تشير تقارير إعلامية إلى استعداد تركيا لبدء عملية نقل منظومة الدفاع الجوي الروسية S-400 إلى إندونيسيا خلال الساعات المقبلة.",
-        "en": "Media reports indicate that Turkey is set to begin transferring Russian S-400 defense systems to Indonesia in the coming hours.",
-        "fr": "Des sources indiquent que la Turquie s'apprête à entamer le transfert de systèmes de défense russes S-400 vers l'Indonésie dans les prochaines heures."
-      },
-      "summary": {
-        "ar": "نقلت مصادر مطلعة أن تركيا تستعد لبدء عملية نقل منظومة الصواريخ الروسية المضادة للطائرات من طراز S-400 إلى إندونيسيا خلال الساعات المقبلة. وتأتي هذه الخطوة في ظل مباحثات عسكرية استراتيجية وتعاون دفاعي متنامٍ بين الأطراف المعنية، بينما تواصل إندونيسيا جهودها لتعزيز قدراتها العسكرية والأمنية، بما في ذلك التخطيط لمضاعفة الاحتياطي العسكري وتتبع مؤشرات التضخم المحلي التي بلغت نسبتها 3.01% خلال شهر نوفمبر الماضي مدفوعة بعوامل اقتصادية متعددة.",
-        "en": "Sources indicate that Turkey is preparing to begin the transfer of Russian S-400 defense systems to Indonesia within the coming hours. This development coincides with strategic military discussions and evolving defense cooperation involving the nations. Meanwhile, Indonesia has been actively pursuing measures to strengthen its military posture, including efforts to nearly double its military reserves, while also managing domestic economic indicators such as a November inflation rate hitting 3.01% driven by various consumer and market factors.",
-        "fr": "Selon des sources concordantes, la Turquie s'apprête à entamer le transfert des systèmes de défense antimissile russes S-400 vers l'Indonésie dans les prochaines heures. Cette démarche s'inscrit dans le cadre de discussions stratégiques et de partenariats de défense en développement. Parallèlement, l'Indonésie poursuit ses efforts pour moderniser ses capacités militaires et accroître ses réserves de défense, tout en gérant sa situation économique intérieure marquée par une inflation en novembre atteignant 3,01 % sous l'effet de divers facteurs de marché."
-      }
-    },
-    {
-      "term": "تمثال",
+      "term": "cedric doumbe",
       "countries": [
         "DZ"
       ],
-      "category": "culture",
-      "news": "https://www.alarabiya.net/north-africa/algeria/2026/12/24/%D8%A7%D8%B7%D9%88%D9%84-%D9%85%D9%86-%D8%AA%D9%85%D8%AB%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B3%D9%8A%D8%AD-%D9%81%D9%8A-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%AA%D8%AE%D8%B7%D8%B7-%D9%84%D8%AA%D8%AE%D9%84%D9%8A%D8%AF-%D8%A7%D9%84%D8%A7%D9%85%D9%8A%D8%B1-%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1",
+      "category": "sports",
+      "news": "https://www.mostvaluablepromotions.com/jake-paul-vs-cedric-doumbe-free-prelims-how-to-watch/",
       "why": {
-        "ar": "أعلنت الجزائر عن خطوة لتخليد ذكرى الأمير عبد القادر بإقامة تمثال عملاق يتجاوز طوله تمثال المسيح الفادي في البرازيل.",
-        "en": "Algeria announced plans to honor Emir Abdelkader by erecting a massive statue surpassing the height of Brazil's Christ the Redeemer.",
-        "fr": "L'Algérie a annoncé son intention d'honorer l'émir Abdelkader en érigeant une statue monumentale surpassant la hauteur du Christ Rédempteur au Brésil."
+        "ar": "سدد بطل الكيك بوكسينغ السابق سيدريك دومبي ضربة قاضية حاسمة أطاحت بجيك بول في نزالهما بدبي.",
+        "en": "Former kickboxing world champion Cedric Doumbe secured a sixth-round knockout victory over Jake Paul in Dubai.",
+        "fr": "L'ancien champion du monde de kickboxing Cédric Doumbé s'est imposé par KO au sixième round face à Jake Paul lors de leur combat à Dubaï."
       },
       "summary": {
-        "ar": "أعلنت السلطات في الجزائر عن مشروع لإقامة تمثال تذكاري ضخم للأمير عبد القادر، بحيث يفوق في طوله تمثال المسيح الفادي الشهير في البرازيل، تخليداً لدوره التاريخي والوطني البارز. وفي سياق متصل بالشأن الثقافي والفني، قررت وزارة الثقافة إقامة تمثال للفنان المصري الراحل محمد منير في ساحة دار الأوبرا، ليصبح بذلك ضمن كبار الفنانين الذين يحظون بهذا التكريم الخاص في صرح دار الأوبرا المصرية.",
-        "en": "Algeria has announced plans to commemorate Emir Abdelkader by constructing a monumental statue designed to surpass the height of Brazil's famous Christ the Redeemer statue, honoring his historical and national legacy. In a separate cultural development, the Ministry of Culture decided to commission a statue of the renowned Egyptian singer Mohamed Mounir to be placed in the Cairo Opera House plaza, joining a select group of legendary artists previously honored with statues at the prestigious cultural institution.",
-        "fr": "L'Algérie a annoncé un projet visant à immortaliser la figure historique de l'émir Abdelkader à travers l'érection d'une statue monumentale qui dépassera en hauteur la célèbre statue du Christ Rédempteur au Brésil. Parallèlement, dans le domaine culturel, le ministère de la Culture a approuvé la conception d'un buste ou d'une statue en hommage au célèbre chanteur égyptien Mohamed Mounir sur la place de l'Opéra, rejoignant ainsi d'autres grands noms de l'art honorés par l'institution."
+        "ar": "حقق بطل العالم السابق في رياضة الكيك بوكسينغ سيدريك دومبي فوزاً مدوياً على الأمريكي جيك بول بإسقاطه بالضربة القاضية في الجولة السادسة بمدينة دبي. وواجه بول صعوبات بالغة في مجاراة قوة لكمات خصمه الفرنسي الكاميروني طوال النزال إلى أن تلقت شباكه لكمة يسارية قاضية أنهت اللقاء. وشهدت نهاية المواجهة توتراً بعدما صعد البريطاني كي إس آي إلى الحلبة لمواجهة بول في مشهد أثار استغراب المتابعين وألقى بظلاله على إنجاز دومبي.",
+        "en": "Former two-time kickboxing world champion Cedric Doumbe delivered a devastating sixth-round knockout victory over Jake Paul at the Coca-Cola Arena in Dubai. Paul struggled significantly against Doumbe's punching power throughout the bout before a powerful left hook sent him to the canvas, unable to beat the count. The post-fight celebration was overshadowed by a farcical confrontation when British internet personality KSI entered the ring to exchange verbal jabs and challenge Paul to a future match.",
+        "fr": "L'ancien double champion du monde de kickboxing Cédric Doumbé a signé une victoire éclatante par KO au sixième round contre Jake Paul à la Coca-Cola Arena de Dubaï. Paul a subi la puissance de frappe de son adversaire tout au long du combat avant d'être terrassé par un crochet gauche décisif. La fin de la rencontre a été marquée par la montée sur le ring du Britannique KSI, qui est venu provoquer l'Américain en vue d'un prochain affrontement sur le plan sportif."
       }
     }
   ]
