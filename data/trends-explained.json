@@ -1,50 +1,85 @@
 {
-  "updated": "2026-12-25T18:54:43.580Z",
+  "updated": "2026-12-25T20:06:34.584Z",
   "items": [
+    {
+      "term": "nba",
+      "countries": [
+        "IN",
+        "KR",
+        "ID",
+        "NG"
+      ],
+      "category": "sports",
+      "news": "https://sports.ndtv.com/us/nba/lebron-james-and-bronny-set-for-historic-christmas-day-nba-showdown-12512531",
+      "why": {
+        "ar": "سيخوض النجمان ليبرون جيمس وبروني جيمس مواجهة تاريخية مرتقبة في دوري كرة السلة الأمريكي للمحترفين يوم عيد الميلاد.",
+        "en": "LeBron James and Bronny James are set for a historic Christmas Day showdown in the NBA.",
+        "fr": "LeBron James et Bronny James se préparent pour un affrontement historique le jour de Noël en NBA."
+      },
+      "summary": {
+        "ar": "يشهد دوري كرة السلة الأمريكي للمحترفين (NBA) مواجهة عائلية تاريخية يوم عيد الميلاد تجمع بين النجم المخضرم ليبرون جيمس ونجله بروني جيمس. وتأتي هذه المباراة ضمن جدول حافل بالفعاليات والمباريات الكبرى التي تقام خلال العطلة. كما شهدت الفترة نفسها تحركات في سوق الانتقالات، أبرزها صفقة تبادلية تخص فريق ساكرامنتو كينغز لجلب لاعب بحجم قاعة الأعظم، إلى جانب تقارير حول صفقات أخرى وتأثيراتها على فرق مثل غولدن ستايت واريورز ولوس أنجلوس كليبرز.",
+        "en": "The NBA features a historic Christmas Day showdown between superstar LeBron James and his son Bronny James. This marquee matchup highlights a busy holiday schedule filled with high-profile games. Additionally, the league saw significant activity around the trade market, including a sole Christmas Day trade that helped the Sacramento Kings acquire a future Hall of Famer. Various trade rumors and roster impacts also circulated regarding teams like the Golden State Warriors and Los Angeles Clippers.",
+        "fr": "La NBA propose un affrontement historique le jour de Noël entre la superstar LeBron James et son fils Bronny James. Ce match phare s'inscrit dans un calendrier de vacances très chargé et très médiatisé. Par ailleurs, la période a été marquée par des mouvements sur le marché des transferts, notamment un échange unique le jour de Noël ayant permis aux Sacramento Kings d'accueillir un futur membre du Hall of Fame, ainsi que des rumeurs concernant les Golden State Warriors et les Los Angeles Clippers."
+      }
+    },
     {
       "term": "knicks vs spurs",
       "countries": [
         "ID",
-        "NG",
-        "AU",
         "SA",
         "AE"
       ],
       "category": "sports",
       "news": "https://www.usatoday.com/story/sports/nba/2026/12/25/spurs-knicks-christmas-time-tv-odds-score-highlights--live/93375978007/",
       "why": {
-        "ar": "تواجه فريقا نيويورك نيكس وسان أنطونيو سبيرز في مباراة عودة بنهائيات دوري كرة السلة الأمريكي للمحترفين ضمن جدول مباريات عيد الميلاد.",
-        "en": "The New York Knicks and San Antonio Spurs faced off in an NBA Finals rematch as part of the Christmas Day game slate.",
-        "fr": "Les New York Knicks et les San Antonio Spurs se sont affrontés lors d'un match revanche des finales NBA dans le cadre du programme de Noël."
+        "ar": "قاد اللاعب فيكتور ويمبانياما فريق سان أنطونيو سبيرز لتحقيق فوز مثير على نيويورك نيكس في مباراة عيد الميلاد ضمن إعادة لنهائيات الدوري.",
+        "en": "Victor Wembanyama delivered a masterclass as the San Antonio Spurs beat the New York Knicks in a Christmas Day rematch.",
+        "fr": "Victor Wembanyama a réalisé une prestation magistrale lors de la victoire des San Antonio Spurs contre les New York Knicks le jour de Noël."
+      },
+      "summary": {
+        "ar": "قدم النجم الشاب فيكتور ويمبانياما أداءً استثنائياً وصف بتحفة عيد الميلاد، ليقود فريق سان أنطونيو سبيرز لتحقيق انتصار مهم على نيويورك نيكس. جاءت هذه المواجهة في إطار مباريات عيد الميلاد الخاصة بدوري كرة السلة الأمريكي للمحترفين، والتي مثلت إعادة مرتقبة للقاءات القمة السابقة. ورغم تعرض ويمبانياما لإنذار إصابة مخيف أثناء اللقاء، إلا أنه عاد ليؤلق ويهدي فريقه فوزاً دفع بالنيويورك نيكس للتاخر دون معدل 50% في جدول الترتيب.",
+        "en": "Young star Victor Wembanyama delivered a Christmas masterpiece to lead the San Antonio Spurs to a victory over the New York Knicks. The matchup took place during the NBA's marquee Christmas slate as a high-profile rematch. Despite an injury scare during the game, Wembanyama returned to secure the win for the Spurs, successfully pushing the Knicks below the .500 winning percentage mark in the standings.",
+        "fr": "La jeune star Victor Wembanyama a livré un chef-d'œuvre le jour de Noël pour mener les San Antonio Spurs à la victoire face aux New York Knicks. Cette rencontre s'est déroulée lors du programme festif de la NBA dans le cadre d'un match revanche très attendu. Malgré une frayeur suite à une alerte de blessure, Wembanyama est revenu sur le parquet pour offrir la victoire à son équipe et faire basculer les Knicks sous la barre des 50 % de victoires."
       }
     },
     {
-      "term": "nfl",
+      "term": "celtics - heat",
       "countries": [
-        "BR",
+        "ES",
         "IT",
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://www.msn.com/es-mx/deportes/baloncesto/boston-celtics-vs-miami-heat-a-qu%C3%A9-hora-y-d%C3%B3nde-ver-el-partido-de-la-nba/ar-AA2kkM9j",
+      "why": {
+        "ar": "يستعد فريقا بوسطن سلتيكس وميامي هيت لخوض مواجهة مرتقبة ضمن مباريات عيد الميلاد في دوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Boston Celtics and Miami Heat prepare to face each other in a high-stakes matchup on Christmas Day in the NBA.",
+        "fr": "Les Boston Celtics et le Miami Heat se préparent à s'affronter lors d'un match très attendu le jour de Noël en NBA."
+      },
+      "summary": {
+        "ar": "يدخل فريق بوسطن سلتيكس المباراة بمعنويات مرتفعة وسجل قوي يضم 22 انتصاراً مقابل 8 هزائم، متصدراً ترتيب الشرق بعد فوزه الأخير في الوقت الإضافي على بورتلاند ترايل بلايزرز ومحققاً سلسلة من 10 انتصارات متتالية. في المقابل، يحل ميامي هيت في المركز الثاني بالمنفرعة ذاتها برصيد 20 فوزاً و10 هزائم، رغم تعثره الأخير أمام شيكاغو بولز. وتاريخياً، تواجه الفريقان 37 مرة في المواسم الخمسة الأخيرة، حسم سلتيكس 25 منها لصالحهم، بينما فاز هيت في 12 مباراة.",
+        "en": "The Boston Celtics enter the matchup with a strong 22-8 record, sitting atop the Eastern Conference standings following an overtime win against the Portland Trail Blazers and a 10-game winning streak. Meanwhile, the Miami Heat hold the second spot in the East with a 20-10 record, despite a recent loss to the Chicago Bulls. Historically, the two teams have faced each other 37 times over the past five seasons, with Boston winning 25 encounters and Miami claiming 12.",
+        "fr": "Les Boston Celtics abordent la rencontre avec un bilan solide de 22 victoires et 8 défaites, occupant la première place de la Conférence Est après une victoire en prolongation contre les Portland Trail Blazers et une série de 10 victoires consécutives. De son côté, le Miami Heat occupe la deuxième position de la même conférence avec un bilan de 20 victoires et 10 défaites, malgré un récent revers face aux Chicago Bulls. Historiquement, les deux équipes se sont affrontées 37 fois au cours des cinq dernières saisons, avec 25 victoires pour Boston et 12 pour Miami."
+      }
+    },
+    {
+      "term": "celtics vs heat",
+      "countries": [
+        "IN",
+        "NG",
         "AU"
       ],
       "category": "sports",
-      "news": "https://exame.com/esporte/nfl-estreia-na-netflix-com-jogos-de-natal-e-show-de-beyonce-sem-falhas-tecnicas/",
+      "news": "https://bleacherreport.com/liveblogs/25548838-miami-heat-vs-boston-celtics-live-nba-updates-scores-and-highlights",
       "why": {
-        "ar": "حققت رابطة كرة القدم الأمريكية (NFL) تاريخاً من خلال إقامت مباراتين في عيد الميلاد بُثتا عالمياً على منصة نتفليكس وتخللتهما عروض فنية.",
-        "en": "The NFL made history by debuting on Netflix with a pair of globally broadcast Christmas games featuring live musical performances.",
-        "fr": "La NFL a marqué l'histoire en débutant sur Netflix avec une paire de matchs de Noël diffusés mondialement et accompagnés de performances musicales."
-      }
-    },
-    {
-      "term": "اتحاد الجزائر ضد مولودية الجزائر",
-      "countries": [
-        "EG",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/ar-ae/news/other/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B6%D8%AF-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A/ar-AA2kl0VR",
-      "why": {
-        "ar": "التقى فريقا اتحاد الجزائر ومولودية الجزائر في ديربي حماسي ضمن منافسات المرحلة الحادية عشرة من الدوري الجزائري لكرة القدم.",
-        "en": "USM Alger and MC Alger faced off in an exciting derby match during the 11th round of the Algerian Professional Ligue 1.",
-        "fr": "L'USM Alger et le MC Alger se sont affrontés lors d'un derby passionnant comptant pour la 11e journée du championnat algérien de football."
+        "ar": "شهدت مواجهة القمة بين بوسطن سلتيكس وميامي هيت في عيد الميلاد تنافساً شرساً على صدارة المنطقة الشرقية.",
+        "en": "The top-of-the-table Christmas Day clash between the Boston Celtics and Miami Heat featured intense perimeter action.",
+        "fr": "Le choc de haut de tableau du jour de Noël entre les Boston Celtics et le Miami Heat a été marqué par une intense bataille sur le périmètre."
+      },
+      "summary": {
+        "ar": "التقى فريقا بوسطن سلتيكس وميامي هيت في مباراة قمة مرتقبة على صدارة المنطقة الشرقية لدوري كرة السلة الأمريكي للمحترفين يوم عيد الميلاد. وتميزت مجريات اللقاء بفعالية كبيرة من جانب سلتيكس الذي نجح مبكراً في تسديد عدة رميات ثلاثية ناجحة وصنع فرص تسجيل ممتازة في معظم الهجمات. وشكل تنوع خيارات بوسطن الهجومية حول القوس تحدياً دفاعياً كبيراً لميامي في محاولة احتواء خطورتهم.",
+        "en": "The Boston Celtics and Miami Heat faced off in a marquee top-of-the-table battle in the Eastern Conference on Christmas Day. Boston capitalized early with successful three-point shooting and generated quality scoring opportunities on most possessions. The Celtics' offensive versatility around the perimeter proved to be a difficult challenge for Miami's defense to contain throughout the contest.",
+        "fr": "Les Boston Celtics et le Miami Heat se sont affrontés lors d'un choc au sommet de la Conférence Est le jour de Noël. Boston a rapidement fait la différence en réussissant plusieurs tirs à trois points et en se procurant de bonnes opportunités de tir sur la plupart de ses possessions. La polyvalence offensive des Celtics autour du périmètre a posé de sérieux problèmes à la défense de Miami."
       }
     },
     {
@@ -54,11 +89,73 @@
         "DZ"
       ],
       "category": "world",
-      "news": "https://www.emaratalyoum.com/politics/news/XRDNJ23DFZKNZIE77IWYNCTODA/",
+      "news": "https://www.bbc.com/arabic/articles/c8x2nrkewq7o",
       "why": {
-        "ar": "واجهت زعيمة حزب التجمع الوطني الفرنسي مارين لوبان تحديات جديدة في طموحاتها الرئاسية بعد ظهور عمدة مدينة كان ديفيد ليسنار في المشهد السياسي.",
-        "en": "French National Rally leader Marine Le Pen faced new challenges to her presidential ambitions following the emergence of Cannes mayor David Lisnard in the political landscape.",
-        "fr": "La cheffe du Rassemblement national français, Marine Le Pen, a fait face à de nouveaux défis dans ses ambitions présidentielles après l'émergence du maire de Cannes, David Lisnard."
+        "ar": "أعلنت زعيمة اليمين المتشدد في فرنسا مارين لوبان ترشحها لانتخابات الرئاسة لعام 2027 والطعن في حكم إدانتها.",
+        "en": "French far-right leader Marine Le Pen announced her candidacy for the 2027 presidential election and plans to appeal her conviction.",
+        "fr": "La cheffe de file de l'extrême droite française Marine Le Pen a annoncé sa candidature à l'élection présidentielle de 2027 et son intention de faire appel de sa condamnation."
+      },
+      "summary": {
+        "ar": "أعلنت سياسية اليمين المتشدد البارزة في فرنسا مارين لوبان عن ترشحها رسمياً للانتخابات الرئاسية المقرر عقدها في عام 2027، وذلك بالتزامن مع إعلانها الطعن أمام محكمة النقض ضد حكم استئناف باريس الذي أدانها باختلاس أموال أوروبية. وتضمن حكم المحكمة تغريمها والسجن لثلاث سنوات مع إيقاف التنفيذ جزئياً، إضافة إلى عقوبة ارتداء سوار إلكتروني لمدة عام مع السماح لها بالترشح. ويأتي هذا القرار بعد تكهنات سابقة حول احتمال ترشح رئيس حزبها الشاب جوردان بارديلا، ليشكل إعلان لوبان انطلاقة مبكرة لحملتها الانتخابية رغم التحديات القضائية.",
+        "en": "Prominent French far-right politician Marine Le Pen officially announced her candidacy for the 2027 presidential election while simultaneously declaring plans to appeal her conviction by the Paris Court of Appeal for embezzlement of European Union funds. The court ruling sentenced her to a fine, a three-year prison term with partial suspension, and a one-year electronic monitoring bracelet while allowing her to run for office. This political move follows previous speculation that she might step aside for her party's leader, Jordan Bardella, effectively launching her campaign despite ongoing legal hurdles.",
+        "fr": "La figure de l'extrême droite française Marine Le Pen a officiellement annoncé sa candidature à l'élection présidentielle de 2027, tout en déclarant son intention de se pourvoir en cassation contre sa condamnation par la cour d'appel de Paris pour détournement de fonds européens. Le jugement prévoyait une amende, une peine de prison de trois ans avec sursis partiel et un an de bracelet électronique, tout en maintenant son éligibilité. Cette décision met fin aux spéculations selon lesquelles elle pourrait céder sa place au président de son parti, Jordan Bardella, marquant ainsi le lancement de sa campagne malgré les obstacles judiciaires."
+      }
+    },
+    {
+      "term": "bears vs packers",
+      "countries": [
+        "IN",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.nytimes.com/athletic/live-blogs/packers-vs-bears-live-score-updates-nfl-christmas-result/XRkHphcvakG1/",
+      "why": {
+        "ar": "شهدت مباراة عيد الميلاد في الدوري الأمريكي للمحترفين بين شيكاغو بيرز وغرين باي باكرز تنافساً قوياً وتغييرات في النتيجة.",
+        "en": "The NFL Christmas Day game between the Chicago Bears and Green Bay Packers featured intense scoring action and lead changes.",
+        "fr": "Le match de Noël de la NFL entre les Chicago Bears et les Green Bay Packers a été marqué par une lutte intense et des changements au score."
+      },
+      "summary": {
+        "ar": "التقى فريقا شيكاغو بيرز وغرين باي باكرز في مباراة حاسمة ضمن منافسات دوري كرة القدم الأمريكية (NFL) التي أقيمت يوم عيد الميلاد. وشهد اللقاء أداءً هجومياً قوياً من الطرفين، حيث نجح اللاعب دياندري سويفت في تسجيل هدف لمصلحة شيكاغو ليتقدم فريقه بالنتيجة. في المقابل، قاتل فريق غرين باي باكرز للعودة في النتيجة وتقليص الفارق وسط متابعة جماهيرية واسعة عبر البث التلفزيوني والمنصات الرقمية.",
+        "en": "The Chicago Bears and Green Bay Packers faced off in a pivotal NFL matchup held on Christmas Day. The game featured competitive offensive action, highlighted by a touchdown from D'Andre Swift that gave Chicago a temporary lead. Meanwhile, the Green Bay Packers fought back resiliently to narrow the deficit during a highly anticipated holiday broadcast watched by fans across various platforms.",
+        "fr": "Les Chicago Bears et les Green Bay Packers se sont affrontés lors d'un match crucial de la NFL disputé le jour de Noël. La rencontre a été animée par des séquences offensives intenses, notamment un touchdown inscrit par D'Andre Swift qui a permis à Chicago de prendre l'avantage. De leur côté, les Green Bay Packers ont fait preuve de combativité pour revenir au score au cours de cet événement retransmis et suivi par un large public."
+      }
+    },
+    {
+      "term": "victor wembanyama",
+      "countries": [
+        "BR",
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.abola.pt/noticias/wembanyama-abafou-neemias-e-os-celtics-em-noite-imparavel-2026112923532325338",
+      "why": {
+        "ar": "واصل اللاعب الفرنسي فيكتور ويمبانياما تألقه اللافت مسجلاً أكثر من 30 نقطة للمباراة السادسة على التوالي في دوري السلة الأمريكي.",
+        "en": "French basketball star Victor Wembanyama continued his dominant streak by scoring 30 or more points for the sixth consecutive game in the NBA.",
+        "fr": "La star du basketball français Victor Wembanyama a poursuivi sa série impressionnante en marquant 30 points ou plus pour le sixième match consécutif en NBA."
+      },
+      "summary": {
+        "ar": "سجل النجم الفرنسي فيكتور ويمبانياما رقماً مميزاً جديداً في مسيرته بدوري كرة السلة الأمريكي للمحترفين (NBA) بعدما أحرز 30 نقطة أو أكثر للمباراة السادسة على التوالي، متألقاً أمام منافسيه ومؤكداً مكانته كأحد أبرز لاعبي البطولة. وعلى صعيد آخر، أفادت تقارير صناعية بأن علامة نايكي تخطط لإطلاق حذائه الرياضي الخاص المسمى (Wemby 1 Totality) في خريف عام 2027.",
+        "en": "French basketball star Victor Wembanyama achieved a notable milestone in the NBA by scoring 30 points or more for the sixth consecutive game, showcasing his dominance on the court against opponents. In addition to his on-court performances, industry reports indicated that Nike is planning to release his signature sneaker line, titled 'Wemby 1 Totality', in the fall of 2027.",
+        "fr": "La star française du basketball Victor Wembanyama a franchi une nouvelle étape remarquable en NBA en marquant 30 points ou plus pour le sixième match consécutif, confirmant sa domination sur les parquets. Par ailleurs, des rapports industriels ont indiqué que Nike prévoit de lancer sa propre ligne de chaussures signature, baptisée 'Wemby 1 Totality', à l'automne 2027."
+      }
+    },
+    {
+      "term": "jumanji",
+      "countries": [
+        "BR",
+        "CA"
+      ],
+      "category": "culture",
+      "news": "https://tangerina.uol.com.br/filmes-series/jumanji-volta-aos-cinemas-onde-assistir-aos-3-filmes-anteriores-da-franquia/",
+      "why": {
+        "ar": "يعود فيلم 'جومانجي: عالم حقيقي' إلى دور السينما مع ختام ثلاثية دواين جونسون، بينما تتوفر الأجزاء السابقة عبر منصات البث.",
+        "en": "'Jumanji: The Real World' hits theaters to conclude Dwayne Johnson's trilogy, with previous films available on streaming platforms.",
+        "fr": "'Jumanji : Le Monde Réel' sort au cinéma pour conclure la trilogie de Dwayne Johnson, tandis que les films précédents sont disponibles en streaming."
+      },
+      "summary": {
+        "ar": "طُرح فيلم 'جومانجي: عالم حقيقي'، الذي يُعد العمل الختامي للثلاثية التي بطولتها دواين جونسون وجاك بلاك كيفن هارت وكارين غيلان، في دور السينما عشية عيد الميلاد. يعكس الفيلم الجديد حبكة مختلفة بانتقال شخصيات ألعاب الفيديو إلى الواقع بينما يحاول الأبطال العودة لداخل اللعبة لإنقاذ عالمهم. وتلقت آراء النقاد الأولى تقييمات متباينة بنسبة موافقة بلغت 51% على موقع روتن توميتوز، في وقت تتوفر فيه الأفلام الثلاثة السابقة عبر عدة منصات بث رقمية.",
+        "en": "'Jumanji: The Real World', the final installment of the trilogy starring Dwayne Johnson, Jack Black, Kevin Hart, and Karen Gillan, premiered in theaters ahead of Christmas. The new film reverses the franchise's premise by having video game avatars invade the real world while characters must re-enter the game to save their universe. The film opened with mixed reviews, garnering a 51% approval rating on Rotten Tomatoes, while the previous three films remain accessible across various streaming platforms.",
+        "fr": "'Jumanji : Le Monde Réel', le film qui clôt la trilogie portée par Dwayne Johnson, Jack Black, Kevin Hart et Karen Gillan, est sorti dans les salles obscures à la veille de Noël. Ce nouveau long-métrage inverse le concept de la franchise en faisant envahir le monde réel par les avatars du jeu vidéo, obligeant les personnages à y retourner pour sauver leur univers. Le film a reçu des critiques mitigées avec un taux d'approbation de 51 % sur Rotten Tomatoes, tandis que les films précédents sont accessibles sur différentes plateformes de streaming."
       }
     },
     {
@@ -70,61 +167,124 @@
       "category": "world",
       "news": "https://www.msn.com/ar-ae/news/featured/%D9%88%D8%B3%D8%B7-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D8%A7%D8%AA%D9%87%D8%A7%D9%85%D8%A7%D8%AA-%D8%A8%D8%A7%D9%86%D8%AA%D9%87%D8%A7%D9%83%D9%87%D8%A7-%D9%87%D8%AF%D9%86%D8%A9-%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D9%85%D9%8A%D9%84%D8%A7%D8%AF-%D8%A8%D9%8A%D9%86-%D8%B1%D9%88%D8%B3%D9%8A%D8%A7-%D9%88%D8%A3%D9%88%D9%83%D8%B1%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%86%D9%87%D8%A7%D9%8A%D8%AA%D9%87%D8%A7/ar-AA2kkQZW",
       "why": {
-        "ar": "رفضت روسيا تمديد هدنة عيد الميلاد المؤقتة مع أوكرانيا رغم دعوات القادة الأوروبيين لوقف شامل ومستمر لإطلاق النار خلال فترة الأعياد.",
-        "en": "Russia rejected extending its temporary Christmas truce with Ukraine despite calls from European leaders for a comprehensive and continuous holiday ceasefire.",
-        "fr": "La Russie a refusé de prolonger sa trêve de Noël temporaire avec l'ukraine malgré les appels des dirigeants européens à un cessez-le-feu global."
+        "ar": "انتهت هدنة عيد الميلاد قصيرة الأجل بين روسيا وأوكرانيا، بينما أعلن الرئيس الروسي فلاديمير بوتين توقيع مرسوم للتجنيد العسكري.",
+        "en": "The short-term Christmas truce between Russia and Ukraine concluded, as Russian President Vladimir Putin signed a military conscription decree.",
+        "fr": "La trêve de Noël de courte durée entre la Russie et l'Ukraine a pris fin, tandis que le président russe Vladimir Putin a signé un décret de conscription militaire."
+      },
+      "summary": {
+        "ar": "انتهت ليل الجمعة هدنة عيد الميلاد التي استمرت يومين بين روسيا وأوكرانيا، وذلك بعد رفض موسكو مقترحات كييف وحلفائها الأوروبيين بتمديد الهدنة حتى الثامن من يناير/كانون الثاني. وأكد الكرملين عدم تلقي مقترحات ملموسة للتمديد خارج الاتفاق المبدئي مع الولايات المتحدة، في وقت سُجلت فيه خسائر بشرية جراء قصف طال منطقة دونيتسك. وعلى الصعيد الداخلي، وقع الرئيس فلاديمير بوتين مرسوماً لتجنيد 286 ألف مواطن روسي خلال عام 2027، مشيراً إلى أن اقتصاد بلاده يحافظ على المركز الرابع عالمياً.",
+        "en": "The two-day Christmas truce between Russia and Ukraine concluded on Friday night after Moscow rejected calls from Kyiv and European allies to extend the ceasefire through January 8. The Kremlin stated it received no concrete proposals for extension beyond the initial framework agreed upon with the United States, amidst reports of casualties from shelling in the Donetsk region. Meanwhile, Russian President Vladimir Putin signed a decree conscripting 286,000 citizens into the military for 2027, while noting that Russia maintains the world's fourth-largest economy.",
+        "fr": "La trêve de Noël de deux jours entre la Russie et l'Ukraine a pris fin vendredi soir après le refus de Moscou de prolonger le cessez-le-feu jusqu'au 8 janvier malgré les appels de Kiev et de ses alliés européens. Le Kremlin a indiqué n'avoir reçu aucune proposition concrète de prolongation au-delà de l'accord initial avec les États-Unis, tandis que des frappes ont fait des victimes dans la région de Donetsk. Par ailleurs, le président russe Vladimir Putin a signé un décret visant à conscrire 286 000 citoyens pour le service militaire en 2027, soulignant que l'économie du pays conserve la quatrième place mondiale."
       }
     },
     {
-      "term": "onda de calor",
+      "term": "shabab alahli vs al wahda",
       "countries": [
-        "BR"
-      ],
-      "category": "world",
-      "news": "https://noticias.r7.com/cidades/onda-de-calor-deve-permanecer-ate-o-inicio-de-2027-afirma-meteorologista-25122026/",
-      "why": {
-        "ar": "تستمر موجة الحر الشديدة في التأثير على عدة ولايات برازيلية مع توقعات بابقاء درجات الحرارة مرتفعة حتى مطلع العام الجديد.",
-        "en": "An intense heat wave continues to affect several Brazilian states with high temperatures expected to persist until the beginning of the new year.",
-        "fr": "Une intense vague de chaleur continue d'affecter plusieurs États brésiliens avec des températures élevées persistantes jusqu'au début de la nouvelle année."
-      }
-    },
-    {
-      "term": "heat vs celtics",
-      "countries": [
-        "US"
+        "SA",
+        "AE"
       ],
       "category": "sports",
-      "news": "https://www.cbssports.com/betting/news/celtics-heat-prediction-odds-time-2026-christmas-day-nba-picks-bets/",
+      "news": "https://www.msn.com/en-au/news/other/al-wahda-edge-shabab-al-ahli-2-1-in-adnoc-pro-league/vi-AA2kkKEi",
       "why": {
-        "ar": "استضاف بوسطن سيلتيكس فريق ميامي هيت في قمة مباريات القسم الشرقي لدوري كرة السلة الأمريكي للمحترفين في يوم عيد الميلاد.",
-        "en": "The Boston Celtics hosted the Miami Health in a marquee Eastern Conference matchup during the NBA Christmas Day schedule.",
-        "fr": "Les Boston Celtics ont accueilli le Miami Heat lors d'une affiche majeure de la Conférence Est pour le programme de Noël de la NBA."
+        "ar": "حقق نادي الوحدة فوزاً صعباً على شباب الأهلي بنتيجة هدفين لهدف ضمن مباريات دوري أدنوك للمحترفين.",
+        "en": "Al Wahda edged Shabab Al Ahli 2-1 in the ADNOC Pro League.",
+        "fr": "Al Wahda s'est imposé de justesse face à Shabab Al Ahli sur le score de 2-1 en ADNOC Pro League."
+      },
+      "summary": {
+        "ar": "تمكن فريق الوحدة من انتزاع فوز مهم ومثير على حساب نادي شباب الأهلي بهدفين مقابل هدف واحد، وذلك في لقاء كروي أقيم ضمن منافسات بطولة دوري أدنوك للمحترفين لكرة القدم. وشهدت المباراة تنافساً كبيراً وندّية عالية بين الفريقين الساعيين لتعزيز موقعيهما في جدول ترتيب المسابقة المحلية.",
+        "en": "Al Wahda secured a narrow and hard-fought 2-1 victory against Shabab Al Ahli in a competitive fixture within the ADNOC Pro League. Both teams displayed high intensity and determination throughout the match as they vied to improve their positions in the domestic league standings.",
+        "fr": "Al Wahda a arraché une victoire serrée et disputée 2-1 face à Shabab Al Ahli lors d'une rencontre de l'ADNOC Pro League. Les deux équipes ont fait preuve d'une grande intensité sur le terrain dans l'optique de conforter leurs positions au classement du championnat national."
       }
     },
     {
-      "term": "plymouth nh flooding today",
+      "term": "jalen brunson",
       "countries": [
-        "US"
+        "BR",
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.terra.com.br/gameon/dunk-city-dynasty-tem-premios-de-natal-e-jalen-brunson,7b61dd7316523a6f596ffefa2934951fjlwx726u.html",
+      "why": {
+        "ar": "انضم صانع ألعاب نيويورك نيكس جايلين برونسون إلى محتوى وتحديثات اللعبة الشهيرة 'دنك سيتي ديناستي' تزامناً مع احتفالات عيد الميلاد.",
+        "en": "New York Knicks point guard Jalen Brunson has been featured in festive updates and challenges for the mobile basketball game 'Dunk City Dynasty'.",
+        "fr": "Le meneur des New York Knicks Jalen Brunson a été mis à l'honneur dans les mises à jour festives et les défis du jeu mobile de basketball 'Dunk City Dynasty'."
+      },
+      "summary": {
+        "ar": "أُدرج اسم وصورة صانع ألعاب فريق نيويورك نيكس جايلين برونسون كعنصر رئيسي في الموسم الحادي عشر من لعبة كرة السلة للهواتف الذكية 'دنك سيتي ديناستي' (Dunk City Dynasty). وتزامناً مع فترة أعياد الميلاد، تقدم اللعبة مكافآت للمستخدمين وتحديات خاصة تركز على مهارات برونسون في قراءة الملعب والتمرير والتحكم باللعب، مما يتيح للاعبين فرصة تجربته داخل اللعبة المجانية المتاحة لأنظمة آي أو إس وأندرويد.",
+        "en": "New York Knicks point guard Jalen Brunson has taken center stage as a featured star in season 11 of the mobile street basketball game 'Dunk City Dynasty'. In celebration of the holiday season, the game introduced rewards and special challenges highlighting Brunson's playmaking and pick-and-roll control skills, giving mobile users on iOS and Android a chance to test his character in-game.",
+        "fr": "Le meneur des New York Knicks Jalen Brunson a été mis en vedette dans la onzième saison du jeu de basketball mobile 'Dunk City Dynasty'. Pour célébrer la période des fêtes, le jeu propose des récompenses et des défis spéciaux axés sur les compétences de lecture de jeu de Brunson, offrant ainsi aux utilisateurs sur iOS et Android l'opportunité de l'incarner dans ce titre gratuit."
+      }
+    },
+    {
+      "term": "天氣",
+      "countries": [
+        "AU"
       ],
       "category": "world",
-      "news": "https://www.msn.com/en-us/news/other/plymouth-among-many-nh-towns-seeing-significant-flooding-from-christmas-eve-storm/ar-AA2kkEs2",
+      "news": "https://news.tvbs.com.tw/life/4070294",
       "why": {
-        "ar": "شهدت أجزاء من ولاية نيو هامبشاير الأمريكية فيضانات واسعة النطاق بسبب عاصفة قوية ضربت المنطقة عشية عيد الميلاد.",
-        "en": "Parts of New Hampshire experienced significant flooding caused by a powerful storm that struck the region on Christmas Eve.",
-        "fr": "Plusieurs parties du New Hampshire ont connu des inondations importantes provoquées par une puissante tempête frappant la région la veille de Noël."
+        "ar": "تشهد تايوان وهونغ كونغ موجة برد قوية وهبوطاً حاداً في درجات الحرارة مع اقتراب عطلة عيد الميلاد وعطلة نهاية الأسبوع.",
+        "en": "Taiwan and Hong Kong are experiencing a strong cold snap and a significant drop in temperatures heading into the holiday weekend.",
+        "fr": "Taïwan et Hong Kong font face à une forte vague de froid et à une baisse marquée des températures à l'approche du week-end de vacances."
+      },
+      "summary": {
+        "ar": "اجتاحت أول موجة برد قوية لشتاء هذا العام مناطق واسعة في تايوان وهونغ كونغ، مترافقة مع انخفاض حاد في درجات الحرارة وهطول أمطار متفرقة جعلت الأجواء رطبة وباردة خلال عطلة عيد الميلاد. وأصدرت السلطات المحلية والأرصاد الجوية تحذيرات من انخفاض درجات الحرارة إلى مستويات متدنية للغاية في المناطق الجبلية والشمالية لتصل دون عشر درجات مئوية، مع توقعات برياح قوية واضطراب في حركة المرور وطرق السفر خلال العطلة.",
+        "en": "A powerful winter cold snap has swept across regions including Taiwan and Hong Kong, bringing sharply lower temperatures and damp, rainy conditions ahead of the holiday weekend. Local meteorological authorities issued warnings as temperatures plummeted into the single digits in northern and mountainous areas, accompanied by strong coastal winds and potential disruptions to holiday travel and traffic.",
+        "fr": "Une première vague de froid intense a balayé des régions telles que Taïwan et Hong Kong, entraînant une chute brutale des températures et un temps humide à l'approche du week-end de Noël. Les autorités météorologiques locales ont émis des alertes alors que le thermomètre est descendu sous la barre des dix degrés dans le nord et les zones montagneuses, s'accompagnant de vents violents et de perturbations potentielles pour les déplacements."
       }
     },
     {
-      "term": "trt1 canlı",
+      "term": "programme tv ce soir",
+      "countries": [
+        "FR"
+      ],
+      "category": "culture",
+      "news": "https://tv-programme.com/news/programme-tv-du-vendredi-25-decembre-2026-notre-selection-pour-votre-soiree-tele-a08237",
+      "why": {
+        "ar": "نشرت الصحف وقنوات التلفزيون الفرنسية دليلها البرامجي الشامل لأمسية عيد الميلاد متضمنة أفلاماً ومسابقات وترفيه عائلي.",
+        "en": "French media outlets published their comprehensive television programming guides for Christmas night, featuring holiday films, game shows, and family entertainment.",
+        "fr": "Les médias français ont publié leurs guides des programmes télévisés complets pour la soirée de Noël, proposant films de fêtes, jeux et divertissements familiaux."
+      },
+      "summary": {
+        "ar": "أصدرت وسائل الإعلام الفرنسية دليلاً شاملاً للبرامج التلفزيونية الخاصة بأمسية عيد الميلاد الموافق لليوم الخامس والعشرين من ديسمبر/كانون الأول. وتضمنت القوائم والترشيحات الصحفية باقة متنوعة من الأفلام السينمائية، والبرامج الترفيهية العائلية الخاصة بالأعياد، إضافة إلى الحفلات والمسابقات التي تبثها القنوات المختلفة لتلبية أذواق المشاهدين في هذه الليلة الاحتفالية.",
+        "en": "French media outlets released comprehensive television programming guides for the evening of December 25, highlighting Christmas night viewing choices. The curated selections featured a mix of holiday films, family entertainment shows, game specials, and festive concerts broadcast across various channels to cater to viewers during the holiday celebration.",
+        "fr": "Les médias français ont publié des guides de programmes télévisés complets pour la soirée du 25 décembre, mettant en avant les choix de diffusion pour Noël. Les sélections proposées incluent un mélange de films de fêtes, de programmes de divertissement familial, de jeux télévisés et de spectacles festifs diffusés sur les différentes chaînes."
+      }
+    },
+    {
+      "term": "大雪警報",
+      "countries": [
+        "JP"
+      ],
+      "category": "world",
+      "news": "https://topics.smt.docomo.ne.jp/article/tbs/nation/tbs-3185876",
+      "why": {
+        "ar": "أعلنت وكالة الأرصاد الجوية اليابانية حالة الطوارئ وإصدار تحذيرات من تساقط الثلوج الكثيفة والعواصف الثلجية في مناطق واسعة من هوكايدو.",
+        "en": "Japanese meteorological authorities issued heavy snow and blizzard warnings across wide areas of Hokkaido amid a strong cold wave.",
+        "fr": "Les autorités météorologiques japonaises ont émis des alertes aux fortes chutes de neige et aux blizzards dans de vastes zones d'Hokkaido en raison d'une forte vague de froid."
+      },
+      "summary": {
+        "ar": "أصدرت وكالة الأرصاد الجوية اليابانية تحذيرات رسمية من تساقط الثلوج الكثيفة والعواصف الثلجية في عدة مدن وبلديات بمقاطعة هوكايدو مثل أوبيّهيرو وكوشيرو، وذلك تزامناً مع وصول موجة برد شتوية قوية ومبكرة أثرت على حركة المرور والنقل وأدت لاكتظاظ محلات صيانة السيارات واستبدال الإطارات الصيفية استعداداً للظروف الجوية القاسية.",
+        "en": "Japanese meteorological authorities issued heavy snow and blizzard warnings across multiple municipalities in Hokkaido, including Obihiro and Kushiro, as a potent winter cold wave swept the region. The severe weather conditions impacted transportation and prompted long queues at automotive service shops for winter tire replacements ahead of the holiday travel period.",
+        "fr": "Les autorités météorologiques japonaises ont émis des alertes de fortes chutes de neige et de blizzards dans plusieurs municipalités d'Hokkaido, notamment Obihiro et Kushiro, alors qu'une forte vague de froid hivernale s'abat sur la région. Ces conditions météorologiques difficiles ont perturbé les transports et provoqué de longues files d'attente dans les garages pour le changement de pneus d'hiver."
+      }
+    },
+    {
+      "term": "ankara",
       "countries": [
         "TR"
       ],
-      "category": "culture",
-      "news": "https://www.haberler.com/haber/mehmed-fetihler-sultani-canli-izleme-linki-var-mi-20551606-haberi/",
+      "category": "world",
+      "news": "https://www.takvim.com.tr/ankara-namaz-vakitleri",
       "why": {
-        "ar": "واصل المسلسل التاريخي التركي محمد: فاتح القلوب جذب اهتمام المشاهدين بعرض حلقته الجديدة على شاشة قناة تي آر تي 1.",
-        "en": "The Turkish historical drama Mehmed: Fetihler Sultanı continued to attract viewers with the broadcast of its new episode on TRT 1.",
-        "fr": "La série historique turque Mehmed: Fetihler Sultanı a continué d'attirer les téléspectateurs avec la diffusion de son nouvel épisode sur TRT 1."
+        "ar": "تضمنت اهتمامات الشارع في العاصمة التركية أنقرة متابعة مواقيت الصلاة وأسواق رأس السنة وحالة الطقس.",
+        "en": "Residents in the Turkish capital Ankara focused on prayer times, New Year market venues, and local weather forecasts.",
+        "fr": "Les habitants de la capitale turque Ankara se sont intéressés aux horaires de prière, aux marchés du Nouvel An et aux prévisions météorologiques."
+      },
+      "summary": {
+        "ar": "شهد محرك البحث والاهتمامات في العاصمة التركية أنقرة تركيزاً على مواقيت الصلاة اليومية، إلى جانب الاستعلام عن الفعاليات المجانية لأسواق رأس السنة الجديدة وأماكن إقامتها. كما شملت الاهتمامات متابعة النشرات الجوية وتوقعات هطول الأمطار في المدينة خلال الأيام المقبلة.",
+        "en": "Search trends and local interest in the Turkish capital Ankara centered around daily prayer schedules, information regarding free New Year markets and festive events, and local weather forecasts predicting upcoming rain and temperature changes in the city.",
+        "fr": "Les recherches et l'intérêt local dans la capitale turque Ankara se sont concentrés sur les horaires de prière quotidiens, les informations concernant les marchés gratuits du Nouvel An ainsi que sur les prévisions météorologiques locales pour les jours à venir."
       }
     },
     {
@@ -135,113 +295,50 @@
       "category": "culture",
       "news": "https://www.okaz.com.sa/articles/authors/2282329",
       "why": {
-        "ar": "حظيت صحيفة عكاظ السعودية بتقدير واسع كمؤسسة إعلامية عريقة تخرجت فيها أجيال من الصحفيين والكتّاب البارزين.",
-        "en": "The Saudi newspaper Okaz received widespread appreciation as a prominent journalistic institution that has graduated generations of prominent journalists and writers.",
-        "fr": "Le journal saoudien Okaz a bénéficié d'une large reconnaissance en tant qu'institution journalistique de premier plan."
+        "ar": "احتفت الأوساط الإعلامية السعودية بمسيرة صحيفة عكاظ العريقة ودورها في تخريج أجيال من الصحفيين المهنيين.",
+        "en": "Saudi media circles celebrated the longstanding legacy of Okaz newspaper and its role in training generations of professional journalists.",
+        "fr": "Les milieux médiatiques saoudiens ont célébré l'héritage de longue date du journal Okaz et son rôle dans la formation de générations de journalistes professionnels."
+      },
+      "summary": {
+        "ar": "سلطت تقارير ومقالات صحفية الضوء على مسيرة صحيفة 'عكاظ' السعودية كإحدى أبرز المؤسسات الإعلامية التي أرسخت قواعد المهنية والمصداقية طوال عقود. وتطرق الحديث إلى دور الصحيفة كمدرسة صحفية تخرجت فيها نخبة من الكوادر والكتّاب، إلى جانب مناقشة قضايا إعلامية وحوارات حول التحديات التي تواجه الصحافة المطبوعة والرقمية في المنطقة.",
+        "en": "Press reports and articles highlighted the legacy of Saudi Arabia's Okaz newspaper as a prominent media institution that has upheld journalistic integrity and professionalism for decades. Discussions emphasized its role as a training ground for generations of reporters and writers, alongside covering regional media developments and ongoing industry challenges.",
+        "fr": "Des articles et rapports de presse ont mis en lumière l'héritage du journal saoudien Okaz en tant qu'institution médiatique majeure ayant incarné l'intégrité et le professionnalisme journalistique pendant des décennies. Les discussions ont souligné son rôle d'école de formation pour de générations de rédacteurs, tout en abordant divers enjeux de l'industrie médiatique."
       }
     },
     {
-      "term": "lindt",
+      "term": "اتحاد الجزائر ضد مولودية الجزائر",
       "countries": [
-        "DE"
-      ],
-      "category": "business",
-      "news": "https://www.nzz.ch/wirtschaft/teure-massenware-wieso-schokoladenhersteller-wie-lindt-ein-deutschland-problem-haben-ld.10072128",
-      "why": {
-        "ar": "يمر صانع الشوكولاتة السويسري ليندت بأكبر اضطرابات تجارية له منذ عقود وسط تراجع في البورصة ومقاطعة محتملة من المستهلكين.",
-        "en": "Swiss chocolatier Lindt is experiencing some of its largest business turbulence in decades amid stock market drops and consumer boycotts.",
-        "fr": "Le chocolatier suisse Lindt traverse ses plus grandes turbulences commerciales depuis des décennies sur fond de baisse boursière."
-      }
-    },
-    {
-      "term": "gobierno",
-      "countries": [
-        "ES"
-      ],
-      "category": "world",
-      "news": "https://www.msn.com/es-es/noticias/otras/el-gobierno-nombra-tres-nuevos-lugares-de-memoria-la-c%C3%A1rcel-de-yeser%C3%ADas-portbou-y-un-campo-de-fusilamiento-franquista/ar-AA2k7AJw",
-      "why": {
-        "ar": "أعلنت الحكومة الإسبانية المؤقتة عن تحديد ثلاثة أماكن جديدة للذاكرة المرتبطة بقمع حقبة فرانكو في الجريدة الرسمية.",
-        "en": "The Spanish caretaker government declared three new places of memory associated with Franco-era repression in the Official State Gazette.",
-        "fr": "Le gouvernement espagnol par intérim a déclaré trois nouveaux lieux de mémoire associés à la répression de l'ère franquiste."
-      }
-    },
-    {
-      "term": "trt 1 canlı",
-      "countries": [
-        "TR"
+        "DZ"
       ],
       "category": "sports",
-      "news": "https://www.haberler.com/haber/trt-spor-canli-izle-bursaspor-umraniyespor-trt-20539967-haberi/",
+      "news": "https://www.msn.com/ar-ae/news/other/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B6%D8%AF-%D9%85%D9%88%D9%84%D9%88%D8%AF%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A/ar-AA2kl0VR",
       "why": {
-        "ar": "استضاف فريق بورصاسبور نظيره عمراني سبور على أرضه في ختام مباريات مرحلة الذهاب لدوري الدرجة الأولى التركي.",
-        "en": "Bursaspor hosted Ümraniyespor at home in the final match of the first half of the Turkish First League season.",
-        "fr": "Bursaspor a accueilli Ümraniyespor à domicile lors du dernier match de la première moitié de la saison de la première ligue turque."
+        "ar": "حقق اتحاد الجزائر فوزاً مستحقاً على غريمه مولودية الجزائر بهدفين دون رد في ديربي العاصمة بالدوري الجزائري.",
+        "en": "USM Alger secured a deserved 2-0 victory over their rivals MC Alger in the Algiers derby in the Algerian Ligue 1.",
+        "fr": "L'USM Alger s'est imposée 2-0 face à son rival le MC Alger lors du derby algérois en Ligue 1 algérienne."
+      },
+      "summary": {
+        "ar": "تفوق فريق اتحاد الجزائر على غريمه مولودية الجزائر بهدفين دون مقابل في ديربي العاصمة الذي أقيم ضمن منافسات المرحلة الحادية عشرة من الدوري الجزائري للمحترفين لكرة القدم. وشهدت المباراة إثارة كبيرة وطرد لاعب المولودية عبد اللاوي بالبطاقة الحمراء بعد العودة لتقنية الفيديو، ليحكم اتحاد الجزائر سيطرته ويسجل هدفه الثاني عبر اللاعب بولاية، معززاً موقعه في المركز الثالث برصيد 21 نقطة، بينما تجمد رصيد المولودية عند 19 نقطة في المركز الخامس.",
+        "en": "USM Alger defeated their rivals MC Alger 2-0 in the Algiers derby during the 11th round of the Algerian Professional Ligue 1. The match featured high tension and a red card shown to MC Alger's Abdellaoui following a VAR review, allowing USM Alger to capitalize on their numerical advantage and secure the win with a second goal from Boulaia. The victory lifted USM Alger to third place with 21 points, while MC Alger remained fifth with 19 points.",
+        "fr": "L'USM Alger a battu son rival le MC Alger sur le score de 2-0 lors du derby algérois comptant pour la 11e journée de la Ligue 1 algérienne. La rencontre a été marquée par des moments de tension et l'expulsion du joueur du Mouloudia Abdellaoui après l'intervention de la VAR, permettant à l'USM Alger de faire le break grâce à un second but signé Boulaia. Ce succès propulse l'USM Alger à la troisième place avec 21 points, tandis que le MC Alger reste cinquième avec 19 points."
       }
     },
     {
-      "term": "rome odunze",
+      "term": "russian cruise missiles",
       "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/fantasy-start-or-sit-week-16-loveland-burden-monangai-odunze-swift-williams/ar-AA2kkJf1",
-      "why": {
-        "ar": "استعد لاعب شيكاغو بيرز رومي أودونزي وزملاؤه لخوض مواجهة عيد الميلاد الافتتاحية ضد غرين باي باكرز في الدوري الأمريكي لكرة القدم.",
-        "en": "Chicago Bears wide receiver Rome Odunze and his teammates prepared to kick off the Christmas Day slate against the Green Bay Packers.",
-        "fr": "Le receveur des Chicago Bears, Rome Odunze, et ses coéquipiers se sont préparés pour le match de Noël contre les Green Bay Packers."
-      }
-    },
-    {
-      "term": "delta goodrem",
-      "countries": [
-        "GB"
+        "CA"
       ],
       "category": "world",
-      "news": "https://www.thesun.co.uk/tv/41459440/delta-goodrem-fights-tears-after-strictly-loss/",
+      "news": "https://www.msn.com/en-us/news/other/finland-says-it-shot-down-a-russian-cruise-missile-that-violated-its-airspace/ar-AA2kkeuy",
       "why": {
-        "ar": "تحدثت النجمة ديلتا غودريم بعاطفة لأول مرة منذ خسارتها لقب مسابقة الرقص في برنامج ستريكتلي كوم دانسينغ.",
-        "en": "Star Delta Goodrem spoke out emotionally for the first time since narrowly missing out on winning the Strictly Come Dancing trophy.",
-        "fr": "La star Delta Goodrem s'est exprimée avec émotion pour la première fois depuis qu'elle a manqué de peu le trophée de Strictly Come Dancing."
-      }
-    },
-    {
-      "term": "flights diverted lanzarote",
-      "countries": [
-        "GB"
-      ],
-      "category": "world",
-      "news": "https://euroweeklynews.com/spain-news/lanzarote-airport-hit-by-christmas-eve-chaos-as-flights-diverted.html",
-      "why": {
-        "ar": "تم تحويل مسار 18 رحلة جوية كانت متجهة إلى جزيرة لانزاروت بسبب الرياح القوية والظواهر الجوية عشية عيد الميلاد.",
-        "en": "Eighteen flights bound for Lanzarote were diverted due to strong winds and weather conditions on Christmas Eve.",
-        "fr": "Dix-huit vols à destination de Lanzarote ont été déroutés en raison de vents violents et de conditions météorologiques la veille de Noël."
-      }
-    },
-    {
-      "term": "freddie flintoff",
-      "countries": [
-        "GB"
-      ],
-      "category": "world",
-      "news": "https://www.mirror.co.uk/sport/cricket/freddie-flintoff-bbc-itv-bullseye-37991124",
-      "why": {
-        "ar": "عاد النجم الرياضي والإعلامي فريدي فلينتوف لتقديم البرامج التلفزيونية مجدداً بعد تعافيه من حادث تصوير خطير.",
-        "en": "Sports icon and TV host Freddie Flintoff returned to television hosting duties after recovering from a severe filming accident.",
-        "fr": "L'icône du sport et animateur de télévision Freddie Flintoff a fait son retour à l'antenne après s'être remis d'un grave accident de tournage."
-      }
-    },
-    {
-      "term": "aéroport de paris-charles de gaulle",
-      "countries": [
-        "FR"
-      ],
-      "category": "world",
-      "news": "https://www.tf1info.fr/transports/les-avions-les-plus-bruyants-seront-totalement-interdits-a-paris-charles-de-gaulle-a-partir-de-2033-2484589.html",
-      "why": {
-        "ar": "أعلنت السلطات الفرنسية عن حظر تدريجي كامل للطائرات الأكثر إزعاجاً من الناحية الصوتية في مطار باريس شارل ديغول بحلول عام 2033.",
-        "en": "French authorities announced a progressive total ban on the loudest aircraft at Paris-Charles de Gaulle Airport by the year 2033.",
-        "fr": "Les autorités françaises ont annoncé une interdiction totale progressive des avions les plus bruyants à l'aéroport de Paris-Charles-de-Gaulle d'ici 2033."
+        "ar": "أكدت فنلندا إسقاط طائرة بدون طيار أو صاروخ كروز روسي اخترق مجالها الجوي، معتبرة الحادثة تطوراً شديد الخطورة.",
+        "en": "Finland confirmed that its air force intercepted and shot down a Russian Kh-101 cruise missile that violated its airspace.",
+        "fr": "La Finlande a confirmé que son armée de l'air a intercepté et abattu un missile de croisière russe Kh-101 ayant violé son espace aérien."
+      },
+      "summary": {
+        "ar": "أعلنت السلطات الفنلندية أن سلاح الجو اعترض وأسقط جسماً طائراً عابراً للمجال الجوي الفنلندي، مؤكدة أنه صاروخ كروز روسي من طراز (Kh-101) أُطلق من طائرة وكان متجهاً نحو مستودع ذخيرة فنلندي. وأوضحت الحكومة أن الصاروخ قضى نحو 30 دقائق في الاجواء الفنلندية قبل إسقاطه في منطقة آمنة نسبياً لتجنب الخسائر، مشددة على أن الحادثة التي تُعد الأولى من نوعها منذ الحرب العالمية الثانية تمثل تطوراً \"شديد الخطورة\" رغم عدم وجود دلائل على تعمد استهداف فنلندا.",
+        "en": "Finnish authorities confirmed that the unmanned flying object which violated Finnish airspace and was intercepted by the Air Force was a Russian Kh-101 cruise missile launched from an aircraft. The projectile spent about 30 minutes in Finnish airspace before being shot down in a safe area to minimize danger. While government officials stressed there was no evidence of a deliberate attack against Finland, they warned that the incident—the first time Finland has shot down an object in its airspace since World War II—is extremely serious.",
+        "fr": "Les autorités finlandaises ont confirmé que l'objet volant sans pilote ayant violé l'espace aérien national et intercepté par l'armée de l'air était un missile de croisière russe Kh-101 tiré depuis un aéronef. Le projectile a passé environ 30 minutes dans l'espace aérien finlandais avant d'être abattu dans une zone sécurisée. Bien que le gouvernement ait souligné l'absence de preuves d'une attaque délibérée contre la Finlande, il a qualifié l'incident — le premier du genre depuis la Seconde Guerre mondiale — d'extrêmement grave."
       }
     }
   ]
