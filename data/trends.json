@@ -1,96 +1,136 @@
 {
-  "updated": "2026-12-25T17:22:52.505Z",
+  "updated": "2026-12-25T17:43:12.154Z",
   "google": {
     "US": [
       {
+        "title": "james wiseman",
+        "traffic": "500+",
+        "news": "https://sports.yahoo.com/nba/articles/knicks-gave-karl-anthony-towns-210800379.html",
+        "newsTitle": "Knicks gave Karl-Anthony Towns’ backup 2.7 seconds with OG",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSS5JdDQWXaVor4tlR2nXWA-oJilkQwYlzhiu5BeFsTyEECdS6dGKIj1S6686A",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "dylan harper",
+        "traffic": "500+",
+        "news": "https://www.expressnews.com/sports/spurs/article/spurs-dylan-harper-touched-show-support-teammates-22596305.php",
+        "newsTitle": "Spurs' Dylan Harper touched by show of support from his teammates",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_QjW9Wau7QrnwaEetxtqwtSqFRxb47wB8nw0Ss9l0R0UyantLR4Po4ZDyKIQ",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "bijan robinson",
+        "traffic": "1000+",
+        "news": "https://www.atlantafalcons.com/news/falcons-injury-report-bijan-robinson-does-not-practice-for-second-consecutive-day",
+        "newsTitle": "Falcons injury report: Bijan Robinson does not practice for second consecutive day",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSmNg5zNe1CJ5oOuWAmRakDJKGKBcIZQuWy77lhV482BciB5yx8ngU_nCNA8Wk",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "jordan clarkson",
+        "traffic": "500+",
+        "news": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-25/jordan-clarkson-foot-cleared-to-play-vs-spurs",
+        "newsTitle": "Jordan Clarkson (foot) cleared to play vs. Spurs",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkE1_PCuVd2yzLYqm-00qqfALztScQKJZcjPnbFlP1TzcULz92UagQQb2lOCU",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "tobias harris",
+        "traffic": "500+",
+        "news": "https://pistonpowered.com/tobias-harris-already-shown-potential-missing-piece-spurs",
+        "newsTitle": "Tobias Harris has already shown potential to be missing piece for Spurs",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKX54Jv5hAmjsAR04GmV16dpVP7PJci_Ly71V7pAUuW8lg3TL5LRz28sqA7oQ",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "australian snowfall",
+        "traffic": "200+",
+        "news": "https://www.bbc.com/news/videos/cm799zrlxxx2o",
+        "newsTitle": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTRJqRoOMq03Hrdet-7f8WAbM3bUc322VME3SCt3dSUO8Pbm43xUYXKNF-kHJc",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "michael irvin",
+        "traffic": "500+",
+        "news": "https://www.cleveland.com/news/2026/12/troy-aikman-is-leaving-espn-after-the-super-bowl-what-went-wrong-with-joe-buck.html",
+        "newsTitle": "Troy Aikman is leaving ESPN after the Super Bowl. What went wrong with Joe Buck?",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpSLBQc01tRdEvh91MO-LQDLguLbn20PeqthQCDIOE6A69N5UbHheOrUF_DIU",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "mikal bridges",
+        "traffic": "200+",
+        "news": "https://fadeawayworld.net/nba-trade-rumors/new-york-knick/blockbuster-3-team-trade-proposal-sends-dillon-brooks-and-jalen-smith-to-knicks-reunites-mikal-bridges-with-suns",
+        "newsTitle": "Blockbuster 3-Team Trade Proposal Sends Dillon Brooks And Jalen Smith To Knicks, Reunites Mikal Bridges With Suns",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSixFYaSu3qIGbJAJ-dVk68TO_K7OXfu_SufDf35v63-TzsTL26_yD_GfaW9Z4",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
         "title": "nfl",
         "traffic": "200000+",
-        "news": "https://www.espn.com/nfl/story/_/id/50877228/zach-ertz-gets-no-targets-stays-one-catch-shy-eagles-mark",
-        "newsTitle": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSSyrBabJ29DLRWKynANUEzG8VcmHuw6fkqEwcbhuoF6fIm1VrUQKjUcjoX9bU",
+        "news": "https://www.espn.com/nfl/story/_/id/50877980/texans-snap-3-game-skid-stroud-late-td-toss-harrison",
+        "newsTitle": "Texans snap 3-game skid on Stroud's late TD toss to ex-Buckeyes buddy Harrison",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS9QbRfvq9G47HgHbWE5Gl-k4q08cBqb1uZA0-9O-ZMGTHc_ZjTygCzEKyGFos",
         "pubDate": "2026-12-25T17:10:00.000Z"
       },
       {
-        "title": "abc",
-        "traffic": "5000+",
-        "news": "https://www.nytimes.com/2026/12/24/us/us-pilot-defected-russia-andrew-mahn.html",
-        "newsTitle": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRL3uq_InfL4aIl8jFPXnzpCVOcMG21pAtPeyg02JiiVGO8Myp2JBAqzUKlpmA",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "og anunoby",
-        "traffic": "500+",
-        "news": "https://www.espn.com/nba/story/_/id/50855095/hart-warns-knicks-improve-trades-made",
-        "newsTitle": "Josh Hart warns 'trades will be made' if Knicks don't improve",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzOt9Rob4i4u9P1269anSoGNMZkteO87ImkCJzV9jc-eoty15mkfAoiDqxb7w",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "seth rollins",
-        "traffic": "200+",
-        "news": "https://www.sportskeeda.com/wwe/news-you-make-seem-like-full-blown-s-x-tv-wwe-legend-reacts-controversial-moment",
-        "newsTitle": "\"You make it seem like they had full-blown s*x on TV” - WWE legend reacts to controversial moment",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdCO5s6XrPqnLmf0rzKJG1cN9jCVzPQWIGkAUkxDsQGagXnAAiJAi_CgjDQM0",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "quinta brunson",
-        "traffic": "200+",
-        "news": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
-        "newsTitle": "What Happened When Jalen Brunson Met Quinta Brunson",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSK5TU-09vN9CmT20Ig9juLEPVv4Cm9lDly6996ngPtDEG53UdQoOWylrPweXg",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "benihana",
-        "traffic": "2000+",
-        "news": "https://www.sfgate.com/food/article/california-benihana-express-22594064.php",
-        "newsTitle": "Benihana to open new fast casual concept in California mall",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-FsqyiAElRLRN-C3q4EdDeHAeniEwXCNuQWeTmlMcbpfxBepsaSBYFTdBT-Q",
-        "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "vbl codes",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "knicks game today",
-        "traffic": "500+",
-        "news": "https://www.espn.com/nba/recap/_/gameId/401910178",
-        "newsTitle": "Jazz 127-114 Knicks (Dec 23, 2026) Game Recap",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSzjDp3J5CJXF1Mmb7ZBxia_enn8o7naKCy3thcjM6ewmtWkTr4NKg2arrLIQ",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "rhode",
-        "traffic": "500+",
-        "news": "https://www.wpri.com/video/wpri-12-weather-forecast-122426/12494309/",
-        "newsTitle": "WPRI 12 Weather Forecast 12/24/26",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREm5iDwXk5LxvnNV8mzoDTz70yr2c-VpuS7m1osdMcIEajUFfpQqdEJUYqpAY",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "who plays voldemort in new harry potter",
-        "traffic": "200+",
-        "news": "https://www.yahoo.com/entertainment/tv/article/what-we-know-about-who-will-play-voldemort-in-the-harry-potter-hbo-series-160636140.html",
-        "newsTitle": "What we know about who will play Voldemort in the 'Harry Potter' HBO series",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQbXjU6IU3qdXNtGhn3nSdnVTfR8qr-WeabYcA0LsQ18qk4VoiwBiP7eaK8bmM",
-        "pubDate": "2026-12-25T16:40:00.000Z"
+        "title": "wemby",
+        "traffic": "1000+",
+        "news": "https://www.mysanantonio.com/sports/spurs/article/park-wemby-san-antonio-22593711.php",
+        "newsTitle": "'Park Wemby' finally hit up San Antonio and the memes ensued",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTWv9ptZNeW98HOpxQHK2Hesx4EoE82CKawgqdMCO7VWxTF0nZC2_0FDsnoLG8",
+        "pubDate": "2026-12-25T17:10:00.000Z"
       }
     ],
     "GB": [
       {
-        "title": "jennifer gray",
+        "title": "angela rippon",
+        "traffic": "5000+",
+        "news": "https://www.theguardian.com/tv-and-radio/2026/dec/25/strictly-come-dancing-christmas-special-2026-join-in-the-cha-cha-chat",
+        "newsTitle": "Strictly Come Dancing Christmas Special 2026 – join in the cha-cha-chat",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRzbHu85q0GAqSv3yvVm832yUV9hvzDpPCYnDDTQ0Q0cH9mnHPHrbsxMcXh7lM",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "tv tonight",
+        "traffic": "500+",
+        "news": "https://www.thesun.co.uk/tv/41480450/emmerdale-christmas-day-special-itv-schedule/",
+        "newsTitle": "Emmerdale's festive ITV schedule - and when the soap's Christmas special airs",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3jPDgVjCQ09ArarYEomQ_yDzvehyxf4yQXORs8_Vc9aphXptRADcRFZp3Dxg",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "2026 quiz",
         "traffic": "100+",
-        "news": "https://www.mirror.co.uk/3am/us-celebrity-news/jennifer-grey-admits-shes-so-38009589",
-        "newsTitle": "Jennifer Grey admits she's 'so sick' of Patrick Swayze question after complicated relationship",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgZDU0AUEMGvy4T_8gAtlrAIMr7KhucXn4Fa1FEc2ZhbuYKAymLHHU39vFNs0",
-        "pubDate": "2026-12-25T17:00:00.000Z"
+        "news": "https://www.theguardian.com/culture/2026/dec/26/grand-theft-auto-vi-robert-pattinson-2026-pop-culture-quiz-trivia",
+        "newsTitle": "From Robert Pattinson to Grand Theft Auto VI: it’s the 2026 pop culture quiz",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY022zomNhQ14U2zuaQiAhzq0FIP-1atrHKrpvpI5GTatIVjObSRjnBJYHivw",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "bears vs packers",
+        "traffic": "500+",
+        "news": "https://www.nytimes.com/athletic/7881013/2026/12/25/packers-bears-takeaways-result-score/",
+        "newsTitle": "Packers-Bears score predictions: Why our experts like Chicago to clinch its playoff berth - The Athletic",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR1sULou0gOXGOpu_XURJhG_pZO3N3qhoyzLAo1hg-BF0_DrMQyUBjgkp4TU5o",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "professor severus snape",
+        "traffic": "100+",
+        "news": "https://gulfnews.com/entertainment/harry-potter-reboot-paapa-essiedus-snape-exit-rumours-go-viral-what-we-know-1.500795949",
+        "newsTitle": "Harry Potter reboot: Paapa Essiedu's Snape exit rumours go viral – what we know",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0MvafmCbUC4GCGLROCva9M7AHgCd2Oa6TcAlI3pUA4vlzuM0GhfNR54HvJM4",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "christmas eve traffic delays",
+        "traffic": "100+",
+        "news": "https://news.sky.com/story/holiday-traffic-congestion-hotspots-revealed-as-22-million-cars-hit-the-road-on-christmas-eve-13627266",
+        "newsTitle": "Holiday traffic congestion hotspots revealed - as 22 million cars hit the road on Christmas Eve",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQgYjb11f-PSPFoFh100m2n4J7YOZ3GU1i4F8Z0m_sVoHQhQBMvcWM4kt-loFE",
+        "pubDate": "2026-12-25T17:10:00.000Z"
       },
       {
         "title": "traitors",
@@ -117,69 +157,85 @@
         "pubDate": "2026-12-25T16:30:00.000Z"
       },
       {
-        "title": "amandaland",
-        "traffic": "500+",
-        "news": "https://www.bbc.co.uk/mediacentre/mediapacks/amandaland-the-ghost-of-christmas-past",
-        "newsTitle": "Amandaland Christmas special cast tease \"funny, fast and furious\" hour-long festive episode The Ghost of Christmas Past",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSiUTFrolZ0NRA3a7P644x3HN9Ir6Lu8KybBbpovn4jG2lFPilXkgSrfNxFsBg",
+        "title": "wham christmas songs",
+        "traffic": "20000+",
+        "news": "https://www.bbc.com/news/articles/cqy778zkn448o",
+        "newsTitle": "Wham's Last Christmas makes history as the 75th Christmas number one",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTmguhKnrcp0i4PKzdhFYd-v76pGfc6TGO1HEhHr66iIAf2yhva_x2jWOrHXU0",
         "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "nfl games",
-        "traffic": "100+",
-        "news": "https://www.prideofdetroit.com/detroit-lions-analysis/186618/bears-packers-why-detroit-lions-fans-should-root-against-clinching-playoffs",
-        "newsTitle": "Why Lions fans should root against clinching playoffs on Christmas",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGwN3xxEZ-A91Sb8YDreL4AQL3cf2Z8BhktgWanZLTWr9caqug71GnqW2NESQ",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "knicks vs spurs",
-        "traffic": "1000+",
-        "news": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
-        "newsTitle": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "richard curtis",
-        "traffic": "500+",
-        "news": "https://www.theguardian.com/tv-and-radio/2026/dec/25/christmas-day-tv-richard-curtis-new-romcom",
-        "newsTitle": "Christmas Day TV: Richard Curtis returns with a new romcom – and the leading lady is a penguin",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ2p4eLl3oKpvWXd0gGNQd6oBg66OAF7PkHMR66phgQSvboyZN-MXDmr0fRVs0",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "adam driver",
-        "traffic": "100+",
-        "news": "https://bleedingcool.com/movies/x-men-adam-driver-reveals-the-combination-that-got-him-to-sign-on/",
-        "newsTitle": "X-Men: Adam Driver Reveals The Combination That Got Him To Sign On",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTEdrvmNmI9d7VFAbCvDLarlBmrkl8yXLok4acoYaW418j4wdpn2a0MTak6bMA",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "sophie duchess of edinburgh christmas",
-        "traffic": "100+",
-        "news": "https://www.townandcountrymag.com/society/tradition/a74791721/sophie-duchess-of-edinburgh-christmas-2026-outfit-photos/",
-        "newsTitle": "Sophie, Duchess of Edinburgh Is the Picture of Festive Chic in Textured Green Ensemble for Christmas",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPHIoKYiFwMHs9KNujQi_yCH0yBZSvI_jLiHbzmqJHLJbrGY0QqFHZJ0eBZWM",
-        "pubDate": "2026-12-25T16:10:00.000Z"
       }
     ],
     "IN": [
       {
+        "title": "ക്രിക്കറ്റ്",
+        "traffic": "1000+",
+        "news": "https://www.manoramaonline.com/sports/cricket/2026/12/24/india-vs-sri-lanka-2nd-t20i-cuttack-match-report.html",
+        "newsTitle": "ശ്രീലങ്കയ്ക്കെതിരെ 30 റൺസ് വിജയം, ട്വന്റി20 പരമ്പര വിജയിച്ച് ഇന്ത്യയുടെ ‘ഹാപ്പി ക്രിസ്മസ്’",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgBb7hQDYU8QxV9Qz-edElPw3YYteYsTWCy0hJxlDlSKGYADr1nxW1U7nfHgc",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "netflix subscription",
+        "traffic": "200+",
+        "news": "https://www.nytimes.com/athletic/7883970/2026/12/25/nfl-christmas-packers-bears-bills-broncos-rams-seahawks/",
+        "newsTitle": "NFL on Christmas streaming, channels and start-times: Packers-Bears, Bills-Broncos and Rams-Seahawks",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ57vV_WHRTi-nLsNOjXEqvJAJcJLoJWVpttAHmJMeD7ZxVTzdWkKjGWBO4p_w",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "रामायण",
+        "traffic": "500+",
+        "news": "https://www.abplive.com/entertainment/bollywood/ramayana-box-office-collection-day-51-eight-friday-high-jump-amid-king-and-avengers-doomsday-3231775",
+        "newsTitle": "किंग की तबाही के बीच रामायण ने 51वें दिन पकड़ी रफ्तार, 8.30 बजे तक किया इतना कलेक्शन",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR8v7DP8CXtesv8r0iVNaGPLdxuxnCXkU8s0RQZuMvBCMhW9liTDohbRPMky-s",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "নিরঞ্জন মণ্ডল",
+        "traffic": "200+",
+        "news": "https://bengali.abplive.com/entertainment/laughtersane-niranjan-mondal-talks-about-his-relationship-with-big-boss-other-contestant-entertainment-news-tollywood-1203105",
+        "newsTitle": "Niranjan Mondal Interview: বিগ বসের বাড়ি থেকে বেরিয়ে কাদের সঙ্গে আর যোগাযোগ রাখতে চান না? কী বললেন",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_uCh6z4i-8BeqrTfh6NIYxRlY1nqCT-fLA2kR661Luv7srbP5oxXM4mZajAE",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "श्रेयंका पाटील",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "emma watson",
+        "traffic": "200+",
+        "news": "https://people.com/emma-watson-earns-master-s-degree-from-oxford-university-12414940",
+        "newsTitle": "Emma Watson Celebrates Earning Her Master’s Degree in Creative Writing from Oxford University",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRjqR01yIn8QN9hTfd8xRtnJt41LfRe7p4Rlje9pBTcY9vCk_iK0XAdmcq_mdE",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
         "title": "नासा",
         "traffic": "200+",
-        "news": "https://hindi.news18.com/world/china-apollo-8-photos-expose-china-nuclear-secret-ai-spots-flash-from-1968-h-bomb-test-200x-stronger-than-hiroshima-11084983.html",
-        "newsTitle": "चीन ने फोड़ा अमेरिका से 200 गुना पावरफुल न्यूक्लियर बम? AI ने अपोलो 8 के कैमरे में पकड़ ली ये ‘डीटेल’",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ3ROGLXKZsFuQsEI1YvslpGz_qMJMw7VTjYqGKTHk36-9zLmzP1vJbBET1PTs",
+        "news": "https://www.jagran.com/news/national-nasa-shares-stunning-christmas-tree-nebula-image-40481284.html",
+        "newsTitle": "अंतरिक्ष में भी दिखा क्रिसमस का जश्न, NASA ने शेयर की 2500 प्रकाश-वर्ष दूर चमक रहे तारों की शानदार तस्वीर",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs3hpPcxQEO5a59-QHOl9OKMWTWFLnkRk82bm0M4nBdIJ7-l4yHHBYw516KU4",
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
         "title": "श्रेयंका पाटिल",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.aajtak.in/sports/cricket/story/rcb-shreyanka-patil-five-sixes-in-one-over-53-ball-century-karnataka-vs-tripura-tspok-dskc-2730810-2026-12-25",
         "newsTitle": "6,6,6,6,6... एक ओवर में 5 छक्के और 53 गेंदों में शतक, RCB की स्टार बैटर Shreyanka Patil ने खोला धागा",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSVCxP2dXEqoH8RSI2wuwbs7YZs4G6LjoLrpkAiXBw0TTW-yiQV7fvDO3Ka5AA",
+        "pubDate": "2026-12-25T16:50:00.000Z"
+      },
+      {
+        "title": "मजदूरी",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
         "pubDate": "2026-12-25T16:50:00.000Z"
       },
       {
@@ -189,65 +245,81 @@
         "newsTitle": "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSOTp_btiweQYMsDQ0M6N9y0YhyiLg8teMaH9Kw3W2jXByim7wZR12gnRYwn-c",
         "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "कतर",
-        "traffic": "1000+",
-        "news": "https://www.bbc.com/hindi/articles/cvj66ze275wzo",
-        "newsTitle": "भारत और क़तर के बीच अहम समझौता लागू, वहां की जेलों में बंद भारतीय क़ैदियों पर क्या होगा असर",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQd-B-YjL6PabJRo3tDl16uB5K_hXzsk8vbJXICOkX4wRongFzYOqgtCOg9tAU",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "knicks vs spurs",
-        "traffic": "500+",
-        "news": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
-        "newsTitle": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "జోఫ్రా ఆర్చర్",
-        "traffic": "200+",
-        "news": "https://www.sakshi.com/telugu-news/sports/jofra-archer-breaks-silence-300-crore-psl-offer-2997056",
-        "newsTitle": "పీఎస్ఎల్ నుంచి 300 కోట్ల ఆఫ‌ర్‌.. స్పందించిన జోఫ్రా ఆర్చ‌ర్‌",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCywMOedBfbOibQhBhKQDl0qDaZA6rEd77DmmdpeTPcTeslZuMCiG6l54Tw94",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "sabarimala temple",
-        "traffic": "200+",
-        "news": "https://www.thehindu.com/news/national/kerala/meet-proposes-more-pilgrim-facilities-at-sabarimala-tdb-chief-rules-out-blame-game/article71853088.ece",
-        "newsTitle": "Meet proposes more pilgrim facilities at Sabarimala, TDB chief rules out blame game",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG9xLNL6diEpPtxnDTpR94UCd1dMBuDhUzhABwh9jQa7CviJLi8lCwp9Ax21w",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "ஜோ ரூட்",
-        "traffic": "200+",
-        "news": "https://www.dinamani.com/sports/cricket/2026/Dec/23/for-the-11th-time-in-his-career-joe-root-has-claimed-the-no-1-spot-in-the-icc-test-rankings-for-batters",
-        "newsTitle": "ஐசிசி டெஸ்ட் தரவரிசை: 11ஆவது முறையாக முதலிடம் பிடித்த ஜோ ரூட்!",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRq6TIX5bbYdQOG1tQfFz6oCSaiWzJ97j5btDhqWiBfua9AFZJ0JkwOS0r-EZo",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "అనిల్ రావిపూడి",
-        "traffic": "200+",
-        "news": "https://ntvtelugu.com/movie-news/ntr-anil-ravipudi-movie-launch-mahesh-babu-prabhas-chief-guests-1048603.html",
-        "newsTitle": "NTR: ఓపెనింగ్ కి చీఫ్ గెస్ట్ లుగా స్టార్ హీరోలు...",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJDuVCR81qeOTrXXp8gUSIr9dsJzX3s8_L24HT3gb-4-uFhzNzyIlcT7QwlCM",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "ভারতীয় রেল",
-        "traffic": "200+",
-        "news": "https://www.anandabazar.com/india/railway-ticket-checker-collected-one-crore-in-fines-dgtl/cid/1735431",
-        "newsTitle": "লটারি নয়! বিনা টিকিটের যাত্রী ধরে ‘কোটিপতি’ সেন্ট্রাল রেলের টিকিট পরীক্ষক",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGRKB3xqNS7N__FEiGnRE98iskhVDhJJAABs3SazFQxVNALHUuMBifpyDR-Yc",
-        "pubDate": "2026-12-25T16:10:00.000Z"
       }
     ],
     "BR": [
+      {
+        "title": "nba",
+        "traffic": "2000+",
+        "news": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
+        "newsTitle": "10 numbers to know for NBA on Christmas Day 2026",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSkU5rJl_O_mJW5F74jTcgmDUzJXAtE9_WAv1lq8ggRG3SwM7z91puaBJ_jrI",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "avião militar",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "mers",
+        "traffic": "200+",
+        "news": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+        "newsTitle": "What to Know About the Mysterious New Coronavirus Cases in China",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9skD-0kCWIHcy1plbtVVGJjbNN-OB5tujj0MYd562prZPiFmwEZD1pHYzgFI",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "knicks",
+        "traffic": "100+",
+        "news": "https://news.bet365.com/en-us/article/victor-wembanyama-player-props-vs-knicks-on-christmas-points-threes-blocks-more/2026122417254195901",
+        "newsTitle": "Victor Wembanyama Player Props vs. Knicks on Christmas: Points, Threes, Blocks, more",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLGhLExmbllXE0fTJBk0i1uAGthyUCWRhyjjIXAhnZy-R2orNGUWHLoQBGxpw",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "adoção",
+        "traffic": "100+",
+        "news": "https://www.goiania.go.gov.br/agora/plataforma-petbea-facilita-acesso-a-servicos-de-bem-estar-animal-em-goiania",
+        "newsTitle": "Plataforma PetBea facilita acesso a serviços de bem-estar animal em Goiânia",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSyYMYklSvBPg-L0EgoteJBohOCz1jvUSU1ffuVcf0gRX18rWprLKccctWVrJw",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "luiz carlos trabuco",
+        "traffic": "500+",
+        "news": "https://www1.folha.uol.com.br/mercado/2026/12/ex-ministra-sera-chefe-da-comunicacao-da-fazenda-sob-trabuco.shtml",
+        "newsTitle": "Ex-ministra será chefe da comunicação da Fazenda sob Trabuco",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYz9lk83uBW0eF3iqrOwVt9NHQYLafaoaTbu3mblA4cYytCNGVxHu7Mjbvhtg",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "bears x packers",
+        "traffic": "200+",
+        "news": "https://www.vavel.com/en-us/nfl/2026/12/25/1285101-packers-vs-bears-live-score-nfl.html",
+        "newsTitle": "Packers vs Bears LIVE, NFL Score Updates and Touchdowns",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRsRhEybTBTBeQb-BA4NyiPSiNmTvtVitHlI9ERMTUzGtxRWfytHfSzKRfyR8o",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "wellina gondim",
+        "traffic": "200+",
+        "news": "https://g1.globo.com/pi/piaui/noticia/2026/12/25/morre-esposa-empresario.ghtml",
+        "newsTitle": "Morre aos 45 anos a psicóloga Wellina Gondim, esposa do empresário e escritor Alexandre Nolleto",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRLOv_TuZ5VFk9pb5FtmZ4ghGfX9i5l4CGbJrIxYaIAlaL4cWwYIzQRz7legjo",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "lucas moura",
+        "traffic": "100+",
+        "news": "https://ge.globo.com/futebol/times/sao-paulo/noticia/2026/12/25/presente-de-natal-otimistas-sao-paulo-e-lucas-se-reunem-para-negociar-renovacao-de-contrato.ghtml",
+        "newsTitle": "Presente de Natal? Otimistas, São Paulo e Lucas se reúnem para negociar renovação de contrato",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaoWFicR41G1sIr8yovhzaIn3YOel0P3gM2JjH7E4jq-qW_tKHmEqqxfcinII",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
       {
         "title": "banestes",
         "traffic": "100+",
@@ -255,84 +327,52 @@
         "newsTitle": "Natal sem Pix: Banestes continua com instabilidade no serviço",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTAHifJFvKqiHYk0NOG8plQykFV5P4TTbqdOCO-b1Px8hxPO7PKvDmPntQbUn4",
         "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "gol linhas aereas",
-        "traffic": "100+",
-        "news": "https://www.panrotas.com.br/aviacao/novas-rotas/2026/12/azul-inicia-voos-entre-confins-mg-e-punta-del-este-no-uruguai-nesta-sexta-feira-25_234731.html",
-        "newsTitle": "Azul inicia voos entre Confins (MG) e Punta del Este, no Uruguai, nesta sexta-feira (25)",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3zp8_BvOGdF4BOnCbNCp1ZKzpDt9TmEER4RN4EfWk5CUotQTZVnppwAQC07M",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "protesto",
-        "traffic": "100+",
-        "news": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/24/pm-mata-motoboy-a-tiros-durante-discussao-no-rj-e-gera-protestos.ghtm",
-        "newsTitle": "PM mata motoboy a tiros durante discussão no RJ e gera protestos",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQawxN_XhX-9TcDrWBCStKoG9Hc3ae3ai38w31wt57OTseqJ7s1E2lwSg7gMLE",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "sensacao termica",
-        "traffic": "200+",
-        "news": "https://g1.globo.com/meio-ambiente/noticia/2026/12/24/sensacao-termica-entenda-como-e-medida-e-por-que-ela-pode-variar-de-pessoa-para-pessoa.ghtml",
-        "newsTitle": "Sensação térmica: entenda como é medida e por que ela pode variar de pessoa para pessoa",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX3si6RPs_cnY4pXhwkaYjE-qpE3HJhcSPVx0SUJ55Xy8Bc4R_ugbtvhIGRh4",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "aryna sabalenka",
-        "traffic": "100+",
-        "news": "https://sports.yahoo.com/tennis/articles/not-much-wedding-aryna-sabalenka-150317653.html",
-        "newsTitle": "“It’s Not So Much About the Wedding” – Aryna Sabalenka Reveals Why She’s Looking to Cut Back on Her 2027 Schedule",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQlt_-7Bq4FkeeAvVAjPh4SBwUoX84aDpvzHb1HfOCgfa-vW01tYajs-AzpmLw",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "daniel radcliffe",
-        "traffic": "100+",
-        "news": "https://canaltech.com.br/entretenimento/daniel-radcliffe-descarta-voltar-como-harry-potter-nao-tenho-vontade/",
-        "newsTitle": "Daniel Radcliffe descarta voltar como Harry Potter: \"Não tenho vontade\"",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTj2MESsOo31cBPo5KwEK2rJN_N1orsMyQSKZHzgtzCGGlZRXiCp0LxosHRJ10",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "carnaval 2027",
-        "traffic": "1000+",
-        "news": "https://www.metropoles.com/distrito-federal/gdf-preve-investimento-de-r-5-milhoes-para-o-carnaval-de-rua-de-2027",
-        "newsTitle": "GDF prevê investimento de R$ 5 milhões para o Carnaval de rua de 2027",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTrf4DJh4wqGAH8idiMSImtMiF5M3Jl7vZkSLgHTsxcRjqKUGa1q4uQLeFq5gI",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "temperatura cuiaba",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "nfl hoje",
-        "traffic": "5000+",
-        "news": "https://ge.globo.com/video/como-comecou-seu-natal-na-nfl-foi-com-muita-emocao-15363157.ghtml",
-        "newsTitle": "Como começou seu Natal? Na NFL foi com muita emoção...",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT7U8rLMQ3zemuQnnyWh6zG5FwXeg4vWE0MW9zcUeF63ceWvZKYu-vZ6wXLt7U",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "walter",
-        "traffic": "100+",
-        "news": "https://ge.globo.com/sp/tem-esporte/futebol/times/catanduvense/noticia/2026/12/25/time-que-foi-o-lanterna-da-5a-divisao-de-sp-anuncia-atacante-walter-ex-fluminense-e-inter.ghtml",
-        "newsTitle": "Time que foi o lanterna da 5ª divisão de SP anuncia atacante Walter, ex-Fluminense e Inter",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStV1FAFSiUkiaL1X7iWFrVXcsLZLvggeiHdPp6-Te-K9m6ZIaCKV5V9Zm44DY",
-        "pubDate": "2026-12-25T16:10:00.000Z"
       }
     ],
     "DE": [
       {
-        "title": "bears – packers",
+        "title": "königin camilla",
+        "traffic": "500+",
+        "news": "https://www.zeit.de/news/2026-12/25/koenigin-camilla-verpasst-weihnachtsgottesdienst-wegen-grippe",
+        "newsTitle": "Königsfamilie: Gottesdienst ohne Königin: Die Royals in der Kirche",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTL88NGal_83LPWp62--kCiVTdQxC0QMYCkEsYitrCOJvp8X1FmC0v7WrVLR9Y",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "ilkay gündoğan",
         "traffic": "200+",
+        "news": "https://www.tufutbolero.com/en/news/gundogan-eyes-serie-a-sassuolo-and-monza-linked-by-turkish-100688",
+        "newsTitle": "Gündogan eyes Serie A: Sassuolo and Monza linked by Turkish press",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSgbrubOXox3GKAKrGF6aE3bsAx2OFw1U06IyiNfF160Wr00n14MqGe9yxMEYQ",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "27 декабря",
+        "traffic": "200+",
+        "news": "https://pogoda.mail.ru/news/73611436/",
+        "newsTitle": "Приметы на 27 декабря 2026: сны укажут верный путь",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjJBy1QR5E1cRprCHv6ck1JFESdU2BcTLOjY1znWvQHALZm8gaDrfJHfXTxfs",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "der kleine lord heute",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "die schönste bescherung",
+        "traffic": "200+",
+        "news": "https://www.morecore.de/win/adventskalender-2026-tuer-24",
+        "newsTitle": "Türchen 24: Die schönste Bescherung ist Anfang Juni!",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXpX0_LpU5tC8Hm65n6wL6gabnm0CLeqer2aSfcNI2Y0b73U44dXihViNmY6w",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "bears – packers",
+        "traffic": "500+",
         "news": "https://www.dazn.com/en-GB/news/american-football/bears-packers-first-christmas-chicago-soldier-field-nfl/kxw3mg4kkkcm1dztu6g07saxt",
         "newsTitle": "Bears-Packers: at long last, Chicago host their rival on Christmas Day",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQAm-M_9LHZ9CnADpGvum1Id4Rqa_hnhBweicbdnYSrJ1FXdah1lvRXM2jvvJY",
@@ -348,7 +388,7 @@
       },
       {
         "title": "cam crabtree",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.sport1.de/tv-video/video/darts-wm-junioren-weltmeister-sorgt-fuer-naechste-ueberraschung__0562e970-8e6d-4b48-9a59-99038b5240af",
         "newsTitle": "Junioren-Champ sorgt für nächste Überraschung",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLhZBn-M-e0-mmiljeWdX1Cy2mrsN5fi9rSM1-r8Rqe7o5d1DfB4I6sHmhIu8",
@@ -364,54 +404,38 @@
       },
       {
         "title": "alec guinness",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.joyn.de/bts/themen/filme/der-kleine-lord-star-alec-guinness-seine-familie-tritt-in-seine-fussstapfen-222878",
         "newsTitle": "\"Der kleine Lord\"-Star Alec Guinness: Seine Nachkommen sind ebenfalls berühmt",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVJGY2fNZqBEPBmzIRJg7swrfF7ydo30LLrKbhFEDcxysG4n12sbP2NRpoHpc",
         "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "plauen",
-        "traffic": "100+",
-        "news": "https://www.freiepresse.de/vogtland/plauen/mehr-geld-fuer-gesundes-fruehstueck-an-plauens-grundschulen-was-stadtraete-zu-dem-vorschlag-sagen-artikel14524319",
-        "newsTitle": "Mehr Geld für gesundes Frühstück an Plauens Grundschulen: Was Stadträte zu dem Vorschlag sagen",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSk4NIXH4RjyUcx2Lk8JvsBjDZ2KWTVffzC54lptuknWCuNX7gjb_bAqLumPgo",
-        "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "knicks – spurs",
-        "traffic": "500+",
-        "news": "https://www.dazn.com/en-CA/news/basketball/new-york-knicks-san-antonio-spurs-live-score-updates-highlights/13uok1nqebf271ip0kt8luzsgk",
-        "newsTitle": "Knicks vs. Spurs live updates: Christmas Day showdown at MSG",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1R4BaUptX6_WfrR1RinDIImznA29h12F9c8SSju2Q1EBbYouQtAAsVoxUXpA",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "niko springer",
-        "traffic": "500+",
-        "news": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-winkt-den-deutschen-jetzt-der-ganz-grosse-wurf",
-        "newsTitle": "Darts-WM: Schindler, Springer & Hopp noch dabei – winkt jetzt der große Wurf?",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTLQFDkv2Yifdts-ujvkVWA94THOItFb9r6t3d0PFnSHbi50Z4X94sb_9pVSz0",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "alf league",
-        "traffic": "200+",
-        "news": "https://sports.yahoo.com/mma/articles/alf-league-1-chimaev-vs-164029220.html",
-        "newsTitle": "ALF League 1: Chimaev vs. MVP live results, video stream",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbNYbgWwtf6mZ_MamWLMHBuF_7ITaPt1_lsnv-19cOSNT6gc-mMVKphJKAbOg",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "sat 1 programm",
-        "traffic": "1000+",
-        "news": "https://www.rnd.de/medien/tv-programm-morgen-am-2-weihnachtstag-26-12-2026-wer-zeigt-was-sender-und-uhrzeiten-ML2IO7T4DVA2TCLVM3BO4WJ7OI.html",
-        "newsTitle": "TV-Programm am 2. Weihnachtstag 2026: Was läuft wo?",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzG_74G4KYm7oEqOtHNiRAhg0BsgmgLmX8utGWGHLwxdyalp3CgXfV2rHC9WM",
-        "pubDate": "2026-12-25T16:40:00.000Z"
       }
     ],
     "FR": [
+      {
+        "title": "cyril féraud",
+        "traffic": "1000+",
+        "news": "https://www.parismatch.com/precieux-moments-cyril-feraud-devoile-tendre-photo-avec-son-fils-tim-qui-bien-grandi-devant-sapin-majestueux-3dYrSj0KpoPQfv7NkCFPyF",
+        "newsTitle": "« Ces précieux moments » : Cyril Féraud dévoile une tendre photo avec son fils Tim, qui a bien grandi, devant un sapin majestueux",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT2hQ09qIKkzn-GBcg5BztfWqdteE8CMFuHXUzeFyYsNFU56JmlIHjYJUc3J7A",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "aéroport de paris-charles de gaulle",
+        "traffic": "200+",
+        "news": "https://www.lemonde.fr/economie/article/2026/12/24/les-avions-les-plus-bruyants-progressivement-interdits-a-paris-charles-de-gaulle-d-ici-a-2033_6825090_3234.html",
+        "newsTitle": "Les avions les plus bruyants progressivement interdits à Paris - Charles-de-Gaulle d’ici à 2033",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3WntO4Qqwgb53FxblK3cZgtbqXLZ_e4p2Kz14pmyJrl-YW6f3uz-EYs95tzE",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "revente cadeaux de noël",
+        "traffic": "5000+",
+        "news": "https://www.20minutes.fr/economie/4272097-20261225-peine-deballes-cadeaux-noel-revendent-deja-ligne",
+        "newsTitle": "À peine déballés, les cadeaux de Noël se revendent déjà en ligne",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRidSxBQpuTHTaHQfg1vscztTEhTm0RwRpwxDFI8EGYZTcIBILH0SeuuJ27wrU",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
       {
         "title": "francesco totti",
         "traffic": "200+",
@@ -431,17 +455,9 @@
       {
         "title": "nimes olympique",
         "traffic": "500+",
-        "news": "https://www.midilibre.fr/2026/12/23/nimes-olympique-sanctionne-dun-match-a-huis-clos-le-16e-de-coupe-de-france-face-au-mhsc-epargne-car-le-club-croco-a-decide-de-faire-appel-13717674.php",
-        "newsTitle": "Nîmes Olympique sanctionné d’un match à huis clos, le 16e de Coupe de France face au MHSC épargné car le club croco a décidé de faire appel",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqdUQ6ja52BFzh4oIkEOYxheIVUTXBgf2KmrEhALQ3MrLdpoNL_M_PZ03J2A4",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "farm bill",
-        "traffic": "200+",
-        "news": "https://www.theguardian.com/us-news/2026/dec/24/trump-farm-bill",
-        "newsTitle": "Trump signs sweeping farm bill into law as Snap cuts delayed",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcP-tv3NDVb0_I06d_SCoMN67E5DiNG06i0t5AVfeWBrMg3BscXp7sfeAPK-o",
+        "news": "https://www.objectifsud.fr/sports-gard/nimes-olympique/nimes-olympique-en-conflit-avec-la-direction-du-club-cyril-roure-quitte-la-presidence-de-nemausus-2013-174097.php",
+        "newsTitle": "NÎMES OLYMPIQUE En conflit avec la direction du club, Cyril Roure quitte la présidence de Nemausus 2013",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQJp8u-WM73r4NkWearzAz5gwBU4-MKzfwWbUy609bgA54zMkqNNsE6zkASMqs",
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
@@ -453,8 +469,16 @@
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
+        "title": "farm bill",
+        "traffic": "200+",
+        "news": "https://www.huffpost.com/entry/how-hot-rotisserie-chickens-conquered-capitol-hill_n_6b202d09e4b0ae36ddec161c",
+        "newsTitle": "How Hot Rotisserie Chickens Conquered Capitol Hill",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQoagOm5Cxx2_DibxDWfr6ywmIkufmKkX6OebZsG8mkYFWkO4XRc_AX3KnpQAM",
+        "pubDate": "2026-12-25T17:00:00.000Z"
+      },
+      {
         "title": "usm alger – mc alger",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://www.eurosport.fr/football/d1-nedjma/2026-2027/usm-alger-mc-alger_mtc21931628/live.shtml",
         "newsTitle": "USM Alger - MC Alger en direct - D1 Nedjma : Football Scores & Résultats - 25/12/2026",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRkXuBlBuQ6FZbf3umIliaTIUO2THGTb84UcsZn8gUwIslbJbxWs6K0l013_v0",
@@ -462,27 +486,11 @@
       },
       {
         "title": "24 décembre",
-        "traffic": "10000+",
-        "news": "https://www.tf1.fr/tf1/les-douze-coups-de-midi/videos/les-12-coups-de-noel-partie-2-du-24-decembre-2026_rp-20261203-2884.html",
-        "newsTitle": "Les 12 coups de Noël (Partie 2) du 24 décembre 2026",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTV3rnzQvhjTrMBjYbtoBA88PIakqaqW1vZ5HonZ7P8DlBsTg1q2J3LAWem5Xo",
+        "traffic": "500+",
+        "news": "https://6abc.com/post/christmas-eve-storm-triggers-flooding-water-rescues-south-jersey/20194515/",
+        "newsTitle": "Christmas Eve storm triggers flooding, water rescues across South Jersey",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjLW35KnkqilqWqfbHfjJGG3albaer7OX3NzGLT8ptVTwBQh-mBwVFVmfXck8",
         "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "francois hollande",
-        "traffic": "200+",
-        "news": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
-        "newsTitle": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU0KaIFCFg1XS_yO0plXzbGbimgs1wYazQ7uNQYFwQeq0plds0ghPwbkjzYu4",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
-        "title": "cybersécurité",
-        "traffic": "200+",
-        "news": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
-        "newsTitle": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBnM4xPnkZv4pPIPHRgB085tqBs1dm9rbzinVICpZhw_1P0twvxCn4E9a5HYI",
-        "pubDate": "2026-12-25T16:30:00.000Z"
       }
     ],
     "JP": [
@@ -495,8 +503,16 @@
         "pubDate": "2026-12-25T16:50:00.000Z"
       },
       {
+        "title": "タクシー運転手",
+        "traffic": "100+",
+        "news": "https://news.yahoo.co.jp/articles/f55ec09626f684d44d271fd8fe11e5ac01461a72?page=3",
+        "newsTitle": "運転手を減らしたい「タクシー業界」、でも結局“人手”が必要になる皮肉（Merkmal）",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-MKQAW_KsvGCK12xrANNsgKxXPJBA5COSlNA6sQdKjEHOrID0WR0Oy-_arBk",
+        "pubDate": "2026-12-25T16:30:00.000Z"
+      },
+      {
         "title": "ニックス 対 スパーズ",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://news.yahoo.co.jp/articles/56918e138cac5ffe6928c7eb94502264e8c672c1",
         "newsTitle": "イースト首位セルティックスと今季初対決を迎える２位ヒート。ヤニスが決意のクリスマスゲームへ「間違いなくタフな戦いになる」＜DUNKSHOOT＞（THE DIGEST）",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSFrBbevpmHTB0f_ipkK03W1kgNlpQ4zTPNg2zIZ82Isf8YBiqCoquIyqHEo3M",
@@ -525,14 +541,6 @@
         "newsTitle": "【シャドバ ビヨンド】エイラビショップのローテーションデッキレシピと立ち回り【シャドウバース ワールズ ビヨンド】",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQmXqSwjSCLlNW-fDD63MqN96cRKvXOjB7tuMO1deDxNyxBnPHZjGKStqbhqls",
         "pubDate": "2026-12-25T15:30:00.000Z"
-      },
-      {
-        "title": "スーパーエイト 丸山隆平 mステ",
-        "traffic": "20000+",
-        "news": "https://news.yahoo.co.jp/articles/c851af6f628a1dd844627e35c8c769c4e80d779b",
-        "newsTitle": "『Mステ』開始30分前に出演アーティストから出演見合わせの“お知らせ” ファンは「お大事に」「えええ大丈夫？」（ENCOUNT）",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTK5fOjOM8OsLjvndPwzYOYL-tOoRbhc0u1uNopkp5afVESGirW_4ndiGS_988",
-        "pubDate": "2026-12-25T15:20:00.000Z"
       },
       {
         "title": "ゲオ 初 売り 2027",
@@ -619,7 +627,7 @@
       {
         "title": "너의 그라운드",
         "traffic": "200+",
-        "news": "https://www.jemin.com/news/articleView.html?idxno=855097",
+        "news": "http://www.jemin.com/news/articleView.html?idxno=855097",
         "newsTitle": "‘너의 그라운드’ 한효주·공명, 13년 만에 재회한 첫사랑…크리스마스 안방극장 출격",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRNh57AzNBPd3fR_vByX0bxpxEsNLXik9mDEWWRUi7iiwfxX11WVrOtWsx357o",
         "pubDate": "2026-12-25T13:20:00.000Z"
@@ -651,11 +659,35 @@
     ],
     "MX": [
       {
-        "title": "nfl",
-        "traffic": "5000+",
+        "title": "clarence munyai",
+        "traffic": "200+",
+        "news": "https://www.news24.com/southafrica/news/south-african-sprint-star-clarence-munyai-dies-20261225/",
+        "newsTitle": "UPDATE | South African sprint star Clarence Munyai dies",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRU-e5IDybt90_YU7IvXcW8AsXsoxu4AFbtYrDjySYYQG83M1E3CRN4BzN17AM",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "ricardo monreal ávila",
+        "traffic": "100+",
+        "news": "https://www.jornada.com.mx/noticia/2026/12/24/politica/diputados-de-morena-impulsaran-reformas-para-frenar-abusos-de-aerolineas-plataformas-e-instituciones",
+        "newsTitle": "Diputados de Morena impulsarán reformas para frenar abusos de aerolíneas, plataformas e instituciones",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiuID4uVLLc_-N5ruBWUmRCnn9GyBPneEThqunWIiJI9Ck-jootDSwoNYeIgA",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "bears - packers",
+        "traffic": "2000+",
         "news": "https://www.actionnetwork.com/nfl/packers-vs-bears-picks-props-odds-predictions-nfl-week-16-dec-25",
         "newsTitle": "Packers vs Bears Picks, Props, Odds, Predictions for NFL Week 16",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfugoNMvCxjnXY0_3MNuqsSk_TC2pbJX3TtEYYblpboT-qKqHk023BZy7sQVQ",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "nfl",
+        "traffic": "5000+",
+        "news": "https://www.nfl.com/news/nfl-christmas-slate-two-must-know-storylines-for-each-holiday-game",
+        "newsTitle": "NFL Christmas slate: Two must-know storylines for each holiday game",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRBJbxf78WFjntWkYG2_XBKPztw95B1nep9we2d4wcQmTPasnQdgcVHtfFhjAY",
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
@@ -677,18 +709,10 @@
       {
         "title": "nba",
         "traffic": "1000+",
-        "news": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-        "newsTitle": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKOG8uiuiVjJcszMo47_9v83wjDNTOa8GOZyFgrtR3Ep4QqGaW032W8JcGtZc",
+        "news": "https://www.espn.com/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
+        "newsTitle": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNYYmo81Yz7yn4fAZhZkPh6E-Ub7-kFo-s7-66Ywynh7zljoWGxL7O8n5d6x4",
         "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "green card",
-        "traffic": "100+",
-        "news": "https://timesofindia.indiatimes.com/technology/tech-news/uscis-publishes-new-visa-dates-for-filing-chart-for-both-family-and-job-categories-check-full-rules-here-and-exceptions-you-need-to-know/articleshow/137014372.cms",
-        "newsTitle": "USCIS publishes new visa ‘Dates for Filing’ chart for both family and job categories, check full rules he",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQu2qumJ9hHeVib_ZPsTzpU2hr2NHPqiErgDQIkRaqWqIChqdN00qGxVVh_Yo",
-        "pubDate": "2026-12-25T16:40:00.000Z"
       },
       {
         "title": "six flags",
@@ -699,39 +723,55 @@
         "pubDate": "2026-12-25T16:40:00.000Z"
       },
       {
+        "title": "green card",
+        "traffic": "100+",
+        "news": "https://timesofindia.indiatimes.com/technology/tech-news/uscis-publishes-new-visa-dates-for-filing-chart-for-both-family-and-job-categories-check-full-rules-here-and-exceptions-you-need-to-know/articleshow/137014372.cms",
+        "newsTitle": "USCIS publishes new visa ‘Dates for Filing’ chart for both family and job categories, check full rules he",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRQu2qumJ9hHeVib_ZPsTzpU2hr2NHPqiErgDQIkRaqWqIChqdN00qGxVVh_Yo",
+        "pubDate": "2026-12-25T16:40:00.000Z"
+      },
+      {
         "title": "knicks - spurs",
         "traffic": "2000+",
         "news": "https://www.vavel.com/en-us/nba/2026/12/25/1285112-spurs-vs-knicks-live-score-updates-stats-and-play-by-play-in-nba-regular-season.html",
-        "newsTitle": "Spurs vs Knicks LIVE, Score Updates, Stats and NBA Play-by-Play (0-4)",
+        "newsTitle": "Spurs vs Knicks LIVE, Score Updates, Stats and NBA Play-by-Play (21-18)",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSJJRloGmR9AaH2B-CPIiMzway5tdlTDkW0n1lz97YIwIvJuuzgitQh0lUtL_o",
         "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "club américa",
-        "traffic": "2000+",
-        "news": "https://www.marca.com/mx/futbol/liga-mx/2026/12/24/club-america-le-pone-precio-titulares-dejarlo-turquia.html",
-        "newsTitle": "El Club América le pone precio a uno de sus titulares para dejarlo ir a Turquía",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9nf8b06XLrBzqWJATG8IVIjX_sy1M7vAQOn3oTNxDQn9Cq--ldhv3lprPsiM",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "heb",
-        "traffic": "200+",
-        "news": "https://www.ksat.com/news/local/2026/12/23/holiday-hours-guide-christmas-eve-and-christmas-2026/",
-        "newsTitle": "Holiday hours guide: Christmas Eve and Christmas 2026",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRF6ogzqqKIa3zS9Rfly7fanLiDPjuRya2LWPTcZi_GUmPJSjDg13HrjWE-Adk",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "nfl hoy",
-        "traffic": "2000+",
-        "news": "https://cnnespanol.cnn.com/2026/12/24/deportes/navidad-nfl-partidos-super-bowl-lxi-orix",
-        "newsTitle": "Una Navidad clave camino al Super Bowl LXI: los 5 duelos que pueden definir la postemporada",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSujFUnN8f1y7SKXqUwXgVnSKUcOVZFMXC7dhLOdrwO4C_-o3RZ_UOt_vzJNoo",
-        "pubDate": "2026-12-25T16:00:00.000Z"
       }
     ],
     "ES": [
+      {
+        "title": "antonio sanz",
+        "traffic": "200+",
+        "news": "https://www.abc.es/espana/andalucia/antonio-sanz-descarta-ministro-gobierno-feijoo-planes-20261225151207-nts.html",
+        "newsTitle": "Antonio Sanz se descarta como ministro del Gobierno de Feijóo: «No está en los planes»",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSD5tLm8J1p7WCEm8REmrEIFWmQ9N7ZRZMruB4pdROJLVVMhXxG2nO3LTRGFTs",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "georgina melatini",
+        "traffic": "200+",
+        "news": "https://sports.yahoo.com/general/articles/georgina-melatini-world-medalist-adaptive-002555473.html",
+        "newsTitle": "Georgina Melatini, World Medalist in Adaptive Surfing, Dies at 27",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdu4sA6tQ4vDwJi7OsTmoHb9g4LZgPMffFtFZjkL59eo5rNF8PV7l5PakkrGM",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "granada",
+        "traffic": "2000+",
+        "news": "https://www.europapress.es/andalucia/noticia-cacin-granada-sigue-temblando-madrugada-suma-15-replicas-terremoto-magnitud-46-20261223114539.html",
+        "newsTitle": "Cacín (Granada) sigue temblando durante la madrugada y suma 15 réplicas tras el terremoto de magnitud 4,6",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqyIqaUrhloSNfXmc9JHrU6YH8B1bsoA6uzdo2PlyOQVbNe8LvP4p1XLI4gJM",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "nico williams",
+        "traffic": "500+",
+        "news": "https://www.elcorreo.com/athletic/nochebuena-jugadores-athletic-cena-williams-nico-concunada-20261225113705-nt.html",
+        "newsTitle": "Así fue la Nochebuena de los jugadores del Athletic: la cena de los Williams, Nico y su concuñada y Laporte entre la nieve",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTm5d_UBaxYeHvotdt7Mbi1sZn7Kp5pNcj12XcXYQbmyDWWnbDBVSyfOXSgeiI",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
       {
         "title": "diego kochen",
         "traffic": "200+",
@@ -779,44 +819,60 @@
         "newsTitle": "Wemby opens up on handling constant celebrity, sets clear boundaries",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnPMgcqDp0Fj9aDAJ8ptGwVkFgiZSZIOp0IOI1m3mfVnWTHwtx7wiOZ2m-J_o",
         "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "petardo",
-        "traffic": "200+",
-        "news": "https://ondacadiz.es/noticias/2026-12/el-112-insta-al-uso-responsable-del-material-pirotecnico-para-evitar-accidentes",
-        "newsTitle": "El 112 insta al uso responsable del material pirotécnico para evitar accidentes esta Navidad",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcReW-0HtTmmyM5KGq0sMeQiRWXshaT5zexYJ5fFWxn36QCCP2Jj9MBPvTt-wNI",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "sergio llull",
-        "traffic": "200+",
-        "news": "https://www.marca.com/baloncesto/euroliga/2026/12/25/llull-secreto-mandarinas-pequeno-cuenta-atras-tiraba-ultimo-segundo.html",
-        "newsTitle": "Llull y el secreto de sus mandarinas: \"Desde pequeño hacía la cuenta atrás y tiraba en el último segundo...\"",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS_ZPzkCxpH6e9yFpbighUhhCajbGOPtwHB59ehsUJMSsF-UJCEgtMv8AntQQY",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "dubai basketball - bosna",
-        "traffic": "100+",
-        "news": "https://www.aba-liga.com/news/55885/live-dubai-basketball-bosna-bh-telecom/",
-        "newsTitle": "LIVE: Dubai Basketball - Bosna BH Telecom",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE9Tfn7PBcZlXVCsQfoZjn2nVJ_-XLeYRp-ZiQSPK4VPvftBiXoBJwGi48lDc",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "clarence munyai",
-        "traffic": "1000+",
-        "news": "https://en.ara.cat/sports/south-african-sprinter-clarence-munyai-dies_25_5953830.html",
-        "newsTitle": "South African sprinter Clarence Munyai dies",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNUXTtG85M1CC53CoF9soDkNCjDkdDIckxMKvE-_0j712l4ud7o1DVZPgtAIM",
-        "pubDate": "2026-12-25T16:20:00.000Z"
       }
     ],
     "IT": [
       {
-        "title": "michael j fox",
+        "title": "natale in australia",
         "traffic": "200+",
+        "news": "https://www.ilpost.it/2026/12/25/australia-natale-nevicate-estate-mareggiate-alluvioni-incendi/",
+        "newsTitle": "In Australia c’è la neve a Natale, e lì è estate",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3tHcfP92-3DfOSHB02tgCpDhVtdLS4exnPC3U0kSix3vlcsqkNA8CCRcRkw0",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "manuel akanji",
+        "traffic": "200+",
+        "news": "https://www.sportmediaset.mediaset.it/calcio/inter-senti-akanji-troppo-calcio-non-vedo-lora-arrivi-la-prossima-pausa-estiva_120523311-202602k.shtml",
+        "newsTitle": "Inter, senti Akanji: \"Troppo calcio, non vedo l’ora arrivi la prossima pausa estiva\"",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHb90ygjT0k04cFrPiVwmMFXo3OA2kMVwSWDuZwM0g_yOmZFUt7sFGyZz7TCo",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "esplosione",
+        "traffic": "200+",
+        "news": "https://www.ilsole24ore.com/art/l-ombra-sabotaggio-russo-strage-baric-spuntano-video-droni-AJkmYcvC",
+        "newsTitle": "Esplosione a Barić: prove video e accuse di sabotaggio russo con droni del Gru",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQU6nv3SKUrQyRpnj_HKFC4qpJWRIVCdXeuJUNiakGIFfDvJCJeCmcmg1ezUc",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "wembanyama",
+        "traffic": "200+",
+        "news": "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-victor-wembanyama-joins-elite-company-100-blocks-christmas",
+        "newsTitle": "Spurs’ Victor Wembanyama joins elite company with 100+ blocks before Christmas",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSppLELn5pEMsTvFZZ0obOgKFJBUfQwch7HTnEGKE1ReBwnlJ2nAAIEdWT0mJc",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "domodossola",
+        "traffic": "500+",
+        "news": "https://www.lastampa.it/verbano-cusio-ossola/2026/12/25/news/il_caldo_fuori_stagione_di_natale_regala_il_record_di_25_gradi_a_domodossola-15836548/",
+        "newsTitle": "Il caldo fuori stagione di Natale regala il record di 25 gradi a Domodossola",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTB8brba65Ok194vXZ1qAqVs3-S662jNxtYBMVmL_K8opQBtjZRVykMdKPoyP0",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
+        "title": "ghiaccio",
+        "traffic": "500+",
+        "news": "https://ilgiornaledellazio.it/sp-20-piglio-altipiani-emergenza-ghiaccio/",
+        "newsTitle": "SP 20 Piglio-Altipiani, emergenza ghiaccio",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQHqvuolttc3s91cyEo84ugK6VHH2i0dg7zSMXw0IFmLyFZf9yvZgCfck-Gxi8",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "michael j fox",
+        "traffic": "500+",
         "news": "https://people.com/family-ties-star-michael-gross-79-responds-to-fans-who-say-he-looks-younger-than-his-age-12379427",
         "newsTitle": "‘Family Ties’ Star Michael Gross, 79, Responds to Fans Who Say He Looks Younger Than His Age",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcReAaaSrAVSDZHGscaeYwbJgDHzjYUsXcf_bNMmoGptxQKenyjIt-xB_bNpD7Y",
@@ -825,9 +881,9 @@
       {
         "title": "fedez",
         "traffic": "200+",
-        "news": "https://www.milanotoday.it/attualita/natale-vip-instagram-leotta-fedez-lautaro-ferragni-barbieri.html",
-        "newsTitle": "Come hanno festeggiato il Natale i vip a Milano, da Diletta Leotta a Fedez (e Maria Sole Barbieri)",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTesEWovvWLEkjD8Gb1Hg5Sa_nTLbxvbaoiqgk_tP3xF2Myrt39KEawnK2kjog",
+        "news": "https://www.tgcom24.mediaset.it/spettacolo/foto/fedez-giulia-honegger-primo-natale-figlio-edoardo-lupo-montagna_120523274-202602k.shtml",
+        "newsTitle": "Fedez bacia sotto l'albero Giulia Honegger: \"Gioia e serenità per tutti voi\"",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiNL9UZZ_0TJDzvE7GDWqFaakW04bvENk_FX0xOPa2bukzWj2yMHEOIK4nAeU",
         "pubDate": "2026-12-25T17:10:00.000Z"
       },
       {
@@ -845,57 +901,17 @@
         "newsTitle": "Supermercati aperti a Natale e Santo Stefano: l'elenco dei negozi dove fare la spesa e gli orari del 25-26 dicembre",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS__HOL_cbBDpOIBFRtWMIVKbJ1amqJUPYmEqFJFlNUWq4Fh-_LWwD0yr8EsUA",
         "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "nba christmas day",
-        "traffic": "100+",
-        "news": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-        "newsTitle": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKOG8uiuiVjJcszMo47_9v83wjDNTOa8GOZyFgrtR3Ep4QqGaW032W8JcGtZc",
-        "pubDate": "2026-12-25T17:00:00.000Z"
-      },
-      {
-        "title": "compagnia aerea",
-        "traffic": "500+",
-        "news": "https://www.ilmessaggero.it/viaggi/mondo/ryanair_oslo_cancella_voli_aeroporto_europa_dove_quando-9970769.html",
-        "newsTitle": "Ryanair dice addio a un importante aeroporto europeo: cancellati oltre 365mila posti",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTvbY3U1Ugbo_zqhpltjancbjcrdPOMUoprm_NN5qrVptMW9lEyEN5KvKny62c",
-        "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "a2a",
-        "traffic": "200+",
-        "news": "https://www.dday.it/redazione/60022/a2a-sotto-attacco-giu-sito-e-app-il-2027-sara-lanno-dellinsicurezza-informatica",
-        "newsTitle": "A2A sotto attacco, giù sito e app. Il 2027 sarà l'anno dell'insicurezza informatica",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRwqutaXGaRpYD9k52jb-WT7dQTIavhOz30FoWOCtYub332xDx8uIpZg1K6nnU",
-        "pubDate": "2026-12-25T16:50:00.000Z"
-      },
-      {
-        "title": "knicks - spurs",
-        "traffic": "1000+",
-        "news": "https://www.dazn.com/en-US/news/basketball/new-york-knicks-san-antonio-spurs-live-score-updates-highlights/13uok1nqebf271ip0kt8luzsgk",
-        "newsTitle": "Knicks vs. Spurs live updates: Christmas Day showdown at MSG",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTIft00WTQo9sRYmlbssuC5Bzj1U-ebjlYch8fMmWw_m8WBkqlb59xgMZCMfuM",
-        "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "vortice polare",
-        "traffic": "2000+",
-        "news": "https://www.idealista.it/news/finanza/casa/2026/12/25/548004-ondata-di-freddo-con-neve-a-bassa-quota-tutto-rimandato-a-gennaio",
-        "newsTitle": "Ondata di freddo con neve a bassa quota, tutto rimandato a Gennaio",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSeuRNTR1tj2OJFlJU3etVsflOqRu1AeAfh58Q3SbN56lv5Qii5hvLPuYkdw4E",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "famiglia reale britannica",
-        "traffic": "2000+",
-        "news": "https://www.ilfattoquotidiano.it/2026/12/24/il-natale-di-carlo-camilla-william-e-kate-senza-harry-e-meghan-dal-panettone-di-iginio-massari-al-bizzarro-rituale-a-cui-dovranno-sottoporsi-gli-invitati/8612645/",
-        "newsTitle": "Natale a Sandringham: Carlo III, Harry lontano e il panettone di Massari",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxDKyvdexpro1aBx7uYzH8Hfxq6hc4gnp5HespE-m8JB4K64FH6rLYRJ7mO6w",
-        "pubDate": "2026-12-25T16:10:00.000Z"
       }
     ],
     "TR": [
+      {
+        "title": "zonguldak",
+        "traffic": "100+",
+        "news": "https://www.pusulagazetesi.com.tr/boyle-vekil-olursa-zonguldak-belediyesi-haber-calma-yarisi-sarisin-kuyruk",
+        "newsTitle": "Ali Rıza Tığ: Böyle vekil olursa / Zonguldak Belediyesi / Haber çalma yarışı / Sarışın kuyruk",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSHqS8yfxe6bl7omYPE6dqiNPxOLCfN-QSRR0cSP7b_kKbC6Bx7OAycpgQwzl0",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
       {
         "title": "arzum onan",
         "traffic": "100+",
@@ -906,7 +922,7 @@
       },
       {
         "title": "genel sağlık sigortası",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.cumhuriyet.com.tr/ekonomi/bag-kur-ve-gss-prim-borcu-olanlara-iliskin-yeni-karar-resmi-gazete-de-yayimlandi-2567776",
         "newsTitle": "Bağ-Kur ve GSS prim borcu olanlara ilişkin yeni karar: Resmi Gazete'de yayımlandı",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTyWWuxXECCTPdcgmocWPUhVduWP5agwU0qQvvlhsXm4ht6aSotprw6FwMmigk",
@@ -914,7 +930,7 @@
       },
       {
         "title": "hamal dizisi",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.atv.com.tr/dizi-tv/1-ocakta-izleyiciyle-bulusmak-icin-gun-sayan-hamal-dizisi-oyunculariyla-merakla-beklenen-yapimi-konustuk-ve-heyecanlarini-paylastik/ozelvideo/izle",
         "newsTitle": "Dizi TV Programı 1 Ocak’ta izleyiciyle buluşmak için gün sayan Hamal dizisi oyuncularıyla merakla...",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSHTtBhSR-I4CIdtI8_0Io2qtd_4dTDuE2aG5uzBjmAjkTjxHHQ_V77kUTZRo4",
@@ -938,7 +954,7 @@
       },
       {
         "title": "evde tek başına",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "https://www.atv.com.tr/diger/evde-tek-basina-cuma-2000de-atvde/ozelvideo/izle",
         "newsTitle": "Diğer | Evde Tek Başına Cuma 20.00’de atv’de! Özel Videosu",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRQ_YRe0DpjynfPysV1YFGiNKCQv5iGwiUYVLEjgj_YsRZeqoHc5dFTKLf94JQ",
@@ -946,7 +962,7 @@
       },
       {
         "title": "knicks - spurs",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.eurohoops.net/en/nba-news/2054799/victor-wembanyama-talks-celebrity-san-antonio-spurs-nba/",
         "newsTitle": "Wemby opens up on handling constant celebrity, sets clear boundaries",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTnPMgcqDp0Fj9aDAJ8ptGwVkFgiZSZIOp0IOI1m3mfVnWTHwtx7wiOZ2m-J_o",
@@ -967,23 +983,15 @@
         "newsTitle": "Italiano'nun stoper talebine hızlı yanıt: Yeni yılın ilk haftasında imzalar atılıyor",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_xXPxW1goo41kCJeEYu8TF_qGP6xbxoJoAci7OX_qQWWiZl-OpNp9l2Sj9SU",
         "pubDate": "2026-12-25T16:30:00.000Z"
-      },
-      {
-        "title": "franco mastantuono",
-        "traffic": "200+",
-        "news": "https://www.marca.com/radio/2026/12/24/matteo-moretto-fiorentina-contactara-real-madrid-aclarar-situacion-mastantuono.html",
-        "newsTitle": "Matteo Moretto: \"La Fiorentina contactará con el Real Madrid para aclarar la situación de Mastantuono\"",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTC9NLTOyttg2gjLUS4V5VI981IjIfHEEKw8X_mMNNQNMQWKJG8zKFajv-jRDA",
-        "pubDate": "2026-12-25T16:30:00.000Z"
       }
     ],
     "ID": [
       {
         "title": "knicks vs spurs",
-        "traffic": "500+",
-        "news": "https://bleacherreport.com/liveblogs/25548853-san-antonio-spurs-vs-new-york-knicks-live-nba-updates-scores-and-highlights",
-        "newsTitle": "San Antonio Spurs vs. New York Knicks Live NBA Updates, Scores and Highlights",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJn69V5NKt2rTM6trzpOhkx-NdTcR6UsMw03GqQIyN4yrkc_035xH_xUH1gck",
+        "traffic": "1000+",
+        "news": "https://www.dazn.com/en-CA/news/basketball/new-york-knicks-san-antonio-spurs-live-score-updates-highlights/13uok1nqebf271ip0kt8luzsgk",
+        "newsTitle": "Knicks vs. Spurs live updates: Christmas Day showdown at MSG",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1R4BaUptX6_WfrR1RinDIImznA29h12F9c8SSju2Q1EBbYouQtAAsVoxUXpA",
         "pubDate": "2026-12-25T16:40:00.000Z"
       },
       {
@@ -1020,7 +1028,7 @@
       },
       {
         "title": "jalan layang sheikh mohammed bin zayed",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "https://tribratanews.polri.go.id/article/korlantas-perpanjang-contraflow-tol-japek-hingga-km-47-km-65",
         "newsTitle": "Korlantas Perpanjang Contraflow Tol Japek hingga KM 47-KM 65",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSXdSC1sLXzQ14VKH0bXzHwKdhZS7UJd-ECEMDZ433V01l36C-AZIoMIeXeLxg",
@@ -1029,9 +1037,9 @@
       {
         "title": "shabab al ahli dubai",
         "traffic": "200+",
-        "news": "https://m.dongqiudi.com/en/live/4656938",
-        "newsTitle": "Shabab Al-Ahli – Al Wahda – live · stream · lineups | UAE Pro League | All Football",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzL5XQkWEB8NfRCYuOO-m94fWv9C2ZOrwMz9bZLgaxhFo5Zc63Ar7nLxeFPMk",
+        "news": "https://gadget.qoo10.co.id/berita-utama/shabab-al-ahli-vs-al-wahda-1-2-jarak-shabab-ke-puncak-melebar-jadi-lima-poin/",
+        "newsTitle": "Shabab Al Ahli vs Al Wahda 1-2, Jarak Shabab ke Puncak Melebar Jadi Lima Poin",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQJEbIhmey0cjJ6a0NMwtrryodFpFcMJsj7H7UeQA9HxQJt6sKMEQzGSoQxANQ",
         "pubDate": "2026-12-25T15:20:00.000Z"
       },
       {
@@ -1061,8 +1069,16 @@
     ],
     "NG": [
       {
+        "title": "united states",
+        "traffic": "100+",
+        "news": "https://www.euronews.com/2026/12/25/trumps-new-farm-law-sparks-concern-europe-protected-food-names",
+        "newsTitle": "Trump’s farm law sparks concern over Europe’s protected food names",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQduXLWIRUSJJaiVOPaUeY-vsPx2vxjsoUTQSLSTcP4bQuqsMbW7rHty4Mh2k0",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
         "title": "knicks vs spurs",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-new-york-knicks-prediction-odds-6014368/",
         "newsTitle": "San Antonio Spurs vs New York Knicks Prediction, Picks & Odds | NBA Friday",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
@@ -1077,14 +1093,6 @@
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
-        "title": "nigeria national football team",
-        "traffic": "200+",
-        "news": "https://punchng.com/nff-in-line-for-25m-fifa-funding-boost/",
-        "newsTitle": "NFF in line for $25m FIFA funding boost for 2027–2030",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8BG_4ZYQj7oHe1z_hu8Oks67cC1_8ctlfksVhAqLBBPr_zGeANJ532A6VnMw",
-        "pubDate": "2026-12-25T16:40:00.000Z"
-      },
-      {
         "title": "israel",
         "traffic": "200+",
         "news": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza",
@@ -1096,14 +1104,14 @@
         "title": "harry potter",
         "traffic": "200+",
         "news": "https://www.nytimes.com/2026/12/25/opinion/harry-potter-rowling-children.html",
-        "newsTitle": "‘Harry Potter’ Is Back. What’s a Parent to Do?",
+        "newsTitle": "‘Harry Potter’ Used to Be Magic. Now It’s Toxic.",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTnD3cLu7ZA7cxMTwxCycPXyhUApvq7uItk0Z-E1h4z13Pw88M8vB5btPmNAng",
         "pubDate": "2026-12-25T15:20:00.000Z"
       },
       {
         "title": "foolad khuzestan fc vs gol gohar sirjan fc",
         "traffic": "100+",
-        "news": "https://www.football.com/ng/news/186567",
+        "news": "https://www.football.com/gh/news/186567",
         "newsTitle": "Foolad Khuzestan vs Gol Gohar Preview and Prediction",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTk6IPbipAEZaD-TuZaWg_mp24Wfda95HWhlqOY9Em1TDiRBFP0bTXaOE0IRDo",
         "pubDate": "2026-12-25T15:20:00.000Z"
@@ -1133,21 +1141,37 @@
         "pubDate": "2026-12-25T14:50:00.000Z"
       },
       {
-        "title": "ahmed musa",
+        "title": "nff fifa funding 2027 2030",
         "traffic": "100+",
-        "news": "https://punchng.com/ahmed-musa-joins-nepalese-club-birgunj-all-stars-from-kano-pillars/",
-        "newsTitle": "Ahmed Musa joins Nepalese club Birgunj All Stars from Kano Pillars",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTUY_1cCihbyiWiu0dJHH7TYzlGAwDMCZS6RlHT04kOW1S7Is6cIWwcVfBszzw",
-        "pubDate": "2026-12-25T13:40:00.000Z"
+        "news": "https://www.nytimes.com/athletic/7867798/2026/12/16/club-world-cup-fifa-solidarity-payment/",
+        "newsTitle": "FIFA agrees formula for Club World Cup solidarity payments, top clubs to receive up to $892k - The Athletic",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq8e2ALZMrTC13zMXqOtDFBiFpBH3BAp8u-0XYTmW6QQ8RkKUf_WxHAACdeWA",
+        "pubDate": "2026-12-25T14:40:00.000Z"
       }
     ],
     "CA": [
       {
-        "title": "king charles speech christmas",
-        "traffic": "1000+",
-        "news": "https://www.bbc.com/news/articles/c9m2201g30l7o",
-        "newsTitle": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTOdMymRJ75Eijv4vqbAVq4HwZCT2WGSlNuiOx7VTsrHl_i_v4FJ0Vsq1W3fU",
+        "title": "hank williams jr.",
+        "traffic": "100+",
+        "news": "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-legend-hank-williams-jr-heres-why.html",
+        "newsTitle": "Prayers pouring in for country music legend Hank Williams Jr. Here’s why",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCtriu7aVd52XGufnJaiJaZd-w8IEWe0Hua-GBVRrDfyiqKeHx71HrF6QXaYg",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
+      {
+        "title": "bel powley",
+        "traffic": "100+",
+        "news": "https://www.yahoo.com/entertainment/tv/articles/hbo-harry-potter-already-breaking-213717334.html",
+        "newsTitle": "HBO’s Harry Potter Is Already Breaking Its Biggest Promise to Fans With Aunt Petunia",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTuohgxYr4WqJcJD8gwKkotpzmgpz-TeHxZIwJzSQn1LnzUL99XFreTr9VI54c",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
+      {
+        "title": "packers vs bears",
+        "traffic": "2000+",
+        "news": "https://www.sportsnet.ca/nfl/article/packers-bears-rivalry-has-different-look-for-second-meeting-of-season/",
+        "newsTitle": "Packers-Bears rivalry has different look for second meeting of season",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlu5iz8bFXPOUzpefAnaPqkoBOzylTX-S_-L3rLxnOy-glonRbzSIFM50UZHQ",
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
@@ -1159,27 +1183,35 @@
         "pubDate": "2026-12-25T17:00:00.000Z"
       },
       {
+        "title": "crave tv",
+        "traffic": "200+",
+        "news": "https://www.nytimes.com/2026/12/24/world/canada/canada-tv-streaming-crave-heated-rivalry.html",
+        "newsTitle": "The American Executive Behind Crave, Canada’s ‘Heated Rivalry’ Streamer",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw3doLGRqQqmLXqW1vbMRO0YUcKBoDQkwWvVqrnBn7KoGKN2BdJZhR5ewmQkk",
+        "pubDate": "2026-12-25T16:40:00.000Z"
+      },
+      {
+        "title": "what grocery stores are open today",
+        "traffic": "200+",
+        "news": "https://www.wmur.com/article/whats-open-on-christmas-day-in-new-hampshire/74790737",
+        "newsTitle": "What's open on Christmas Day in New Hampshire?",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRx1W3f1iJPgveZOaRIZBmkfWw8VUOEiGo_MR6PNsAipLkMWUj8mYLmavBgD5c",
+        "pubDate": "2026-12-25T16:30:00.000Z"
+      },
+      {
         "title": "irandu vaanam",
         "traffic": "100+",
-        "news": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-twitter-reviews-vishnu-vishal-and-mamitha-baiju-film-gets-overwhelming-love-from-audience-is-called-one-of-the-years-best-tamil-films-101798186602093.html",
-        "newsTitle": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best…",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTSbf98aWPKnuUZHJs7HS1ujYaAp2uzsEXiOvQwrNZdTwiOMrI-LBvgtdxbjss",
+        "news": "https://timesofindia.indiatimes.com/entertainment/tamil/movie-reviews/irandu-vaanam/movie-review/137037425.cms",
+        "newsTitle": "Irandu Vaanam Movie Review: A cross-timeline romance that's inventive and affecting",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSGdLhpXkNk3Jc7zZM6X5-RInTRH-TQYDVvIL060pzDNxHN0gDzAHh7_ciKn_w",
         "pubDate": "2026-12-25T16:30:00.000Z"
       },
       {
         "title": "nba",
-        "traffic": "2000+",
-        "news": "https://www.espn.com/nba/story/_/id/50849172/nba-christmas-day-games-picks-schedules-odds-stats",
-        "newsTitle": "NBA on Christmas Day: Key storylines, bold predictions, fantasy stats and more",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQKOG8uiuiVjJcszMo47_9v83wjDNTOa8GOZyFgrtR3Ep4QqGaW032W8JcGtZc",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "russie",
-        "traffic": "500+",
-        "news": "https://ici.radio-canada.ca/article/info/2309553/objet-abattu-finlande-missile-croisiere-russe",
-        "newsTitle": "L’objet abattu dans le ciel de la Finlande serait un missile de croisière russe",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQu69C_mjun4ICh6OAo42oj8pGNaeY5ZgBWepq1zB1t_XLjudpIpPDucZENEt0",
+        "traffic": "5000+",
+        "news": "https://www.nba.com/news/10-numbers-to-know-for-nba-on-christmas-day-2026",
+        "newsTitle": "10 numbers to know for NBA on Christmas Day 2026",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSkU5rJl_O_mJW5F74jTcgmDUzJXAtE9_WAv1lq8ggRG3SwM7z91puaBJ_jrI",
         "pubDate": "2026-12-25T16:20:00.000Z"
       },
       {
@@ -1191,39 +1223,23 @@
         "pubDate": "2026-12-25T16:20:00.000Z"
       },
       {
-        "title": "nespresso",
-        "traffic": "200+",
-        "news": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/",
-        "newsTitle": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpm1gS-F4qySrakq3Z7jkU3mDF05UvPTPZnLWvMToJDadQbeD9dcB4daRRaHQ",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "king box office collection",
-        "traffic": "200+",
-        "news": "https://www.theguardian.com/film/2026/dec/24/king-review-shah-rukh-khan-glorious-dadsploitation-suhana-khan",
-        "newsTitle": "King review – Shah Rukh Khan as funny-charming as ever in glorious festive-season dadsploitation",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTFfdc02BFyZ-IleSgz_21_GqmAyQRR0LhAnXsqEeQjej_VJjgHKO_mTRvARsg",
-        "pubDate": "2026-12-25T16:20:00.000Z"
-      },
-      {
-        "title": "spurs vs knicks",
-        "traffic": "2000+",
-        "news": "https://www.dazn.com/en-CA/news/basketball/new-york-knicks-san-antonio-spurs-live-score-updates-highlights/13uok1nqebf271ip0kt8luzsgk",
-        "newsTitle": "Knicks vs. Spurs live updates: Christmas Day showdown at MSG",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR1R4BaUptX6_WfrR1RinDIImznA29h12F9c8SSju2Q1EBbYouQtAAsVoxUXpA",
-        "pubDate": "2026-12-25T16:10:00.000Z"
-      },
-      {
-        "title": "victoria secret",
+        "title": "russie",
         "traffic": "500+",
-        "news": "https://www.local3news.com/local-news/update-chattanooga-police-investigating-hamilton-place-mall-fight-say-behavior-is-unacceptable/article_f42d2e8b-ac3a-48bb-b71c-aee3b68d326f.html",
-        "newsTitle": "UPDATE: Chattanooga police investigating Hamilton Place Mall fight; say behavior is ‘unacceptable’",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT9YtKrCfd3JXhujejcx2Xek4xBQTTvnVsUtMBzI9H1NxMBQ8P9cPXxKPTZzaQ",
-        "pubDate": "2026-12-25T16:10:00.000Z"
+        "news": "https://www.lemonde.fr/international/live/2026/12/25/en-direct-guerre-en-ukraine-l-otan-promet-de-renforcer-la-defense-du-flanc-est-de-l-europe-apres-qu-un-missile-probablement-russe-a-ete-abattu-mercredi-au-dessus-de-la-finlande_6823647_3210.html",
+        "newsTitle": "EN DIRECT, guerre en Ukraine : l’OTAN promet de renforcer la défense du flanc est de l’Europe, après qu’un missile, « probablement »…",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2T_YSEuiK7c6-xe0RD23oVeD12QV8LR1fGggMJGLOfYr2mOxFcrGYAy8l7W0",
+        "pubDate": "2026-12-25T16:20:00.000Z"
       }
     ],
     "AU": [
+      {
+        "title": "nba",
+        "traffic": "500+",
+        "news": "https://www.espn.com.au/nba/story/_/id/50875854/nba-christmas-day-2026-arrivals-fashion",
+        "newsTitle": "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRNYYmo81Yz7yn4fAZhZkPh6E-Ub7-kFo-s7-66Ywynh7zljoWGxL7O8n5d6x4",
+        "pubDate": "2026-12-25T17:10:00.000Z"
+      },
       {
         "title": "knicks vs spurs",
         "traffic": "200+",
@@ -1265,6 +1281,14 @@
         "pubDate": "2026-12-25T12:30:00.000Z"
       },
       {
+        "title": "wildfires christchurch",
+        "traffic": "200+",
+        "news": "https://www.nzherald.co.nz/nz/canterbury-wildfires-christchurch-selwyn-states-of-emergency-as-christmas-day-fires-destroy-homes/R2WGPIHPRNFKHPBGGFLC6RF3KA/",
+        "newsTitle": "'Shell-shocked': Families face agonising wait as Christmas wildfires destroy homes",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQddaGUGdCyzC7l2i6rXnc6ooRPUwT2HeWtWDEEpvkNhjII8Bg6S4joeLGeOBo",
+        "pubDate": "2026-12-25T12:00:00.000Z"
+      },
+      {
         "title": "universal",
         "traffic": "500+",
         "news": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/",
@@ -1281,31 +1305,23 @@
         "pubDate": "2026-12-25T11:50:00.000Z"
       },
       {
-        "title": "when is boxing day",
-        "traffic": "100+",
-        "news": "https://www.dailyvoa.com/world/bank-holidays-2027-uk-dates-and-why-boxing-day-moves-to-monday",
-        "newsTitle": "Bank holidays 2027: UK dates, and why Boxing Day moves to Monday",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSOKvoUKpsUIcjMRa1g87QT3JwGM4XvwBc0mbniyiAKf4mHHF8Q2p4rYWXbV1U",
-        "pubDate": "2026-12-25T11:40:00.000Z"
-      },
-      {
         "title": "claudia schiffer",
         "traffic": "100+",
         "news": "https://www.dailymail.com/tvshowbiz/article-16392579/David-Beckham-wayne-coleen-rooney-celebrating-Christmas-Eve.html",
         "newsTitle": "David Beckham and the Rooneys lead the stars in celebrating Christmas Eve",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRam4NZQsXg9PF8UGRAryRKsSk4Q4uLA5EsA8CRegIHrb1EgbUEBuiXU9jp2pQ",
         "pubDate": "2026-12-25T11:40:00.000Z"
-      },
-      {
-        "title": "qantas christmas flight cancellations",
-        "traffic": "1000+",
-        "news": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-        "newsTitle": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQadZiTeL2JDg1NX5HsXBpGZNYZPl6bjpXkVmI_6EtMcGz3MQKhdHpXuiYFVcE",
-        "pubDate": "2026-12-25T11:00:00.000Z"
       }
     ],
     "SA": [
+      {
+        "title": "knicks vs spurs",
+        "traffic": "200+",
+        "news": "https://bleacherreport.com/liveblogs/25548853-san-antonio-spurs-vs-new-york-knicks-live-nba-updates-scores-and-highlights",
+        "newsTitle": "San Antonio Spurs vs. New York Knicks Live NBA Updates, Scores and Highlights",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJn69V5NKt2rTM6trzpOhkx-NdTcR6UsMw03GqQIyN4yrkc_035xH_xUH1gck",
+        "pubDate": "2026-12-25T17:30:00.000Z"
+      },
       {
         "title": "shabab alahli vs al wahda",
         "traffic": "100+",
@@ -1316,11 +1332,27 @@
       },
       {
         "title": "صحيفة عكاظ",
-        "traffic": "2000+",
+        "traffic": "5000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-25T16:30:00.000Z"
+      },
+      {
+        "title": "الدوري الإماراتي للمحترفين",
+        "traffic": "100+",
+        "news": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/5355993-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9-%D9%8A%D9%82%D9%8A%D9%84-%D9%85%D8%AF%D8%B1%D8%A8%D9%87-%D8%A7%D9%84%D8%A8%D8%B1%D8%A7%D8%B2%D9%8A%D9%84%D9%8A-%D8%B4%D8%A7%D9%85%D9%88%D8%B3%D9%83%D8%A7",
+        "newsTitle": "«الدوري الإماراتي»: «الوحدة» يقيل مدربه البرازيلي شاموسكا",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSOfPLB-Cwa8oLzZZJ8Mqs-3JD0CoC8iZmRHy3hvTeGwfliRTJsLv0sPvLulLw",
+        "pubDate": "2026-12-25T16:20:00.000Z"
+      },
+      {
+        "title": "النصر ضد الهلال",
+        "traffic": "100+",
+        "news": "https://arriyadiyah.com/907812/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%88%D8%AC%D9%88%D8%A7%D9%88-%D9%88%D8%A3%D9%86%D8%AC%D9%8A%D9%84%D9%88-%D9%8A%D8%BA%D8%A7%D8%AF%D8%B1%D9%88%D9%86-%D8%A7%D9%84%D9%86%D8%B5%D8%B1",
+        "newsTitle": "رونالدو وجواو وأنجيلو يغادرون النصر",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeTE_7dBp2KluKxJmEb43U9BEcDYQ0QPyT2jYvhqhmCIsa29z1qWUz_DcqzZM",
+        "pubDate": "2026-12-25T16:20:00.000Z"
       },
       {
         "title": "طلال طلاس",
@@ -1341,9 +1373,9 @@
       {
         "title": "australia national cricket team",
         "traffic": "200+",
-        "news": "https://www.cricinfo.com/story/pat-cummins-josh-hazlewood-todd-murphy-in-australia-xi-for-boxing-day-test-1568269",
-        "newsTitle": "Cummins, Hazlewood, Murphy in Australia XI for Boxing Day Test",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSjOwPRrilMqTAVzrHq_1qBtBmjdZxCSWi8a3WvpKF29rOqFZWF8N0X2AU50tk",
+        "news": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-preview",
+        "newsTitle": "MCG could be a defining Test for New Zealand, and Australia",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZlUoF6H7JtX_STx2_KAn7Pe1eyapqNdPt0pGzXXBzC4ZaT2HEINiq9MGHqMA",
         "pubDate": "2026-12-25T15:50:00.000Z"
       },
       {
@@ -1361,39 +1393,23 @@
         "newsTitle": "Ousted Bangladeshi PM Sheikh Hasina plans to return on Monday despite risks",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS2b24Y5CvMC5jowhhgN5dlUhKGH5-doLxf3wFTIN7EAZSVyVKrg01NcAZxXZc",
         "pubDate": "2026-12-25T15:40:00.000Z"
-      },
-      {
-        "title": "شباب الأهلي ضد الوحدة",
-        "traffic": "2000+",
-        "news": "https://www.yallakora.com/uael-league/3042/news/579480/%D8%A8%D8%B9%D8%AF-%D8%AE%D8%B1%D9%88%D8%AC%D9%87-%D8%A8%D8%A7%D9%83%D9%8A%D8%A7-%D9%88%D8%A7%D9%84%D8%AF-%D8%A8%D9%8A%D8%B2%D9%8A%D8%B1%D8%A7-%D9%8A%D8%B9%D9%84%D9%86-%D8%B9%D8%A8%D8%B1-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D8%AC%D8%A7%D9%87%D8%B2%D9%8A%D8%A9-%D9%86%D8%AC%D9%84%D9%87-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D9%88%D8%AD%D8%AF%D8%A9",
-        "newsTitle": "بعد خروجه باكيا.. والد بيزيرا يعلن عبر يلا كورة جاهزية نجله لمباراة الوحدة",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMacVS6tZ0srWeiMSCBwyYyxbm5YL0XvLHgUZ-NB--pCueKnMOBJjjm4mw-8o",
-        "pubDate": "2026-12-25T15:20:00.000Z"
-      },
-      {
-        "title": "عاصفة ثلجية",
-        "traffic": "500+",
-        "news": "https://www.alarabiya.net/arab-and-world/american-elections-2016/2026/12/25/%D8%B9%D8%A7%D8%B5%D9%81%D8%A9-%D8%B4%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B9%D8%B1%D9%82%D9%84-%D8%AD%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%81%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9-%D8%AE%D9%84%D8%A7%D9%84-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%A7%D8%B9%D9%8A%D8%A7%D8%AF-",
-        "newsTitle": "عاصفة شديدة تعرقل حركة السفر في الولايات المتحدة خلال موسم الأعياد",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ5rFrA3dsTjgMKlzlZZUk_nXToLEqlq5HT6wyYUmQyQV1l_gQGvoTdgAasnqY",
-        "pubDate": "2026-12-25T15:20:00.000Z"
-      },
-      {
-        "title": "الشيخة حسينة",
-        "traffic": "2000+",
-        "news": "https://www.alarabiya.net/arab-and-world/2026/12/25/%D8%B1%D8%A6%D9%8A%D8%B3%D8%A9-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A8%D9%86%D8%BA%D9%84%D8%A7%D8%AF%D9%8A%D8%B4-%D8%A7%D9%84%D9%85%D8%AE%D9%84%D9%88%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%AA%D8%B9%D8%AA%D8%B2%D9%85-%D8%A7%D9%84%D8%B9%D9%88%D8%AF%D8%A9-%D9%81%D9%8A-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-",
-        "newsTitle": "رئيسة وزراء بنغلاديش المخلوعة الشيخة حسينة تعتزم العودة في 28 ديسمبر",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKNu3Iua2Asv4zDADQe3vIRQkMQvkOY6o1-WV3coW7Va4PrgX8SoKIzWRMOVQ",
-        "pubDate": "2026-12-25T15:10:00.000Z"
       }
     ],
     "EG": [
       {
+        "title": "هاتف",
+        "traffic": "100+",
+        "news": "https://www.youm7.com/story/2026/12/25/%D8%B6%D8%A8%D8%B7-%D8%B9%D8%A7%D9%85%D9%84%D9%8A%D9%86-%D9%84%D8%AA%D8%B9%D8%B1%D8%B6%D9%87%D9%85%D8%A7-%D9%84%D9%81%D8%AA%D8%A7%D8%AA%D9%8A%D9%86-%D9%88%D9%85%D8%AD%D8%A7%D9%88%D9%84%D8%A9-%D8%B3%D8%B1%D9%82%D8%A9-%D9%87%D8%A7%D8%AA%D9%81-%D9%81%D9%8A-%D8%B1%D8%A3%D8%B3-%D8%A7%D9%84%D8%A8%D8%B1/7668678",
+        "newsTitle": "ضبط عاملين لتعرضهما لفتاتين ومحاولة سرقة هاتف في رأس البر بدمياط",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyfJHXmj174oRTiPNisfop48Q9qO9zf65fWY7BguBFTODD6FoKcYmkadCscIQ",
+        "pubDate": "2026-12-25T17:00:00.000Z"
+      },
+      {
         "title": "اتحاد الجزائر ضد مولودية الجزائر",
         "traffic": "500+",
-        "news": "https://www.almasryalyoum.com/news/details/4448097",
-        "newsTitle": "قبل قمة الليلة.. تاريخ مواجهات اتحاد العاصمة والمولودية",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR3kW63nWavpbnedFPqfKlcGtUYvbjADmx_kOXseCisgQM6V4wzgBll8yrW8_8",
+        "news": "https://www.aljazeera.net/sport/liveblog/2026/12/25/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B6%D8%AF",
+        "newsTitle": "مباشر.. مباراة اتحاد العاصمة ضد مولودية الجزائر في الدوري الجزائري.. لحظة بلحظة",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzvwPKl3dEBatHFPwGG8Qb0QqhnIzMNtKaGx_Dwhi6JJaLMn1kua15LLfzbzA",
         "pubDate": "2026-12-25T16:50:00.000Z"
       },
       {
@@ -1415,14 +1431,14 @@
       {
         "title": "السودان",
         "traffic": "2000+",
-        "news": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5356752-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%8A%D8%B9%D9%84%D9%86-%D8%B5%D8%AF-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%80%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A7%D9%86%D8%B7%D9%84%D9%82-%D9%85%D9%86-%D8%A5%D8%AB%D9%8A%D9%88%D8%A8%D9%8A%D8%A7",
-        "newsTitle": "السودان يعلن صد هجوم لـ«الدعم السريع» انطلق من إثيوبيا",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSd1MYX2-wKwsp5sZv3QQR7nqXL3UGWq24R0Lx3YuEsaZLnJtCImdCzyzb5MA4",
+        "news": "https://www.ajnet.me/news/2026/12/25/%D8%B9%D8%A7%D8%AC%D9%84-%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%82%D9%88%D8%A7%D8%AA%D9%86%D8%A7-%D8%AA%D8%AA%D8%B9%D8%A7%D9%85%D9%84",
+        "newsTitle": "هجوم القلابات يشعل الحدود.. السودان يتهم إثيوبيا بدعمه ويسحب الشرطة والطواقم المدنية",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQw0VY-MslLeRGJkY8hmEPsFprml4Iy62r4VZ3EmyvqFAU2zyUUS_kjGfPe6XI",
         "pubDate": "2026-12-25T15:40:00.000Z"
       },
       {
         "title": "منتخب جنوب السودان لكرة القدم",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.youm7.com/story/2026/12/25/%D9%85%D9%88%D8%B9%D8%AF-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%AA%D9%89-%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D9%85%D8%B5%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A3%D9%86%D8%AC%D9%88%D9%84%D8%A7-%D9%88%D8%AC%D9%86%D9%88%D8%A8-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D9%81%D9%89-%D8%AA%D8%B5%D9%81%D9%8A%D8%A7%D8%AA/7656830",
         "newsTitle": "موعد مباراتى منتخب مصر أمام أنجولا وجنوب السودان فى تصفيات أفريقيا",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT8KxLOMOlhK4hwLGEx7F_UoFOhERpaK-qhx6e75lvgXGEpFr0nW4kuUxqHk3k",
@@ -1459,14 +1475,6 @@
         "newsTitle": "مقتل 14 شخصا في هجوم انتحاري في شمال غرب باكستان",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0T0cuaofQ6Pd5NKePB3Hg5vgOPdXDAqYNceNebYIptbgTV8wZt5rnIojIsJA",
         "pubDate": "2026-12-25T15:10:00.000Z"
-      },
-      {
-        "title": "لامين يامال",
-        "traffic": "100+",
-        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%83%D9%84%D8%A7%D8%B3%D9%8A%D9%83%D9%88-%D9%81%D9%8A-%D8%AF%D8%A8%D9%8A--%D9%86%D8%B2%D8%A7%D9%84-%D9%85%D9%84%D8%A7%D9%83%D9%85%D8%A9-%D9%8A%D8%B6%D8%B9-%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D8%A8%D8%AC%D9%88%D8%A7%D8%B1-%D9%86%D8%AC%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84/blt3132e6e726175f6c",
-        "newsTitle": "كلاسيكو في دبي.. نزال ملاكمة يضع يامال بجوار نجم الريال",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSbJ-m-o9nWLPKE0xywyFyhCOwp9vvKk-JrKHNKhjggb4pVwehBu7BYrioNy1A",
-        "pubDate": "2026-12-25T14:50:00.000Z"
       }
     ],
     "AE": [
@@ -1480,7 +1488,7 @@
       },
       {
         "title": "shabab alahli vs al wahda",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.soccernews.com/shabab-al-ahli-vs-al-wahda-bet-builder/410619/",
         "newsTitle": "Shabab Al Ahli vs Al Wahda Bet Builder",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTdcxdiVPtUYgeQeJIOGPsrr-GB0f-eN4GHKskuDhsHIu2JK1Ze7pQgqva6Ex8",
@@ -1553,6 +1561,14 @@
     ],
     "MA": [
       {
+        "title": "وليد الركراكي",
+        "traffic": "200+",
+        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B8%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84-%D9%84%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A--%D8%B1%D9%8A%D9%86-%D9%8A%D8%B3%D8%AD%D9%82-%D8%B3%D8%A7%D8%A8%D9%84%D9%88-%D8%A7%D9%95%D9%81-%D8%B3%D9%8A-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7/blt843944b185c9b378",
+        "newsTitle": "الظهور الأول للركراكي.. رين يسحق سابلو إف سي بسداسية في كأس فرنسا",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHnXwfRRxXndOQd4FBRiQWsOyXmj9WiLxmkHvW54wl8p-q0KZ0_IhQT-aPwE",
+        "pubDate": "2026-12-25T17:20:00.000Z"
+      },
+      {
         "title": "السعودية",
         "traffic": "500+",
         "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%85%D9%86-%D9%85%D9%8A%D9%94%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D8%B1-%D8%A7%D9%95%D9%84%D9%89-%D8%B9%D8%B1%D8%B4-%D8%AD%D9%85%D8%AF-%D8%A7%D9%84%D9%84%D9%87--%D8%A7%D9%84%D9%82%D8%B5%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%B9%D8%A7%D9%85-%D8%AA%D8%AD%D8%B7%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D9%94%D8%B1%D9%82%D8%A7%D9%85-%D8%A8%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/blt26d99e4ce39f35b4",
@@ -1563,9 +1579,9 @@
       {
         "title": "kacm",
         "traffic": "200+",
-        "news": "https://www.tntsports.co.uk/football/botola/2026-2027/kac-marrakech-fus-rabat_mtc22007887/live.shtml",
-        "newsTitle": "KAC Marrakech - FUS Rabat Live - Botola: Football Scores & Highlights - 25/12/2026",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2Hvu6_SIo8_QAyat8mxbjOrGm4gmgu91Tv73bbagiZBQ4X2ajQ2pMdQXI59M",
+        "news": "https://www.elbotola.com/en/article/2026-12-25-16-23-681.html",
+        "newsTitle": "Ayoub Lakred taken to hospital after sudden fainting spell before FUS and Kawkab match",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQnEozbG-aIC8zivYevI8YOGisAjTWscqy1cpnyS-NrnAGNzvDRx8oPcFYhrPA",
         "pubDate": "2026-12-25T16:40:00.000Z"
       },
       {
@@ -1594,7 +1610,7 @@
       },
       {
         "title": "حكيم زياش",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://radiomars.ma/%D9%88%D8%AC%D9%87%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D9%84%D9%88%D8%AD-%D9%81%D9%8A-%D8%A3%D9%81%D9%82-%D8%AD%D9%83%D9%8A%D9%85-%D8%B2%D9%8A%D8%A7%D8%B4/",
         "newsTitle": "وجهة جديدة تلوح في أفق حكيم زياش",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTHzrp5fjcpfpCGJ_9qYvJcDr_O-07tg3ogUE77kmRG9JuhYlNc9ylUfBfEWKk",
@@ -1623,20 +1639,12 @@
         "newsTitle": "Quinté+ du 25/12/2026 à Paris-Vincennes : Insert Boy, le favori de Cédric Bloquet",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ2YR1MJ-LXumC5Ziu4sc3XTnrD9kJO4RtDCkNtPqCqAHx5AtFfBBwXLfTj1ZI",
         "pubDate": "2026-12-25T14:20:00.000Z"
-      },
-      {
-        "title": "شيخة حسينة",
-        "traffic": "100+",
-        "news": "https://www.aljazeera.net/news/2026/12/25/%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%D8%A9-%D8%AD%D8%B3%D9%8A%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-%D8%B9%D9%88%D8%AF%D8%AA%D9%8A-%D8%A7%D9%84%D9%87%D9%88%D8%AF%D8%AC-%D9%88%D8%AB%D8%A7%D9%84%D8%AB%D8%A9",
-        "newsTitle": "الشيخة حسينة بين عودتي \"الهودج\" وثالثة الإعدام",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRFWbXY0CZ2sVNXo6KlyWUu7_0O4umudvxU2HxfmmFlE1CJaF3xiNbeQdfJE2k",
-        "pubDate": "2026-12-25T14:10:00.000Z"
       }
     ],
     "DZ": [
       {
         "title": "مارين لوبان",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.alquds.co.uk/%D8%B5%D8%AD%D8%A7%D9%81%D9%8A%D8%A9-%D9%81%D8%B1%D9%86%D8%B3%D9%8A%D8%A9-%D8%B3%D8%A3%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D9%84%D8%AC%D9%88%D8%A1-%D9%81%D9%8A-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1/",
         "newsTitle": "صحافية فرنسية: سأطلب اللجوء في الجزائر إذا وصلت مارين لوبان إلى الرئاسة",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY73KKFDeM96Wb5BISjX2-uonWJjDTTNnYqdhKL37vaqtPQ4dgOt622_FHpG4",
@@ -1645,9 +1653,9 @@
       {
         "title": "اتحاد الجزائر ضد مولودية الجزائر",
         "traffic": "2000+",
-        "news": "https://www.elkhabar.com/sport/%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1%D8%A8%D9%8A-277417",
-        "newsTitle": "يوم \"الداربي\"..",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRda-eIjEDBU_-H7zqt4oXQdrM_KGhorm8wDX8Va5Swe3qcRM2XyEw-c4sp7dQ",
+        "news": "https://www.aljazeera.net/sport/liveblog/2026/12/25/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B6%D8%AF",
+        "newsTitle": "مباشر.. مباراة اتحاد العاصمة ضد مولودية الجزائر في الدوري الجزائري.. لحظة بلحظة",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSzvwPKl3dEBatHFPwGG8Qb0QqhnIzMNtKaGx_Dwhi6JJaLMn1kua15LLfzbzA",
         "pubDate": "2026-12-25T16:40:00.000Z"
       },
       {
@@ -1677,9 +1685,9 @@
       {
         "title": "وليد الركراكي",
         "traffic": "1000+",
-        "news": "https://www.alquds.co.uk/%D9%85%D9%86%D8%AA%D8%AE%D8%A8-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%8A%D9%86%D8%AA%D8%B8%D8%B1-%D9%87%D8%AF%D9%8A%D8%A9-%D8%AB%D9%85%D9%8A%D9%86%D8%A9-%D9%85%D9%86-%D9%88%D9%84%D9%8A%D8%AF/",
-        "newsTitle": "منتخب الجزائر ينتظر هدية ثمينة من وليد الركراكي",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQD04hMrL1bsAr58mBf2OC-DFkmBODCTKLecYzcP2l9F1W5S4vDCU98nucExNM",
+        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B8%D9%87%D9%88%D8%B1-%D8%A7%D9%84%D8%A7%D9%94%D9%88%D9%84-%D9%84%D9%84%D8%B1%D9%83%D8%B1%D8%A7%D9%83%D9%8A--%D8%B1%D9%8A%D9%86-%D9%8A%D8%B3%D8%AD%D9%82-%D8%B3%D8%A7%D8%A8%D9%84%D9%88-%D8%A7%D9%95%D9%81-%D8%B3%D9%8A-%D8%A8%D8%B3%D8%AF%D8%A7%D8%B3%D9%8A%D8%A9-%D9%81%D9%8A-%D9%83%D8%A7%D9%94%D8%B3-%D9%81%D8%B1%D9%86%D8%B3%D8%A7/blt843944b185c9b378",
+        "newsTitle": "الظهور الأول للركراكي.. رين يسحق سابلو إف سي بسداسية في كأس فرنسا",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKHnXwfRRxXndOQd4FBRiQWsOyXmj9WiLxmkHvW54wl8p-q0KZ0_IhQT-aPwE",
         "pubDate": "2026-12-25T15:50:00.000Z"
       },
       {
@@ -1718,7 +1726,7 @@
     "IQ": [
       {
         "title": "هيئة الإعلام والاتصالات",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://baghdadtoday.news/308336-.html",
         "newsTitle": "الاعلام والاتصالات: إعادة العمل بباقات الثلاثين يوما للأنترنت وطرح \"مسودة\" للمحتوى الرقمي",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT7oiCRuw_F6yKxq3hYjPiXVVl2QEV2lkCohrmBbsy-s0qSnw_jIp-bNw5UbhQ",
@@ -1727,14 +1735,14 @@
       {
         "title": "ذكاء اصطناعي",
         "traffic": "200+",
-        "news": "https://shafaq.com/ar/%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D8%AD%D8%B1%D8%B3-%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D9%8A-%D9%8A%D8%AD%D8%B0%D8%B1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%85%D9%86-%D8%AA%D9%83%D8%B1%D8%A7%D8%B1-%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A7%D9%84%D8%AD%D8%B1%D8%A8-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D8%A8%D8%A7%D9%87%D8%B8%D8%A9-%D8%A7%D9%84%D8%AB%D9%85%D9%86",
-        "newsTitle": "الحرس الثوري يحذر ترمب من تكرار تجربة العراق: الحرب البرية باهظة الثمن",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT_kccH44jQxQNdnJKds0rM_OXkPicfLQ14J1Ax0igIjJJ9sG1lWdqpjXpGt_w",
+        "news": "https://www.aljazeera.net/news/liveblog/2026/12/25/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%A7%D9%86%D9%81%D8%AC%D8%A7%D8%B1%D8%A7%D8%AA-%D9%81%D9%8A-%D9%86%D8%A7%D9%82%D9%84%D8%A7%D8%AA-%D9%86%D9%81%D8%B7",
+        "newsTitle": "إيران مباشر.. طهران تهدد باستهداف منشآت أمريكية في المنطقة وترمب يلوّح بتصعيد عسكري",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSEeZjxXVhNcAcThnfBB-zNHVuZAlxv1-GtEJdnbK-Uc7_1F1B2ZMZYPnINt7g",
         "pubDate": "2026-12-25T17:10:00.000Z"
       },
       {
         "title": "عبد الملك الحوثي",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.bbc.com/arabic/articles/ck1llgz9zg7no",
         "newsTitle": "تحليل: ما الذي تكشفه خطابات عبد الملك الحوثي عن تحول لغته تجاه السعودية؟",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRD4RHMGNGe-21dtshPFpf70OGnfBK7YrhPZnv2-CY68IhZYT4kueyBxpKSlF4",
@@ -1766,7 +1774,7 @@
       },
       {
         "title": "ياسين بونو",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.skynewsarabia.com/sport/1913587-%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D8%AA%D8%B5%D8%AF%D9%8A%D8%A7%D8%AA-%D9%8A%D8%A7%D8%B3%D9%8A%D9%86-%D8%A8%D9%88%D9%86%D9%88-%D8%AA%D8%A8%D9%87%D8%B1-%D9%84%D8%A7%D9%85%D9%8A%D9%86-%D9%8A%D8%A7%D9%85%D8%A7%D9%84",
         "newsTitle": "بالفيديو.. تصديات ياسين بونو تبهر لامين يامال",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-NhYtwFDhmX1jo4IA_l7PSowRdkO1o9cC7AzvsTnbIr9oj2DXbbaIONI88bs",
@@ -1789,38 +1797,38 @@
         "pubDate": "2026-12-25T15:10:00.000Z"
       },
       {
-        "title": "حزب الله",
+        "title": "الدوري العراقي",
         "traffic": "200+",
-        "news": "https://www.skynewsarabia.com/middle-east/1913657-%D8%AA%D9%85%D8%AA%D8%AF-%D9%84%D9%85%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D9%85%D8%AA%D8%A7%D8%B1-%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B9%D9%84%D9%86-%D8%AA%D8%AF%D9%85%D9%8A%D8%B1-5-%D8%A3%D9%86%D9%81%D8%A7%D9%82-%D9%84%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87",
-        "newsTitle": "تمتد لمئات الأمتار.. إسرائيل تعلن تدمير 5 أنفاق لحزب الله",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRpp6W1fcwpylZ1WLW7_GpXezEQDv89rqMqe2aoLbUsga8Ktt98rBq0EiejpqY",
+        "news": "https://arabic.pressbee.net/show11195340.html?title=%D9%88%D8%A7%D9%82%D8%B9%D8%A9-%D9%86%D8%A7%D8%AF%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%8A-%D9%84%D8%A7%D8%B9%D8%A8-%D9%83%D8%B1%D8%A8%D9%84%D8%A7%D8%A1-%D9%8A%D9%86%D8%AA%D8%B2%D8%B9-%D8%B4%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%82%D9%8A%D8%A7%D8%AF%D8%A9-%D9%85%D9%86-%D8%B2",
+        "newsTitle": "واقعة نادرة في الدوري العراقي.. لاعب كربلاء ينتزع شارة القيادة من زميله للاعتراض على الحكم",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmcTJ2xltSAexWfsnTP-ViiVsqAYSnhYyB6ngSUufhsyavt5AXu5Y7mGdoeVQ",
         "pubDate": "2026-12-25T15:00:00.000Z"
       }
     ]
   },
   "googleFetched": {
-    "US": "2026-12-25T17:22:52.505Z",
-    "GB": "2026-12-25T17:22:52.505Z",
-    "IN": "2026-12-25T17:22:52.505Z",
-    "BR": "2026-12-25T17:22:52.505Z",
-    "DE": "2026-12-25T17:22:52.505Z",
-    "FR": "2026-12-25T17:22:52.505Z",
-    "JP": "2026-12-25T17:22:52.505Z",
-    "KR": "2026-12-25T17:22:52.505Z",
-    "MX": "2026-12-25T17:22:52.505Z",
-    "ES": "2026-12-25T17:22:52.505Z",
-    "IT": "2026-12-25T17:22:52.505Z",
-    "TR": "2026-12-25T17:22:52.505Z",
-    "ID": "2026-12-25T17:22:52.505Z",
-    "NG": "2026-12-25T17:22:52.505Z",
-    "CA": "2026-12-25T17:22:52.505Z",
-    "AU": "2026-12-25T17:22:52.505Z",
-    "SA": "2026-12-25T17:22:52.505Z",
-    "EG": "2026-12-25T17:22:52.505Z",
-    "AE": "2026-12-25T17:22:52.505Z",
-    "MA": "2026-12-25T17:22:52.505Z",
-    "DZ": "2026-12-25T17:22:52.505Z",
-    "IQ": "2026-12-25T17:22:52.505Z"
+    "US": "2026-12-25T17:43:12.154Z",
+    "GB": "2026-12-25T17:43:12.154Z",
+    "IN": "2026-12-25T17:43:12.154Z",
+    "BR": "2026-12-25T17:43:12.154Z",
+    "DE": "2026-12-25T17:43:12.154Z",
+    "FR": "2026-12-25T17:43:12.154Z",
+    "JP": "2026-12-25T17:43:12.154Z",
+    "KR": "2026-12-25T17:43:12.154Z",
+    "MX": "2026-12-25T17:43:12.154Z",
+    "ES": "2026-12-25T17:43:12.154Z",
+    "IT": "2026-12-25T17:43:12.154Z",
+    "TR": "2026-12-25T17:43:12.154Z",
+    "ID": "2026-12-25T17:43:12.154Z",
+    "NG": "2026-12-25T17:43:12.154Z",
+    "CA": "2026-12-25T17:43:12.154Z",
+    "AU": "2026-12-25T17:43:12.154Z",
+    "SA": "2026-12-25T17:43:12.154Z",
+    "EG": "2026-12-25T17:43:12.154Z",
+    "AE": "2026-12-25T17:43:12.154Z",
+    "MA": "2026-12-25T17:43:12.154Z",
+    "DZ": "2026-12-25T17:43:12.154Z",
+    "IQ": "2026-12-25T17:43:12.154Z"
   },
   "wiki": {
     "ar": [
@@ -2050,109 +2058,109 @@
     {
       "title": "Found a backdoor on my NixOS laptop",
       "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-      "score": 247,
+      "score": 276,
       "comments": "https://news.ycombinator.com/item?id=51050196"
     },
     {
       "title": "The Grug Brained Developer (2022)",
       "url": "https://grugbrain.dev/",
-      "score": 370,
+      "score": 386,
       "comments": "https://news.ycombinator.com/item?id=51049398"
     },
     {
       "title": "Inference Cooperative is AI under users' control",
       "url": "https://docs.inference.coop/",
-      "score": 50,
+      "score": 71,
       "comments": "https://news.ycombinator.com/item?id=51050669"
     },
     {
       "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "url": "https://news.ycombinator.com/item?id=51050528",
-      "score": 85,
+      "score": 92,
       "comments": "https://news.ycombinator.com/item?id=51050528"
     },
     {
       "title": "KFC Japan breach exposes up to 17.45M app accounts",
       "url": "https://japan.kfc.co.jp/news_release/8208",
-      "score": 160,
+      "score": 168,
       "comments": "https://news.ycombinator.com/item?id=51048325"
     },
     {
       "title": "France suspends online fine payments after ANSSI confirms compromise",
       "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
-      "score": 73,
+      "score": 80,
       "comments": "https://news.ycombinator.com/item?id=51048999"
     },
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "score": 1835,
+      "score": 1846,
       "comments": "https://news.ycombinator.com/item?id=51027595"
+    },
+    {
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "url": "https://github.com/ErikHellman/kiri/",
+      "score": 7,
+      "comments": "https://news.ycombinator.com/item?id=51051509"
     },
     {
       "title": "Opus disagreed with my decisions changed my project and lied about it",
       "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-      "score": 568,
+      "score": 587,
       "comments": "https://news.ycombinator.com/item?id=51048937"
     },
     {
       "title": "Christmas HN Edition?",
       "url": "https://news.ycombinator.com/item?id=51050983",
-      "score": 34,
+      "score": 45,
       "comments": "https://news.ycombinator.com/item?id=51050983"
-    },
-    {
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "score": 51,
-      "comments": "https://news.ycombinator.com/item?id=51050198"
-    },
-    {
-      "title": "Coinbase Hack – $80M+ Stolen",
-      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-      "score": 146,
-      "comments": "https://news.ycombinator.com/item?id=51049880"
     },
     {
       "title": "What's New in Ruby 4.1, Compared with Ruby 4.0 and 3.4",
       "url": "https://codewithrails.com/blog/ruby-4-1-whats-new/",
-      "score": 36,
+      "score": 40,
       "comments": "https://news.ycombinator.com/item?id=51049653"
+    },
+    {
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "score": 162,
+      "comments": "https://news.ycombinator.com/item?id=51049880"
     }
   ],
   "github": [
     {
       "title": "the-shop/mitnc",
       "url": "https://github.com/the-shop/mitnc",
-      "stars": 24630,
+      "stars": 24635,
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "language": ""
     },
     {
-      "title": "21ar/open-ui",
-      "url": "https://github.com/21ar/open-ui",
-      "stars": 4526,
-      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-      "language": "Python"
-    },
-    {
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 4512,
+      "stars": 4542,
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go"
     },
     {
+      "title": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": 4534,
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python"
+    },
+    {
       "title": "PycKamil/skyfall",
       "url": "https://github.com/PycKamil/skyfall",
-      "stars": 2869,
+      "stars": 2871,
       "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
       "language": "Swift"
     },
     {
       "title": "cvhris144/uncensored-ai-photo-video-generators",
       "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators",
-      "stars": 2461,
+      "stars": 2471,
       "description": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
       "language": ""
     },
@@ -2166,14 +2174,14 @@
     {
       "title": "Sudhendra/pretrain-index",
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars": 1805,
+      "stars": 1806,
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "language": "TypeScript"
     },
     {
       "title": "RitOnchain/opentick",
       "url": "https://github.com/RitOnchain/opentick",
-      "stars": 1582,
+      "stars": 1584,
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "language": "HTML"
     },
@@ -2187,7 +2195,7 @@
     {
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 1273,
+      "stars": 1332,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust"
     }
