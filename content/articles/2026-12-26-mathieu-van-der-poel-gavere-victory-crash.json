@@ -38,12 +38,11 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Mathieu Van der Poel secured a victory in the final lap at Gavere despite experiencing a spectacular crash during the race.",
-  "image": "assets/photos/49e2e91e3634d0-w5a1a.webp",
-  "photo_checked": "2026-12-26T22:13:18.001Z",
+  "photo_checked": "2026-12-26T22:58:00.649Z",
   "photos": [
     {
       "file": "assets/photos/49e2e91e3634d0.webp",
-      "wide": "assets/photos/49e2e91e3634d0-w5a1a.webp",
+      "wide": "assets/photos/49e2e91e3634d0-w876d.webp",
       "name": {
         "en": "Mathieu van der Poel",
         "ar": "ماثيو فان دير بيل",
@@ -59,7 +58,7 @@
     },
     {
       "file": "assets/photos/a92b1dd2833b08.webp",
-      "wide": "assets/photos/a92b1dd2833b08-we73a.webp",
+      "wide": "assets/photos/a92b1dd2833b08-w320f.webp",
       "name": {
         "en": "Thibau Nys",
         "ar": "Thibau Nys",
@@ -75,7 +74,7 @@
     },
     {
       "file": "assets/photos/106f24065bf3f7.webp",
-      "wide": "assets/photos/106f24065bf3f7-w1ada.webp",
+      "wide": "assets/photos/106f24065bf3f7-w3843.webp",
       "name": {
         "en": "Wout van Aert",
         "ar": "فاوت فان آرت",
@@ -90,11 +89,5 @@
       "year": 2022
     }
   ],
-  "summary": "حقق الدراج الهولندي ماثيو فان دير بول فوزه السابع والعشرين على التوالي في سباقات السيكلو كروس ببطولة العالم في جافر البلجيكية، بعد معركة قوية مع تيبو نيس ورغم تعرضه لحادث سقوط مروع.",
-  "key_points": [
-    "فاز الدراج الهولندي ماثيو فان دير بول بالسباق في جافر البلجيكية محققاً انتصاره السابع والعشرين على التوالي.",
-    "تعرض فان دير بول لحادث سقوط قوي في اللفة السابعة بعد اصطدامه بلافتة إعلانية، لكنه نهوض واستأنف السباق.",
-    "حسم فان دير بول المركز الأول في اللفة الأخيرة بعد هجوم حاسم، متفوقاً على البلجيكي تيبو نيس الذي حل ثانياً.",
-    "جاء البلجيكي تيبور ديل غروسو في المركز الثالث وإميل فيرسترينغه رابعاً، بينما اكتفى فوت فان آيرت بالمركز الخامس."
-  ]
+  "image": "assets/photos/49e2e91e3634d0-w876d.webp"
 }
