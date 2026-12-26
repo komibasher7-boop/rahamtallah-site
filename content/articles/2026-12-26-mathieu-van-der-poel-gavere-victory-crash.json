@@ -37,5 +37,23 @@
   ],
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
-  "topic": "Mathieu Van der Poel secured a victory in the final lap at Gavere despite experiencing a spectacular crash during the race."
+  "topic": "Mathieu Van der Poel secured a victory in the final lap at Gavere despite experiencing a spectacular crash during the race.",
+  "archive": {
+    "archive": true,
+    "related": true,
+    "file": "assets/photos/84cfd743d76d5b.webp",
+    "wide": "assets/photos/84cfd743d76d5b-w9502.webp",
+    "name": {
+      "ar": "متسابقو الدراجات يستعدون لانطلاق أحد المراحل.",
+      "en": "Cyclists preparing before the start of a stage race.",
+      "fr": "Des cyclistes se préparant avant le départ d'une étape."
+    },
+    "title": "Christopher Froome - Stage 4 Tour Down Under 2010.jpg",
+    "author": "Anthony Cramp from Dulwich, Australia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Christopher_Froome_-_Stage_4_Tour_Down_Under_2010.jpg",
+    "year": 2010
+  },
+  "image": "assets/photos/84cfd743d76d5b-w9502.webp"
 }
