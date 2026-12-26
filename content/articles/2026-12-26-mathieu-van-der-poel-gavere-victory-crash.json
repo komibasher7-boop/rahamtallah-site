@@ -38,22 +38,56 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Mathieu Van der Poel secured a victory in the final lap at Gavere despite experiencing a spectacular crash during the race.",
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/84cfd743d76d5b.webp",
-    "wide": "assets/photos/84cfd743d76d5b-w9502.webp",
-    "name": {
-      "ar": "متسابقو الدراجات يستعدون لانطلاق أحد المراحل.",
-      "en": "Cyclists preparing before the start of a stage race.",
-      "fr": "Des cyclistes se préparant avant le départ d'une étape."
+  "image": "assets/photos/49e2e91e3634d0-w5a1a.webp",
+  "photo_checked": "2026-12-26T22:13:18.001Z",
+  "photos": [
+    {
+      "file": "assets/photos/49e2e91e3634d0.webp",
+      "wide": "assets/photos/49e2e91e3634d0-w5a1a.webp",
+      "name": {
+        "en": "Mathieu van der Poel",
+        "ar": "ماثيو فان دير بيل",
+        "fr": "Mathieu van der Poel"
+      },
+      "id": "Q3078910",
+      "title": "Mathieu van der Poel Paris-Roubaix 2022.jpg",
+      "author": "Clémence LN",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Mathieu_van_der_Poel_Paris-Roubaix_2022.jpg",
+      "year": 2022
     },
-    "title": "Christopher Froome - Stage 4 Tour Down Under 2010.jpg",
-    "author": "Anthony Cramp from Dulwich, Australia",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Christopher_Froome_-_Stage_4_Tour_Down_Under_2010.jpg",
-    "year": 2010
-  },
-  "image": "assets/photos/84cfd743d76d5b-w9502.webp"
+    {
+      "file": "assets/photos/a92b1dd2833b08.webp",
+      "wide": "assets/photos/a92b1dd2833b08-we73a.webp",
+      "name": {
+        "en": "Thibau Nys",
+        "ar": "Thibau Nys",
+        "fr": "Thibau Nys"
+      },
+      "id": "Q81760753",
+      "title": "Thibau Nys - 2023 UCI Road World Championships (Men's under-23 road race).jpg",
+      "author": "Cs-wolves",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Thibau_Nys_-_2023_UCI_Road_World_Championships_(Men%27s_under-23_road_race).jpg",
+      "year": 2023
+    },
+    {
+      "file": "assets/photos/106f24065bf3f7.webp",
+      "wide": "assets/photos/106f24065bf3f7-w1ada.webp",
+      "name": {
+        "en": "Wout van Aert",
+        "ar": "فاوت فان آرت",
+        "fr": "Wout van Aert"
+      },
+      "id": "Q15713449",
+      "title": "WVA Paris-Roubaix 2022.jpg",
+      "author": "Clémence LN",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:WVA_Paris-Roubaix_2022.jpg",
+      "year": 2022
+    }
+  ]
 }
