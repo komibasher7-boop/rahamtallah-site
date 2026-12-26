@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T00:31:58.393Z",
+  "updated": "2026-12-26T01:25:46.030Z",
   "sudan": [
     {
       "id": "43d79b78",
@@ -72,6 +72,15 @@
       "lang": "ar",
       "image": "",
       "date": "2026-12-25T16:16:01.000Z"
+    },
+    {
+      "id": "4e74914d",
+      "title": "Sudan army accuses Ethiopia of backing RSF after drone strikes kill 3 in Gedaref",
+      "link": "https://www.firstpost.com/world/sudan-army-accuses-ethiopia-of-backing-rsf-after-drone-strikes-kill-3-in-gedaref-14069155.html",
+      "source": "Firstpost",
+      "lang": "en",
+      "image": "http://www.bing.com/th?id=ONUT.rU24d5xXg9DBOTfJicX6tg&pid=News",
+      "date": "2026-12-25T15:53:00.000Z"
     },
     {
       "id": "b4f6c6b6",
@@ -711,15 +720,6 @@
       "lang": "en",
       "image": "http://www.bing.com/th?id=ONUT.IfW-I6EIw_SrSowGS1px0g&pid=News",
       "date": "2026-12-24T04:15:00.000Z"
-    },
-    {
-      "id": "0ac03b48",
-      "title": "السودان يدين هجمات بمسيّرات من إثيوبيا ويتمسك بحقه في الدفاع عن النفس",
-      "link": "https://www.aljazeera.net/news/2026/12/24/%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%8a%d8%af%d9%8a%d9%86-%d9%87%d8%ac%d9%85%d8%a7%d8%aa-%d8%a8%d9%85%d8%b3%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d9%86",
-      "source": "الجزيرة نت",
-      "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.yULBzdZsj89dwJkqpGZTeQ&pid=News",
-      "date": "2026-12-24T03:42:00.000Z"
     }
   ],
   "sports": [
@@ -905,7 +905,7 @@
     },
     {
       "id": "b8571e86",
-      "title": "Le cadeau de Noël parfait : les Chicago Bears résistent aux Green Bay Packers et valident leur place en play-offs en NFL",
+      "title": "Le cadeau de Noël parfait : les Chicago Bears résistent aux Green Bay Packers et valident leur place en play-offs en NFL, les Detroit Lions se qualifient également",
       "link": "https://www.lequipe.fr/Football-americain/Actualites/Le-cadeau-de-noel-parfait-les-chicago-bears-resistent-aux-green-bay-packers-et-valident-leur-place-en-play-offs-en-nfl/1753221#at_medium=RSS_feeds",
       "source": "L'Équipe",
       "lang": "fr",
