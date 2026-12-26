@@ -1,0 +1,80 @@
+{
+  "slug": "2026-12-26-coinbase-deposit-bug-theft",
+  "date": "2026-12-26",
+  "published": "2026-12-26T00:47:48.557Z",
+  "updated": "2026-12-26T00:47:48.557Z",
+  "title": "منصة \"كوين بيس\" تؤكد تعرضها لاختراق مالي وتكتم على حجم الخسائر",
+  "description": "أكدت منصة العملات الرقمية \"كوين بيس\" تعرضها لاختراق مالي استهدف أموالها المؤسسية يوم عيد الميلاد، نتيجة ثغرة في معالجة الإيداعات، وسط تقديرات لمحللي البلوكشين تشير إلى خسائر تتراوح بين 80 و86 مليون دولار.",
+  "tags": [
+    "كوين بيس",
+    "عملات رقمية",
+    "أمن سيبراني",
+    "اختراق",
+    "البلوكشين"
+  ],
+  "category": "tech",
+  "body": "## تفاصيل حادثة الاختراق في \"كوين بيس\"\n\nأعلنت منصة العملات المشفرة الأمريكية \"كوين بيس\" (Coinbase) يوم عيد الميلاد، الموافق 25 ديسمبر، أنها تعرضت لعملية سرقة طالت جزءاً من أموالها المؤسسية الخاصة، نتيجة استغلال ثغرة تقنية في الآلية التي تستخدمها المنصة لمعالجة الإيداعات. وشددت المنصة في بياناتها الرسمية على أن أموال العملاء لم تتأثر بشكل مباشر، مؤكدة عدم وجود أي وصول غير مأذون به إلى أنظمتها أو حساباتها الداخلية، بحسب ما نشرت مواقع مثل *The Next Web* و*AraGeek*.\n\nمن جانبه، كتب رئيس أمن المعلومات في الشركة، جيف لونغلوفر، على منصة \"إكس\" أن الشركة اكتشفات الثغرة صباح الجمعة وقامت بإصلاحها بشكل فوري، مضيفاً أن الشركة تسعى حالياً لملاحقة الأفراد المسؤولين عن الاختراق والعمل على استرداد الأموال المفقودة، وفقاً لما ورد في *Techish* و*Finance Magnates*.\n\n## تضارب التقديرات وغياب الأرقام الرسمية\n\nعلى الرغم من تأكيد الحادثة، امتنعت إدارة \"كوين بيس\" عن الكشف عن الحجم الدقيق للخسائر المالية. وفي المقابل، رصد محللو شبكات البلوكشين، مثل حساب \"MLM Onchain\" ومنصة التتبع \"لوك آون تشين\" (Lookonchain)، عمليات سحب مشبوهة ومجهولة المصدر بلغت ما بين 80 و86 مليون دولار، جرى توزيعها على نحو 40 محفظة رقمية، حسبما ذكرت تقارير *Crypto News Flash* و*thetechnews.com*.\n\nوأشار المحللون إلى أن معظم المبالغ المسروقة كانت بعملة \"يو إس دي سي\" (USDC) المستقرة والمرتبطة بالدولار الأمريكي، إضافة إلى عملات أخرى مثل \"cbBTC\". وقد عمد المهاجمون سريعاً إلى مبادلة تلك الأموال بعملات \"إيثريوم\" (ETH) و\"داي\" (DAI)، وهي خطوة اعتبرها الخبراء تكتيكاً مقصوداً لتفادي إجراءات الحظر؛ إذ تتيح الجهة المصدرة لـ \"يو إس دي سي\" تجميد الأرصدة المشبوهة، بينما تفتقر عملات مثل \"إيثريوم\" و\"داي\" لمثل هذه الآليات المركزية للتجميد المباشر، بحسب تحليل *Finance Magnates*.\n\n## تأثير الحادثة على الوضع المالي للمنصة\n\nأثار الحجم الكبير للأموال المسروقة نقاشاً حول تأثيره المحتمل على الوضع المالي للمنصة المدرجة في بورصة ناسداك. فبحسب النتائج المالية للربع الثالث، كانت \"كوين بيس\" تمتلك نحو 8.6 مليار دولار في شكل نقد وما يعادله، مما يعني أن خسارة بقيمة 80 مليون دولار تمثل أقل بقليل من 1% من إجمالي السيولة النقدية للشركة.\n\nومع ذلك، أشار محللون إلى أن هذا المبلغ يتجاوز صافي الدخل المعدل للشركة خلال الربع الثالث والذي بلغ نحو 78 مليون دولار. وتجدر الإشارة إلى أن تقارير إعلامية سابقة تطرقت إلى تقديرات وتخمينات أولية ربطت بين هذا النمط وحوادث اختراق أخرى شهدتها مؤسسات مالية ومصرفية في وقت سابق، غير أن \"كوين بيس\" أكدت أن الأموال المسروقة تخصها وليست ودائع للعملاء.\n\n## الخطوات القادمة والمتابعة التقنية\n\nمع إعلان الشركة عن ترقيع الثغرة التقنية وتأكيد استمرار العمليات اليومية والتداولات وسحوبات العملاء دون انقطاع، تظل الأنظار متجهة نحو جهود الاسترداد ومتابعة التحقيقات الأمنية. وتؤكد مصادر تقنية أن التحقيقات ستعتمد بشكل أساسي على الطبقات التوافقية ومراقبة منصات التداول والجسور المركزية لمنع المتسللين من تسييل الأموال المحولة، في انتظار ما ستكشفه الأيام القادمة من تفاصيل إضافية حول هوية المخترقين وحجم الاسترداد الفعلي.",
+  "sources": [
+    {
+      "title": "Coinbase confirms theft of corporate cash, but not analysts’ $80M figure",
+      "url": "https://thenextweb.com/news/coinbase-corporate-cash-theft-deposit-bug",
+      "publisher": "The Next Web"
+    },
+    {
+      "title": "Coinbase says a deposit bug let attackers take some of its corporate cash on Christmas Day",
+      "url": "https://www.arageek.com/en/coinbase-says-a-deposit-bug-let-attackers-take-some-of-its-corporate-cash-on-christmas-day",
+      "publisher": "AraGeek"
+    },
+    {
+      "title": "Thieves used a Coinbase bug to steal the company’s own money",
+      "url": "https://tech-ish.com/2026/12/25/coinbase-bug-company-cash-stolen/",
+      "publisher": "Techish"
+    },
+    {
+      "title": "Coinbase Confirms Deposit Bug Exploit After Analysts Flag $80 Million Outflow",
+      "url": "https://thetechnews.com/story/coinbase-confirms-80-million-deposit-bug-exploit-christmas-day",
+      "publisher": "thetechnews.com"
+    },
+    {
+      "title": "Coinbase Confirms Theft of Corporate Funds After Analysts Flag $80 Million in Withdrawals",
+      "url": "https://www.financemagnates.com/cryptocurrency/exchange/coinbase-confirms-theft-of-corporate-funds-after-analysts-flag-80-million-in-withdrawals/",
+      "publisher": "Finance Magnates"
+    },
+    {
+      "title": "Coinbase Exploit Confirmed, but the Loss Is Still a Secret",
+      "url": "https://www.crypto-news-flash.com/coinbase-exploit-wont-say-how-much/",
+      "publisher": "Crypto News Flash"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "منصة كوين بيس تؤكد تعرضها لسرقة جزء من أموالها نتيجة ثغرة تقنية في معالجة الإيداعات",
+  "photo_checked": "2026-12-26T00:47:48.675Z",
+  "kind": "story",
+  "summary": "أكدت منصة العملات الرقمية \"كوين بيس\" تعرضها لاختراق مالي استهدف أموالها المؤسسية يوم عيد الميلاد، نتيجة ثغرة في معالجة الإيداعات، وسط تقديرات لمحللي البلوكشين تشير إلى خسائر تتراوح بين 80 و86 مليون دولار.",
+  "key_points": [
+    "منصة \"كوين بيس\" تؤكد سرقة جزء من أموالها المؤسسية عبر ثغرة في الإيداعات يوم 25 ديسمبر.",
+    "المنصة تؤكد عدم تأثر أموال العملاء أو اختراق أنظمتها، بينما تفيد تقديرات محللين بسحب ما بين 80 و86 مليون دولار.",
+    "مهاجمون حولوا الأموال المسروقة إلى عملات \"إيثريوم\" و\"داي\" لتفادي التجميد.",
+    "رئيس الأمن بالشركة جيف لونغلوفر أكد إصلاح الثغرة وملاحقة المسؤولين عنها."
+  ],
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "related": true,
+    "file": "assets/photos/e3bec3c0a876d4.webp",
+    "wide": "assets/photos/e3bec3c0a876d4-wc9ea.webp",
+    "name": {
+      "ar": "فني تقنية معلومات يفحص خوادم الشبكة.",
+      "en": "An IT technician checking network servers.",
+      "fr": "Un technicien informatique vérifiant des serveurs réseau."
+    },
+    "title": "Network server and technician.jpg",
+    "author": "Bill Branson (Photographer)",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Network_server_and_technician.jpg",
+    "year": 2004
+  },
+  "image": "assets/photos/e3bec3c0a876d4-wc9ea.webp"
+}
