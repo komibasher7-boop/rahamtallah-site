@@ -334,22 +334,22 @@
     "at": "2026-12-23"
   },
   "topics/bryce-young/": {
-    "to": "trends/nfl-playoff-picture-7bd2/",
+    "to": "news/",
     "langs": [
+      "ar",
       "en",
-      "fr",
-      "ar"
+      "fr"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "topics/drake-maye/": {
-    "to": "trends/chiefs-patriots-7084/",
+    "to": "news/",
     "langs": [
+      "ar",
       "en",
-      "fr",
-      "ar"
+      "fr"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "topics/gianni-infantino/": {
     "to": "articles/2026-12-17-fifa-rejects-64-team-world-cup-2030/",
@@ -415,13 +415,13 @@
     "at": "2026-12-23"
   },
   "topics/steve-smith/": {
-    "to": "trends/cricket-1134/",
+    "to": "news/",
     "langs": [
+      "ar",
       "en",
-      "fr",
-      "ar"
+      "fr"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "topics/vincent-kompany/": {
     "to": "trends/vincent-kompany-8cf7/",
@@ -821,9 +821,14 @@
   "trends/ind-vs-sl-3db6/": {
     "to": "trends/",
     "langs": [
-      "it"
+      "ar",
+      "en",
+      "fr",
+      "ja",
+      "it",
+      "de"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "trends/opus-56-456f/": {
     "to": "trends/",
@@ -842,9 +847,14 @@
   "trends/sri-lanka-vs-india-e976/": {
     "to": "trends/",
     "langs": [
-      "ko"
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "ko",
+      "es"
     ],
-    "at": "2026-12-23"
+    "at": "2026-12-27"
   },
   "trends/bayern-de-munich-femenino-contra-futbol-club-barcelona-femen-9629/": {
     "to": "trends/",
@@ -1361,6 +1371,4511 @@
   },
   "trends/trend-0b3c/": {
     "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/2026-ai-4b2a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/2027-5313/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/gibril-ibrahim/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/76ers-vs-rockets-d709/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/alperen-sengun/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/tyrese-maxey/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jaylen-brown/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ac-milan-ca54/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/nico-paz/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/christian-pulisic/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/cesc-fabregas/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/accident-ascenseur-a435/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/acteur-67df/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/adam-silver-c8d0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/al-nassr-vs-al-kholood-41ba/": {
+    "to": "trends/trend-a595/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/cristiano-ronaldo/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/alerta-calor-extremo-0f49/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/eduardo-paes/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/alerta-de-calor-extremo-cf10/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/alfonso-carreto-vox-bacc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/amanda-bynes-fc4a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/anthony-davis-d199/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/anthropic-c70e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/antonio-guterres-0fc5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/antonio-guterres/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/antwerp-fc-c1ce/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/pascal-jansen/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/giovanni-van-bronckhorst/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/anthony-valencia/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/arizona-state-vs-washington-9e6e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/arsenal-transfer-news-bcf7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/antonio-nusa/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/mikel-arteta/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kai-havertz/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/arsenal-vs-man-utd-2169/": {
+    "to": "trends/manchester-united-b93b/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/bruno-fernandes/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/as-far-union-sportive-amal-tiznit-cdaf/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/atterrissage-6c65/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/atv-canl-6b9b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ausar-thompson-4deb/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/australia-vs-sri-lanka-c278/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/sophie-molineux/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/harshitha-madavi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/avion-air-france-deroute-7332/": {
+    "to": "trends/avion-air-france-a199/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/baden-wurttemberg-4680/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/bam-margera-3d69/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/bam-margera/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/bangladesh-vs-new-zealand-de9c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/barnet-vs-leicester-city-ecd1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/charlie-lakin/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/bayer-leverkusen-d06b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/patrik-schick/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/lucas-vazquez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/mario-gotze/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/benfica-vs-tondela-3be6/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/besiktas-fenerbahce-5afb/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/berkan-durmaz/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/nick-calathes/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/bild-news-be59/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/bitcoin-kurs-3476/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/brandin-podziemski-0046/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jimmy-butler/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/marquese-chriss/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/brb-d7c1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/luiz-inacio-lula-da-silva/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/brighton-vs-chelsea-d4d1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/sonia-bompastor/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/pernille-harder/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/vicky-losada/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/brooklyn-sinkhole-7d6b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/buddy-hield-1292/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/buddy-hield/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/buffalo-bills-news-cf7c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/caoimhin-kelleher-bcdf/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/carlos-tevez-a8b3/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/carlos-tevez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/lionel-messi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/carlos-tevez-farewell-match-d536/": {
+    "to": "articles/2026-12-21-tevez-farewell-match-analysis/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/carter-bryant-517c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jakobi-gillespie/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/maliq-brown/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/celta-de-vigo-atletico-madrid-7ba3/": {
+    "to": "trends/celta-vs-atletico-b35f/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jan-oblak/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/julian-alvarez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/borja-iglesias/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/celtics-pistons-a3c0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "it"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jayson-tatum/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/paul-george/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kristaps-porzingis/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/celtics-vs-pistons-d02f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/celtics-vs-trail-blazers-1e78/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/damian-lillard/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ja-morant/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/channing-tatum-0d4e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ian-mckellen/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/channing-tatum/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/charlton-vs-arsenal-8258/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/karen-hills/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/stina-blackstenius/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/chiefs-20eb/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kenneth-walker-iii/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/patrick-mahomes/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/creed-humphrey/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/chiefs-patriots-7084/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kareem-hunt/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/chris-hemsworth-52ac/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/christmas-lights-0210/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/cincinnati-vs-alabama-f0e0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/clippers-vs-nuggets-850f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/aaron-gordon/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/nikola-jokic/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/clippers-x-nuggets-61d2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/rui-hachimura/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/clippers-x-warriors-8da6/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/draymond-green/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/cm-kamalupgovin-status-check-online-8840/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/coles-hacked-b4bd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/congresso-dos-estados-unidos-09ce/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/cricket-1134/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/travis-head/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/cuba-9506/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/deolane-bezerra-6497/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/deportivo-alaves-elche-c47d/": {
+    "to": "trends/alaves-vs-elche-afc4/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/quique-sanchez-flores/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/denis-suarez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ezequiel-ponce/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/deportivo-real-madrid-b217/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kylian-mbappe/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jude-bellingham/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/deportivo-vs-real-madrid-f8fc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/dewa-united-vs-bali-united-4dfb/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ricky-kambuaya/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/marko-dugandzic/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jordi-amat/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/disney-plus-1e2a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de",
+      "it"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/robert-downey-jr/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/chris-evans/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/donald-trump-0868/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/todd-blanche/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/earthquake-now-53ed/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/eleclerc-d99c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ewan-mcgregor-b6a3/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ewan-mcgregor/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/robert-carlyle/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/f1-news-59b4/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fazakerley-6c33/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fenerbahce-24-erzincanspor-fd1b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/dorgeles-nene/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/romelu-lukaku/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ngolo-kante/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fiorentina-2baf/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/david-de-gea/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fiorentina-bologna-236c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "it",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fiorentina-vs-bologna-dce2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/football-carabao-cup-draw-9e6e/": {
+    "to": "articles/2026-12-18-everton-fleetwood-carabao-cup-semi-final/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/france-tv-7031/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/frank-carstens-50fd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/christian-prokop/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/frank-carstens/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/fugitive-68d0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/gendarmerie-4a62/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/gleis-49e7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/greenland-f71e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/hawks-thunder-c964/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/shai-gilgeous-alexander/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/clint-capela/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/aday-mara/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/hawks-vs-thunder-81cc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/heat-bulls-30e8/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "it"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/norman-powell/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/giannis-antetokounmpo/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/klay-thompson/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/heat-vs-bulls-3dad/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/josh-giddey/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/hurricanes-vs-golden-knights-a545/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jordan-staal/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jack-eichel/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/inaki-williams-0101/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/shubman-gill/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ind-vs-zim-odi-95ce/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/inter-lazio-aa76/": {
+    "to": "trends/supercoppa-italiana-9d35/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/inter-milan-contra-lazio-5470/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/gennaro-gattuso/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/davide-frattesi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/henrikh-mkhitaryan/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/inter-milan-lazio-4d87/": {
+    "to": "trends/supercoppa-italiana-9d35/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/iran-d432/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/gadi-eisenkot/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/benjamin-netanyahu/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/iraq-818d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/irjen-pol-f95a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/prabowo-subianto/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/is-ilanlar-dee0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/isere-e48e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ishan-kishan-7abd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/jamal-murray-bfaa/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/jameson-williams-60ec/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jameson-williams/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jared-goff/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jeff-okudah/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/jensen-huang-ecd7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jensen-huang/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/juez-aa41/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/pedro-sanchez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/karim-benzema-359b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/kejuaraan-klub-asean-835e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/bambang-pamungkas/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/shane-lowry/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/kevin-durant-df36/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/kgm-98a2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/kick-0db1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/king-e81d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/shah-rukh-khan/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/deepika-padukone/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/klasemen-liga-1-293f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ernando-ari/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/kuwait-news-eaf1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/la-liga-1fb7/": {
+    "to": "trends/rayo-malaga-b6bf/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/paco-lopez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/lake-effect-snow-warning-d10a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/lakers-vs-nuggets-a30c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/luka-doncic/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jamal-murray/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/dennis-schroder/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/leafs-72ab/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/lecce-inter-e1fd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/liberty-vs-new-mexico-f6ee/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/liverpool-fc-4836/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/cody-gakpo/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/liverpool-vs-spurs-1fcf/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/james-maddison/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/alexander-isak/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/logrono-united-contra-futbol-club-barcelona-femenino-6216/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/loki-9829/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/luka-doncic-b53a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/man-city-vs-hull-city-249f/": {
+    "to": "articles/2026-12-19-haaland-saves-man-city-as-donnarumma-struggles/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/erling-haaland/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/gianluigi-donnarumma/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mark-zuckerberg-3957/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/matthew-fisher-e0a4/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/mitchell-starc/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/alex-carey/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mavericks-vs-warriors-0229/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/cooper-flagg/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kyrie-irving/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mavs-game-d237/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mcdonnell-douglas-fa-18-hornet-76c7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/messi-9bcd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "tr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/meteorite-a259/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/avi-loeb/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mexico-99e7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/michael-fassbender-7db9/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/michael-fassbender/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/na-hong-jin/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/alicia-vikander/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/michael-van-gerwen-7c78/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/microsoft-9fbf/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/mls-fbb3/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/mathias-laborda/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/thomas-muller/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/matt-turner/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/monterrey-america-10a9/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/gabriela-garcia/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/maria-paula-salas/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/morez-johnson-jr-20b4/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/dusty-may/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/morez-johnson-jr/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/natale-433d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "it"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nba-news-64fe/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nba-tonight-40a4/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/lebron-james/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nets-spurs-0b84/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nfl-playoff-picture-7bd2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/von-miller/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nhl-1514/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nicolas-jackson-902d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/norman-powell-7bdc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jalen-smith/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/nuggets-vs-lakers-1aee/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/austin-reaves/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/odisha-vs-kerala-blasters-4d33/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/openai-7d31/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/sam-altman/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/osasuna-vs-villarreal-686c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/peter-gulacsi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pacers-vs-lakers-7e6a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/pascal-siakam/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pacers-vs-suns-09c2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pakistan-vs-west-indies-8d69/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pakistan-womens-national-cricket-team-vs-west-indies-women-455c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pelicans-vs-spurs-cdcd/": {
+    "to": "trends/pelicans-spurs-0f1f/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/peter-gallagher-f4af/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/peter-gallagher/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/cynthia-nixon/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pl-3485/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/pluto-tv-2f16/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/police-1366/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/port-de-gijon-9b8f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/carmen-moriyon/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/presente-de-natal-governo-caixa-9e25/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/quentin-grimes-b529/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "pt"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/quentin-grimes/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/jj-redick/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/rachel-khan-d560/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/rachel-khan/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/radar-ff2e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/rams-vs-cowboys-0bf7/": {
+    "to": "trends/rams-cowboys-c0f2/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/dak-prescott/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/odell-beckham-jr/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/michael-bennett/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/raptors-vs-rockets-cd39/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kawhi-leonard/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/raptors-warriors-bf4b/": {
+    "to": "trends/raptors-vs-warriors-593f/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es",
+      "it"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/raymond-van-barneveld-0429/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/remboursement-9d1f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/ren-vs-six-a3ec/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/chris-jordan/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/rui-hachimura-2e4f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sa-w-vs-indw-f42d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/harmanpreet-kaur/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/san-jose-sharks-fc01/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/macklin-celebrini/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sassuolo-vs-parma-4656/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/saudi-super-cup-e409/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/sadio-mane/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/joao-felix/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/secousse-sismique-pau-d700/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/section-paloise-683a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/yannick-bru/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/guido-petti-pagadizabal/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/serie-a-ef90/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/nicolo-rovella/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/servicio-de-control-de-inmigracion-y-aduanas-11ae/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sjvn-share-price-0d1b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/skilanglauf-f26d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sl-vs-ind-7fb7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/snap-1c27/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/somaliland-882c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/abdirahman-mohamed-abdullahi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sp-500-39d2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/spacex-e78b/": {
+    "to": "trends/foguete-starship-spacex-fd05/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/sri-lanka-national-cricket-team-vs-india-national-cricket-te-2b4f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/strait-of-hormuz-a5d7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/suns-vs-bucks-e353/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/taiwan-index-dc25/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tankstelle-4875/": {
+    "to": "trends/fall-rebecca-reusch-64e3/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tariff-1f65/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tennis-f199/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/the-guardian-australia-d43d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/the-rookie-0671/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/eric-winter/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/melissa-oneil/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/thu-vs-six-a48a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/david-warner/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/daniel-christian/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tiempo-666a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/timberwolves-vs-suns-47c0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/bradley-beal/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tom-hanks-6184/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/tom-hanks/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/robert-zemeckis/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/topix-44a9/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tormenta-33be/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/tremblement-de-terre-b45b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-0300/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-049c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/sanae-takaichi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/taku-yamazoe/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-04a5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-0707/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/lee-jae-myung/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-07d0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-0ba5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/shehbaz-sharif/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-111e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/virat-kohli/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-125a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-1268/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-128b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-15e3/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-1f08/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-23eb/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-2899/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/abu-mahdi-al-muhandis/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-2957/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-3302/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/riku-miura/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ryuichi-kihara/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/tetsuko-kuroyanagi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-37e8/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-3bb0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-3c35/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-3ff8/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-4418/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/catherine-pollard/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-463b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-4a0b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-5950/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-5e44/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-69ac/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-6ce1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-7347/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-76d3/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de",
+      "tr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/hakan-fidan/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-780b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/naim-qassem/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/hasan-nasrallah/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-79a2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-7e9c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-82b8/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kim-min-jae/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/dayot-upamecano/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-861a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/akihito/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/empress-michiko/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-8805/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-88e5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-8d6b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-8f68/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-9174/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-93bd/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-9733/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kaoru-mitoma/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-9b0b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-9c37/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-a931/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-a9a0/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ahn-jae-hyun/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-afe5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/junior-ajayi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ahmed-fathy/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b4f6/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ahmed-nabil-koka/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/badr-banoun/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b52e/": {
+    "to": "trends/trend-9a54/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/clint-eastwood/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b727/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b743/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b75c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-b8f9/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-bb1d/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-c1e7/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-c309/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-c7d5/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-cb16/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-cc0f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-cc3a/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-cdba/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-d3a1/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-d58b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-d5be/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/georgina-rodriguez/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-debc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-e350/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-e874/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-ee2f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/hamza-mathlouthi/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-ef83/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-f25f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-fb94/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-fc03/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ko"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-fe26/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/trend-fe9c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/twente-5b0e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/u19-t20-asia-cup-976c/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/universal-credit-6b3e/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/pat-mcfadden/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/andy-burnham/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/valencia-c-f-rcd-espanyol-788b/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/javier-aguirre/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/ruben-baraja/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/valencia-vs-espanyol-a8b4/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "hi"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/vikings-vs-lions-d2a2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/kevin-oconnell/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/justin-jefferson/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/white-018f/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/windy-8748/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "id"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/wizards-vs-knicks-e8fc/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/wwe-c3f2/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "de"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/bayley/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-27"
+  },
+  "trends/x-2d71/": {
+    "to": "trends/",
+    "langs": [
+      "ar",
+      "en",
+      "fr",
+      "ja",
+      "es"
+    ],
+    "at": "2026-12-27"
+  },
+  "topics/luka-modric/": {
+    "to": "news/",
     "langs": [
       "ar",
       "en",

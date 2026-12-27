@@ -221,8 +221,8 @@ async function writeTrendArticles(items, groups) {
   for (const f of fs.readdirSync(TA_DIR)) {
     const fp = path.join(TA_DIR, f);
     const a = readJson(fp, {});
-    // good articles stay a month, weak ones 10 days; the old address then leads to the trends page (never a 404)
-    if (!a.slug || !(Date.now() - new Date(a.date || 0) > (isStrongTrend(a) ? cfg.trendKeepDays || 30 : 10) * 864e5 || isNoiseTrendTerm(a.term))) continue;
+    // good articles stay a month, weak ones are removed at once; the old address then leads to the trends page (never a 404)
+    if (!a.slug || !(Date.now() - new Date(a.date || 0) > (isStrongTrend(a) ? cfg.trendKeepDays || 30 : 0) * 864e5 || isNoiseTrendTerm(a.term))) continue;
     rememberMoved(`trends/${a.slug}/`, 'trends/', Object.keys(a.body || {}).filter((l) => a.body[l] && a.title?.[l]));
     for (const p of a.photos || []) if (p.name?.en) rememberMoved(`topics/${slugify(p.name.en)}/`, 'news/');   // only used if that person's page disappears too
     fs.rmSync(fp, { force: true });

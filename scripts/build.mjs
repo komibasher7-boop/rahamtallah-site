@@ -39,7 +39,7 @@ const allArticles = listArticles();
 // a complete article for each trending topic (scripts/research-stories.mjs → data/trend-articles/)
 const TA_DIR = path.join(DATA, 'trend-articles');
 const allTrendArts = (fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)) : [])
-  .filter((a) => a?.slug && a.body?.ar && a.title?.ar && !isNoiseTrendTerm(a.term)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  .filter((a) => a?.slug && a.body?.ar && a.title?.ar && !isNoiseTrendTerm(a.term) && isStrongTrend(a)).sort((a, b) => String(b.date).localeCompare(String(a.date)));
 // No AI-made picture is shown: until a real photo is found the story gets the site's own title card.
 // (A picture the owner made or uploaded in SiteStudio carries neither mark and stays.)
 for (const a of [...allArticles, ...allTrendArts]) if (String(a.image || '').startsWith('assets/stories/') && (a.image_ai || a.image_prompt)) a.image = '';
