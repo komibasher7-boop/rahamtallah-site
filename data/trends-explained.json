@@ -1,294 +1,344 @@
 {
-  "updated": "2026-12-27T11:18:35.130Z",
+  "updated": "2026-12-27T15:23:27.837Z",
   "items": [
     {
-      "term": "newcastle united football club – manchester city",
+      "term": "coventry vs chelsea",
+      "countries": [
+        "KR",
+        "AU",
+        "MA",
+        "DZ",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t",
+      "why": {
+        "ar": "فاز تشيلسي على كوفنتري سيتي في الدوري الإنجليزي الممتاز بفضل ثلاثية سجلها جواو بيدرو.",
+        "en": "Chelsea won against Coventry City in the Premier League thanks to a hat-trick scored by João Pedro.",
+        "fr": "Chelsea s'est imposé face à Coventry City en Premier League grâce à un triplé inscrit par João Pedro."
+      },
+      "summary": {
+        "ar": "واجه تشيلسي نظيره كوفنتري سيتي في مباراة بالدوري الإنجليزي الممتاز تميزت بعودة جواو بيدرو من الإصابة. سجل المهاجم البرازيلي ثلاثة أهداف، مستغلاً في أحدها خطأً دفاعياً فادحاً من أصحاب الأرض. مرر مورغان روجرز كرة حاسمة لبيدرو الذي وضعها في الزاوية السفلى للمرمى. تأتي هذه النتيجة في وقت يواصل فيه تشيلسي مشواره في الدوري جنباً إلى جنب مع مباريات كبرى أخرى مثل مانشستر يونايتد وكريستال بالاس.",
+        "en": "Chelsea faced Coventry City in a Premier League match highlighted by the return of João Pedro from injury. The Brazilian forward marked his comeback by scoring a hat-trick, including a goal where he capitalized on a defensive error by the hosts. Morgan Rogers provided a key assist for Pedro, who slotted the ball into the bottom left corner. This victory comes as Chelsea continues its campaign alongside other major fixtures in the Premier League schedule.",
+        "fr": "Chelsea a affronté Coventry City lors d'un match de Premier League marqué par le retour de blessure de João Pedro. L'attaquant brésilien a fêté son retour en inscrivant un triplé, dont un but consécutif à une erreur défensive des locaux. Morgan Rogers a délivré une passe décisive cruciale pour Pedro, qui a logé le ballon dans le coin inférieur gauche. Cette victoire intervient alors que Chelsea poursuit sa campagne parmi d'autres rencontres majeures du championnat."
+      }
+    },
+    {
+      "term": "al-nassr vs al wasl",
+      "countries": [
+        "ID",
+        "NG",
+        "SA",
+        "EG"
+      ],
+      "category": "sports",
+      "news": "https://www.goal.com/id/berita/cristiano-ronaldo-bikin-al-nassr-terpukul-jelang-laga-kontra-al-wasl-di-asia/bltd550edae40a1128b",
+      "why": {
+        "ar": "يغيب كريستيانو رونالدو عن مواجهة النصر ضد الوصل في دوري أبطال آسيا للنخبة بسبب الإصابة.",
+        "en": "Cristiano Ronaldo will miss Al Nassr's AFC Champions League Elite match against Al Wasl due to injury.",
+        "fr": "Cristiano Ronaldo manquera le match d'Al Nassr contre Al Wasl en Ligue des champions de l'AFC Élite en raison d'une blessure."
+      },
+      "summary": {
+        "ar": "يواجه نادي النصر السعودي نظيره الوصل الإماراتي في دوري أبطال آسيا للنخبة يوم الأحد دون قائده كريستيانو رونالدو. تعرض النجم البرتغالي لإصابة خلال نهائي كأس السوبر السعودي ضد الأهلي واضطر لمغادرة الملعب في الدقيقة 77. بالإضافة إلى رونالدو، يفتقد الفريق خدمات لاعبين آخرين مثل البرازيلي أنجيلو والإسباني إينيغو مارتينيز. من المتوقع أن يعتمد المدرب أنجي بوستيكوغلو على تشكيلة تضم العديد من البدلاء لإدارة إجهاد اللاعبين الأساسيين.",
+        "en": "Al Nassr faces Al Wasl in the AFC Champions League Elite this Sunday without their captain, Cristiano Ronaldo. The Portuguese star sustained an injury during the Saudi Super Cup final against Al Ahli and was forced to leave the pitch in the 77th minute. In addition to Ronaldo, the team is missing several other key players including Angelo and Inigo Martinez. Manager Ange Postecoglou is expected to rely on a reserve-heavy lineup to manage the squad's physical fatigue.",
+        "fr": "Al Nassr affronte Al Wasl en Ligue des champions de l'AFC Élite ce dimanche sans son capitaine, Cristiano Ronaldo. La star portugaise s'est blessée lors de la finale de la Supercoupe d'Arabie Saoudite contre Al Ahli et a dû quitter le terrain à la 77ème minute. En plus de Ronaldo, l'équipe est privée de plusieurs autres joueurs clés comme Angelo et Inigo Martinez. L'entraîneur Ange Postecoglou devrait s'appuyer sur une équipe composée de nombreux remplaçants pour gérer la fatigue de l'effectif."
+      }
+    },
+    {
+      "term": "india vs sri lanka",
+      "countries": [
+        "KR",
+        "NG",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-t20i-1529240/live-match-blog",
+      "why": {
+        "ar": "تواجه الهند سريلانكا في المباراة الثالثة والنهائية لسلسلة T20 الدولية في بوني.",
+        "en": "India faces Sri Lanka in the third and final match of the T20 International series in Pune.",
+        "fr": "L'Inde affronte le Sri Lanka lors du troisième et dernier match de la série T20 International à Pune."
+      },
+      "summary": {
+        "ar": "تقام المباراة الثالثة والأخيرة في سلسلة T20 الدولية بين الهند وسريلانكا على ملعب اتحاد ماهاراشترا للكريكيت في بوني. تسعى الهند لتحقيق فوز نظيف في السلسلة بعد أن فرضت سيطرتها في المباريات السابقة. شهدت التشكيلة الهندية تغييرات بإشراك لاعبين مثل برار وسراج لمنحهم الفرصة. في المقابل، تبحث سريلانكا عن فوز شرفي لإنهاء السلسلة بشكل إيجابي.",
+        "en": "The third and final T20 International match between India and Sri Lanka is taking place at the Maharashtra Cricket Association Stadium in Pune. India is aiming for a series sweep after establishing a dominant position in the earlier matches. The Indian lineup saw changes with players like Brar and Siraj brought in to gain match time. Meanwhile, Sri Lanka is searching for a consolation victory to end the series on a positive note.",
+        "fr": "Le troisième et dernier match international de T20 entre l'Inde et le Sri Lanka se déroule au stade de la Maharashtra Cricket Association à Pune. L'Inde vise un balayage de la série après avoir établi une position dominante lors des matchs précédents. La composition indienne a connu des changements avec l'intégration de joueurs comme Brar et Siraj. De son côté, le Sri Lanka cherche une victoire de consolation pour terminer la série sur une note positive."
+      }
+    },
+    {
+      "term": "abhishek sharma",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.crictracker.com/cricket-news/abhishek-sharma-breaks-world-record-for-most-t20is-in-a-calendar-year-5044/",
+      "why": {
+        "ar": "حطم الافتتاحي الهندي أبهيشيك شارما الرقم القياسي العالمي لأكبر عدد من مباريات T20 الدولية في سنة ميلادية واحدة.",
+        "en": "Indian opener Abhishek Sharma broke the world record for the most T20 International matches played in a single calendar year.",
+        "fr": "L'ouvreur indien Abhishek Sharma a battu le record du monde du plus grand nombre de matchs internationaux de T20 disputés en une seule année civile."
+      },
+      "summary": {
+        "ar": "حقق أبهيشيك شارما معياراً عالمياً جديداً بالمشاركة في 42 مباراة دولية في فئة T20 خلال عام 2026. وتجاوز الرقم القياسي السابق البالغ 41 مباراة، والذي كان يتقاسمه ثلاثة لاعبين إندونيسيين. جاءت هذه اللحظة التاريخية خلال المباراة الثالثة ضد سريلانكا في بوني. بالإضافة إلى المشاركات، سجل شارما 1,952 ركضة في جميع مباريات T20 هذا العام، مقترباً من حاجز 2,000 ركضة غير المسبوق.",
+        "en": "Abhishek Sharma set a new global benchmark by appearing in 42 T20 International matches during 2026. He surpassed the previous record of 41 matches, which was shared by three Indonesian players. The record-breaking moment occurred during the third T20I against Sri Lanka in Pune. Beyond appearances, Sharma has scored 1,952 runs in all T20 cricket this year, approaching the unprecedented 2,000-run milestone in a single year.",
+        "fr": "Abhishek Sharma a établi une nouvelle référence mondiale en participant à 42 matchs internationaux de T20 au cours de l'année 2026. Il a dépassé le précédent record de 41 matchs, partagé par trois joueurs indonésiens. Ce moment historique a eu lieu lors du troisième T20I contre le Sri Lanka à Pune. Au-delà des apparitions, Sharma a marqué 1 952 points dans tout le cricket T20 cette année, se rapprochant de la barre sans précédent des 2 000 points."
+      }
+    },
+    {
+      "term": "arsenal vs crystal palace",
+      "countries": [
+        "ID",
+        "NG"
+      ],
+      "category": "sports",
+      "news": "https://www.medcom.id/olahraga/liga-inggris/wkBd5g4N-arteta-waspadai-kebangkitan-crystal-palace-arsenal-dilarang-lengah",
+      "why": {
+        "ar": "حذر مدرب أرسنال ميكيل أرتيتا فريقه من التهاون قبل مواجهة كريستال بالاس في الدوري الإنجليزي.",
+        "en": "Arsenal manager Mikel Arteta warned his team against complacency ahead of their Premier League clash with Crystal Palace.",
+        "fr": "L'entraîneur d'Arsenal Mikel Arteta a mis en garde son équipe contre tout relâchement avant le match de Premier League contre Crystal Palace."
+      },
+      "summary": {
+        "ar": "يستعد نادي أرسنال لمواجهة كريستال بالاس في مباراة تتطلب تركيزاً عالياً من جانب فريق شمال لندن. حذر ميكيل أرتيتا لاعبيه علناً من التهديد الذي يشكله فريق بالاس المتجدد. تأتي المباراة ضمن جدول مزدحم يشمل مباريات رئيسية أخرى في الدوري الإنجليزي الممتاز. يهدف أرسنال إلى الحفاظ على زخمه في صدارة الدوري بينما يسعى بالاس لتأمين نقاط أمام أحد فرق النخبة.",
+        "en": "Arsenal is preparing to face Crystal Palace in a Premier League fixture that requires high focus from the North London side. Manager Mikel Arteta has publicly cautioned his players about the threat posed by a resurgent Palace team. The match is part of a busy schedule following other key Premier League games. Arsenal aims to maintain its momentum in the league standings while Palace looks to secure points against a top-tier opponent.",
+        "fr": "Arsenal se prépare à affronter Crystal Palace lors d'une rencontre de Premier League qui exige une grande concentration de la part de l'équipe du nord de Londres. L'entraîneur Mikel Arteta a publiquement averti ses joueurs de la menace posée par une équipe de Palace revigorée. Le match s'inscrit dans un calendrier chargé suite à d'autres rencontres clés du championnat. Arsenal vise à maintenir sa dynamique au classement tandis que Palace cherche à prendre des points contre un cador."
+      }
+    },
+    {
+      "term": "yan diomandé",
       "countries": [
         "MA",
         "DZ"
       ],
       "category": "sports",
-      "news": "https://www.msn.com/en-gb/news/other/elliot-anderson-hails-manchester-city-momentum-as-enzo-marescas-side-close-gap-on-arsenal-with-newcastle-win/ar-AA2kpSDl",
+      "news": "https://www.footmercato.net/a7236982717475318785-real-madrid-yan-diomande-evacue-en-urgence-dun-concert",
       "why": {
-        "ar": "فاز مانشستر سيتي على نيوكاسل يونايتد بهدفين لهدف في الدوري الإنجليزي الممتاز مقلصاً الفارق مع أرسنال المتصدر إلى ثلاث نقاط.",
-        "en": "Manchester City defeated Newcastle United 2-1 in the Premier League, moving within three points of league leaders Arsenal.",
-        "fr": "Manchester City a battu Newcastle United 2-1 en Premier League, se rapprochant à trois points du leader Arsenal."
+        "ar": "تم إجلاء لاعب ريال مدريد يان ديوماندي من قبل الأمن خلال حفل موسيقي بسبب تدافع المعجبين.",
+        "en": "Real Madrid player Yan Diomandé was evacuated by security during a concert due to intrusive fans.",
+        "fr": "Le joueur du Real Madrid Yan Diomandé a été évacué par la sécurité lors d'un concert en raison de fans intrusifs."
       },
       "summary": {
-        "ar": "حقق مانشستر سيتي فوزاً خارج أرضه على نيوكاسل يونايتد بنتيجة 2-1 ضمن منافسات الدوري الإنجليزي الممتاز خلال فترة أعياد الميلاد. سجل ثنائية الفريق الضيف كل من إيرلينغ هالاند وجيريمي دوكو، بينما أحرز جاكوب مورفي هدف أصحاب الأرض الوحيد. وبهذا الانتصار الصعب، رفع فريق المدرب إنزو ماريسكا رصيده ليقترب بفارق ثلاث نقاط فقط عن أرسنال متصدر الترتيب. وأشاد لاعب الوسط إليوت أندرسون بانضباط الفريق وتكتيكه تحت الضغط. ويعزز هذا الفوز طموحات مانشستر سيتي في مواصلة مطاردة اللقب مع دخول النصف الثاني من الموسم.",
-        "en": "Manchester City secured a hard-fought 2-1 away victory over Newcastle United in the Premier League over the festive period. Erling Haaland and Jeremy Doku scored for the visitors, overcoming a brief equalizer from Newcastle's Jacob Murphy. The crucial win moves Enzo Maresca's side to within three points of league leaders Arsenal as the title race intensifies. Midfielder Elliot Anderson praised the team's tactical discipline and resilience under pressure. The result serves as a major statement of intent as City looks to sustain its championship pursuit in the second half of the campaign.",
-        "fr": "Manchester City a arraché une victoire 2-1 sur la pelouse de Newcastle United en Premier League pendant la période des fêtes. Erling Haaland et Jeremy Doku ont inscrit les buts des visiteurs, répondant à une égalisation temporaire de Jacob Murphy pour Newcastle. Ce succès crucial permet à l'équipe d'Enzo Maresca de revenir à trois points du leader, Arsenal, alors que la course au titre s'intensifie. Le milieu de terrain Elliot Anderson a salué la discipline tactique et la résilience de son équipe sous pression. Ce résultat confirme les ambitions de City pour la seconde moitié de la saison."
+        "ar": "تورط يان ديوماندي، لاعب ريال مدريد، في حادث أمني خلال حفل موسيقي حيث اضطر للمغادرة حفاظاً على سلامته. أفادت التقارير أن المعجبين أصبحوا مقتحمين بشكل مفرط، مما دفع رجال الأمن للتدخل وإخراج الرياضي من المكان. يأتي هذا الحادث وسط نقاشات رياضية مستمرة حول أداء اللاعب ومكانته في النادي الإسباني. لا يزال ديوماندي موضوعاً للتحليل التكتيكي بين خبراء كرة القدم.",
+        "en": "Real Madrid player Yan Diomandé was involved in a security incident during a concert where he had to be removed for his safety. Fans reportedly became overly intrusive, prompting security personnel to intervene and evacuate the athlete from the venue. This incident comes amid ongoing sports discussions regarding the player's performance and standing at Real Madrid. Diomandé remains a subject of tactical debate among football analysts regarding his role in the squad.",
+        "fr": "Le joueur du Real Madrid Yan Diomandé a été impliqué dans un incident de sécurité lors d'un concert où il a dû être évacué pour sa sécurité. Les fans seraient devenus trop intrusifs, incitant le personnel de sécurité à intervenir pour extraire l'athlète des lieux. Cet incident survient alors que les performances et le statut du joueur au Real Madrid font l'objet de discussions sportives. Diomandé reste au cœur des débats tactiques parmi les analystes de football."
       }
     },
     {
-      "term": "pensión bienestar adultos mayores",
-      "countries": [
-        "MX"
-      ],
-      "category": "business",
-      "news": "https://www.msn.com/es-mx/noticias/otras/pensi%C3%B3n-bienestar-2027-qu%C3%A9-adultos-mayores-s%C3%AD-tendr%C3%A1n-aumento-y-de-cu%C3%A1nto-ser%C3%A1-el-pago/ar-AA2jCNpH",
-      "why": {
-        "ar": "أعلنت الحكومة المكسيكية عن زيادة مرتقبة في مدفوعات برنامج معاشات كبار السن لعام 2027.",
-        "en": "The Mexican government has confirmed an upcoming increase in pension payments for older adults for 2027.",
-        "fr": "Le gouvernement mexicain a confirmé une augmentation à venir des paiements de pension pour les personnes âgées pour 2027."
-      },
-      "summary": {
-        "ar": "أكدت الحكومة المكسيكية أن المستفيدين من برنامج 'بنشن بيستار' لكبار السن سيشهدون زيادة في مدفوعاتهم خلال عام 2027. يأتي هذا القرار في إطار زيادة برامج الرعاية الاجتماعية بنسبة تتجاوز معدل التضخم ضمن الحزمة الاقتصادية للعام المقبل. ويستهدف الدعم بشكل أساسي المواطنين الذين يبلغون من العمر 65 عاماً فما فوق بغض النظر عن وضعهم الاجتماعي أو الاقتصادي. وتُصرف هذه الإعانات مالياً بشكل دوري كل شهرين مباشرة عبر بطاقات بنك الرفاه دون وسطاء. ومن المتوقع أن تشمل زيادات مماثلة برامج اجتماعية أخرى مخصصة للنساء والأمهات والمانحين للرعاية والفئات ذوي الاحتياجات الخاصة.",
-        "en": "The Mexican government has confirmed that older adults receiving the Welfare Pension will see an increase in their payments during 2027. This adjustment is part of a broader expansion of social welfare programs surpassing inflation rates, as outlined in the upcoming economic package. The universal financial support is distributed bi-monthly directly through Welfare Bank cards to citizens aged 65 and older. While the exact updated payout figures are yet to be finalized based on ongoing indexes, the benefit aims to support vulnerable populations. Similar enhancements are also expected to extend to other welfare initiatives for women, workers, and individuals with disabilities.",
-        "fr": "Le gouvernement mexicain a confirmé que les personnes âgées bénéficiant de la pension de bien-être recevront une augmentation de leurs paiements en 2027. Cette mesure s'inscrit dans le cadre d'une revalorisation des programmes sociaux supérieure à l'inflation, prévue dans le prochain paquet économique. Cette aide universelle est versée tous les deux mois directement par le biais des cartes de la Banque du Bien-être aux citoyens âgés de 65 ans et plus. Bien que les montants exacts restent à officialiser, le programme vise à soutenir l'ensemble des bénéficiaires éligibles sans intermédiaires. Des augmentations similaires devraient également s'appliquer à d'autres programmes sociaux destinés aux femmes et aux personnes en situation de handicap."
-      }
-    },
-    {
-      "term": "play-off",
-      "countries": [
-        "DE"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/de-at/nachrichten/other/chicago-bears-fixieren-play-off-einzug/ar-AA2kn1H5",
-      "why": {
-        "ar": "حجز فريق شيكاغو بيرز مقعده في الأدوار الإقصائية لدوري كرة القدم الأمريكية بفوزه على غرين باي باكرز.",
-        "en": "The Chicago Bears secured their spot in the NFL playoffs with a victory over the Green Bay Packers.",
-        "fr": "Les Chicago Bears ont validé leur place pour les play-offs de la NFL grâce à une victoire contre les Green Bay Packers."
-      },
-      "summary": {
-        "ar": "ضمن فريق شيكاغو بيرز التأهل إلى الأدوار الإقصائية لدوري كرة القدم الأمريكية (NFL) عقب تغلبه بنتيجة 21-19 على منافسه التقليدي غرين باي باكرز، ليحقق فوزه الثاني عشر هذا الموسم. وفي مباريات أخرى حاسمة، عزز بطل المجموعات سياتل سي هوكس مركزه بفوزه على لوس أنجلوس رامز، بينما نجح فريق بوفالو بيلز في تحويل تأخره لانتصار مثير على دنفر برونكو بفضل تمريرة حاسمة في الدقائق الأخيرة من لاعب الوسط جوش ألين، ليوقف سلسلة انتصارات دنفر القياسية. وتتواصل المنافسة الحامية بين فرق الصدارة مع اقتراب مرحلة الحسم في أوائل يناير/كانون الثاني.",
-        "en": "The Chicago Bears officially clinched a spot in the NFL playoffs following a narrow 21-19 victory over the Green Bay Packers, bringing their season record to 12-3. In other crucial matchups, the defending champion Seattle Seahawks strengthened their wildcard standing by defeating the Los Angeles Rams 20-13. Meanwhile, the Buffalo Bills overcame the Denver Broncos in a thrilling finish when quarterback Josh Allen threw a decisive late touchdown pass, halting Denver's record streak of close-game wins. Teams continue battling for crucial divisional titles and playoff seeding as the regular season concludes.",
-        "fr": "Les Chicago Bears ont validé leur qualification pour les play-offs de la NFL en s'imposant 21-19 face aux Green Bay Packers, signant ainsi leur douzième victoire de la saison. Par ailleurs, les Seattle Seahawks ont consolidé leur place en battant les Los Angeles Rams 20-13, tandis que les Buffalo Bills ont arraché la victoire contre les Denver Broncos grâce à une passe décisive du quarterback Josh Allen dans les derniers instants. Ces résultats marquent les derniers mouvements décisifs avant la phase finale du championnat nord-américain de football américain."
-      }
-    },
-    {
-      "term": "königin mette-marit von norwegen",
-      "countries": [
-        "DE"
-      ],
-      "category": "world",
-      "news": "https://www.bild.de/unterhaltung/royals-adel/haakon-von-norwegen-erstes-weihnachten-als-koenig-mette-marit-fehlt-6b2e1ad9a11b8fcd318486ab",
-      "why": {
-        "ar": "غابت الملكة ميتي ماريت عن أول قداس عيد ميلاد يحضره الملك هاكون الثامن كعاهل للنرويج بسبب المرض.",
-        "en": "Queen Mette-Marit missed Norway's Christmas service, marking King Haakon VIII's first Christmas as monarch.",
-        "fr": "La reine Mette-Marit a manqué le service de Noël en Norvège, marquant le premier Noël du roi Haakon VIII en tant que monarque."
-      },
-      "summary": {
-        "ar": "شهدت العائلة المالكة في النرويج أول احتفال بعيد الميلاد دون الملك الراحل هارالد الخامس الذي توفي في شهر أغسطس/آب الماضي عن عمر يناهز 89 عاماً. وحضر الملك الجديد هاكون الثامن، في أول عيد ميلاد له على العرش، قداس عيد الميلاد في كنيسة أسكر قرب أوسلو برفقة والدته الملكة صنجه وأبنائه. وقد غابت عن المراسم زوجته الملكة ميتي ماريت بسبب مرضها الشديد، بالإضافة إلى غياب الأميرة مارثا لويز. وأثارت هذه الغيابات اهتمام الشارع النرويجي الذي يتابع عن كثب تحولات البيت الملكي في عهد الملك الجديد.",
-        "en": "The Norwegian royal family marked its first Christmas without King Harald V, who passed away in August at the age of 89. King Haakon VIII attended his first Christmas service as monarch at the Asker Church near Oslo, accompanied by his mother, Queen Sonja, and his children. However, the service was marked by the notable absence of his seriously ill wife, Queen Mette-Marit, as well as Princess Märtha Louise. The changes and absences within the royal household have drawn significant public attention across Norway during the holiday season.",
-        "fr": "La famille royale norvégienne a célébré son premier Noël sans le roi Harald V, décédé en août à l'âge de 89 ans. Le nouveau roi Haakon VIII a assisté à son premier service de Noël en tant que monarque à l'église d'Asker, près d'Oslo, aux côtés de la reine Sonja et de ses enfants. Cependant, la cérémonie s'est déroulée en l'absence de son épouse, la reine Mette-Marit, gravement malade, ainsi que de la princesse Märtha Louise. Ces absences soulignent les transitions en cours au sein de la monarchie norvégienne."
-      }
-    },
-    {
-      "term": "辻元清美",
-      "countries": [
-        "JP"
-      ],
-      "category": "world",
-      "news": "https://www.sankei.com/article/20261227-OBVN7EHZKREXLF7OSOFYEFSW2Y/?outputType=asynd",
-      "why": {
-        "ar": "صرحت البرلمانية اليابانية تسوجيموتو كيومي بأنها استشارت الذكاء الاصطناعي لتجاوز الضغوط والمشقة السياسية خلال العام.",
-        "en": "Japanese lawmaker Kiyomi Tsujimoto revealed she consulted AI to cope with political stress and challenges this year.",
-        "fr": "La parlementaire japonaise Kiyomi Tsujimoto a révélé avoir consulté l'intelligence artificielle pour faire face aux difficultés politiques de l'année."
-      },
-      "summary": {
-        "ar": "كشفت عضوة مجلس الشيوخ الياباني عن الحزب الدستوري الديمقراطي، تسوجيموتو كيومي، في تسجيل عبر قناتها على يوتيوب أنها لجأت إلى استخدام الذكاء الاصطناعي لاستشارته والبوح بمشاكلها وسط عام مليء بالصعوبات السياسية. وأقرت تسوجيموتو بأنها تعاني من ضغوط نفسية جسيمة خلف واجهتها السياسية الصلبة، معلنة قرارها بالاستغناء عن الاعتماد على الذكاء الاصطناعي مع نهاية العام. وتطرقت النائبة إلى الانتقادات التي واجهتها إثر استجوابها لوزير الدفاع كويومي شينجيرو بشأن حادثة وفاة جندي ومواقف حزبها بشأن خفض عدد مقاعد البرلمان، مشيرة إلى أنها تعتمد على دعم زملائها لتجاوز التحديات المقبلة.",
-        "en": "Japanese upper house lawmaker Kiyomi Tsujimoto shared in a YouTube video that she frequently consulted artificial intelligence to cope with personal and political stress throughout a difficult year. Tsujimoto admitted to feeling overwhelmed behind her resilient public persona, declaring her intention to become independent from AI as the year ends. She addressed heavy public and political criticism regarding her parliamentary grilling of Defense Minister Shinjiro Koizumi over a soldier's death and her party's stance on reducing lower house seats. Despite the struggles, she expressed relief at recent political realignments and the return of allied lawmakers to her party.",
-        "fr": "La sénatrice japonaise Kiyomi Tsujimoto a révélé dans une vidéo sur YouTube avoir eu recours à l'intelligence artificielle pour confier ses difficultés au cours d'une année politique particulièrement éprouvante. Derrière son image publique de femme forte, elle a admis porter un lourd fardeau émotionnel et a déclaré vouloir s'affranchir de l'IA d'ici la fin de l'année. Tsujimoto a également évoqué les critiques essuyées lors de son interpellation du ministre de la Défense Shinjiro Koizumi concernant le décès d'un soldat, ainsi que les débats sur la réduction du nombre de sièges parlementaires. Elle a salué le ralliement de nouveaux alliés politiques pour renforcer son parti en vue des prochaines échéances."
-      }
-    },
-    {
-      "term": "mariana echeverría",
-      "countries": [
-        "MX"
-      ],
-      "category": "culture",
-      "news": "https://www.tvnotas.com.mx/espectaculos-mexico/mariana-echeverria-hijo-accidente-navidad-dejo-respirar",
-      "why": {
-        "ar": "شاركت المذيعة المكسيكية ماريانا إتشيفيريا تفاصيل حادثة مرعبة كادت تؤدي لاختناق ابنها الصغير بسبب ستارة منزلية في عيد الميلاد.",
-        "en": "Mexican host Mariana Echeverría shared details of a frightening Christmas incident where her young son nearly choked.",
-        "fr": "L'animatrice mexicaine Mariana Echeverría a raconté un incident de Noël effrayant impliquant un risque d'étouffement pour son jeune fils."
-      },
-      "summary": {
-        "ar": "عاشت المذيعة والممثلة المكسيكية ماريانا إتشيفيريا لحظات رعب حقيقية خلال احتفالات أعياد الميلاد بعد تعرض ابنها الأصغر لحادث كاد أن يود بحياته. وفي مقطع فيديو نشرته عبر إنستغرام، أوضحت إتشيفيريا أنها لاحظت فجأة صمت طفلها واكتشفت التفافه حول عنقه لحبل ستارة منزلية مزدوج، مما أدى إلى توقف صوته وعجزه عن التنفس تماماً. ورغم حالة الهلع التي انتابتها، سارعت بالتدخل الفوري لإنقاذ طفلها بنفسها قبل وصول زوجها أوسكار خيمينيز للمكان. وقررت مشاركة القصة لتكون تحذيراً للآباء والأمهات الآخرين حول مخاطر الحوادث المنزلية المفاجئة للأطفال.",
-        "en": "Mexican television host and actress Mariana Echeverría recounted a harrowing Christmas experience after her young son was involved in a near-choking accident. In an emotional video shared on Instagram, Echeverría explained that she panicked upon realizing she could no longer hear her child, only to discover him with a double-wrapped curtain cord tightly bound around his neck, unable to breathe or speak. Acting swiftly without waiting for her husband Oscar Jimenez to arrive, she managed to free the boy and avert a tragedy. She later shared the terrifying ordeal publicly to warn other parents about hidden domestic hazards for young children.",
-        "fr": "L'animatrice et actrice mexicaine Mariana Echeverría a partagé le récit d'un terrible accident évité de justesse impliquant son jeune fils pendant les fêtes de Noël. Dans une vidéo publiée sur Instagram, elle a expliqué s'être précipitée après avoir réalisé que son enfant était silencieux, pour le découvrir avec le cordon d'un store enroulé autour du cou, incapable de respirer ou de parler. Malgré la panique, elle est intervenue immédiatement pour sauver son petit garçon avant l'arrivée de son mari Oscar Jimenez. Elle a choisi de rendre l'incident public afin de sensibiliser les autres parents aux dangers domestiques."
-      }
-    },
-    {
-      "term": "melissa vargas",
-      "countries": [
-        "TR"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/tr-tr/spor/other/y%C4%B1l%C4%B1n-kad%C4%B1n-voleybolcusu-melissa-vargas/ar-AA2kpABH",
-      "why": {
-        "ar": "اختيرت لاعبة الكرة الطائرة التركية ميليسا فارغاس كأفضل لاعبة كرة طائرة نسائية في العالم لعام 2026.",
-        "en": "Turkish volleyball star Melissa Vargas has been selected as the best female volleyball player in the world for 2026.",
-        "fr": "La volleyeuse turque Melissa Vargas a été désignée meilleure joueuse de volley-ball au monde pour l'année 2026."
-      },
-      "summary": {
-        "ar": "تدرّجت النجمة التركية ذات الأصول الكوبية ميليسا فارغاس إلى المركز الأول ضمن قائمة أفضل 10 لاعبات كرة طائرة في العالم لعام 2026، بحسب الاتحاد الدولي للعبة (Volleyball World). وحققت فارغاس، التي تلعب في مركز الهجوم الخلفي لنادي فنربخشه والمنتخب التركي، عاماً استثنائياً تكلل بالفوز ببطولتي أوروبا ودوري الأمم الأوروبية (VNL) مع المنتخب الوطني، إلى جانب حصولها على جائزة أفضل لاعبة (MVP) في البطولتين. وتألقت بشكل خاص خلال نهائيات دوري الأمم مسجلة رقماً قياسياً بلغ 33 نقطة في مباراة واحدة ضد البرازيل. وتصدرت بذلك قائمة متفوقة على زميلتها في المنتخب زهرا غونيش التي جاءت في المركز الثاني.",
-        "en": "Turkish national team and Fenerbahçe opposite hitter Melissa Vargas has claimed the top spot on Volleyball World's list of the best 10 female volleyball players for 2026. The international governing body highlighted her exceptional power, precision, and clutch performances during an unforgettable year that included leading Turkey to European Championship and Volleyball Nations League (VNL) titles. Vargas earned tournament MVP honors in both major competitions, notably setting a VNL Finals scoring record with 33 points against Brazil. Her achievement places her at the summit of global volleyball, ahead of fellow Turkish star Zehra Güneş in second place.",
-        "fr": "L'attaquante de l'équipe nationale turque et de Fenerbahçe, Melissa Vargas, a pris la première place du classement des 10 meilleures volleyeuses mondiales de l'année 2026 établi par Volleyball World. L'instance internationale a salué sa puissance, sa précision et sa capacité à faire la différence dans les moments clés, couronnée par des victoires au Championnat d'Europe et à la Volleyball Nations League (VNL). Vargas a été désignée MVP de ces deux compétitions majeures, marquant notamment l'histoire de la VNL avec 33 points inscrits contre le Brésil en finale. Elle devance au sommet sa compatriote Zehra Güneş, classée deuxième."
-      }
-    },
-    {
-      "term": "تركي آل الشيخ",
-      "countries": [
-        "EG"
-      ],
-      "category": "culture",
-      "news": "https://www.masrawy.com/arts/zoom/details/2026/12/27/3099902/%D8%AA%D8%B1%D9%83%D9%8A-%D8%A2%D9%84-%D8%A7%D9%84%D8%B4%D9%8A%D8%AE-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%B0%D9%83%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D9%84%D9%8A%D9%84%D8%A9-%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA-%D9%85%D9%86-%D8%AD%D9%8A%D8%A7%D8%AA%D9%86%D8%A7-%D8%A8%D9%80-%D9%85%D9%88%D8%B3%D9%85-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6",
-      "why": {
-        "ar": "أعلن المستشار تركي آل الشيخ عن تنظيم ليلة غنائية استثنائية بعنوان 'مسلسلات من حياتنا' ضمن فعاليات موسم الرياض في يناير 2027.",
-        "en": "Turki Al-Sheikh announced a special musical concert titled 'Series from Our Lives' as part of Riyadh Season in January 2027.",
-        "fr": "Turki Al-Sheikh a annoncé un concert musical exceptionnel intitulé « Des séries de nos vies » dans le cadre de la saison de Riyad en janvier 2027."
-      },
-      "summary": {
-        "ar": "كشف المستشار تركي آل الشيخ، رئيس الهيئة العامة للترفيه في السعودية، عن إقامة ليلة فنية استثنائية حملت عنوان 'مسلسلات من حياتنا' والمقرر إجراؤها يوم 2 يناير 2027 على مسرح أبو بكر سالم ضمن فعاليات موسم الرياض. تحتفي الفعالية بأشهر تترات الدراما المصرية التي ترسخت في وجدان الجمهور العربي على مدى عقود. وتجمع الأمسية نخبة من كبار الموسيقيين والفنانين المصريين، ضمّت الموسيقار عمر خيرت وعلي الحجار ومحمد ثروت ومحمد الحلو ومدحت صالح وحنان ماضي. وأوضح آل الشيخ أن هذه الفكرة كانت تراوده منذ عدة سنوات لتكريم الأعمال الفنية التي صنعت جزءاً هاماً من تاريخ الفن العربي.",
-        "en": "Turki Al-Sheikh, Chairman of Saudi Arabia's General Entertainment Authority, announced a special musical event titled 'Series from Our Lives' scheduled for January 2, 2027, at the Abu Bakr Salem stage during Riyadh Season. The concert celebrates iconic Egyptian television theme songs that have shaped the collective memory of Arab audiences for decades. The star-studded evening features renowned Egyptian musicians and singers, including Omar Khairat, Ali El Haggar, Mohamed Tharwat, Mohamed El Helw, Medhat Saleh, and Hanan Madhi. Al-Sheikh noted that the concept of bringing these legendary artists and melodies together had been on his mind for years.",
-        "fr": "Turki Al-Sheikh, président de l'Autorité générale du divertissement en Arabie saoudite, a annoncé un concert exceptionnel intitulé « Des séries de nos vies », prévu le 2 janvier 2027 sur la scène Abu Bakr Salem dans le cadre de la saison de Riyad. Cet événement célèbre les génériques de séries télévisées égyptiennes emblématiques qui ont marqué plusieurs générations de spectateurs arabes. La soirée réunira des figures majeures de la musique et du chant égyptien, parmi lesquelles le compositeur Omar Khairat, Ali El Haggar, Mohamed Tharwat, Mohamed El Helw, Medhat Saleh et Hanan Madhi. M. Al-Sheikh a souligné que ce projet de célébration de l'héritage dramatique arabe lui tenait à cœur depuis des années."
-      }
-    },
-    {
-      "term": "كتائب حزب الله العراقي",
-      "countries": [
-        "IQ"
-      ],
-      "category": "world",
-      "news": "https://www.masrawy.com/news/news_publicaffairs/details/2026/12/27/3099874/%D9%83%D8%AA%D8%A7%D8%A6%D8%A8-%D8%AD%D8%B2%D8%A8-%D8%A7%D9%84%D9%84%D9%87-%D8%AA%D8%AF%D8%B9%D9%88-%D9%84%D9%84%D8%AA%D8%B1%D9%8A%D8%AB-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%A7%D9%84%D8%B3%D9%81%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D8%BA%D8%AF%D8%A7%D8%AF",
-      "why": {
-        "ar": "دعت كتائب حزب الله العراقي عناصرها إلى التريث في استهداف السفارة الأمريكية في بغداد مع الحفاظ على الجاهزية التامة.",
-        "en": "Kata'ib Hezbollah in Iraq urged its forces to exercise restraint regarding the U.S. Embassy in Baghdad while remaining fully prepared.",
-        "fr": "Les Brigades du Hezbollah en Irak ont exhorté leurs forces à la retenue concernant l'ambassade des États-Unis à Bagdad tout en restant en état d'alerte."
-      },
-      "summary": {
-        "ar": "حثت غرفة عمليات كتائب حزب الله العراقي قواتها على التريث في تنفيذ أي عمل ضد السفارة الأمريكية في بغداد، وذلك لحين صدور توجيهات جديدة من الأمين العام للكتائب أبو حسين الحميداني، مع التأكيد على ضرورة البقاء في حالة جاهزية تامة وحذر شديد. وجاءت هذه التطورات بعد تحذيرات سابقة أصدرتها قيادات الكتائب للسكان القريبين من مقر السفارة في المنطقة الخضراء بضرورة الابتعاد عنه مسافة لا تقل عن 250 متراً. وعلى الصعيد المقابل، رفعت الحكومة العراقية حالة التأقصى الأمني القصوى ونشرت قوات إضافية ووحدات استخبارية مدعومة بغطاء جوي في شوارع العاصمة للرد الحاسم على أي خرق أمني.",
-        "en": "The operations room of Iraq's Kata'ib Hezbollah urged its fighters to exercise restraint and delay any actions targeting the U.S. Embassy in Baghdad pending new orders from Secretary-General Abu Hussein al-Hamidawi, while maintaining full operational readiness and caution. The announcement followed previous warnings from the group advising residents near the embassy compound in the heavily fortified Green Zone to stay at least 250 meters away. In response to the heightened tensions, the Iraqi government declared a maximum security alert, deploying heavily reinforced military and intelligence units across Baghdad streets backed by aerial surveillance to counter any potential security breaches.",
-        "fr": "La salle d'opérations des Brigades du Hezbollah en Irak a exhorté ses forces à surseoir à toute action contre l'ambassade des États-Unis à Bagdad dans l'attente de nouvelles directives du secrétaire général Abu Hussein al-Hamidawi, tout en maintenant un état d'alerte et de vigilance maximales. Cette décision fait suite à des avertissements préalables adressés par le groupe aux habitants résidant près de l'ambassade dans la Zone verte de s'éloigner du site. En réaction, le gouvernement irakien a relevé le niveau d'alerte de toutes les forces de sécurité et déployé des unités militaires renforcées ainsi qu'une surveillance aérienne à Bagdad pour parer à toute éventualité."
-      }
-    },
-    {
-      "term": "elizabeth hurley christmas photo",
-      "countries": [
-        "US"
-      ],
-      "category": "culture",
-      "news": "https://www.yahoo.com/entertainment/celebrity/articles/elizabeth-hurley-sizzles-nude-christmas-182831169.html",
-      "why": {
-        "ar": "أثارت الممثلة إليزابيث هيرلي موجة من الجدل والانتقادات عبر وسائل التواصل الاجتماعي بسبب نشرها صورة عيد ميلاد جريئة تكريماً لوالدها الراحل.",
-        "en": "Actress Elizabeth Hurley sparked backlash on social media by posting a risqué Christmas photo dedicated as a tribute to her late father.",
-        "fr": "L'actrice Elizabeth Hurley a suscité une vive polémique sur les réseaux sociaux en publiant une photo de Noël osée en hommage à son défunt père."
-      },
-      "summary": {
-        "ar": "عرضت الممثلة البريطانية إليزابيث هيرلي البالغة من العمر 61 عاماً نفسها لموجة من الانتقادات الحادة بعد نشرها صورة جريئة عبر حسابها على إنستغرام بمناسبة عيد الميلاد. وظهرت هيرلي في الصورة عارية تماماً وهي تقف أمام شجرة عيد الميلاد وتخفي جسدها بقطعة جورب عيد ميلاد مزينة بحرف 'E' ورسوم سانتا كلاوس. وأرفقت الممثلة الصورة بتعليق أشارت فيه إلى أن أغنية عيد الميلاد المرفقة كانت المفضلة لوالدها الراحل روي ليونارد هيرلي الذي توفي عام 1996. أثار هذا الربط بين الصورة الجريئة والذكرى الأبوية استياء العديد من المتابعين والمعلقين عبر المنصات الرقمية.",
-        "en": "British actress Elizabeth Hurley faced a wave of backlash and criticism following her holiday greeting shared on Instagram on Christmas Day. The 61-year-old posted a risqué photo of herself posing nude in front of a Christmas tree, strategically covering herself with a festive holiday stocking emblazoned with the letter 'E' and a cartoon Santa. In the caption, Hurley dedicated the post with the song 'Merry Xmas Everybody,' noting it was her late father Roy Leonard Hurley's favorite holiday song before his passing in 1996. The unusual combination of the scantily clad photo and a sentimental tribute to her father drew mixed reactions and sharp criticism from numerous online commentators.",
-        "fr": "L'actrice britannique Elizabeth Hurley a suscité de vives réactions et critiques après avoir publié une photo de vœux de Noël très osée sur Instagram. Âgée de 61 ans, elle a partagé un cliché d'elle posant nue devant un sapin de Noël, dissimulant son corps derrière une chaussette de Noël décorée de la lettre « E » et d'un père Noël. En légende, elle a indiqué que la chanson jouée était la préférée de son défunt père, Roy Leonard Hurley, décédé en 1996. Ce mélange entre une pose suggestive et un hommage paternel a provoqué l'incompréhension et de nombreuses critiques de la part des internautes."
-      }
-    },
-    {
-      "term": "will sutherland",
+      "term": "south africa national cricket team vs england cricket team",
       "countries": [
         "IN"
       ],
       "category": "sports",
-      "news": "https://www.freepressjournal.in/sports/will-sutherlands-powerful-shot-nearly-hits-umpire-leaving-him-tumbling-on-the-ground-video",
+      "news": "https://www.bbc.com/sport/cricket/live/ckg8d7m3z8nt",
       "why": {
-        "ar": "تسبب تسديدة قوية للاعب الكريكيت ويل سوثرلاند في سقوط حكم المباراة أرضاً بعد تفادي الكرة بصعوبة خلال مباراة في الدوري الأسترالي.",
-        "en": "A powerful shot by Australian cricketer Will Sutherland sent an umpire tumbling to the ground during a BBL match.",
-        "fr": "Un tir puissant du joueur de cricket australien Will Sutherland a fait chuter un arbitre au sol lors d'un match de Big Bash League."
+        "ar": "انطلق اليوم الثاني من مباراة الاختبار الثانية بين جنوب أفريقيا وإنجلترا في مدينة سنتوريون.",
+        "en": "The second day of the second Test match between South Africa and England began in Centurion.",
+        "fr": "La deuxième journée du deuxième match d'essai entre l'Afrique du Sud et l'Angleterre a débuté à Centurion."
       },
       "summary": {
-        "ar": "شهدت مباراة في منافسات الدوري الأسترالي للكريكيت لحظة مرعبة عندما سدد اللاعب ويل سوثرلاند الكرة بقوة هائلة نحو منتصف الملعب بعد رمية من أشتون آغار. ارتطمت الكرة بأصابع آغار قبل أن تندفع بسرعة فائقة باتجاه حكم المباراة الذي لم يملك سوى ثوانٍ معدودة لرد الفعل. انحنى الحكم وحاول تفادي الكرة بيديْه، لكنه فقد توازنه وسقط على العشب إلى الخلف بينما واصلت الكرة مسارها. وانهى الموقف بابتسامة متبادلة بين اللاعب والحكم الذي نهض سالماً دون تعرضه لإصابات، وسط تعليقات واسعة من المحللين على خطورة الموقف.",
-        "en": "A dramatic and frightening moment unfolded during an Australian cricket league match when Will Sutherland struck a powerful straight hit back down the pitch. Following a delivery by Ashton Agar, Sutherland smashed the ball at tremendous speed toward the umpire, who had mere seconds to react after it deflected slightly off Agar's fingers. The official scrambled for safety, crouching and throwing his hands up before losing his balance and tumbling backward onto the grass. Fortunately, the umpire quickly got back to his feet unharmed and shared a smile with the players, while commentators and fans marveled at how closely the ball missed a direct impact.",
-        "fr": "Un moment pour le moins tendu s'est produit lors d'un match de cricket en Australie lorsqu'une frappe puissante du joueur Will Sutherland a contraint l'arbitre à une esquive d'urgence. Après un lancer d'Ashton Agar, Sutherland a renvoyé la balle en direction du milieu du terrain à une vitesse fulgurante. La balle a frôlé les doigts d'Agar avant de foncer sur l'officiel, qui s'est accroupi en catastrophe avant de perdre l'équilibre et de basculer sur la pelouse. L'arbitre s'est heureusement relevé indemne, esquissant un sourire partagé par les joueurs, tandis que la séquence faisait largement réagir les commentateurs sportifs."
+        "ar": "تستمر مباراة الاختبار الثانية بين جنوب أفريقيا وإنجلترا في ملعب سوبر سبورت بارك بسنتوريون. خلال اليوم الثاني من اللعب، برز الأداء القوي لجوردان كوكس كحارس مرمى لإنجلترا، مما عزز مكانته في الفريق الوطني. تعد هذه السلسلة جزءاً من جولة إنجلترا في جنوب أفريقيا لموسم 2026/2027. يتابع المشجعون التحديثات المباشرة بينما يتنافس الفريقان على الهيمنة في أطول صيغة للعبة الكريكيت.",
+        "en": "The second Test match between South Africa and England is underway at SuperSport Park in Centurion. During the second day of play, Jordan Cox stood out for his performance as England's wicketkeeper, solidifying his position in the national team. The series is part of England's tour of South Africa for the 2026/27 season. Fans are following live updates as both teams battle for dominance in the longest format of the game.",
+        "fr": "Le deuxième match d'essai entre l'Afrique du Sud et l'Angleterre se déroule au SuperSport Park de Centurion. Lors de la deuxième journée, Jordan Cox s'est distingué par sa performance en tant que gardien de guichet de l'Angleterre, consolidant sa place en équipe nationale. La série fait partie de la tournée de l'Angleterre en Afrique du Sud pour la saison 2026/27. Les supporters suivent les mises à jour en direct alors que les deux équipes luttent pour la domination dans ce format long."
       }
     },
     {
-      "term": "frank ocean",
+      "term": "naman dhir",
       "countries": [
-        "US",
-        "DE"
-      ],
-      "category": "culture",
-      "news": "https://www.news.com.au/entertainment/music/frank-ocean-posts-cryptic-message-as-rumours-explode/news-story/75071b35051c863299f4bdd5b2a19ddd",
-      "why": {
-        "ar": "نشر المغني الأمريكي المعزول فرانك أوشن رسالة غامضة عبر وسائل التواصل الاجتماعي وسط شائعات عن عمل فني جديد.",
-        "en": "Reclusive American musician Frank Ocean posted a cryptic message on social media amid ongoing rumors of new music.",
-        "fr": "Le musicien américain discret Frank Ocean a publié un message énigmatique sur les réseaux sociaux au milieu de rumeurs persistantes."
-      },
-      "summary": {
-        "ar": "نشر المغني الأمريكي المعروف بقلة ظهوره، فرانك أوشن، مقطع فيديو ورسالة غامضة على وسائل التواصل الاجتماعي، مما أثار تكهنك واسعة باحتمال عودته لإصدار أعمال موسيقية جديدة. وتضمن الفيديو الذي شاركه المغني البالغ من العمر 38 عاماً لقطات له وهو يغني على أنغام جيتار صوتي أثناء القيادة، مصحوباً بتعليق نصي مليء بالعبارات المبهمة حول أعياد الميلاد. وتأتي هذه الخطوة المفاجئة في أعقاب تزايد الشائعات مؤخراً حول قرب إطلاق ألبومه الأول منذ عام 2016 الذي أصدر فيه ألبومه الشهير 'بلوند'، رغم عدم صدور تأكيد رسمي من الفنان.",
-        "en": "Renowned and reclusive American musician Frank Ocean sparked a fresh wave of speculation regarding his long-awaited return by posting a surprising and cryptic message online. The 38-year-old artist shared a video of himself singing over a soft acoustic guitar while driving, accompanied by rambling and mysterious text referencing the holidays. This unexpected social media activity follows growing rumors that Ocean might finally be preparing to release a follow-up to his critically acclaimed 2016 album, Blonde, though fans continue to await official confirmation from the artist.",
-        "fr": "Le musicien américain Frank Ocean, connu pour sa discrétion, a alimenté les spéculations sur un éventuel retour en publiant un message énigmatique sur les réseaux sociaux. L'artiste de 38 ans a partagé une vidéo le montrant en train de chanter sur fond de guitare acoustique tout en conduisant, assortie d'une légende textuelle mystérieuse faisant référence aux fêtes de fin d'année. Cette publication inattendue intervient alors que les rumeurs s'intensifient quant à la sortie potentielle d'un nouvel album, le premier depuis son opus à succès 'Blonde' paru en 2016."
-      }
-    },
-    {
-      "term": "modena - palermo",
-      "countries": [
-        "IT"
+        "IN"
       ],
       "category": "sports",
-      "news": "https://www.msn.com/it-it/notizie/other/modena-palermo-le-formazioni-ufficiali-belotti-e-ambrosino-sfidano-pohjanpalo-e-johnsen/ar-AA2kph6J",
+      "news": "https://sports.ndtv.com/cricket/india-sport-in-2026-teenage-sensations-who-owned-the-global-stage-12510018",
       "why": {
-        "ar": "تتجه أنظار عشاق كرة القدم الإيطالية نحو قمة الدوري الدرجة الثانية بين مودينا وباليرمو لصدارة الترتيب.",
-        "en": "Italian Serie B leaders Palermo face second-placed Modena in a top-of-the-table clash.",
-        "fr": "Le leader de la Serie B italienne, Palerme, affronte son dauphin Modène dans un choc au sommet pour la première place."
+        "ar": "ساهم نامان دير في تسجيل الهند لعدد كبير من الركضات في المباراة الثالثة ضد سريلانكا.",
+        "en": "Naman Dhir contributed to India's high-scoring innings in the third T20I against Sri Lanka.",
+        "fr": "Naman Dhir a contribué à la manche à score élevé de l'Inde lors du troisième T20I contre le Sri Lanka."
       },
       "summary": {
-        "ar": "تشهد الجولة التاسعة عشرة من الدوري الإيطالي الدرجة الثانية مواجهة قمة من العيار الثقيل على ملعب براليا، حيث يلتقي باليرمو متصدر الترتيب برصيد 41 نقطة مع مودينا صاحب المركز الثاني برصيد 39 نقطة. وتكتسي المباراة أهمية بالغة كون الفائز فيها سيعتلي صدارة جدول الترتيب وينتزع لقب 'بطل الشتاء الرمزي'. ودخل الفريقان اللقاء بتشكيلتين أساسيتين قويتين، حيث يعتمد مودينا على المهاجم بيلوتي ومساندة خط الوسط بقيادة بياكو وبوزاناي، بينما يقود الهجوم الباليرمي المهاجم Pohjanpalo بتعزيز من رانوكيا وجونسن تحت قيادة المدرب فيليبو إنزاغي.",
-        "en": "The nineteenth round of the Italian Serie B features a high-stakes top-of-the-table clash at the Braglia stadium between league leaders Palermo, holding 41 points, and second-placed Modena with 39 points. At stake in this marquee lunchtime fixture is the outright summit of the standings and the honorary 'Winter Champion' title. Both clubs released strong official starting lineups, with Modena deploying Belotti upfront alongside midfielders Bianco and Bozhanaj under manager Daniele Galloppa, while Palermo counters with an attacking formation featuring Pohjanpalo and Johnsen managed by Filippo Inzaghi.",
-        "fr": "La dix-neuvième journée de Serie B italienne propose un choc au sommet très attendu au stade Braglia entre le leader Palerme (41 points) et son dauphin Modène (39 points). En jeu lors de cette rencontre de haut de tableau : la première place du classement et le titre honorifique de champion d'hiver. Les deux équipes ont dévoilé des compositions de premier plan, Modène s'appuyant sur Belotti en attaque et un milieu orchestré par Bianco, tandis que Palerme aligne un onze offensif mené par Pohjanpalo et entraîné par Filippo Inzaghi."
+        "ar": "يعد نامان دير أحد المواهب الصاعدة التي برزت خلال موسم الكريكيت الهندي لعام 2026. في المباراة الثالثة ضد سريلانكا، انضم دير إلى شيفام دوبي لوضع اللمسات الأخيرة على أداء هجومي قوي للهند. تأتي هذه المباراة كجزء من اتجاه أوسع في عام 2026 حيث احتل الرياضيون الشباب مركز الصدارة في الرياضة الهندية. ساعدت مساهمة دير في دفع الهند لتسجيل إجمالي نقاط تجاوز 250 ركضة.",
+        "en": "Naman Dhir is one of the emerging talents highlighted during India's 2026 cricket season. In the third T20I against Sri Lanka, Dhir joined Shivam Dube to provide the finishing touches to a powerful Indian batting performance. This match is part of a broader trend in 2026 where teenage and young athletes have taken center stage in Indian sports. Dhir's contribution helped propel India to a formidable total of over 250 runs.",
+        "fr": "Naman Dhir est l'un des talents émergents mis en avant lors de la saison de cricket 2026 en Inde. Lors du troisième T20I contre le Sri Lanka, Dhir s'est joint à Shivam Dube pour apporter la touche finale à une puissante performance indienne à la batte. Ce match s'inscrit dans une tendance plus large en 2026, où les jeunes athlètes occupent le devant de la scène sportive indienne. La contribution de Dhir a aidé l'Inde à atteindre un total impressionnant de plus de 250 points."
       }
     },
     {
-      "term": "krimiserie",
+      "term": "バーチャル高校野球",
+      "countries": [
+        "JP"
+      ],
+      "category": "sports",
+      "news": "https://www.daily.co.jp/general/2026/12/27/0021178434.shtml",
+      "why": {
+        "ar": "احتلت مارين هوندا وشوما أونو المركز الرابع في أول مسابقة رقص على الجليد لهما في بطولة اليابان.",
+        "en": "Marin Honda and Shoma Uno finished fourth in their first ice dance competition at the All-Japan Championships.",
+        "fr": "Marin Honda et Shoma Uno ont terminé quatrièmes de leur première compétition de danse sur glace aux championnats du Japon."
+      },
+      "summary": {
+        "ar": "شارك الثنائي الشهير مارين هوندا وشوما أونو في منافسات الرقص على الجليد ببطولة اليابان الوطنية. حققا مجموع نقاط بلغ 146.61، ليحتلا المركز الرابع في الترتيب العام. أظهر أداؤهما في الرقص الحر تحسناً ملحوظاً عن مشاركتهما السابقة في بطولة شرق اليابان. بعد انتهاء الحدث، أعربت هوندا عن امتنانها لمجهود أونو وتفانيه طوال فترة التدريب والاستعداد.",
+        "en": "Popular figure skating duo Marin Honda and Shoma Uno competed in the ice dance event at the All-Japan Championships. They achieved a total score of 146.61 points, finishing in fourth place overall. Their performance in the free dance showed significant improvement over their previous outing at the East Japan Championships. After the event, Honda expressed gratitude for Uno's effort and dedication during their intensive training period.",
+        "fr": "Le célèbre duo de patinage artistique Marin Honda et Shoma Uno a participé à l'épreuve de danse sur glace aux championnats du Japon. Ils ont obtenu un score total de 146,61 points, terminant à la quatrième place du classement général. Leur performance lors de la danse libre a montré une nette amélioration par rapport à leur sortie précédente. Après l'événement, Honda a exprimé sa gratitude pour les efforts et le dévouement d'Uno tout au long de leur entraînement."
+      }
+    },
+    {
+      "term": "futbol",
+      "countries": [
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://www.sozcu.com.tr/fenerbahce-de-flas-ayrilik-mert-hakan-yandas-la-yollar-ayrildi-p394117",
+      "why": {
+        "ar": "أعلن نادي فنربخشة رسمياً فسخ عقد قائده ميرت هاكان يانداش بالتراضي بين الطرفين.",
+        "en": "Fenerbahçe officially announced the termination of captain Mert Hakan Yandaş's contract by mutual agreement.",
+        "fr": "Fenerbahçe a officiellement annoncé la résiliation du contrat du capitaine Mert Hakan Yandaş d'un commun accord."
+      },
+      "summary": {
+        "ar": "أعلن نادي فنربخشة التركي رحيل ميرت هاكان يانداش، الذي كان مع الفريق منذ موسم 2020-2021. ذكر النادي أن العقد فُسخ بالتراضي، ووجه الشكر ليانداش على خدماته وقيادته للفريق بصفته قائداً. نشر يانداش بياناً عبر وسائل التواصل الاجتماعي أعرب فيه عن وداعه العاطفي للجماهير والنادي الذي اعتبره عائلته. من المتوقع الآن أن يبحث اللاعب عن فرص جديدة في مسيرته الاحترافية بعد فترة ناجحة في إسطنبول.",
+        "en": "Turkish football club Fenerbahçe announced the departure of Mert Hakan Yandaş, who had been with the team since the 2020-2021 season. The club stated that the contract was terminated by mutual consent and thanked Yandaş for his service and leadership as captain. Yandaş released a social media statement expressing his emotional farewell to the fans and the club he considered family. He is now expected to pursue new opportunities in his career following his successful tenure in Istanbul.",
+        "fr": "Le club de football turc Fenerbahçe a annoncé le départ de Mert Hakan Yandaş, présent au club depuis la saison 2020-2021. Le club a précisé que le contrat a été résilié d'un commun accord et a remercié Yandaş pour ses services et son leadership. Yandaş a publié un message sur les réseaux sociaux pour faire ses adieux aux supporters et au club qu'il considère comme sa famille. Il devrait désormais chercher de nouvelles opportunités pour la suite de sa carrière."
+      }
+    },
+    {
+      "term": "vodafone data breach",
+      "countries": [
+        "GB"
+      ],
+      "category": "business",
+      "news": "https://www.thetimes.com/business/companies-markets/article/vodafone-cyberattack-hack-uk-customer-data-accessed-sdkd3cpqx",
+      "why": {
+        "ar": "تعرضت شركة فودافون لهجوم إلكتروني أدى إلى سرقة معلومات العملاء وتفاصيل بنكية قبل أيام من عيد الميلاد.",
+        "en": "Vodafone was hit by a cyberattack resulting in the theft of customer information and bank details days before Christmas.",
+        "fr": "Vodafone a été frappé par une cyberattaque entraînant le vol d'informations clients et de coordonnées bancaires quelques jours avant Noël."
+      },
+      "summary": {
+        "ar": "أكدت شركة فودافون وقوع اختراق أمني كبير قبل عطلة عيد الميلاد مباشرة. تمكن المتسللون من سرقة بيانات حساسة للعملاء، بما في ذلك المعلومات الشخصية والتفاصيل البنكية. أثار الحادث مخاوف جدية بشأن أمن البيانات وحماية معلومات المستهلك خلال فترات العطلات التي تشهد نشاطاً مكثفاً. تجري فودافون حالياً تحقيقات لتحديد مدى الاختراق وتعمل على تخفيف الأثر على المستخدمين المتضررين.",
+        "en": "Vodafone has confirmed a significant security breach that occurred just days before the Christmas holiday. Hackers managed to steal sensitive customer data, including personal information and banking details. The incident has raised serious concerns about data security and the protection of consumer information during high-traffic holiday periods. Vodafone is currently investigating the full extent of the breach and working to mitigate the impact on affected users.",
+        "fr": "Vodafone a confirmé une importante faille de sécurité survenue quelques jours avant les fêtes de Noël. Des pirates ont réussi à dérober des données clients sensibles, notamment des informations personnelles et bancaires. L'incident soulève de graves inquiétudes quant à la sécurité des données et à la protection des consommateurs en période de fêtes. Vodafone enquête actuellement sur l'ampleur de la faille et s'efforce d'en atténuer l'impact pour les utilisateurs concernés."
+      }
+    },
+    {
+      "term": "tempo rj",
+      "countries": [
+        "BR"
+      ],
+      "category": "world",
+      "news": "https://noticias.uol.com.br/cotidiano/ultimas-noticias/2026/12/26/rio-4-dia-calor-nivel-5-41c-falta-de-luz.ghtm",
+      "why": {
+        "ar": "سجلت ريو دي جانيرو رابع يوم على التوالي من الحرارة الشديدة مع انقطاع واسع في التيار الكهربائي.",
+        "en": "Rio de Janeiro recorded its fourth consecutive day of extreme heat with widespread power outages.",
+        "fr": "Rio de Janeiro a enregistré son quatrième jour consécutif de chaleur extrême avec de vastes coupures de courant."
+      },
+      "summary": {
+        "ar": "تجتاح موجة حر شديدة مدينة ريو دي جانيرو، حيث بقيت المدينة تحت إنذار حراري من المستوى الخامس لمدة أربعة أيام. وصلت درجات الحرارة إلى 41 درجة مئوية، بينما بلغت الحرارة المحسوسة في بعض المناطق 46 درجة مئوية. تفاقمت الأزمة بسبب انقطاع التيار الكهربائي لفترات طويلة، مما ترك السكان دون تكييف هواء أو مضخات مياه. أصدر المعهد الوطني للأرصاد الجوية تنبيهاً أحمر للمنطقة مع توقع استمرار هذه الظروف القاسية.",
+        "en": "A severe heatwave has gripped Rio de Janeiro, with the city remaining at a \"level 5\" heat alert for four consecutive days. Temperatures reached 41°C, while thermal sensations in some areas like Tijuca peaked at 46°C. The crisis is compounded by prolonged power outages in several neighborhoods, leaving residents without air conditioning or functioning water pumps. The National Institute of Meteorology has issued a red alert as the extreme weather is expected to persist.",
+        "fr": "Une grave vague de chaleur frappe Rio de Janeiro, la ville restant en alerte thermique de niveau 5 pour le quatrième jour consécutif. Les températures ont atteint 41°C, avec un ressenti thermique grimpant jusqu'à 46°C dans certains quartiers. La crise est aggravée par des coupures de courant prolongées, privant les habitants de climatisation et d'eau. L'Institut national de météorologie a émis une alerte rouge, les conditions extrêmes devant persister dans la région."
+      }
+    },
+    {
+      "term": "gelsenkirchen news",
       "countries": [
         "DE"
       ],
-      "category": "culture",
-      "news": "https://www.msn.com/de-de/nachrichten/other/das-ist-die-beste-krimiserie-des-jahres-aber-viele-haben-sie-komplett-%C3%BCbersehen/ar-AA2kpycE",
+      "category": "world",
+      "news": "https://www1.wdr.de/nrw/ruhrgebiet/gelsenkirchen/schlaegerei-hochzeitsfeier-eventhalle-gelsenkirchen-polizei-100.html",
       "why": {
-        "ar": "تحقق سلسلة الجرائم التلفزيونية الأمريكية الجديدة 'Furious' نجاحاً نقدياً كبيراً رغم عرضها الهادئ ضمن زحام الإنتاجات.",
-        "en": "The new American crime thriller series 'Furious' is achieving critical acclaim despite flying somewhat under the radar.",
-        "fr": "La nouvelle série policière américaine « Furious » rencontre un grand succès critique malgré une diffusion plus discrète."
+        "ar": "اندلعت مشاجرة جماعية شارك فيها حوالي 100 شخص خلال حفل زفاف في مدينة غيلسنكيرشن الألمانية.",
+        "en": "A massive brawl involving up to 100 people broke out during a wedding celebration in Gelsenkirchen, Germany.",
+        "fr": "Une bagarre massive impliquant jusqu'à 100 personnes a éclaté lors d'un mariage à Gelsenkirchen, en Allemagne."
       },
       "summary": {
-        "ar": "شهدت دراما الجريمة والتشويق هذا العام تنوعاً واسعاً مع صدور عدة أعمال بارزة على منصات البث الرقمي، إلا أن المسلسل القصير 'Furious' المكون من ثماني حلقات برز كواحد من أبرز الترشيحات النقدية. العمل من تأليف إليزابيث ميريويذر ويعرض على منصة ديزني بلس، حيث تدور أحداثه حول محعبة مكتب التحقيقات الفدرالي السابقة أليس بلاك التي تلعب دورها إيمي روسوم، وهي تتعقب قاتلة متسلسلة تدعى كاترين وتجسد شخصيتها لولا بيتيغرو. وقد حظي المسلسل بإشادة نقدية واسعة وصلت إلى نسبة رضا بلغت 98 بالمئة على منصة روتن توميتوز بفضل حبكته غير التقليدية.",
-        "en": "Amid a crowded landscape of crime and thriller series released across streaming platforms, the eight-part Hulu production 'Furious' has emerged as a major critical standout. Created by Elizabeth Meriwether and available internationally on Disney+, the drama follows former police officer turned FBI agent Alice Black, played by Emmy Rossum, as she tracks down a cunning serial killer named Catherine, portrayed by Lola Petticrew. The unique cat-and-mouse dynamic and unconventional execution have earned the series a remarkable 98 percent approval rating on Rotten Tomatoes, establishing it as one of the genre's hidden gems.",
-        "fr": "Au milieu d'une offre riche en séries policières et à suspense sur les plateformes de streaming, la production en huit épisodes « Furious » s'impose comme une surprise saluée par la critique. Créée par Elizabeth Meriwether et diffusée sur Disney+, la série met en scène l'ancienne policière devenue agente du FBI Alice Black, incarnée par Emmy Rossum, sur les traces d'une tueuse en série redoutable jouée par Lola Petticrew. Portée par un jeu du chat et de la souris original, la fiction a décroché un taux d'approbation de 98 % sur Rotten Tomatoes."
+        "ar": "استدعيت الشرطة في غيلسنكيرشن إلى قاعة احتفالات بعد تحول حفل زفاف إلى مشاجرة عنيفة. تورط ما بين 50 إلى 100 شخص من أصل 500 ضيف في مواجهة جسدية أدت إلى وقوع إصابات متعددة. نشرت السلطات عدداً كبيراً من الضباط لفض النزاع وإخلاء المكان. تم احتجاز شخصين لفترة وجيزة لتحديد هويتهما، وبدأت إجراءات جنائية بتهمة إلحاق أضرار بالممتلكات والاعتداء.",
+        "en": "Police in Gelsenkirchen were called to an event hall after a wedding party turned violent during the Christmas period. Approximately 50 to 100 individuals out of 500 guests were involved in a physical confrontation that resulted in multiple injuries. Authorities deployed a large number of officers to break up the fight and clear the venue. Two individuals were briefly detained for identification purposes, and several criminal proceedings have been initiated for property damage and assault.",
+        "fr": "La police de Gelsenkirchen a été appelée dans une salle de réception après qu'une fête de mariage a tourné à la violence. Environ 50 à 100 personnes parmi les 500 invités ont été impliquées dans une confrontation physique faisant plusieurs blessés. Les autorités ont déployé un grand nombre d'agents pour mettre fin à la bagarre et évacuer les lieux. Deux individus ont été brièvement détenus pour identification, et plusieurs procédures pénales ont été lancées pour dommages matériels et agression."
       }
     },
     {
-      "term": "nvidia stocks",
-      "countries": [
-        "US"
-      ],
-      "category": "business",
-      "news": "https://www.msn.com/en-us/money/top-stocks/nvidia-stock-has-a-history-of-big-january-price-swings-here-s-what-to-expect-for-2027/ar-AA2kpKPV",
-      "why": {
-        "ar": "تشير البيانات التاريخية لأسعار أسهم شركة إنفيديا إلى احتمالية شهد تداولات متقلبة مع بداية شهر يناير.",
-        "en": "Historical data for Nvidia stock points toward potential price volatility as the market enters January.",
-        "fr": "Les données historiques des actions de Nvidia laissent présager une volatilité des cours à l'approche du mois de janvier."
-      },
-      "summary": {
-        "ar": "تستعد أسهم شركة التكنولوجيا الأمريكية العملاقة 'إنفيديا' لدخول شهر يناير بتوقعات تشير إلى احتمال تباين الأسعار وحدوث تقلبات في التداولات بناءً على الأداء التاريخي للشركة بين عامي 2021 و2026. وخلال هذه الفترة، بلغ متوسط العائد الشهري لشهر يناير نحو 5.4 بالمئة، متضمناً مكاسب قوية سابقة بنسبة 34 بالمئة في يناير 2023 وانخفاضاً بنسبة 16.8 بالمئة في يناير 2022. ومع نهاية العام، يترقب المستثمرون اتخاذ قرارات الشراء أو البيع في ظل استمرار التساؤلات حول التطورات الإدارية وتحقيقات السوق المؤثرة على السهم.",
-        "en": "Shares of American tech giant Nvidia are heading into January with analysts anticipating potential trading volatility based on the stock's historical performance patterns between 2021 and 2026. During this five-year window, Nvidia's January stock price recorded an average monthly return of 5.4 percent, masking significant swings such as a nearly 34 percent surge in January 2023 and an approximate 16.8 percent drop in January 2022. As the year draws to a close, investors weigh holding versus selling positions amid lingering uncertainties regarding leadership changes and ongoing market developments.",
-        "fr": "L'action du géant technologique américain Nvidia aborde le mois de janvier dans un contexte d'anticipation de volatilité boursière, reflétant les tendances observées historiquement entre 2021 et 2026. Sur cette période, le rendement mensuel moyen de l'action en janvier s'établit à 5,4 %, contrastant avec des variations importantes telles qu'une hausse de 34 % en janvier 2023 et un repli d'environ 16,8 % en janvier 2022. Alors que l'année s'achève, les investisseurs évaluent leurs stratégies d'achat ou de vente face aux interrogations persistantes entourant la direction de l'entreprise et les enquêtes de marché."
-      }
-    },
-    {
-      "term": "sll",
+      "term": "한경",
       "countries": [
         "KR"
       ],
-      "category": "sports",
-      "news": "https://www.osen.co.kr/article/G1112928759",
+      "category": "business",
+      "news": "https://www.hankyung.com/article/202612273876i",
       "why": {
-        "ar": "انطلقت منافسات نهائيات بطولة 'SLL WINTER' الإلكترونية وسط أجواء حماسية وتنافس كبير بين الفرق المشاركة.",
-        "en": "The finals of the 'SLL WINTER' esports tournament kicked off with intense competition and high excitement.",
-        "fr": "La finale du tournoi d'esport « SLL WINTER » a débuté dans une ambiance électrique et très compétitive."
+        "ar": "حدد محللو وول ستريت الاستثمار في الذكاء الاصطناعي كمحرك رئيسي لنمو سوق الأسهم في العام المقبل.",
+        "en": "Wall Street analysts identified AI investment as the primary driver for stock market growth in the coming year.",
+        "fr": "Les analystes de Wall Street ont identifié l'investissement dans l'IA comme le principal moteur de la bourse pour l'année à venir."
       },
       "summary": {
-        "ar": "افتتحت منافسات نهائيات بطولة '2026 SLL WINTER' للألعاب الإلكترونية في كوريا الجنوبية وسط أجواء جماهيرية حماسية ساهمت في إذابة برودة الطقس وثلج الشتاء. وشهدت مواجهة الافتتاح تفوق فريق 'Gyo-Tom-Sago' الذي تمكن من حسم الجولة الأولى لصالحه متفوقاً على منافسه فريق 'Nak-Guri-Bang-Bum-Dae' في مستهل مشوار حاسم نحو لقب البطولة. وتبادل الفريقان التصريحات التنافسية الساخنة قبل انطلاق المواجهة الختامية التي تجمع أفضل المواهب والفرق ضمن هذا الحدث الرياضي الإلكتروني البارز.",
-        "en": "The grand finals of the '2026 SLL WINTER' esports tournament kicked off in South Korea, drawing enthusiastic crowds and generating intense excitement despite freezing winter weather outside. In the opening match of the series, the 'Gyo-Tom-Sago' squad secured an early advantage by capturing the first set against the 'Nak-Guri-Bang-Bum-Dae' team. Both finalist rosters exchanged lighthearted yet competitive banter ahead of the decisive showdown, highlighting the strong fandom and entertainment value surrounding the long-running esports event.",
-        "fr": "La grande finale du tournoi d'esport « 2026 SLL WINTER » a débuté en Corée du Sud devant un public passionné et dans une ambiance électrique malgré le froid hivernal. Dès la première manche de l'affrontement, l'équipe « Gyo-Tom-Sago » a pris un départ idéal en s'imposant face à son adversaire « Nak-Guri-Bang-Bum-Dae ». Les deux finalistes se sont livrés des duels verbaux teintés d'humour avant le coup d'envoi, illustrant la popularité et la ferveur entourant cet événement majeur de la scène compétitive."
+        "ar": "يتوقع الخبراء الماليون أن تستمر الاستثمارات في الذكاء الاصطناعي في قيادة اتجاهات السوق خلال عام 2027. تشير التقارير إلى أن وول ستريت تركز على أسهم محددة مهيأة للربح بغض النظر عن زيادة الإنفاق على الذكاء الاصطناعي أو استقراره. يأتي هذا التطلع وسط نقاش أوسع حول دور الذكاء الاصطناعي في تشكيل المشاهد الاقتصادية واستراتيجيات الاستثمار. يُنصح المستثمرون بالبحث عن الأسهم المهيمنة التي توفر الاستقرار في هذا القطاع التكنولوجي المتطور.",
+        "en": "Financial experts and analysts are projecting that investments in Artificial Intelligence will continue to lead market trends in 2027. According to reports, Wall Street is focusing on specific stocks that are poised to profit regardless of whether AI spending increases or stabilizes. This outlook comes amid a broader discussion on the role of AI in shaping economic landscapes and investment strategies. Investors are being advised to look for dominant stocks that provide stability in this evolving tech sector.",
+        "fr": "Les experts financiers prévoient que les investissements dans l'intelligence artificielle continueront de dominer les tendances du marché en 2027. Selon les rapports, Wall Street se concentre sur des actions spécifiques prêtes à profiter de l'IA, que les dépenses augmentent ou se stabilisent. Cette perspective s'inscrit dans un débat plus large sur le rôle de l'IA dans le paysage économique. Il est conseillé aux investisseurs de rechercher des valeurs dominantes offrant une stabilité dans ce secteur technologique en pleine mutation."
+      }
+    },
+    {
+      "term": "game pass",
+      "countries": [
+        "MX"
+      ],
+      "category": "tech",
+      "news": "https://www.purexbox.com/news/2026/12/reminder-eight-games-disappear-from-xbox-game-pass-at-the-end-of-the-year",
+      "why": {
+        "ar": "ستقوم خدمة Xbox Game Pass بإزالة ثماني ألعاب في نهاية العام تزامناً مع تحقيق إيطالي في الخدمة.",
+        "en": "Xbox Game Pass will remove eight games at the end of the year as Italy opens an investigation into the service.",
+        "fr": "Le Xbox Game Pass supprimera huit jeux à la fin de l'année alors que l'Italie ouvre une enquête sur le service."
+      },
+      "summary": {
+        "ar": "من المقرر أن تفقد خدمة Xbox Game Pass ثمانية ألقاب في 31 ديسمبر، بما في ذلك لعبة Arkheron التي ستغلق خوادمها أيضاً. في الوقت نفسه، أطلقت السلطات الإيطالية تحقيقاً مع شركة مايكروسوفت بشأن ممارسات خدمة Game Pass والألعاب السحابية. تعتبر عمليات المغادرة في نهاية العام إجراءً قياسياً للخدمة، على الرغم من أن إجمالي الألعاب المغادرة في ديسمبر وصل إلى ثلاث عشرة لعبة. أعلنت مايكروسوفت بالفعل عن مجموعة من الإضافات الجديدة المجدولة لأوائل عام 2027.",
+        "en": "Xbox Game Pass is set to lose eight titles on December 31, including the game Arkheron, which is also shutting down its servers. Simultaneously, Italian authorities have launched an investigation into Microsoft regarding its Game Pass and cloud gaming practices. The end-of-year departures are a standard procedure for the subscription service, although the total number of games leaving in December reached thirteen. Microsoft has already teased a lineup of new additions scheduled for early 2027.",
+        "fr": "Le Xbox Game Pass s'apprête à perdre huit titres le 31 décembre, dont le jeu Arkheron, qui fermera également ses serveurs. Parallèlement, les autorités italiennes ont lancé une enquête sur Microsoft concernant ses pratiques liées au Game Pass et au cloud gaming. Ces départs de fin d'année sont une procédure standard pour le service, bien que le nombre total de jeux sortants en décembre ait atteint treize. Microsoft a déjà annoncé une liste de nouveaux ajouts prévus pour début 2027."
+      }
+    },
+    {
+      "term": "tilak varma",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "http://www.cricbuzz.com/cricket-videos/226305/if-everything-goes-well-i-will-play-the-odi-world-cup-tilak-varma",
+      "why": {
+        "ar": "أعرب تيلاك فارما عن طموحه في المشاركة في كأس العالم المقبلة بعد أدائه القوي في سلسلة T20.",
+        "en": "Tilak Varma expressed his ambition to play in the next ODI World Cup following strong performances in the T20 series.",
+        "fr": "Tilak Varma a exprimé son ambition de participer à la prochaine Coupe du monde d'ODI suite à ses performances en T20."
+      },
+      "summary": {
+        "ar": "وضع لاعب الكريكيت الهندي تيلاك فارما نصب عينيه المشاركة في كأس العالم 2027 بعد تقديمه أداءً لافتاً في سلسلة T20I ضد سريلانكا. خلال المباراة الثالثة في بوني، سجل فارما خمسين ركضة حاسمة قبل خروجه. بعث أداؤه برسالة واضحة للمسؤولين حول استعداده للقيام بأدوار أكبر في المنتخب الوطني. أكد فارما أنه يعمل بجد لضمان وجوده ضمن التشكيلة التي ستشارك في البطولات الكبرى القادمة.",
+        "en": "Indian cricketer Tilak Varma has set his sights on the 2027 ODI World Cup after showing impressive form in the current T20I series against Sri Lanka. During the third T20I in Pune, Varma scored a crucial fifty before being dismissed. His performance has sent a clear message to selectors about his readiness for larger roles in the national team. Varma emphasized that he is working hard to ensure he is part of the squad for upcoming major tournaments.",
+        "fr": "Le joueur de cricket indien Tilak Varma vise la Coupe du monde d'ODI 2027 après avoir affiché une forme impressionnante lors de la série T20I contre le Sri Lanka. Lors du troisième T20I à Pune, Varma a marqué cinquante points cruciaux avant d'être éliminé. Sa performance a envoyé un message clair aux sélectionneurs sur sa capacité à assumer des rôles plus importants. Varma a souligné qu'il travaillait dur pour s'assurer une place dans l'équipe pour les tournois majeurs à venir."
+      }
+    },
+    {
+      "term": "shivam dube",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.cricketnmore.com/cricket-news/3rd-t20i-as-an-all-rounder-my-job-is-to-concede-as-few-runs-as-possible-says-dube-on-bowling-ambitions-211241",
+      "why": {
+        "ar": "أكد اللاعب شيفام دوبي على هدفه في تقليل الركضات التي يستقبلها أثناء البولينغ في سلسلة T20 ضد سريلانكا.",
+        "en": "All-rounder Shivam Dube emphasized his goal to minimize runs conceded while bowling in the T20I series against Sri Lanka.",
+        "fr": "L'all-rounder Shivam Dube a souligné son objectif de minimiser les points concédés lors du lancer contre le Sri Lanka."
+      },
+      "summary": {
+        "ar": "تحدث شيفام دوبي عن دوره كلاعب شامل خلال سلسلة T20 الهندية ضد سريلانكا. بعد مباراة بوني، صرح بأن تركيزه الأساسي عند البولينغ هو الحفاظ على انخفاض معدل تسجيل الفريق الخصم. لعب دوبي دوراً رئيسياً في الأشواط الأخيرة للهند، مما ساعد الفريق على الوصول إلى مجموع 259 نقطة. تظل مساهمته المزدوجة بالمضرب والكرة عنصراً حيوياً في استراتيجية الفريق لموسم 2026.",
+        "en": "Shivam Dube has been vocal about his role as an all-rounder during India's T20I series against Sri Lanka. Following the match in Pune, he stated that his primary focus when bowling is to keep the opponent's scoring rate low. Dube played a key role in the final overs of the Indian innings, helping the team reach a score of 259. His dual contribution with both bat and ball remains a vital component of the team's strategy in the 2026 season.",
+        "fr": "Shivam Dube s'est exprimé sur son rôle de joueur complet lors de la série T20I de l'Inde contre le Sri Lanka. Après le match à Pune, il a déclaré que sa priorité au lancer est de limiter le score de l'adversaire. Dube a joué un rôle clé dans les dernières manches de l'Inde, aidant l'équipe à atteindre un score de 259. Sa double contribution à la batte et au lancer reste un élément vital de la stratégie de l'équipe pour la saison 2026."
+      }
+    },
+    {
+      "term": "joão pedro",
+      "countries": [
+        "DE",
+        "ID",
+        "NG"
+      ],
+      "category": "sports",
+      "news": "https://tmc.com.br/placar/futebol/premier-league-26-27/2026-12-27/coventry-city-x-chelsea/",
+      "why": {
+        "ar": "سجل جواو بيدرو هدفه السادس في الدوري الإنجليزي الممتاز هذا الموسم بعد عودته من الإصابة ليقود تشيلسي للفوز.",
+        "en": "João Pedro scored his sixth Premier League goal of the season after returning from injury to help Chelsea win.",
+        "fr": "João Pedro a marqué son sixième but de la saison en Premier League après son retour de blessure pour aider Chelsea à gagner."
+      },
+      "summary": {
+        "ar": "حقق جواو بيدرو لاعب تشيلسي تأثيراً كبيراً في المباراة ضد كوفنتري سيتي، مسجلاً عودته إلى الملاعب بثلاثية. رفعت هذه الأهداف رصيده هذا الموسم إلى ستة أهداف في الدوري الإنجليزي الممتاز، مما يبرز أهميته لخط هجوم الفريق. ظهرت قدرة بيدرو على استغلال الأخطاء الدفاعية بوضوح وهو يتجاوز دفاع كوفنتري بمهارة. تعتبر عودته من الإصابة دفعة قوية للخيارات التكتيكية لتشيلسي فيما تبقى من الموسم.",
+        "en": "Chelsea's João Pedro made a significant impact in the match against Coventry City, marking his return to the pitch with a hat-trick. These goals brought his season total to six in the Premier League, highlighting his importance to the squad's offensive lineup. Pedro's ability to capitalize on defensive errors was evident as he skillfully navigated the Coventry defense. His return from injury is seen as a major boost for Chelsea's tactical options for the remainder of the season.",
+        "fr": "João Pedro a eu un impact majeur lors du match contre Coventry City, marquant son retour sur le terrain par un triplé. Ces buts portent son total à six en Premier League cette saison, soulignant son importance pour l'attaque des Blues. La capacité de Pedro à exploiter les erreurs défensives était évidente face à Coventry. Son retour de blessure est considéré comme un atout majeur pour les options tactiques de Chelsea pour la suite de la saison."
       }
     }
   ]
