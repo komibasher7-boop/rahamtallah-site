@@ -43,5 +43,41 @@
   ],
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
-  "topic": "Injured wicketkeeper Alex Carey displays resilience to help keep Australia competitive against New Zealand in the third Test."
+  "topic": "Injured wicketkeeper Alex Carey displays resilience to help keep Australia competitive against New Zealand in the third Test.",
+  "photo_checked": "2026-12-27T15:31:26.465Z",
+  "photos": [
+    {
+      "file": "assets/photos/d682eaa6273103.webp",
+      "wide": "assets/photos/d682eaa6273103-w9502.webp",
+      "name": {
+        "en": "Pat Cummins",
+        "ar": "Pat Cummins",
+        "fr": "Pat Cummins"
+      },
+      "id": "Q7143348",
+      "title": "Pat Cummins fielding Ashes 2021 (cropped).jpg",
+      "author": "SirWellsy99",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Pat_Cummins_fielding_Ashes_2021_(cropped).jpg",
+      "year": 2021
+    },
+    {
+      "file": "assets/photos/81eca44895b2e3.webp",
+      "wide": "assets/photos/81eca44895b2e3-w9502.webp",
+      "name": {
+        "en": "Tom Latham",
+        "ar": "توم لاثام",
+        "fr": "Tom Latham"
+      },
+      "id": "Q7816540",
+      "title": "Tom Latham, August 2014.jpg",
+      "author": "Robert Drummond",
+      "license": "CC0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Latham,_August_2014.jpg",
+      "year": 2014
+    }
+  ],
+  "image": "assets/photos/d682eaa6273103-w9502.webp"
 }
