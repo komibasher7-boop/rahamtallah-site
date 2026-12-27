@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-27-google-gemini-cryptanalysis-safeguards",
+  "date": "2026-12-27",
+  "published": "2026-12-27T18:47:46.319Z",
+  "updated": "2026-12-27T18:47:46.319Z",
+  "title": "جوجل تفرض تدابير أمان مشددة على نماذج Gemini لمنع الهجمات المشفرة بالذكاء الاصطناعي",
+  "description": "أعلنت جوجل عن تطبيق تدابير حماية متقدمة على نموذجي الذكاء الاصطناعي Gemini Carbon وGemini Neon لمنع استخدامهما في فك التشفير، وذلك في استجابة للتهديدات الناشئة للحوسبة الكمومية والتوجيهات الحكومية الأمريكية.",
+  "tags": [
+    "Google",
+    "Gemini",
+    "Cybersecurity",
+    "Quantum Computing",
+    "AI"
+  ],
+  "category": "tech",
+  "body": "## مقدمة وتحصين الأنظمة الرقمية\n\nفي خطوة تهدف إلى مواجهة التهديدات المتزايدة للحوسبة الكمومية والذكاء الاصطناعي، أعلنت جوجل عن إطلاق تدابير حماية متقدمة لتحليل الشفرات (Cryptanalysis Safeguards) تخص نموذجي الذكاء الاصطناعي التابعين لها: Gemini Carbon وGemini Neon. بحسب ما نشرته منصة «9to5Google» وموقع «THE DECODER»، فإن التقدم السريع في قدرات الذكاء الاصطناعي والحوسبة الكمومية أثبت أن العديد من أنظمة التشفير الحديثة المستخدمة في حماية الاتصالات الخاصة والأنظمة المالية وبنية السحابة لم تعد بالحصانة السابقة نفسها ضد الهجمات المحتملة.\n\n## الدوافع التنظيمية والتوجيهات الحكومية\n\nتأتي هذه التدابير في أعقاب تحركات رسمية ومخاوف متزايدة أثيرت في أوائل شهر ديسمبر؛ حيث أصدرت وكالات حكومية أمريكية تشمل وكالة الأمن القومي (NSA)، ووكالة الأمن السيبراني وأمن البنية الأساسية (CISA)، ومكتب مدير الأمن القومي الوطني، توجيهات تحث على التسريع العاجل نحو ما يُعرف بـ \"التشفير المقاوم للكم\". وفقاً لما أوردته مواقع تقنية متعددة مثل «thetechnews.com» و«AraGeek»، فقد انضمت جوجل إلى جانب شركات تقنية كبرى أخرى مثل أمازون وأنتروبيك وأبل ومايكروسوفت وأوبن إيه آي لدعم المؤسسات والحكومات في تنفيذ هذا الانتقال التقني.\n\n## تفاصيل الحظر والضوابط التقنية المستحدثة\n\nتعمل جوجل على تحديث سياسة الاستخدام المحظور للذكاء الاصطناعي التابعة لها لتجريم استخدام نماذجها في إضعاف أمان التشفير صراحةً. ووفقاً للتقارير الواردة من «Blockchain News» و«Unite.AI»، تهدف هذه الضوابط المدمجة إلى منع ثلاثة أنواع رئيسية من الطلبات:\n- محاولات كسر أنظمة التشفير واسعة الانتشار.\n- محاولات إضعاف الفرضيات الرياضية التي تعتمد عليها بروتوكولات التشفير.\n- تقليص الفجوة بين فئات التعقيد الحسابي بما يؤثر سلباً على أمان التشفير.\n\n## الاستثناءات والاستخدامات المشروعة\n\nحرصت جوجل على توضيح أن هذه القيود لن تعيق العمل الدفاعي والأكاديمي؛ إذ لا يزال بإمكان المطورين والباحثين استخدام نماذج Gemini في مهام الأمن الدفاعي، وتقديم الشروحات التعليمية، وإجراء الإثباتات الرياضية، والمساعدة في عملية الانتقال نحو التشفير المقاوم للكم. وتشير المصادر إلى أن هذه الإجراءات لن تؤثر سوى على عدد محدود للغاية من الطلبات المحددة بدقة، رغم الاعتراف باحتمالية وقوع بعض حالات الرفض الخاطئ للطلبات المشروعة والتي تسعى الشركة لتقليلها باستمرار من خلال برامج مثل «Fairwind Program».\n\n## ما يُنتظر مراقبته مستقبلًا\n\nمع سعي عمالقة التكنولوجيا لضبط حدود تقنيات الذكاء الاصطناعي مزدوجة الاستخدام، تواصل مختبرات الذكاء الاصطناعي تشديد معايير الأمان قبل الانتقال إلى الفترات القادمة. ويبقى على المؤسسات والمطورين متابعة وتيرة تحديثات التشفير لضمان التوافق مع المعايير المستقبلية التي تقودها معايير المعهد الوطني للقياس والتكنولوجيا (NIST) لمواجهة أخطار الحوسبة الكمومية.",
+  "sources": [
+    {
+      "title": "Google adding ‘cryptanalysis safeguards’ to Gemini Neon and Carbon",
+      "url": "https://9to5google.com/2026/12/27/gemini-neon-carbon-safeguards/",
+      "publisher": "9to5Google"
+    },
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "publisher": "THE DECODER"
+    },
+    {
+      "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini 4 Carbon and Neon",
+      "url": "https://thetechnews.com/story/google-deepmind-cryptanalysis-safeguards-gemini-4-carbon-neon",
+      "publisher": "thetechnews.com"
+    },
+    {
+      "title": "Google adds safeguards to stop Gemini being used to break widely used encryption",
+      "url": "https://www.arageek.com/en/google-adds-safeguards-to-stop-gemini-being-used-to-break-widely-used-encryption",
+      "publisher": "AraGeek"
+    },
+    {
+      "title": "Google DeepMind Implements Cryptanalysis Safeguards for Gemini Models",
+      "url": "https://blockchain.news/news/google-deepmind-cryptanalysis-safeguards-gemini",
+      "publisher": "Blockchain News"
+    },
+    {
+      "title": "Google DeepMind Starts Limiting Gemini Help for Cryptographic Attacks",
+      "url": "https://www.unite.ai/google-deepmind-starts-limiting-gemini-help-for-cryptographic-attacks/",
+      "publisher": "Unite.AI"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Google is adding advanced cryptanalysis safeguards to its Gemini Neon and Carbon AI models to boost security against emerging quantum computing threats.",
+  "photo_checked": "2026-12-27T18:47:46.422Z",
+  "kind": "story",
+  "summary": "أعلنت جوجل عن تطبيق تدابير حماية متقدمة على نموذجي الذكاء الاصطناعي Gemini Carbon وGemini Neon لمنع استخدامهما في فك التشفير، وذلك في استجابة للتهديدات الناشئة للحوسبة الكمومية والتوجيهات الحكومية الأمريكية.",
+  "key_points": [
+    "تفعيل ضوابط تقنية وسياسات حظر لمنع استخدام نماذج Gemini Carbon وNeon في تحليل وفك شفرات الأنظمة الرقمية.",
+    "جاءت هذه الخطوة في أعقاب توجيهات حكومية أمريكية صدرت في ديسمبر تحث على التسريع بالانتقال إلى التشفير المقاوم للكم.",
+    "تؤكد جوجل استمرار دعم النماذج للاستخدامات الدفاعية، والأكاديمية، والبحثية مثل إثباتات الرياضيات والأمان السيبراني.",
+    "تعترف الشركة باحتمالية حدوث حالات رفض خاطئة للطلبات المشروعة وتعمل على تحسين دقة الضوابط باستمرار."
+  ],
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/a01048cba6eff3.webp",
+    "wide": "assets/photos/a01048cba6eff3-w9502.webp",
+    "name": {
+      "ar": "منظر جوي لحرم شركة جوجل في ماونتن فيو بولاية كاليفورنيا.",
+      "en": "Aerial view of the main Google Campus in Mountain View, CA.",
+      "fr": "Vue aérienne du campus principal de Google à Mountain View, en Californie."
+    },
+    "title": "Google Campus, Mountain View, CA.jpg",
+    "author": "Austin McKinley",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Google_Campus,_Mountain_View,_CA.jpg",
+    "year": 2013
+  },
+  "image": "assets/photos/a01048cba6eff3-w9502.webp"
+}
