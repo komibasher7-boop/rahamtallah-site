@@ -1,12 +1,56 @@
 {
-  "updated": "2026-12-28T23:04:38.635Z",
+  "updated": "2026-12-28T23:24:51.153Z",
   "items": [
+    {
+      "term": "ana gabriela",
+      "countries": [
+        "GB",
+        "BR",
+        "DE",
+        "IT",
+        "TR",
+        "CA"
+      ],
+      "category": "sports",
+      "news": "https://www.soyfutbol.com/en/news/julian-quinones-agent-and-al-qadsiah-confirm-heartbreaking-passing-of-his-wife-ana-gabriela-20261228-0061.html",
+      "why": {
+        "ar": "أكد نادي القادسية ووكيل أعمال المهاجم المكسيكي جوليان كينيونيس ببالغ الحزن وفاة زوجته أنا غابرييلا.",
+        "en": "Al-Qadsiah and the agent of striker Julián Quiñones confirmed the heartbreaking passing of his wife, Ana Gabriela.",
+        "fr": "Al-Qadsiah et l'agent de l'attaquant Julián Quiñones ont confirmé le décès bouleversant de son épouse Ana Gabriela."
+      },
+      "summary": {
+        "ar": "أعلن نادي القادسية السعودي ووكيل أعمال المهاجم المكسيكي جوليان كينيونيس وفاة زوجة اللاعب أنا غابرييلا أماتو. وقد هزت هذه الفاجعة الوسط الرياضي وعائلة اللاعب الذي يقدم مسيرة احترافية مميزة في المملكة العربية السعودية. وانتشرت على مواقع التواصل الاجتماعي صور عائلية حديثة للزوجين مع أطفالهما خلال احتفالات عيد الميلاد المجيد في مدينة مونتيري المكسيكية، قبل أن تتلقى العائلة نبأ الوفاة المفاجئ. وقدم نادي القادسية وجماهير كرة القدم التعازي الحارة للاعب في مصابه الجلل.",
+        "en": "Al-Qadsiah Football Club and the agent of Mexican striker Julián Quiñones confirmed the tragic passing of the player's wife, Ana Gabriela Amato. The sudden loss shocked the sports community and supporters of the player who currently competes in Saudi Arabia. Just days prior to the news, family photographs had circulated showing the couple and their children celebrating Christmas together in Monterrey, Mexico. Al-Qadsiah expressed its deepest condolences to Quiñones and his family during this difficult time.",
+        "fr": "Le club d'Al-Qadsiah et l'agent de l'attaquant mexicain Julián Quiñones ont confirmé le décès tragique de l'épouse du joueur, Ana Gabriela Amato. Cette disparition soudaine a endeuillé le monde du football et les supporters du joueur qui évolue en Arabie saoudite. Quelques jours avant l'annonce, des photos de famille montraient le couple et leurs enfants célébrant Noël ensemble à Monterrey, au Mexique. Le club d'Al-Qadsiah a adressé ses plus sincères condoléances à Quiñones et à ses proches."
+      }
+    },
+    {
+      "term": "الأهلي ضد الاتحاد السكندري",
+      "countries": [
+        "SA",
+        "AE",
+        "MA",
+        "DZ",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.alarabiya.net/sport/2026/12/29/%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A-%D9%8A%D9%87%D8%B2%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9",
+      "why": {
+        "ar": "فاز النادي الأهلي على نظيره الاتحاد السكندري بثلاثة أهداف دون رد في الدوري المصري الممتاز.",
+        "en": "Al Ahly defeated Al Ittihad Alexandria with three clean goals in the Egyptian Premier League.",
+        "fr": "Al Ahly a battu Al Ittihad Alexandria sur le score de trois buts à zéro en Premier League égyptienne."
+      },
+      "summary": {
+        "ar": "حقق النادي الأهلي فوزاً ثميناً على حساب نادي الاتحاد السكندري بثلاثة أهداف نظيفة في إطار منافسات الدوري المصري الممتاز لكرة القدم. فرض الأهلي سيطرته على مجريات اللقاء وسجل أهدافه الثلاثة مستغلاً الأخطاء الدفاعية للخصم. وساهم هذا الانتصار في تعزيز موقع الفريق في جدول ترتيب المسابقة المحلية. وتتواصل منافسات الدوري بجدول حافل بالمباريات وسط ترقب الجماهير للقنوات الناقلة والمعلقين.",
+        "en": "Al Ahly secured a valuable victory over Al Ittihad Alexandria with three unanswered goals in the Egyptian Premier League. Al Ahly controlled the flow of the match and capitalized on defensive errors from their opponents to net three times. This victory strengthens the team's position in the domestic league standings. The tournament continues with a busy match schedule as fans tune in through broadcast networks.",
+        "fr": "Le club d'Al Ahly a remporté une victoire précieuse contre Al Ittihad Alexandria sur le score de trois buts à zéro en Premier League égyptienne. Al Ahly a dominé la rencontre et a profité des erreurs défensives adverses pour marquer ses trois buts. Ce succès renforce la position de l'équipe au classement du championnat national. La compétition se poursuit avec un calendrier chargé de matchs suivis de près par les supporters."
+      }
+    },
     {
       "term": "porto vs nacional",
       "countries": [
         "IN",
         "NG",
-        "AU",
         "SA",
         "EG",
         "AE"
@@ -14,117 +58,91 @@
       "category": "sports",
       "news": "https://www.sportsmole.co.uk/football/porto/preview/porto-vs-nacional-prediction-team-news-lineups_611836.html",
       "why": {
-        "ar": "يستضيف نادي بورتو نظيره ناسيونال على ملعب دراغاو وعينه على تعزيز صدارته للدوري البرتغالي.",
-        "en": "Porto host Nacional at the Estadio do Dragao aiming to strengthen their position at the top of the Primeira Liga table.",
-        "fr": "Porto accueille Nacional à l'Estadio do Dragao dans le but de conforter sa première place au classement de la Primeira Liga."
+        "ar": "يسعى نادي بورتو لتعزيز صدارته للدوري البرتغالي الممتاز عندما يستضيف فريق ناسيونال على ملعب الدراجاو.",
+        "en": "Porto aims to strengthen its leadership in the Primeira Liga when hosting Nacional at the Estadio do Dragao.",
+        "fr": "Porto cherche à renforcer sa première place en Primeira Liga en accueillant Nacional à l'Estadio do Dragao."
       },
       "summary": {
-        "ar": "يدخل نادي بورتو متصدر جدول ترتيب الدوري البرتغالي لكرة القدم مواجهة مرتقبة ضد ناسيونال على ملعب دراغاو. ويتربع بورتو على قمة الترتيب برصيد 43 نقطة من 15 مباراة ودون أي هزيمة هذا الموسم تحت قيادة المدرب فرانشيسكو فاريولي. وعلى الرغم من قوته الهجومية والدفاعية، إلا أن الفريق استقبل سبعة أهداف في آخر ثلاث مباريات، مما يثير تساؤلات حول صلابته الدفاعية. في المقابل، يسعى ناسيونال لتحقيق نتيجة إيجابية لإيقاف تفوق بورتو التاريخي عليه في المواجهات المباشرة الأخيرة. وتأتي هذه المباراة بينما يلاحقه بنفيكا بفارق ثلاث نقاط في سباق اللقب.",
-        "en": "Porto enter a crucial Primeira Liga fixture against Nacional at the Estadio do Dragao with the opportunity to strengthen their position at the summit. Francesco Farioli's side currently lead the standings with 43 points from 15 matches, remaining unbeaten this season. However, recent defensive lapses have seen the Dragons concede seven goals across their last three league matches, raising questions despite boasting the division's strongest defence. Porto have historically dominated this fixture, keeping clean sheets in their last three meetings against Nacional. Meanwhile, Benfica trail Porto by three points in second place as the title race intensifies.",
-        "fr": "Porto aborde une rencontre importante en Primeira Liga contre Nacional à l'Estadio do Dragao avec l'opportunité de conforter sa place de leader. L'équipe dirigée par Francesco Farioli domine le classement avec 43 points en 15 matchs et reste invaincue cette saison. Cependant, de récents relâchements défensifs ont vu les Dragons concéder sept buts lors de leurs trois derniers matchs de championnat. Historiquement, Porto domine cette confrontation en ayant gardé sa cage inviolée lors des trois derniers duels face à Nacional. Cette rencontre se déroule alors que Benfica talonne le leader à trois points d'écart."
-      }
-    },
-    {
-      "term": "ana gabriela",
-      "countries": [
-        "GB",
-        "DE",
-        "FR",
-        "IT",
-        "TR",
-        "CA"
-      ],
-      "category": "world",
-      "news": "https://www.merca20.com/julian-quinones-wife-dies-four-years-after-their-wedding-who-was-ana-gabriela-amato/",
-      "why": {
-        "ar": "أعلن نادي القادسية السعودي وفاة زوجة مهاجمه الدولي المكسيكي جوليان كينيونيس بعد صراع ومأساة ألّمت بالعائلة.",
-        "en": "Al-Qadsiah confirmed the death of Ana Gabriela, the wife of Mexican international striker Julián Quiñones.",
-        "fr": "Al-Qadsiah a confirmé le décès d'Ana Gabriela, l'épouse de l'attaquant international mexicain Julián Quiñones."
-      },
-      "summary": {
-        "ar": "توفيت أنا غابرييلا، زوجة مهاجم المنتخب المكسيكي ونادي القادسية السعودي جوليان كينيونيس، بعد مرور أربعة أعوام على زواجهما. وعبر نادي القادسية عن تعازيه الحارة للاعب وعائلته عبر بيان رسمى نُشر عقب إعلان الخبر المفجع. وكان الثنائي قد التقيا للمرة الأولى في مدينة مونتيريو المكسيكية عام 2020، وتزوجا في ديسمبر 2022 ورزقا بابنتهما الوحيدة ألانّا. وقد أثار رحيلها المفاجئ صدمة واسعة في الأوساط الرياضية المكسيكية والسعودية، وسط تفاعل كبير من الجماهير وزملاء اللاعب.",
-        "en": "Ana Gabriela, the wife of Mexican national team and Al-Qadsiah striker Julián Quiñones, has passed away four years after their wedding. Al-Qadsiah officially confirmed the tragic news and expressed heartfelt condolences to the player and his family. The couple met in Monterrey in 2020 before marrying in December 2022, and they share a young daughter named Alanna. Her unexpected passing has generated widespread mourning and profound shock across both Mexican and Saudi football communities.",
-        "fr": "Ana Gabriela, l'épouse de l'attaquant de la sélection mexicaine et d'Al-Qadsiah Julián Quiñones, est décédée quatre ans après leur mariage. Le club d'Al-Qadsiah a officiellement confirmé la triste nouvelle tout en adressant ses sincères condoléances au joueur et à sa famille. Le couple s'était rencontré à Monterrey en 2020 avant de se marier en décembre 2022, et ils ont eu une fille prénommée Alanna. Cette disparition soudaine a suscité une vive émotion et de nombreux messages de soutien dans les milieux sportifs mexicain et saoudي."
+        "ar": "يدخل نادي بورتو مباراته على ملعبه استاد الدراجاو أمام نادي ناسيونال في الدوري البرتغالي الممتاز بهدف تعزيز صدارته لجدول الترتيب. ويحتل فريق المدرب فرانشيسكو فاريولي المركز الأول برصيد 43 نقطة من 15 مباراة، مع سجله الخالي من الهزائم حتى الآن هذا الموسم. ورغم قوة الفريق الهجومية ودفاعه الصلب على أرضه، إلا أن استقباله لعدة أهداف في مبارياته الأخيرة يفرض عليه إعادة الانضباط الدفاعي. وتقام هذه المواجهة قبيل لقاء القمة بين ملاحقيه بنفيكا وسبورتنج لشبونة.",
+        "en": "Porto enters its home match at Estadio do Dragao against Nacional in the Primeira Liga aiming to strengthen its position at the top of the table. Francesco Farioli's side leads the standings with 43 points from 15 matches, remaining undefeated this season. Despite boasting a strong defense and home record, Porto's recent matches have seen them concede several goals, prompting a need for renewed defensive discipline. The fixture precedes a crucial clash between title rivals Benfica and Sporting Lisbon.",
+        "fr": "Le FC Porto aborde son match à domicile à l'Estadio do Dragao contre Nacional en Primeira Liga avec l'ambition de consolider sa première place. L'équipe entraînée par Francesco Farioli est en tête du classement avec 43 points en 15 matchs, restant invaincue cette saison. Bien qu'elle dispose de la défense la plus solide du championnat, Porto a concédé plusieurs buts lors de ses dernières sorties, nécessitant un retour à la rigueur défensive. Cette rencontre précède le choc entre ses dauphins, Benfica et le Sporting Portugal."
       }
     },
     {
       "term": "julian quiñones",
       "countries": [
-        "GB",
         "DE",
         "MX",
         "ES"
       ],
       "category": "sports",
-      "news": "https://www.marca.com/mx/futbol/seleccion-mx/2026/12/28/cuantos-hijos-julian-quinones-familia-luto-muerte-esposa-ana-gabriela-quinones.html",
+      "news": "https://guillermoortega.com/deportes/ultima-navidad-ana-gabriela-fotos-compartio-esposa-julian-quinones-hijos-morir",
       "why": {
-        "ar": "توفيت أنا غابرييلا زوجة مهاجم المنتخب المكسيكي ونادي القادسية السعودي جوليان كينيونيس بعد قضاء عطلة عيد الميلاد.",
-        "en": "Ana Gabriela, wife of Mexican national team striker Julián Quiñones, has passed away following the Christmas holidays.",
-        "fr": "Ana Gabriela, l'épouse de l'attaquant de l'équipe nationale du Mexique Julián Quiñones, est décédée après les fêtes de Noël."
+        "ar": "توفيت أنا غابرييلا زوجة مهاجم المنتخب المكسيكي ونادي القادسية السعودي جوليان كينيونيس.",
+        "en": "Ana Gabriela, wife of Mexican national team and Al-Qadsiah striker Julián Quiñones, has passed away.",
+        "fr": "Ana Gabriela, épouse de l'attaquant de la sélection mexicaine et d'Al-Qadsiah Julián Quiñones, est décédée."
       },
       "summary": {
-        "ar": "خيم الحزن على عائلة مهاجم المنتخب المكسيكي ونادي القادسية السعودي جوليان كينيونيس إثر وفاة زوجته أنا غابرييلا. وجاءت الوفاة المفاجئة بعد قضائهما لفترة عطلة أعياد الميلاد في مدينة مونتيريو بالمكسيك. وكان الثنائي قد ارتبط زواجيًا في ديسمبر 2022 ولديهما ابنة تُدعى ألانّا، بينما لللاعب ابنة أخرى تُدعى بريانا تعيش في كولومبيا. ونشر نادي القادسية ووسائل إعلام رياضية عديدة برقيات تعزية ومواساة للاعب في هذا المصاب الأليم.",
-        "en": "The family of Mexican international striker and Al-Qadsiah player Julián Quiñones is in mourning following the death of his wife, Ana Gabriela. The tragic loss occurred shortly after the couple spent the Christmas holidays in Monterrey, Mexico. Quiñones and Ana Gabriela were married in December 2022 and have a daughter named Alanna, while the player also has another daughter residing in Colombia. Al-Qadsiah and various football organizations issued formal statements of condolence to support the player during this difficult time.",
-        "fr": "La famille de l'attaquant international mexicain et joueur d'Al-Qadsiah Julián Quiñones est en deuil après le décès de sa épouse, Ana Gabriela. Cette disparition tragique est survenue peu de temps après que le couple a passé les fêtes de Noël à Monterrey, au Mexique. Ils s'étaient mariés en décembre 2022 et avaient eu une fille, Alanna, l'attaquant étant également père d'une autre fille vivant en Colombie. Le club d'Al-Qadsiah ainsi que plusieurs instances sportives ont adressé leurs condoléances attristées au joueur."
+        "ar": "تلقت الأوساط الكروية صدمة كبيرة إثر الإعلان عن وفاة أنا غابرييلا أماتو زوجة مهاجم المنتخب المكسيكي ونادي القادسية السعودي جوليان كينيونيس. وانتشرت على منصات التواصل الاجتماعي صور عائلية حديثة جمعت اللاعب وزوجته وأطفالهما في منزلهم بمدينة مونتيري المكسيكية خلال احتفالات عيد الميلاد. وأصدر نادي القادسية بياناً رسمياً قدم فيه خالص التعازي والمواساة للاعب في هذه المحنة الأليمة. وخلّفت هذه المأساة حزناً عميقاً بين جماهير كرة القدم في المكسيك والمملكة العربية السعودية.",
+        "en": "The football world received devastating news with the announcement of the passing of Ana Gabriela Amato, wife of Mexican national team and Al-Qadsiah striker Julián Quiñones. Recent family photographs capturing the couple and their children celebrating Christmas in Monterrey, Mexico, circulated widely following the tragedy. Al-Qadsiah issued an official statement expressing its deepest condolences to the player during this painful ordeal. The heartbreaking loss has generated profound sorrow among football fans in Mexico and Saudi Arabia.",
+        "fr": "Le monde du football a été bouleversé par l'annonce du décès d'Ana Gabriela Amato, épouse de l'attaquant de la sélection mexicaine et d'Al-Qadsiah Julián Quiñones. Des photos de famille récentes montrant le couple et leurs enfants célébrant Noël à Monterrey, au Mexique, ont circulé à la suite de cette tragédie. Le club d'Al-Qadsiah a publié un communiqué officiel exprimant ses plus sincères condoléances au joueur. Cette perte douloureuse a suscité une immense tristesse parmi les supporters de football au Mexique et en Arabie saoudite."
       }
     },
     {
-      "term": "الأهلي ضد الاتحاد السكندري",
+      "term": "oilers vs capitals",
       "countries": [
-        "SA",
-        "MA",
-        "DZ",
-        "IQ"
+        "US",
+        "CA"
       ],
       "category": "sports",
-      "news": "https://arriyadiyah.com/908101/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%83%D8%B3%D8%A8-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A-%D8%A8%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9",
+      "news": "https://russianmachineneverbreaks.com/2026/12/28/capitals-morning-skate-injury-updates-carbery-line-matching-mcdavid-thompson-starts-oilers/",
       "why": {
-        "ar": "حقق النادي الأهلي فوزًا مريحًا بثلاثية نظيفة على ضيفه الاتحاد السكندري ضمن منافسات الدوري المصري الممتاز.",
-        "en": "Al Ahly secured a comfortable 3-0 victory over Ittihad Alexandria in the Egyptian Premier League.",
-        "fr": "Al Ahly a décroché une victoire convaincante 3-0 face à Ittihad d'Alexandrie en Premier League égyptienne."
+        "ar": "يستضيف واشنطن كابيتالز فريق إدمونتون أويلرز متصدر دوري الهوكي الوطني في مواجهة قوية على صالة كابيتال ون أرينا.",
+        "en": "The Washington Capitals host top NHL team Edmonton Oilers in a high-stakes matchup at Capital One Arena.",
+        "fr": "Les Washington Capitals accueillent l'équipe de tête de la LNH, les Edmonton Oilers, dans un match intense à la Capital One Arena."
       },
       "summary": {
-        "ar": "عزز فريق الأهلي موقعه في وصافة الدوري المصري الممتاز لكرة القدم بفوزه المستحق بثلاثة أهداف دون رد على الاتحاد السكندري في الجولة الثالثة عشرة. وافتتح أحمد سيد «زيزو» التسجيل للأهلي من ركلة جزاء في الدقيقة 54، قبل أن يعود ليسجل هدفه الشخصي الثاني بتسديدة قوية. وفي الدقائق الأخيرة، أختتم هادي رياض الثلاثية برأسية متقنة داخل الشباك. ورفع الأهلي رصيد نقاطه إلى 30 نقطة ليقلص الفارق مع بيراميدز المتصدر، بينما تجمد رصيد الاتحاد السكندري عند 22 نقطة في المركز الرابع.",
-        "en": "Al Ahly strengthened their second-place standing in the Egyptian Premier League by defeating Ittihad Alexandria 3-0 during the 13th round of the competition. Ahmed Sayed 'Zizo' broke the deadlock in the 54th minute from a penalty kick before doubling his tally with a powerful strike inside the box. Hady Riad sealed the comprehensive win with a header just before regular time concluded. With this victory, Al Ahly advanced to 30 points, maintaining pressure on league leaders Pyramids, while Ittihad remained fourth with 22 points.",
-        "fr": "Al Ahly a consolidé sa deuxième place au classement de la Premier League égyptienne en s'imposant 3-0 face à Ittihad d'Alexandrie lors de la 13e journée. Ahmed Sayed 'Zizo' a ouvert le score sur penalty à la 54e minute avant d'inscrire un deuxième but d'une frappe puissante. Hady Riad a parachevé le succès des siens en marquant de la tête en fin de rencontre. Cette victoire permet à Al Ahly de porter son total à 30 points et de maintenir la pression sur le leader Pyramids, tandis qu'Ittihad d'Alexandrie reste quatrième avec 22 points."
+        "ar": "يستعد فريق واشنطن كابيتالز لخوض مباراة قوية على ملعبه كابيتال ون أرينا أمام إدمونتون أويلرز المتصدر الحالي لدوري الهوكي الوطني (NHL). حقق فريق أويلرز أربعة انتصارات متتالية وتسعة في آخر عشر مباريات، مما يجعله في صدارة سباق درع الرئيس بفضل دفاعه القوي. وأشاد مدرب كابيتالز سبينسر كاربيري بانضباط لاعبي إدمونتون وقدرتهم على منع الهجمات المرتدة وحماية منطقتهم. وتعد هذه المواجهة آخر مباراة بيتية لكابيتالز في عام 2026 قبل خوض سلسلة مباريات خارج أرضهم.",
+        "en": "The Washington Capitals are preparing to host the red-hot Edmonton Oilers, the top team in the NHL, at Capital One Arena. The Oilers enter the matchup having won four straight games and nine of their last 10, holding the lead in the Presidents' Trophy race thanks to improved defensive discipline. Capitals head coach Spencer Carbery praised Edmonton's structured defensive play and ability to shut down odd-man rushes. Monday's contest marks Washington's final home game of the calendar year 2026 before hitting the road.",
+        "fr": "Les Washington Capitals se préparent à affronter à domicile les Edmonton Oilers, l'équipe en tête de la LNH, à la Capital One Arena. Les Oilers abordent cette rencontre sur une série de quatre victoires consécutives et neuf succès lors de leurs dix derniers matchs, occupant la première place grâce à une défense imperméable. L'entraîneur des Capitals, Spencer Carbery, a salué la rigueur collective d'Edmonton. Ce match constitue la dernière rencontre à domicile des Capitals pour l'année 2026 avant une série de déplacements."
       }
     },
     {
-      "term": "van veen",
+      "term": "sharks vs jets",
       "countries": [
-        "DE",
-        "FR"
+        "US",
+        "CA"
       ],
       "category": "sports",
-      "news": "https://nos.nl/liveblog/2645619-van-veen-neemt-het-op-tegen-gurney-zonneveld-uitgeschakeld-humphries-snel-langs-edhouse",
+      "news": "https://www.sportsgambler.com/betting-tips/ice-hockey/san-jose-sharks-vs-winnipeg-jets-prediction-odds-2026-12-28/",
       "why": {
-        "ar": "ودع اللاعب الهولندي جيان فان فيين منافسات بطولة العالم للسهام بعد هزيمته أمام داريل غيرني.",
-        "en": "Dutch darts player Gian van Veen was eliminated from the World Darts Championship after losing to Daryl Gurney.",
-        "fr": "Le joueur de fléchettes néerlandais Gian van Veen a été éliminé du Championnat du monde après sa défaite contre Daryl Gurney."
+        "ar": "يلتقي فريق سان خوسيه شاركس مع وينيبيج جيتس على صالة كندا لايف سنتر ضمن منافسات دوري الهوكي الوطني.",
+        "en": "The San Jose Sharks meet the Winnipeg Jets at Canada Life Centre in a National Hockey League matchup.",
+        "fr": "Les San Jose Sharks affronteront les Winnipeg Jets à la Canada Life Centre dans le cadre de la Ligue nationale de hockey."
       },
       "summary": {
-        "ar": "شهدت بطولة العالم للسهام المقامة في قصر ألكسندرا بلندن مفاجأة بخروج اللاعب الهولندي البارز جيان فان فيين من الدور الثالث. وكان فان فيين متقدمًا في النتيجة بثلاثة أشواط مقابل شوط واحد، قبل أن عاد منافسه الأيرلندي الشمالي داريل غيرني ليقلب الطاولة ويفوز بأربعة أشواط مقابل ثلاثة. وشكلت هذه الهزيمة خيبة أمل كبيرة للهولندي الذي وصل إلى المباراة النهائية في النسخة الماضية للبطولة. وبهذا الفوز، حجز غيرني مقعده بجدارة في الأدوار المتقدمة للبطولة العالمية.",
-        "en": "The World Darts Championship at Alexandra Palace in London witnessed a dramatic turnaround as prominent Dutch player Gian van Veen was knocked out in the third round. Van Veen initially held a strong 3-1 lead in sets, but his Northern Irish opponent, Daryl Gurney, mounted an impressive comeback to win four consecutive sets and claim a 4-3 victory. The defeat came as a major disappointment for Van Veen, who reached the tournament's final last year. Gurney advanced following the grueling encounter.",
-        "fr": "Le Championnat du monde de fléchettes qui se tient à l'Alexandra Palace de Londres a été le théâtre d'un retournement de situation avec l'élimination au troisième tour du Néerlandais Gian van Veen. Alors qu'il menait confortablement 3 sets à 1, Van Veen a vu son adversaire nord-irlandais Daryl Gurney inverser la tendance pour s'imposer 4 sets à 3. Cette défaite constitue une énorme déception pour le joueur néerlandais, finaliste de la précédente édition. Gurney valide ainsi sa qualification pour la suite du tournoi."
+        "ar": "يحل فريق سان خوسيه شاركس ضيفاً على وينيبيج جيتس في مواجهة مرتقبة على أرضية صالة كندا لايف سنتر. يدخل فريق سان خوسيه اللقاء بعد تحقيقه سته انتصارات متتالية، كان أحدثها الفوز بركلات الترجيح على فيغاس غولدن نايتس. في المقابل، يسعى فريق جيتس لمواصلة نتائجه الإيجابية بعد فوزه الأخير خارج أرضه على مينيسوتا وايلد بهدفين مقابل ثلاثة بفضل تألق حارس مرماه. وتشير المواجهات المباشرة السابقة بين الفريقين إلى تفوق سان خوسيه في اللقاءات الأخيرة.",
+        "en": "The San Jose Sharks travel to face the Winnipeg Jets in a scheduled National Hockey League game at Canada Life Centre. San Jose enters the contest riding a six-game winning streak, having secured a 4-3 shootout victory over the Vegas Golden Knights in their previous outing. Meanwhile, the Jets aim to build on consecutive wins, including a 3-2 road victory against the Minnesota Wild backed by strong goaltending. Historical head-to-head records show the Sharks holding the upper hand in recent encounters between the two franchises.",
+        "fr": "Les San Jose Sharks se rendent sur la glace des Winnipeg Jets pour une rencontre de la Ligue nationale de hockey à la Canada Life Centre. San Jose aborde ce match fort d'une série de six victoires consécutives, dont un succès aux tirs au but contre les Vegas Golden Knights. De leur côté, les Jets cherchent à enchaîner après leur victoire à l'extérieur contre le Minnesota Wild. Les confrontations directes récentes penchent en faveur des Sharks."
       }
     },
     {
-      "term": "al ahly vs al ittihad",
+      "term": "porto fc",
       "countries": [
-        "NG",
-        "AE"
+        "IT",
+        "NG"
       ],
       "category": "sports",
-      "news": "https://www.goal.com/en/news/al-ahly-keep-up-pyramids-chase-with-3-0-win-over-al-ittihad/blt83087c7a6061418a",
+      "news": "https://www.goal.com/it/biglietti-viaggi/partita/biglietti-porto-slavia-praga-prezzi-data-e-vendite-last-minute-per-la-champions-league/A~blt581c7e9a95f60103",
       "why": {
-        "ar": "تغلب النادي الأهلي على الاتحاد السكندري بثلاثة أهداف نظيفة في الدوري المصري الممتاز ليعزز مطاردته للصدارة.",
-        "en": "Al Ahly defeated Ittihad Alexandria 3-0 in the Egyptian Premier League to continue their chase for the top spot.",
-        "fr": "Al Ahly a battu Ittihad d'Alexandrie 3-0 en Premier League égyptienne pour poursuivre sa course en tête du classement."
+        "ar": "يستعد نادي بورتو لاستضافة سلافا براغ التشيكي على ملعب الدراجاو في بطولة دوري أبطال أوروبا.",
+        "en": "Porto is preparing to host Czech side Slavia Prague at Estadio do Dragao in the UEFA Champions League.",
+        "fr": "Porto se prépare à recevoir le club tchèque du Slavia Prague à l'Estadio do Dragao en Ligue des champions de l'UEFA."
       },
       "summary": {
-        "ar": "حقق الأهلي فوزًا ثمينًا بثلاثية نظيفة أمام الاتحاد السكندري على ستاد السلام لحساب الجولة الـ13 من الدوري المصري الممتاز. وقاد المدير الفني سامي قمصان تشكيلة متوازنة ضمت مصطفى شوبير في حراسة المرمى وإمام عاشور وأحمد سيد زيزو وأشرف بن شرقي في الهجوم. وجاءت الأهداف عبر ركلة جزاء وتمريرات منظمة حسمت اللقاء لصالحه ليرفع رصيده إلى 30 نقطة في المركز الثاني خلف بيراميدز المتصدر. وبهذه النتيجة، واصل الأهلي ضغطه وقوته الهجومية في مشوار الدفاع عن لقبه المحلي.",
-        "en": "Al Ahly secured a vital 3-0 victory against Ittihad Alexandria at Al Salam Stadium during the 13th round of the Egyptian Premier League. Coach Sami Qamsan deployed a strong lineup featuring Mostafa Shobeir in goal alongside key attacking threats like Emam Ashour, Zizo, and Achraf Bencharki. Goals scored through a penalty and well-coordinated plays propelled the Red Eagles to 30 points, keeping them firmly in second place behind Pyramids. The result underscores Al Ahly's relentless pursuit of the domestic championship title.",
-        "fr": "Al Ahly a arraché une précieuse victoire 3-0 face à Ittihad d'Alexandrie au stade Al Salam lors de la 13e journée du championnat égyptien. L'entraîneur Sami Qamsan a aligné une formation solide avec Mostafa Shobeir dans les buts et des cadres offensifs tels qu'Emam Ashour, Zizo et Achraf Bencharki. Grâce notamment à un penalty et une domination constante, les Rouges portent leur total à 30 points, confortant leur deuxième place derrière Pyramids. Ce succès témoigne de la détermination d'Al Ahly dans la course au titre national."
+        "ar": "يستضيف نادي بورتو نظيره سلافا براغ التشيكي على ملعب الدراجاو ضمن منافسات الجولة السابعة من مرحلة الدوري في بطولة دوري أبطال أوروبا لكرة القدم. ويعد هذا اللقاء هو المواجهة الرسمية الأولى تاريخياً بين الفريقين في المسابقات الأوروبية. ويخوض بورتو اللقاء بمعنويات مرتفعة بعد سلسلة من النتائج الإيجابية محلياً وقارياً، تضمنت فوزه المثير خارج أرضه على ليفربول ونتائجه المميزة في الدوري البرتغالي. وتتواصل عمليات بيع التذاكر للمشجعين الراغبين في حضور هذه القمة الأوروبية المرتقبة.",
+        "en": "Porto is getting ready to host Czech club Slavia Prague at Estadio do Dragao for the seventh matchday of the UEFA Champions League. This fixture marks the first-ever documented official meeting between the two clubs in European competition. Porto enters the match carrying strong momentum following positive results domestically and in Europe, including an away win against Liverpool and consistent league performances. Ticket sales and availability are drawing significant attention from supporters ahead of the clash.",
+        "fr": "Porto s'apprête à recevoir le club tchèque du Slavia Prague à l'Estadio do Dragao pour la septième journée de la Ligue des champions de l'UEFA. Cette rencontre constitue le tout premier duel officiel de l'histoire entre les deux formations en compétitions européennes. Porto aborde ce match en pleine confiance après une série de bons résultats sur la scène nationale et européenne, incluant une victoire à l'extérieur contre Liverpool. La billetterie suscite un vif intérêt chez les supporters en vue de ce choc continental."
       }
     },
     {
@@ -136,14 +154,33 @@
       "category": "culture",
       "news": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
       "why": {
-        "ar": "توفي الممثل وعالم راوديو رعاة البقر مارلين 'بوتس' سوثرلاند عن عمر ناهز 80 عامًا في منزله بمقاطعة نيو مكسيكو.",
-        "en": "Marlin 'Boots' Southerland, a veteran cowboy actor and rodeo participant, has passed away at home at the age of 80.",
-        "fr": "Marlin 'Boots' Southerland, acteur de westerns et ancien cowboy de rodéo, est décédé chez lui à l'âge de 80 ans."
+        "ar": "توفي الممثل الأمريكي وعامل المزرعة مارلين 'بوتس' ساذرلاند، أحد نجوم مسلسل 'يلوستون'، عن عمر ناهز 80 عاماً.",
+        "en": "American cowboy actor and 'Yellowstone' star Marlin 'Boots' Southerland has passed away at the age of 80.",
+        "fr": "L'acteur américain et star de 'Yellowstone' Marlin 'Boots' Southerland est décédé à l'âge de 80 ans."
       },
       "summary": {
-        "ar": "توفي الممثل الأمريكي مارلين 'بوتس' سوثرلاند، المعروف بأدواره البارزة في مسلسلات وأفلام رعي البقر، عن عمر يناهز 80 عامًا في منزله بمدينة موريارتي بولاية نيو مكسيكو. واشتهر سوثرلاند بتقديم شخصيات رعاة البقر الخشنة المستوحاة من حياته الواقعية كمتسابق في مسابقات الروديو والمزارع. وشارك الفنان الراحل في عدد من الأعمال التلفزيونية والسينمائية الكبرى مثل مسلسل 'يلوستون' الشهير وفيلم 'لا بلد للعجائز' للمخرجين الأخوين كوين وفيلم 'سيكاريو'. ونعت عائلته ومحبوه مسيرته المهنية الحافلة التي تجسد روح الغرب الأمريكي.",
-        "en": "Marlin 'Boots' Southerland, widely recognized for his rugged cowboy roles in film and television, has died at his home in Moriarty, New Mexico, at the age of 80. Southerland drew heavily on his real-life background as a rodeo rider and ranch hand for his authentic on-screen persona. Throughout his career, he appeared in high-profile projects including Taylor Sheridan's hit series 'Yellowstone', the Coen brothers' 'No Country for Old Men', and the crime thriller 'Sicario'. Family members and fans paid tribute to his legacy embodying the American West.",
-        "fr": "Marlin 'Boots' Southerland, célèbre pour ses rôles de cowboy bourru au cinéma et à la télévision, est décédé à son domicile de Moriarty au Nouveau-Mexique à l'âge de 80 ans. Southerland s'inspirait directement de sa véritable vie de cowboy et de participant aux rodéos pour incarner ses personnages. Au cours de sa carrière, il a notamment joué dans la série à succès 'Yellowstone' de Taylor Sheridan, ainsi que dans les films 'No Country for Old Men' des frères Coen et 'Sicario'. Sa famille et ses proches ont salué sa mémoire et son attachement à la culture de l'Ouest américain."
+        "ar": "رحل الممثل الأمريكي مارلين 'بوتس' ساذرلاند عن عمر يناهز 80 عاما في منزله بمدينة موريارتي بولاية نيو مكسيكو. اشتهر الراجل بأدوار راعي البقر الخشنة والحقيقية التي استمدها من حياته الواقعية كعامل في مصaroع الماشية وراكب ثيران محترف في الغرب الأمريكي. شارك ساذرلاند في العديد من الأعمال البارزة مثل مسلسل 'يلوستون' بدور المزارع وايد مورو، بالإضافة إلى مشاركته في فيلمي 'لا بلد للمسنين' و'سيكاريو'. ونعت عائلته مسيرته الحافلة التي تجسد روح الغرب الأمريكي الأصيل.",
+        "en": "American actor and real-life New Mexico cowboy Marlin 'Boots' Southerland passed away at his home in Moriarty at the age of 80. Southerland was widely recognized for portraying rugged, bare-knuckle cowboy roles that mirrored his actual life experiences in rodeos and cattle ranches across the American Southwest. Among his notable acting credits, he appeared in Taylor Sheridan's hit series 'Yellowstone' as rancher Wade Morrow, as well as in the acclaimed films 'No Country for Old Men' and 'Sicario'. His family remembered him as a true embodiment of the cowboy spirit.",
+        "fr": "L'acteur américain et cowboy de la vie réelle Marlin 'Boots' Southerland est décédé à son domicile de Moriarty à l'âge de 80 ans. Southerland était principalement connu pour ses rôles de cowboys rustiques qu'il tirait de sa propre expérience dans les rodéos et les fermes de l'Ouest américain. Il a notamment incarné le rancher Wade Morrow dans la série à succès 'Yellowstone', et a joué dans les films 'No Country for Old Men' et 'Sicario'. Sa famille a salué la mémoire d'un homme qui incarnait authentiquement l'esprit des cowboys."
+      }
+    },
+    {
+      "term": "هيفاء وهبي",
+      "countries": [
+        "AE",
+        "IQ"
+      ],
+      "category": "culture",
+      "news": "https://arabic.cnn.com/style/article/2026/12/28/haifa-wehbes-look-in-abu-dhabi",
+      "why": {
+        "ar": "أحيَت الفنانة اللبنانية هيفاء وهبي حفلاً غنائياً في العاصمة الإماراتية أبوظبي بإطلالة مميزة جمعت بين المخمل والدانتيل.",
+        "en": "Lebanese artist Haifa Wehbe performed a concert in Abu Dhabi wearing a striking velvet and lace dress.",
+        "fr": "L'artiste libanaise Haifa Wehbe a donné un concert à Abou Dhabi vêtue d'une robe remarquable en velours et dentelle."
+      },
+      "summary": {
+        "ar": "أحيَت النجمة اللبنانية هيفاء وهبي حفلاً ساهراً في العاصمة الإماراتية أبوظبي، حيث تألقت على المسرح بفستان طويل يجمع بين قماشي المخمل والدانتيل بلون كحلي داكن. شاركت وهبي جمهورها عبر حسابها الرسمي على إنستغرام صوراً من الأمسية معبرة عن سعادتها بالتفاعل الكبير والطاقة الإيجابية المتبادلة مع الحاضرين. تميز تصميم الفستان بقصة ضيقة وأكمام طويلة من الدانتيل مع تفاصيل كشكش، وأكملت إطلالتها بمجوهرات أنيقة وتسريحة شعر منسدلة. وحظي ظهورها بتفاعل واسع من قبل متابعيها عبر شبكات التواصل الاجتماعي.",
+        "en": "Lebanese singer and actress Haifa Wehbe performed a live concert in the UAE capital of Abu Dhabi, dazzling audiences in a dark navy velvet and lace gown. Wehbe shared photographs of the evening on her official Instagram account, expressing her joy over the enthusiastic audience interaction and positive energy. The gown featured a fitted silhouette, long lace sleeves with ruffled cuffs, and intricate detailing, complemented by elegant jewelry and loose natural waves in her hair. Her appearance drew significant admiration and media coverage.",
+        "fr": "La star libanaise Haifa Wehbe a animé un concert dans la capitale des Émirats arabes unis, Abou Dhabi, vêtue d'une longue robe en velours et dentelle bleu nuit. Wehbe a partagé des photos de la soirée sur son compte Instagram officiel, exprimant son bonheur face à l'accueil chaleureux du public. La robe se distinguait par une coupe cintrée, des manches longues en dentelle et des finitions soignées, qu'elle a complétées par des bijoux élégants. Sa prestation a suscité un large écho auprès de ses fans sur les réseaux sociaux."
       }
     },
     {
@@ -155,33 +192,14 @@
       "category": "sports",
       "news": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/",
       "why": {
-        "ar": "تأهل أسطورة التنس الصربي نوفاك ديوكوفيتش إلى نهائي بطولة 'سيكس كينغز سلام' المقامة في الرياض بعد فوزه على ألكسندر زفيريف.",
-        "en": "Serbian tennis legend Novak Djokovic reached the final of the Six Kings Slam exhibition tournament in Riyadh after defeating Alexander Zverev.",
-        "fr": "La légende serbe du tennis Novak Djokovic s'est qualifiée pour la finale du tournoi d'exhibition Six Kings Slam à Riyad après avoir battu Alexander Zverev."
+        "ar": "تأهل الصربي نوفاك ديوكوفيتش إلى نهائي بطولة 'سيكس كينغز سلام' للتنس في الرياض بعد فوزه على الألماني ألكسندر زفيريف.",
+        "en": "Serbia's Novak Djokovic advanced to the Six Kings Slam tennis final in Riyadh after defeating Germany's Alexander Zverev.",
+        "fr": "Le Serbe Novak Djokovic s'est qualifié pour la finale du tournoi de tennis Six Kings Slam à Riyad après avoir battu l'Allemand Alexander Zverev."
       },
       "summary": {
-        "ar": "بلغ الصربي المخضرم نوفاك ديوكوفيتش نهائي بطولة 'سيكس كينغز سلام' الاستعراضية للتنس في العاصمة السعودية الرياض، إثر فوزه الحاسم على المصنف الأول عالميًا الألماني ألكسندر زفيريف بمجموعتين دون رد بواقع 6-3 و6-4. وشهدت المباراة معاناة زفيريف من آلام في الظهر أثرت على أدائه وإرسالاته. وسيواجه ديوكوفيتش في المباراة النهائية الإيطالي لورينزو موسيتي الذي أطاح بسبع مرات بطل الكبرى كارلوس ألككاراز. ويحصل الفائز باللقب الكبير على جائزة مالية ضخمة قدرها 6 ملايين دولار، بينما ينال وصيفه 1.5 مليون دولار.",
-        "en": "Serbian tennis great Novak Djokovic advanced to the final of the Six Kings Slam exhibition tournament in Riyadh, Saudi Arabia, following a dominant 6-3, 6-4 victory over world No. 1 Alexander Zverev. Zverev appeared physically hampered during the match due to back issues that affected his movement and serve. Djokovic will face Italy's Lorenzo Musetti, who previously defeated Carlos Alcaraz, in Wednesday's championship match. The winner of the high-profile tournament will take home a grand prize of $6 million, while the runner-up collects $1.5 million.",
-        "fr": "Le champion serbe Novak Djokovic a validé son ticket pour la finale du tournoi d'exhibition Six Kings Slam à Riyad, en s'imposant 6-3, 6-4 face au numéro un mondial Alexander Zverev. Ce dernier a semblé diminué physiquement en raison de douleurs au dos qui ont pesé sur son service. Djokovic affrontera en finale l'Italien Lorenzo Musetti, vainqueur de Carlos Alcaraz lors du premier tournoi. Le vainqueur de cette prestigieuse compétition empochera la somme record de 6 millions de dollars, tandis que le finaliste repartira avec 1.5 million."
-      }
-    },
-    {
-      "term": "gurney darts",
-      "countries": [
-        "DE",
-        "FR"
-      ],
-      "category": "sports",
-      "news": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-so-heisst-gian-van-veen-wirklich",
-      "why": {
-        "ar": "حقق اللاعب داريل غيرني انتصارًا مثيرًا على الهولندي جيان فان فيين ضمن منافسات بطولة العالم للسهام في لندن.",
-        "en": "Daryl Gurney secured an exciting victory over the Netherlands' Gian van Veen at the World Darts Championship in London.",
-        "fr": "Daryl Gurney a arraché une victoire palpitante face au Néerlandais Gian van Veen lors du Championnat du monde de fléchettes à Londres."
-      },
-      "summary": {
-        "ar": "تمكن لاعب السهام الأيرلندي الشمالي داريل غيرني من قلب تأخره ليحقق فوزًا دراماتيكيًا بنتيجة 4-3 على منافسه الهولندي الشاب جيان فان فيين في الدور الثالث من بطولة العالم المقامة بقصر ألكسندرا. ورغم تقدم فان فيين المريح بثلاثة أشواط لشوط واحد، واصل غيرني قتاله ونجح في كسر إرسال منافسه في الشوط الفاصل والحاسم ليحسم اللقاء لصالحه. وبهذا الإنجاز، واصل غيرني عروضه القوية في البطولة، معززًا حظوظه بالتقدم نحو الأدوار النهائية المتقدمة للبطولة العالمية.",
-        "en": "Northern Irish darts competitor Daryl Gurney staged a brilliant comeback to defeat Dutch youngster Gian van Veen 4-3 during the third round of the World Darts Championship at Alexandra Palace. Although Van Veen initially dominated by securing a 3-1 set lead, Gurney demonstrated remarkable resilience by breaking his opponent early in the decisive seventh set and completing the turnaround. The thrilling victory propels Gurney further into the later stages of the prestigious London tournament.",
-        "fr": "Le joueur de fléchettes nord-irlandais Daryl Gurney a réalisé une superbe remontée pour s'imposer 4-3 face au jeune Néerlandais Gian van Veen lors du troisième tour du Championnat du monde à l'Alexandra Palace. Alors que Van Veen menait 3 sets à 1, Gurney a su inverser la tendance en remportant les manches décisives pour valider sa qualification. Cette victoire dramatique permet au Nord-Irlandais de poursuivre sa route dans cette prestigieuse compétition londonienne."
+        "ar": "بلغ أسطورة التنس الصربي نوفاك ديوكوفيتش المباراة النهائية لبطولة 'سيكس كينغز سلام' الاستعراضية المقامة في العاصمة السعودية الرياض. جاء تأهل ديوكوفيتش بعد فوزه المستحق على المصنف الأول عالمياً الألماني ألكسندر زفيريف بمجموعتين دون رد بواقع 6-3 و6-4، مستغلاً تراجع أداء منافسه بسبب إصابة طفيفة في الظهر. وسيواجه ديوكوفيتش في المباراة النهائية الإيطالي لورينزو موسيتي الذي تغلب بدوره على الإسباني كارلوس ألكاراز. ويحصل الفائز باللقب على جائزة مالية كبرى قدرها ستة ملايين دولار.",
+        "en": "Serbian tennis legend Novak Djokovic advanced to the final of the Six Kings Slam exhibition tournament in Riyadh, Saudi Arabia. Djokovic secured his spot by defeating world No. 1 Alexander Zverev in straight sets 6-3, 6-4, as the German player struggled with apparent back discomfort. In the final, Djokovic will face Italy's Lorenzo Musetti, who triumphed over major champion Carlos Alcaraz in the first semifinal. The winner of the high-profile tournament will take home a grand prize of $6 million.",
+        "fr": "La légende serbe du tennis Novak Djokovic s'est qualifiée pour la finale du tournoi exhibition Six Kings Slam à Riyad, en Arabie saoudite. Djokovic a validé son billet en s'imposant en deux sets (6-3, 6-4) face au numéro un mondial Alexander Zverev, ce dernier étant gêné par des douleurs au dos. En finale, Djokovic affrontera l'Italien Lorenzo Musetti, vainqueur de Carlos Alcaraz. Le vainqueur de cette prestigieuse compétition empochera un chèque record de six millions de dollars."
       }
     },
     {
@@ -192,14 +210,14 @@
       "category": "business",
       "news": "https://punchng.com/obis-aide-releases-fidelity-letter-on-disputed-bank-account/",
       "why": {
-        "ar": "نشر فريق بيتر أوبي السياسي وثيقة رسمية صادرة عن بنك فيديليتي لتوضيح الجدل الدائر حول حسابه المصرفي.",
-        "en": "The media aide of Nigerian politician Peter Obi released an official Fidelity Bank document to address banking disputes.",
-        "fr": "L'équipe de communication de l'homme politique nigérian Peter Obi a publié un document officiel de la Fidelity Bank pour dissiper les controverses bancaires."
+        "ar": "نشر المستشار الإعلامي للسياسي النيجيري بيتر أوبي خطاباً صادراً عن بنك فيدليتي لتوضيح الجدل الدائر حول حسابه المصرفي.",
+        "en": "The media aide of Nigerian politician Peter Obi released a Fidelity Bank letter to clarify the ongoing controversy over his bank account.",
+        "fr": "L'attaché de presse du homme politique nigérian Peter Obi a publié une lettre de Fidelity Bank pour clarifier la polémique autour de son compte."
       },
       "summary": {
-        "ar": "أفرج فالنتين أوبيينيم، المستشار الاعلامي للسياسي النيجيري ومرشح الرئاسة السابق بيتر أوبي، عن رسالة رسمية منسوبة إلى بنك فيديليتي لحسم الجدل حول حساب مصرفي متنازع عليه. وأوضحت الوثيقة المؤرخة في 22 ديسمبر 2026 أن الحساب وُجد في سجلات البنك منذ مارس 2003 قبل أن يتم تحديث رقمه في يناير 2011 تماشيًا مع توجيهات البنك المركزي لتوحيد الحسابات. وجاء هذا النشر للرد على تحقيقات صحفية سابقة زعمت عدم وجود الحساب المصرفي المذكور، مما أثار نقاشًا واسع النطاق في الأوساط السياسية النيجيرية.",
-        "en": "Valentine Obienyem, media aide to Nigerian political figure Peter Obi, published an official letter attributed to Fidelity Bank to address an ongoing controversy regarding a disputed bank account. Dated December 22, 2026, the document confirms that the account was originally opened in March 2003 and later updated in January 2011 in compliance with Central Bank of Nigeria NUBAN directives. The release was intended to counter previous investigative reports questioning the existence of the financial record, sparking widespread public discussion across Nigeria.",
-        "fr": "Valentine Obienyem, conseiller en communication de l'homme politique nigérian Peter Obi, a publié un courrier officiel attribué à la Fidelity Bank afin de clore une polémique autour d'un compte bancaire contesté. Daté du 22 décembre 2026, le document confirme que le compte a été ouvert en mars 2003 avant d'être mis à jour en janvier 2011 conformément aux directives de la banque centrale. Cette publication fait suite à des enquêtes de presse remettant en cause l'existence de ce compte, suscitant un vif débat politique au Nigeria."
+        "ar": "أصدر فالنتين أوبينييم، المستشار الإعلامي للمرشح الرئاسي النيجيري السابق بيتر أوبي، خطاباً رسمياً من بنك فيدليتي مؤرخاً في 22 ديسمبر 2026 لتفنيد التقارير الصحفية المثارة حول حساب مصرفي غير مفقود. ويوضح الخطاب أن الحساب رقم 2280700013 فُتح باسم أوبي في مارس 2003 وتم تحويله لاحقاً في عام 2011 إلى رقم حساب موحد وفقاً لتوجيهات البنك المركزي النيجيري. وجاء نشر هذه الوثيقة رداً على التحقيقات الصحفية التي نشرتها صحيفة 'بريميوم تايمز' والتي شككت في السجلات المالية لأوبي.",
+        "en": "Valentine Obienyem, media aide to Nigerian political figure Peter Obi, published an official letter from Fidelity Bank dated December 22, 2026, to address an ongoing controversy regarding financial records. The letter clarifies that account number 2280700013 was originally opened in Obi's name in March 2003 and later updated to a standardized format in January 2011 following Central Bank of Nigeria directives. The release of this document came in response to investigative reports published by Premium Times that questioned the authenticity of Obi's account history.",
+        "fr": "Valentine Obienyem, attaché de presse de l'homme politique nigérian Peter Obi, a publié une lettre officielle de Fidelity Bank datée du 22 décembre 2026 afin de dissiper la polémique concernant ses archives financières. Le document précise que le compte numéro 2280700013 avait été ouvert au nom d'Obi en mars 2003 avant d'être converti au format standardisé en janvier 2011 conformément aux directives de la banque centrale. Cette publication fait suite aux enquêtes journalistiques de Premium Times remettant en cause l'historique bancaire d'Obi."
       }
     },
     {
@@ -210,32 +228,50 @@
       "category": "sports",
       "news": "https://web.de/magazine/sport/darts/60000-pfund-praemie-trotz-darter-martin-schindler-43092182",
       "why": {
-        "ar": "صنع الألماني مارتن شيندلر التاريخ في بطولة العالم للسهام بتسجيله رمية مثالية غير مسبوقة.",
-        "en": "German darts player Martin Schindler made history at the World Darts Championship by hitting a historic nine-dart finish.",
-        "fr": "Le joueur allemand Martin Schindler est entré dans l'histoire du Championnat du monde de fléchettes en réalisant une manche parfaite inédite."
+        "ar": "كتب الألماني مارتن شيندلر التاريخ في بطولة العالم للدارتس بلندن كأول لاعب ألماني يسجل رمية مثالية من تسعة أسهم.",
+        "en": "German darts player Martin Schindler made history at the World Darts Championship in London by hitting a historic nine-darter.",
+        "fr": "Le joueur allemand de fléchettes Martin Schindler est entré dans l'histoire aux Championnats du monde à Londres en réalisant un neuf-fléchettes parfait."
       },
       "summary": {
-        "ar": "دخل الألماني مارتن شيندلر تاريخ بطولة العالم للسهام المقامة في لندن من أوسع أبوابها، بعدما أصبح أول لاعب ألماني يحقق رمية مثالية (تسع رميات) في تاريخ البطولة الرسمية. وتغلب شيندلر، المصنف الثاني عالميًا بين الألمان، على منافسه البولندي كزافييه راتايسكي بنتيجة 4-2 ليبلغ الدور الرابع للمرة الأولى. ورغم الإنجاز التاريخي، أشارت تقارير إلى إلغاء المكافأة المالية الخاصة بالرمية المثالية والبالغة 60 ألف جنيه استرليني هذا العام، وهو ما استقبله اللاعب بروح مرحة وهادئة.",
-        "en": "German darts star Martin Schindler wrote his name into the history books at the World Darts Championship in London by becoming the first German player to throw a perfect nine-dart leg. Schindler overcame Poland's Krzysztof Ratajski 4-2 in their third-round clash to reach the last 16 for the first time. Despite the incredible feat, the £60,000 special bonus for a nine-darter was not offered this year, a missing prize that the 30-year-old athlete accepted with humor and grace.",
-        "fr": "Le joueur allemand Martin Schindler est entré dans l'histoire lors du Championnat du monde de fléchettes à Londres en devenant le premier joueur de son pays à réussir une manche parfaite de neuf fléchettes. Schindler s'est imposé 4-2 face au Polonais Krzysztof Ratajski lors du troisième tour pour se qualifier pour la première fois en huitièmes de finale. Malgré cet exploit mémorable, la prime spéciale de 60 000 livres sterling pour un tel exploit a été supprimée cette année, ce que l'athlète a pris avec le sourire."
+        "ar": "حقق الألماني مارتن شيندلر إنجازاً تاريخياً غير مسبوق في بطولة العالم للدارتس المقامة على صالة ألكساندرا بالاس في لندن، ليصبح أول لاعب ألماني يسجل رمية مثالية من تسعة أسهم في تاريخ البطولة. وجاء هذا الإنجاز البارز خلال فوزه بنتيجة 4-2 على البولندي كريستوف راتايسكي، مما قاده للتأهل إلى دور الـ16 لأول مرة في مسيرته. ورغم غياب الجائزة المالية الخاصة التي كانت معتمدة في الأعوام السابقة لهذا الإنجاز، إلا أن شيندلر أبدى سعادته العارمة بالتاريخ الذي سطره وبأداءه المبهر أمام الجماهير.",
+        "en": "German professional darts player Martin Schindler made history at the PDC World Championship at London's Alexandra Palace by becoming the first German ever to hit a perfect nine-darter. Schindler achieved the milestone during his 4-2 third-round victory over Poland's Krzysztof Ratajski, securing his first-ever appearance in the tournament's last 16. Although a special cash bonus previously awarded for a nine-darter was absent this year, Schindler embraced the historic feat and expressed elation over his milestone performance in front of the ecstatic crowd.",
+        "fr": "Le joueur allemand de fléchettes Martin Schindler est entré dans l'histoire lors du Championnat du monde de la PDC à l'Alexandra Palace de Londres en devenant le tout premier Allemand à réussir un neuf-fléchettes parfait. Schindler a accompli cet exploit lors de sa victoire (4-2) au troisième tour contre le Polonais Krzysztof Ratajski, se qualifiant ainsi pour la première fois pour les huitièmes de finale. Bien qu'aucune prime spéciale ne soit attribuée cette année pour cette performance, Schindler a savouré ce moment historique avec le public."
       }
     },
     {
-      "term": "uzak şehir fragman",
+      "term": "daryl gurney",
       "countries": [
-        "TR"
+        "DE"
       ],
-      "category": "culture",
-      "news": "https://www.kanald.com.tr/uzak-sehir/fragmanlar/uzak-sehir-79-bolum-fragmani",
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/darts/live/c6vg2vn49npjt",
       "why": {
-        "ar": "صدر الإعلان الترويجي للحلقة الجديدة من المسلسل التركي الشهير 'مدينة بعيدة'.",
-        "en": "The promotional trailer for the upcoming episode of the popular Turkish drama series 'Uzak Şehir' has been released.",
-        "fr": "La bande-annonce du nouvel épisode de la série dramatique turque à succès 'Uzak Şehir' a été dévoilée."
+        "ar": "حقق الأيرلندي الشمالي داريل غورني ريمونتادا مذهلة ليفوز على الهولندي جيان فان فيين في بطولة العالم للدارتس.",
+        "en": "Northern Irish darts player Daryl Gurney pulled off a stunning comeback victory over Dutchman Gian van Veen at the World Darts Championship.",
+        "fr": "Le joueur nord-irlandais de fléchettes Daryl Gurney a réalisé une remontée spectaculaire pour s'imposer face au Néerlandais Gian van Veen au Championnat du monde."
       },
       "summary": {
-        "ar": "أُطلق الإعلان الترويجي للحلقة القادمة من المسلسل التركي الدرامي 'مدينة بعيدة' الذي يعرض على قناة 'كانال دي'. وتشهد أحداث الحلقة تطورات مشوقة ومواجهات ساخنة بين أبطال العمل، بما في ذلك اعترافات شخصية مثيرة وتوترات عائلية متصاعدة تهدد بإنهاء زفاف باكيز بشكل دموي. ويقوم ببطولة المسلسل نخبة من النجوم البارزين مثل سينيم أونسال وأوزان أقباط، مما يرفع من حماسة المتابعين لمتابعة الأحداث الجديدة التي تبث مساء الإثنين.",
-        "en": "The promotional trailers for the upcoming episodes of the hit Turkish drama series 'Uzak Şehir', starring Sinem Ünsal and Ozan Akbaba, have been officially released by Kanal D. The storyline features dramatic confrontations, emotional confessions, and mounting tension surrounding Pakize's impending wedding, which threatens to take a dark and bloody turn. Fans eagerly anticipate the broadcast of the new episodes on Monday evenings as the intricate family conflicts unfold on screen.",
-        "fr": "La bande-annonce du prochain épisode de la série dramatique turque 'Uzak Şehir', portée par les acteurs Sinem Ünsal et Ozan Akbaba, a été diffusée sur Kanal D. L'intrigue promet de nouveaux rebondissements dramatiques, des aveux poignants et des tensions familiales croissantes autour du mariage de Pakize, qui risque de mal tourner. Les téléspectateurs suivent avec attention ces développements diffusés chaque lundi soir sur la chaîne turque."
+        "ar": "شهدت بطولة العالم للدارتس المقامة في صالة ألكساندرا بالاس بلندن عودة درامية أبطالها الأيرلندي الشمالي داريل غورني الذي قلب تأخره أمام وصيف بطل العالم الهولندي جيان فان فيين إلى فوز مثير بنتيجة 4-3. وكان فان فيين في طريقه لحسم المواجهة بعد تقدمه بثلاثة أشواط مقابل شوط واحد، إلا أن غورني استعاد تركيزه ورفع مستوى أّدائه تدريجياً ليحسم المجموعة الفاصلة لصالحه. وتسببت هذه الهزيمة في خروج مرير للاعب الهولندي الذي بلغ نهائي النسخة الماضية.",
+        "en": "The PDC World Darts Championship at London's Alexandra Palace witnessed a dramatic comeback as Northern Ireland's Daryl Gurney overturned a 3-1 deficit to defeat Dutch runner-up Gian van Veen 4-3 in a thrilling third-round encounter. Van Veen appeared poised for victory after establishing a comfortable lead, but Gurney mounted a remarkable resurgence, winning consecutive sets and dominating the deciding leg to seal the upset. The loss marks a painful exit for Van Veen, who reached the tournament's final last year.",
+        "fr": "Le Championnat du monde de fléchettes à l'Alexandra Palace de Londres a été le théâtre d'une remontée spectaculaire de l'Nord-Irlandais Daryl Gurney, qui a renversé le vice-champion du monde néerlandais Gian van Veen pour s'imposer 4-3. Alors que Van Veen menait 3 sets à 1 et semblait se diriger vers la victoire, Gurney a élevé son niveau de jeu pour arracher la décision dans un septième set décisif. Cette défaite prématurée constitue une grosse déception pour le joueur néerlandais finaliste de la précédente édition."
+      }
+    },
+    {
+      "term": "van veen",
+      "countries": [
+        "DE"
+      ],
+      "category": "sports",
+      "news": "https://nos.nl/liveblog/2645619-humphries-op-voorsprong-tegen-edhouse-straks-van-veen-tegen-gurney-zonneveld-uitgeschakeld",
+      "why": {
+        "ar": "ودع الهولندي جيان فان فيين بطولة العالم للدارتس بعد خسارته الدرامية أمام الأيرلندي الشمالي داريل غورني.",
+        "en": "Dutch darts player Gian van Veen exited the World Darts Championship following a dramatic loss to Daryl Gurney.",
+        "fr": "Le joueur néerlandais de fléchettes Gian van Veen a été éliminé du Championnat du monde après une défaite dramatique face à Daryl Gurney."
+      },
+      "summary": {
+        "ar": "خرج المرشح البارز والهولندي جيان فان فيين بشكل مفاجئ من منافسات الدور الثالث لبطولة العالم للدارتس في لندن إثر هزيمته أمام داريل غورني بنتيجة 4-3. وكان فان فيين المسيطر على مجريات اللقاء في بدايته ومتقدمًا بنتيجة 3-1 في الأشواط، قبل أن يتراجع مستواه ويسمح لمنافسه الأيرلندي الشمالي بتحقيق عودة تاريخية وخطف بطاقة التأهل. ويُعد هذا الإقصاء صدمة كبيرة للجماهير الهولندية التي كانت تمني النفس بمواصلة مشواره الناجح بعد وصوله لنهائي العام الماضي.",
+        "en": "Dutch darts star Gian van Veen suffered a shock elimination from the third round of the World Darts Championship in London after a 4-3 defeat to Daryl Gurney. Van Veen initially controlled the match, establishing a 3-1 set lead, but faltered as Gurney staged a brilliant comeback to capture the deciding seventh set. The defeat marks a disappointing end for Van Veen at Alexandra Palace, dealing a blow to Dutch representation following finalist aspirations from the previous year.",
+        "fr": "La star néerlandaise des fléchettes Gian van Veen a connu une élimination surprenante au troisième tour du Championnat du monde à Londres après sa défaite 4-3 contre Daryl Gurney. Bien qu'il ait mené 3 sets à 1 et dominé le début de rencontre, Van Veen a cédé face à la remontée de son adversaire dans les derniers sets. Cette défaite met un terme amer au parcours du Néerlandais à l'Alexandra Palace."
       }
     },
     {
@@ -244,106 +280,52 @@
         "ID"
       ],
       "category": "business",
-      "news": "https://www.kompas.com/tren/read/2026/12/28/080000865/jadwal-lengkap-tanggal-merah-januari-2027-kapan-saja-",
+      "news": "https://www.kompas.com/jawa-tengah/read/2026/12/29/060300588/kalender-2027-lengkap-dengan-tanggal-merah-dan-cuti-bersama-total-26",
       "why": {
-        "ar": "أعلنت الحكومة الإندونيسية عن جدول العطلات الرسمية وأيام الإجازات المشتركة لعام 2027.",
-        "en": "The Indonesian government has officially announced the national public holidays and joint leave schedule for 2027.",
-        "fr": "Le gouvernement indonésien a officiellement publié le calendrier des jours fériés et des congés communs pour l'année 2027."
+        "ar": "أعلنت الحكومة الإندونيسية عن جدول العطلات الرسمية وأيام الإجازات الجماعية لعام 2027 بإجمالي 26 يوم عطلة.",
+        "en": "The Indonesian government announced the official calendar of national holidays and collective leave days for 2027, totaling 26 days off.",
+        "fr": "Le gouvernement indonésien a annoncé le calendrier officiel des jours fériés et des congés collectifs pour 2027, totalisant 26 jours de repos."
       },
       "summary": {
-        "ar": "اعتمدت الحكومة الإندونيسية جدول العطلات الرسمية وأيام الإجازات المشتركة لعام 2027 بموجب مرسوم مشترك لعدة وزارات. ويتضمن التقويم الجديد 18 يوم عطلة رسمية وثمانية أيام إجازة مشتركة، ليبلغ إجمالي الأيام الحمراء على التقويم 26 يومًا خلال العام. ويهدف هذا الإعلان إلى توفير مرونة أكبر للمواطنين والمؤسسات الحكومية والشركات في التخطيط لأنشطتهم وبرامجهم السنوية، حيث تخلو شهر يناير من إجازات مشتركة بانتظار عطلة رأس السنة الصينية في فبراير.",
-        "en": "The Indonesian government has formally established the national public holidays and joint leave dates for 2027 through a joint ministerial decree. The schedule outlines a total of 18 national holidays and eight joint leave days, amounting to 26 official red-letter dates for the year. This calendar serves as an essential guideline for citizens, government institutions, and private enterprises to plan their annual activities, with January containing standard holidays ahead of the Chinese New Year celebrations in February.",
-        "fr": "Le gouvernement indonésien a officialisé le calendrier des jours fériés et des congés communs pour l'année 2027 par le biais d'un décret ministériel conjoint. Le programme prévoit 18 jours fériés nationaux et huit jours de congés conjoints, totalisant 26 dates officielles pour l'année. Ce calendrier sert de référence aux citoyens, aux institutions et aux entreprises pour planifier leurs activités annuelles, le mois de janvier ne comportant pas de congés conjoints avant les célébrations du Nouvel An chinois en février."
+        "ar": "أعلنت الحكومة الإندونيسية رسمياً عن جدول العطلات الرسمية وأيام الإجازات الجماعية (Cuti Bersama) لعام 2027، وذلك وفقاً لقرار مشترك صدر عن عدة وزارات. ويتضمن التقويم الجديد 18 يوم عطلة رسمية تشمل الأعياد الدينية والوطنية، بالإضافة إلى 8 أيام إجازة جماعية، ليصل إجمالي أيام الراحة إلى 26 يوماً طوال العام. وتأتي هذه الخطوة لمساعدة المواطنين على التخطيط المبكر لخطط السفر والعطلات العائلية وأنشطة العمل خلال العام المقبل.",
+        "en": "The Indonesian government officially released the calendar for national holidays and collective leave days (Cuti Bersama) for the year 2027, stipulated through a joint ministerial decree. The schedule outlines 18 national holidays commemorating religious and historic events, alongside eight collective leave days, bringing the total time off to 26 days throughout the year. The announcement aims to assist citizens and businesses in planning travel arrangements, family events, and work schedules well in advance.",
+        "fr": "Le gouvernement indonésien a officialisé le calendrier des jours fériés nationaux et des congés collectifs (Cuti Bersama) pour l'année 2027, ratifié par un décret interministériel. Le programme prévoit 18 jours fériés consacrés aux fêtes religieuses et nationales, ainsi que 8 jours de congés collectifs, portant le total à 26 jours de repos sur l'année. Cette publication permet aux citoyens et aux entreprises d'anticiper la planification de leurs voyages et de leurs activités pour l'année à venir."
       }
     },
     {
-      "term": "아파트",
+      "term": "patrick stewart",
       "countries": [
-        "KR"
+        "GB"
       ],
-      "category": "world",
-      "news": "https://www.yna.co.kr/view/AKR20261228151700098",
+      "category": "culture",
+      "news": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/star-trek-ep-fondly-recalls-180003686.html",
       "why": {
-        "ar": "لقي شخص مصرعه واعتُبر العشرات في عداد المفقودين إثر انهيار مبنى سكني مكون من أربعة طوابق في مدينة ليفركوزن الألمانية.",
-        "en": "One person died and over a dozen were missing following the collapse of a four-story apartment building in Leverkusen, Germany.",
-        "fr": "Une personne est décédة et plus d'une dizaine sont portées disparues après l'effondrement d'un immeuble d'appartements à Leverkusen, en Allemagne."
+        "ar": "تذكر منتج مسلسل 'ستار تريك' تيري ماتالاس المشاهد الأخيرة وردود الفعل المؤثرة للنجم الراحل باتريك ستيوارت.",
+        "en": "'Star Trek' executive producer Terry Matalas reflected on the emotional final scenes and genuine reactions of the late actor Patrick Stewart.",
+        "fr": "Le producteur exécutif de 'Star Trek' Terry Matalas est revenu sur les scènes finales émouvantes et les réactions authentiques de feu Patrick Stewart."
       },
       "summary": {
-        "ar": "شهدت مدينة ليفركوزن غربي ألمانيا انهيار مبنى سكني مكون من أربعة طوابق بشكل كامل عقب سماع دوي عدة انفجارات. وأسفر الحادث عن مقتل شخص واحد وفقدان نحو عشرة آخرين تحت الأنقاض، بينما هرعت فرق الإنقاذ التي تضم نحو 300 عنصر مدعومين بالكلاب المدربة والآليات الثقيلة لموقع الحادث للبحث عن الناجين. وأكدت السلطات المحلية إنقاذ عدة أشخاص مصابين ونقلهم للمستشفيات، بينما تشير التحقيقات الأولية إلى احتمال وقوع انفجار داخلي أدى إلى الدمار الهائل.",
-        "en": "A four-story apartment building in Leverkusen, western Germany, suffered a catastrophic collapse following a series of loud explosion noises. The disaster resulted in one confirmed fatality and over a dozen individuals reported missing beneath the rubble. Emergency response teams comprising around 300 personnel, backed by rescue dogs and heavy machinery, deployed to the site to search for survivors. Local authorities confirmed that several injured residents were rescued, while preliminary investigations point toward an explosion as the likely cause of the structural failure.",
-        "fr": "Un immeuble d'habitation de quatre étages s'est effondré à Leverkusen, dans l'ouest de l'Allemagne, à la suite de plusieurs détonations. Le drame a fait un mort et plus d'une dizaine de disparus piégés sous les décombres. Près de 300 secouristes, appuyés par des chiens de recherche et des grues, ont été mobilisés sur place pour fouiller les ruines. Les autorités locales ont indiqué que plusieurs personnes blessées avaient pu être sauvées, tandis que l'hypothèse d'une explosion est privilégiée pour expliquer l'effondrement."
+        "ar": "استعاد منتج مسلسل 'ستار تريك' تيري ماتالاس ذكريات العمل مع أسطورة الخيال العلمي باتريك ستيوارت، الذي توفي في شهر أكتوبر الماضي عن عمر يناهز 86 عاماً. وتحدث ماتالاس عن كواليس تصوير مشهد لعبة البوكر الشهير في الحلقة الأخيرة من سلسلة 'بيكارد'، حيث ترك الكاميرات تدور لفترة إضافية لالتقاط الضحكات واللحظات العفوية لطاقم العمل. ووصف ماتالاس ابتسامات ستيوارت خلال ذلك المشهد بالحقيقية والمؤثرة، معتبراً إياها وداعاً خالداً لشخصية جان-لوك بيكارد المحبوبة.",
+        "en": "'Star Trek' executive producer and showrunner Terry Matalas reflected on working with legendary science fiction actor Patrick Stewart, who passed away in October at the age of 86. Matalas fondly recalled the filming of the emotional final poker scene in the 'Star Trek: Picard' series finale, noting that he let cameras roll extra time to capture genuine laughter and camaraderie among the cast. Matalas emphasized that Stewart's smiles in those final moments were completely authentic, serving as a lasting tribute to the beloved character Jean-Luc Picard.",
+        "fr": "Le producteur exécutif de 'Star Trek' Terry Matalas a partagé ses souvenirs du tournage avec l'acteur légendaire Patrick Stewart, décédé en octobre à l'âge de 86 ans. Matalas est revenu sur la célèbre scène finale de poker dans la série 'Star Trek: Picard', expliquant qu'il avait laissé tourner les caméras plus longtemps pour immortaliser les rires et la complicité sincère des acteurs. Il a souligné que les sourires de Patrick Stewart dans ces derniers moments étaient authentiques, offrant un adieu mémorable au personnage de Jean-Luc Picard."
       }
     },
     {
-      "term": "자동차",
+      "term": "कर्मचारी भविष्य निधि",
       "countries": [
-        "KR"
+        "IN"
       ],
-      "category": "science",
-      "news": "https://www.yna.co.kr/view/AKR20261228031400003",
+      "category": "business",
+      "news": "https://www.aajtak.in/business/utility/photo/epfo-change-2026-salary-limit-pension-whatsapp-service-what-in-2027-upi-atm-pf-withdrawal-tutc-2731810-2026-12-27",
       "why": {
-        "ar": "حققت مجموعة هيوداي موتور الكورية إنجازًا غير مسبوق بتصدرها تصنيفات معهد التأمين والسلامة على الطرق السريعة الأمريكي للعام الثالث.",
-        "en": "Hyundai Motor Group achieved a record-breaking safety milestone by leading the IIHS crash safety awards in the US for the third consecutive year.",
-        "fr": "Le groupe Hyundai Motor a établi un record de sécurité en dominant les classements de l'IIHS aux États-Unis pour la troisième année consécutive."
+        "ar": "أقدمت منظمة صندوق الادخار التابعة للحكومة الهندية على إدخال تعديلات كبرى تشمل رفع الحد الأدنى للأجور وتسهيل عمليات السحب.",
+        "en": "The Employees' Provident Fund Organisation (EPFO) in India implemented major rule changes, including a salary limit hike and simplified withdrawals.",
+        "fr": "L'organisation indienne des fonds de prévoyance des salariés (EPFO) a introduit d'importantes modifications, notamment une hausse du plafond salarial et des retraits simplifiés."
       },
       "summary": {
-        "ar": "حصدت مجموعة هيونداي موتور الكورية الجنوبية أكبر عدد من جوائز السلامة والأمان الصادرة عن معهد التأمين والسلامة على الطرق السريعة الأمريكي (IIHS) للعام الثالث على التوالي. وحصلت المجموعة على تصنيفات رفيعة شملت 18 طرازًا مختلفًا ضمن جوائز أفضل خيارات السلامة، مع نيل 17 منها أعلى تقييم ممكن (TSP+). وشملت القائمة سيارات كهربائية وهجينة وتقليدية لعلامات هيونداي وكيا وجينيسيس. ويأتي هذا الإنجاز في ظل معايير اختبار صارمة جديدة فرضها المعهد لتقييم أنظمة تفادي الاصطدام وحماية الركاب.",
-        "en": "Hyundai Motor Group secured the highest number of safety awards from the US Insurance Institute for Highway Safety (IIHS) for the third straight year. A total of 18 vehicle models across the Hyundai, Kia, and Genesis brands earned top safety accolades, with 17 achieving the highest possible 'TSP+' rating. The honored lineup spans electric vehicles, hybrids, and traditional internal combustion cars. This recognition underscores the automaker's ongoing commitment to safety amidst newly strengthened collision-prevention testing standards implemented by the institute.",
-        "fr": "Le groupe automobile sud-coréen Hyundai Motor a battu un record en décrochant le plus grand nombre de prix de sécurité décernés par l'organisme américain IIHS pour la troisième année consécutive. Au total, 18 modèles des marques Hyundai, Kia et Genesis ont été récompensés, dont 17 ont obtenu la note maximale 'TSP+'. Cette sélection comprend aussi bien des véhicules électriques que hybrides et thermiques, témoignant des efforts constants du constructeur en matière de technologies de protection et de prévention des collisions."
-      }
-    },
-    {
-      "term": "mexico",
-      "countries": [
-        "MX"
-      ],
-      "category": "world",
-      "news": "https://www.jornada.com.mx/noticia/2026/12/28/politica/mexico-respalda-convocatoria-del-consejo-de-seguridad-de-la-onu-tras-ataque-de-eu-a-cuba",
-      "why": {
-        "ar": "أعلنت الحكومة المكسيكية دعمها لعقد اجتماع طارئ لمجلس الأمن الدولي عقب الهجوم الأمريكي على كوبا.",
-        "en": "The Mexican government expressed support for convening a UN Security Council meeting following the US attack on Cuba.",
-        "fr": "Le gouvernement mexicain a apporté son soutien à la convocation d'une réunion du Conseil de sécurité de l'ONU suite à l'attaque américaine contre Cuba."
-      },
-      "summary": {
-        "ar": "أكدت الحكومة المكسيكية دعمها الكامل للدعوة إلى عقد جلسة عاجلة لمجلس الأمن التابع للأمم المتحدة على خلفية الهجوم العسكري الذي شنته الولايات المتحدة ضد كوبا. ويأتي هذا الموقف الدبلوماسي وسط توترات سياسية وانتقادات مكسيكية للتدخلات الخارجية، فضلاً عن تقارير اقتصادية تشير إلى تراجع كبير في الصادرات المكسيكية الموجهة لكوبا. وفي المقابل، وجه الرئيس الأمريكي دونالد ترامب انتقادات حادة للرئيسة المكسيكية شينباوم بعد إدانتها للضربة العسكرية، طالبًا منها التركيز على شؤون بلادها الداخلية.",
-        "en": "The Mexican government has backed calls for a United Nations Security Council meeting following a US military strike against Cuba. This diplomatic stance comes amid heightened geopolitical tensions and economic data showing a sharp drop in Mexican exports to Cuba prior to the escalation. In response to Mexico's official condemnation of the military action, US President Donald Trump publicly told Mexican President Sheinbaum to focus on her own domestic affairs, escalating bilateral friction.",
-        "fr": "Le gouvernement mexicain a exprimé son soutien à la convocation d'une réunion d'urgence du Conseil de sécurité de l'ONU après l'attaque militaire menée par les États-Unis contre Cuba. Cette position diplomatique intervient dans un contexte de tensions accrues et de baisse marquée des exportations mexicaines vers l'île. En réaction à la condamnation officielle du Mexique par la présidente Sheinbaum, le président américain Donald Trump l'a exhortée à s'occuper des affaires intérieures de son pays, accentuant les frictions bilatérales."
-      }
-    },
-    {
-      "term": "pumas unam",
-      "countries": [
-        "MX"
-      ],
-      "category": "sports",
-      "news": "https://www.marca.com/mx/futbol/liga-mx/2026/12/28/durdevic-eliminar-america-posibilidad-pumas-generando-burlas-monterrey.html",
-      "why": {
-        "ar": "يسعى نادي بوماس أونام المكسيكي لتعزيز خط هجومه بالتعاقد مع المهاجم المونتينيغري يوروش دورديفيتش للموسم الجديد.",
-        "en": "Mexican club Pumas UNAM is reportedly targeting Montenegrin striker Uros Durdevic to reinforce their squad for the upcoming season.",
-        "fr": "Le club mexicain de Pumas UNAM s'intéresse à l'attaquant monténégrin Uros Durdevic pour renforcer son effectif en vue de la nouvelle saison."
-      },
-      "summary": {
-        "ar": "يخوض نادي بوماس أونام المكسيكي مفاوضات مكثفة لتدعيم صفوفه الهجومية استعدادًا لبطولة الدوري (كلاوسورا 2027)، حيث يبرز اسم المهاجم المونتينيغري يوروش دورديفيتش كأبرز المرشحين للانضمام للفريق. ولعب دورديفيتش سابقًا لفترة قصيرة مع نادي مونتيري، تميز خلالها بتسجيل هدف حاسم في مرمى أمريكا ضمن الأدوار الإقصائية. وفي سياق متصل، تدرس إدارة النادي خيارات أخرى وتستبعد تجديد عقد اللاعب خوسيه خوان ماسياس نظراً لتاريخه الطويل مع الإصابات البدنية.",
-        "en": "Mexican Liga MX side Pumas UNAM is actively pursuing the transfer of Montenegrin striker Uros Durdevic to strengthen their attacking options ahead of the Clausura 2027 tournament. Durdevic previously played for Rayados de Monterrey, where his tenure included scoring a crucial penalty against Club América in the quarterfinals. Meanwhile, club management is reportedly reconsidering contract renewals for other players like José Juan Macías due to recurring injury histories, as they race against the transfer window clock.",
-        "fr": "Le club mexicain de Pumas UNAM s'active sur le marché des transferts pour enrôler l'attaquant monténégrin Uros Durdevic en vue du tournoi Clausura 2027. Durdevic a évolué brièvement avec les Rayados de Monterrey, s'illustrant notamment par un penalty décisif inscrit face au Club América en quarts de finale. Parallèlement, la direction du club écarte l'idée de prolonger José Juan Macías en raison de ses nombreux pépins physiques, alors que les équipes accélèrent leurs recrutements."
-      }
-    },
-    {
-      "term": "canadian blood services",
-      "countries": [
-        "CA"
-      ],
-      "category": "health",
-      "news": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905",
-      "why": {
-        "ar": "أطلقت وكالة خدمات الدم الكندية نداءً عاجلًا للمتبرعين بعد تعرض أنظمتها الإلكترونية لخرق سيبراني.",
-        "en": "Canadian Blood Services issued an urgent public appeal for walk-in donors after a cybersecurity incident shut down booking systems.",
-        "fr": "La Société canadienne du sang a lancé un appel urgent aux dons sans rendez-vous suite à un incident de cybersécurité ayant affecté ses systèmes."
-      },
-      "summary": {
-        "ar": "دعت وكالة خدمات الدم الكندية المواطنين المؤهلين إلى التوجه مباشرة لمراكز التبرع دون الحاجة لحجز مواعيد مسبقة، إثر تعرض أنظمتها الإلكترونية لحادث سيبراني أدى لإيقاف منصة الحجوزات. وأكد المسؤولون أن الحادث تزامن مع فترة العطلات التي تشهد بطبيعة الحال تحديات في جمع وحدات الدم الكافية للمستشفيات. وعلى الرغم من توفر مخزون كافي حالياً للمرضى، إلا أن تواصل التحديات قد يضغط على المخزون الوطني، مما استدعى مناشدة مجتمعية عاجلة لجميع فصائل الدم وخاصة الفصيلة السلبية.",
-        "en": "Canadian Blood Services has urgently appealed for eligible walk-in donors following a cybersecurity incident that forced its appointment booking systems offline ahead of the holidays. Agency CEO Dr. Graham Sher noted that the digital disruption severely impacted donation planning during an already challenging period of the year. While hospitals currently maintain adequate blood product supplies, sustained collection shortages could jeopardize national inventories. The agency emphasized the critical need for all blood types, particularly O-negative.",
-        "fr": "La Société canadienne du sang a lancé un appel pressant aux donneurs bénévoles pour qu'ils se présentent sans rendez-vous dans ses centres, suite à un incident de cybersécurité ayant mis hors service son système de réservation en ligne. Les dirigeants ont souligné que cette cyberattaque complique la collecte durant la période des fêtes, traditionnellement difficile. Bien que les hôpitaux disposent pour l'instant des stocks nécessaires, la pénurie de planification pourrait menacer les réserves nationales, en particulier pour les groupes universels comme le O-négatif."
+        "ar": "أدخلت منظمة صندوق الادخار للموظفين في الهند (EPFO) سلسلة من التعديلات الهامة التي دخلت حيز التنفيذ لتعزيز شبكة الحماية الاجتماعية للموظفين. وشملت التعديلات الأبرز رفع حد الراتب الإلزامي للتغطية التأمينية من 15 ألف روبية إلى 25 ألف روبية شهرياً، إلى جانب تبسيط قواعد السحب الجزئي ودمج 13 بنداً مختلفاً في ثلاث فئات رئيسية لتسهيل تلبية احتياجات السكن والتعليم والزواج. كما أتاحت المنظمة خدمات عبر تطبيق واتساب لتسريع تسوية المطالبات المالية للمستفيدين.",
+        "en": "The Employees' Provident Fund Organisation (EPFO) in India introduced major regulatory changes aimed at strengthening social security benefits for members. Key updates include raising the mandatory EPF wage ceiling coverage from 15,000 rupees to 25,000 rupees per month, alongside streamlining partial withdrawal rules by merging 13 disparate provisions into three main categories for housing, education, and marriage. Additionally, EPFO introduced WhatsApp-based services to facilitate quicker claim settlements and improve overall administrative efficiency for millions of subscribers.",
+        "fr": "L'organisation indienne des fonds de prévoyance des salariés (EPFO) a mis en œuvre d'importantes modifications réglementaires visant à renforcer la protection sociale des membres. Parmi les principales mesures figure l'augmentation du plafond salarial obligatoire de 15 000 à 25 000 roupies par mois, ainsi que la simplification des règles de retrait partiel regroupées en trois catégories principales. L'organisation a également mis en place des services via WhatsApp pour accélérer le traitement des demandes des bénéficiaires."
       }
     }
   ]
