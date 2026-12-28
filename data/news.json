@@ -1,6 +1,36 @@
 {
-  "updated": "2026-12-28T16:54:54.251Z",
+  "updated": "2026-12-28T17:15:37.340Z",
   "items": [
+    {
+      "id": "03a24375",
+      "title": "Why zombie-ant corpses linger longer",
+      "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "source": "Ars Technica",
+      "lang": "en",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/cordyceps1-1152x648.jpg",
+      "date": "2026-12-28T17:05:07.000Z"
+    },
+    {
+      "id": "d9b65706",
+      "title": "Ces 400 robots sont enfermés dans un hangar et font la vaisselle 24 heures sur 24",
+      "link": "https://www.01net.com/actualites/ces-400-robots-sont-enfermes-dans-un-hangar-et-font-la-vaisselle-24-heures-sur-24.html",
+      "source": "01net",
+      "lang": "fr",
+      "summary": "La start-up de robotique Figure a lancé une nouvelle expérimentation. 400 de ses robots humanoïdes sont enfermés dans un hangar, pour apprendre à faire la vaisselle. Un jour, il débarqueront chez vous pour récurer vos assiettes.",
+      "image": "https://www.01net.com/app/uploads/2026/12/Introducing-The-Loop_-Real-World-Reinforcement-Learning-at-Fleet-Scale-2-47-screenshot-1344x756.jpg",
+      "date": "2026-12-28T16:58:59.000Z"
+    },
+    {
+      "id": "52596c50",
+      "title": "Samsung Galaxy Buds Active may arrive without wireless charging support",
+      "link": "https://www.androidauthority.com/galaxy-buds-active-wireless-charging-3750295/",
+      "source": "Android Authority",
+      "lang": "en",
+      "summary": "Samsung's next wireless earbuds may end up skipping this Buds 4 feature.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2023/03/Samsung-Galaxy-Buds-2-Pro-vs-Galaxy-Buds-2-cases-USB-C-1-scaled.jpg",
+      "date": "2026-12-28T16:55:42.000Z"
+    },
     {
       "id": "9db66a6a",
       "title": "Harry Potter : la série HBO vous donne envie de lire les livres ? Voici notre guide ultime des éditions",
@@ -10,6 +40,16 @@
       "summary": "Avec l'arrivée de la série Harry Potter sur HBO Max, diffusée depuis le 25 décembre, les aventures du célèbre petit sorcier risquent bien de retrouver une place de choix dans nos lectures de 2027. L'occasion idéale de (re)découvrir les romans, que ce soit…",
       "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/harry-potter-edition-hbo.png?resize=1200,675&key=fa3be231",
       "date": "2026-12-28T16:53:27.000Z"
+    },
+    {
+      "id": "1d6c8185",
+      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
+      "link": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "Speed up your RAM without having to shell out for an upgrade",
+      "image": "https://www.engadget.com/img/gallery/the-pros-and-cons-of-enabling-xmp-or-expo-on-your-ram/l-intro-1797281883.jpg",
+      "date": "2026-12-28T16:45:00.000Z"
     },
     {
       "id": "70fc8bf9",
@@ -1560,46 +1600,6 @@
       "summary": "“Latest” and “greatest” officially split in 2026, at least in the tech world, as the AI era has impacts beyond the persistent chatbot that’s in literally every corner of our digital lives. On the Android side of things, it was easy to focus on the bad, but…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/07/galaxy-z-fold-8-review-16.jpg?quality=82&strip=all&w=1600",
       "date": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "id": "b8e20fa5",
-      "title": "Claude Or ChatGPT? Here's why you should actually use both",
-      "link": "https://www.engadget.com/2353314/claude-chatgpt-why-you-should-use-both/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "Still loyal to just one chatbot? Claude and ChatGPT each shine in different areas, and knowing where could change how you get your everyday work done.",
-      "image": "https://www.engadget.com/img/gallery/claude-or-chatgpt-heres-why-you-should-actually-use-both/l-intro-1797885906.jpg",
-      "date": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "id": "2a6babb7",
-      "title": "Android XR is more than just headsets and glasses",
-      "link": "https://www.engadget.com/2353313/android-xr-glasses-two-different-types-it-matters-which-you-buy/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "Google's Android XR comeback covers three very different devices. See how the Galaxy XR headset, Xreal Aura and intelligent eyewear stack up.",
-      "image": "https://www.engadget.com/img/gallery/android-xr-is-more-than-just-headsets-and-glasses/l-intro-1797598715.jpg",
-      "date": "2026-12-27T13:45:00.000Z"
-    },
-    {
-      "id": "8fb06eac",
-      "title": "انقطاع «بلاك بورد» يتجاوز 24 ساعة ويشمل خدمتها السحابية في السعودية",
-      "link": "https://aitnews.com/2026/12/27/%d8%aa%d9%88%d9%82%d9%81-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a7%d9%84%d8%b3%d8%b9%d9%88%d8%af%d9%8a%d8%a9/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "أوقفت «بلاك بورد» منصّتها التعليمية عالميًا للتحقيق في حادث أمني. وأتاحت جامعة لوفان البلجيكية أرشيفًا مؤقتًا للمقرّرات والتسجيلات، وأبقت مواعيد الاختبارات والتسليم من دون تغيير. نُشر المقال انقطاع «بلاك بورد» يتجاوز 24 ساعة ويشمل خدمتها السحابية في السعودية…",
-      "image": "",
-      "date": "2026-12-27T13:38:12.000Z"
-    },
-    {
-      "id": "53ea2dd9",
-      "title": "هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة",
-      "link": "https://www.tech-wd.com/wd/2026/12/27/%d9%87%d8%a7%d8%aa%d9%81-huawei-nova-17-se-%d9%8a%d8%a3%d8%aa%d9%8a-%d8%a8%d9%85%d8%b9%d8%a7%d9%84%d8%ac-kirin-%d9%82%d8%af%d9%8a%d9%85-%d9%88%d9%81%d8%b9%d9%91%d8%a7%d9%84-%d9%85%d8%b9-%d8%a8%d8%b7/",
-      "source": "عالم التقنية",
-      "lang": "ar",
-      "summary": "كشفت تسريبات جديدة أن هاتف Huawei Nova 17 SE سيعتمد على معالج Kirin 8020 الداعم لشبكات الجيل الخامس 5G، رغم أنه ليس الأخير من هواوي، إلا… مقال: هاتف Huawei Nova 17 SE يأتي بمعالج Kirin قديم وفعّال مع بطارية ضخمة من عالم التقنية .",
-      "image": "https://www.tech-wd.com/wd/wp-content/uploads/2026/12/nova-17-se.webp",
-      "date": "2026-12-27T13:36:59.000Z"
     }
   ]
 }
