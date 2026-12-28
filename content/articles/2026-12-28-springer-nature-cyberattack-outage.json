@@ -1,0 +1,74 @@
+{
+  "slug": "2026-12-28-springer-nature-cyberattack-outage",
+  "date": "2026-12-28",
+  "published": "2026-12-28T18:19:27.425Z",
+  "updated": "2026-12-28T18:19:27.425Z",
+  "title": "انقطاع ممتد لمنصات الناشر العلمي \"شبرينغر نيتشر\" إثر هجوم سيبراني",
+  "description": "تواصل انقطاع منصات النشر العلمي العالمية \"شبرينغر نيتشر\" لعدة أيام إثر تعرضها لحادث سيبراني منذ الرابع والعشرين من ديسمبر، وسط مساعٍ لعودتها تدريجياً وتأكيدات بسلامة بيانات العملاء وأبحاث السجل العلمي.",
+  "tags": [
+    "أمن سيبراني",
+    "نشر علمي",
+    "شبرينغر نيتشر",
+    "اختراق رقمي"
+  ],
+  "category": "tech",
+  "body": "تعرضت مجموعة \"شبرينغر نيتشر\" (Springer Nature)، ثاني أكبر ناشر علمي للأبحاث في العالم، لانقطاع واسع وممتد في منصاتها الرقمية إثر تعرضها لحادث سيبراني تم اكتشافه يوم 24 ديسمبر، بحسب تقارير نشرتها وسائل إعلام ومواقع تقنية مثل \"ذا فيرج\" و\"فوربس\" و\"بليفينغ كمبيوتر\".\n\n## خلفية الحدث وتأثر المنصات الرئيسية\n\nبحسب البيانات الصادرة عن الشركة ومتابعات المصادر، بدأ الخلل عندما اكتشفت المجموعة مؤشرات على حادث سيبراني في ليلة عيد الميلاد (24 ديسمبر)، مما دفعها إلى تعليق عدد من أنظمتها ومنصاتها بشكل استباقي ووقائي لحماية البيانات. وأدى هذا الانقطاع إلى توقف منصات بارزة وموقع النشر الرئيسي، بالإضافة إلى منصات مثل \"شبرينغرلينك\" (SpringerLink) و\"بيوميد سنترال\" (BioMed Central)، فضلاً عن منصة معالجة المقالات (SNAPP) التي تدير عمليات إرسال المخطوطات ومراجعة الأقران لأكثر من ألف مجلة، وفقاً لما ورد في \"ذا فويس\" و\"ذا تك نيوز\".\n\nوظهر للمستخدمين الذين يحاولون الوصول إلى هذه الخدمات خطأ الخادم (HTTP 503 Service Unavailable)، مما أدى إلى حرمان الباحثين والقرّاء من الوصول إلى آلاف المقالات المحكّمة والأبحاث، بما في ذلك المنشورات ذات الاستشهادات الواسعة. في المقابل، أشارت بعض التقارير إلى أن خادم الأبحاث الأولية \"ريسيرش سكوير\" (Research Square) ومنصة الدعم وبوابة علاقات المستثمرين بقيت في حالة عمل أو وصول.\n\n## مواقف الشركة وتطمينات بشأن البيانات\n\nأوضحت \"شبرينغر نيتشر\" في منشورات على منصة \"لينكد إن\" وفي إشعارات رسمية صدرت من برلين في 27 ديسمبر، أن فريق الأمن السيبراني التابع لها، مدعوماً بمتخصصين خارجيين، يعمل على التحقيق في الحادث واستعادة الأنظمة فور اكتمال التحقيقات. وذكرت الشركة في بياناتها أنه \"ليس هناك حالياً أي دليل على تأثر بيانات العملاء\"، وأضافت في إشعار لاحق أن \"سجلات الأبحاث لم تتاثر أيضاً\".\n\nمع ذلك، لفتت تقارير تحليلية مثل ما ورد في موقع \"نوت بوك تشيك\" إلى تباين طفيف في صياغة البيانات الرسمية بين حماية بيانات العملاء وسلامة السجلات البحثية، بينما لم تكشف الشركة عن الطبيعة التقنية الدقيقة للحادث أو ما إذا كان هناك طلب فدية أو هجوم برمجيات خبيثة (رامسوموير)، مؤكدةً عدم إعلان أي مجموعة مسؤوليتها عن الهجوم وقت نشر التقارير.\n\n## التداعيات وآفاق المستقبل\n\nأثار هذا الانقطاع نقاشات واسعة بين الباحثين على وسائل التواصل الاجتماعي نظراً لتزامنه مع عطلة نهاية العام التي يستغلها الباحثون عادة في تقديم ومراجعة الأوراق العلمية. واعتبر بعض الباحثين، مثل الخادم إيغون ويليغاهغن في تصريحات نقلتها \"ذا تك نيوز\"، أن الاعتماد على هذه المنصات يمثل \"نقطة فشل أحادية\" في قطاع النشر العلمي العالمي.\n\nوفيما يخص الخطوات القادمة، أعلنت \"شبرينغر نيتشر\" عن نيتها استعادة إمكانية الوصول إلى خدماتها ومنصاتها عبر نهج تدريجي (Phased Approach) يبدأ خلال الأسبوع التالي لصدور الإشعار، مع استمرار تعليق الأنظمة حتى استكمال الفحوصات الجنائية السيبرانية، ومتابعة المستجدات عبر صفحتها الرسمية على \"لينكد إن\".",
+  "sources": [
+    {
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "publisher": "The Verge"
+    },
+    {
+      "title": "Large Research Publisher Offline Due To Cybersecurity Incident",
+      "url": "https://www.forbes.com/sites/victoriaforster/2026/12/26/large-research-publisher-offline-due-to-major-cyber-attack/",
+      "publisher": "Forbes"
+    },
+    {
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "publisher": "Bleeping Computer"
+    },
+    {
+      "title": "Springer Nature Platforms Remain Offline for Fifth Day After Cyberattack",
+      "url": "https://thetechnews.com/story/springer-nature-offline-five-days-cybersecurity-incident",
+      "publisher": "thetechnews.com"
+    },
+    {
+      "title": "Nature toujours hors ligne après un cyberincident chez Springer Nature",
+      "url": "https://www.notebookcheck.biz/Nature-toujours-hors-ligne-apres-un-cyberincident-chez-Springer-Nature.1490295.0.html",
+      "publisher": "Notebookcheck"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Global scientific publisher Springer Nature faces multi-day outage after massive cyberattack",
+  "photo_checked": "2026-12-28T18:19:27.516Z",
+  "kind": "story",
+  "summary": "تواصل انقطاع منصات النشر العلمي العالمية \"شبرينغر نيتشر\" لعدة أيام إثر تعرضها لحادث سيبراني منذ الرابع والعشرين من ديسمبر، وسط مساعٍ لعودتها تدريجياً وتأكيدات بسلامة بيانات العملاء وأبحاث السجل العلمي.",
+  "key_points": [
+    "اكتشاف الحادث السيبراني في 24 ديسمبر وتعطيل المنصات احترازياً.",
+    "تأثر منصات رئيسية مثل نيتشر وسبرينغرلينك وبيوميد سنترال ومنصة SNAPP.",
+    "غياب التفاصيل حول الجهة المسؤولة أو وجود مطالبات مالية فدية.",
+    "خطط لإعادة الخدمات تدريجياً على مراحل بدءاً من الأسبوع القادم."
+  ],
+  "verified": 5,
+  "archive": {
+    "archive": true,
+    "related": true,
+    "file": "assets/photos/f953016b561a87.webp",
+    "wide": "assets/photos/f953016b561a87-wcf73.webp",
+    "name": {
+      "ar": "دوريات علمية وأكاديمية معروضة على رفوف إحدى المكتبات الجامعية.",
+      "en": "Academic scientific journals displayed on shelves in a university library.",
+      "fr": "Revues scientifiques et académiques présentées dans une bibliothèque universitaire."
+    },
+    "title": "Vitoria-University-Library-food-science-journals-4489.jpg",
+    "author": "Vmenkov",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Vitoria-University-Library-food-science-journals-4489.jpg",
+    "year": 2007
+  },
+  "image": "assets/photos/f953016b561a87-wcf73.webp"
+}
