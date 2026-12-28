@@ -1,10 +1,42 @@
 {
-  "updated": "2026-12-28T19:38:29.195Z",
+  "updated": "2026-12-28T19:59:09.293Z",
   "google": {
     "US": [
       {
-        "title": "zac brown",
+        "title": "demar derozan",
+        "traffic": "5000+",
+        "news": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
+        "newsTitle": "DeMar DeRozan, Nuggets agree to part ways after less than half a season together: Sources",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS1P572ZjQM9X4xjc6A2zfHF7dyAD7PqWYWhR_hECfnYUj28Zlg6BtFNJ7D1uU",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "rose bowl",
         "traffic": "2000+",
+        "news": "https://247sports.com/college/texas/article/crunching-the-numbers-on-wake-forests-offense-texas-longhorns-up-against-formidable-foe-in-rose-bowl-294867100/",
+        "newsTitle": "Crunching the Numbers on Wake Forest's offense: Texas Longhorns up against formidable foe in Rose Bowl",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTRks3IUu_R4n6KuYoM_8TUaq7GxnvOHMMSpyF30ID68UGzHsNH3CXWg1c4bPA",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "pop tart bowl",
+        "traffic": "500+",
+        "news": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles",
+        "newsTitle": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS4PCeNsXP9VDKhOhZnEMvPACfNdwe9Uu8h2orl1hRDRSW6pEbFoIuCBLBBilI",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "joe mixon seahawks debut",
+        "traffic": "200+",
+        "news": "https://www.foxnews.com/outkick-sports/mike-florio-joe-mixon-report-so-bad-nbc-sports-wouldve-been-better-off-ignoring-it",
+        "newsTitle": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHkm3dsgQNs2D6hLV-BB1qkLEJyrKfal_1p-r5GGib4ZC2bm3TvG-0k8BmUbQ",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "zac brown",
+        "traffic": "5000+",
         "news": "https://www.tmz.com/2026/12/28/zac-brown-and-kendra-scott-split/",
         "newsTitle": "Zac Brown and Kendra Scott Split, Months After Greece Ceremony",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRhV4q7QWs8ZFieW6lOD4TzVtByBSz1OX-kL7YEFBQL9LRW36eXo4yCYksl_q8",
@@ -13,9 +45,9 @@
       {
         "title": "judge",
         "traffic": "2000+",
-        "news": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-        "newsTitle": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQu5Upi9ZbdkuZp6H73wemv3uJj_Evb3KAAyxqqAICremQYYVOQ4qt4uM9DdQ",
+        "news": "https://www.bizjournals.com/stlouis/news/2026/12/28/kehoe-names-appeals-court-judge-in-st-louis.html",
+        "newsTitle": "Kehoe names appeals court judge in St. Louis",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTmc0_fZOhuY-mVT1UCN6lK1r4RGS4YWxkVgJ6Un6MbA8HRheIdkyCdQ2Ca2E8",
         "pubDate": "2026-12-28T18:50:00.000Z"
       },
       {
@@ -27,8 +59,16 @@
         "pubDate": "2026-12-28T18:50:00.000Z"
       },
       {
+        "title": "fireworks",
+        "traffic": "200+",
+        "news": "https://www.koco.com/article/oklahoma-city-dont-call-911-illegal-fireworks-new-years-eve/74805109",
+        "newsTitle": "OKC officials ask people to not call 911 to report illegal fireworks on New Year's Eve",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCeKLA1qEuOW5S76a9HWZvkA6H186Ylc8VnNxdyxEOq6jTbNVf8RkYy1jFiYY",
+        "pubDate": "2026-12-28T18:50:00.000Z"
+      },
+      {
         "title": "cholangiocarcinoma",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://bioengineer.org/plod2-marks-poorer-cholangiocarcinoma-outcomes-in-multi-cohort-study/",
         "newsTitle": "PLOD2 Marks Poorer Cholangiocarcinoma Outcomes in Multi-Cohort Study",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTPHdRVOWRoBC3KPDTRWKtq1nGLcnwesK8VlcuQye3QAv0BCVNkMUFRskhkCvI",
@@ -36,54 +76,46 @@
       },
       {
         "title": "st. brown availability lions giants",
-        "traffic": "2000+",
+        "traffic": "5000+",
         "news": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-28/schefty-st-brown-ribs-planning-to-play",
         "newsTitle": "Schefty: St. Brown (ribs) ‘planning to play’",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR91W4HY1F7wxC-p1Uv5eCf1AodMZDpplwQ1jmcxilt5o1BCNhbySMgunil0y8",
         "pubDate": "2026-12-28T18:20:00.000Z"
-      },
-      {
-        "title": "michael hawkins jr",
-        "traffic": "500+",
-        "news": "https://247sports.com/college/west-virginia/article/breaking-qb-michael-hawkins-to-return-to-wvu-294401097/",
-        "newsTitle": "BREAKING: QB Michael Hawkins to return to WVU",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSMVsdSf-6Xu2WJq_MEdr0kZJaVjPXBNElnhGgjhxaqXHal-3AQm3C5peeKcNs",
-        "pubDate": "2026-12-28T18:20:00.000Z"
-      },
-      {
-        "title": "golden knights vs wild",
-        "traffic": "10000+",
-        "news": "https://www.espn.com/nhl/story/_/id/50891872/nhl-2026-27-today-games-schedule-matchups-stats-top-players-betting",
-        "newsTitle": "NHL Tonight: Golden Knights-Wild, Lightning-Hurricanes highlight seven-game Monday",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTdm7huLraD02M-SpPuAFoMU7UB_UHfK5lPr9Gx6lUgv9aK8NnrBWmdWPXfMhc",
-        "pubDate": "2026-12-28T18:10:00.000Z"
-      },
-      {
-        "title": "al ahly vs al ittihad",
-        "traffic": "500+",
-        "news": "https://jadwallive.com/en/news/22328",
-        "newsTitle": "Today's matches, Monday 28 December 2026: fixtures and kick-off times",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSUHm7FZfbxRIxPSN4Ee8SM0JvwYHUNUlvoI9NPmcaGsUR1uWGt44vz_tnnCBc",
-        "pubDate": "2026-12-28T18:10:00.000Z"
-      },
-      {
-        "title": "robinhood",
-        "traffic": "2000+",
-        "news": "https://stocktwits.com/news-articles/markets/equity/robinhood-customer-assets-could-hit-1-trillion-by-2030-as-hood-evolves-beyond-trading-predicts-northwise-projects/cNdMJY4RaBC",
-        "newsTitle": "Robinhood Customer Assets Could Hit $1 Trillion By 2030 As HOOD Evolves Beyond Trading, Predicts Northwise Projects",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQYaDSpMV7es0S0E2P9NZzpF9Vq1WNFL9lldnHXasRJVZTN-Akh6TzTuXWIc3Q",
-        "pubDate": "2026-12-28T18:00:00.000Z"
-      },
-      {
-        "title": "jauan jennings",
-        "traffic": "1000+",
-        "news": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jauan-jennings-agrees-to-sign-with-commanders-practice-squad",
-        "newsTitle": "Jauan Jennings agrees to sign with Commanders practice squad",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4YRAicajie0dFIXC7oYr-GtttHOovgQrl24bY6lkfPe_6CyqjVrhGKChYFcA",
-        "pubDate": "2026-12-28T17:50:00.000Z"
       }
     ],
     "GB": [
+      {
+        "title": "cody gakpo tottenham transfer decision",
+        "traffic": "200+",
+        "news": "https://www.thesun.co.uk/sport/41531100/tottenham-eye-shock-january-transfer-for-cody-gakpo/",
+        "newsTitle": "Tottenham 'eye shock January transfer for Cody Gakpo just days after Liverpool star scored twice in Spurs defeat'",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTW5Y9yfFajVvP_ChK1kVsgi9mk37cQEucyrSeftso0bo0JOXOslXF71SuOMnI",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "ralph fiennes",
+        "traffic": "500+",
+        "news": "https://www.imdb.com/news/ni66169976/?ref_=nmnw_art_perm",
+        "newsTitle": "Ralph Fiennes’ Best Villain Role Better Than Voldemort Officially Returns to Netflix",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRW7cEu22Nq19ac-dMy_t8GcAdbEp5QwxTWAmcLdiZwhYz6fhepOMOGWDBjReM",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "channel 5",
+        "traffic": "1000+",
+        "news": "https://inews.co.uk/culture/agatha-christie-tommy-tuppence-best-cosy-crime-4953532",
+        "newsTitle": "Agatha Christie’s Tommy and Tuppence is this year’s best cosy crime",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQwKcNqbbGgKZ5MexMPtFvslv7bEWy5lGxec0qKfARYfny5-_bbawUProRj7TU",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "penelope cruz",
+        "traffic": "200+",
+        "news": "https://wwd.com/pop-culture/celebrity-news/gallery/penelope-cruz-golden-globes-style-photos-1239513764/",
+        "newsTitle": "Penélope Cruz’s Golden Globe Awards Style Through the Years, Photos",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQLaX2TxJ1iNp2U7dghlzOoRvW-u4G2lXhjMZem-xkJNTQtMChSM79tKH7Wlfc",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
       {
         "title": "lindsay and craig foreman",
         "traffic": "50000+",
@@ -93,27 +125,27 @@
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
-        "title": "roberto fernández",
-        "traffic": "200+",
-        "news": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n/",
-        "newsTitle": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCAYWaWwHxPBl7VtiyKDCQdUukIl4TRgW8d27RRkw21bxnqrSlxlm0qDJt4ko",
-        "pubDate": "2026-12-28T19:20:00.000Z"
-      },
-      {
         "title": "voldemort actor",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.independent.co.uk/arts-entertainment/tv/news/harry-potter-series-voldemort-ashley-bagley-b3108980.html",
         "newsTitle": "Harry Potter show’s mystery Voldemort actor revealed – but there’s a catch",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQBBgFqcTEaAMi_dBhDxfPyclibfRftA7Zw050LIGjMlqyBONILqipzLj5ML5Q",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
+        "title": "roberto fernández",
+        "traffic": "500+",
+        "news": "https://as.com/futbol/primera/ahora-estoy-comodo-donde-me-quieren-y-me-valoran-luego-f202612-n/",
+        "newsTitle": "“Ahora estoy cómodo, donde me quieren y me valoran; luego...”",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTCAYWaWwHxPBl7VtiyKDCQdUukIl4TRgW8d27RRkw21bxnqrSlxlm0qDJt4ko",
+        "pubDate": "2026-12-28T19:20:00.000Z"
+      },
+      {
         "title": "niels zonneveld",
         "traffic": "100+",
-        "news": "https://www.nu.nl/darts/6421192/wk-darts-niels-zonneveld-begonnen-aan-partij-in-derde-ronde.html",
-        "newsTitle": "WK darts | Niels Zonneveld begonnen aan partij in derde ronde",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRTn5awsG9uTqOWMiURuOvbYAk0FctTEII6D1_ZaXQP0ejPSc5bRoDS3mYaq84",
+        "news": "https://www.nu.nl/darts/6421192/wk-darts-niels-zonneveld-verspeelt-voorsprong-tegen-ross-smith.html",
+        "newsTitle": "WK darts | Niels Zonneveld verspeelt voorsprong tegen Ross Smith",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQzNszZ_4i7UaIt3FhPh8EkPl_nPHvlMFF2BQP7snJQ5u2hmu6o-AmgJt_JZ3Y",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
@@ -129,43 +161,35 @@
         "traffic": "10000+",
         "news": "https://www.bbc.co.uk/sport/darts/live/c6vg2vn49npjt",
         "newsTitle": "World Darts Championship 2027 LIVE: Ross Smith vs Niels Zonneveld - scores, results & updates",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSeSRz0JOKiWFIigf9qvIYtx_uYUsvp0SABAjxK4xHiESOh7WSvWzat-0rkvpY",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCeJM7sFE50vVM-HaSzuvo9fGFQU59X_yZlYnH8WTjBOsuKOPrRwvv1OOcQaA",
         "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "harry potter series hbo cast",
-        "traffic": "500+",
-        "news": "https://www.theguardian.com/tv-and-radio/2026/dec/25/harry-potter-and-philosophers-stone-hbo-series-review",
-        "newsTitle": "Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWbJzuAwR0fFTpdoNOXIpXEDTPhhPrTmdnJkRTF2EcWYn0HofPaIxCIZOfbxo",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "gatwick flight evacuated before takeoff",
-        "traffic": "500+",
-        "news": "https://www.standard.co.uk/news/transport/gatwick-british-airways-flight-tenerife-evacuation-b1310433.html",
-        "newsTitle": "Passengers told to evacuate Gatwick flight moments before take-off",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVzJ2jYGZc1gAf6WqvJ2Ywm9Np6w67XZVLetrX3bytLont9-Q4vHOGrotRd5A",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "olivia wilde",
-        "traffic": "200+",
-        "news": "https://cwibc.co.id/en/olivia-wilde-dual-globe-nominations",
-        "newsTitle": "Olivia Wilde Earns Dual Golden Globe Nominations for The Invite",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmtMYS1rKc9TKzRICAbp6awkSWZSv6F0q7BfqgdNnyfymgvEhUzV6zQXUTBPU",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "aljaž škorjanec",
-        "traffic": "200+",
-        "news": "https://www.kentonline.co.uk/whitstable/news/strictly-star-enjoys-festive-family-days-out-in-kent-348893/",
-        "newsTitle": "Strictly star enjoys festive family days out in Kent",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWBYYKYgsN7DFrhIArVTySpHEwQdn-5ZqLYzd-wxkNl5a-HNrMrmHaG3voU2w",
-        "pubDate": "2026-12-28T18:50:00.000Z"
       }
     ],
     "IN": [
+      {
+        "title": "dubai",
+        "traffic": "100+",
+        "news": "https://www.khaleejtimes.com/uae/dubai-suspends-recreational-drone-flights-for-3-days-during-new-year-celebrations",
+        "newsTitle": "Dubai suspends recreational drone flights for 3 days during New Year celebrations",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ4Pnfnc2JS6O7xnOSKfMBFnHlipcHEJ43iHMJoFDWsx8sn2hr6SSqMhzN6t5o",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "viral video",
+        "traffic": "100+",
+        "news": "https://inshorts.com/en/news/waiter-seen-wearing-5-cameras-while-serving-food-in-viral-video-1798458746106",
+        "newsTitle": "Waiter seen wearing 5 cameras while serving food in viral video | 'Cameras belong to a US-based company' | Inshorts",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQbu9r4IVw5dFWKAuxQ-26mSctBYHV08R_SFU9Kt3anOTC_XlEYDE_iAepCdoE",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "stranger things",
+        "traffic": "100+",
+        "news": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/",
+        "newsTitle": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7q8kFyS7SbRLO47TzEpF8AZjfbz_pSAaKvR2nIpW3xlpPYzBT_F-VbEafrr8",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
       {
         "title": "roma",
         "traffic": "200+",
@@ -191,19 +215,19 @@
         "pubDate": "2026-12-28T19:10:00.000Z"
       },
       {
-        "title": "ஸ்டீவ் ஸ்மித்",
-        "traffic": "100+",
-        "news": "https://www.etvbharat.com/ta/sports/steve-smith-likely-to-retire-from-test-cricket-after-sydney-match-tns26122806542",
-        "newsTitle": "ஆஸ்திரேலியா vs நியூசிலாந்து | சிட்னி டெஸ்டுடன் ஓய்வை அறிவிக்கிறாரா ஸ்டீவ் ஸ்மித்?",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQINmc3BN0i0On80qcmZVT-EZnSPq2bfaE-Oq8GMal9wEsvGickW5-oPY7_QzM",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
         "title": "layoff",
         "traffic": "100+",
         "news": "https://biztimes.com/wantable-cut-jobs-cited-falling-sales-months-before-announcing-mass-layoff/",
         "newsTitle": "Wantable cut jobs, cited falling sales months before announcing mass layoff",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTw4qfNnvqChHltjpGPA3-Umi-kXdyWp2VUHv7q1BIxG_2d-KqkrVGiRghyfb8",
+        "pubDate": "2026-12-28T19:00:00.000Z"
+      },
+      {
+        "title": "ஸ்டீவ் ஸ்மித்",
+        "traffic": "100+",
+        "news": "https://www.etvbharat.com/ta/sports/steve-smith-likely-to-retire-from-test-cricket-after-sydney-match-tns26122806542",
+        "newsTitle": "ஆஸ்திரேலியா vs நியூசிலாந்து | சிட்னி டெஸ்டுடன் ஓய்வை அறிவிக்கிறாரா ஸ்டீவ் ஸ்மித்?",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQINmc3BN0i0On80qcmZVT-EZnSPq2bfaE-Oq8GMal9wEsvGickW5-oPY7_QzM",
         "pubDate": "2026-12-28T19:00:00.000Z"
       },
       {
@@ -213,47 +237,55 @@
         "newsTitle": "Official XIs confirmed for tonight's Egyptian League clash: 2nd placed Al Ahly SC vs 4th placed Al Ittihad Alexandria at Al Salam Stadium",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Fx7Jijzzfx3L23Lho5p-cOU2ucVtUi0857yTy6qHYlcmJbbwz_pQpZsPJ3s",
         "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "marítimo vs braga",
-        "traffic": "100+",
-        "news": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
-        "newsTitle": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
-        "pubDate": "2026-12-28T18:40:00.000Z"
-      },
-      {
-        "title": "meta glasses",
-        "traffic": "200+",
-        "news": "https://indiantelevision.com/mam/amsterdam-judges-slam-the-shutters-on-metas-smart-glasses/",
-        "newsTitle": "Amsterdam judges slam the shutters on Meta’s smart glasses",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQKnlUvMszodbX7WhfmB3BVeD9DtOPm1lB3QE2Cah_2pzRr6ptboTm2PvQMpuI",
-        "pubDate": "2026-12-28T18:40:00.000Z"
-      },
-      {
-        "title": "quadrantid meteor shower 2027",
-        "traffic": "500+",
-        "news": "https://www.bbc.com/weather/articles/cmewvj7g5k0xo",
-        "newsTitle": "'Fireball' meteor shower to end the year and start 2027",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR8BbcVlaW8uuy1JhRUURurMmGU2Xz1dBaj_Huw3h9gCbsMcjyTQEzrhcoB-r4",
-        "pubDate": "2026-12-28T18:30:00.000Z"
-      },
-      {
-        "title": "six kings slam 2026",
-        "traffic": "100+",
-        "news": "https://www.skysports.com/tennis/news/13627869/six-kings-slam-alexander-zverev-sets-up-novak-djokovic-semi-final-lorenzo-musetti-to-face-carlos-alcaraz",
-        "newsTitle": "Six Kings Slam: Alexander Zverev sets up Novak Djokovic semi-final, Lorenzo Musetti to face Carlos Alcaraz",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRr9ZIAPsMUcG6V703Kut58AGOIwemFu-gOIcctY9KyFA5QahSRGXf_2hNwBtU",
-        "pubDate": "2026-12-28T18:30:00.000Z"
       }
     ],
     "BR": [
       {
+        "title": "la niña",
+        "traffic": "2000+",
+        "news": "https://elregionaldigital.com.ar/tras-decisiones-de-escritories-dura-postura-del-club-atletico-la-nina-por-no-jugarse-la-final-del-torneo-de-ascenso-2026/",
+        "newsTitle": "Es futbol amateur: Dura postura del Club Atlético La Niña por no jugarse la Final del torneo de Ascenso 2026",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSV8yoF_GuvRo_daC4AH0m0OnTIqK4mckbqnwad5NA18bwO4KSrwP-G-QeVWIw",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "china taiwan",
+        "traffic": "200+",
+        "news": "https://www.axios.com/2026/12/27/trump-china-taiwan-invasion",
+        "newsTitle": "Exclusive: Trump warns chip bill could lead to World War III",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQxUDqvJQCbMMqAOQ7TODG8uq8vi0wn2KpcX7EVkWCZ6EoybEBh7g4mxOUsKD0",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "gustavo scarpa",
+        "traffic": "2000+",
+        "news": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2026/12/28/gustavo-scarpa-explica-por-que-nao-se-apresentou-ao-atletico-mg-e-conta-bastidores.ghtml",
+        "newsTitle": "Gustavo Scarpa desabafa e explica por que não se apresentou ao Atlético-MG",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRg-3pJHnrS-3rQX7KoR8sxvUB7hEnblh0R579hm5uo22OczuufxBCyjCBlJG4",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "prejuízo",
+        "traffic": "200+",
+        "news": "https://www.sistemafaep.org.br/em-pleno-natal-novas-falhas-da-copel-causam-a-morte-de-240-mil-tilapias-no-oeste-do-parana/",
+        "newsTitle": "Em pleno Natal, novas falhas da Copel causam a morte de 240 mil tilápias no Oeste do Paraná",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTXqeUzAB-iDCMzBRqNzkRVplyVuws55t-Aw9Klc1A0yF1XJvuGzQf3hWO4Af0",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "paulo borrachinha",
+        "traffic": "200+",
+        "news": "https://www.espn.com.br/mma/ufc/artigo/_/id/17678132/sensacao-ufc-amigo-adesanya-sobe-tom-contra-borrachinha-vou-mandar-pfl",
+        "newsTitle": "Sensação do UFC, amigo de Adesanya sobe o tom contra Borrachinha: 'Vou te mandar para a PFL'",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9fUwnW-PoaDlPXI8P7FhScNIXcpQA-pRTqbqicEpn7I-wwOkI48xyVn_VOL8",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
         "title": "defesa civil",
-        "traffic": "1000+",
-        "news": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-alerta-para-aumento-do-calor-e-reforca-medidas-de-protecao-para-o-ano-novo",
-        "newsTitle": "Ministério da Saúde alerta para aumento do calor e reforça medidas de proteção para o Ano Novo",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJwLq6_YU4XGiWWnSN4BCLaeQAseuR6hRhrg9khRU_lL9bhoLNvaqrHlv70qM",
+        "traffic": "2000+",
+        "news": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/enchente-invade-batalhao-da-pm-na-freguesia-do-o-e-causa-estragos-na-zona-norte-de-sp-gravida-de-7-meses-fica-ilhada-em-carro.ghtml",
+        "newsTitle": "Enchente invade batalhão da PM na Freguesia do Ó e causa estragos na Zona Norte de SP; grávida de 7 meses fica ilhada em carro",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTC77pJni4rYa2Srmmy6Pv6OtLZ7pIuiA6ZjVZ1NWKNcm06DNlgwjEGwnfU8X4",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
@@ -262,14 +294,6 @@
         "news": "https://carros.ig.com.br/2026-12-28/volkswagen-encerra-fabricacao-de-suv-em-2026.html",
         "newsTitle": "Volkswagen encerra fabricação de SUV em 2026",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ7Crzq8Ed46VwwlMCsOzoe7ZpGNpPWHx5Q4DzhjjdFy-s56uTcIyCU0SZJQDA",
-        "pubDate": "2026-12-28T19:20:00.000Z"
-      },
-      {
-        "title": "flaco lópez",
-        "traffic": "200+",
-        "news": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
-        "newsTitle": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn9qNCAceXdJ2AGWtJfHst-R5CXiv_IcOCeG5pbKHVuk4HnYwSCCJ5q8BF7ik",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
@@ -289,50 +313,42 @@
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
-        "title": "patrick de paula",
-        "traffic": "1000+",
-        "news": "https://ge.globo.com/go/futebol/times/goias/noticia/2026/12/28/goias-contrata-patrick-de-paula-ex-palmeiras-e-botafogo.ghtml",
-        "newsTitle": "Goiás contrata Patrick de Paula, ex-Palmeiras e Botafogo",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRis8s_VbuA_eqlTLyo4a7h6pYTqlM2tthDK17nygiAEAHme7zbphoownJZ14M",
-        "pubDate": "2026-12-28T19:20:00.000Z"
-      },
-      {
-        "title": "bruna biancardi",
-        "traffic": "500+",
-        "news": "https://gshow.globo.com/comportamento/maternidade/noticia/bruna-biancardi-mostra-mala-de-maternidade-de-mariah.ghtml",
-        "newsTitle": "Bruna Biancardi atualiza mala de maternidade de Mariah e brinca: 'Esperando a querida'",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQYbLb1XnKmWvC_MYHkmsR2XyRFA58NB02FxvgTt2IVvhDmTV2kcgjxXii8BWY",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "sessão da tarde",
-        "traffic": "1000+",
-        "news": "https://gshow.globo.com/tv/noticia/sessao-da-tarde-na-tv-globo-veja-os-filmes-da-semana-de-28-de-dezembro-a-01-de-janeiro-de-2027.ghtml",
-        "newsTitle": "Sessão da Tarde na TV Globo: veja os filmes da semana de 28 de dezembro a 01 de janeiro de 2027",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTYitYumZDeyolXs95AVVLdSuj4nWPuS2NqBpgpp_P72srX4DxTQUSKB22aSeU",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "boots southerland",
-        "traffic": "500+",
-        "news": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
-        "newsTitle": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYpwsh6WzBika7uj34THSlK8LeykvkjT4XoqnG5NVQ72uFv3fIgshonbAcJtE",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "lucas moura",
+        "title": "flaco lópez",
         "traffic": "200+",
-        "news": "https://www.espn.com.br/futebol/sao-paulo/artigo/_/id/17682992/sao-paulo-negociando-renovacao-lucas-moura-veta-rivais-tem-mls-como-prioridade-caso-saida",
-        "newsTitle": "Negociando renovação no São Paulo, Lucas Moura 'veta' rivais e tem MLS como prioridade em caso de saída",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOYGBO6bjl7hHPcLvvik1Op5_eCvcw-fQds32liKAVCuUXyszUpgKrSSnGI_I",
-        "pubDate": "2026-12-28T19:00:00.000Z"
+        "news": "https://ge.globo.com/futebol/times/palmeiras/noticia/2026/12/27/flaco-lopez-do-palmeiras-recebe-homenagem-em-estadio-que-leva-seu-nome-na-argentina.ghtml",
+        "newsTitle": "Flaco López, do Palmeiras, recebe homenagem em estádio que leva seu nome na Argentina",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQn9qNCAceXdJ2AGWtJfHst-R5CXiv_IcOCeG5pbKHVuk4HnYwSCCJ5q8BF7ik",
+        "pubDate": "2026-12-28T19:20:00.000Z"
       }
     ],
     "DE": [
       {
-        "title": "felix nmecha",
+        "title": "promille",
+        "traffic": "1000+",
+        "news": "https://www.bild.de/sport/mehr-sport/suff-fahrt-rad-profi-von-deutschem-team-droht-heftige-strafe-6b3241edd4ca574e749cc144",
+        "newsTitle": "Suff-Fahrt! Rad-Profi von deutschem Team droht heftige Strafe",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxk_u2aFaCrruzJ0bXfoRZgcwp5hbrDFwuxHJMEIYhb53oJ8ZQMcgPskSkByA",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "kai pflaume",
+        "traffic": "1000+",
+        "news": "https://www.ardmediathek.de/tv-programm/6b056052e818f868466d49cd",
+        "newsTitle": "Vorschau: Wer weiß denn sowas? • mit Kai Pflaume",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQIo-lH4kP7vMDvP_y6NpW4ypVJjHUz-QsC0SNKyvQcbxhiR_Q0xZyN3mcfgh4",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "fast and furious hobbs and shaw",
         "traffic": "200+",
+        "news": "https://www.hoerzu.de/tv-programm/fast-furious-hobbs-shaw/bid_205872627/",
+        "newsTitle": "Fast & Furious: Hobbs & Shaw im TV Programm: 27.12. - 02:00 - Sky Cinema Action",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwU4awMll_gpDoQiayh-IBgYg_wDZQi9S_aUlsRnW-YMo4b4x8sEz85WcUDs0",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "felix nmecha",
+        "traffic": "500+",
         "news": "https://www.reviersport.de/fussball/1bundesliga/a633338---borussia-dortmund-bvb-kaderwert-steigt-um-109-millionen-euro-star-stuerzt-ab.html",
         "newsTitle": "Borussia Dortmund:BVB-Kaderwert steigt um 109 Millionen Euro – ein Star stürzt ab",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTER4_SSkoWS1E0Tq6QraBJAGdQ1NicL7vZYjhRwSUYp-W3ZZlLHyqy0ekAi6k",
@@ -343,7 +359,15 @@
         "traffic": "200+",
         "news": "https://www.ardmediathek.de/tv-programm/6b0cb2701992a3c831dfb1fc",
         "newsTitle": "Vorschau: Polizeiruf 110: Ein todsicherer Plan • Spielfilm Deutschland 2011",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQSzGakXsrr3QEEmUGfW2nn09wTz817H0wPZFMQMxjhMuZzPE24uEZQX1WTnls",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMvuIzRvbZMZ__R-HEEp_03K-6YoIWbAzFdck3WhooQ-nUmqXorSmG4OlykQ8",
+        "pubDate": "2026-12-28T19:20:00.000Z"
+      },
+      {
+        "title": "leinefelde",
+        "traffic": "200+",
+        "news": "https://www.thueringer-allgemeine.de/lokales/eichsfeld/article414042023/mutmasslicher-raub-in-der-leinefelder-jahnstrasse.html",
+        "newsTitle": "20-Jähriger in Leinefelde nach Raub auf der Flucht – Opfer verfolgt Täter und ruft die Polizei",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR88kL1Cow-KK8ZPLX6WbrbtQ5QokLRoVrxmKQIdXatDJ_lqDNe5R4rVaLnwp8",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
@@ -364,136 +388,120 @@
       },
       {
         "title": "cora schumacher",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://www.bild.de/unterhaltung/stars-und-leute/cora-schumacher-enterbt-sohn-david-was-hinter-dem-testament-steckt-6b320f8ed399633283cfa010",
         "newsTitle": "Cora Schumacher enterbt Sohn David: Was hinter dem Testament steckt",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5aKhL1xRmxyIg3kj-pWeyzbuWLVFauHycZZio7SgUexcnu1sahm6eUqyhgcM",
         "pubDate": "2026-12-28T19:10:00.000Z"
       },
       {
-        "title": "ross smith",
-        "traffic": "500+",
-        "news": "https://www.bbc.com/sport/darts/live/c6vg2vn49npjt",
-        "newsTitle": "World Darts Championship 2027 LIVE: Ross Smith vs Niels Zonneveld - scores, results & updates",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTxoZsgpHZzeTBjbD8Tc4XiZlAI6HxPcKkeyuTVrruHpSOTYsHBRDqUMitZvNs",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
         "title": "aujeszkysche krankheit",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.swr.de/swraktuell/rheinland-pfalz/kaiserslautern/aujeszkysche-krankheit-nach-mehreren-todesfaellen-wie-gefaehrlich-ist-das-herpes-virus-fuer-hunde-und-menschen-100.html",
         "newsTitle": "Neue Todesfälle bei Hunden: Aujeszkysche Krankheit in Westpfalz",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRiKh5Nsk0NCWZkaglzrdeKd8BoHuuSd8BQvtLzosrwcGjygANqntmutIy0lOc",
         "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "marl",
-        "traffic": "200+",
-        "news": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-mutmasslich-betrunken-nach-unfall-fluechtet-autofahrer-in-marl-zu-fuss-100.html",
-        "newsTitle": "Nordrhein-Westfalen: Mutmaßlich betrunken: Nach Unfall flüchtet Transporter-Fahrer in Marl zu Fuß",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSTfon6ICix-XZ-2j1JbAv7jLcJZfGeLN09pMbYs6RSWvT6RCHTlpVy0QBNOwQ",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "gzsz vorschau",
-        "traffic": "2000+",
-        "news": "https://www.rtl.de/sendungen/gzsz/gzsz-folge-8683-vom-28-dezember-2026-bei-rtl-was-hat-katrin-vor-id31672064.html",
-        "newsTitle": "GZSZ-Folge 8683 vom 28. Dezember 2026 bei RTL+: Was hat Katrin vor?",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTf0BEItgpPOWD5dsxU0ZoDzTM2iwSUhuU-lq9TlxA6ZwAYS_le2lZK_BOBp-c",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "tagesschau live",
-        "traffic": "2000+",
-        "news": "https://www.welt.de/vermischtes/article6b315789986b620c933eb7b7/oeffentlich-rechtliches-tv-ard-stellt-drei-fernsehsender-ein-diese-aenderungen-kommen-ab-januar-2027-auf-zuschauer-zu.html",
-        "newsTitle": "ARD stellt drei Fernsehsender ein – diese Änderungen kommen ab Januar 2027 auf Zuschauer zu",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQzqu4AuduqXtKhfwUVa-yemEq9UvhyxuHUqBe7_tz9T88X_84YBTCQbPN-cWE",
-        "pubDate": "2026-12-28T19:00:00.000Z"
       }
     ],
     "FR": [
       {
-        "title": "cristiano ronaldo",
+        "title": "josephine ange gardien",
+        "traffic": "200+",
+        "news": "https://www.parismatch.com/pourquoi-moi-jai-deja-donne-mimie-mathy-obligee-se-deplacer-en-fauteuil-roulant-elle-exprime-sa-colere-1mvsfF0tdPDQV3pCogTEFj",
+        "newsTitle": "« Pourquoi moi ? J'ai déjà donné ! » : Mimie Mathy obligée de se déplacer en fauteuil roulant, elle exprime sa colère",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTeanMCYcgwItjvsQ3jQI3D10HGfPevSB6bqgHKBDfi2PgMoUTSFMZO5thkwGA",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "embargo cuba",
+        "traffic": "100+",
+        "news": "https://es-us.noticias.yahoo.com/petr%C3%B3leo-cr%C3%A9dito-presi%C3%B3n-militar-embargo-135921108.html",
+        "newsTitle": "Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a Cuba contra las cuerdas",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQze-nK7JTqV-3UoXQwDykZOynBi59ghNoQygQccXPSi44JWyQH5eWsEq1vejQ",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "maison",
+        "traffic": "5000+",
+        "news": "https://actu.fr/auvergne-rhone-alpes/lyon_69123/ils-achetent-une-maison-avec-piscine-838-000-euros-pres-de-lyon-puis-veulent-annuler-la-vente-la-justice-tranche_65226443.html",
+        "newsTitle": "Ils achètent une maison avec piscine 838 000 euros près de Lyon puis veulent annuler la vente : la justice tranche",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS7IbIHs0S99fQHpimTL_LiRX3qEJoJpwLHkcFn78819G_8chGF3Sgn2C1MxAc",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "general de gaulle",
         "traffic": "500+",
-        "news": "https://www.lequipe.fr/Football/Actualites/Cristiano-ronaldo-mbappe-aurait-du-remporter-le-ballon-d-or/1753576",
-        "newsTitle": "Cristiano Ronaldo : « Mbappé aurait dû remporter le Ballon d'Or »",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQOG82UmYvejaWJt6sLmF75l2PGJWjuAZ2qJKjKTZ6NNljxIpjRcY7xw144Fs0",
-        "pubDate": "2026-12-28T19:20:00.000Z"
+        "news": "https://www.thetimes.com/world/europe/article/charles-de-gaulles-home-given-historic-status-v0jbcv2bb",
+        "newsTitle": "General de Gaulle’s home given heritage status to fend off populists",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjapz0mdzRHd_-Xm_2ZPTdzdq4CdHJTMIPjPqSI9cS99VbxSG01jTRO1NoeW4",
+        "pubDate": "2026-12-28T19:30:00.000Z"
       },
       {
-        "title": "tony parker",
-        "traffic": "200+",
-        "news": "https://www.lefigaro.fr/sports/basket/basket-dijon-confirme-face-a-l-asvel-paris-reste-intouchable-20261227",
-        "newsTitle": "Basket : Dijon confirme face à l'Asvel, Paris reste intouchable",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0VvJsFiYlisQVy1yc9zBgKdgXgyDcLQqnBxe9-LULySGOTVN6uwHEV0mH-fk",
-        "pubDate": "2026-12-28T19:20:00.000Z"
+        "title": "cholestérol",
+        "traffic": "500+",
+        "news": "https://www.topsante.com/medecine/maladies_chroniques/trop-de-mauvais-cholesterol-les-cardiologues-expliquent-comment-faire-baisser-son-taux-sans-medicaments-1004839",
+        "newsTitle": "Trop de mauvais cholestérol : les cardiologues expliquent comment faire baisser son taux sans médicaments",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgnc7gdrtmez7JpcmrmTxO8sS6CXv14-ETdpOSrWR6B9wp40k3vWQOXDsw_SM",
+        "pubDate": "2026-12-28T19:30:00.000Z"
       },
       {
-        "title": "asvel",
+        "title": "jancovici",
         "traffic": "200+",
-        "news": "https://www.lejsl.com/sport/2026/12/28/basket-(elite)-l-elan-chalon-recoit-l-asvel-pour-sa-derniere-de-l-annee-au-colisee-suivez-le-match-en-direct",
-        "newsTitle": "En direct. Basket (Élite) : l'Élan Chalon reçoit l'Asvel pour sa dernière de l'année au Colisée, suivez le match en direct",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRqMRzaAyo8Ez4UKklqChrc0oDSLXYf1Lz5ELLxrlVR_vMPd7QKd4Uz2qT-lI",
+        "news": "https://www.usinenouvelle.com/energie/energies-fossiles/charbon/avec-les-prix-eleves-du-gaz-2026-a-ete-une-annee-record-de-consommation-pour-le-charbon.2EHT2BT5N5PWDHXVD5UXVHZ45E.html",
+        "newsTitle": "Avec les prix élevés du gaz, 2026 a été une année record de consommation pour le charbon",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRRFfR33LEVm-PKIZJ8cJa8kGxdAAASOTfcZrJz4cI6pWG4BOOacFrSVPlFWvQ",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "dua lipa",
+        "traffic": "200+",
+        "news": "https://people.com/dua-lipa-callum-turner-visit-ireland-for-first-christmas-as-newlyweds-photos-12420269",
+        "newsTitle": "Dua Lipa and Callum Turner Embrace Irish Traditions as They Enjoy Their First Christmas as Newlyweds Abroad",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQHd-NIJVL2Esi6wpBEgOZxL3IwdNew5qjF8r_Vd2RCbkD12zy9Wp0fBo9K56c",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "djokovic",
+        "traffic": "1000+",
+        "news": "https://www.lequipe.fr/Tennis/Actualites/Carlos-alcaraz-battu-par-lorenzo-musetti-en-demi-finales-du-six-kings-slam/1753595",
+        "newsTitle": "Carlos Alcaraz battu par Lorenzo Musetti en demi-finales du Six Kings Slam",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTwc9lwRqDE9d2Eq63-F_HEDbllfTngL-0T3IcqlI-d8alFueWfEj7wn2fWYz0",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "raphael niort canal+",
+        "traffic": "2000+",
+        "news": "https://www.huffingtonpost.fr/france/article/l-hommage-emouvant-de-canal-a-un-salarie-mort-en-voulant-sauver-une-femme-de-la-noyade_379964.html",
+        "newsTitle": "L’hommage émouvant de Canal+ à un salarié mort en voulant sauver une femme de la noyade",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcScpqha7DFNqjxrPqmI1sGZ_koQDQ4677tHXYzOngGoCAU2l48-cVzRavbxtes",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
         "title": "election presidentielle 2027 sondages",
-        "traffic": "200+",
-        "news": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier",
-        "newsTitle": "Quel candidat pourrait jeter l’éponge en premier ?",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbBnCskkb7IuNpf4QR-E0nKyBbQLsTEgkegOJvY80SQ_7tbZwTbKHYMwjgtLo",
-        "pubDate": "2026-12-28T19:20:00.000Z"
-      },
-      {
-        "title": "hunger games 2026",
         "traffic": "500+",
-        "news": "https://www.slashfilm.com/2357332/how-watch-the-hunger-games-sunrise-on-the-reaping-home/",
-        "newsTitle": "How To Watch The Hunger Games: Sunrise On The Reaping At Home",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTCEbMVJ-RtfxicaSj5sKQ84Lmt3freQauu10T6tGoHbLAdKfTrkqi3NsrpMaM",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "marquinhos",
-        "traffic": "1000+",
-        "news": "https://actu17.fr/faits-divers/psg-le-domicile-de-marquinhos-cambriole-quelques-jours-apres-celui-de-lucas-digne.html",
-        "newsTitle": "PSG : Le domicile de Marquinhos cambriolé, quelques jours après celui de Lucas Digne",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK4YIuPzhCrTlt5hWRkj4vV58SwAzTh0DSf7spptBZB9f5Ftshrd8NUCtQq_c",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "économie",
-        "traffic": "200+",
-        "news": "https://www.bfmtv.com/economie/international/jusqu-a-70-de-l-economie-cubaine-sous-son-controle-comment-l-armee-a-fait-main-basse-sur-les-richesses-de-l-ile-et-bati-un-empire-financier-de-pres-de-18-milliards-de-dollars-dans-le-viseur-de-washington_AN-202612280370.html",
-        "newsTitle": "Jusqu'à 70% de l’économie cubaine sous son contrôle: comment l’armée a fait main basse sur les richesses de l’île et bâti un empire…",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRz8b-QQba6kvYo-nPZV1AHYcfRYLtfp4jQHZFYUawU5qOlKjCSdYzSJkaIj88",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "accident de la route",
-        "traffic": "200+",
-        "news": "https://www.leparisien.fr/faits-divers/cette-nouvelle-nous-plonge-tous-dans-la-stupeur-deux-pretres-de-bourgogne-perdent-la-vie-dans-un-grave-accident-de-voiture-28-12-2026-K63SY5NKOJC3TBU7NZGBU27L3I.php",
-        "newsTitle": "« Cette nouvelle nous plonge tous dans la stupeur » : deux prêtres de Bourgogne perdent la vie dans un grave accident de voiture",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTiA3iJ2apK3gfc9JUsz9L26LQoQV_Ve2vGjcwfNTgWHxteRdal6dETG1NLDn4",
-        "pubDate": "2026-12-28T19:10:00.000Z"
-      },
-      {
-        "title": "raul castro",
-        "traffic": "200+",
-        "news": "https://www.franceinfo.fr/monde/cuba/info-franceinfo-cuba-la-france-soutient-la-tenue-d-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies_8347559.html",
-        "newsTitle": "Frappes américaines sur Cuba : la France soutient la tenue d'une réunion d'urgence du Conseil de sécurité des Nations unies",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJ-1pCXl-nvjD6cpVPuwA6kddlFrIdcITPI8NrDNlUdUS22z9H3mP1dO2yomA",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "elections presidentielle serbie",
-        "traffic": "2000+",
-        "news": "https://www.lesechos.fr/monde/europe/serbie-victoire-ecrasante-de-radomir-saicic-des-le-premier-tour-de-la-presidentielle-2269531",
-        "newsTitle": "Serbie : victoire écrasante de Radomir Saicic dès le premier tour de la présidentielle",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ0BAgCLuaGVDr9AzkjPilSsSjW0KUhnznsdeLUifarkK4a3LPnsrMRgfn85Rk",
-        "pubDate": "2026-12-28T18:50:00.000Z"
+        "news": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+        "newsTitle": "Comment David Lisnard veut présider la France. Entretien exclusif",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6fc2U9ovM15XxJOkleiXF7EJx9R5s_2R7-zK4Rm2lo7vmM4gc0U0eDBJEzA",
+        "pubDate": "2026-12-28T19:20:00.000Z"
       }
     ],
     "JP": [
+      {
+        "title": "天気予報 雪",
+        "traffic": "2000+",
+        "news": "https://weathernews.jp/news/202612/280191/",
+        "newsTitle": "年末年始の天気 年越しは全国的な荒天警戒 年明け2〜3日は大雪のおそれ",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSyef1ORjOXi1OLCs7XcqUQogtnZ_8s0M4bTahQRVygJodWDPSnUqLI2lAAWls",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
+      {
+        "title": "佳子さま",
+        "traffic": "100+",
+        "news": "https://news.yahoo.co.jp/articles/0565cd1688a26db841d2499b309cf575d9b2b841",
+        "newsTitle": "佳子さま32歳に “萌え袖”黒ニットとドット柄の上品なスカート リラックスコーデで赤坂御用地を散策されるショットを公開",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyTwYBuXf1vAIBiysFqNL0F_eaZVwCo87huTgpq6VF03JbVhxpLVH0IBOSHdQ",
+        "pubDate": "2026-12-28T18:30:00.000Z"
+      },
       {
         "title": "北海道 大雪",
         "traffic": "200+",
@@ -504,7 +512,7 @@
       },
       {
         "title": "不適切にもほどがある",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://news.yahoo.co.jp/articles/98ddcc7907476821a4a0c303582e5c9a14da0cc3",
         "newsTitle": "不適切にもほどがある！＞きょう深夜から一挙放送 阿部サダヲ×宮藤官九郎のヒット作（MANTANWEB）",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRZ-cV-b4opqA9GpHfvcGPaXNpLlYZ64-6jVVx_rSL0Oy-LT-7Y9Nt0bU2oL84",
@@ -535,6 +543,14 @@
         "pubDate": "2026-12-28T16:40:00.000Z"
       },
       {
+        "title": "ジョゼ モウリーニョ",
+        "traffic": "2000+",
+        "news": "https://news.yahoo.co.jp/articles/eaf3adffb35fd77cb5faa2e0a23e042fb785e934",
+        "newsTitle": "レアル・マドリー、19歳MFのレンタル移籍が間近に…放出に反対していたモウリーニョが心変わり（GOAL）",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9fs2o3AvzkKAjuNeOP5dpjaiKq-UkVwhdOjdzwyGxOOaHKGVTROMPDOIUg64",
+        "pubDate": "2026-12-28T16:30:00.000Z"
+      },
+      {
         "title": "恒松祐里",
         "traffic": "200+",
         "news": "https://mdpr.jp/photo/detail/20863298",
@@ -549,39 +565,15 @@
         "newsTitle": "【テミスの不確かな法廷】イッキ見ですごすぎるキャストに驚きの声 女優再発見も（東スポWEB）",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR-soQ3eeaiRWsm4hS1CREUG6ZiSP3Q3MRnCVb0c9lJXHYvo0f_wNIEmvwKJro",
         "pubDate": "2026-12-28T16:00:00.000Z"
-      },
-      {
-        "title": "シャカシャカポテト ハッピー ターン",
-        "traffic": "10000+",
-        "news": "https://news.yahoo.co.jp/expert/articles/5638ffac8502a8231389baa063e080129a547aaf",
-        "newsTitle": "マクドナルドに「2026年最後の新商品」が登場 食べた正直な感想（進撃のグルメ） - エキスパート",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSqZLXe0CKSLco6zp1Sh29Qs2h_Cismmd71reiiRg7hOs9pNZ2lRh9ho02JL5g",
-        "pubDate": "2026-12-28T15:40:00.000Z"
-      },
-      {
-        "title": "アベンジャーズ インフィニティウォー",
-        "traffic": "1000+",
-        "news": "https://www.fujitv.co.jp/b_hp/avengers-endgame/index.html",
-        "newsTitle": "映画「アベンジャーズ／エンドゲーム」◆最新作公開記念！ついに地上波初放送！",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8LFzRQE1SLtA6XqowwfGkDyWAERSpy6r1msGM_waI1ahDWamwF4fbOsJ6GcE",
-        "pubDate": "2026-12-28T15:40:00.000Z"
-      },
-      {
-        "title": "熊本地震",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T15:40:00.000Z"
       }
     ],
     "KR": [
       {
         "title": "전라남도",
         "traffic": "100+",
-        "news": "https://www.nocutnews.co.kr/news/6628040",
-        "newsTitle": "대한전문건설협회 전라남도회, 5년 연속 미래인재 육성 힘 보태",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQJW7ZEa4PtcNEi7e_Gp5p0J2VzEICs9aIiAglkVA--4YBVzfB1Lc14GG05fWE",
+        "news": "https://sports.donga.com/region/article/all/20261228/135276659/1",
+        "newsTitle": "함평군, 감염병 예방부터 결핵 관리까지…감염병 예방관리사업 평가 우수기관 선정",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzB5CkbcNbLRW43z1cuVW57sctslHxRC1HZW_TU4PyoGfg9QLx42l0QBsdt38",
         "pubDate": "2026-12-28T15:10:00.000Z"
       },
       {
@@ -595,9 +587,9 @@
       {
         "title": "삼성",
         "traffic": "2000+",
-        "news": "https://www.yna.co.kr/view/AKR20261228024500003",
-        "newsTitle": "삼성전자, 새해 첫날부터 세일 페스타…스마트폰도 행사 대상",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR77gQdzdVA4CUnaKxoSUXKGMRTjJO80M6mkGuZHufH3E8IDw4Gp_m2jS4W0fU",
+        "news": "https://www.edaily.co.kr/News/Read?newsId=02023766645683112&mediaCodeNo=257",
+        "newsTitle": "\"반도체 부족하다더니 이젠 아니라고?\"…삼성전자 목표가 낮춘 증권사",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQPzLr_DhGmYaZ0uQArYaWlYNwpeYM0XoN0a4M6s5vd5-ofVZy4VFKBXRgUkME",
         "pubDate": "2026-12-28T14:50:00.000Z"
       },
       {
@@ -633,14 +625,6 @@
         "pubDate": "2026-12-28T14:00:00.000Z"
       },
       {
-        "title": "2028",
-        "traffic": "100+",
-        "news": "https://www.slowboring.com/p/the-2028-democratic-presidential",
-        "newsTitle": "The 2028 Democratic presidential primary tiers",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqMETXeQWMRPouxlodBnVCg2slmXYCr6wt0E3v_bHMWV9Vqlwjxm-ME3MEog8",
-        "pubDate": "2026-12-28T14:00:00.000Z"
-      },
-      {
         "title": "에이티즈",
         "traffic": "100+",
         "news": "https://www.yna.co.kr/view/AKR20261228080400005",
@@ -655,16 +639,32 @@
         "newsTitle": "[공식발표] \"목표는 오직 승격뿐!\" 서울E, 양발 풀백 김주성 품었다...'K리그2 베스트 11급' 수비수로 측면 보강 성공",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSnFOebyaByz-msiJa0iUug2AbuNahDwiqb6F_AfpZvCvhj6gI1s9K0llnvQQ4",
         "pubDate": "2026-12-28T13:40:00.000Z"
+      },
+      {
+        "title": "소비",
+        "traffic": "200+",
+        "news": "https://www.yna.co.kr/view/AKR20261228115700053",
+        "newsTitle": "대구시, 소비진작 대책 강화…내년 예산 두배로 늘린다",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcToU9-RL9qM_s_9jZFuNNPl48fHrM86lmaWfUcODT-avsjJae3JFux32XuvT8U",
+        "pubDate": "2026-12-28T13:30:00.000Z"
       }
     ],
     "MX": [
       {
-        "title": "infobae",
+        "title": "gta vi pc",
         "traffic": "200+",
-        "news": "https://www.infobae.com/economia/2026/12/28/fue-a-una-fiesta-electronica-en-punta-del-este-y-mostro-la-carta-de-tragos-los-precios-se-viralizaron/",
-        "newsTitle": "Fue a una fiesta electrónica en Punta del Este y mostró la carta de tragos: los precios se viralizaron",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpCt750bNjAr0dpQ364MZRdGltSV3uW3SlwK-_GZsEiApJsVJaF18cbW3Ht-A",
-        "pubDate": "2026-12-28T19:10:00.000Z"
+        "news": "https://mezha.ua/en/news/take-two-zakrila-port-gta-6-na-pk-vodka-318593/",
+        "newsTitle": "Take-Two Shuts Down VODKA, a GTA 6 PC Port",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSLiWWmq5sFfUMpTYK_7htaj53VIF1_eU0MqgZEPyyhacuXz5gWqHs6vZGIvrI",
+        "pubDate": "2026-12-28T19:50:00.000Z"
+      },
+      {
+        "title": "pase",
+        "traffic": "200+",
+        "news": "https://www.reforma.com/aseguran-broncos-pase-a-playoffs-con-caidas-de-browns-y-pats/ar3339314",
+        "newsTitle": "Aseguran Broncos pase a Playoffs con caídas de Browns y Pats",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQX8sbqxuz3De4aNL7fGeRF0n0sRxnTZWwZgMgu0pfEkr4mDKoqcdsn4ue96bQ",
+        "pubDate": "2026-12-28T19:50:00.000Z"
       },
       {
         "title": "naoya inoue",
@@ -672,6 +672,14 @@
         "news": "https://www.marca.com/mx/boxeo/2026/12/28/tambalea-marca-julio-cesar-chavez-canelo-alvarez-amenaza.html",
         "newsTitle": "Se tambalea marca de Julio César Chávez y no es Canelo Álvarez quien 'amenaza'",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKPlYhhyuAl-ehpe1_YEPc_1Zak8LAqbYqHDuDnXUX2gd-ZL-YH14jpE1Uto",
+        "pubDate": "2026-12-28T19:10:00.000Z"
+      },
+      {
+        "title": "infobae",
+        "traffic": "200+",
+        "news": "https://www.infobae.com/deportes/2026/12/28/la-inesperada-oferta-que-recibio-mauro-icardi-para-volver-a-jugar-el-club-hace-un-esfuerzo-grande/",
+        "newsTitle": "La inesperada oferta que recibió Mauro Icardi para volver a jugar: “El club hace un esfuerzo grande”",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSuCn3y_N50AQy65Lk8UGArCKejRFiLHtf1l9Uk7bfEqQetQiEG_oDEBb7xUgA",
         "pubDate": "2026-12-28T19:10:00.000Z"
       },
       {
@@ -684,7 +692,7 @@
       },
       {
         "title": "gil vicente - arouca",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://www.vavel.com/br/futebol-internacional/2026/12/28/portugal/1285345-gil-vicente-e-arouca-onde-assistir-e-provaveis-escalacoes.html",
         "newsTitle": "Gil Vicente e Arouca: onde assistir e prováveis escalações",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3N_Y5tcTKtMZlEiY1Tc4dffR52vaRvuy-OLEAoxt86IkcsjISriyyKcioNK0",
@@ -692,7 +700,7 @@
       },
       {
         "title": "gil vicente vs arouca",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/gil-vicente-vs-arouca-prediction-28-12-2026/",
         "newsTitle": "Gil Vicente vs Arouca Prediction, Betting Tips, Odds & Lineups (28 Dec 2026)",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSIFzBwgGE9YOTbzTrvPv96d2h2dpkjGGYbbPf0inO5DsDIn9_F4x58effZ95g",
@@ -700,10 +708,10 @@
       },
       {
         "title": "liga portugal",
-        "traffic": "100+",
-        "news": "https://www.dazn.com/pt-PT/news/futebol/fc-porto-x-nacional-data-hora-onzes-provaveis-antevisao-e-favorito-no-jogo-da-liga-portuguesa/8d61c3adkzcx113ozo43xp8pn",
-        "newsTitle": "FC Porto x Nacional: onzes prováveis",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3NcXfpWmJl6fIPlPvn58hXzTQqWnr2_33I5-20qQaQDFQ24PsTZHXRU91N-s",
+        "traffic": "200+",
+        "news": "https://www.abola.pt/noticias/farioli-vai-ver-o-derbi-temos-de-preparar-janeiro-2026122711422469471",
+        "newsTitle": "Farioli vai ver o dérbi: «Temos de preparar janeiro»",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ58yQMPCNwT2JePb9IpApmg6G0xDIjMrzLFUyGqO_Q8DAypVfsLw7yxSIEurU",
         "pubDate": "2026-12-28T18:40:00.000Z"
       },
       {
@@ -715,31 +723,23 @@
         "pubDate": "2026-12-28T18:30:00.000Z"
       },
       {
-        "title": "marítimo vs. braga",
-        "traffic": "500+",
-        "news": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
-        "newsTitle": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
-        "pubDate": "2026-12-28T18:30:00.000Z"
-      },
-      {
         "title": "amistosos",
         "traffic": "200+",
         "news": "https://www.notiver.com/eldeporte/piratas-veracruz-tendra-otro-partido-amistoso/",
         "newsTitle": "¡PIRATAS VERACRUZ TENDRÁ OTRO PARTIDO AMISTOSO!",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTQKXFNvAxUHSbwd3iJgISdzceLKGzvuwE4CoSUOU8SFLRXCXDc9C-N4d9kSRU",
         "pubDate": "2026-12-28T18:30:00.000Z"
-      },
-      {
-        "title": "necaxa vs. morelia",
-        "traffic": "200+",
-        "news": "https://www.tudn.com/futbol/liga-mx/america-jugara-amistosos-ante-santos-laguna-y-morelia",
-        "newsTitle": "¿Cuándo juega América en la pretemporada?",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQDKaHpq1kle20OcjxSlgYlwNmvPBxTnw4mbrR9BNGBUjY5s_fts_fxudbboDg",
-        "pubDate": "2026-12-28T18:30:00.000Z"
       }
     ],
     "ES": [
+      {
+        "title": "gala inocente inocente 2026",
+        "traffic": "1000+",
+        "news": "https://www.rtve.es/play/noticias/20261227/gala-inocente-inocente-2026-hora-donde-ver-tv/17372481.shtml",
+        "newsTitle": "Hora y dónde ver hoy en TV la Gala Inocente Inocente 2026",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_5dess_5HFxRBUX4IuXewJL656rdiMZDdAOeZhXjCiO_c5sv-z_eDGgf3VLE",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
       {
         "title": "las aventuras de cliff booth",
         "traffic": "200+",
@@ -758,7 +758,7 @@
       },
       {
         "title": "boots southerland",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.koat.com/article/rough-and-tumble-cowboy-actor-boots-southerland-dies-in-moriarty-at-80/74799427",
         "newsTitle": "'Rough-and-tumble' cowboy actor Boots Southerland dies in Moriarty at 80",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSYpwsh6WzBika7uj34THSlK8LeykvkjT4XoqnG5NVQ72uFv3fIgshonbAcJtE",
@@ -775,9 +775,9 @@
       {
         "title": "djokovic",
         "traffic": "200+",
-        "news": "https://www.eurosport.es/tenis/six-kings-slam-2026/2026/novak-djokovic-alexander-zverev-en-directo-semifinales-marcador-horario-donde-ver-estadisticas_sto23368125/story.shtml",
-        "newsTitle": "En directo (semifinales): Zverev-Djokovic",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQIjLXGkOxO72scBsySp0TaNa_r47Jotpd3TvFBKjl70ax02woNVrfBvYyP8tI",
+        "news": "https://as.com/tenis/mas_tenis/djokovic-zverev-en-directo-semifinales-del-six-kings-slam-hoy-en-vivo-online-f202612-d/",
+        "newsTitle": "Djokovic - Zverev, en directo: semifinales del Six Kings Slam hoy en vivo online",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTRF-1_EVOXQJ9BdcnUTH0PpOA2vtV7y8sQCyH0IkUZWY6EUYw4KBUY1Ys6ocw",
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
@@ -807,21 +807,37 @@
       {
         "title": "sorteos de la once",
         "traffic": "200+",
-        "news": "https://elpais.com/sorteos/2026-12-25/cuponazo-de-la-once-comprobar-sorteo-del-viernes-25-de-diciembre.html",
-        "newsTitle": "Cuponazo de la ONCE: comprobar sorteo del viernes 25 de diciembre",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQN0t0Nb57nJ1W2DN1U5kuikSkA0XXFNS2fO0BeUKuV5FRxKP6v-Pm4NgCuzAk",
+        "news": "https://www.elmundo.es/loterias/2026/12/28/6b32b326fc6c838d238b4586.html",
+        "newsTitle": "ONCE: Sorteo del Cupón diario del lunes 28 de diciembre de 2026",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRV03bAlZU2LeVxpbdYOyOUj7LWhqmyUUHZcAkFPWQw87l8AlpZHwwd0go4heo",
         "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "david otorbi",
-        "traffic": "100+",
-        "news": "https://www.superdeporte.es/valencia-cf/2026/12/28/otorbi-ilias-akhomach-danjuma-javier-aguirre-mercado-de-fichajes-137883625.html",
-        "newsTitle": "Cambio de escenario para David Otorbi en el Valencia CF",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQjz1v0ih71RDvDVYo-zrcOF2z7OWP68au5Xh52WZJx4jpPwIhIcy_nb3eCJNQ",
-        "pubDate": "2026-12-28T18:50:00.000Z"
       }
     ],
     "IT": [
+      {
+        "title": "ester exposito",
+        "traffic": "200+",
+        "news": "https://as.com/tikitakas/videos/las-vacaciones-de-mbappe-y-ester-exposito-secuencia-viral-nadando-entre-tiburones-f202612-v/",
+        "newsTitle": "Las vacaciones de Mbappé y Ester Expósito nadando entre tiburones",
+        "picture": "",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "gil vicente - arouca",
+        "traffic": "100+",
+        "news": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/arouca/detalhe/vitor-severino-gil-vicente-esta-muito-proximo-de-nos-emboram-tenhamos-estilos-diferentes",
+        "newsTitle": "Vítor Severino: «Gil Vicente está muito próximo de nós, emboram tenhamos estilos diferentes»",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSYXeSInwJvHCOq7hdROfYeuj38tKnUPcIeEuXoisCqUu832Qhu-3nYo_PudYQ",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "padre pio",
+        "traffic": "200+",
+        "news": "https://www.avvenire.it/idee-e-commenti/a-proposito-delle-stimmate-di-padre-pio-e-del-dovere-di-informarsi-prima-di-parlare_117700",
+        "newsTitle": "A proposito delle stimmate di Padre Pio (e del dovere di informarsi prima di parlare)",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTi6Uf7XieOsQudQXOjeJUfco-Y1Cmc_o4Q-hOXh-jn_tXrzSfNqRJt5rCgJ5k",
+        "pubDate": "2026-12-28T19:30:00.000Z"
+      },
       {
         "title": "beirut",
         "traffic": "500+",
@@ -841,9 +857,9 @@
       {
         "title": "liverani",
         "traffic": "200+",
-        "news": "https://www.ilgiornaledivicenza.it/argomenti/sport/solo-calcio/vicenza/vicenza-dionigi-verso-l-esonero-liverani-pronto-a-subentrare-1.13223514",
-        "newsTitle": "Vicenza, Dionigi verso l'esonero: Liverani pronto a subentrare",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-ypbX6hg-l7uTbkJ_IBOwsBDgnOxKsKRO81-brpjdDzv3OsXX4qSxK8wJpRs",
+        "news": "https://www.lrvicenza.net/mister-davide-dionigi-sollevato-dallincarico/",
+        "newsTitle": "MISTER DAVIDE DIONIGI SOLLEVATO DALL’INCARICO",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSMhWZW_rv0Yy-ckwY7wJ7yUSce8FcWvI70cGS1TckSpv_m4GUJUK7mpjqQMS4",
         "pubDate": "2026-12-28T19:10:00.000Z"
       },
       {
@@ -857,17 +873,9 @@
       {
         "title": "cristiano ronaldo",
         "traffic": "500+",
-        "news": "https://www.sportmediaset.mediaset.it/calcio/cristiano-ronaldo-ritiro-1000-gol_120621616-202602k.shtml",
-        "newsTitle": "Cristiano Ronaldo e il nuovo capitolo: \"Sono pronto per il ritiro, fa parte della vita\"",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT-uHpRZ3MjnnG2AkPGr2gFbqKlgnrI6RJqRBCuGJHLBkhShVqaBh21-ZUIQ-c",
-        "pubDate": "2026-12-28T19:00:00.000Z"
-      },
-      {
-        "title": "embargo",
-        "traffic": "100+",
-        "news": "https://es-us.noticias.yahoo.com/petr%C3%B3leo-cr%C3%A9dito-presi%C3%B3n-militar-embargo-135921108.html",
-        "newsTitle": "Sin petróleo, sin crédito y bajo presión militar: así es el embargo de EE. UU. que tiene a Cuba contra las cuerdas",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQze-nK7JTqV-3UoXQwDykZOynBi59ghNoQygQccXPSi44JWyQH5eWsEq1vejQ",
+        "news": "https://www.bbc.co.uk/sport/football/articles/c8kggyk2q14do",
+        "newsTitle": "Cristiano Ronaldo: Portuguese says scoring 1,000 goals would be better than winning Ballon d'Or",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSl3jU5P7stJyajlJ9IcpwzY3_EfHXvPVta5n4CiD-uNP1qqPi3g-RxUuoaG0w",
         "pubDate": "2026-12-28T19:00:00.000Z"
       },
       {
@@ -876,22 +884,6 @@
         "news": "https://www.ansa.it/sito/notizie/mondo/2026/12/27/ucraina-putin-prima-arriva-la-pace-meglio-e-mi-fido-di-trump_bd8c5df4-4942-40fd-b553-31abfd2c42e3.html",
         "newsTitle": "Ucraina: Putin non ferma i raid ma evoca la pace, 'mi fido di Trump'",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTktPk8u-z_P4DjGbXDpQfZnFKOFHxuU50Yx8fYcNLpeQGQjw4DNtTPkCsOEoo",
-        "pubDate": "2026-12-28T18:50:00.000Z"
-      },
-      {
-        "title": "bravo",
-        "traffic": "200+",
-        "news": "https://www.soapcentral.com/shows/rhoslc-star-seth-marks-wipes-stunt-hits-harder-apology",
-        "newsTitle": "RHOSLC star Seth Marks' wipes stunt hits harder than his apology",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYjLNOe0SZ0LOVegjPmhZi33ZWR2ueql74DMl2ooqk0D_9LxW9Is1mTuqNFI8",
-        "pubDate": "2026-12-28T18:50:00.000Z"
-      },
-      {
-        "title": "diogo moreira",
-        "traffic": "200+",
-        "news": "https://maisfutebol.iol.pt/motores/motogp/piloto-de-motogp-testa-positivo-a-alcool-apos-acidente-em-espanha",
-        "newsTitle": "Piloto de MotoGP acusa positivo no teste de álcool após acidente em Espanha",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRYzGQuaTzEBRRiHkyApT38qOXRGrDMnJ7uQE6p-XqdSAlyBwBBNcR934WvpzQ",
         "pubDate": "2026-12-28T18:50:00.000Z"
       }
     ],
@@ -930,7 +922,7 @@
       },
       {
         "title": "josé mourinho",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://en.haberler.com/departure-at-real-madrid-mourinho-allowed-his-2367677/",
         "newsTitle": "Departure at Real Madrid! Mourinho allowed his departure",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR1SwcS7oIRmhV-ZK-09eNopfS4XXFP63BYnlRy0joc6lWHpT20U2JTJ3jZau0",
@@ -938,10 +930,10 @@
       },
       {
         "title": "mbappe",
-        "traffic": "200+",
-        "news": "https://jadwallive.com/en/news/22492",
-        "newsTitle": "Lamine Yamal named La Liga's best player of the 2025-26 season",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAbl_yphGBMteOTDP-xNGvOdTAWh2DwpjntRqE5pBDbCBQud9SGg1Emmza9ac",
+        "traffic": "500+",
+        "news": "https://www.goal.com/en/news/-pressure-lamine-yamal-barcelona-no-10-best-player-award/blte140fa9b1c5f44fb",
+        "newsTitle": "'I don't see it as pressure!' - Lamine Yamal opens up on life as Barcelona's No.10 after collecting La Liga's Best Player award",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjtIct4346CzXkSFD5GhClt6yWzmfAzEJLubGN5YQ78gFh0XaptMrzsEaKHi4",
         "pubDate": "2026-12-28T18:40:00.000Z"
       },
       {
@@ -954,7 +946,7 @@
       },
       {
         "title": "ester exposito",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.lecturas.com/actualidad/exclusivo-hotel-mbappe-ester-exposito-maldivas-8000-euros-cabanas-sobre-agua-piscina-privada_203457",
         "newsTitle": "El exclusivo hotel de Mbappé y Ester Expósito en Maldivas: 8.000 euros con cabañas sobre el agua y piscina privada",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReqKJs5q70cQm1UPeNqWnuIcCmO6UtY31WGHA-b-a6Vg_oRkIOqQ569Q-sVgU",
@@ -962,7 +954,7 @@
       },
       {
         "title": "metecan birsen",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.hurriyet.com.tr/sporarena/besiktastan-2-isim-icin-sakalik-aciklamasi-43429489",
         "newsTitle": "Beşiktaş'tan 1 sakatlık 1 müjde",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGgP7yRKGXq3G7s03weg3d9YP_9S5ED3Vfu3cpLTbx8dvrS_1_W_o9y2HOSIQ",
@@ -971,21 +963,13 @@
       {
         "title": "altı üstü istanbul oyuncuları",
         "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
+        "news": "https://www.sozcu.com.tr/alti-ustu-istanbul-a-veda-eden-oyuncu-geri-donuyor-p393534",
+        "newsTitle": "Altı Üstü İstanbul'a veda eden oyuncu geri dönüyor",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYOLdkgxmEj46NyrvhTRx4b_OKFwppFaernN23jhKsKu2WG9kVeFTTNfs-ztU",
         "pubDate": "2026-12-28T18:20:00.000Z"
       }
     ],
     "ID": [
-      {
-        "title": "arouca",
-        "traffic": "100+",
-        "news": "https://www.sportsmole.co.uk/football/gil-vicente/preview/gil-vicente-vs-arouca-prediction-team-news-lineups_611834.html",
-        "newsTitle": "Preview: Gil Vicente vs Arouca - prediction, team news, lineups",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRkzutgRZejzmlyfmoR79jcfF5EaJMzgNGsJT-Iv8fiC9zDkWvueFoQmKfP4Q",
-        "pubDate": "2026-12-28T19:20:00.000Z"
-      },
       {
         "title": "braga vs",
         "traffic": "100+",
@@ -1012,31 +996,23 @@
       },
       {
         "title": "liga portugal",
-        "traffic": "500+",
-        "news": "https://sapo.pt/artigo/cinco-federacoes-unem-se-contra-nova-legislacao-dos-jogos-e-apostas-online-e-pedem-reuniao-urgente-ao-governo-6b327666425707e5ab03e0b0",
-        "newsTitle": "Cinco federações unem-se contra nova legislação dos jogos e apostas online e pedem reunião urgente ao Governo",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoRayVhBB4hvFQrAAhNOPJcu904O3gdlwOUrbSx-CEk2kbfzZr7oqHfuUn-dQ",
+        "traffic": "1000+",
+        "news": "https://www.abola.pt/noticias/farioli-nao-tenho-acordo-com-a-netflix-mas-temos-uma-nova-serie-a-house-of-yellow-cards-2026122711473376063",
+        "newsTitle": "Farioli: «Não tenho acordo com a Netflix, mas temos uma nova série... a 'House of Yellow Cards'",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRjbSyGHtZq3jwGXrEoYdFNc0lWjSQ998p9dWxEtcNlXiF8Klt6NvMT6WxCtcM",
         "pubDate": "2026-12-28T18:30:00.000Z"
       },
       {
         "title": "al ahly vs ittihad alexandria",
         "traffic": "1000+",
-        "news": "https://www.indosport.com/sepakbola/20261228/prediksi-al-ahly-vs-al-ittihad-head-to-head-susunan-pemain-tebak-skor",
-        "newsTitle": "Prediksi Al Ahly vs Al Ittihad: Head To Head, Susunan Pemain, Tebak Skor",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5AqoluIIpGRj3NDiz-nU9d_sL4ljNaAmXFw7elTCC0Ex2cywxl8A-8E5nvNM",
+        "news": "https://aktualita.co/en/football/al-ahly-vs-ittihad-alexandria-zizo",
+        "newsTitle": "Al Ahly vs Ittihad Alexandria: Zizo Strikes Twice as Red Eagles Chase Vital Win",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSAg4T27Tei16EfPIy-MqEH4zjQCenIBW_XxTQ67nbXmzA_Q7tgGtEqeUsfotg",
         "pubDate": "2026-12-28T18:10:00.000Z"
       },
       {
-        "title": "al ahly",
-        "traffic": "1000+",
-        "news": "https://cwibc.co.id/en/maarouf-referees-al-ahly-ittihad",
-        "newsTitle": "Mohamed Maarouf Takes Charge of Al Ahly vs Al Ittihad",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTT8Oj9Cc2iIPh1YcbIet_HidcnuGn4J_sCQaA44tCdedQP03B8tpdce2zVrbI",
-        "pubDate": "2026-12-28T18:00:00.000Z"
-      },
-      {
         "title": "gil vicente vs arouca",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://jambi.tribunnews.com/superball/1214284/prediksi-skor-gil-vicente-vs-arouca-head-to-head-statistik-liga-portugal",
         "newsTitle": "Prediksi Skor Gil Vicente vs Arouca, Head to Head Statistik Liga Portugal",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJYAIpGNaH_X8JEwJPblzJwvH5ZgoUfEWpJN44dRw7FbOsuAbuVf9OL4ufCbo",
@@ -1053,13 +1029,37 @@
       {
         "title": "marítimo vs braga",
         "traffic": "1000+",
-        "news": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
-        "newsTitle": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
+        "news": "https://maisfutebol.iol.pt/fotogaleria/6b32b201d34e08e17ee2eaaa/liga-as-melhores-imagens-do-maritimo-sp-braga",
+        "newsTitle": "Liga: as melhores imagens do Marítimo-Sp. Braga",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQLetjfsCeb2Y_snJG3WShple4Q0kpXD204ZubbhoCJoAW4r5AUWGsCQ7XKIDw",
         "pubDate": "2026-12-28T17:20:00.000Z"
+      },
+      {
+        "title": "harga emas antam",
+        "traffic": "2000+",
+        "news": "https://pusatdata.kontan.co.id/news/tabel-harga-emas-antam-28-desember-2026-cek-semua-ukuran",
+        "newsTitle": "Tabel Harga Emas Antam (28 Desember 2026), Cek Semua Ukuran",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxXYdxtjjZp1k2jZFAGKGweaLwD8jbCKlK8XU8GmOgCSL1cAiyA5Lrlt49K8U",
+        "pubDate": "2026-12-28T17:00:00.000Z"
+      },
+      {
+        "title": "liga mesir",
+        "traffic": "500+",
+        "news": "https://www.indosport.com/sepakbola/20261228/prediksi-al-ahly-vs-al-ittihad-head-to-head-susunan-pemain-tebak-skor",
+        "newsTitle": "Prediksi Al Ahly vs Al Ittihad: Head To Head, Susunan Pemain, Tebak Skor",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ5AqoluIIpGRj3NDiz-nU9d_sL4ljNaAmXFw7elTCC0Ex2cywxl8A-8E5nvNM",
+        "pubDate": "2026-12-28T17:00:00.000Z"
       }
     ],
     "NG": [
+      {
+        "title": "mtn mafab spectrum deal",
+        "traffic": "100+",
+        "news": "https://www.thecable.ng/mtn-secures-final-approval-for-n754bn-mafab-spectrum-acquisition/",
+        "newsTitle": "MTN secures final approval for N754bn Mafab spectrum acquisition",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSRqv1L-KRu9HWoB3ZFwMCUc2B2lX7ryG58g6nUoHqTp0DjHdm5M2A2Mm9bHGc",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
       {
         "title": "gil vicente vs arouca",
         "traffic": "200+",
@@ -1094,7 +1094,7 @@
       },
       {
         "title": "marítimo vs braga",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "https://www.abola.pt/noticias/franclim-quer-mudar-rapidamente-o-registo-penoso-do-sc-braga-fora-de-casa-2026122715145948063",
         "newsTitle": "Franclim quer «mudar rapidamente» o «registo penoso» do SC Braga fora de casa",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQK0xZ4saTSI8Vze1L0dMDE_Z6TeirwlbZOF0QEd6b5EGqur0IcH4L4Z8pxfE",
@@ -1111,16 +1111,16 @@
       {
         "title": "globe soccer awards",
         "traffic": "2000+",
-        "news": "https://punchng.com/full-list-ronaldo-mbappe-yamal-win-at-2026-globe-soccer-awards/",
-        "newsTitle": "FULL LIST: Ronaldo, Mbappé, Yamal win at 2026 Globe Soccer Awards",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR90OwBP2YweNz9mPM2qdxmSz5GDxFEo9K0_o-WSnY2kiLuh7IoNi2j30U7Ifg",
+        "news": "https://www.barcablaugranes.com/barcelona-team-news/142041/honor-lamine-yamal-best-player-la-liga",
+        "newsTitle": "‘Playing for Barcelona is an honor’ - Lamine Yamal speaks out after picking up La Liga’s Best Player Award",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRTNrzCy3Si71EgFYWzyMVgf0N30uL7AE9SNpV0siMn0vneBhAP7g4imXNeHPI",
         "pubDate": "2026-12-28T17:30:00.000Z"
       },
       {
         "title": "geovany quenda",
         "traffic": "200+",
         "news": "https://www.football.london/chelsea-fc/transfer-news/chelsea-star-open-january-transfer-35111222",
-        "newsTitle": "EXCLUSIVE: Chelsea star open to January transfer due to lack of game time under Xabi Alonso",
+        "newsTitle": "Geovany Quenda open to January move due to lack of game time under Xabi Alonso",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ-QSbdGcOJ9Bjj6N5L5NkWD_TNnVPoq27vlJJlQYl6A_Q65NgPKGD1OiyJqvg",
         "pubDate": "2026-12-28T17:30:00.000Z"
       },
@@ -1131,47 +1131,63 @@
         "newsTitle": "Nasarawa United Host Struggling Abia Warriors in Crucial NPFL Clash",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTR2YO71IPXXbfK4VamygPX0CRfWBVWPJDST71IJY-WE92eAfRuSd-xnPbV-kg",
         "pubDate": "2026-12-28T16:40:00.000Z"
-      },
-      {
-        "title": "myles lewis-skelly",
-        "traffic": "500+",
-        "news": "https://www.football.london/arsenal-fc/news/arsenal-myles-lewis-skelly-arteta-35112035",
-        "newsTitle": "Mikel Arteta must resolve Myles Lewis-Skelly saga or risk Arsenal transfer uproar",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQyn8eT4pVToFrX86nHfUZvGdwI3OTrd1TzcF0w-rb7tGQ8an3J8dpZxsKlxKI",
-        "pubDate": "2026-12-28T16:00:00.000Z"
       }
     ],
     "CA": [
       {
+        "title": "russian ukraine war",
+        "traffic": "5000+",
+        "news": "https://www.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
+        "newsTitle": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNenQKhU8K4tysiqeP6tzZ8a10zyiVCOnvYgbEHn1Sqpa5eiz3qa2tOOR1HUM",
+        "pubDate": "2026-12-28T19:50:00.000Z"
+      },
+      {
+        "title": "guy ritchie",
+        "traffic": "100+",
+        "news": "https://collider.com/guy-ritchie-the-gentlemen-tv-show-100-million-views-netflix/",
+        "newsTitle": "Guy Ritchie’s (Very) R-Rated Crime Thriller Officially Surges on Netflix",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS0ujys_zcyS9b72GP9ZdV0baiQ-Oi8PisJt7qoLbzTnm1AUXUu_ARBtr_Fvtc",
+        "pubDate": "2026-12-28T19:50:00.000Z"
+      },
+      {
+        "title": "vancouver international airport",
+        "traffic": "200+",
+        "news": "https://dailyhive.com/vancouver/vancouver-international-airport-yvr-flight-disruption-complaints",
+        "newsTitle": "YVR ranked best among Canada's major airports for flight disruption complaints",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-wt15qDCZXLviSAjAdUcXG11wp_bOO0oyrafHyEiUiUJPHRIAvvqIGR_zlsM",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
         "title": "army vs virginia tech",
         "traffic": "100+",
-        "news": "https://www.covers.com/ncaaf/army-vs-virginia-tech-prediction-picks-odds-best-bets-today-dec-28-2026",
-        "newsTitle": "Army vs Virginia Tech Prediction, Top Picks & Best Bets Today: College Football Military Bowl",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ8ss9pDVkrVycwqLjjjrnIsjCuzjLk-IQ7CZ4IAYVo2ykzPyWoMKCEkriNQj0",
+        "news": "https://www.usatoday.com/story/sports/ncaaf/2026/12/28/college-football-bowl-games-schedule-today-dec-28/93379100007/",
+        "newsTitle": "Bowl games today: Previewing two college football games on Dec. 28 with ACC centerstage",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQC-aMgvyyONAAay-AUDcWjR_kHE8I5dCPTFi1AnwMqbg8DDvP4Tkxnuv5Ok0E",
         "pubDate": "2026-12-28T19:30:00.000Z"
       },
       {
         "title": "al ahly vs al ittihad",
         "traffic": "100+",
-        "news": "https://foot-africa.com/en/news/official-xis-confirmed-for-tonights-egyptian-league-clash-2nd-placed-al-ahly-sc-vs-4th-placed-al-ittihad-alexandria-at-al-salam-stadium-1461932/",
-        "newsTitle": "Official XIs confirmed for tonight's Egyptian League clash: 2nd placed Al Ahly SC vs 4th placed Al Ittihad Alexandria at Al Salam Stadium",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR7Fx7Jijzzfx3L23Lho5p-cOU2ucVtUi0857yTy6qHYlcmJbbwz_pQpZsPJ3s",
+        "news": "https://buttondown.com/espn/archive/heres-way-to-watch-al-ittihad-vs-al-ahly-live/?dfg",
+        "newsTitle": "HERE?S!!* WAY TO WATCH Al Ittihad vs Al Ahly LIVE STREAMS ON TV CHANNEL 28 December 2026",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBGhPGNLhknvpQ4GqYvkfUHiO8ht9D5POXIf0_ZT9-Ypqww6n_ZV3_dhNzErA",
         "pubDate": "2026-12-28T19:30:00.000Z"
       },
       {
-        "title": "ballistic missiles ukraine",
-        "traffic": "5000+",
-        "news": "https://www.cnn.com/2026/12/27/europe/ukraine-russia-ballistic-missile-intl",
-        "newsTitle": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSNenQKhU8K4tysiqeP6tzZ8a10zyiVCOnvYgbEHn1Sqpa5eiz3qa2tOOR1HUM",
-        "pubDate": "2026-12-28T19:10:00.000Z"
+        "title": "noovo info",
+        "traffic": "100+",
+        "news": "https://www.tvanouvelles.ca/2026/12/28/collision-mortelle-un-pieton-happe-a-mort-et-un-garcon-de-4-ans-dans-un-etat-critique-a-montreal",
+        "newsTitle": "Collision mortelle: un piéton happé à mort et un garçon de 4 ans dans un état critique à Montréal",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcROyr4Re7nfk2v7518EVZ45NsvpZJZY7Xehg6PPkheQI2LDJqvf4xzrcAR49N4",
+        "pubDate": "2026-12-28T18:50:00.000Z"
       },
       {
         "title": "i miss you vintage",
         "traffic": "100+",
-        "news": "https://toronto.citynews.ca/2026/12/28/thieves-slam-car-into-ossington-vintage-store/",
-        "newsTitle": "Thieves slam car into Ossington vintage store",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSY3xGIJkqIIw_9WFI0jTQKTjLCmyba_Qct9IyBdbZRlq_b8LOmFFV01Kups0g",
+        "news": "https://www.cp24.com/local/toronto/2026/12/28/vintage-clothing-store-targeted-in-vehicle-smash-and-grab-in-torontos-west-end/",
+        "newsTitle": "Vintage clothing store targeted in vehicle smash-and-grab in Toronto’s west end",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSugKJymggvTxqiW__rzw7u6mYonUHqrgfgfGDpsUwbETjFT0ogpMhiTP4ejAE",
         "pubDate": "2026-12-28T18:50:00.000Z"
       },
       {
@@ -1197,30 +1213,6 @@
         "newsTitle": "Delta flight lands safely after midair collision alert triggered in incident involving private jet",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQQ2DSLVLWon-xXdozDToKBLLnVKYo0T3jQ5AACAgB-p9u6LJsEE2l-VeSWTPM",
         "pubDate": "2026-12-28T18:20:00.000Z"
-      },
-      {
-        "title": "golden knights vs wild",
-        "traffic": "2000+",
-        "news": "https://www.nhl.com/news/vegas-golden-knights-minnesota-wild-game-preview-december-28-2026",
-        "newsTitle": "Golden Knights at Wild projected lineups",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRCHnHz26Uyc5e7g_ZQM5D9suXecMFS4UsDFkvIfFn270q_2eFYFWzdxznIvfU",
-        "pubDate": "2026-12-28T18:10:00.000Z"
-      },
-      {
-        "title": "impôt",
-        "traffic": "2000+",
-        "news": "https://www.ledevoir.com/economie/1035011/quelles-hausses-doivent-attendre-locataires-2027",
-        "newsTitle": "À quelles hausses doivent s’attendre les locataires en 2027?",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQWxSvb1mZuzxJ5UwQhJ50YOzSxgwsRxT3Xu5b3pPOJwFoqZkN-xe9gpYTXt8Q",
-        "pubDate": "2026-12-28T18:10:00.000Z"
-      },
-      {
-        "title": "canada vs latvia",
-        "traffic": "500+",
-        "news": "https://www.hockeycanada.ca/en-ca/news/dec-28-can-lat-preview-2027-wjc",
-        "newsTitle": "World Juniors Preview: Canada vs. Latvia",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTtmajtYib-SXGOj0iU7_NMbKhS5JgI6y4q2Am_2hCz_4pWVyd8mztBMb2npUU",
-        "pubDate": "2026-12-28T18:10:00.000Z"
       }
     ],
     "AU": [
@@ -1235,22 +1227,14 @@
       {
         "title": "ai",
         "traffic": "200+",
-        "news": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4",
-        "newsTitle": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRebnuYRRAVemigen0J8P7vq4frpBgGHGHd_xwiqhkbJYmSBmPNcDQ5F4ij50M",
+        "news": "https://www.reuters.com/world/china/trump-calls-taiwan-part-china-social-media-post-2026-12-28/",
+        "newsTitle": "Trump calls Taiwan part of China in social media post",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKz7z3aeiAT-jB14hbWHN02_pNNMwg3eiMC8u60UKRWfwm2DOdzbsNPvem33g",
         "pubDate": "2026-12-28T18:00:00.000Z"
       },
       {
-        "title": "news today",
-        "traffic": "100+",
-        "news": "https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032",
-        "newsTitle": "Man charged after body found in freezer in Cooma home",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRMfJ3DD9qCLaSJuoiTNPOfdByT7DsnZ_zlwPm6sLEOWI0iiOclidAx2VCJFnY",
-        "pubDate": "2026-12-28T17:10:00.000Z"
-      },
-      {
         "title": "roma",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "https://www.chiesaditotti.com/roma-player-analysis/44819/matias-soule-needs-to-break-his-six-month-curse-at-roma",
         "newsTitle": "Matías Soulé Needs to Break His Six-Month Curse at Roma",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDShkJ9_0Vb6fupZ1EoPiHZtc75ge8HUbVoeF3cishTYgdZfSbhVJWd1WwWzk",
@@ -1275,17 +1259,25 @@
       {
         "title": "the times of india",
         "traffic": "500+",
-        "news": "https://timesofindia.indiatimes.com/city/surat/7-held-after-video-of-reckless-car-rally-goes-viral/articleshow/137118724.cms",
-        "newsTitle": "7 held after video of reckless car rally goes viral",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS-M8XTKKw7GoaffA-3rtdXgRhMe5xjSK5AmJ1gArlylXnRQRA5TNhpePnToNw",
+        "news": "https://au.finance.yahoo.com/news/american-airlines-cancels-24-flights-173719710.html",
+        "newsTitle": "American Airlines cancels 24 flights after Cuba attack",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSbmUqnjkGnsShMxiJrR1K5irVtloT4IjTPPPK4z6FIEBFX8aS5sU7f8Kj5Buk",
         "pubDate": "2026-12-28T12:40:00.000Z"
       },
       {
         "title": "7 news",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
         "newsTitle": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZYbAhdN9JI3dmO646UMFg-KbRoBrIoyzUpOQkqfHNzXy5ect4fDek0OhT-Y0",
+        "pubDate": "2026-12-28T12:40:00.000Z"
+      },
+      {
+        "title": "moama",
+        "traffic": "200+",
+        "news": "https://www.riverineherald.com.au/news/moama-garage-fire-ahead-of-echuca-total-fire-ban/",
+        "newsTitle": "Moama garage fire ahead of Echuca total fire ban",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR3KEMGrGrEsngAUD8o1g58uyi41k-APv3NlWeD3N40nw_oJr0DPvgNMsubCKs",
         "pubDate": "2026-12-28T12:40:00.000Z"
       },
       {
@@ -1299,11 +1291,27 @@
     ],
     "SA": [
       {
+        "title": "bangladesh prime minister sheikh hasina",
+        "traffic": "500+",
+        "news": "https://saudigazette.com.sa/article/667269/world/ousted-bangladesh-pm-sheikh-hasina-fails-to-return-home",
+        "newsTitle": "Ousted Bangladesh PM Sheikh Hasina fails to return home",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTO6tudQO_GBf-Zc21qzU8ug4iqonYXLdQePak4Xel6LrZHUdxb4kmT4gVLvrk",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "houthis attack saudi arabia",
+        "traffic": "100+",
+        "news": "https://www.spa.gov.sa/en/N2766297?ref=mantelen.no",
+        "newsTitle": "Coalition: Air Defenses Intercept and Destroy Two UAVs Launched by the Terrorist Houthi Militia toward Western Saudi Arabia and One toward…",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQI2_bC2tst7XvmTf_obf1wbMQj6QHHjAx3DWot21BvLB6a5Xo8mk91YOpLNG0",
+        "pubDate": "2026-12-28T19:20:00.000Z"
+      },
+      {
         "title": "نمو",
         "traffic": "200+",
-        "news": "https://www.okaz.com.sa/local/na/2283073",
-        "newsTitle": "«التعليم»: إلزام المعلمين باستخدام تطبيق «نمو» لمتابعة قدراتهم.. رقمياً",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAlEdsbCo_lHg474b1mAC-udTEkhpRvNXExkUN0v3vT9UOP9ubh4FMLM4b_fY",
+        "news": "https://sabq.org/article/tfg8cph",
+        "newsTitle": "«سدايا» تبرز حقوق الأفراد في نظام حماية البيانات الشخصية",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQj8pkCi1Fxk3uTPfYmufMbNzvQrHXgcXQe6KBycrlU9h1kEb72TDPVNg0sWUQ",
         "pubDate": "2026-12-28T18:50:00.000Z"
       },
       {
@@ -1317,9 +1325,17 @@
       {
         "title": "مستثمر",
         "traffic": "100+",
-        "news": "https://asharqbusiness.com/financial-markets/162022/%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D8%AA%D8%B9%D9%88%D8%B6-16-%D8%A3%D9%84%D9%81-%D9%85%D8%AA%D8%B6%D8%B1%D8%B1-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D9%84%D8%A7%D8%B9%D8%A8-%D8%A8%D8%B3%D9%87%D9%85-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%A3%D8%B1%D9%83%D8%A7%D9%86/",
-        "newsTitle": "السعودية تعوّض 16 ألف مستثمر تضرروا من التلاعب بسهم \"دار الأركان\"",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQcwYopYZEym4IP3ROsWiJHrHK2qmdzAsl46w8rr5yLtm41LhjTGzNA7vBHz3E",
+        "news": "https://www.argaam.com/ar/article/articledetail/id/1964082",
+        "newsTitle": "هيئة السوق: تعويض 16 ألف متضرر من مخالفات على سهم دار الأركان",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSZhbudMwfQ_YasyoagrWQiCrqxhNrUCuVaUGXuYXBv1qnHhCEAAp1wFBZOuBM",
+        "pubDate": "2026-12-28T18:20:00.000Z"
+      },
+      {
+        "title": "six kings slam",
+        "traffic": "100+",
+        "news": "https://english.aawsat.com/sports/5357775-musetti-zverev-advance-2026-six-kings-slam-semifinals-riyadh",
+        "newsTitle": "Musetti, Zverev Advance to 2026 Six Kings Slam Semifinals in Riyadh",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhtyhE-ebYpJcNmRlJwOxR1yNqtRJgNSJeo0nlPeMbyKlZpm7_QVibP9CpK5g",
         "pubDate": "2026-12-28T18:20:00.000Z"
       },
       {
@@ -1332,61 +1348,45 @@
       },
       {
         "title": "هطول",
-        "traffic": "1000+",
-        "news": "https://www.okaz.com.sa/local/na/2283133",
-        "newsTitle": "من يناير إلى مارس.. هطول أمطار أعلى من المعدل الطبيعي على أجزاء واسعة من السعودية",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQSVdKeXaBK5k-b2OzLWTU2EddBVrFfMo1KnwPRaMBmq_iPKrUgE1AP6U_ULmY",
+        "traffic": "500+",
+        "news": "http://www.arabiaweather.com/ar/content/%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86-%D8%B9%D8%A7%D9%85-2026-%D9%8A%D9%86%D8%AA%D9%87%D9%8A-%D8%A8%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%A7%D9%84%D8%AE%D9%8A%D8%B1-%D8%AA%D8%B3%D9%84%D8%B3%D9%84-%D8%B2%D9%85%D9%86%D9%8A-%D9%84%D9%85%D9%88%D8%B9%D8%AF-%D8%A8%D8%AF%D8%A1-%D8%A7%D9%84%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AA%D8%B7%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9",
+        "newsTitle": "الأردن | عام 2026 ينتهي بمنخفض جوي وأمطار الخير .. تسلسل زمني لموعد بدء الأمطار وتطورات الحالة الجوية حتى الأربعاء",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWjSAzYVj_IGj6cMR3jTMiVkEFZRhjtjqlWjj0mgSMkIfHEIpBIype9yr16o4",
         "pubDate": "2026-12-28T17:30:00.000Z"
       },
       {
         "title": "الأهلي ضد الاتحاد السكندري",
         "traffic": "20000+",
-        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt4a150117d77d5b78",
-        "newsTitle": "جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCR4ppFbHpS4QTuti616gTg8fXnwsoHe6c2-Br1U7U_iMcuKEpqv73ezZTFY",
+        "news": "https://www.annahar.com/sports/378977/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%B6%D8%AF-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A",
+        "newsTitle": "بث مباشر لمباراة الأهلي ضد الاتحاد السكندري في الدوري المصري",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTlxeFRo7NH5M2AqP6vAQu-BdMDPCEOWzefGJCFyZasgH_4zC5PcoLHPhmXDLc",
         "pubDate": "2026-12-28T17:10:00.000Z"
       },
       {
         "title": "جلوب سوكر",
         "traffic": "200+",
-        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%AA%D8%AA%D9%88%D9%8A%D8%AC-%D8%AA%D9%85%D8%AB%D9%8A%D9%84-%D8%A8%D8%B1%D8%B4%D9%84%D9%88%D9%86%D8%A9-%D9%85%D8%AA%D8%B9%D8%A9--%D9%88%D9%87%D8%B0%D9%87-%D8%B1%D8%B3%D8%A7%D9%84%D8%AA%D9%8A-%D9%84%D9%84%D8%A7%D9%94%D8%B7%D9%81%D8%A7%D9%84/blt295477a4a39e8858",
-        "newsTitle": "يامال بعد التتويج: تمثيل برشلونة متعة.. وهذه رسالتي للأطفال",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR9uEWFh6nXUFfXhazHmrONuzTsBO9XGqRCU9hxsULh2iYPpCyIVV2uAVISA-s",
+        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D9%85%D8%AB%D9%8A%D8%B1-%D9%85%D9%86-%D9%85%D8%A8%D8%A7%D8%A8%D9%8A-%D8%B9%D9%86-%D9%81%D9%88%D8%B2-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D9%84-%D8%A8%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%A7%D9%94%D8%A8%D8%B7%D8%A7%D9%84--%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%B9%D9%84%D9%82/blt457dc4e247bd4543",
+        "newsTitle": "تصريح مثير من مبابي عن فوز الريال بدوري الأبطال.. ورونالدو يعلق",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWekQmdJL7aWmDPNB42Y37CbSn1NfhW2TliXzYtDWQyZ7oC3VPKXX0Vu1s7sw",
         "pubDate": "2026-12-28T17:00:00.000Z"
-      },
-      {
-        "title": "جنات",
-        "traffic": "2000+",
-        "news": "https://www.okaz.com.sa/culture/art/2283128",
-        "newsTitle": "«الشاهدة الوحيدة».. «المهن الموسيقية»: جنات ليست متهمة بالإساءة لمنير",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSNQI9WgGXMQHl5cV11GWCCBgutllNqdpHaCEPibVUbBmXX4v8lFyrQlKlRKog",
-        "pubDate": "2026-12-28T16:50:00.000Z"
-      },
-      {
-        "title": "أسعد حسن الشيباني",
-        "traffic": "200+",
-        "news": "https://arabic.cnn.com/middle-east/article/2026/12/28/egyptian-foreign-minister-first-visit-to-syria-fall-of-assad",
-        "newsTitle": "وزير خارجية مصر في أول زيارة إلى سوريا منذ سقوط الأسد.. ماذا بحث مع الشيباني؟",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRDHGfXWKks4N-5nuYuQhd08r8aVojTV92piIhnapW8bHuRnHmXheol-_UOfu4",
-        "pubDate": "2026-12-28T16:50:00.000Z"
-      },
-      {
-        "title": "মাশরাফি মর্তুজা",
-        "traffic": "500+",
-        "news": "https://bangla.bdnews24.com/bangladesh/v0p0rizmvi",
-        "newsTitle": "মাশরাফি বিন মুর্তজা ও তার বাবা গ্রেপ্তার",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR75m90C7sLcgA8TehBBDAZf3cgn9p8k8czYHtqNAJtaSxwN6zVT0slOLQax6A",
-        "pubDate": "2026-12-28T16:50:00.000Z"
       }
     ],
     "EG": [
       {
-        "title": "كورونا",
+        "title": "هداف الدوري المصري",
         "traffic": "100+",
-        "news": "https://www.youm7.com/story/2026/12/28/%D8%A8%D8%B9%D8%AF-%D9%88%D9%81%D8%A7%D8%A9-12-%D8%B4%D8%AE%D8%B5%D9%8B%D8%A7-%D9%81%D9%89-%D9%82%D8%A8%D8%B1%D8%B5-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A%D8%A9-%D9%85%D9%86-%D8%AA%D9%81%D8%B4%D9%89/7671341",
-        "newsTitle": "بعد وفاة 12 شخصًا فى قبرص.. تحذيرات أوروبية من تفشى كورونا",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjFjlS0h1h6bwXlJx4uwTt1TJg01v2sBZpz002GzuuYC1crgYVcJmZ45o6rag",
-        "pubDate": "2026-12-28T19:10:00.000Z"
+        "news": "https://www.youm7.com/story/2026/12/27/%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%87%D8%AF%D8%A7%D9%81%D9%8A-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-13-%D9%85%D8%AD%D9%85%D9%88%D8%AF-%D9%85%D9%85%D8%AF%D9%88%D8%AD-%D9%81%D9%8A/7668937",
+        "newsTitle": "ترتيب هدافي الدوري المصري قبل الجولة 13.. محمود ممدوح في الصدارة",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRKAC1ZTB5XjTFUxItXb91xaOz5kndF8HPpytApQhvgmOUDsyhHBfrtxnp9zLk",
+        "pubDate": "2026-12-28T19:40:00.000Z"
+      },
+      {
+        "title": "النادى الاهلى",
+        "traffic": "100+",
+        "news": "https://www.youm7.com/story/2026/12/28/%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D9%83%D8%B1%D8%A9-%D9%8A%D9%86%D8%A7%D9%82%D8%B4-%D8%A5%D9%82%D8%A7%D9%85%D8%A9-%D8%A8%D8%B7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%B3%D9%88%D8%A8%D8%B1-%D8%A8%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%A9-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2/7672112",
+        "newsTitle": "اتحاد الكرة يناقش إقامة بطولة السوبر بمشاركة ثلاثية للزمالك وبيراميدز والمصرى",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4Ypqlb6TIZIHInePJiE9pzqM1uKW3aBvG6hAI8RCH--HrpDjlN8PgNsDfu70",
+        "pubDate": "2026-12-28T19:40:00.000Z"
       },
       {
         "title": "جورجينا رودريغيز",
@@ -1397,24 +1397,32 @@
         "pubDate": "2026-12-28T19:10:00.000Z"
       },
       {
+        "title": "ahly",
+        "traffic": "500+",
+        "news": "https://see.news/el-ahly-crowned-fans-historic-club-of-the-year-at-globe-soccer-awards",
+        "newsTitle": "El Ahly Crowned Fans’ Historic Club of the Year at Globe Soccer Awards",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS-vhxlNh5OPP78r33Hy-gau1AcYXm9zAGFPAhBjb7yv-aroeSip0Q8LrQHC9o",
+        "pubDate": "2026-12-28T18:50:00.000Z"
+      },
+      {
         "title": "ترتيبات نادى الجونه – غزل المحلة",
         "traffic": "10000+",
-        "news": "https://www.youm7.com/story/2026/12/28/%D8%A3%D8%AD%D9%85%D8%AF-%D8%B9%D8%AA%D9%85%D8%A7%D9%86-%D8%A3%D9%81%D8%B6%D9%84-%D9%84%D8%A7%D8%B9%D8%A8-%D9%81%D9%89-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%88%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9/7672163",
-        "newsTitle": "أحمد عتمان أفضل لاعب فى مباراة الجونة وغزل المحلة",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT75lax54Y4RwvftJmTiqLzzytZX1nIUMd6XgaSYXYTtBVAmsaUqgsdd6_i2s",
+        "news": "https://www.yallakora.com/egyptian-league/3031/news/579969/%D8%BA%D8%B2%D9%84-%D8%A7%D9%84%D9%85%D8%AD%D9%84%D8%A9-%D9%8A-%D8%B3%D9%82%D8%B7-%D8%A7%D9%84%D8%AC%D9%88%D9%86%D8%A9-%D9%81%D9%8A-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%A7%D9%84%D9%87%D8%B1%D9%88%D8%A8-%D9%85%D9%86-%D9%82%D8%A7%D8%B9-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A",
+        "newsTitle": "غزل المحلة يُسقط الجونة في صراع الهروب من قاع الدوري",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSvqAn3H6he2rhbpTyFjETQY_TjI5vblnnNQaSr5L2K-E1BbTIgyXEv0VeKJ_8",
         "pubDate": "2026-12-28T18:10:00.000Z"
       },
       {
         "title": "جوائز جلوب سوكر",
         "traffic": "1000+",
-        "news": "https://www.yallakora.com/la-liga/3034/news/579971/%D8%A7%D9%84%D8%A3%D8%B9%D8%B8%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%AD%D9%81%D9%84-%D8%AC%D9%88%D8%A7%D8%A6%D8%B2-%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-2026-",
-        "newsTitle": "رونالدو الأعظم ومبابي الأفضل.. حفل جوائز \"جلوب سوكر\"",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSi0xkzzQkPODmkl7DYX3PI480AcDAuVhx_vTHhlZ2EUHSkWkFVT-OmBrRHEoQ",
+        "news": "https://www.yallakora.com/egyptian-league/3031/news/579990/%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%8A%D9%86%D8%AA%D8%B2%D8%B9-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-%D8%A3%D9%81%D8%B6%D9%84-%D9%86%D8%A7%D8%AF-%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%8A-%D9%85%D9%86-15-%D9%85%D9%86%D8%A7%D9%81%D8%B3%D8%A7-%D9%81%D9%8A-%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-",
+        "newsTitle": "الأهلي ينتزع جائزة أفضل ناد تاريخي من 15 منافسا في \"جلوب سوكر\"",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTPtFswGPQOSFLtpHU40x2IBoAjlPGVVFBA4TQaZFR3Lw9VLSzpK1nEie3poUo",
         "pubDate": "2026-12-28T18:10:00.000Z"
       },
       {
         "title": "تردد اون سبورت",
-        "traffic": "2000+",
+        "traffic": "1000+",
         "news": "https://www.youm7.com/story/2026/12/27/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2-%D9%81%D9%89-%D9%82%D9%85%D8%A9-%D8%A7%D9%84%D8%AC%D9%88%D9%84%D8%A9-13-%D9%84%D9%84%D8%AF%D9%88%D8%B1%D9%89/7670733",
         "newsTitle": "بث مباشر مباراة الزمالك وبيراميدز فى قمة الجولة 13 للدورى المصرى",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQG70xQYLP1EdwngvRYFZ6WLR682lPmbtKBiFicmqkgm5xlxMP--O59DwXAIwc",
@@ -1430,7 +1438,7 @@
       },
       {
         "title": "امير عيد",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "https://www.alarabiya.net/culture-and-art/2026/12/28/%D8%B7%D9%84%D9%8A%D9%82%D8%A9-%D8%A7%D9%85%D9%8A%D8%B1-%D8%B9%D9%8A%D8%AF-%D8%AA%D9%83%D8%B4%D9%81-%D8%B3%D8%B1%D8%A7-%D9%87%D9%88-%D8%B7%D9%84%D8%A8-%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%B5%D8%A7%D9%84-%D9%88%D8%A7%D8%B1%D8%AA%D8%A8%D8%B7-%D9%85%D9%86-%D8%B3%D8%A7%D8%B9%D8%AA%D9%87%D8%A7-",
         "newsTitle": "طليقة أمير عيد تكشف سراً: هو طلب الانفصال وارتبط من ساعتها",
         "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTMmnCC7ime97LsJTIx1g1GIChuHeTJ6olOtz4RX8sO4h3G0qWEQ27xfklV0AU",
@@ -1443,32 +1451,16 @@
         "newsTitle": "Al Ahly wrap up training ahead of Ittihad Alexandria game",
         "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSxnxdiz_l9vmzxnsGmYh-hVWD0RQKT9PxFPJYpnLuBrMkne3m6NUNlB1U5e4",
         "pubDate": "2026-12-28T17:10:00.000Z"
-      },
-      {
-        "title": "مركز بيانات",
-        "traffic": "200+",
-        "news": "https://yalla.business/article/256075/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B3%D8%AA%D9%82%D8%B7%D8%A8-%D9%85%D8%AC%D9%85%D8%B9%D9%8B%D8%A7-%D8%A8%D8%B1%D9%8A%D8%B7%D8%A7%D9%86%D9%8A%D9%8B%D8%A7-%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D9%8B%D8%A7-%D9%84%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA",
-        "newsTitle": "مصر تستقطب مجمعًا بريطانيًا ألمانيًا لمراكز البيانات بـ14 مليار دولار",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1VFa0lgim9DYFPX8Mw_1WcdaXeWp9WUZUolIv6a4E9kWJ8NamZ7gEFxqydRA",
-        "pubDate": "2026-12-28T17:10:00.000Z"
-      },
-      {
-        "title": "رضا البحراوي بطل ع الابطال",
-        "traffic": "100+",
-        "news": "https://www.youm7.com/story/2026/12/27/%D8%B1%D8%B6%D8%A7-%D8%A7%D9%84%D8%A8%D8%AD%D8%B1%D8%A7%D9%88%D9%89-%D9%8A%D8%B7%D8%B1%D8%AD-%D8%A3%D8%AD%D8%AF%D8%AB-%D8%A3%D8%BA%D8%A7%D9%86%D9%8A%D9%87-%D8%A8%D8%B9%D9%86%D9%88%D8%A7%D9%86-%D8%A8%D8%B7%D9%84-%D8%B9-%D8%A7%D9%84%D8%A3%D8%A8%D8%B7%D8%A7%D9%84/7670725",
-        "newsTitle": "رضا البحراوى يطرح أحدث أغانيه بعنوان \"بطل ع الأبطال\"",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzW-YMORnj3kGk8-XY_BV-ys2AfRKmrJxpG0hP9wbxIFzR6oHAbfBjjrC41yQ",
-        "pubDate": "2026-12-28T17:10:00.000Z"
       }
     ],
     "AE": [
       {
-        "title": "bangladesh sheikh hasina",
-        "traffic": "2000+",
-        "news": "https://www.bbc.com/news/live/ckjwwdlvpxzyt",
-        "newsTitle": "Ousted Bangladeshi PM Sheikh Hasina says she has been denied entry after two years in exile",
-        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTm6J3Y1uZLd-4PX5QHU1R080QsGGBh4xgV469DqaSxoJWn35STNIEYG-GYMf4",
-        "pubDate": "2026-12-28T18:40:00.000Z"
+        "title": "جنات",
+        "traffic": "500+",
+        "news": "https://www.aljazeera.net/arts/2026/12/28/%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D8%AA%D8%AD%D8%B0%D9%81-%D8%A7%D8%B9%D8%AA%D8%B0%D8%A7%D8%B1%D9%87%D8%A7-%D8%B9%D9%86-%D8%A3%D8%B2%D9%85%D8%A9-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1",
+        "newsTitle": "أصالة تحذف اعتذارها عن أزمة محمد منير بعد منعها من الغناء في مصر",
+        "picture": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT4Qx--cqeXnGxqCqbQzyOmsURxjpHcL_ab_ptORDdSdIdO5mR0vdmqr87LEWI",
+        "pubDate": "2026-12-28T19:30:00.000Z"
       },
       {
         "title": "برج خليفة",
@@ -1535,12 +1527,12 @@
         "pubDate": "2026-12-28T15:20:00.000Z"
       },
       {
-        "title": "globe soccer awards",
+        "title": "dane paterson",
         "traffic": "500+",
-        "news": "https://whatson.ae/2026/12/why-maldini-yamal-iniesta-and-ronaldo-are-in-dubai-this-week/",
-        "newsTitle": "Why Maldini, Yamal, Iniesta and Ronaldo are in Dubai this week",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReCdLmDDogeSd7qoyW6kYgiSN42icsdxQWM6eCVPUJ3vHN9iYf05C3e7GMzKc",
-        "pubDate": "2026-12-28T14:50:00.000Z"
+        "news": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert",
+        "newsTitle": "Iran war updates: Trump approved killing of Hezbollah fighter, US media say",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3vBGlOVT9Fa5OMn2HYzDVxxZ-9vWsdzzSa5i6h1DAMDD87HUZjqwhiiz5hbI",
+        "pubDate": "2026-12-28T15:10:00.000Z"
       }
     ],
     "MA": [
@@ -1635,6 +1627,14 @@
         "pubDate": "2026-12-28T19:20:00.000Z"
       },
       {
+        "title": "الأهلي ضد الاتحاد السكندري",
+        "traffic": "100+",
+        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AC%D8%AF%D9%88%D9%84-%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A7%D9%95%D8%AB%D9%86%D9%8A%D9%86-28-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D8%A7%D9%84%D9%82%D9%86%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D9%82%D9%84%D8%A9-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%82%D9%8A%D9%86/blt4a150117d77d5b78",
+        "newsTitle": "جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCR4ppFbHpS4QTuti616gTg8fXnwsoHe6c2-Br1U7U_iMcuKEpqv73ezZTFY",
+        "pubDate": "2026-12-28T19:10:00.000Z"
+      },
+      {
         "title": "al ahly – al ittihad",
         "traffic": "1000+",
         "news": "https://foot-africa.com/en/news/official-xis-confirmed-for-tonights-egyptian-league-clash-2nd-placed-al-ahly-sc-vs-4th-placed-al-ittihad-alexandria-at-al-salam-stadium-1461932/",
@@ -1685,9 +1685,9 @@
       {
         "title": "كرة القدم",
         "traffic": "1000+",
-        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D8%B2%D9%88%D8%AC%D8%AA%D9%8A-%D8%B7%D8%A7%D9%84%D8%A8%D8%AA%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%B2%D8%A7%D9%84--%D9%88%D8%A7%D9%94%D8%AD%D9%84%D9%85-%D8%A8%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%A7%D9%94%D9%85%D8%B1-%D9%81%D9%8A-2027/blt127c22dc0fbe61cf",
-        "newsTitle": "رونالدو: زوجتي طالبتني بالاعتزال.. وأحلم بهذا الأمر في 2027 | كووورة",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZb0UItx7EgExkoNOtVJeowSAoPNtnDYnLgmc4HOl7Ga7_avXdc9gPeruzVGM",
+        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%A7%D9%94%D8%B9%D8%B8%D9%85-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE--%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88-%D9%8A%D8%AD%D8%B5%D8%AF-%D8%AA%D9%83%D8%B1%D9%8A%D9%85%D8%A7-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D9%8A%D9%94%D9%8A%D8%A7-%D9%81%D9%8A-%D8%AD%D9%81%D9%84-%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-2026/blt444a18b638cdeda2",
+        "newsTitle": "الأعظم في التاريخ.. رونالدو يحصد تكريما استثنائيا في حفل جلوب سوكر 2026",
+        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOtu943rSe9XZdkdWyVSqEht5Cfd78hz4YzqqewhTe_-wNeCUVrHXcb-QrOiU",
         "pubDate": "2026-12-28T16:40:00.000Z"
       },
       {
@@ -1697,14 +1697,6 @@
         "newsTitle": "إطلالة جريئة وأنثوية.. هيفاء وهبي بفستان من المخمل والدانتيل في أبوظبي",
         "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcToJFtte_OuNBcUcqaC-HnV8qE7VuXrv21cW00L1W_ji0K5bVYrwtDXJAVgzDA",
         "pubDate": "2026-12-28T16:00:00.000Z"
-      },
-      {
-        "title": "mouloudia club d'alger",
-        "traffic": "2000+",
-        "news": "https://www.algerie360.com/ali-bencheikh-mc-alger-championnat-algerie/",
-        "newsTitle": "« Je doute du titre du championnat en Algérie », grand coup de gueule d’Ali Bencheikh",
-        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQL2QOvWe3QsV_niEvYGihaiuHG6RUIydfaqOOo0vS4uTI1YJ1_HgCOyoCofwM",
-        "pubDate": "2026-12-28T15:40:00.000Z"
       }
     ],
     "IQ": [
@@ -1715,6 +1707,14 @@
         "newsTitle": "جدول مباريات اليوم الإثنين 28 ديسمبر 2026 .. القنوات الناقلة والمعلقين",
         "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVCR4ppFbHpS4QTuti616gTg8fXnwsoHe6c2-Br1U7U_iMcuKEpqv73ezZTFY",
         "pubDate": "2026-12-28T18:10:00.000Z"
+      },
+      {
+        "title": "البنك المركزي العراقي",
+        "traffic": "1000+",
+        "news": "https://www.kurdistan24.net/ar/story/963416/%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A3%D9%85%D9%88%D8%A7%D9%84%D9%83-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B1%D9%82%D8%A9-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF%D9%8A-%D9%8A%D8%AD%D8%AF%D8%AF-5-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%B3%D8%B1%D9%8A%D8%A9-%D9%8A%D8%AD%D8%B8%D8%B1-%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D8%AA%D9%87%D8%A7",
+        "newsTitle": "لحماية أموالك من السرقة.. البنك المركزي الاتحادي يحدد 5 بيانات سرية يحظر مشاركتها",
+        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTP62HGsRurFaQICzyno4LuULua-DqQa6lhtmo4Z1nTUJrxgleVSP3o7HzZ9dU",
+        "pubDate": "2026-12-28T17:10:00.000Z"
       },
       {
         "title": "حمزة عبد الكريم",
@@ -1773,46 +1773,38 @@
         "pubDate": "2026-12-28T14:10:00.000Z"
       },
       {
-        "title": "كلوب سوكر",
-        "traffic": "100+",
-        "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%AD%D9%83%D9%8A%D9%85%D9%8A-%D9%88%D9%8A%D8%A7%D9%85%D8%A7%D9%84-%D9%88%D9%85%D8%A8%D8%A7%D8%A8%D9%8A--%D8%A7%D9%94%D8%A8%D8%B1%D8%B2-%D8%A7%D9%84%D9%85%D8%AA%D9%88%D8%AC%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%A7%D9%8A%D9%94%D8%B2-%D8%AC%D9%84%D9%88%D8%A8-%D8%B3%D9%88%D9%83%D8%B1-2026/bltdf7abf1b8b292e1e",
-        "newsTitle": "حكيمي ويامال ومبابي.. أبرز المتوجين بجوائز جلوب سوكر 2026",
-        "picture": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQHsQ3rTMQ1AskpIEYJBQfg8GV1kpPFNnisEJjdGd0bK8ATqg7in_pQGIUVv_Y",
-        "pubDate": "2026-12-28T14:00:00.000Z"
-      },
-      {
-        "title": "جنات",
+        "title": "خبر",
         "traffic": "500+",
-        "news": "https://www.alarabiya.net/culture-and-art/2026/12/28/%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%AC%D9%86%D8%A7%D8%AA-%D8%AA%D8%AA%D8%A8%D8%B1%D8%A7-%D9%85%D9%86%D9%8A%D8%B1-%D9%84%D9%8A%D8%B3-%D8%A7%D9%84%D9%85%D9%82%D8%B5%D9%88%D8%AF",
-        "newsTitle": "تزامنا مع التحقيق.. جنات تتبرأ: منير ليس المقصود",
-        "picture": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRCe0o0rwAm-MBVFdnBhUPiAj6eFhOGPhkgEnfiWEseH534zKFfBh9vIqYqEAQ",
-        "pubDate": "2026-12-28T13:40:00.000Z"
+        "news": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%A7%D9%84%D9%85%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/5357840-%D8%A3%D9%88%D9%84-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D8%B9%D8%A8%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%8A-%D8%A5%D9%84%D9%89-%D8%AF%D9%85%D8%B4%D9%82-%D8%A7%D9%86%D8%AD%D8%B3%D8%A7%D8%B1-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D9%88%D9%81-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A%D8%A9-%D9%8A%D9%81%D8%AA%D8%AD-%D8%A8%D8%A7%D8%A8",
+        "newsTitle": "أول زيارة لعبد العاطي إلى دمشق... انحسار المخاوف الأمنية يفتح باب توسيع التعاون",
+        "picture": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrgshejV_-U72hHWyijJN0u_-jMX44SEUvwXLp3NodgjNm7DaMu2oYgLnnUGs",
+        "pubDate": "2026-12-28T14:10:00.000Z"
       }
     ]
   },
   "googleFetched": {
-    "US": "2026-12-28T19:38:29.195Z",
-    "GB": "2026-12-28T19:38:29.195Z",
-    "IN": "2026-12-28T19:38:29.195Z",
-    "BR": "2026-12-28T19:38:29.195Z",
-    "DE": "2026-12-28T19:38:29.195Z",
-    "FR": "2026-12-28T19:38:29.195Z",
-    "JP": "2026-12-28T19:38:29.195Z",
-    "KR": "2026-12-28T19:38:29.195Z",
-    "MX": "2026-12-28T19:38:29.195Z",
-    "ES": "2026-12-28T19:38:29.195Z",
-    "IT": "2026-12-28T19:38:29.195Z",
-    "TR": "2026-12-28T19:38:29.195Z",
-    "ID": "2026-12-28T19:38:29.195Z",
-    "NG": "2026-12-28T19:38:29.195Z",
-    "CA": "2026-12-28T19:38:29.195Z",
-    "AU": "2026-12-28T19:38:29.195Z",
-    "SA": "2026-12-28T19:38:29.195Z",
-    "EG": "2026-12-28T19:38:29.195Z",
-    "AE": "2026-12-28T19:38:29.195Z",
-    "MA": "2026-12-28T19:38:29.195Z",
-    "DZ": "2026-12-28T19:38:29.195Z",
-    "IQ": "2026-12-28T19:38:29.195Z"
+    "US": "2026-12-28T19:59:09.293Z",
+    "GB": "2026-12-28T19:59:09.293Z",
+    "IN": "2026-12-28T19:59:09.293Z",
+    "BR": "2026-12-28T19:59:09.293Z",
+    "DE": "2026-12-28T19:59:09.293Z",
+    "FR": "2026-12-28T19:59:09.293Z",
+    "JP": "2026-12-28T19:59:09.293Z",
+    "KR": "2026-12-28T19:59:09.293Z",
+    "MX": "2026-12-28T19:59:09.293Z",
+    "ES": "2026-12-28T19:59:09.293Z",
+    "IT": "2026-12-28T19:59:09.293Z",
+    "TR": "2026-12-28T19:59:09.293Z",
+    "ID": "2026-12-28T19:59:09.293Z",
+    "NG": "2026-12-28T19:59:09.293Z",
+    "CA": "2026-12-28T19:59:09.293Z",
+    "AU": "2026-12-28T19:59:09.293Z",
+    "SA": "2026-12-28T19:59:09.293Z",
+    "EG": "2026-12-28T19:59:09.293Z",
+    "AE": "2026-12-28T19:59:09.293Z",
+    "MA": "2026-12-28T19:59:09.293Z",
+    "DZ": "2026-12-28T19:59:09.293Z",
+    "IQ": "2026-12-28T19:59:09.293Z"
   },
   "wiki": {
     "ar": [
@@ -2042,102 +2034,102 @@
     {
       "title": "Claymation with Three.js",
       "url": "https://github.com/fournarin/claymation",
-      "score": 320,
+      "score": 341,
       "comments": "https://news.ycombinator.com/item?id=51090336"
     },
     {
       "title": "Major breach of Ansible's official registry",
       "url": "https://lava.security/blog/ansible-galaxy-compromise",
-      "score": 196,
+      "score": 227,
       "comments": "https://news.ycombinator.com/item?id=51090466"
+    },
+    {
+      "title": "What Will Enter the Public Domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "score": 30,
+      "comments": "https://news.ycombinator.com/item?id=51092981"
     },
     {
       "title": "OpenSSH 10.7",
       "url": "https://www.openssh.org/releasenotes.html",
-      "score": 414,
+      "score": 422,
       "comments": "https://news.ycombinator.com/item?id=51087429"
+    },
+    {
+      "title": "I am still not convinced",
+      "url": "https://news.ycombinator.com/item?id=51092820",
+      "score": 59,
+      "comments": "https://news.ycombinator.com/item?id=51092820"
     },
     {
       "title": "QBasically",
       "url": "https://www.qbasically.com/",
-      "score": 122,
+      "score": 132,
       "comments": "https://news.ycombinator.com/item?id=51089265"
     },
     {
       "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-      "score": 212,
+      "score": 218,
       "comments": "https://news.ycombinator.com/item?id=51086990"
     },
     {
       "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
       "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
-      "score": 145,
+      "score": 158,
       "comments": "https://news.ycombinator.com/item?id=51036649"
     },
     {
       "title": "Anthropic is stealing researchers' work and banning their accounts?",
       "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-      "score": 1346,
+      "score": 1397,
       "comments": "https://news.ycombinator.com/item?id=51086611"
     },
     {
       "title": "File descriptors with strings attached",
       "url": "https://lwn.net/SubscriberLink/1114754/3bfddc26bdba67ac/",
-      "score": 22,
+      "score": 30,
       "comments": "https://news.ycombinator.com/item?id=51090522"
     },
     {
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 755,
+      "score": 762,
       "comments": "https://news.ycombinator.com/item?id=51081074"
     },
     {
       "title": "Geoffrey Hinton wants open weights banned",
       "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "score": 132,
+      "score": 147,
       "comments": "https://news.ycombinator.com/item?id=51090253"
-    },
-    {
-      "title": "R12288 Coordinates to Die (From the Antikythera Journal)",
-      "url": "https://coordinates.antikythera.org/",
-      "score": 10,
-      "comments": "https://news.ycombinator.com/item?id=51066865"
-    },
-    {
-      "title": "FastAPI now supports MCP (powered by FastMCP)",
-      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-      "score": 142,
-      "comments": "https://news.ycombinator.com/item?id=51086720"
     }
   ],
   "github": [
     {
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 10448,
+      "stars": 10458,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust"
     },
     {
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 7649,
+      "stars": 7650,
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go"
     },
     {
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 5659,
+      "stars": 5681,
       "description": "A code-first film studio written in Blood",
       "language": "C"
     },
     {
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 4140,
+      "stars": 4151,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript"
     },
@@ -2151,35 +2143,35 @@
     {
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": 2373,
+      "stars": 2377,
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript"
     },
     {
       "title": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
-      "stars": 1959,
+      "stars": 1960,
       "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
       "language": "JavaScript"
     },
     {
       "title": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 1890,
+      "stars": 1893,
       "description": "FTLC is a C and C++ compiler",
       "language": "C++"
     },
     {
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 1686,
+      "stars": 1688,
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++"
     },
     {
       "title": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
-      "stars": 1466,
+      "stars": 1467,
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift"
     }
