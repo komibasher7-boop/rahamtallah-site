@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:47:17.806Z",
+  "updated": "2026-12-28T03:51:16.500Z",
   "google": {
     "US": [
       {
@@ -405,8 +405,16 @@
         "pubDate": "2026-12-28T03:30:00.000Z"
       },
       {
-        "title": "carter bryant",
+        "title": "château",
         "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:30:00.000Z"
+      },
+      {
+        "title": "carter bryant",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -445,14 +453,6 @@
         "pubDate": "2026-12-28T00:50:00.000Z"
       },
       {
-        "title": "stade",
-        "traffic": "5000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T00:40:00.000Z"
-      },
-      {
         "title": "kings – jazz",
         "traffic": "200+",
         "news": "",
@@ -478,6 +478,46 @@
       }
     ],
     "JP": [
+      {
+        "title": "愛子内親王",
+        "traffic": "1000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
+        "title": "三菱造船",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
+        "title": "熊倉弘貴",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
+        "title": "マクド",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
+        "title": "warriors vs timberwolves",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
       {
         "title": "習近平",
         "traffic": "1000+",
@@ -513,46 +553,6 @@
       {
         "title": "コナン toho シネマズ",
         "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:20:00.000Z"
-      },
-      {
-        "title": "桜花学園 バスケ",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:20:00.000Z"
-      },
-      {
-        "title": "池上彰",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:20:00.000Z"
-      },
-      {
-        "title": "世界 で 最も 美しい 顔 2026",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:20:00.000Z"
-      },
-      {
-        "title": "びっくりドンキー メニュー",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:20:00.000Z"
-      },
-      {
-        "title": "山下法務大臣",
-        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -816,11 +816,19 @@
       },
       {
         "title": "lakers - grizzlies",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T02:50:00.000Z"
+      },
+      {
+        "title": "warriors - timberwolves",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T02:40:00.000Z"
       },
       {
         "title": "spurs - hawks",
@@ -877,14 +885,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-27T22:30:00.000Z"
-      },
-      {
-        "title": "lily collins",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-27T22:20:00.000Z"
       }
     ],
     "TR": [
@@ -1111,6 +1111,14 @@
         "pubDate": "2026-12-28T03:40:00.000Z"
       },
       {
+        "title": "brevyn spann-ford",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
         "title": "martha stewart",
         "traffic": "100+",
         "news": "",
@@ -1161,14 +1169,6 @@
       {
         "title": "david mamet",
         "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T03:00:00.000Z"
-      },
-      {
-        "title": "cam little",
-        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1329,9 +1329,33 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-27T20:40:00.000Z"
+      },
+      {
+        "title": "جورجينا رودريغيز",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-27T20:30:00.000Z"
       }
     ],
     "EG": [
+      {
+        "title": "عبد الفتاح السيسي",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
+      {
+        "title": "محافظة الوادي الجديد",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
+      },
       {
         "title": "حالة الطقس غدا",
         "traffic": "500+",
@@ -1355,14 +1379,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-27T22:50:00.000Z"
-      },
-      {
-        "title": "premier league",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-27T21:10:00.000Z"
       },
       {
         "title": "ترتيب الدوري الانجليزي",
@@ -1397,20 +1413,12 @@
         "pubDate": "2026-12-27T20:10:00.000Z"
       },
       {
-        "title": "ترتيب الدوري المصري الان",
+        "title": "الدورى المصرى",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-27T20:00:00.000Z"
-      },
-      {
-        "title": "مباريات نادى الزمالك",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-27T19:30:00.000Z"
       }
     ],
     "AE": [
@@ -1597,12 +1605,12 @@
     ],
     "IQ": [
       {
-        "title": "منخفض جوي",
-        "traffic": "200+",
+        "title": "الطقس",
+        "traffic": "20000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T02:40:00.000Z"
+        "pubDate": "2026-12-28T03:40:00.000Z"
       },
       {
         "title": "دليل الجامعات الاجنبية",
@@ -1629,6 +1637,14 @@
         "pubDate": "2026-12-28T00:00:00.000Z"
       },
       {
+        "title": "premier league",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-27T21:10:00.000Z"
+      },
+      {
         "title": "ترتيب الدوري الانجليزي",
         "traffic": "200+",
         "news": "",
@@ -1643,48 +1659,32 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-27T20:30:00.000Z"
-      },
-      {
-        "title": "جورجينا رودريغيز",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-27T19:40:00.000Z"
-      },
-      {
-        "title": "طماطم",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-27T18:20:00.000Z"
       }
     ]
   },
   "googleFetched": {
-    "US": "2026-12-28T03:47:17.806Z",
-    "GB": "2026-12-28T03:47:17.806Z",
-    "IN": "2026-12-28T03:47:17.806Z",
-    "BR": "2026-12-28T03:47:17.806Z",
-    "DE": "2026-12-28T03:47:17.806Z",
-    "FR": "2026-12-28T03:47:17.806Z",
-    "JP": "2026-12-28T03:47:17.806Z",
-    "KR": "2026-12-28T03:47:17.806Z",
-    "MX": "2026-12-28T03:47:17.806Z",
-    "ES": "2026-12-28T03:47:17.806Z",
-    "IT": "2026-12-28T03:47:17.806Z",
-    "TR": "2026-12-28T03:47:17.806Z",
-    "ID": "2026-12-28T03:47:17.806Z",
-    "NG": "2026-12-28T03:47:17.806Z",
-    "CA": "2026-12-28T03:47:17.806Z",
-    "AU": "2026-12-28T03:47:17.806Z",
-    "SA": "2026-12-28T03:47:17.806Z",
-    "EG": "2026-12-28T03:47:17.806Z",
-    "AE": "2026-12-28T03:47:17.806Z",
-    "MA": "2026-12-28T03:47:17.806Z",
-    "DZ": "2026-12-28T03:47:17.806Z",
-    "IQ": "2026-12-28T03:47:17.806Z"
+    "US": "2026-12-28T03:51:16.500Z",
+    "GB": "2026-12-28T03:51:16.500Z",
+    "IN": "2026-12-28T03:51:16.500Z",
+    "BR": "2026-12-28T03:51:16.500Z",
+    "DE": "2026-12-28T03:51:16.500Z",
+    "FR": "2026-12-28T03:51:16.500Z",
+    "JP": "2026-12-28T03:51:16.500Z",
+    "KR": "2026-12-28T03:51:16.500Z",
+    "MX": "2026-12-28T03:51:16.500Z",
+    "ES": "2026-12-28T03:51:16.500Z",
+    "IT": "2026-12-28T03:51:16.500Z",
+    "TR": "2026-12-28T03:51:16.500Z",
+    "ID": "2026-12-28T03:51:16.500Z",
+    "NG": "2026-12-28T03:51:16.500Z",
+    "CA": "2026-12-28T03:51:16.500Z",
+    "AU": "2026-12-28T03:51:16.500Z",
+    "SA": "2026-12-28T03:51:16.500Z",
+    "EG": "2026-12-28T03:51:16.500Z",
+    "AE": "2026-12-28T03:51:16.500Z",
+    "MA": "2026-12-28T03:51:16.500Z",
+    "DZ": "2026-12-28T03:51:16.500Z",
+    "IQ": "2026-12-28T03:51:16.500Z"
   },
   "wiki": {
     "ar": [
@@ -1914,73 +1914,73 @@
     {
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 215,
+      "score": 221,
       "comments": "https://news.ycombinator.com/item?id=51080048"
     },
     {
       "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1169,
+      "score": 1175,
       "comments": "https://news.ycombinator.com/item?id=51074546"
     },
     {
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
       "url": "https://status.ansible.community/",
-      "score": 82,
+      "score": 84,
       "comments": "https://news.ycombinator.com/item?id=51079983"
     },
     {
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "url": "http://chunkofcoal.com/posts/gpu-json/",
-      "score": 495,
+      "score": 498,
       "comments": "https://news.ycombinator.com/item?id=51075712"
     },
     {
       "title": "AI in 2050: Three obsessions and a utopia",
       "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-      "score": 51,
+      "score": 52,
       "comments": "https://news.ycombinator.com/item?id=51079804"
-    },
-    {
-      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-      "url": "https://echo.ls/smb1-ace/",
-      "score": 38,
-      "comments": "https://news.ycombinator.com/item?id=51079811"
     },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 206,
+      "score": 230,
       "comments": "https://news.ycombinator.com/item?id=51080837"
+    },
+    {
+      "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+      "url": "https://echo.ls/smb1-ace/",
+      "score": 41,
+      "comments": "https://news.ycombinator.com/item?id=51079811"
     },
     {
       "title": "New Collision Attacks on SHA-512",
       "url": "https://eprint.iacr.org/2026/3595",
-      "score": 565,
+      "score": 568,
       "comments": "https://news.ycombinator.com/item?id=51072633"
-    },
-    {
-      "title": "Why people don't use RSS readers",
-      "url": "https://dynomight.net/feed-readers/",
-      "score": 28,
-      "comments": "https://news.ycombinator.com/item?id=51080118"
     },
     {
       "title": "Ove-the-Air Computation Uses Interference to Crunch Data",
       "url": "https://spectrum.ieee.org/wireless-network-over-air-computation",
-      "score": 12,
+      "score": 13,
       "comments": "https://news.ycombinator.com/item?id=51061178"
+    },
+    {
+      "title": "Why people don't use RSS readers",
+      "url": "https://dynomight.net/feed-readers/",
+      "score": 30,
+      "comments": "https://news.ycombinator.com/item?id=51080118"
     },
     {
       "title": "Everything I know about arithmetic tensor geometry",
       "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
-      "score": 140,
+      "score": 142,
       "comments": "https://news.ycombinator.com/item?id=51045308"
     },
     {
       "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
       "url": "https://tinyapps.org/",
-      "score": 347,
+      "score": 348,
       "comments": "https://news.ycombinator.com/item?id=51073734"
     }
   ],
@@ -1988,35 +1988,35 @@
     {
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 9047,
+      "stars": 9051,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust"
     },
     {
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 7102,
+      "stars": 7105,
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go"
     },
     {
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 4749,
+      "stars": 4753,
       "description": "A code-first film studio written in Blood",
       "language": "C"
     },
     {
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 3410,
+      "stars": 3412,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript"
     },
     {
       "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "stars": 3031,
+      "stars": 3034,
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "language": ""
     },
@@ -2030,7 +2030,7 @@
     {
       "title": "jualatikah/rob",
       "url": "https://github.com/jualatikah/rob",
-      "stars": 2535,
+      "stars": 2539,
       "description": "",
       "language": "CSS"
     },
@@ -2049,11 +2049,11 @@
       "language": "HTML"
     },
     {
-      "title": "cihataykas/talktofit-3d-exercises",
-      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "stars": 1351,
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "language": "Python"
+      "title": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 1352,
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "language": "C++"
     }
   ]
 }
