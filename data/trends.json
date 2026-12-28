@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-28T10:22:48.917Z",
+  "updated": "2026-12-28T10:35:52.230Z",
   "google": {
     "US": [
+      {
+        "title": "prison",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "washington post",
         "traffic": "100+",
@@ -20,11 +28,19 @@
       },
       {
         "title": "cobalt in cuba",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:20:00.000Z"
+      },
+      {
+        "title": "bahamas",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T09:00:00.000Z"
       },
       {
         "title": "sydney fc",
@@ -65,25 +81,65 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T08:40:00.000Z"
-      },
+      }
+    ],
+    "GB": [
       {
-        "title": "the guardian",
-        "traffic": "200+",
+        "title": "roberto de zerbi",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T08:20:00.000Z"
+        "pubDate": "2026-12-28T10:20:00.000Z"
       },
       {
-        "title": "微博",
+        "title": "oscar piastri future f1 rumors",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T08:20:00.000Z"
-      }
-    ],
-    "GB": [
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "raul castro",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "gervonta davis",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "judi dench",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
+      {
+        "title": "kellie bright mick survival eastenders",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
+      {
+        "title": "star wars: knights of the old republic remake",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "hezbollah commander",
         "traffic": "2000+",
@@ -101,71 +157,31 @@
         "pubDate": "2026-12-28T09:50:00.000Z"
       },
       {
-        "title": "trafford centre opening times",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
-      },
-      {
         "title": "callum ferris",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:50:00.000Z"
-      },
+      }
+    ],
+    "IN": [
       {
-        "title": "sydney fc",
-        "traffic": "100+",
+        "title": "new ott release movies",
+        "traffic": "20000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
+        "pubDate": "2026-12-28T10:20:00.000Z"
       },
       {
-        "title": "air canada flight diverted st. john's",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:40:00.000Z"
-      },
-      {
-        "title": "2027 games",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:30:00.000Z"
-      },
-      {
-        "title": "battlestar galactica",
+        "title": "मेलबोर्न क्रिकेट मैदान",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T09:30:00.000Z"
+        "pubDate": "2026-12-28T10:20:00.000Z"
       },
-      {
-        "title": "america",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:30:00.000Z"
-      },
-      {
-        "title": "rolls-royce stock ai boom",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:30:00.000Z"
-      }
-    ],
-    "IN": [
       {
         "title": "hdfc merchant services disruption news",
         "traffic": "200+",
@@ -207,14 +223,6 @@
         "pubDate": "2026-12-28T10:00:00.000Z"
       },
       {
-        "title": "temba bavuma",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
-      },
-      {
         "title": "बकाया",
         "traffic": "2000+",
         "news": "",
@@ -229,32 +237,24 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:50:00.000Z"
-      },
-      {
-        "title": "ക്യൂബ",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:40:00.000Z"
-      },
-      {
-        "title": "प्राजक्ता माळी",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:30:00.000Z"
       }
     ],
     "BR": [
       {
-        "title": "previsao do tempo rio de janeiro",
+        "title": "previsão do tempo rj",
         "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "epstein",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
       },
       {
         "title": "adson jogador",
@@ -266,7 +266,7 @@
       },
       {
         "title": "globo.com",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -282,7 +282,7 @@
       },
       {
         "title": "sheikh hasina",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -297,16 +297,16 @@
         "pubDate": "2026-12-28T09:30:00.000Z"
       },
       {
-        "title": "epa supermercados",
-        "traffic": "100+",
+        "title": "g1 noticias",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:20:00.000Z"
       },
       {
-        "title": "g1 noticias",
-        "traffic": "100+",
+        "title": "epa supermercados",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -314,19 +314,11 @@
       },
       {
         "title": "playstation",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:20:00.000Z"
-      },
-      {
-        "title": "edital bacen",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:10:00.000Z"
       }
     ],
     "DE": [
@@ -380,7 +372,7 @@
       },
       {
         "title": "juri knorr",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -388,7 +380,7 @@
       },
       {
         "title": "klaas-jan huntelaar",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -413,6 +405,22 @@
     ],
     "FR": [
       {
+        "title": "nayef aguerd",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "isak jensen",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
         "title": "assurance vie",
         "traffic": "2000+",
         "news": "",
@@ -422,7 +430,7 @@
       },
       {
         "title": "jody scheckter",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -475,25 +483,33 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T08:40:00.000Z"
-      },
-      {
-        "title": "banque centrale",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T08:40:00.000Z"
-      },
-      {
-        "title": "boursorama bourse",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T08:40:00.000Z"
       }
     ],
     "JP": [
+      {
+        "title": "bet",
+        "traffic": "1000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "arema fc vs persita",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "ベネッセ 不正 アクセス",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
       {
         "title": "レコード大賞",
         "traffic": "1000+",
@@ -519,7 +535,7 @@
         "pubDate": "2026-12-28T10:10:00.000Z"
       },
       {
-        "title": "アンガールズ田中",
+        "title": "アンガールズ",
         "traffic": "500+",
         "news": "",
         "newsTitle": "",
@@ -527,7 +543,7 @@
         "pubDate": "2026-12-28T10:00:00.000Z"
       },
       {
-        "title": "アンガールズ",
+        "title": "アンガールズ田中",
         "traffic": "500+",
         "news": "",
         "newsTitle": "",
@@ -549,33 +565,33 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T10:00:00.000Z"
-      },
+      }
+    ],
+    "KR": [
       {
-        "title": "仲川瑠夏",
+        "title": "여운국",
         "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
+        "pubDate": "2026-12-28T09:30:00.000Z"
       },
       {
-        "title": "白銀山荘占拠",
+        "title": "편의점",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T09:30:00.000Z"
+      },
+      {
+        "title": "준장",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
+        "pubDate": "2026-12-28T09:30:00.000Z"
       },
-      {
-        "title": "麻生太郎",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
-      }
-    ],
-    "KR": [
       {
         "title": "노종면",
         "traffic": "100+",
@@ -586,7 +602,7 @@
       },
       {
         "title": "장동혁",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -601,14 +617,6 @@
         "pubDate": "2026-12-28T08:10:00.000Z"
       },
       {
-        "title": "탄핵",
-        "traffic": "20000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T08:00:00.000Z"
-      },
-      {
         "title": "강남구",
         "traffic": "2000+",
         "news": "",
@@ -617,8 +625,16 @@
         "pubDate": "2026-12-28T08:00:00.000Z"
       },
       {
+        "title": "탄핵",
+        "traffic": "20000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T08:00:00.000Z"
+      },
+      {
         "title": "파라타항공",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -626,35 +642,11 @@
       },
       {
         "title": "권력 분립",
-        "traffic": "5000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:40:00.000Z"
-      },
-      {
-        "title": "황연주",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:40:00.000Z"
-      },
-      {
-        "title": "방탄소년단",
         "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-28T07:30:00.000Z"
-      },
-      {
-        "title": "이해욱",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:30:00.000Z"
+        "pubDate": "2026-12-28T07:40:00.000Z"
       }
     ],
     "MX": [
@@ -665,6 +657,14 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T10:00:00.000Z"
+      },
+      {
+        "title": "ig",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T09:20:00.000Z"
       },
       {
         "title": "sydney fc",
@@ -715,14 +715,6 @@
         "pubDate": "2026-12-28T05:10:00.000Z"
       },
       {
-        "title": "chivas femenil",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T05:10:00.000Z"
-      },
-      {
         "title": "27 de diciembre",
         "traffic": "1000+",
         "news": "",
@@ -740,6 +732,22 @@
       }
     ],
     "ES": [
+      {
+        "title": "susana saborido",
+        "traffic": "2000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "boeing 737",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
       {
         "title": "jorge salinas viadero",
         "traffic": "100+",
@@ -763,14 +771,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T10:00:00.000Z"
-      },
-      {
-        "title": "joaquín",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:50:00.000Z"
       },
       {
         "title": "multa de tráfico",
@@ -811,17 +811,17 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:10:00.000Z"
-      },
-      {
-        "title": "tren d'alta velocitat",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:10:00.000Z"
       }
     ],
     "IT": [
+      {
+        "title": "disastro",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "discesa libera bormio",
         "traffic": "2000+",
@@ -880,7 +880,7 @@
       },
       {
         "title": "randal kolo muani",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -893,17 +893,17 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:10:00.000Z"
-      },
-      {
-        "title": "playstation plus",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:10:00.000Z"
       }
     ],
     "TR": [
+      {
+        "title": "forvet",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
       {
         "title": "ödeme",
         "traffic": "500+",
@@ -927,6 +927,14 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T10:00:00.000Z"
+      },
+      {
+        "title": "arek cevizi nedir",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T09:40:00.000Z"
       },
       {
         "title": "burhanettin duran",
@@ -967,25 +975,17 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:10:00.000Z"
-      },
-      {
-        "title": "cenk tosun",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:00:00.000Z"
-      },
-      {
-        "title": "sydney fc",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:00:00.000Z"
       }
     ],
     "ID": [
+      {
+        "title": "rupiah hari ini",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
       {
         "title": "careca",
         "traffic": "200+",
@@ -996,7 +996,7 @@
       },
       {
         "title": "tersangka",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1028,7 +1028,7 @@
       },
       {
         "title": "shahrukh khan",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1057,20 +1057,20 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T07:30:00.000Z"
-      },
-      {
-        "title": "cuba",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:20:00.000Z"
       }
     ],
     "NG": [
       {
+        "title": "bruno fernandes marcus rashford partnership",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
         "title": "sydney fc",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1083,14 +1083,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T09:20:00.000Z"
-      },
-      {
-        "title": "bruno fernandes marcus rashford record",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T09:00:00.000Z"
       },
       {
         "title": "liverpool fc news",
@@ -1150,6 +1142,14 @@
       }
     ],
     "CA": [
+      {
+        "title": "cuba états-unis",
+        "traffic": "1000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "poids lourd",
         "traffic": "100+",
@@ -1221,17 +1221,17 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T06:00:00.000Z"
-      },
-      {
-        "title": "twilight",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T05:20:00.000Z"
       }
     ],
     "AU": [
+      {
+        "title": "callum vidler",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "death row",
         "traffic": "100+",
@@ -1258,7 +1258,7 @@
       },
       {
         "title": "woolworths free produce meat clearance",
-        "traffic": "2000+",
+        "traffic": "5000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1303,19 +1303,11 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T08:30:00.000Z"
-      },
-      {
-        "title": "gta6 pc",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T08:20:00.000Z"
       }
     ],
     "SA": [
       {
-        "title": "শেখ হাসিনা",
+        "title": "സൗദി അറേബ്യ",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -1323,7 +1315,7 @@
         "pubDate": "2026-12-28T09:50:00.000Z"
       },
       {
-        "title": "സൗദി അറേബ്യ",
+        "title": "শেখ হাসিনা",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -1397,6 +1389,22 @@
     ],
     "EG": [
       {
+        "title": "قمار",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
+        "title": "ضريبة",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:20:00.000Z"
+      },
+      {
         "title": "الأهلي ضد الاتحاد السكندري",
         "traffic": "1000+",
         "news": "",
@@ -1459,25 +1467,25 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T07:40:00.000Z"
-      },
-      {
-        "title": "كوبا",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:20:00.000Z"
-      },
-      {
-        "title": "محكمة",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:20:00.000Z"
       }
     ],
     "AE": [
+      {
+        "title": "പതാക",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
+      {
+        "title": "brisbane heat vs adelaide strikers",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T10:10:00.000Z"
+      },
       {
         "title": "indian expat big ticket win",
         "traffic": "1000+",
@@ -1488,7 +1496,7 @@
       },
       {
         "title": "temba bavuma",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1511,6 +1519,14 @@
         "pubDate": "2026-12-28T08:40:00.000Z"
       },
       {
+        "title": "عطلة رسمية",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T08:40:00.000Z"
+      },
+      {
         "title": "david bedingham",
         "traffic": "1000+",
         "news": "",
@@ -1520,7 +1536,7 @@
       },
       {
         "title": "cuba news",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1533,30 +1549,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T08:00:00.000Z"
-      },
-      {
-        "title": "البنك المركزي السعودي",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:30:00.000Z"
-      },
-      {
-        "title": "ഉദയ് സഹാറന്",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:30:00.000Z"
-      },
-      {
-        "title": "كوبا",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-28T07:20:00.000Z"
       }
     ],
     "MA": [
@@ -1610,7 +1602,7 @@
       },
       {
         "title": "يوسف السفري",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1626,7 +1618,7 @@
       },
       {
         "title": "المغرب",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1692,7 +1684,7 @@
       },
       {
         "title": "fédération algérienne de football",
-        "traffic": "100+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1787,32 +1779,40 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-28T03:50:00.000Z"
+      },
+      {
+        "title": "الطقس",
+        "traffic": "100000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-28T03:40:00.000Z"
       }
     ]
   },
   "googleFetched": {
-    "US": "2026-12-28T10:22:48.917Z",
-    "GB": "2026-12-28T10:22:48.917Z",
-    "IN": "2026-12-28T10:22:48.917Z",
-    "BR": "2026-12-28T10:22:48.917Z",
-    "DE": "2026-12-28T10:22:48.917Z",
-    "FR": "2026-12-28T10:22:48.917Z",
-    "JP": "2026-12-28T10:22:48.917Z",
-    "KR": "2026-12-28T10:22:48.917Z",
-    "MX": "2026-12-28T10:22:48.917Z",
-    "ES": "2026-12-28T10:22:48.917Z",
-    "IT": "2026-12-28T10:22:48.917Z",
-    "TR": "2026-12-28T10:22:48.917Z",
-    "ID": "2026-12-28T10:22:48.917Z",
-    "NG": "2026-12-28T10:22:48.917Z",
-    "CA": "2026-12-28T10:22:48.917Z",
-    "AU": "2026-12-28T10:22:48.917Z",
-    "SA": "2026-12-28T10:22:48.917Z",
-    "EG": "2026-12-28T10:22:48.917Z",
-    "AE": "2026-12-28T10:22:48.917Z",
-    "MA": "2026-12-28T10:22:48.917Z",
-    "DZ": "2026-12-28T10:22:48.917Z",
-    "IQ": "2026-12-28T10:22:48.917Z"
+    "US": "2026-12-28T10:35:52.230Z",
+    "GB": "2026-12-28T10:35:52.230Z",
+    "IN": "2026-12-28T10:35:52.230Z",
+    "BR": "2026-12-28T10:35:52.230Z",
+    "DE": "2026-12-28T10:35:52.230Z",
+    "FR": "2026-12-28T10:35:52.230Z",
+    "JP": "2026-12-28T10:35:52.230Z",
+    "KR": "2026-12-28T10:35:52.230Z",
+    "MX": "2026-12-28T10:35:52.230Z",
+    "ES": "2026-12-28T10:35:52.230Z",
+    "IT": "2026-12-28T10:35:52.230Z",
+    "TR": "2026-12-28T10:35:52.230Z",
+    "ID": "2026-12-28T10:35:52.230Z",
+    "NG": "2026-12-28T10:35:52.230Z",
+    "CA": "2026-12-28T10:35:52.230Z",
+    "AU": "2026-12-28T10:35:52.230Z",
+    "SA": "2026-12-28T10:35:52.230Z",
+    "EG": "2026-12-28T10:35:52.230Z",
+    "AE": "2026-12-28T10:35:52.230Z",
+    "MA": "2026-12-28T10:35:52.230Z",
+    "DZ": "2026-12-28T10:35:52.230Z",
+    "IQ": "2026-12-28T10:35:52.230Z"
   },
   "wiki": {
     "ar": [
@@ -2042,56 +2042,56 @@
     {
       "title": "I'm Exhausted",
       "url": "https://news.ycombinator.com/item?id=51083345",
-      "score": 428,
+      "score": 480,
       "comments": "https://news.ycombinator.com/item?id=51083345"
     },
     {
       "title": "Writing Leads to Thinking",
       "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-      "score": 415,
+      "score": 425,
       "comments": "https://news.ycombinator.com/item?id=51081074"
     },
     {
       "title": "M4 Max on Linux: up to 2.8× the battery life",
       "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "score": 518,
+      "score": 525,
       "comments": "https://news.ycombinator.com/item?id=51080048"
     },
     {
       "title": "Joining Thinking Machines",
       "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-      "score": 33,
+      "score": 35,
       "comments": "https://news.ycombinator.com/item?id=51084032"
     },
     {
       "title": "Pulling up the ladder, locking down the future",
       "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "score": 1480,
+      "score": 1487,
       "comments": "https://news.ycombinator.com/item?id=51074546"
     },
     {
       "title": "US Has Attacked Cuba",
       "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
-      "score": 75,
+      "score": 120,
       "comments": "https://news.ycombinator.com/item?id=51084326"
     },
     {
       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "score": 1475,
+      "score": 1494,
       "comments": "https://news.ycombinator.com/item?id=51080837"
-    },
-    {
-      "title": "University of Arizona Systems Down After Cybersecurity Incident",
-      "url": "https://it.arizona.edu/incident",
-      "score": 99,
-      "comments": "https://news.ycombinator.com/item?id=51081476"
     },
     {
       "title": "Playing Chess with Astra and Fable",
       "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-      "score": 43,
+      "score": 45,
       "comments": "https://news.ycombinator.com/item?id=51083908"
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "score": 101,
+      "comments": "https://news.ycombinator.com/item?id=51081476"
     },
     {
       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
@@ -2102,13 +2102,13 @@
     {
       "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
       "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "score": 22,
+      "score": 23,
       "comments": "https://news.ycombinator.com/item?id=51038736"
     },
     {
       "title": "Ask HN: What are you building in your Christmas holidays?",
       "url": "https://news.ycombinator.com/item?id=51080177",
-      "score": 125,
+      "score": 127,
       "comments": "https://news.ycombinator.com/item?id=51080177"
     }
   ],
@@ -2116,42 +2116,42 @@
     {
       "title": "fursonek/smooth",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 9759,
+      "stars": 9775,
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust"
     },
     {
       "title": "yetone/alma",
       "url": "https://github.com/yetone/alma",
-      "stars": 7444,
+      "stars": 7450,
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "language": "Go"
     },
     {
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 5019,
+      "stars": 5028,
       "description": "A code-first film studio written in Blood",
       "language": "C"
     },
     {
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 3725,
+      "stars": 3735,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript"
     },
     {
       "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
       "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "stars": 3181,
+      "stars": 3191,
       "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
       "language": ""
     },
     {
       "title": "jualatikah/rob",
       "url": "https://github.com/jualatikah/rob",
-      "stars": 2731,
+      "stars": 2740,
       "description": "",
       "language": "CSS"
     },
@@ -2165,21 +2165,21 @@
     {
       "title": "canaone-ca/canada-one",
       "url": "https://github.com/canaone-ca/canada-one",
-      "stars": 1924,
+      "stars": 1927,
       "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
       "language": "JavaScript"
     },
     {
       "title": "LiteLoaderCC/LiteloaderCC",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": 1911,
+      "stars": 1923,
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "language": "JavaScript"
     },
     {
       "title": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 1791,
+      "stars": 1793,
       "description": "FTLC is a C and C++ compiler",
       "language": "C++"
     }
