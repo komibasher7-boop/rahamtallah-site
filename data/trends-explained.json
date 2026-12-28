@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:37:55.178Z",
+  "updated": "2026-12-28T07:58:02.190Z",
   "items": [
     {
       "term": "cuba",
@@ -7,42 +7,81 @@
         "BR",
         "FR",
         "JP",
-        "ID"
+        "TR",
+        "ID",
+        "SA",
+        "MA"
       ],
       "category": "world",
       "news": "https://g1.globo.com/mundo/noticia/2026/12/27/cuba-nega-ameaca-militar-aos-eua-e-reivindica-direito-de-defesa.ghtml",
       "why": {
-        "ar": "أكد وزير الخارجية الكوبي برونو رودريغيز أن بلاده لا تمثل تهديداً عسكرياً للولايات المتحدة وطالب بالحق الشرعي في الدفاع عن النفس.",
-        "en": "Cuban Foreign Minister Bruno Rodriguez stated that his country does not pose a military threat to the United States and claimed the legitimate right to self-defense.",
-        "fr": "Le ministre cubain des Affaires étrangères, Bruno Rodriguez, a affirmé que son pays ne représente pas de menace militaire pour les États-Unis et a revendiqué le droit légitime à la défense."
+        "ar": "رفض وزير الخارجية الكوبوي برونو رودريغيز اعتبار بلاده تهديداً عيلاً للولايات المتحدة ومؤكداً حقها في الدفاع عن النفس.",
+        "en": "Cuban Foreign Minister Bruno Rodríguez rejected the notion that his country poses a military threat to the United States and claimed the legitimate right to self-defense.",
+        "fr": "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a rejeté l'idée que son pays représente une menace militaire pour les États-Unis et a revendiqué le droit légitime à la défense."
+      },
+      "summary": {
+        "ar": "أعلن وزير الخارجية الكوبي برونو رودريغيز رفض بلاده القاطع للاتهامات الأمريكية التي تصوّر هافانا كتهديد عسكري، مؤكداً حق كوبا المشروع في الدفاع عن سيادتها في ظل الضغوط الاقتصادية والسياسية المتزايدة. وجاء هذا الموقف رداً على تصريحات الرئيس الأمريكي دونالد ترامب التي تحدث فيها عن فرصة لتهديد أو تغيير النظام الكوبي وانتقاده لتوسيع ترسانة الأետр والصواريخ في الجزيرة. وتتزامن هذه التطورات مع تكهنات واسعة وتواجد عسكري أمريكي متزايد في منطقة الكاريبي، مما أثار ردود فعل سياسية متباينة داخل الولايات المتحدة بين الديمقراطيين والجمهوريين حيال خطر تصعيد النزاع.",
+        "en": "Cuban Foreign Minister Bruno Rodríguez rejected the characterization of his country as a military threat to the United States, asserting Cuba's legitimate right to defend itself amid severe economic and political pressures. This response followed statements by US President Donald Trump claiming the US has an opportunity regarding Cuba and criticizing the expansion of the island's missile and drone arsenals. The exchange comes amid weeks of media speculation and a heightened US military posture in the Caribbean region. Lawmakers from both the Democratic and Republican parties in the US have reacted to the escalating tensions and potential military moves.",
+        "fr": "Le ministre cubain des Affaires étrangères, Bruno Rodríguez, a rejeté l'idée que son pays constitue une menace militaire pour les États-Unis, tout en réaffirmant le droit légitime de l'île à se défendre face aux pressions économiques croissantes. Cette réaction fait suite aux déclarations du président américain Donald Trump évoquant une opportunité d'action contre Cuba et critiquant le développement des arsenaux de missiles et de drones cubains. Ces tensions surviennent alors que des mouvements militaires américains dans la région des Caraïbes alimentent les spéculations. Aux États-Unis, démocrates et républicains ont réagi à ces menaces d'escalade."
       }
     },
     {
-      "term": "cuba news",
-      "countries": [
-        "GB",
-        "IN"
-      ],
-      "category": "world",
-      "news": "https://www.bostonherald.com/2026/12/27/cuba-tensions-rise-trump-cites-drones-missiles-as-threat-in-comments-to-fox-news/",
-      "why": {
-        "ar": "اتهم الرئيس الأميركي دونالد ترامب كوبا بتطوير ترسانة من الطائرات المسيرة والصواريخ معرباً عن رغبته في تحرير الجزيرة.",
-        "en": "US President Donald Trump accused Cuba of building up an arsenal of drones and missiles, stating that the US has a chance to free the island.",
-        "fr": "Le président américain Donald Trump a accusé Cuba de renforcer son arsenal de drones et de missiles, affirmant que les États-Unis ont une chance de libérer l'île."
-      }
-    },
-    {
-      "term": "tom blundell",
+      "term": "كوبا",
       "countries": [
         "SA",
-        "AE"
+        "EG",
+        "AE",
+        "IQ"
       ],
-      "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/blundell-mitchell-edge-new-zealand-into-lead-against-tiring-australia/ar-AA2kr1VS",
+      "category": "world",
+      "news": "https://www.okaz.com.sa/politics/na/2283035",
       "why": {
-        "ar": "سجل اللاعب توم بلونديل قرناً ممتازاً قاد به منتخب نيوزيلندا لانتزاع التقدم على حساب منتخب أستراليا في اليوم الثالث للاختبار الثالث بملبورن.",
-        "en": "Tom Blundell scored a crucial century to steer New Zealand into a lead against Australia on day three of the third Test in Melbourne.",
-        "fr": "Tom Blundell a réalisé un siècle décisif pour donner l'avantage à la Nouvelle-Zélande face à l'Australie lors du troisième jour du troisième Test à Melbourne."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترمب تنفيذ ضربة عسكرية دقيقة استهدفت منشأة عسكرية وحوضاً لبناء السفن في هافانا.",
+        "en": "US President Donald Trump announced that American forces carried out a precision military strike targeting a military facility and naval shipyard in Havana.",
+        "fr": "Le président américain Donald Trump a annoncé que les forces américaines ont mené une frappe militaire de précision ciblant une installation militaire et un chantier naval à La Havane."
+      },
+      "summary": {
+        "ar": "أعلن الرئيس الأمريكي دونالد ترمب تنفيذ القوات الأمريكية ضربة عسكرية وُصفت بالدقيقة والناجحة ضد كوبا. استهدفت الضربة منشأةً عسكريةً وحوضاً لبناء السفن في ميناء العاصمة هافانا، بهدف تدمير برنامج الطائرات المسيّرة والصواريخ الهجومية الكوبية. وأكد ترمب في بيان له أن العملية نُفذت بتوجيهات مباشرة منه عبر القيادة الجنوبية، متوعّداً بشن هجوم أشد قوة في حال أي تحرك هجومي ضد الولايات المتحدة. يأتي هذا التصعيد في أعقاب توترات متصاعدة وتحركات عسكرية أمريكية في البحر الكاريبي، بينما لم تصدر تفاصيل رسمية مؤكدة من الجانب الكوبي بشأن حجم الأضرار أو الخسائر البشرية.",
+        "en": "US President Donald Trump announced that American forces executed a precision military strike against Cuba, targeting a military facility and a naval shipyard in the port of Havana. According to Trump, the operation aimed to dismantle Cuba's offensive drone and missile programs and was carried out under his direct instructions via the US Southern Command. The US president warned of an even heavier response should Cuba retaliate or make any hostile move. The strike follows days of mounting tensions and military positioning in the Caribbean, while official Cuban sources have yet to release confirmed details regarding casualties or the full extent of the damage.",
+        "fr": "Le président américain Donald Trump a annoncé l'exécution d'une frappe militaire de précision par les forces américaines contre Cuba, visant une installation militaire et un chantier naval dans le port de La Havane. L'opération avait pour objectif affiché de détruire les programmes de drones et de missiles offensifs du régime cubain. Trump a averti qu'une riposte beaucoup plus lourde interviendrait en cas d'action hostile de la part de Cuba. Cette frappe intervient après une période de tensions accrues et de déploiements militaires dans les Caraïbes, tandis qu'aucun bilan officiel des dégâts n'a encore été communiqué par La Havane."
+      }
+    },
+    {
+      "term": "us cuba",
+      "countries": [
+        "CA",
+        "AU"
+      ],
+      "category": "world",
+      "news": "https://www.usatoday.com/story/news/world/2026/12/27/cuba-us-military-invasion-war-news/93388192007/",
+      "why": {
+        "ar": "أعلن الرئيس الأمريكي ترامب عن فرصة لتحرير كوبا تزامناً مع إطلاق عملية عسكرية أمريكية ضد النظام الكوبي.",
+        "en": "US President Trump stated there is a chance to free Cuba as the US launched a military operation following months of pressure on the regime.",
+        "fr": "Le président américain Trump a déclaré qu'il y avait une chance de libérer Cuba au moment où les États-Unis lancent une opération militaire contre le régime."
+      },
+      "summary": {
+        "ar": "صرح الرئيس الأمريكي دونالد ترامب أن الولايات المتحدة تمتلك فرصة سانحة لتحرير كوبا، معلناً في الوقت ذاته عن تنفيذ ضربات عسكرية استهدفت بنى تحتية عسكرية في العاصمة هافانا. وتأتي هذه الخطوة تتويجاً لأشهر من الضغوط الدبلوماسية والسياسية المكثفة التي مارستها الإدارة الأمريكية ضد النظام الشيوعي في الجزيرة. وأكدت التقارير الواردة استخدام القوات الأمريكية لمقدرات عسكرية للقضاء على برامج الطائرات بدون طيار والصواريخ، وسط تحذيرات شديدة اللهجة من واشنطن تحذر هافانا من أي محاولة للرد العسكري.",
+        "en": "US President Donald Trump declared that the United States has a chance to free Cuba, coinciding with the launch of direct military strikes against military infrastructure in Havana. This development follows months of intense political and economic pressure exerted by Washington on the communist-led island. Reports confirm that American forces targeted facilities linked to drone and missile programs, with the US administration issuing stern warnings against any retaliatory actions from the Cuban government amid heightened regional tensions.",
+        "fr": "Le président américain Donald Trump a affirmé qu'il existait une opportunité de libérer Cuba, tout en confirmant le lancement de frappes militaires contre des infrastructures militaires à La Havane. Cette action intervient après des mois de pression diplomatique et économique accrue de Washington contre le régime communiste. Les forces américaines ont visé des installations liées aux programmes de missiles et de drones, l'administration américaine mettant en garde Cuba contre toute tentative de représailles dans un climat de vive tension."
+      }
+    },
+    {
+      "term": "2027",
+      "countries": [
+        "ID",
+        "EG"
+      ],
+      "category": "business",
+      "news": "https://www.msn.com/en-in/money/economy/budget-2027-what-will-become-cheaper-and-what-will-get-costlier-in-the-budget-see-the-full-list-of-potential-items-here/ar-AA2krZKI",
+      "why": {
+        "ar": "بدأت وزارة المالية الاستعدادات للموازنة العامة لعام 2027 وسط ترقب شعبي لتغييرات ضريبية محتملة.",
+        "en": "The Ministry of Finance has begun preparations for the Union Budget 2027 amid public anticipation regarding potential tax and price changes.",
+        "fr": "Le ministère des Finances a entamé les préparatifs du budget 2027 dans l'attente de modifications fiscales et de prix potentielles."
+      },
+      "summary": {
+        "ar": "شرعت وزارة المالية في وضع اللمسات الأخيرة واستكمال الاستعدادات الخاصة بالموازنة العامة للبلاد لعام 2027 والمقرر تقديمها في الأول من فبراير. وتتزايد التوقعات الاقتصادية والترقب الشعبي بشأن المواد والسلع التي قد تشهد انخفاضاً أو ارتفاعاً في الأسعار نتيجة التعديلات الضريبية والرسوم الجمركية المتوقعة. وتطالب الهيئات التجارية والصناعية بإلغاء بعض ضرائب أرباح رأس المال طويلة الأجل وخفض نسب أخرى لدعم المستثمرين. كما ينتظر المواطنون قرارات تخص قطاعات حيوية مثل السيارات الكهربائية والطاقة المتجددة والاتصالات والسلع الأساسية.",
+        "en": "The Ministry of Finance has initiated final preparations for the Union Budget 2027, scheduled to be presented on February 1. Public and market anticipation is high regarding potential adjustments to taxes, customs duties, and regulations that typically affect the pricing of various goods and services. Trade chambers have urged the government to abolish long-term capital gains tax on equity investments and reduce short-term rates to provide relief. Expectations also center on potential incentives and price modifications for electric vehicles, green energy equipment, and telecom services.",
+        "fr": "Le ministère des Finances a entamé les préparatifs finaux du budget 2027, dont la présentation est fixée au 1er février. Les anticipations sont fortes quant aux modifications de taxes et de droits de douane qui influencent traditionnellement les prix des biens de consommation. Des associations professionnelles demandent l'abolition de certaines taxes sur les plus-values d'investissement à long terme afin de stimuler les marchés. Des ajustements sont également attendus dans des secteurs clés tels que les véhicules électriques, les énergies renouvelables et les télécommunications."
       }
     },
     {
@@ -54,37 +93,71 @@
       "category": "world",
       "news": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%B5%D8%B1%D8%A7%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D9%8A%D8%B6%D8%B9-%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%A3%D8%AD%D8%B1%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D9%81%D8%AA%D8%B1%D9%82-%D8%B7%D8%B1%D9%82",
       "why": {
-        "ar": "يعيش حزب التجمع الوطني للأحرار في المغرب أزمة تنظيمية داخلية على خلفية قرار حجز وحل اللجنة التحضيرية لمؤمره الوطني الثامن.",
-        "en": "Moroccan political party National Rally of Independents is facing an internal crisis following the dissolution of its preparatory committee ahead of its national congress.",
-        "fr": "Le Rassemblement national des indépendants au Maroc traverse une crise organisationnelle interne suite à la dissolution de son comité préparatif en vue du congrès national."
+        "ar": "يعيش حزب التجمع الوطني للأحرار في المغرب أزمة تنظيمية وصراعاً على الرئاسة قبيل مؤتمره الوطني.",
+        "en": "Morocco's National Rally of Independents party faces an internal leadership crisis and organizational struggle ahead of its national congress.",
+        "fr": "Le parti marocain du Rassemblement national des indépendants fait face à une crise de leadership et à une lutte interne avant son congrès national."
+      },
+      "summary": {
+        "ar": "يواجه حزب التجمع الوطني للأحرار، ثاني أكبر حزب سياسي في المغرب، أزمة داخلية حادة تهدد تماسك هياكله التنظيمية. وجاءت هذه الأزمة على خلفية صراع محتدم على الرئاسة بين رئيس الحزب الحالي محمد شوكي ومعارضيه بقيادة رئيس اللجنة التحضيرية للمؤتمر رشيد الطالبي العلمي. وتصاعدت التوترات التنظيمية بعد إقرار رئيس الحزب حل اللجنة التحضيرية ووقف أعمالها قبل أسابيع قليلة من موعد انعقاد المؤتمر الوطني الثامن المقرّر في شهر يناير القادم. وعلى صعيد آخر، يبرز اسم المغرب رياضياً ضمن أفضل المنتخبات حصداً للنقاط في تصنيف الاتحاد الدولي لكرة القدم 'فيفا'.",
+        "en": "The National Rally of Independents (RNI), Morocco's second-largest political party, is experiencing a severe internal crisis that threatens its organizational cohesion. The turmoil stems from a leadership struggle between current party head Mohamed Chouki and opponents led by the chairman of the congress preparatory committee, Rachid Talbi El Alami. Tensions escalated sharply after the party leader issued a decision to dissolve the preparatory committee and halt its operations just weeks ahead of the eighth national congress scheduled for January. Meanwhile, in sports news, Morocco has emerged among the top national teams gaining points in the FIFA rankings.",
+        "fr": "Le Rassemblement national des indépendants (RNI), deuxième parti politique du Maroc, traverse une crise interne menaçant sa cohésion organisationnelle. Cette situation fait suite à une lutte de pouvoir entre l'actuel chef du parti, Mohamed Chouki, et ses opposants menés par le président du comité préparatoire du congrès, Rachid Talbi El Alami. Les tensions se sont intensifiées après la décision du président de dissoudre le comité préparatoire à quelques semaines du huitième congrès national prévu en janvier. Par ailleurs, sur le plan sportif, le Maroc figure parmi les sélections ayant engrangé le plus de points au classement de la FIFA."
       }
     },
     {
-      "term": "brad pitt new movie",
+      "term": "أحمد منيب",
       "countries": [
-        "CA",
-        "AU"
+        "SA",
+        "EG"
       ],
       "category": "culture",
-      "news": "https://www.msn.com/en-us/news/other/brad-pitts-once-upon-a-time-in-hollywood-sequel-tops-netflixs-global-movie-chart/ar-AA2kpGDJ",
+      "news": "https://www.msn.com/ar-sa/entertainment/celebrity-news/%D8%A3%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%A8-%D8%A7%D9%84%D8%B1%D8%AC%D9%84-%D8%A7%D9%84%D8%B0%D9%8A-%D8%B1%D8%A3%D9%89-%D9%85%D8%AD%D9%85%D8%AF-%D9%85%D9%86%D9%8A%D8%B1-%D9%82%D8%A8%D9%84-%D8%A3%D9%86-%D9%8A%D8%B1%D8%A7%D9%87-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1-%D9%88%D8%B5%D9%86%D8%B9-%D9%85%D8%B9%D9%87-%D8%AD%D9%83%D8%A7%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AB%D9%86%D8%A7%D8%A6%D9%8A%D8%A9/ar-AA2khnvB",
       "why": {
-        "ar": "إطلاقه على المنصة الرقمية.",
-        "en": "Brad Pitt's new film topped Netflix's global movie chart shortly after its streaming release following an IMAX theater run.",
-        "fr": "Le nouveau film avec Brad Pitt a dominé le classement mondial des films sur Netflix peu de temps après sa sortie en streaming."
+        "ar": "حذرت أسرة الموسيقار الراحل أحمد منيب من استغلال ألحانه وتراثه دون الحصول على موافقة رسمية.",
+        "en": "The family of late Egyptian composer Ahmed Mounib has issued a warning against the unauthorized exploitation of his musical heritage.",
+        "fr": "La famille du défunt compositeur égyptien Ahmed Mounib a mis en garde contre l'exploitation non autorisée de son patrimoine musical."
+      },
+      "summary": {
+        "ar": "أصدرت أسرة الموسيقار الراحل أحمد منيب بياناً حاسماً تحذر فيه من أي استغلال غير قانوني لألحانه وتراثه الموسيقي المشترك دون موافقة مسبقة من الورثة. يأتي هذا التحذير في سياق تسليط الضوء على الدور التاريخي البارز الذي لعبه منيب في اكتشاف ورعاية النجم المصري الراحل محمد منير، حيث ساهم في تشكيل ملامح بداياته الفنية وصنع معه حكاية استثنائية أثمرت عن عشرات الأغاني الخالدة في وجدان الجمهور العربي والتي تجاوزت حدود التعاون الفني التقليدي لتصبح علامة فارقة في الأغنية الحديثة.",
+        "en": "The heirs of the late Egyptian composer Ahmed Mounib issued a definitive statement warning against the unauthorized use and exploitation of his musical compositions and shared legacy without prior consent. This came as public attention refocused on the historical bond between Mounib and the late singer Mohamed Mounib. The composer was instrumental in discovering the young Nubian vocalist, shaping his early artistic path, and collaborating on dozens of enduring songs that helped define modern Egyptian music and culture.",
+        "fr": "Les héritiers du défunt compositeur égyptien Ahmed Mounib ont publié un communiqué ferme mettant en garde contre toute exploitation non autorisée de son patrimoine musical et de ses collaborations. Cette mise en garde intervient alors que l'attention est portée sur le rôle déterminant joué par Mounib dans la découverte et l'accompagnement du chanteur Mohamed Mounib. Le compositeur avait contribué à façonner le parcours artistique de ce dernier, donnant naissance à des dizaines de chansons devenues des classiques de la musique égyptienne."
       }
     },
     {
-      "term": "us cuba",
+      "term": "hea vs str",
       "countries": [
-        "CA",
+        "IN",
         "AU"
       ],
-      "category": "world",
-      "news": "https://www.msn.com/en-xl/news/other/trump-says-us-has-launched-precision-strike-against-cuba/ar-AA2krSHq",
+      "category": "sports",
+      "news": "https://khelnow.com/cricket/hea-vs-str-dream11-prediction-bbl-202612",
       "why": {
-        "ar": "أعلن الرئيس الأميركي دونالد ترامب عن شن ضربة عسكرية دقيقة ضد كوبا مدمراً منشآت عسكرية ومخازن أسلحة في هافانا.",
-        "en": "US President Donald Trump announced that the United States has launched a precision military strike destroying facilities and weapon depots in Cuba.",
-        "fr": "Le président américain Donald Trump a annoncé que les États-Unis ont mené une frappe militaire de précision détruisant des installations et des dépôts d'armes à Cuba."
+        "ar": "يلتقي فريقا بريزبان هيت وأديلايد سترايكرز في مباراة مرتقبة ضمن منافسات دوري الكريكيت الأسترالي.",
+        "en": "Brisbane Heat and Adelaide Strikers are set to face each other in a crucial Big Bash League cricket match.",
+        "fr": "Brisbane Heat et les Adelaide Strikers s'affrontent dans un match crucial du championnat de cricket Big Bash League."
+      },
+      "summary": {
+        "ar": "يستعد فريق بريزبان هيت لاستضافة أديلايد سترايكرز على ملعب 'ذا غابا' في بريزبان، ضمن منافسات الجولة الخامسة عشرة من بطولة دوري بيغ باش للكريكيت لموسم 2026-2027. يسعى الفريقان لتحقيق الفوز بغية صدارة جدول ترتيب المسابقة التي تشهد تقارباً كبيراً في النقاط بين معظم الأندية المنافسة. يدخل سترايكرز اللقاء بمعنويات مرتفعة بعد فوز أخيرة بينما يسعى هيت لتعويض خسارته السابقة مستغلاً عاملي الأرض والجمهور في أجواء رطبة وخصائص ملعب معروف بسرعة انتظام ارتداد الكرة.",
+        "en": "Brisbane Heat are scheduled to host the Adelaide Strikers at The Gabba in Brisbane for the 15th match of the 2026-27 Big Bash League season. The upcoming contest carries significant weight, as the winning team will climb to the top of the league standings in a closely contested tournament where most teams are tied on points. The Strikers enter the fixture following a recent victory against Sydney Thunder, whereas the Heat are looking to bounce back from a defeat against the Sydney Sixers and capitalize on home-ground advantage.",
+        "fr": "Les Brisbane Heat s'apprêtent à recevoir les Adelaide Strikers au Gabba de Brisbane pour le 15e match de la saison 2026-27 de la Big Bash League de cricket. Cette rencontre revêt une importance capitale puisque le vainqueur s'emparera de la tête du classement d'un championnat très serré. Les Strikers abordent ce match après une victoire récente, tandis que les Heat cherchent à se relancer après un revers face aux Sydney Sixers en tirant profit de leur avantage à domicile."
+      }
+    },
+    {
+      "term": "usa cuba",
+      "countries": [
+        "IN",
+        "FR"
+      ],
+      "category": "world",
+      "news": "https://www.ndtv.com/world-news/trump-says-us-launched-strike-against-cuba-hit-havana-military-facility-12520510",
+      "why": {
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب تنفيذ ضربة عسكرية دقيقة ضد منشآت عسكرية في كوبا.",
+        "en": "US President Donald Trump announced that American forces executed a precision strike destroying military and naval facilities in Cuba.",
+        "fr": "Le président américain Donald Trump a annoncé que les forces américaines ont mené une frappe de précision détruisant des installations militaires à Cuba."
+      },
+      "summary": {
+        "ar": "أكد الرئيس الأمريكي دونالد ترامب أن قوات بلاده نفذت ضربة عسكرية دقيقة وجهت نحو منشآت عسكرية وحوض لبناء السفن في ميناء العاصمة الكوبية هافانا. وذكر ترامب أن العملية تمت بتوجيهات مباشرة منه وبمشاركة القيادة الجنوبية للجيش الأمريكي بهدف القضاء على برنامج متطور للطائرات بدون طيار والصواريخ الهجومية. وأشار إلى نجاح الهجوم في تدمير الأسلحة المستهدفة بالكامل، موجهاً تحذيرات صارمة لحكومة هافانا من مغبة الإقدام على أي رد فعل عسكري، ومؤكداً جهوزية القوات الأمريكية للتعامل مع أي تصعيد محتمل.",
+        "en": "US President Donald Trump confirmed that American armed forces carried out a precision strike targeting a military facility and a naval shipyard in the port of Havana, Cuba. Trump stated that the operation was executed under his direct orders via the US Southern Command to eliminate a significant offensive drone and missile development program. He declared the strike entirely successful in destroying the intended weapons systems and issued a stern warning to Havana against any retaliatory military measures, asserting that US forces remain fully prepared for further action.",
+        "fr": "Le président américain Donald Trump a confirmé que les forces armées américaines ont mené une frappe de précision ciblant une installation militaire et un chantier naval dans le port de La Havane à Cuba. Trump a indiqué que l'opération a été exécutée sous ses ordres directs par le Commandement sud des États-Unis afin d'éliminer un important programme de drones et de missiles offensifs. Il a affirmé que l'attaque avait totalement détruit les arsenaux visés et a mis en garde le gouvernement cubain contre toute riposte militaire."
       }
     },
     {
@@ -94,90 +167,142 @@
         "SA"
       ],
       "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/76ers-beat-clippers-with-lebron-out-box-score-stats-highlights-for-brown-maxey-top-players/ar-AA2krD5W",
+      "news": "https://www.si.com/betting/76ers-vs-clippers-prediction-odds-and-best-nba-prop-bets-for-sunday-dec-27-2026",
       "why": {
-        "ar": "تغلب فريق فيلادلفيا سفنتي سيكسرز على لوس أنجلوس كليبرز بنتيجة 119-117 بفضل تألق اللاعب تايريز ماكسي في دوري السلة الأميركي.",
-        "en": "The Philadelphia 76ers defeated the Los Angeles Clippers 119-117 behind a stellar performance by Tyrese Maxey in an NBA matchup.",
-        "fr": "Les Philadelphia 76ers ont battu les Los Angeles Clippers 119-117 grâce à une performance remarquable de Tyrese Maxey en NBA."
+        "ar": "التقى فريقا فيلادلفيا سفنتي سيكسرز ولوس أنجلوس كليبرز ضمن مواجهات دوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Philadelphia 76ers faced off against the Los Angeles Clippers in an NBA regular-season matchup.",
+        "fr": "Les Philadelphia 76ers ont affronté les Los Angeles Clippers dans le cadre de la saison régulière de la NBA."
+      },
+      "summary": {
+        "ar": "خاض فريق فيلادلفيا سفنتي سيكسرز مواجهة خارج أرضه أمام لوس أنجلوس كليبرز ضمن منافسات دوري كرة السلة الأمريكي للمحترفين. سعى فيلادلفيا للبناء على فوزه القوي الذي حققه سابقاً على لوس أنجلوس ليكرز، رغم الغياب المتوقع لنجمه جويل إمبيد بسبب الإصابة. في المقابل، دخل كليبرز اللقاء في ظل معاناة واضحة هذا الموسم وتراجع نتائجه، محاولاً الاستفادة من سجله الإيجابي النسبي على ملعبه وسط جدول مباريات مزدحم ومتتالي.",
+        "en": "The Philadelphia 76ers squared off against the Los Angeles Clippers in an NBA regular-season game following their Christmas Day victory over the Los Angeles Lakers. Philadelphia entered the matchup as clear road favorites despite star center Joel Embiid being listed as doubtful due to an ankle injury. Meanwhile, the struggling Los Angeles Clippers sought to turn their difficult season around, looking to leverage their home-court performance while playing on the second night of a back-to-back following a heavy defeat against the Memphis Grizzlies.",
+        "fr": "Les Philadelphia 76ers ont affronté les Los Angeles Clippers lors d'un match de saison régulière de la NBA. Philadelphie cherchait à enchaîner après sa victoire convaincante de Noël contre les Los Angeles Lakers, malgré l'absence probable de sa vedette Joel Embiid. De leur côté, les Clippers, en grande difficulté cette saison, tentaient de s'appuyer sur leurs rares succès à domicile pour redresser la barre au terme d'un calendrier de matchs consécutifs éprouvant."
       }
     },
     {
-      "term": "كوبا",
+      "term": "الطقس",
       "countries": [
-        "EG",
         "IQ"
       ],
       "category": "world",
-      "news": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A7%D9%84%D9%88%D9%84%D8%A7%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D8%AF%D8%A9%E2%80%8B/5357605-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D9%88%D8%AC%D9%8A%D9%87-%D8%B6%D8%B1%D8%A8%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D9%88%D9%86%D8%A7%D8%AC%D8%AD%D8%A9-%D8%B6%D8%AF-%D9%83%D9%88%D8%A8%D8%A7",
+      "news": "https://www.elbalad.news/7233139",
       "why": {
-        "ar": "أعلن الرئيس الأميركي دونالد ترمب عن تنفيذ ضربة عسكرية دقيقة وناجحة دمرت منشآت ومخازن أسلحة وصواريخ في العاصمة الكوبية هافانا.",
-        "en": "US President Donald Trump announced a precision military strike that destroyed military facilities and missile depots in Havana, Cuba.",
-        "fr": "Le président américain Donald Trump a annoncé une frappe militaire de précision qui a détruit des installations et des dépôts de missiles à La Havane, à Cuba."
+        "ar": "حذرت هيئة الأرصاد الجوية في مصر من موجة أمطار غزيرة واضطراب في حركة الملاحة البحرية.",
+        "en": "The Egyptian Meteorological Authority warned of incoming rainfall, heavy winds, and maritime navigation disruptions across various regions.",
+        "fr": "L'autorité météorologique égyptienne a mis en garde contre des vagues de pluie, des vents violents et des perturbations de la navigation maritime."
+      },
+      "summary": {
+        "ar": "أعلنت هيئة الأرصاد الجوية أن حالة الطقس تشهد استمرار الأجواء المعتدلة نهاراً والباردة ليلاً على معظم أنحاء البلاد، مع تحذيرات رسمية من تكوّن شبورة مائية كثيفة صباحاً. وتوقعت الهيئة سقوط أمطار خفيفة إلى متوسطة قد تكون غزيرة ورعدية أحياناً على السواحل الشمالية وشمال الدلتا وبعض مناطق الصعيد ومحافظات البحر الأحمر. كما حذرت الأرصاد من نشاط للرياح المثيرة للرمال والأتربة واضطراب شديد في حركة الملاحة البحرية على السواحل الغربية للبحر المتوسط وارتفاع الأمواج لمستويات عالية.",
+        "en": "The Egyptian Meteorological Authority announced mild daytime temperatures turning cold at night across most regions, accompanied by warnings of dense morning fog. Forecasters predicted light to moderate rainfall, potentially heavy and thundery at times, affecting northern coastal areas, the Delta, parts of Upper Egypt, and Red Sea areas. Authorities also issued warnings regarding strong winds that could raise dust and severely disrupt maritime navigation along the western Mediterranean coast, where wave heights were expected to surge significantly.",
+        "fr": "L'autorité météorologique égyptienne a annoncé un temps modéré le jour et froid la nuit sur l'ensemble du pays, tout en émettant des alertes aux brouillards matinaux denses. Des prévisions font état de pluies éparses, pouvant devenir fortes et orageuses par moments sur les côtes nord, le delta du Nil et certaines zones de Haute-Égypte. Les services météo ont également mis en garde contre des vents violents soulevant des poussières et provoquant de fortes perturbations de la navigation maritime le long de la côte méditerranéenne."
       }
     },
     {
-      "term": "日経平均株価",
-      "countries": [
-        "JP"
-      ],
-      "category": "business",
-      "news": "https://www.nikkei.com/article/DGXZQOFL282AV0Y6A221C2000000/",
-      "why": {
-        "ar": "سجل مؤشر نيكي الياباني انخفاضاً جديداً في ختام تعاملات بورصة توكي متأثراً بخسائر قطاع أشباه الموصلات.",
-        "en": "Japan's Nikkei stock average fell for a second straight session in Tokyo trading, pressured by losses in semiconductor-related shares.",
-        "fr": "L'indice boursier japonais Nikkei a enregistré une nouvelle baisse à la clôture de la Bourse de Tokyo, pénalisé par le recul des valeurs technologiques."
-      }
-    },
-    {
-      "term": "us attacks cuba",
-      "countries": [
-        "US"
-      ],
-      "category": "world",
-      "news": "https://www.moneycontrol.com/world/we-are-locked-and-loaded-trump-announces-us-military-strike-on-cuba-warns-of-bigger-attack-article-14112373.html",
-      "why": {
-        "ar": "شنت القوات الأميركية ضربات عسكرية استهدفت مواقع ومنشآت عسكرية داخل الأراضي الكوبية حسبما أكد الرئيس دونالد ترامب.",
-        "en": "The United States military launched targeted strikes against Cuba, with President Trump confirming the destruction of missile and drone infrastructure.",
-        "fr": "L'armée américaine a mené des frappes ciblées contre Cuba, le président Trump confirmant la destruction d'infrastructures de missiles et de drones."
-      }
-    },
-    {
-      "term": "trump truth social",
-      "countries": [
-        "US"
-      ],
-      "category": "world",
-      "news": "https://gizmodo.com/in-u-turn-trump-says-he-will-not-sign-chip-export-control-bill-2000856846",
-      "why": {
-        "ar": "أعلن الرئيس الأميركي دونالد ترامب عبر منصة تروث سوشيال تراجعه عن توقيع قانون تحديث ضوابط التصدير للرقائق.",
-        "en": "US President Donald Trump announced on Truth Social that he will not sign the Export Controls Modernization Act, reversing a previous stance.",
-        "fr": "Le président américain Donald Trump a annoncé sur Truth Social qu'il refuserait de signer la loi sur la modernisation des contrôles à l'exportation."
-      }
-    },
-    {
-      "term": "cyclo-cross",
+      "term": "asm clermont auvergne",
       "countries": [
         "FR"
       ],
       "category": "sports",
-      "news": "https://www.ouest-france.fr/sport/cyclisme/cyclo-cross/direct-coupe-du-monde-de-cyclo-cross-suivez-la-7e-manche-avec-thibau-nys-et-wout-van-aert-en-live-175af127-ae2a-4aa9-ac5b-38ef9ad38770",
+      "news": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/pau/direct-top-14-ecoutez-pau-asm-pour-la-13e-journee-4970824",
       "why": {
-        "ar": "توج الدراج البلجيكي فوت فان آرت بسباق كأس العالم للدراجات في نامور مستغلاً غياب منافسه ماتيو فان دير بول.",
-        "en": "Belgian cyclist Wout Van Aert triumphed at the Namur Cyclo-cross World Cup round in the absence of Mathieu van der Poel.",
-        "fr": "Le coureur belge Wout Van Aert a triomphé lors de la manche de Coupe du monde de cyclo-cross à Namur en l'absence de Mathieu van der Poel."
+        "ar": "خسر فريق أيه إس إم كليرمون أوفيرن أمام باو بفارق ضئيلة لكنه حصد نقطة المكافأة الدفاعية في الدوري الفرنسي.",
+        "en": "ASM Clermont Auvergne narrowly lost to Pau but secured a valuable defensive bonus point in the Top 14 championship.",
+        "fr": "L'ASM Clermont Auvergne s'est inclinée de peu face à Pau mais a arraché un précieux point de bonus défensif en Top 14."
+      },
+      "summary": {
+        "ar": "اختتم فريق أيه إس إم كليرمون أوفيرن مبارياته للعام بتعرضه لخسارة منطقية أمام متصدر الترتيب نادي باو بنتيجة 30-26 في إطار منافسات الجولة الثالثة عشرة من بطولة الدوري الفرنسي للرغبي (توب 14) ضمن مباريات 'بوكسينغ داي'. ورغم ارتكاب الفريق لعدة أخطاء انضباطية وتلقيه بطاقة صفراء، إلا أنه أظهر روحاً قتالية عالية ودفاعاً صلبًا مكّنه من تسجيل محاولات متأخرة عبر ألي فيريتي راكا ولون داريكارير، ليظفر بنقطة مكافأة دفاعية ثمينة خارج أرضه.",
+        "en": "ASM Clermont Auvergne concluded their year with a hard-fought defeat against Top 14 league leaders Section Paloise, losing 30-26 away at Stade du Hameau during the Boxing Day round of matches. Despite conceding numerous penalties and picking up a yellow card, Clermont displayed resilience and defensive courage. Late tries from Alivereti Raka and Léon Darricarrère rewarded their persistent efforts, allowing the visitors to secure a valuable defensive bonus point at the final whistle.",
+        "fr": "L'ASM Clermont Auvergne a achevé son année civile par une défaite logique mais serrée face au leader du Top 14, la Section Paloise (30-26), au stade du Hameau lors de la 13e journée du championnat. Malgré des fautes d'indiscipline et un carton jaune, les Clermontois ont fait preuve de solidarité défensive et de caractère. Des essais inscrits en fin de partie par Alivereti Raka et Léon Darricarrère ont permis aux Jaunards d'arracher un bonus défensif mérité."
       }
     },
     {
-      "term": "son dakika deprem van",
+      "term": "atv canlı yayın",
+      "countries": [
+        "TR"
+      ],
+      "category": "culture",
+      "news": "https://www.haberkenti.com/muge-anli-canli-izle-28-aralik-2026-atv-canli-yayin-ekrani",
+      "why": {
+        "ar": "تواصل قناة ATV التركية بث برامجها الحية والشهيرة مثل برنامج المذيعة مجه أنلي وملفات القضايا الاجتماعية.",
+        "en": "Turkey's ATV channel continues broadcasting its live and popular programs, including Müge Anlı's investigative show.",
+        "fr": "La chaîne turque ATV continue de diffuser ses émissions en direct, notamment le programme d'investigation de Müge Anlı."
+      },
+      "summary": {
+        "ar": "تواصل قناة ATV التركية تقديم بثها الحي لبرامجها واسعة الانتشار، وفي مقدمتها برنامج التحقيقات الاجتماعية الشهير 'مجه أنلي إله تاتلي سيرت'. يناقش البرنامج في حلقاته الحية قضايا الملفات الشائكة والأشخاص المفقودين والجرائم الغامضة، حيث تابع مؤخراً قصة العثور على طفلة تبلغ من العمر 13 عاماً كانت مفقودة في أنقرة، إلى جانب قضايا احتيال مالي ووفيات مشبوهة أثارت الرأي العام في إسطنبول، فضلاً عن نقل المباريات الرياضية المتنوعة.",
+        "en": "Turkey's ATV channel continued its daily live broadcasts of popular programs, prominently featuring the social investigative show 'Müge Anlı ile Tatlı Sert'. The program tackles various missing persons cases, mysterious incidents, and social controversies, such as the recent locating of a missing 13-year-old girl in Ankara and investigations into financial fraud and suspicious deaths. The channel also streams sports events and maintains its regular schedule through digital platforms.",
+        "fr": "La chaîne turque ATV poursuit la diffusion en direct de ses programmes phares, notamment l'émission d'investigation sociale 'Müge Anlı ile Tatlı Sert'. Le programme aborde divers dossiers de disparitions, d'affaires criminelles et de litiges sociaux, ayant récemment suivi la localisation d'une adolescente portée disparue à Ankara ainsi que des affaires d'escroquerie et de décès suspects, tout en proposant également des retransmissions sportives."
+      }
+    },
+    {
+      "term": "cuba news",
+      "countries": [
+        "IN"
+      ],
+      "category": "world",
+      "news": "https://www.ndtv.com/world-news/us-cuba-tensions-live-updates-us-president-donald-trump-launches-strike-on-cuba-trump-claims-missile-programme-destroyed-12520615",
+      "why": {
+        "ar": "أعلنت الولايات المتحدة تنفيذ ضربة دقيقة استهدفت منشآت عسكرية وبحرية في العاصمة الكوبية هافانا.",
+        "en": "The United States announced a precision military strike targeting military and naval facilities in the Cuban capital of Havana.",
+        "fr": "Les États-Unis ont annoncé une frappe militaire de précision ciblant des installations militaires et navales dans la capitale cubaine, La Havane."
+      },
+      "summary": {
+        "ar": "تصدرت الأخبار المتعلقة بكوبا العناوين الدولية بعد إعلان الرئيس الأمريكي دونالد ترامب تنفيذ قوات بلاده ضربة عسكرية دقيقة استهدفت منشأة عسكرية وحوضاً لبناء السفن في ميناء هافانا. وذكرت المصادر الأمريكية أن العملية جاءت بهدف تحييد برامج عسكرية لتطوير طائرات مسيّرة وصواريخ هجومية تشكل تهديداً للأمن الأمريكي وممرات الملاحة في المنطقة. وأكدت الإدارة الأمريكية تدمير المواقع المستهدفة بالكامل مع توجيه إنذارات مشددة لحكومة هافانا ضد أي محاولات للرد.",
+        "en": "International news focused heavily on developments in Cuba after US President Donald Trump announced that American forces executed a precision strike against a military facility and a naval shipyard in the port of Havana. According to US reports, the military operation was designed to neutralize advanced offensive drone and missile programs that posed a direct threat to American territory and shipping lanes. The administration confirmed that all intended weapons targets were successfully eliminated while issuing stern warnings against retaliation.",
+        "fr": "L'actualité mondiale s'est concentrée sur Cuba après l'annonce par le président américain Donald Trump d'une frappe militaire de précision menée par les forces des États-Unis contre une installation militaire et un chantier naval à La Havane. Selon les rapports américains, l'opération visait à neutraliser des programmes de développement de drones et de missiles offensifs jugés menaçants pour la sécurité américaine. L'administration a confirmé la destruction des cibles tout en avertissant le gouvernement cubain contre toute riposte."
+      }
+    },
+    {
+      "term": "abd küba",
       "countries": [
         "TR"
       ],
       "category": "world",
-      "news": "https://www.haberler.com/haber/vanda-deprem-mi-oldu-son-dakika-28-aralik-20567510-haberi/",
+      "news": "https://www.sozcu.com.tr/trump-duyurdu-abd-kuba-ya-saldirdi-p394275",
       "why": {
-        "ar": "ضرب زلزال بقوة 4.4 درجات على مقياس ريختر قضاء مرادية بولاية فان التركية مخلفاً حالة من الهلع بين السكان.",
-        "en": "An earthquake measuring 4.4 magnitude struck the Muradiye district of Van province in Turkey, causing brief panic among residents.",
-        "fr": "Un tremblement de terre de magnitude 4,4 a frappé le district de Muradiye dans la province de Van en Turquie, provoquant une brève panique parmi les habitants."
+        "ar": "أعلن الرئيس الأمريكي ترامب عن هجوم عسكري ناجح استهدف مواقع ومنشآت عسكرية في كوبا.",
+        "en": "US President Trump announced a successful military attack targeting military facilities and a naval shipyard in Cuba.",
+        "fr": "Le président américain Trump a annoncé une attaque militaire réussie ciblant des installations militaires à Cuba."
+      },
+      "summary": {
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب عبر منصة التواصل الاجتماعي أن القوات المسلحة الأمريكية وقوات القيادة الجنوبية نفذت هجماً عسكرياً ناجحاً ضد كوبا. استهدفت العملية مستودعات ومنشآت عسكرية وبحرية في العاصمة هافانا كانت تُستخدم لإنشاء واختبار طائرات بدون طيار هجومية وصواريخ بحرية وجوية. وأوضحت المصادر أن الضربة نُفذت من خارج المجال الجوي الكوبي، وسط تقارير محلية عن سماع دوي صفارات الإنذار والانفجارات في المدينة وتحذيرات أمريكية متواصلة.",
+        "en": "US President Donald Trump announced via social media that the US Armed Forces and Southern Command conducted a successful military operation against Cuba. The strike targeted military depots and facilities in Havana utilized for building and testing offensive drones and missiles. Reports indicated that the strikes were launched from positions outside Cuban airspace, prompting local reports of air raid sirens and explosions in the capital alongside strict warnings from Washington regarding future security measures.",
+        "fr": "Le président américain Donald Trump a annoncé via les réseaux sociaux que les forces armées des États-Unis ont mené une attaque militaire réussie contre Cuba. L'opération a visé des entrepôts et des infrastructures navales à La Havane utilisés pour la fabrication de drones et de missiles offensifs. Les frappes ont été menées depuis l'extérieur de l'espace aérien cubain, tandis que des témoins ont rapporté des sons de sirènes et d'explosions dans la capitale, sur fond d'avertissements répétés de Washington."
+      }
+    },
+    {
+      "term": "tom blundell",
+      "countries": [
+        "SA"
+      ],
+      "category": "sports",
+      "news": "https://www.theguardian.com/sport/2026/dec/28/australia-new-zealand-third-test-boxing-day-three-report",
+      "why": {
+        "ar": "سجل اللاعب توم بلونديل قرناً من الرمات ليضع منتخب نيوزيلندا في موقع القيادة أمام أستراليا.",
+        "en": "Wicketkeeper-batter Tom Blundell scored a century to put New Zealand in a commanding position against Australia.",
+        "fr": "Le Néo-Zélandais Tom Blundell a inscrit un siècle pour placer son équipe en position favorable face à l'Australie."
+      },
+      "summary": {
+        "ar": "قاد اللاعب توم بلونديل منتخب نيوزيلندا للسيطرة على مجريات اللعب في مباراته الكبرى أمام منتخب أستراليا ضمن اختبارات الكريكيت وسط درجات حرارة مرتفعة. فقد تمكن بلونديل من تسجيل قرن متميز من النقاط (سنشري) مدعوماً بأداء قوي من زميله ميتشل، مما مكن الفريق النيوزيلندي من انتزاع الصدارة ووضع ضغوط كبيرة على الفريق الأسترالي الذي عانى من الإرهاق الشديد تحت أشعة الشمس.",
+        "en": "Tom Blundell anchored New Zealand's innings with a resilient century, putting his team in a commanding position against a tiring Australia side during a Test match played in sweltering heat. Partnering effectively with Mitchell, Blundell's crucial knock helped New Zealand secure a valuable lead and placed the Australian bowling attack under intense pressure as fatigue set in across the field.",
+        "fr": "Le Néo-Zélandais Tom Blundell a réalisé un siècle remarquable pour placer sa sélection en position de force face à l'Australie lors d'un match de test-cricket disputé sous une forte chaleur. Épaulé par Mitchell, Blundell a permis à la Nouvelle-Zélande de prendre l'avantage et de mettre sous pression une équipe australienne visiblement fatiguée par les conditions climatiques."
+      }
+    },
+    {
+      "term": "كامل الوزير",
+      "countries": [
+        "EG"
+      ],
+      "category": "world",
+      "news": "https://www.almasryalyoum.com/news/details/4450466",
+      "why": {
+        "ar": "شهدت أروقة النواب في مصر مشادة كلامية بين الفريق كامل الوزير وأحد النواب حول خدمات قطاع النقل.",
+        "en": "A verbal altercation occurred in Egypt between Transport Minister Kamel Al-Wazir and a parliament member regarding transportation services.",
+        "fr": "Un échange verbal a opposé en Égypte le ministre des Transports Kamel Al-Wazir et un député au sujet des services de transport."
+      },
+      "summary": {
+        "ar": "شهدت الحياة السياسية في مصر أزمة إثر مشادة كلامية وقعت بين الفريق كامل الوزير، المسؤول الحكومي البارز، وأحد أعضاء مجلس النواب عن محافظة قنا. تركز الخلاف حول مناقشة بعض الخدمات البرلمانية والطلبات المحلية المرتبطة بدائرة النائب، مما أثار تفاعلاً واسعاً وجدلاً في وسائل الإعلام وعبر الظهور التلفزيوني للنائب للحديث عن تفاصيل الواقعة. وفي سياق منفصل، واصل الوزير جولاته التفقدية لمتابعة مشروعات القطار الكهربائي السريع بين المحافظات.",
+        "en": "Political discourse in Egypt drew attention following a verbal altercation between high-ranking government official Kamel Al-Wazir and a member of parliament representing Qena Governorate. The dispute arose during discussions concerning parliamentary inquiries and local constituency services, sparking widespread media coverage and follow-up television appearances by the lawmaker to detail the incident. Separately, Al-Wazir continued his official field inspections overseeing ongoing developments for the high-speed electric train project connecting various provinces.",
+        "fr": "La scène politique égyptienne a été marquée par un échange verbal tendu entre le ministre des Transports Kamel Al-Wazir et un député de la province de Qena lors de discussions parlementaires relatives aux services locaux. Cet accrochage a suscité une large couverture médiatique et des interventions télévisées du député pour relater l'incident. Par ailleurs, le ministre a poursuivi ses tournées d'inspection sur le terrain pour superviser l'avancement des projets de train électrique à grande vitesse."
       }
     },
     {
@@ -186,50 +311,34 @@
         "CA"
       ],
       "category": "world",
-      "news": "https://www.msn.com/en-us/news/other/seven-people-transported-to-hospital-after-shooting-at-a-sikh-temple-in-california-authorities-say/ar-AA2kr0GR",
+      "news": "https://www.yahoo.com/news/us/articles/multiple-hospitalized-shooting-california-sikh-034531309.html",
       "why": {
-        "ar": "أصيب ستة أشخاص بجروح جراء إطلاق نار استهدف معبداً سيخياً في مقاطعة سان خواكين بولاية كاليفورنيا الأميركية.",
-        "en": "Six people were injured and hospitalized following a targeted shooting at a Sikh temple in San Joaquin County, California.",
-        "fr": "Six personnes ont été blessées et hospitalisées à la suite d'une fusillade ciblée dans un temple sikh du comté de San Joaquin en Californie."
+        "ar": "أصيب ستة أشخاص بجروح إثر حادث إطلاق نار في معبد سيخي بولاية كاليفورنيا الأمريكية.",
+        "en": "Six people were hospitalized after a shooting incident at a Sikh temple in Northern California, leading to one detention.",
+        "fr": "Six personnes ont été hospitalisées à la suite d'une fusillade dans un temple sikh du nord de la Californie, menant à une interpellation."
+      },
+      "summary": {
+        "ar": "تعرض ستة أشخاص للإصابة ونُقلوا إلى المستشفيات لتلقي العلاج إثر وقوع حادث إطلاق نار داخل معبد سيخي في شمال ولاية كاليفورنيا الأمريكية. وقع الحادث في معبد بمدينة فرينش كامب التابعة لمقاطعة سان خواكين، حيث هرعت قوات الشرطة ومجابهة الطوارئ إلى الموقع فور تلقي البلاغات. وألقت السلطات الأمنية القبض على شخص وتحقق في صلته بالحادث، مؤكدة في تصريحات أولية أن الهجوم يبدو حادثاً مستهدفاً ومحدوداً وأنه لا يوجد تهديد قائم للعامة.",
+        "en": "At least six individuals sustained injuries and were transported to local hospitals following a shooting incident at a Sikh temple in Northern California. The event occurred at Gurdwara Sri Guru Hargobind Sahib ji in the French Camp area of San Joaquin County, prompting a rapid response from local law enforcement and emergency services. Authorities detained one individual as investigations continue to determine their involvement, while police officials assured the public that the incident appears to be isolated and poses no ongoing threat to the community.",
+        "fr": "Six personnes ont été blessées et hospitalisées à la suite d'une fusillade survenue dans un temple sikh du nord de la Californie. L'incident s'est produit dans un lieu de culte de la région de French Camp, dans le comté de San Joaquin, entraînant le déploiement rapide des forces de l'ordre et des services de secours. Les autorités ont interpellé une personne et enquêtent sur son implication, tout en qualifiant l'événement d'incident isolé ne représentant pas de menace actuelle pour la population."
       }
     },
     {
-      "term": "sorteio lotofácil hoje",
+      "term": "قانون",
       "countries": [
-        "BR"
+        "EG"
       ],
-      "category": "culture",
-      "news": "https://g1.globo.com/loterias/lotofacil/noticia/2026/12/27/lotofacil-hoje-resultado-do-concurso-3864-e-numeros-sorteados.ghtml",
+      "category": "world",
+      "news": "https://www.delgarm.com/ddozqnk.a399419",
       "why": {
-        "ar": "أُجري سحب مسابقة لوتوفاسيل البرازيلية برقم 3864 وتم الإعلان عن الأرقام الفائزة في السحب.",
-        "en": "The numbers for draw 3864 of the Brazilian Lotofácil lottery were officially drawn and announced.",
-        "fr": "Les numéros du tirage 3864 de la loterie brésilienne Lotofácil ont été officiellement tirés et annoncés."
-      }
-    },
-    {
-      "term": "yaxel lendeborg",
-      "countries": [
-        "BR"
-      ],
-      "category": "sports",
-      "news": "https://www.hoop78.com/artigos/as_10_maiores_atuacoes_do_warriors_na_temporada_2026_27",
-      "why": {
-        "ar": "سجل اللاعب الكلوني ياكسل لينديبورغ أداءً بارزاً قاد به فريق غولدن ستايت ووريرز لفوز مثير بنتيجة 105-104 على مينيسوتا تيمبرولفز.",
-        "en": "Rookie Yaxel Lendeborg delivered a standout performance to lead the Golden State Warriors to a 105-104 victory over the Minnesota Timberwolves.",
-        "fr": "Le rookie Yaxel Lendeborg a réalisé une performance remarquable pour mener les Golden State Warriors à une victoire 105-104 contre les Minnesota Timberwolves."
-      }
-    },
-    {
-      "term": "يوسف السفري",
-      "countries": [
-        "MA"
-      ],
-      "category": "sports",
-      "news": "https://marrakech7.com/0-770/",
-      "why": {
-        "ar": "قدم مدرب الكوكب المراكشي يوسف السفري استقالته الرسمية من تدريب الفريق على خلفية تعرضه لإساءات لفظية عقب مواجهة الفتح الرياضي.",
-        "en": "Youssef Safri officially resigned as head coach of Kawkab Marrakech following verbal abuse by fans after a match against FUS Rabat.",
-        "fr": "Youssef Safri a officiellement démissionné de son poste d'entraîneur du Kawkab Marrakech à la suite d'insultes proférées par des supporters après un match contre le FUS de Rabat."
+        "ar": "شهدت إيران وجهات حكومية أخرى تطبيق قوانين جديدة لتنظيم معاملات العقارات والتوثيق الرسمي.",
+        "en": "New legislation and regulations have been implemented regarding the mandatory official registration of real estate transactions.",
+        "fr": "De nouvelles lois et réglementations ont été mises en œuvre concernant l'enregistrement officiel obligatoire des transactions immobilières."
+      },
+      "summary": {
+        "ar": "شهد قطاع العقارات والتشريعات اهتماماً واسعاً بتطبيق قانون إلزام التسجيل الرسمي لمعاملات الأموال غير المنقولة. يهدف هذا التشريع المعتمد في إيران إلى وضع حد للعقود العرفية ومقاولات البيع اليدوية التي كانت سبباً رئيسياً للنزاعات القانونية وتعدد عمليات بيع العقار الواحد لعدة أطراف. وتعمل المحافظات والجهات المختصة على نشر ثقافة التوثيق الإلكتروني والرسمي لزيادة الشفافية وحماية حقوق الأفراد والمالكين، في حين تواكبها تشريعات أخرى في دول المنطقة.",
+        "en": "The real estate sector and legal frameworks received significant attention regarding the enforcement of laws mandating the official registration of immovable property transactions. Implemented to curb traditional hand-written agreements and informal contracts that frequently led to ownership disputes and fraudulent multi-sales, the legislation aims to transition property dealings toward secure electronic and official registry systems. Local authorities across various regions have reported high compliance and success in implementing these regulatory standards.",
+        "fr": "Le secteur immobilier et les cadres juridiques ont fait l'objet d'une attention accrue suite à l'application de lois rendant obligatoire l'enregistrement officiel des transactions de biens immobiliers. Cette législation vise à éliminer les contrats sous seing privé et les accords informels qui étaient souvent la source de litiges de propriété et de ventes multiples. Les autorités locales œuvrent à généraliser l'enregistrement électronique pour accroître la sécurité juridique et la transparence des transactions."
       }
     }
   ]
