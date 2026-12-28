@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-28-mistral-ai-cyberattack-workspaces",
+  "date": "2026-12-28",
+  "published": "2026-12-28T02:23:54.896Z",
+  "updated": "2026-12-28T02:23:54.896Z",
+  "title": "شركة ميسترال للذكاء الاصطناعي تؤكد تعرضها لاختراق سيبراني يطال مساحات عمل مؤقتة",
+  "description": "أقرت شركة \"ميسترال إي آي\" الفرنسية بوقوع اختراق سيبراني في أوائل نوفمبر طال عدداً محدوداً من مساحات العمل المؤقتة الخاصة بمساعدها الذكي، بينما لم تتمكن الشركة من الجزم بما إذا كانت البيانات قد سُرقت أم لا.",
+  "tags": [
+    "ميسترال إي آي",
+    "أمن سيبراني",
+    "ذكاء اصطناعي",
+    "اختراق",
+    "فرنسا"
+  ],
+  "category": "tech",
+  "body": "## الخلفية والأحداث\n\nأعلنت شركة \"ميسترال إي آي\" (Mistral AI) الفرنسية أنها تعرضت لحادث أمني سيبراني، تمثل في وصول طرف ثالث غير مرخص إلى عدد محدود من مساحات العمل المؤقتة المرتبطة بمساعدها الذكي المعروف سابقاً باسم \"لو شات\" (Le Chat) وحاليا باسم \"فايب\" (Vibe). وبحسب ما نقلته وكالة \"فرانس إنفو\" (France Info) ومنصات متخصصة مثل \"فوكس إنفوس\" (Fuites Infos) و\"فرنش بريتشز\" (FrenchBreaches)، فإن الاختراق استهدف بيئات عمل معزولة تُعرف بـ (sandboxes) والتي جرى إنشاؤها يومي 3 و4 نوفمبر الماضي وظلت نشطة وقت الهجوم.\n\nوأوضحت التقارير، بناءً على إشعارات أرسلتها الشركة للعملاء بتاريخ 24 ديسمبر، أن هذه المساحات تمثل نسبة طفيفة للغاية من البنية التحتية للشركة. ولم تتمكن ميسترال من تأكيد النطاق الدقيق للبيانات التي ربما اطلع عليها المهاجمون، مشيرة إلى أن البيانات التي شاركها المستخدمون مع المساعد بعد الرابع من نوفمبر لم تتأثر.\n\n## تفاصيل البيانات المحتمل تعرضها للخطر\n\nبحسب ما ورد في تقارير \"أكتو إي آي\" (Actu IA) و\"ليبنانوز\" (Libnanews)، تتيح بيئات (sandbox) لمساعدات البرمجة إنجاز مهام معقدة نيابة عن المستخدمين. وقد شملت المحتويات المحتمل وصول الطرف الثالث إليها شيفرات برمجية من مستودعات \"غيتهاب\" (GitHub)، وملفات مرفوعة، إضافة إلى تاريخ الجلسات والمحتوى النصي وبيانات الاعتماد التقنية مثل الرموز السرية.\n\nورغم تأكيد ميسترال أنها نجحت في احتواء الوصول غير المأذون في غضون ساعات قليلة، إلا أن الشركة لم تقدم تأكيداً قاطعاً حول ما إذا كانت البيانات قد جرى نسخها أو سرقتها فعلياً. كما أشارت تقارير إعلامية مثل \"إنفو ماروك\" (InfoMaroc) إلى وجود سوابق أو ادعاءات سابقة تتعلق بأمن الشركة تعود لشهور مضت، بينما يظل العدد الإجمالي للحسابات المتضررة وهويات المهاجمين مجهولين للعموم.\n\n## التوقيت وردود الفعل والتوصيات الأمنية\n\nأثار التبليغ المتأخر تساؤلات نقدية؛ إذ مر نحو خمسين يوماً بين تاريخ وقوع الاختراق في أوائل نوفمبر وتاريخ إرسال البريد التنبيهي في 24 ديسمبر، دون إعلان رسمي للشركة عن تاريخ اكتشافها الفعلي للثغرة، وهو ما يتقاطع مع متطلبات تنظيمية صارمة مثل اللائحة العامة لحماية البيانات (RGPD) في أوروبا بحسب \"أكتو إي آي\".\n\nوفي ظل هذه المعطيات، دعت المنصات الإخبارية مثل \"آيفونوت\" (iPhonote) و\"هacked.com\" المستخدمين الذين تلقوا إشعارات رسمية إلى اتخاذ خطوات وقائية عاجلة تشمل إبطال واستبدال أي كلمات مرور أو مفاتيح وصول (مثل رموز GitHub API) تم وضعها داخل تلك المساحات المؤقتة، مع مراقبة الحسابات بدقة رصدًا لأي نشاط غير معتاد.",
+  "sources": [
+    {
+      "title": "Mistral warns Vibe users that an intruder may have seen code and credentials",
+      "url": "https://hacked.com/news/mistral-vibe-sandbox-access-notification/",
+      "publisher": "Hacked.com"
+    },
+    {
+      "title": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+      "publisher": "France Info"
+    },
+    {
+      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "publisher": "Actu IA"
+    },
+    {
+      "title": "Cyberattaque : Mistral AI confirme un accès non autorisé à des environnements Vibe",
+      "url": "https://libnanews.com/cyberattaque-mistral-ai-confirme-un-acces-non-autorise-a-des-environnements-vibe/",
+      "publisher": "Libnanews"
+    },
+    {
+      "title": "Une cyberattaque touche les utilisateurs de Mistral AI",
+      "url": "https://www.infomaroc.net/une-cyberattaque-touche-les-utilisateurs-de-mistral-ai/",
+      "publisher": "InfoMaroc"
+    },
+    {
+      "title": "Mistral AI : des espaces de travail Vibe piratés, changez vos clés",
+      "url": "https://www.iphonote.com/actu/391944/mistral-ai-vibe-intrusion-donnees",
+      "publisher": "iPhonote"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Mistral AI confirms a cyberattack with unauthorized intrusions into several of its workspaces",
+  "photo_checked": "2026-12-28T02:23:54.964Z",
+  "kind": "story",
+  "summary": "أقرت شركة \"ميسترال إي آي\" الفرنسية بوقوع اختراق سيبراني في أوائل نوفمبر طال عدداً محدوداً من مساحات العمل المؤقتة الخاصة بمساعدها الذكي، بينما لم تتمكن الشركة من الجزم بما إذا كانت البيانات قد سُرقت أم لا.",
+  "key_points": [
+    "تأكيد شركة ميسترال إي آي وقوع تداخل غير مأذون في مساحات عمل مؤقتة تُعرف باسم الـ (sandbox) خلال يومي 3 و4 نوفمبر.",
+    "الشركة أرسلت تنبيهات للعملاء المتضررين في 24 ديسمبر الماضي، مؤكدة احتواء الاختراق خلال ساعات وإيقاف البيئات المتضررة.",
+    "احتمالية تعرض معلومات تشمل شيفرات برمجية وملفات ومحتوى جلسات وسجلات لاعتبارات سرية للخطر دون إثبات عملية سرقة فعلية حتى الآن.",
+    "دعوات للمستخدمين المتضررين بمراجعة حساباتهم وتغيير رموز الاعتماد ومفاتيح الربط مثل رموز غيتهاب كجراءٍ احترازي."
+  ],
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/0cc712076ce3ce.webp",
+    "wide": "assets/photos/0cc712076ce3ce-wd8f4.webp",
+    "name": {
+      "ar": "صورة أرشيفية لخوادم حاسوبية في مركز بيانات.",
+      "en": "File photo of server racks in a data center.",
+      "fr": "Photo d'archives de baies de serveurs dans un centre de données."
+    },
+    "title": "NOIRLab HQ Server Racks (6V6A0402-CC).jpg",
+    "author": "NOIRLab/NSF/AURA/T. Slovinský",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:NOIRLab_HQ_Server_Racks_(6V6A0402-CC).jpg",
+    "year": 2022
+  },
+  "image": "assets/photos/0cc712076ce3ce-wd8f4.webp"
+}

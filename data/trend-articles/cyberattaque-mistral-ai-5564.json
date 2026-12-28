@@ -1,0 +1,85 @@
+{
+  "slug": "cyberattaque-mistral-ai-5564",
+  "term": "cyberattaque mistral ai",
+  "date": "2026-12-28T02:23:04.027Z",
+  "updated": "2026-12-28T02:23:04.027Z",
+  "category": "tech",
+  "countries": [
+    "FR"
+  ],
+  "why": {
+    "ar": "أكدت شركة ميسترال إيه آي الفرنسية للذكاء الاصطناعي تعرضها لهجوم سيبراني استهدف بعض مساحات العمل.",
+    "en": "French artificial intelligence company Mistral AI confirmed it suffered a cyberattack compromising specific sandbox work environments.",
+    "fr": "L'entreprise française d'intelligence artificielle Mistral AI a confirmé avoir été victime d'une cyberattaque ciblant certains de ses espaces de travail."
+  },
+  "summary": {
+    "ar": "أعلنت شركة ميسترال إيه آي الفرنسية الرائدة في مجال الذكاء الاصطناعي أنها تعرضت لحادث أمني تمثل في هجوم سيبراني وقع خلال شهر نوفمبر الماضي. وأوضحت الشركة أن الاختراق اقتصر حصرياً على مساحات العمل التجريبية المعروفة باسم الـ«ساندبوكس» والتي تمثل جزءاً ضئيلاً جداً من بنيتها التحتية الكلية. وأكدت الإدارة أنها تمكنت من احتواء الوصول غير المبرر خلال ساعات معدودة، وإبطال بيانات الاعتماد المسروقة، مع إخطار كافة العملاء المتضررين عبر البريد الإلكتروني.",
+    "en": "French artificial intelligence pioneer Mistral AI announced that it fell victim to a cyberattack in November, which resulted in unauthorized intrusions into specific sandbox work environments. The company clarified that the incident impacted only a minor fraction of its overall infrastructure used for specialized internal testing. Mistral AI assured users that the unauthorized third-party access was contained within hours, compromised system credentials were revoked, and all affected clients were directly notified via email regarding the security breach.",
+    "fr": "L'entreprise française d'intelligence artificielle Mistral AI a révélé avoir subi une cyberattaque au cours du mois de novembre, entraînant des intrusions dans certains de ses environnements de travail dits « sandbox ». La société a précisé que cet incident de sécurité ne concernait qu'une part mineure de son infrastructure globale. La direction a indiqué que l'accès non autorisé avait été contenu en quelques heures, que les identifiants compromis avaient été révoqués et que l'ensemble des clients concernés avait été prévenu par courrier électronique."
+  },
+  "title": {
+    "ar": "شركة ميسترال للذكاء الاصطناعي تؤكد تعرضها لهجوم سيبراني في نوفمبر",
+    "en": "Mistral AI Confirms November Cyberattack Affecting Sandbox Environments",
+    "fr": "Mistral AI confirme avoir subi une cyberattaque en novembre touchant des environnements sandbox"
+  },
+  "description": {
+    "ar": "أكدت شركة الذكاء الاصطناعي الفرنسية ميسترال تعرضها لحادث أمني في نوفمبر الماضي أثر على بيئات عمل مؤقتة، مؤكدة احتواء الاختراق.",
+    "en": "French artificial intelligence company Mistral AI has confirmed it suffered a security incident in November compromising specific sandbox work environments.",
+    "fr": "La société française d'intelligence artificielle Mistral AI a confirmé avoir subi un incident de sécurité en novembre compromettant des environnements de travail."
+  },
+  "key_points": {
+    "ar": [
+      "تعرضت شركة ميسترال الفرنسية لهجوم سيبراني في نوفمبر الماضي.",
+      "استهدف الاختراق عدداً محدوداً من بيئات العمل المؤقتة المعروفة بالـ sandboxes لتطبيق Vibe.",
+      "أكدت الشركة احتواء الاختراق في غضون ساعات وإلغاء بيانات الاعتماد المخترقة.",
+      "لم تُعرف بعد الكمية الدقيقة للبيانات المسربة أو هوية الفاعل."
+    ],
+    "en": [
+      "French AI firm Mistral AI experienced a cyberattack in November.",
+      "The intrusion affected a limited number of Vibe sandbox work environments created on November 3 and 4.",
+      "Mistral stated the unauthorized access was contained within hours and compromised credentials were revoked.",
+      "The exact scope of potentially leaked data and the identity of the intruder remain unclear."
+    ],
+    "fr": [
+      "L'entreprise française Mistral AI a subi une cyberattaque en novembre dernier.",
+      "L'incident a touché un nombre limité d'espaces de travail temporaires Vibe créés les 3 et 4 novembre.",
+      "Mistral affirme que l'accès non autorisé a été contenu en quelques heures et les identifiants révoqués.",
+      "L'étendue exacte des données compromises et l'identité des auteurs restent inconnues."
+    ]
+  },
+  "body": {
+    "ar": "## تفاصيل الحادث الأمني\n\nأكدت شركة الذكاء الاصطناعي الفرنسية \"ميسترال\" (Mistral AI) أنها تعرضت لما وصفته بـ \"حادث أمني\" واختراق سيبراني في شهر نوفمبر الماضي، مما أثر على بيئات عمل مؤقتة تُعرف باسم \"البيئات المعزولة\" (sandboxes) مرتبطة بمساعد الذكاء الاصطناعي الخاص بها والمعروف باسم Vibe (والذي كان يُعرف سابقاً باسم Le Chat).\n\nوأوضحت الشركة أن الاختراق اقتصر على \"جزء ضئيل للغاية\" من بنيتها التحتية، وتحديداً المساحات التي كانت نشطة أثناء الهجوم والتي تم إنشاؤها يومي 3 و4 نوفمبر. وأرسلت الشركة إشعارات للعملاء المتضررين يوم 24 ديسمبر لتنبيههم بالواقعة وتزويدهم بالتوجيهات اللازمة.\n\n## الاحتواء والإجراءات المتخذة\n\nأكدت ميسترال أن الوصول غير القانوني من قِبل طرف ثالث تم احتواؤه في غضون ساعات قليلة. ومن جانبه، قامت الشركة بإلغاء واستبدال كافة بيانات الاعتماد وأنظمة الدخول التي تم المساس بها، بالإضافة إلى إيقاف تشغيل جميع بيئات العمل المعزولة المتضررة نهائياً.\n\nوفي إطار التحقيقات، أشارت الشركة إلى أنها فتحت تحقيقاً مستقلباً بالتعاون مع السلطات المعنية. ورغم ذلك، لا يزال الحجم الكامل للبيانات المحتمل تسريبها، وعدد الأفراد المتأثرين، ومصدر الاختراق الدقيق أموراً غير واضحة تماماً، حيث لم تستطع الشركة تحديد المستندات أو الأكواد التي تم نسخها بالضبط.\n\n## السياق والتداعيات\n\nتأتي هذه الحادثة في وقت تمر فيه قطاعات الذكاء الاصطناعي ومنصات المطورين بفترة حركة ملحوظة، تزامنت مع حوادث مشابهة أبلغت عنها شركات أمنية مثل Wiz تحت اسم \"بلاك أكتوبر\". ونصحت ميسترال المستخدمين المتضررين باتخاذ تدابير وقائية، تشمل مراجعة الأنشطة غير العادية، وإبطال أي مفاتيح تشفير أو كلمات مرور ربما سُجلت داخل تلك البيئات المؤقتة، خصوصاً تلك المتعلقة بروابط منصة GitHub لخدمات التطوير.\n\nوتُعد شركة ميسترال، بقيادة آرثر منش، إحدى أبرز الشركات الأوروبية الناشئة في مجال المنافسة الكبرى في قطاع الذكاء الاصطناعي، ولديها شراكات استراتيجية عديدة مع قطاعات حكومية وصناعية في فرنسا وأوروبا.",
+    "en": "## Details of the Security Incident\n\nFrench artificial intelligence company Mistral AI confirmed that it experienced a security incident and cyberattack in November, affecting temporary work environments known as sandboxes linked to its Vibe AI assistant (formerly known as Le Chat).\n\nThe company stated that the unauthorized access was restricted to a very small portion of its infrastructure, specifically affecting Vibe Code and Vibe Work workspaces that were active during the attack on November 3 and 4. Mistral sent notification emails to affected customers on December 24 to inform them of the situation.\n\n## Containment and Measures Taken\n\nAccording to Mistral, the unauthorized third-party intrusion was contained within a matter of hours. The company responded by revoking compromised system credentials, decommissioning all affected sandbox environments, and launching an independent investigation with relevant authorities.\n\nDespite these steps, the exact scale of potentially leaked data, the precise number of impacted individuals, and the source of the intrusion remain unclear. Mistral noted it cannot definitively confirm what data was present in each sandbox or what was specifically copied by the intruder.\n\n## Context and Recommendations\n\nThe intrusion occurred during a period marked by a series of security incidents across AI developer platforms. Mistral advised affected users as a precautionary measure to revoke and replace any sensitive credentials, passwords, or GitHub access tokens that may have been stored in the impacted sandboxes, and to monitor their accounts for unusual activity.\n\nLed by Arthur Mensch, Mistral AI remains a key European player striving to compete with dominant American and Chinese tech giants, maintaining strategic partnerships with both the French state and major industrial firms.",
+    "fr": "## Les détails de l'incident de sécurité\n\nLa société française d'intelligence artificielle Mistral AI a confirmé avoir subi un incident de sécurité et une cyberattaque au début du mois de novembre, touchant des espaces de travail temporaires appelés « sandboxes » (ou environnements isolés) liés à son assistant Vibe (anciennement appelé Le Chat).\n\nL'entreprise a précisé que cet accès non autorisé par un tiers a concerné une part très mineure de son infrastructure, se limitant à des environnements créés les 3 et 4 novembre et actifs pendant l'attaque. Des courriels de notification ont été envoyés aux clients concernés le 24 décembre.\n\n## Confinement et mesures prises\n\nMistral AI a indiqué que l'intrusion a été contenue en quelques heures. En réponse, la société a révoqué les identifiants système compromis, mis hors service l'ensemble des environnements sandbox touchés et ouvert une enquête indépendante avec les autorités compétentes.\n\nToutefois, l'étendue exacte des informations potentiellement compromises, le nombre d'utilisateurs touchés et l'origine de l'attaque demeurent incertains. L'entreprise a reconnu qu'elle n'était pas en mesure de préciser l'ensemble des données qui se trouvaient dans chaque espace au moment des faits ni ce qui a pu être copié.\n\n## Contexte et recommandations\n\nCet incident s'inscrit dans une période mouvementée pour les plateformes de développement d'IA. Par mesure de précaution, Mistral recommande aux utilisateurs concernés de remplacer les mots de passe, clés et jetons d'accès (notamment ceux liés à GitHub) qui auraient pu être stockés dans ces environnements temporaires, et de surveiller toute activité inhabituelle sur leurs comptes.\n\nDirigée par Arthur Mensch, Mistral AI s'impose comme un acteur européen de premier plan dans le secteur de l'intelligence artificielle, nouant divers partenariats stratégiques avec des acteurs publics et industriels."
+  },
+  "sources": [
+    {
+      "title": "Mistral AI Confirms November Cyberattack Affecting Vibe Sandboxes",
+      "url": "https://www.kucoin.com/news/flash/mistral-ai-confirms-november-cyberattack-affecting-vibe-sandboxes",
+      "publisher": "kucoin"
+    },
+    {
+      "title": "Cyberattaque : Mistral AI confirme un accès non autorisé à des environnements Vibe",
+      "url": "https://libnanews.com/cyberattaque-mistral-ai-confirme-un-acces-non-autorise-a-des-environnements-vibe/",
+      "publisher": "Libnanews"
+    },
+    {
+      "title": "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+      "url": "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+      "publisher": "Actu IA"
+    },
+    {
+      "title": "Mistral AI confirme avoir été victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+      "publisher": "France Info"
+    },
+    {
+      "title": "\"Incident de sécurité\" en novembre chez Mistral, qui a depuis renforcé sa plateforme",
+      "url": "https://www.france24.com/fr/info-en-continu/20261227-incident-de-s%C3%A9curit%C3%A9-en-novembre-chez-mistral-qui-a-depuis-renforc%C3%A9-sa-plateforme",
+      "publisher": "France 24"
+    }
+  ],
+  "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5U6wdRPP0nBNEPQa9grKHhKGPLL2uiDMny77eEhI--_q90spW2Kl5lhbefvA",
+  "news": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html",
+  "photo_checked": "2026-12-28T02:23:20.009Z"
+}
