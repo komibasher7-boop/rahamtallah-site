@@ -48,5 +48,25 @@
   ],
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
-  "topic": "Singapore authorities have initiated criminal proceedings against Megaspeed over illicit advanced chip transfers"
+  "topic": "Singapore authorities have initiated criminal proceedings against Megaspeed over illicit advanced chip transfers",
+  "photo_checked": "2026-12-29T18:07:14.407Z",
+  "photos": [
+    {
+      "file": "assets/photos/70554a63cea67e.webp",
+      "wide": "assets/photos/70554a63cea67e-wb147.webp",
+      "name": {
+        "en": "Jensen Huang",
+        "ar": "جنسن هوانغ",
+        "fr": "Jensen Huang"
+      },
+      "id": "Q305177",
+      "title": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
+      "author": "Anderseidesvik",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+      "year": 2026
+    }
+  ],
+  "image": "assets/photos/70554a63cea67e-wb147.webp"
 }
