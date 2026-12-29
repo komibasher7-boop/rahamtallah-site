@@ -1,222 +1,97 @@
 {
-  "updated": "2026-12-29T14:45:50.020Z",
+  "updated": "2026-12-29T15:06:21.513Z",
   "items": [
+    {
+      "term": "متحور",
+      "countries": [
+        "EG",
+        "DZ"
+      ],
+      "category": "health",
+      "news": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/29/%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D8%B9%D8%B1%D8%A7%D8%B6-%D9%85%D8%AA%D8%AD%D9%88%D8%B1-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D9%81%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%83%D8%AB%D8%B1-%D8%B9%D8%B1%D8%B6%D8%A9-%D9%84%D9%85%D8%B6%D8%A7%D8%B9%D9%81%D8%A7%D8%AA%D9%87",
+      "why": {
+        "ar": "كشفت وزارة الصحة المصرية عن تفاصيل أعراض متحور كورونا الجديد والفئات الأكثر عرضة لمضاعفاته الصحية.",
+        "en": "The Egyptian Ministry of Health revealed the symptoms of the new coronavirus variant and the groups most vulnerable to its complications.",
+        "fr": "Le ministère égyptien de la Santé a révélé les symptômes du nouveau variant du coronavirus et les groupes les plus vulnérables à ses complications."
+      },
+      "summary": {
+        "ar": "أعلنت وزارة الصحة والسكان في مصر عن تفاصيل أعراض متحور فيروس كورونا الجديد الذي ظهر مؤخراً، محددة الفئات الأكثر عرضة للإصابة والمضاعفات الخطيرة. يأتي هذا الإعلان في وقت تتزايد فيه التساؤلات والقلق بين المواطنين بشأن الإجراءات الوقائية الواجب اتخاذها للحد من انتشار الفيروس. وفي سياق متصل، شهدت دول أخرى مثل الجزائر دعوات متباينة بين مطالب بالإغلاق الاحترازي وأخرى تدعو للتهدئة وعدم الهلع نتيجة ظهور متحورات فيروسية جديدة. وتؤكد الجهات الصحية المحلية على ضرورة الالتزام بالإرشادات الوقائية وتلقي الجعات التنشيطية للوقاية من أي تصاعد محتمل في أعداد الإصابات.",
+        "en": "The Ministry of Health and Population in Egypt announced the details of the symptoms of the newly emerged coronavirus variant, identifying the groups most vulnerable to severe complications. This announcement comes at a time when questions and concerns are growing among citizens regarding the preventive measures needed to limit the spread of the virus. In a related context, other countries such as Algeria witnessed mixed calls between demands for precautionary closures and appeals for calm to avoid panic resulting from new viral variants. Local health authorities emphasize the importance of adhering to preventive guidelines and receiving booster doses to protect against any potential surge in infections.",
+        "fr": "Le ministère de la Santé et de la Population en Égypte a annoncé les détails des symptômes du nouveau variant du coronavirus récemment apparu, identifiant les groupes les plus vulnérables aux complications graves. Cette annonce intervient alors que les questions et les inquiétudes grandissent parmi les citoyens concernant les mesures préventives nécessaires pour limiter la propagation du virus. Dans un contexte connexe, d'autres pays comme l'Algérie ont connu des appels partagés entre des demandes de fermetures précautionneuses et des appels au calme pour éviter la panique face à de nouveaux variants viraux. Les autorités sanitaires locales soulignent la nécessité de respecter les consignes de prévention et de recevoir des doses de rappel pour se protéger contre toute recrudescence potentielle des infections."
+      }
+    },
     {
       "term": "grand theft auto vi",
       "countries": [
         "ES",
         "NG"
       ],
-      "category": "culture",
+      "category": "tech",
       "news": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
       "why": {
-        "ar": "رفع ممثل دعوى قضائية ضد شركة روكستار جيمز لاستخدام ملامحه وصوته في شخصية بوبي بلعبة جي تي إيه 6 دون موافقته.",
-        "en": "An actor is suing Rockstar Games, claiming his likeness and voice were used without permission for the character 'Boobie' in Grand Theft Auto VI.",
-        "fr": "Un acteur poursuit Rockstar Games en justice, affirmant que ses traits et sa voix ont été utilisés sans autorisation pour le personnage de 'Boobie' dans Grand Theft Auto VI."
+        "ar": "رفع ممثل أمريكي دعوى قضائية ضد شركة \"روكستار غيمز\" متهماً إياها باستخدام ملامحه في لعبة \"GTA 6\" دون إذن قانوني.",
+        "en": "An American actor has filed a lawsuit against Rockstar Games accusing them of using his likeness in 'GTA 6' without legal authorization.",
+        "fr": "Un acteur américain a intenté un procès à Rockstar Games l'accusant d'avoir utilisé son image dans 'GTA 6' sans autorisation légale."
       },
       "summary": {
-        "ar": "رفع الممثل جورج أنتوني ريتشاردسون دعوى قضائية أمام المحكمة في نيويورك ضد شركة الألعاب الشهيرة روكستار جيمز، متهماً إياها بانتهاك اتفاقهما واستخدام خصائصه الجسدية وتفاصيل وجهه وصوته في رسم شخصية 'بوبي' ضمن لعبة 'جاند ثيفت أوتو 6'. وأوضح ريتشاردسون أنه عمل مع الشركة منذ يونيو 2022 في أعمال التقاط الحركة والأداء الصوتي وتقاضى أجره عنها، إلا أن الشركة استغلت تفاصيل إضافية لتصميم الشخصية وفي المواد الترويجية دون تفويض قانوني أو تحديث رصيد مشاركته. من جانبها، نفت إدارة التcasting أي مسح بصري لشخصيته مؤكدة استخدام صوته فقط، بينما تأتي هذه القضية في وقت حققت فيه اللعبة نجاحاً هائلاً باعتصامات قياسية بلغت 3.79 مليار دولار في يومها الأول.",
-        "en": "Actor George Anthony Richardson has filed a lawsuit in New York against video game giant Rockstar Games, alleging breach of contract and unjust enrichment. Richardson claims that while he was hired in June 2022 for motion capture and voice work on 'Grand Theft Auto VI', the company used identifiable physical and facial characteristics for the character 'Boobie' beyond the agreed scope. Although he was paid for his performance, Richardson states that casting directors denied scanning his appearance and refused to update his credits. The lawsuit unfolds as 'GTA VI' continues to break records, achieving a staggering $3.79 billion in sales on its very first day.",
-        "fr": "L'acteur George Anthony Richardson a intenté une action en justice à New York contre l'éditeur de jeux vidéo Rockstar Games pour rupture de contrat et enrichissement sans cause. Richardson affirme qu'après avoir travaillé sur la capture de mouvement et les performances vocales pour 'Grand Theft Auto VI' à partir de juin 2022, la société a utilisé ses traits physiques et faciaux pour créer le personnage de 'Boobie' au-delà des limites de leur accord. Bien qu'il ait été rémunéré pour son travail, l'acteur soutient que la direction du casting a nié avoir scanné son apparence et a refusé de modifier ses crédits. Cette affaire survient alors que 'GTA VI' connaît un succès planétaire retentissant, enregistrant 3,79 milliards de dollars de ventes dès son premier jour."
+        "ar": "رفع الممثل جورج أنتوني ريتشاردسون دعوى قضائية في نيويورك ضد شركة الألعاب الشهيرة \"روكستار غيمز\"، متهماً إياها باستخدام ملامحه وخصائصه الجسدية والأدائية في شخصية \"بوبي\" الرئيسية ضمن لعبة \"غراند ثفت أوتو 6\". وأوضح الممثل أنه عمل مع الشركة في عروض الأداء الصوتي والحركي منذ يونيو 2022، ورغم تلقيه أجراً عن ذلك العمل، إلا أنه يدعي أن الشركة استغلت تفاصيل تتجاوز نطاق العقد المبرم بينهما واستخدمتها أيضاً في المواد الترويجية. من جانبها، نفت إدارة التعديل والكاستنغ أن يكون شكل الشخصية قد استوحى منه مؤكدة استخدام صوته فقط، بينما يطالب ريتشاردسون بتعويضات عن خرق العقد والإثراء بلا سبب. ويأتي هذا النزاع القانوني في وقت حققت فيه اللعبة نجاحاً هائلاً بإيرادات بلغت 3.79 مليار دولار في أول يوم مبيعات لها.",
+        "en": "Actor George Anthony Richardson filed a lawsuit in New York against the popular gaming company Rockstar Games, accusing them of using his facial, physical, and performance characteristics for the main character 'Boobie' in 'Grand Theft Auto VI'. The actor explained that he worked with the company on motion capture and voice performances starting in June 2022, and although he was paid for his work, he claims the company exploited details beyond the scope of their contract and used them in promotional materials. On the other hand, the casting management denied that the character's look was based on him, insisting only his voice was used, while Richardson is seeking damages for breach of contract and unjust enrichment. This legal dispute comes as the game achieved massive success, raking in $3.79 billion on its first day of sales.",
+        "fr": "L'acteur George Anthony Richardson a intenté une action en justice à New York contre la célèbre société de jeux vidéo Rockstar Games, l'accusant d'avoir utilisé ses caractéristiques faciales, physiques et de performance pour le personnage principal 'Boobie' dans 'Grand Theft Auto VI'. L'acteur a expliqué qu'il avait travaillé avec l'entreprise sur la capture de mouvement et les performances vocales à partir de juin 2022, et bien qu'il ait été payé pour son travail, il affirme que l'entreprise a exploité des détails au-delà de la portée de leur contrat et les a utilisés dans le matériel promotionnel. D'autre part, la direction du casting a nifé que l'apparence du personnage était basée sur lui, insistant sur le fait que seule sa voix avait été utilisée, tandis que Richardson réclame des dommages et intérêts pour rupture de contrat et enrichissement sans cause. Ce litige juridique intervient alors que le jeu a connu un succès fulgurant, récoltant 3,79 milliards de dollars dès son premier jour de vente."
       }
     },
     {
-      "term": "south africa",
+      "term": "blizzard",
       "countries": [
-        "NG",
+        "GB",
         "CA"
       ],
       "category": "world",
-      "news": "https://yen.com.gh/world/318196-south-africa-names-prohibited-items-passengers-flights/",
+      "news": "https://www.kcra.com/article/northern-california-storm-rain-wind-snow-december-2026/74803287",
       "why": {
-        "ar": "أعلنت جنوب إفريقيا حظر نقل 19 فئة من السلع ضمن الأمتعة المحمولة في مقصورات الطائرات على جميع الرحلات المغادرة من مطاراتها.",
-        "en": "South Africa has banned 19 categories of goods from aircraft cabins across all departing flights under newly published aviation safety guidelines.",
-        "fr": "L'Afrique du Sud a interdit 19 catégories de marchandises dans les cabines d'avion pour tous les vols au départ du pays, conformément à de nouvelles consignes de sécurité."
+        "ar": "تستعد شمال كاليفورنيا لمواجهة عاصفة شتوية عاتية تحمل أمطاراً غزيرة وثلوجاً كثيفة ورياحاً مدمرة.",
+        "en": "Northern California is preparing for a severe winter storm bringing heavy rain, deep snow, and destructive winds.",
+        "fr": "Le nord de la Californie se prépare à une violente tempête hivernale apportant des pluies torrentielles, d'importantes chutes de neige et des vents destructeurs."
       },
       "summary": {
-        "ar": "أصدرت السلطات في جنوب إفريقيا توجيهات طيران جديدة تتضمن حظر حمل 19 فئة من البضائع والمنتجات داخل مقصورات الطائرات على جميع الرحلات المغادرة من مطارات البلاد. وتغطي القيود الجديدة مجموعة واسعة من الأغراض التي قد تشكل خطراً على السلامة، بما في ذلك المقصات، ومفكات البراغي، والأدوات اليومية الحادة، إضافة إلى الأسلحة النارية وأجزائها ومختلف أنواع الأسلحة الهوائية والرشاشات. كما شملت القائمة المحدثة مسدسات الإشارات وأسلحة الصيد بالسهام والمقلاع وأجهزة الصعق الكهربائي ومواد متفجرة وكيميائية خطرة. وتأتي هذه الإجراءات التنظيمية بهدف تشديد المعايير الأمنية ومنع أي مخاطر محتملة تهدد سلامة الركاب وطواقم الطيران.",
-        "en": "South African aviation authorities have published updated security guidelines that bar 19 categories of items from aircraft cabins on all flights departing the country. The comprehensive restrictions target everyday tools like scissors and screwdrivers, alongside weapons, firearm parts, air guns, pellet guns, spear guns, catapults, and electronic shock devices. The regulations also reinforce existing limits on liquids and designate ten additional dangerous goods that are strictly prohibited on every flight. Aimed at safeguarding passengers and crew, the rules encompass any material, chemical, or explosive device capable of endangering flight safety.",
-        "fr": "Les autorités aéronautiques sud-africaines ont publié de nouvelles directives de sécurité interdisant 19 catégories d'articles dans les cabines pour tous les vols au départ du pays. Cette réglementation stricte cible les outils du quotidien tels que les ciseaux et les tournevis, ainsi que les armes à feu, leurs composants, les armes à air comprimé, les harpons, les lance-pierres et les dispositifs à choc électrique. Les règles précisent également les limites de transport de liquides et répertorient dix autres marchandises dangereuses bannies de tous les vols. L'objectif de ces mesures est de prévenir tout risque d'attentat ou d'accident en éliminant tout objet susceptible de compromettre la sécurité à bord."
+        "ar": "أعلنت السلطات في ولاية كاليفورنيا الأمريكية حالة الاستعداد القصوى لمواجهة عاصفة شتوية قوية متوقعة خلال الأسبوع الحالي، والتي قد تسبب أضراراً واسعة النطاق وانقطاعاً في التيار الكهربائي. وأصدرت هيئة الأرصاد تحذيرات من عواصف ثلوج قد تصل أثقالها إلى 11 قدماً في المرتفعات مع هبات رياح تبلغ سرعتها نحو 100 ميل في الساعة. وحشد حاكم الولاية غافين نيوسوم الموارد الحكومية للتعامل مع الظروف الخطيرة التي تشمل خطر الفيضانات، والرياح المدمرة، والظروف المعيشية وخطورة السفر التي تهدد الحياة. وتأتي هذه الإجراءات وسط توقعات بأن تشهد المنطقة أياما حرجة تستدعي التزام المواطنين بإرشادات السلامة والابتعاد عن الطرقات في المناطق الجبلية المتأثرة بسلسلة جبال سييرا.",
+        "en": "Authorities in California declared a state of high alert to prepare for a powerful winter storm expected this week, which could cause widespread damage and power outages. The weather service issued warnings for winter storms that could bring up to 11 feet of snow in the mountains along with wind gusts reaching up to 100 miles per hour. State Governor Gavin Newsom is mobilizing state resources to cope with dangerous conditions including the risk of flooding, damaging winds, and life-threatening travel conditions. These measures come amid expectations that the region will experience critical days requiring citizens to adhere to safety guidelines and stay off roads in mountain areas affected by the Sierra Nevada chain controls.",
+        "fr": "Les autorités de l'État américain de Californie ont déclaré un état d'alerte maximale pour se préparer à une puissante tempête hivernale attendue cette semaine, qui pourrait causer des dégâts considérables et des pannes de courant. Le service météorologique a émis des avertissements pour des tempêtes hivernales pouvant apporter jusqu'à 11 pieds de neige en montagne ainsi que des rafales de vent atteignant 100 miles par heure. Le gouverneur de l'État, Gavin Newsom, mobilise les ressources de l'État pour faire face à des conditions dangereuses, notamment le risque d'inondations, de vents destructeurs et de conditions de voyage menaçant la vie. Ces mesures interviennent alors que la région s'attend à traverser des jours critiques exigeant des citoyens qu'ils respectent les consignes de sécurité et évitent les routes dans les zones de montagne touchées par les contrôles de la chaîne de la Sierra."
       }
     },
     {
-      "term": "アベンジャーズ/ドゥームズデイ",
+      "term": "met office snow warnings scotland",
       "countries": [
-        "JP"
-      ],
-      "category": "culture",
-      "news": "https://news.yahoo.co.jp/articles/8cafc55cff486f446359367c77370f4f348edd87",
-      "why": {
-        "ar": "حقق فيلم أفيغرز: دومزداي رقماً قياسياً كأعلى إيرادات افتتاحية لفيلم أجنبي يُعرض يوم الجمعة في تاريخ السينما.",
-        "en": "The blockbuster 'Avengers: Doomsday' has broken box office records by achieving the highest opening day gross ever recorded for a Friday release in Japan.",
-        "fr": "Le film 'Avengers: Doomsday' a battu des records au box-office en réalisant la plus haute recette de premier jour pour une sortie un vendredi."
-      },
-      "summary": {
-        "ar": "سجل فيلم التجمعات الخارقة المنتظر 'أفيغرز: دومزداي' بداية تاريخية في شباك التذاكر، محققاً أعلى افتتاحية ليوم الجمعة لفيلم أجنبي على الإطلاق. ويشكل هذا العمل العودة الأولى لسلسلة 'أفيغرز' منذ سبع سنوات، ويحظى بترقب واسع لعودة الممثل روبرت داوني جونيور إلى عالم السينما ولكن هذه المرة بدور الشرير الرئيسي الجديد 'دكتور دوم'. وفي ظل الاحتفالات بهذا النجاح الكبير، تداولت وسائل الإعلام تقارير تفصيلية عن الأجور الفلكية التي تقاضاها نجوم الطاقم عبر تاريخ السلسلة الطويل. وتشير التقديرات إلى أن روبرت داوني جونيور سيحصل على أجر يصل إلى 100 مليون دولار مقابل دوره في هذا الفيلم والعمل القادم، بينما يحصد زملاؤه مثل كريس إيفانز وتوم هولاند أجوراً ضخمة تتناسب مع حجم النجاح العالمي للملحمة.",
-        "en": "The highly anticipated superhero ensemble film 'Avengers: Doomsday' made a historic debut, recording the highest opening-day box office gross ever for a Friday foreign film release. Marking the return of the 'Avengers' franchise after a seven-year hiatus, the movie generates massive buzz largely due to the comeback of Iron Man star Robert Downey Jr., who returns in a villainous turn as Doctor Doom. Amidst the film's soaring success, industry reports have highlighted the astronomical salaries commanded by the franchise's top stars over the years. Reports indicate Downey Jr. secured a staggering $100 million deal across upcoming 'Avengers' projects, alongside multi-million dollar payouts for fellow leads Chris Evans and Tom Holland.",
-        "fr": "Le blockbuster super-héroïque 'Avengers: Doomsday' a réalisé un démarrage historique en battant le record de la plus haute recette pour un premier jour de sortie le vendredi pour un film étranger. Marquant le retour de la franchise 'Avengers' après sept ans d'absence, le long-métrage bénéficie d'une immense popularité, notamment grâce au retour de Robert Downey Jr., ancien interprète d'Iron Man, qui endosse cette fois le rôle du redoutable Dr. Doom. À l'occasion de ce succès retentissant, les médias ont mis en lumière les cachets astronomiques versés aux acteurs phares de la saga au fil des ans. Les estimations indiquent que Downey Jr. a signé un contrat de 100 millions de dollars pour ce film et sa suite, tandis que d'autres têtes d'affiche comme Chris Evans et Tom Holland perçoivent également des rémunérations colossales."
-      }
-    },
-    {
-      "term": "vol air france paris miami",
-      "countries": [
-        "FR"
+        "GB"
       ],
       "category": "world",
-      "news": "https://www.lalibre.be/international/europe/2026/12/29/menace-a-bord-dun-vol-air-france-paris-miami-un-important-dispositif-de-securite-deploye-a-larrivee-6UF5K324TBAQPFE4HLQD5TEHIY/",
+      "news": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo",
       "why": {
-        "ar": "استنفرت السلطات الأمنية الأمريكية مطار ميامي وفرضت طوقاً مشدداً بعد تلقي تهديدات تخص رحلة تابعة لشركة أير فرانس قادمة من باريس.",
-        "en": "U.S. authorities deployed heavy security and isolated an Air France flight from Paris at Miami International Airport following a security threat.",
-        "fr": "Les autorités américaines ont déployé un important dispositif de sécurité à l'aéroport de Miami après des menaces visant un vol Air France en provenance de Paris."
+        "ar": "أصدر مكتب الأرصاد الجوية البريطاني تحذيرات صفراء بشأن تساقط الثلوج والجليد في مناطق واسعة من إسكتلندا.",
+        "en": "The UK Met Office has issued yellow weather warnings for snow and ice across large areas of Scotland.",
+        "fr": "Le Met Office britannique a émis des avertissements jaunes concernant la neige et le verglas dans de nombreuses régions d'écosse."
       },
       "summary": {
-        "ar": "شهد مطار ميامي الدولي في ولاية فلوريدا الأمريكية حالة استنفار أمني واسعة إثر وصول رحلة تابعة لشركة الطيران الفرنسية 'أير فرانس' القادمة من مطار باريس شارل ديغول وسط تهديدات أمنية محتملة استهدفت الطائرة. وحسب مصادر مطلعة، واكبت مقاتلات حربية أمريكية طائرة الركاب حتى هبوطها بسلام في المطار، حيث جرى عزلها فوراً في منطقة بعيدة وأُغلقت إحدى المدارج كجراء احترازي. وتدخلت وحدات التدخل السريع 'سوات' التابعة للأمن الأمريكي لتأمين محيط الطائرة، قبل أن يتم إخلاء الركاب ونقلهم عبر الحافلات بعد إخضاعهم لتدقيق أمني شامل. وأكدت سلطات مقاطعة ميامي-ديد تلقي بلاغات حول تهديدات موجهة للرحلة، ليتم رفع حالة الإنذار لاحقاً دون تسجيل أي إصابات بين الركاب.",
-        "en": "Miami International Airport experienced a major security scare when an Air France flight arriving from Paris-Charles de Gaulle was met with a heavy security deployment following a potential threat. According to reports, U.S. fighter jets reportedly escorted the aircraft as it approached Florida airspace, hours after separate U.S. military strikes in the region. Upon landing, the plane was guided to an isolated area of the airfield while a runway was temporarily shut down. Specialized SWAT teams boarded and secured the vessel, safely transferring passengers to the terminal via buses after rigorous security checks. Miami-Dade county authorities confirmed the response was triggered by targeted threats against the flight, though the alert was eventually lifted with no injuries reported.",
-        "fr": "L'aéroport international de Miami a connu une forte tension après l'atterrissage sous haute surveillance d'un vol Air France en provenance de Paris-Charles-de-Gaulle, visé par une menace potentielle. Selon plusieurs sources, des chasseurs américains auraient escorté l'appareil jusqu'à son arrivée en Floride, dans un contexte régional déjà tendu. Une fois au sol, l'avion a été conduit vers une zone isolée et une piste a été fermée par mesure de précaution. Des unités spéciales du SWAT sont intervenue immédiatement pour escorter les passagers vers le terminal en bus après des contrôles d'identité rigoureux. Les autorités du comté de Miami-Dade ont confirmé la réception d'informations concernant une menace visant spécifiquement cet appareil, avant que l'alerte ne soit levée sans qu'aucun blessé ne soit déploré."
+        "ar": "أصدر مكتب الأرصاد الجوية في المملكة المتحدة تحذيرات باللون الأصفر تخص تساقط الثلوج وتكون الجليد في 19 منطقة بإسكتلندا تزامناً مع انخفاض حاد في درجات الحرارة خلال الأيام الأخيرة من العام. وبعد شهر ديسمبر الذي سجل درجات حرارة معتدلة نسبياً، تشهد البلاد تحولاً نحو طقس أكثر برودة وغير مستقر مع هطول أمطار غزيرة وثلوج وظروف سفر صعبة. ومن المتوقع أن تشهد عدة مواقع تساقطاً للثلوج بحلول عشية رأس السنة، بينما حذرت السلطات من مخاطر السواحل نتيجة الرياح القوية والأمواج العالية في بحر إيرلندا وغرب إسكتلندا.",
+        "en": "The UK Met Office issued yellow weather warnings for snow and ice affecting 19 areas in Scotland as temperatures plunge sharply during the final days of the year. Following a relatively mild December, the country is experiencing a shift toward colder and unsettled weather with heavy rain, snow, and difficult travel conditions. Snow is expected to fall in several locations by New Year's Eve, while authorities warned of coastal hazards due to strong gales and large waves around the Irish Sea and western Scotland.",
+        "fr": "Le Met Office britannique a émis des avertissements jaunes concernant la neige et le verglas touchant 19 zones en écosse alors que les températures chutent brutalement pendant les derniers jours de l'année. Après un mois de décembre relativement doux, le pays connaît une transition vers un temps plus froid et instable avec des pluies abondantes, de la neige et des conditions de voyage difficiles. De la neige est attendue dans plusieurs localités d'ici la veille du Nouvel An, tandis que les autorités ont mis en garde contre les dangers côtiers dus à des vents violents et de grosses vagues autour de la mer d'Irlande et de l'ouest de l'écosse."
       }
     },
     {
-      "term": "slovacchia",
-      "countries": [
-        "IT"
-      ],
-      "category": "world",
-      "news": "https://www.corriere.it/esteri/26_dicembre_29/putin-e-l-attacco-a-cuba-senza-preavviso-cosi-lo-zar-ha-lasciato-soli-i-vecchi-alleati-in-nome-della-chimica-con-trump-b5fb90f2-85d2-4936-adaf-c6ab6aaa9xlk.shtml",
-      "why": {
-        "ar": "التقى رئيس وزراء سلوفاكيا روبرت فيكو بالرئيس الروسي فلاديمير بوتين في موسكو لبحث إمدادات الغاز وسط تصاعد التوترات الدولية.",
-        "en": "Slovak Prime Minister Robert Fico met with Russian President Vladimir Putin in Moscow to discuss gas supplies amidst broader geopolitical tensions.",
-        "fr": "Le Premier ministre slovaque Robert Fico a rencontré le président russe Vladimir Putin à Moscou pour discuter des approvisionnements en gaz dans un contexte tendu."
-      },
-      "summary": {
-        "ar": "عقد الرئيس الروسي فلاديمير بوتين اجتماعاً في الكريملين مع رئيس الوزراء السلوفاكي روبرت فيكو، ركز على ملف إمدادات الغاز الطبيعي إلى سلوفاكيا. وجاء اللقاء في وقت تشتعل فيه الأوضاع الدبلوماسية إثر ضربات عسكرية أمريكية غير متوقعة استهدفت كوبا، الحليف التاريخي لموسكو، بينما التزمت القيادة الروسية الصمت نسبيًا لتفادي تأجيج المواجهة مع الإدارة الأمريكية والرئيس دونالد ترامب في ظل الارتباطات بملف الأزمة الأوكرانية. وأكد الكريملين أن المحادثات بين بوتين وفيكو تطرقت بوضوح إلى تأمين احتياجات الطاقة السلوفاكية وتعزيز التعاون الاقتصادي المشترك، في وقت تحاول فيه دول أوربية عدة تأمين استقرار إمداداتها الطاقوية بعيداً عن تقلبات الأزمات الجيوسياسية الراهنة.",
-        "en": "Russian President Vladimir Putin hosted Slovak Prime Minister Robert Fico at the Kremlin for talks centered primarily on securing natural gas supplies for Slovakia. The high-profile diplomatic encounter took place as Moscow navigated sudden international developments following unexpected U.S. military strikes against Cuba, a historic ally. While the Kremlin offered standard diplomatic expressions of solidarity with Havana, Putin focused economic and political discussions on bilateral energy cooperation with Fico, who stood out as a prominent European visitor in Moscow. Analysts note the delicate balancing act by the Russian leadership as they attempt to maintain dialogue with Washington while managing traditional alliances and European energy contracts.",
-        "fr": "Le président russe Vladimir Putin a reçu le Premier ministre slovaque Robert Fico au Kremlin pour des discussions axées sur les approvisionnements en gaz naturel de la Slovaquie. Cette rencontre diplomatique intervient dans un climat géopolitique lourd, marqué par des frappes américaines inattendues contre Cuba, allié historique de Moscou, face auxquelles le Kremlin a adopté une posture prudente pour préserver ses canaux de communication avec l'administration américaine. Le Kremlin a confirmé que l'entretien a permis d'aborder en détail les livraisons énergétiques et la coopération bilatérale avec la Slovaquie, soulignant l'importance pour Bratislava de garantir sa sécurité d'approvisionnement gazier au milieu des crises internationales."
-      }
-    },
-    {
-      "term": "flight",
-      "countries": [
-        "CA"
-      ],
-      "category": "world",
-      "news": "https://www.miamiherald.com/living/travel/article318757372.html",
-      "why": {
-        "ar": "أدت الغارات العسكرية الأمريكية في كوبا إلى إغلاق المجال الجوي وإلغاء رحلات جوية واسعة النطاق في مطار ميامي.",
-        "en": "U.S. military strikes targeting Cuba prompted the Federal Aviation Administration to shut down airspace, causing widespread flight cancellations in Miami.",
-        "fr": "Des frappes militaires américaines ciblant Cuba ont entraîné la fermeture de l'espace aérien et de nombreuses annulations de vols à l'aéroport de Miami."
-      },
-      "summary": {
-        "ar": "تسببت الضربة العسكرية التي نفذتها القوات الأمريكية ضد منشآت بحرية في كوبا بحالة من الفوضى الشديدة واضطرابات واسعة النطاق في حركة الطيران بمطار ميامي الدولي. وأصدرت إدارة الطيران الفيدرالية الأمريكية (FAA) حظراً فورياً يحظر بموجبه على شركات الطيران الوطنية والمركبات المسجلة في الولايات المتحدة التحليق فوق المجال الجوي الكوبي لدواعٍ أمنية مرتبطة بالنشاط العسكري الجاري. وأسفر القرار عن إلغاء العشرات من الرحلات الجوية القادمة والمغادرة بين الولايات المتحدة ووجهات رئيسية في كوبا مثل هافانا وهولغوين وكاماغوي، مما ترك آلاف المسافرين عالقين في المطار وسط صعوبة في الحصول على معلومات واضحة حول استئناف الرحلات أو استرجاع الأمتعة.",
-        "en": "U.S. military strikes targeting a naval shipyard in Cuba triggered sweeping airspace restrictions and chaotic disruptions for travelers at Miami International Airport. Following the strike, the Federal Aviation Administration (FAA) banned U.S. airlines and registered aircraft from operating within Cuban airspace due to severe safety risks posed by ongoing military operations. The emergency shutdown resulted in the immediate cancellation of dozens of flights connecting Miami and Tampa to key Cuban destinations including Havana, Holguin, and Santa Clara. Stranded passengers faced long delays and confusion at terminals as airlines scrambled to manage reroutings, cancellations, and inquiries regarding checked luggage.",
-        "fr": "Des frappes militaires américaines menées contre des installations navales à Cuba ont provoqué la fermeture immédiate de l'espace aérien et d'importantes perturbations pour les voyageurs à l'aéroport de Miami. Suite à cette opération, l'Administration fédérale de l'aviation américaine (FAA) a interdit aux compagnies nationales de survoler le territoire cubain en raison des risques liés aux activités militaires en cours. Cette décision a entraîné l'annulation de dizaines de vols reliant la Floride à plusieurs villes cubaines telles que La Havane et Holguín. De nombreux passagers se sont retrouvés bloqués dans les terminaux, confrontés à des retards massifs et à des difficultés pour obtenir des informations sur le rétablissement des liaisons."
-      }
-    },
-    {
-      "term": "الشاب الهندي",
-      "countries": [
-        "DZ"
-      ],
-      "category": "culture",
-      "news": "https://www.elkhabar.com/culture/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-277525",
-      "why": {
-        "ar": "توفي مغني الراي الجزائري الشهير بن لهواري أحمد، المعروف بلقب 'الشاب الهندي'، بعد صراع طويل مع المرض.",
-        "en": "Veteran Algerian Raï singer Benlehouari Ahmed, widely known as 'Chech El Hindi', has passed away following a long illness.",
-        "fr": "Le célèbre chanteur algérien de raï Benlehouari Ahmed, connu sous le nom de 'Cheb El Hindi', est décédé des suites d'une longue maladie."
-      },
-      "summary": {
-        "ar": "غيب الموت الفنان الجزائري البارز بن لهواري أحمد، المعروف فنياً باسم 'الشاب الهندي'، وذلك بعد صراع طويل مع المرض دخل على إثره في غيبوبة أخيرة. ويعد الراقي أحد أبرز وجوه أغنية الراي التقليدية في الجزائر، حيث امتدت مسيرته الفنية لعقود طويلة ترك خلالها بصمة واضحة وأعمالاً نالت إعجاب الجمهور الواسع. ونعى الديوان الوطني لحقوق المؤلف والحقوق المجاورة الفنان الراحل بكلمات مؤثرة، مشيداً بإسهاماته الفنية الكبيرة في إثراء المشهد الثقافي والدفاع عن هوية فن الراي الأصيل، ومقدماً تعازيه الحارة لعائلته وللأسرة الفنية برمتها.",
-        "en": "Veteran Algerian Raï music artist Benlehouari Ahmed, popularly recognized by his stage name 'Cheb El Hindi', has passed away after a prolonged battle with illness. The artist, who had spent his final days in a coma, was celebrated as a prominent figure in traditional Raï music whose career spanned several decades, leaving behind a rich repertoire of beloved songs. The National Office of Copyrights and Neighboring Rights (ONDA) released a formal condolence statement, mourning the loss of a dedicated cultural contributor and extending sympathies to his family, fans, and the broader Algerian artistic community.",
-        "fr": "L'artiste et chanteur algérien de raï Benlehouari Ahmed, largement connu sous le nom de scène de 'Cheb El Hindi', est décédé après un long combat contre la maladie qui l'avait plongé dans le coma. Le défunt était l'une des figures marquantes de la chanson raï traditionnelle, avec une carrière de plusieurs décennies marquée par des œuvres populaires très appréciées du public. L'Office national des droits d'auteur et des droits voisins (ONDA) a adressé un message de condoléances émouvant, saluant la mémoire d'un artiste engagé qui a marqué de son empreinte la culture musicale algérienne."
-      }
-    },
-    {
-      "term": "h-1b visa",
-      "countries": [
-        "US"
-      ],
-      "category": "business",
-      "news": "https://www.ndtv.com/world-news/indian-origin-ceo-pleads-guilty-to-visa-fraud-in-us-12523207",
-      "why": {
-        "ar": "أقرّت الرئيسة التنفيذية لشركة تقنية في وادي السيليكون، هندية الأصل، بذنوبها في جرائم احتيال تتعلق بتأشيرات إضافية وغسل أموال.",
-        "en": "An Indian-origin Silicon Valley CEO has pleaded guilty to multiple federal charges including H-1B visa fraud and money laundering.",
-        "fr": "Une PDG de la Silicon Valley d'origine indienne a plaidé coupable de fraude aux visas H-1B et de blanchiment d'argent devant la justice américaine."
-      },
-      "summary": {
-        "ar": "واجهت الرئيسة التنفيذية لشركة تصميم شرائح إلكترونية في سان خوسيه بولاية كاليفورنيا، نامراتا باتنايك البالغة من العمر 60 عاماً، أحكاماً قاسية بالسجن بعد إقرارها بالذنب أمام المحكمة الفيدرالية في تهم متعددة تشمل التآمر للاحتيال في تأشيرات 'إتش-1بي'، وغسل الأموال، والاحتيال المصرفي باستخدام أموال الإغاثة المخصصة للوباء. وأقرّت باتنايك بأنها أدارت على مدار سنوات منذ عام 2011 وحتى 2017 مخططاً لتقديم عشرات طلبات التأشيرات المزيفة عبر شركتها، ما جنى لها عائدات تجاوزت 5 ملايين دولار قامت بغسلها لاحقاً بالتواطؤ مع مسؤولة الموارد البشرية. وتواجه المتهمة عقوبات سجن قد تصل إلى عشرات السنين وغرامات مالية باهظة في انتظار النطق بالحكم النهائي وفقاً للإرشادات الفيدرالية.",
-        "en": "Namrata Patnaik, a 60-year-old Indian-origin Silicon Valley tech CEO, has pleaded guilty in a U.S. federal court to orchestrating a multi-year fraud conspiracy. Patnaik admitted to masterminding a scheme through her chip-design firm, PerfectVIPs, which involved submitting dozens of fraudulent H-1B visa applications, laundering over $5 million in proceeds, and committing bank fraud utilizing pandemic relief funds. Operating between 2011 and 2017 alongside her former human resources manager, the CEO now faces up to decades in prison and substantial financial penalties running into millions of dollars, with sentencing pending federal guidelines.",
-        "fr": "Namrata Patnaik, une PDG de la Silicon Valley âgée de 60 ans et d'origine indienne, a plaidé coupable devant un tribunal fédéral américain de multiples chefs d'accusation, notamment de fraude aux visas H-1B et de blanchiment d'argent. Les procureurs ont indiqué qu'elle avait orchestré un vaste système frauduleux via sa société de conception de puces, PerfectVIPs, en soumettant de fausses demandes de visa et en détournant des fonds d'aide liés à la pandémie. Ayant fonctionné de 2011 à 2017 pour générer plus de 5 millions de dollars de profits illicites, cette combine expose la dirigeante à une peine de prison pouvant atteindre plusieurs décennies ainsi qu'à de lourdes amendes."
-      }
-    },
-    {
-      "term": "sport 1 live",
-      "countries": [
-        "DE"
-      ],
-      "category": "sports",
-      "news": "https://www.sportschau.de/darts/spielplan-der-darts-wm,spielplan-darts-wm-100.html",
-      "why": {
-        "ar": "تتواصل منافسات بطولة العالم للدارتس لعام 2027 في قاعة ألكسندرا بالاس الشهيرة بلندن بمشاركة أبرز النجوم.",
-        "en": "The 2027 PDC World Darts Championship continues its action-packed schedule at London's Alexandra Palace with top players competing.",
-        "fr": "Le Championnat du monde de fléchettes 2027 se poursuit à l'Alexandra Palace de Londres avec la participation des meilleurs joueurs de la discipline."
-      },
-      "summary": {
-        "ar": "تشهد العاصمة البريطانية لندن فعاليات بطولة العالم للدارتس لعام 2027 المقامة في قاعة 'ألكسندرا بالاس' الشهيرة، والتي تستقطب اهتمام عشاق الرياضة بمبارياتها الحماسية اليومية. وانطلقت البطولة في الحادي عشر من ديسمبر لتستمر حتى الثالث من يناير المقبل، حيث تجمع نخبة من أفضل اللاعبين عالمياً مثل لوك ليتر ومايكل فان جيروين، إلى جانب مشاركة لاعبين ألمان وممثلين بارزين يسعون لتحقيق مفاجآت كبرى. وتبث منافسات البطولة مباشرة عبر القنوات الرياضية والمنصات الرقمية لتمكين المتابعين من مواكبة جداول المباريات والنتائج أولاً بأول.",
-        "en": "London's iconic Alexandra Palace, affectionately known as 'Ally Pally', continues to host the 2027 PDC World Darts Championship, drawing widespread international attention. Running from December 11 through January 3, the tournament features intense daily matchups showcasing elite players like Luke Littler and Michael van Gerwen, alongside prominent German competitors and trailblazers striving for major upsets. Fans across Europe can follow the live tournament action, comprehensive schedules, and real-time results through dedicated sports broadcasts and streaming platforms.",
-        "fr": "L'emblématique salle de l'Alexandra Palace à Londres accueille le Championnat du monde de fléchettes 2027, un événement sportif majeur très suivi par les amateurs de la discipline. Lancé le 11 décembre pour s'achever le 3 janvier, le tournoi réunit les meilleurs joueurs de la planète, de Luke Littler à Michael van Gerwen, ainsi que plusieurs figures cherchant à créer la surprise. Les rencontres sont retransmises en direct sur les chaînes spécialisées et les plateformes numériques, permettant aux spectateurs de suivre l'évolution des tableaux et les résultats en temps réel."
-      }
-    },
-    {
-      "term": "comisiones obreras",
+      "term": "hija clint eastwood",
       "countries": [
         "ES"
       ],
-      "category": "world",
-      "news": "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html",
-      "why": {
-        "ar": "نددت نقابة لجان العمال في إسبانيا بالنقص الحاد في الموظفين الإداريين مع انطلاق الوحدات القضائية الجديدة في مورسيا.",
-        "en": "The Comisiones Obreras union in Spain has denounced severe staff shortages following the launch of new judicial units in the Murcia region.",
-        "fr": "Le syndicat espagnol Comisiones Obreras a dénoncé un grave manque de personnel lors de l'ouverture de nouvelles unités judiciaires dans la région de Murcie."
-      },
-      "summary": {
-        "ar": "أعادت نقابة 'لجان العمال' (كوميسيونيس أوبريراس) في إسبانيا تسليط الضوء على الأزمة الإدارية في القطاع القضائي بمنطقة مورسيا، منددة بنقص الموظفين مع بدء تشغيل الوحدات القضائية الجديدة. وجاءت هذه الانتقادات وسط أجواء إقليمية ودولية مشحونة، تزامنت مع التطورات المتلاحقة للأزمات الخارجية، مثل تصريحات ومواقف الحكومة الكوبية وإصرارها على الدفاع عن سيادتها في وجه الضربات الأمريكية الأخيرة، فضلاً عن متابعة الحوادث العمالية المحلية التي أثارت مطالب متجددة بتشديد معايير السلامة المهنية لمنع وقوع حوادث عمل مميتة.",
-        "en": "The Comisiones Obreras (CCOO) union in Spain has voiced strong concern over a severe lack of administrative personnel coinciding with the rollout of new judicial units in the Murcia region. This domestic administrative friction unfolds against a backdrop of wider global and national headlines, including heightened geopolitical tensions surrounding Cuba's political stance amid recent international friction, as well as local labor union demands for stricter workplace safety regulations following preventable industrial accidents.",
-        "fr": "Le syndicat espagnol Comisiones Obreras (CCOO) a vivement dénoncé le manque cruel de personnel administratif à l'occasion de la mise en service de nouvelles unités judiciaires dans la région de Murcie. Cette contestation sociale locale s'inscrit dans un panorama médiatique plus large marqué par l'actualité géopolitique internationale, notamment les réactions du régime cubain face aux tensions avec Washington, ainsi que par les appels syndicaux répétés en faveur d'une meilleure sécurité au travail suite à des accidents professionnels évitables."
-      }
-    },
-    {
-      "term": "bernabéu",
-      "countries": [
-        "ES"
-      ],
-      "category": "sports",
-      "news": "https://www.sport.es/es/noticias/mundial-futbol/punto-aleja-bernabeu-final-mundial-137899785",
-      "why": {
-        "ar": "أكدت وثائق الفيفا الرسمية أن ملعب سانتياغو برنابيو قد لا يحقق الحد الأدنى لسعة المقاعد المطلوبة لاستضافة نهائي كأس العالم 2030.",
-        "en": "FIFA official documents indicate that Real Madrid's Santiago Bernabéu stadium falls short of minimum capacity requirements to host the 2030 World Cup final.",
-        "fr": "Des documents officiels de la FIFA indiquent que le stade Santiago Bernabéu ne remplit pas les critères de capacité minimale pour accueillir la finale du Mondial 2030."
-      },
-      "summary": {
-        "ar": "تثير وثائق الفيفا التنظيمية المتعلقة بمتطلبات استضافة بطولة كأس العالم 2030 تساؤلات حول حظوظ ملعب 'سانتياغو برنابيو' الخاص بنادي ريال مدريد في احتضان المباراة النهائية الكبرى. وعلى الرغم من عملية التجديد المليارية الواسعة التي قادها رئيس النادي فلورنتينو بيريز، تشير وثيقة الفيفا المناهضة للملفات إلى أن الملعب لا يفي ببعض المعايير القياسية الدنيا المطلوبة للمباراة النهائية مقارنة بالمنافسين الرئيسيين مثل ملعب 'سبوتيفاي كامب نو' في برشلونة وملعب 'حسن الثاني' الضخم المرتقب في المغرب، مما يجعل المنافسة مفتوحة بين الملاعب المرشحة الثلاثة.",
-        "en": "Official FIFA documentation regarding the hosting requirements for the 2030 World Cup has cast doubt on Real Madrid's Santiago Bernabéu stadium hosting the tournament's grand final. Despite a multi-million-euro remodeling project spearheaded by Florentino Pérez, the stadium reportedly falls short of FIFA's strict minimum seating and capacity specifications set out in their official guidelines. As a result, the competition to host the final remains fiercely contested against rival venues including Barcelona's expanded Spotify Camp Nou and Morocco's projected Grand Stade Hassan II in Casablanca.",
-        "fr": "Les documents officiels de la FIFA concernant l'organisation de la Coupe du monde 2030 mettent en lumière les obstacles auxquels fait face le stade Santiago Bernabéu du Real Madrid pour accueillir la grande finale. Malgré les travaux de rénovation colossaux menés sous la houlette de Florentino Pérez, l'enceinte madrilène ne parviendrait pas à atteindre les exigences minimales de capacité fixées par l'instance internationale pour ce match décisif. La course pour la finale reste ainsi ouverte face à ses redoutables concurrents, le Spotify Camp Nou à Barcelone et le futur Grand Stade Hassan II au Maroc."
-      }
-    },
-    {
-      "term": "cucciolo",
-      "countries": [
-        "IT"
-      ],
       "category": "culture",
-      "news": "https://www.vaticannews.va/it/papa/news/2026-12/max-un-cucciolo-accolto-nella-famiglia-papale.html",
+      "news": "https://www.hola.com/actualidad/20261229943404/la-ultima-foto-que-le-hizo-su-hija-a-clint-eastwood/",
       "why": {
-        "ar": "وصل جرو من فصيلة تشاو تشاو يُدعى ماكس إلى الفاتيكان كهدية مجهولة ومخصصة للأسرة البابوية.",
-        "en": "A six-month-old Chow Chow puppy named Max has arrived at the Vatican as a gift for the papal household.",
-        "fr": "Un chiot Chow Chow de six mois prénommé Max est arrivé au Vatican comme cadeau destiné à la famille pontificale."
+        "ar": "شاركت فرانشيسكا ابنة الممثل الراحل كلينت إيستوود آخر صورة التقطتها لوالدها بكاميرا أناسية أداها لها قبل وفاته.",
+        "en": "Francesca, daughter of the late actor Clint Eastwood, shared the last photo she took of her father using an analog camera he gave her before his death.",
+        "fr": "Francesca, la fille de feu l'acteur Clint Eastwood, a partagé la dernière photo qu'elle a prise de son père avec un appareil photo argentique qu'il lui avait offert avant sa mort."
       },
       "summary": {
-        "ar": "أثار وصول جرو صغير من فصيلة 'تشاو تشاو' يبلغ من العمر ستة أشهر ويحمل اسم 'ماكس' اهتماماً واسعاً داخل الفاتيكان وخارجه. وأوضحت المصادر الرسمية أن الكلب وصل كهدية مقدمة لبريد البابا ليون الرابع عشر من قبل متبرع فضل عدم الكشف عن هويته، بعيداً عن أي زيارات أو رحلات رسولوية قادمة. وقد وافق البابا على تواجده داخل المقر البابوي لتعزيز أجواء الألفة العائلية، حيث تم توزيع مسؤولية رعايته والعناية به على سكرتيري البابا الشخصيين وعدد من الراهبات من معهد 'برو إكليسيا سانكتا'، مع التأكيد على أنه ليس حيواناً أليفاً شخصياً للبابا حصرياً بل مسؤولية جماعية للأسرة.",
-        "en": "The arrival of a six-month-old Chow Chow puppy named Max has sparked considerable public interest at the Vatican. Clarifying media inaccuracies, officials confirmed that Max was given as a gift to Pope Leo XIV by an anonymous donor independently of any apostolic journeys. The Holy Father consented to welcoming the puppy into the papal residence to foster a warm, family-like environment among its inhabitants. Responsibility for feeding and caring for Max is shared collectively among the Pope's two personal secretaries and five nuns from the Pro Ecclesia Sancta institute, meaning the puppy belongs to the household rather than being the Pope's personal pet.",
-        "fr": "L'arrivée d'un chiot Chow Chow de six mois prénommé Max a suscité un vif intérêt au Vatican, donnant lieu à des précisions officielles de la part des services de presse. Contrairement aux rumeurs médiatiques, l'animal a été offert au pape Léon XIV par un donateur anonyme, sans lien avec un voyage apostolique. Le Souverain Pontife a accepté la présence du chiot au sein de la maison pontificale pour créer un cadre de vie chaleureux et familial. La responsabilité quotidienne de s'occuper de Max est partagée entre les deux secrétaires personnels du pape et cinq religieuses de l'institut Pro Ecclesia Sancta."
+        "ar": "نشرت الممثلة فرانشيسكا إيستوود ابنة أيقونة هوليوود الراحل كلينت إيستوود صورة مؤثرة تعد الأخيرة التي التقطتها لوالدها باستخدام كاميرا سينمائية أداها لها هدية، وذلك عقب وفاته عن عمر ناهز 96 عاماً في مزرعته بكاريفورنيا. وأرفقت فرانشيسكا الصورة بكلمات عميقة تعبر عن حبها وتقديرها لشخصية والدها وذكرياتها معه، مشيرة إلى أن والدها لا يخص عائلته وحدها بل يخص العالم أجمع لتركته الفنية الخالدة. وتأتي هذه اللحظة العائلية لتسلط الضوء على الجانب الإنساني والحميمي للفنان الراحل وسط تفاعل واسع من الجمهور ومحبي أعماله السينمائية في جميع أنحاء العالم.",
+        "en": "Actress Francesca Eastwood, daughter of the late Hollywood icon Clint Eastwood, published a touching final photo she took of her father using a film camera he had gifted her, following his death at the age of 96 at his ranch in California. Francesca accompanied the picture with deep words expressing her love and appreciation for her father's personality and her memories with him, noting that her father does not just belong to her family but to the entire world because of his enduring artistic legacy. This family moment sheds light on the human and intimate side of the late artist amid widespread interaction from the public and fans of his cinematic works worldwide.",
+        "fr": "L'actrice Francesca Eastwood, fille de feu l'icône hollywoodienne Clint Eastwood, a publié une dernière photo touchante qu'elle a prise de son père à l'aide d'un appareil photo argentique qu'il lui avait offert, suite à son décès à l'âge de 96 ans dans son ranch en Californie. Francesca a accompagné l'image de mots profonds exprimant son amour et son appréciation pour la personnalité de son père et ses souvenirs avec lui, soulignant que son père n'appartient pas seulement à sa famille mais au monde entier en raison de son héritage artistique impérissable. Ce moment familial met en lumière le côté humain et intime de l'artiste décédé au milieu d'une large interaction du public et des fans de ses œuvres cinématographiques dans le monde entier."
       }
     },
     {
@@ -227,105 +102,212 @@
       "category": "business",
       "news": "https://www.sozcu.com.tr/sahap-kavcioglu-hakkinda-sorusturma-izni-kesinlesti-p394683",
       "why": {
-        "ar": "أقرت محكمة الاستئناف الإدارية التركية فتح التحقيق الرسمي بحق رئيس البنك المركزي السابق شهاب كافجي أوغلو ومسؤولين آخرين.",
-        "en": "Turkey's Council of State has finalized the authorization to launch an official investigation into former central bank and BDDK chief Şahap Kavcıoğlu.",
-        "fr": "Le Conseil d'État turc a validé l'autorisation d'ouvrir une enquête officielle contre l'ancien chef de l'Agence de régulation bancaire Şahap Kavcıoğlu."
+        "ar": "أيد مجلس الدولة التركي قرار وزير الخزانة والمالية بالسماح بالتحقيق مع رئيس هيئة التنظيم والرقابة المصرفية السابق شهاب كافجي أوغلو و4 مسؤولين.",
+        "en": "The Turkish Council of State has upheld the Treasury and Finance Minister's decision allowing an investigation against former banking watchdog chief Şahap Kavcıoğlu and four officials.",
+        "fr": "Le Conseil d'État turc a confirmé la décision du ministre du Trésor et des Finances autorisant une enquête contre l'ancien chef de l'organisme de régulation bancaire Şahap Kavcıoğlu et quatre fonctionnaires."
       },
       "summary": {
-        "ar": "رفضت الغرفة الأولى لمجلس الدولة التركي الطعون المقدمة من رئيس هيئة التنظيم والرقابة المصرفية (BDDK) السابق شهاب كافجي أوغلو وربعة من كبار المسؤولين في المؤسسة، مؤكدة بشكل نهائي قرار وزير الخزانة والمالية محمد شيمشك القاضي بالترخيص لبدء التحقيق الجنائي بحقهم. وجاء هذا القرار بناءً على تقارير الفحص والتدقيق التي أعدتها وزارة المالية بشأن ملفات الصناديق الاستثمارية المخالفة، لتمهد الطريق أمام استكمال الإجراءات القانونية بحق كافجي أوغلو ومسؤولين بارزين آخرين وسط متابعة إعلامية مكثفة لملفات الفساد الإداري.",
-        "en": "The First Chamber of Turkey's Council of State has rejected appeals filed by former Banking Regulation and Supervision Agency (BDDK) chief Şahap Kavcıoğlu and four other senior institution officials, finalizing the authorization for a formal investigation. The legal path was cleared following initial inspection reports prepared by the Ministry of Treasury and Finance regarding investment fund irregularities. Finance Minister Mehmet Şimşek had previously greenlit the investigation, and the court's unanimous rejection of the appeals paves the way for judicial proceedings against Kavcıoğlu and his co-accused former deputies.",
-        "fr": "La première chambre du Conseil d'État turc a rejeté les recours introduits par l'ancien président de l'Agence de régulation et de supervision bancaire (BDDK), Şahap Kavcıoğlu, et quatre autres hauts fonctionnaires, confirmant définitivement l'autorisation d'enquêter délivrée par le ministre des Finances Mehmet Şimşek. Cette décision fait suite à un rapport d'inspection préliminaire de la tutelle financière concernant des irrégularités dans des fonds d'investissement. Le rejet unanime des recours par la haute juridiction administrative ouvre officiellement la voie aux poursuites judiciaires à l'encontre de Kavcıoğlu et de ses anciens collaborateurs."
+        "ar": "رفضت الغرفة الأولى بمجلس الدولة التركي الطعون المقدمة من رئيس هيئة التنظيم والرقابة المصرفية (BDDK) السابق شهاب كافجي أوغلو وأربعة من كبار مسؤولي الهيئة، مؤكدة بالإجماع قرار وزير الخزانة والمالية محمد شيمشك القاضي بمنح الإذن بفتح تحقيق رسمي بحقهم. وجاءت هذه الخطوة بناءً على تقرير الفحص الأولي الذي أعدته رئاسة التفتيش التابعة للوزارة في إطار التحقيقات الجارية بشأن صناديق الاستثمار. وبعد محاولات المسؤولين إبطال القرار عبر نقل الملف إلى القضاء الإداري، حسم مجلس الدولة الجدل برفض الطعون نهائياً وتمهيد الطريق أمام استمرار الإجراءات القانونية بحق الأسماء الخمسة.",
+        "en": "The 1st Chamber of the Turkish Council of State rejected the appeals filed by former Banking Regulation and Supervision Agency (BDDK) Chairman Şahap Kavcıoğlu and four senior institution officials, unanimously upholding the decision of Treasury and Finance Minister Mehmet Şimşek to grant permission for an official investigation. This step came based on a preliminary inspection report prepared by the ministry's Inspection Presidency within the framework of ongoing fund investigations. After the officials attempted to overturn the decision by transferring the file to the administrative court, the Council of State resolved the dispute by finally rejecting the appeals and paving the way for the continuation of legal proceedings against the five individuals.",
+        "fr": "La 1ère Chambre du Conseil d'État turc a rejeté les recours déposés par l'ancien président de l'Agence de régulation et de supervision bancaire (BDDK) Şahap Kavcıoğlu et quatre hauts responsables de l'institution, confirmant à l'unanimité la décision du ministre du Trésor et des Finances Mehmet Şimşek d'autoriser l'ouverture d'une enquête officielle à leur encontre. Cette étape fait suite à un rapport d'inspection préliminaire préparé par la présidence de l'inspection du ministère dans le cadre des enquêtes en cours sur les fonds. Après que les fonctionnaires ont tenté d'annuler la décision en portant le dossier devant la justice administrative, le Conseil d'État a tranché le litige en rejetant définitivement les recours et en ouvrant la voie à la poursuite des procédures judiciaires contre les cinq personnalités."
       }
     },
     {
-      "term": "tatil",
+      "term": "dave chisnall",
       "countries": [
-        "TR"
+        "GB"
       ],
-      "category": "culture",
-      "news": "https://www.haberler.com/guncel/okullar-16-gun-kapanacak-meb-milyonlarca-20572170-haberi/",
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/darts/live/cmlywgz4e8jvt",
       "why": {
-        "ar": "أعلنت وزارة التربية الوطنية التركية مواعيد عطلة منتصف العام الدراسي، مؤكدة استمرار التقويم دون أي تعديلات مرتبطة بشهر رمضان.",
-        "en": "Turkey's Ministry of National Education has confirmed the official mid-term school break schedule, dismissing rumors of changes linked to Ramadan.",
-        "fr": "Le ministère turc de l'Éducation nationale a confirmé le calendrier des vacances scolaires de mi-année, rejetant les rumeurs de report liées au Ramadan."
+        "ar": "شهدت بطولة العالم للسهام المبتدئة مواجهة قوية ومثيرة بين ماكس هوب وديف تشيسنال على مسرح ألكسندرا بالاس.",
+        "en": "The World Darts Championship witnessed a tense and exciting match between Max Hopp and Dave Chisnall at Alexandra Palace.",
+        "fr": "Le Championnat du monde de fléchettes a été le théâtre d'un match tendu et passionnant entre Max Hopp et Dave Chisnall à l'Alexandra Palace."
       },
       "summary": {
-        "ar": "حددت وزارة التربية الوطنية التركية رسمياً تفاصيل ومواعيد عطلة منتصف العام (السيمستر) للعام الدراسي 2026-2027، حيث سيتسلم ملايين الطلاب نتائجهم في الحادي والعشرين من يناير 2027، لتبدأ العطلة رسمياً في الخامس وعشرين من يناير وتستمر لمدة 16 يوماً حتى الخامس من فبراير. وفي سياق متصل، حسم وزير التربية الوطنية يوسف تكين الجدل الدائر حول الشائعات التي تحدثت عن إمكانية تأجيل أو دمج العطلة مع بداية شهر رمضان المبارك، مؤكداً التزام الوزارة بالتقويم الدراسي الموضوع مسبقاً دون أي تغييرات طارئة.",
-        "en": "Turkey's Ministry of National Education (MEB) has announced the official dates for the upcoming mid-term semester break for the 2026-2027 academic year. Millions of students will receive their report cards on Friday, January 22, 2027, with the 16-day break running from January 25 through February 5. Addressing swirling rumors and public speculation regarding a potential rescheduling of the break to coincide with the holy month of Ramadan, Minister of National Education Yusuf Tekin firmly dismissed the claims, confirming that the school calendar remains locked as originally planned.",
-        "fr": "Le ministère turc de l'Éducation nationale (MEB) a officialisé le calendrier des vacances de semestre pour l'année scolaire 2026-2027. Des millions d'élèves recevront leurs bulletins le vendredi 22 janvier 2027, marquant le début d'une pause hivernale de 16 jours du 25 janvier au 5 février. Par ailleurs, le ministre de l'Éducation Yusuf Tekin a mis un terme aux rumeurs suggérant un report ou une fusion des vacances avec le mois de Ramadan, réaffirmant que le calendrier académique se déroulera strictement selon la programmation initiale."
+        "ar": "التقى اللاعبان ماكس هوب وديف تشيسنال في مواجهة مشحونة ضمن منافسات بطولة العالم للسهام المبتدئة المقامة في قاعة ألكسندرا بالاس الشهيرة في لندن. وشهدت المباراة أداءً متبايناً ومنافسة شرسة مع تبادل الفرص في حسم الأشواط الحرجة وسط متابعة جماهيرية واسعة لأبرز نجوم اللعبة مثل مايكل فان جيروين ولوك ليتلر. واستطاع تشيسنال التعامل مع اللحظات الحاسمة ببراعة ليتقدم في النتيجة بعد صراع قوي ومتقارب مع منافسه الألماني.",
+        "en": "Players Max Hopp and Dave Chisnall met in a tense encounter during the World Darts Championship held at the famous Alexandra Palace venue in London. The match witnessed mixed performances and fierce competition with exchanged opportunities to secure critical legs amidst widespread fan attention for top players such as Michael van Gerwen and Luke Littler. Chisnall managed to handle crucial moments skillfully to edge ahead in the score after a strong and close battle with his German opponent.",
+        "fr": "Les joueurs Max Hopp et Dave Chisnall se sont rencontrés lors d'une confrontation tendue dans le cadre du Championnat du monde de fléchettes qui se déroule à l'célèbre Alexandra Palace à Londres. Le match a été marqué par des performances contrastées et une compétition féroce avec des opportunités partagées pour remporter des manches décisives au milieu d'un large public suivant les plus grandes stars de la discipline telles que Michael van Gerwen et Luke Littler. Chisnall a su gérer les moments cruciaux avec habileté pour prendre l'avantage au score après une bataille serrée contre son adversaire allemand."
       }
     },
     {
-      "term": "عامل",
+      "term": "vol air france paris miami",
       "countries": [
-        "EG"
+        "FR"
+      ],
+      "category": "world",
+      "news": "https://www.20minutes.fr/monde/etats-unis/4272524-20261229-etats-unis-boeing-777-air-france-reliant-paris-miami-immobilise-arrivee-apres-menace-potentielle",
+      "why": {
+        "ar": "أخضعت السلطات الأمريكية رحلة تابعة لشركة \"إير فرانس\" قادمة من باريس لفحص أمني دقيق في مطار ميامي بعد تلقي تهديد مجهول.",
+        "en": "US authorities subjected an Air France flight arriving from Paris to a thorough security check at Miami Airport after receiving an anonymous threat.",
+        "fr": "Les autorités américaines ont soumis un vol Air France en provenance de Paris à un contrôle de sécurité approfondi à l'aéroport de Miami à la suite d'une menace anonyme."
+      },
+      "summary": {
+        "ar": "هبطت طائرة بوينغ 777 تابعة لشركة الطيران الفرنسية \"إير فرانس\" قادمة من مطار باريس شارل ديغول في مطار ميامي الدولي، حيث تم عزلها فوراً على المدرج كإجراء احترازي. وأوضح مكتب شريف مقاطعة ميامي-ديد وإدارة الطيران الفيدرالية أن القرار جاء في أعقاب تلقي تهديد أمني مجهول المصدر يستهدف الرحلة رقم AF90. وقامت السلطات المختصة بإنزال الركاب عبر الحافلات وإخضاعهم للتدقيق الأمني بعيداً عن أمتعتهم التي استلموها لاحقاً، بينما تسبب الحادث في إغلاق مؤقت لاثنين من ممرات الطائرات دون التأثير على حركة المدارج الأخرى.",
+        "en": "A Boeing 777 aircraft operated by Air France arriving from Paris Charles de Gaulle Airport landed at Miami International Airport and was immediately isolated on the tarmac as a precautionary measure. The Miami-Dade County Sheriff's Office and the Federal Aviation Administration explained that the decision came following an anonymous security threat targeting Flight AF90. Authorities disembarked passengers by bus and subjected them to security checks away from their luggage, which they retrieved later, while the incident caused a temporary closure of two taxiways without disrupting overall runway operations.",
+        "fr": "Un Boeing 777 de la compagnie Air France en provenance de l'aéroport de Paris Charles-de-Gaulle a atterri à l'aéroport international de Miami et a été immédiatement isolé sur le tarmac par mesure de précaution. Le bureau du shérif du comté de Miami-Dade et l'Administration fédérale de l'aviation ont expliqué que cette décision faisait suite à une menace de sécurité anonyme ciblant le vol AF90. Les autorités ont débarqué les passagers par bus et les ont soumis à des contrôles de sécurité à l'écart de leurs bagages, qu'ils ont récupérés plus tard, tandis que l'incident a entraîné la fermeture temporaire de deux voies de circulation sans perturber le reste des pistes."
+      }
+    },
+    {
+      "term": "저축은행",
+      "countries": [
+        "KR"
+      ],
+      "category": "sports",
+      "news": "https://www.yna.co.kr/view/AKR20261229049851007",
+      "why": {
+        "ar": "تصاعدت حدة التوتر بين الاتحاد الكوري للكرة الطائرة ونادي أو كيه بنك بعد تبادل الاتهامات بشأن التهديد بحل الفريق.",
+        "en": "Tensions escalated between the Korea Volleyball Federation and OK Financial Group after exchanging accusations over alleged threats to dissolve the team.",
+        "fr": "Les tensions se sont intensifiées entre la Fédération coréenne de volley-ball et OK Financial Group après un échange d'accusations concernant des menaces de dissolution de l'équipe."
+      },
+      "summary": {
+        "ar": "شهدت أروقة الكرة الطائرة المحترفة في كوريا الجنوبية تصعيداً حاداً في الأزمة بين الاتحاد الكوري للكرة الطائرة (KOVO) ونادي أو كيه بنك (OK Financial Group). بدأت الأزمة عندما طالب الاتحاد إدارة النادي بتوضيح رسمي وموقف حاسم إزاء تصريحات صدرت عن مسؤوليه خلال اجتماع رسمي تضمنت تلميحات باحتمال حل النادي بسبب خلافات حول توسيع مباريات نهاية الأسبوع. ومن جهته، رد نادي أو كيه بنك بالهجوم المضاد معلناً تقدمه بشكوى رسمية إلى لجنة الانضباط التابعة للاتحاد ضد رئيسه الجديد، متهمًا إياه باستخدام نبرة صوت عالية وألفاظ غير لائقة أثناء الاجتماع واعتبر تصريحات الاتحاد محاولة لتشويه الحقائق وممارسة الضغط على النادي.",
+        "en": "Professional volleyball circles in South Korea witnessed a sharp escalation in the dispute between the Korea Volleyball Federation (KOVO) and OK Financial Group. The crisis began when the federation demanded an official clarification and a decisive stance from club management regarding remarks made by its officials during a formal meeting hinting at the possibility of dissolving the club due to disagreements over expanding weekend matches. In response, OK Financial Group counterattacked by announcing it filed a formal complaint with the federation's disciplinary committee against its new president, accusing him of using harsh language and high tones during the meeting and considering the federation's statements an attempt to distort facts and pressure the club.",
+        "fr": "Les cercles du volley-ball professionnel en Sud-Corée ont connu une escalade marquée du différend entre la Fédération coréenne de volley-ball (KOVO) et le club OK Financial Group. La crise a éclaté lorsque la fédération a exigé des éclaircissements officiels et une position décisive de la direction du club concernant des propos tenus par ses représentants lors d'une réunion officielle, suggérant la possibilité de dissoudre le club en raison de désaccords sur l'élargissement des matchs du week-end. En réponse, OK Financial Group a contre-attaqué en annonçant avoir déposé une plainte officielle auprès de la commission de discipline de la fédération contre son nouveau président, l'accusant d'avoir employé un ton dur et des propos inappropriés lors de la réunion et qualifiant les déclarations de la fédération de tentative de distorsion des faits et de pression sur le club."
+      }
+    },
+    {
+      "term": "삼성전기",
+      "countries": [
+        "KR"
       ],
       "category": "business",
-      "news": "https://www.youm7.com/story/2026/12/29/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%85%D8%B2%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%A9-%D9%84%D8%B9%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%84%D9%8A%D9%81%D8%B1%D9%8A/7672699",
+      "news": "https://www.hankyung.com/article/2026122991751",
       "why": {
-        "ar": "أطلقت وزارة العمل المصرية مبادرة رسمية لتقييم مهارات عمال التوصيل ومنحهم تراخيص مزاولة المهنة وتأمينهم.",
-        "en": "Egypt's Ministry of Labor has launched a new initiative to test delivery workers' skills, issue official trade licenses, and expand social protection.",
-        "fr": "Le ministère égyptien du Travail a lancé une nouvelle initiative visant à évaluer les compétences des livreurs et à leur délivrer des licences professionnelles."
+        "ar": "حققت شركة سامسونج للإلكتروميكانيكس طفرة مالية ضخمة بصفقات توريد مكونات الذكاء الاصطناعي بدعم من شراكات عالمية.",
+        "en": "Samsung Electro-Mechanics achieved a massive financial breakthrough with AI component supply deals backed by global partnerships.",
+        "fr": "Samsung Electro-Mechanics a réalisé une percée financière majeure grâce à des contrats de fourniture de composants d'intelligence artificielle soutenus par des partenariats mondiaux."
       },
       "summary": {
-        "ar": "أطلق وزير العمل المصري حسن رداد مبادرة جديدة تختص بإجراء اختبارات لقياس مستوى المهارة ومنح تراخيص مزاولة المهنة لعمال التوصيل (الدليفري). وتهدف المبادرة، التي انطلقت من مركز تدريب الحجاز بالقاهرة تنفيذاً لتوجيهات رئاسية، إلى إرساء منظومة مهنية منظمة تضمن دمج عمال التوصيل في قطاع العمل الرسمي، وتوفير بيئة عمل آمنة تحفظ حقوقهم وكرامتهم. كما تتضمن تسجيل هؤلاء العمال في قواعد بيانات العمالة غير المنتظمة لتمكينهم من الاستفادة من مظلة الرعاية الاجتماعية والصحية الشاملة التي توفرها الدولة.",
-        "en": "Egyptian Minister of Labor Hassan Raddad has inaugurated an official initiative focused on skill assessment tests and occupational licensing for delivery workers. Launched from the Hijaz training center in Cairo under presidential directives, the program aims to formalize the delivery sector by evaluating workers' professional and behavioral competencies and issuing official practice licenses. The scheme also integrates delivery workers into the Ministry's database for irregular labor, thereby extending comprehensive health and social protection benefits to ensure their safety and dignity in the workplace.",
-        "fr": "Le ministre égyptien du Travail, Hassan Raddad, a lancé une initiative officielle visant à évaluer les compétences des livreurs à domicile et à leur délivrer des licences professionnelles. Ce programme, initié au centre de formation du Hijaz conformément aux directives présidentielles, vise à structurer le secteur de la livraison, à intégrer ces travailleurs dans l'économie formelle et à leur garantir un environnement de travail sûr. L'initiative prévoit également leur enregistrement dans la base de données des travailleurs informels afin de leur faire bénéficier d'une protection sociale et sanitaire adéquate."
+        "ar": "شهدت قطاعات توريد المكونات الإلكترونية في كوريا الجنوبية، وتحديداً شركة سامسونج للإلكتروميكانيكس وإل جي إينوتيك، تبايناً في الأداء وسط طفرة استثمارية هائلة مرتبطة بالطلب المرتفع على تقنيات الذكاء الاصطناعي. واستفادت الشركات الكبرى من عقود توريد ضخمة ولوحات دوائر مطبوعة مخصصة لشركات تقنية عالمية مثل مايكروسوفت ومورّد التكنولوجيا الأمريكي مايكرون. وأعلنت الشركات عن استثمارات بمليارات الدولارات لتوسيع خطوط الإنتاج والوفاء بالطلبات المستقبلية التي تستغرق أحياناً وقتاً طويلاً للتسليم، مما يعزز مكانة كوريا الجنوبية كمركز رئيسي لتصنيع العتاد المتقدم للذكاء الاصطناعي.",
+        "en": "South Korea's electronic component supply sectors, specifically Samsung Electro-Mechanics and LG Innotek, witnessed diverging performances amid a massive investment boom tied to high demand for artificial intelligence technologies. Major companies benefited from huge supply contracts and specialized printed circuit boards for global tech firms such as Microsoft and American tech supplier Micron. Companies announced multi-billion-dollar investments to expand production lines and meet future orders that sometimes require lengthy delivery times, strengthening South Korea's position as a primary hub for advanced AI hardware manufacturing.",
+        "fr": "Les secteurs de la fourniture de composants électroniques en Corée du Sud, notamment Samsung Electro-Mechanics et LG Innotek, ont connu des performances divergentes au milieu d'un boom d'investissement massif lié à la forte demande pour les technologies d'intelligence artificielle. Les grandes entreprises ont bénéficié d'immenses contrats d'approvisionnement et de cartes de circuits imprimés spécialisées pour des entreprises technologiques mondiales telles que Microsoft et le fournisseur américain Micron. Les entreprises ont annoncé des investissements de plusieurs milliards de dollars pour étendre leurs lignes de production et répondre à des commandes futures nécessitant parfois de longs délais de livraison, renforçant la position de la Corée du Sud en tant que pôle majeur de fabrication de matériel d'IA avancé."
       }
     },
     {
-      "term": "البنك الأهلي المصري",
+      "term": "cucciolo",
       "countries": [
-        "EG"
+        "IT"
       ],
-      "category": "business",
-      "news": "https://www.skynewsarabia.com/middle-east/1914384-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%82%D9%8A%D8%AF-%D9%88%D8%B5%D9%88%D9%84-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D9%87%D9%85-%D9%8A%D8%AD%D8%AF%D8%AB",
+      "category": "world",
+      "news": "https://www.vaticannews.va/it/papa/news/2026-12/max-un-cucciolo-accolto-nella-famiglia-papale.html",
       "why": {
-        "ar": "فرض البنك الأهلي المصري إجراءات احترازية جديدة تقيد وصول عملاء الخارج إلى حساباتهم عبر التطبيقات إلا بشروط محلية محددة.",
-        "en": "The National Bank of Egypt has implemented new security measures restricting foreign-based clients' access to online banking accounts.",
-        "fr": "La Banque nationale d'Égypte a mis en place de nouvelles mesures de sécurité restreignant l'accès en ligne des clients basés à l'étranger à leurs comptes bancaires."
+        "ar": "أثار جرو من فصيلة تشاو تشو يُدعى ماكس اهتماماً واسعاً بعد انضمامه كهدية إلى أسرّة ومقرات العائلة البابوية في الفاتيكان.",
+        "en": "A Chow Chow puppy named Max has drawn widespread attention after joining the papal household in the Vatican as a gift.",
+        "fr": "Un chiot Chow Chow nommé Max a suscité un vif intérêt après avoir rejoint la maison papale au Vatican en tant que cadeau."
       },
       "summary": {
-        "ar": "فاجأ عدد من المصريين المقيمين في الخارج بتعذر وصولهم إلى حساباتهم المصرفية داخل مصر عبر التطبيقات الإلكترونية، مما أثار قلقهم بشأن إدارة أموالهم. وأوضحت مصادر مصرفية ومسؤولون في البنك الأهلي المصري أن هذه الخطوة تأتي ضمن إجراءات احترازية مشددة تهدف لحماية حسابات العملاء من موجة الهجمات السيبرانية العالمية التي تستخدم تقنيات الذكاء الاصطناعي لفك شفرات الحماية. وأكدت المصادر أن البنك لم يلغِ المعاملات، بل قيد استخدام التطبيقات من أرقام الهواتف الأجنبية أو شبكات الواي فاي الخارجية، شارطة إتمام المعاملات عبر شرائح اتصالات مصرية مفعلة لخدمة التجوال لتعزيز الأمان الرقمي.",
-        "en": "Numerous Egyptian expatriates encountered sudden difficulties accessing their domestic bank accounts via mobile applications, triggering widespread concern. Banking sources and officials at the National Bank of Egypt clarified that the restrictions are part of proactive security measures designed to safeguard client accounts against a global surge in AI-driven cyberattacks. Officials emphasized that transactions have not been canceled, but remote access has been tightly regulated to block foreign telephone numbers and external Wi-Fi networks. Moving forward, digital access requires active local Egyptian telecom SIM cards with international roaming enabled to ensure heightened cyber defense.",
-        "fr": "De nombreux Égyptiens résidant à l'étranger ont fait l'expérience de perturbations inattendues dans l'accès à leurs comptes bancaires en ligne, suscitant des inquiétudes quant à la gestion de leurs fonds. Des sources bancaires de la Banque nationale d'Égypte ont expliqué qu'il s'agit de mesures précautionneuses visant à protéger les clients contre une recrudescence d'attaques cybernétiques mondiales exploitant l'intelligence artificielle. Les autorités ont précisé que les transactions n'ont pas été annulées, mais que l'accès aux applications est désormais restreint pour les lignes téléphoniques étrangères et les réseaux Wi-Fi non sécurisés, exigeant l'utilisation d'une carte SIM égyptienne active en itinérance pour garantir la sécurité."
+        "ar": "وصل جرو صغير يبلغ من العمر ستة أشهر من فصيلة \"تشاو تشو\" يُدعى ماكس إلى الفاتيكان كهدية مقدمة إلى البابا ليو الرابع عشر من متبرع فضل عدم الكشف عن هويته. وظهر الجرو في صور التقطت داخل سيارة بابا الفاتيكان مما أثار تفاعلاً كبيراً وتكهنات خاطئة في وسائل الإعلام بشأن توقيت وصوله وعلاقته برحلات البابا الخارجية. وأوضح الفاتيكان أن ماكس ليس حيواناً أليفاً شخصياً للبابا، بل تم تبنيه كمسؤولية مشتركة بين أعضاء الأسرة البابوية وسكرتيري البابا الشخصيين وراهبات المعهد بهدف إضفاء جو أسري دافئ داخل المقر.",
+        "en": "A six-month-old Chow Chow puppy named Max arrived in the Vatican as a gift to Pope Leo XIV from an anonymous donor. The puppy appeared in photographs taken inside the papal car, sparking significant interaction and inaccurate media speculation regarding the timing of its arrival and its connection to the Pope's foreign trips. The Vatican clarified that Max is not the Pope's personal pet, but was adopted as a shared responsibility among members of the papal household, the Pope's personal secretaries, and convent nuns to foster a warm family atmosphere within the residence.",
+        "fr": "Un chiot Chow Chow de six mois nommé Max est arrivé au Vatican comme cadeau offert au pape Léon XIV par un donateur anonyme. Le chiot est apparu sur des photographies prises à l'intérieur de la voiture papale, suscitant une vive interaction et des spéculations médiatiques inexactes concernant le moment de son arrivée et son lien avec les voyages à l'étranger du pape. Le Vatican a précisé que Max n'est pas l'animal de compagnie personnel du pape, mais qu'il a été adopté dans le cadre d'une responsabilité partagée entre les membres de la maison papale, les secrétaires personnels du pape et les sœurs de l'institut afin de favoriser une atmosphère familiale chaleureuse au sein de la résidence."
       }
     },
     {
-      "term": "متحور",
-      "countries": [
-        "EG",
-        "DZ"
-      ],
-      "category": "health",
-      "news": "https://www.alarabiya.net/arab-and-world/egypt/2026/12/29/%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%A7%D8%B9%D8%B1%D8%A7%D8%B6-%D9%85%D8%AA%D8%AD%D9%88%D8%B1-%D9%83%D9%88%D8%B1%D9%88%D9%86%D8%A7-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D9%81%D8%A6%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D9%83%D8%AB%D8%B1-%D8%B9%D8%B1%D8%B6%D8%A9-%D9%84%D9%85%D8%B6%D8%A7%D8%B9%D9%81%D8%A7%D8%AA%D9%87",
-      "why": {
-        "ar": "أعلنت وزارة الصحة المصرية تفاصيل أعراض متحور كورونا الجديد والفئات الأكثر عرضة لمضاعفاته وسط دعوات للتهدئة في الجزائر.",
-        "en": "Egypt's Health Ministry has disclosed details regarding symptoms of a new COVID-19 variant, as neighboring regions debate containment measures.",
-        "fr": "Le ministère égyptien de la Santé a révélé les symptômes d'un nouveau variant du COVID-19, tandis que des appels au calme sont lancés en Algérie."
-      },
-      "summary": {
-        "ar": "أصدرت وزارة الصحة والسكان المصرية توضيحاً رسمياً بشأن أعراض المتحور الجديد لفيروس كورونا، محددة الفئات الأكثر عرضة للإصابة بمضاعفاته الصحية الخطيرة، ومؤكدة ضرورة الالتزام بالإجراءات الوقائية. وفي السياق الإقليمي ذاته، تباينت ردود الفعل في الجزائر وسط مخاوف شعبية ومطالب بفرض إغلاقات وقائية، قابلتها دعوات رسمية للتهدئة وعدم الهلع، ومتابعة تطورات الوضع الوبائي بحذر واطمئنان من الجهات الصحية المعنية.",
-        "en": "Egypt's Ministry of Health has released official guidelines detailing the clinical symptoms associated with a newly emerged COVID-19 variant, highlighting vulnerable demographics most at risk of severe complications. Concurrently, regional reactions in Algeria reflected a mixture of public anxiety and calls for precautionary business closures, which were countered by official appeals for calm and reassurance from health authorities emphasizing monitoring and preparedness.",
-        "fr": "Le ministère égyptien de la Santé a publié des précisions officielles concernant les symptômes d'un nouveau variant du coronavirus, tout en ciblant les populations les plus vulnérables face aux complications médicales. Parallèlement, la situation a suscité des réactions diverses en Algérie, oscillant entre des craintes populaires et des appels à des mesures de confinement d'un côté, et des exhortations officielles au calme et à la vigilance mesurée de l'autre de la part des autorités sanitaires."
-      }
-    },
-    {
-      "term": "kocaelispor",
+      "term": "fenerbahçe transfer",
       "countries": [
         "TR"
       ],
       "category": "sports",
-      "news": "https://yerel-haberler.haberturk.com/kocaeli-haberleri/kocaelisporun-forma-sirt-sponsoru-mahbuba-oldu-119565705",
+      "news": "https://www.hurriyet.com.tr/sporarena/fenerbahcede-ayrilik-yakin-transfer-listesine-girdi-43430357",
       "why": {
-        "ar": "وقع نادي كوجالي سبور التركي عقداً رسمياً لترعاية ظهر قميصه مع شركة 'مهبوبة' حتى نهاية موسم 2026-2027.",
-        "en": "Turkish football club Kocaelispor has signed a back-of-shirt sponsorship agreement with Mahbuba valid until the end of the 2026-2027 season.",
-        "fr": "Le club de football turc Kocaelispor a signé un accord de sponsoring pour le dos de son maillot avec Mahbuba jusqu'à la fin de la saison 2026-2027."
+        "ar": "أبدى نادي راال لا لوفيير البلجيكي رغبته القوية في التعاقد مع المدافع الصربي أغنين ميموفيتش لاعب نادي فنربخشة.",
+        "en": "Belgian club RAAL La Louvière has expressed strong interest in signing Serbian defender Ognjen Mimović from Fenerbahçe.",
+        "fr": "Le club belge RAAL La Louvière a exprimé un vif intérêt pour le recrutement du défenseur serbe Ognjen Mimović de Fenerbahçe."
       },
       "summary": {
-        "ar": "أعلن نادي كوجالي سبور التركي عن توقيع عقد شراكة تجارية ورعاية جديدة مع شركة 'مهبوبة'، لتصبح بموجبها الراعي الرسمي لظهر قميص الفريق الأول لكرة القدم. وأوضح النادي في بيان رسمي نُشر عبر حساباته على منصات التواصل الاجتماعي أن الاتفاقية دخلت حيز التنفيذ وستسري فعاليتها حتى نهاية منافسات موسم 2026-2027، في إطار مساعي الإدارة لتعزيز الموارد المالية ودعم استقرار النادي الرياضي.",
-        "en": "Turkish football club Kocaelispor has officially announced a commercial sponsorship agreement with Mahbuba. According to the club's statements on social media channels, the partnership designates Mahbuba as the official back-of-shirt sponsor for the team's match jerseys, with the contract valid through the conclusion of the 2026-2027 football season. The financial arrangement forms part of the club's broader efforts to bolster its commercial revenues and support ongoing athletic operations.",
-        "fr": "Le club de football turc Kocaelispor a officialisé la signature d'un contrat de sponsoring avec la société Mahbuba. Dans un communiqué publié sur ses réseaux sociaux, la direction du club a précisé que cet accord fait de Mahbuba le sponsor officiel du dos du maillot de l'équipe pour une période s'étendant jusqu'à la fin de la saison 2026-2027, contribuant ainsi au renforcement des ressources financières de l'institution."
+        "ar": "دخل نادي راال لا لوفيير المنافس في الدوري البلجيكي الممتاز في مفاوضات واهتمام جاد بضم الظهير الأيمن الصربي أغنين ميموفيتش من صفوف نادي فنربخشة التركي. وتشير التقارير الرياضية إلى أن اللاعب صاحب ال22 عاماً والذي يمتد عقده مع فنربخشة حتى عام 2029، لا يدخل ضمن خطط الجهاز الفني بقيادة إيمري بيلوز أوغلو للنصف الثاني من الموسم، مما أدى إلى استبعاده من معسكر الفريق في أنطاليا. ومن المتوقع أن يدرس النادي التركي العروض المقدمة لرحيل اللاعب سواء على سبيل الإعارة أو البيع النهائي خلال فترة الانتقالات الحالية.",
+        "en": "Belgian Pro League club RAAL La Louvière has shown serious interest in signing Serbian right-back Ognjen Mimović from Turkish club Fenerbahçe. Sports reports indicate that the 22-year-old player, whose contract with Fenerbahçe runs until 2029, is not part of the technical staff's plans under coach Emre Belözoğlu for the second half of the season, leading to his exclusion from the team's training camp in Antalya. The Turkish club is expected to evaluate offers for the player's departure either on loan or through a permanent transfer during the current window.",
+        "fr": "Le club de division 1 belge RAAL La Louvière a manifesté un intérêt sérieux pour le recrutement de l'arrière droit serbe Ognjen Mimović du club turc de Fenerbahçe. Les rapports sportifs indiquent que le joueur de 22 ans, dont le contrat avec Fenerbahçe court jusqu'en 2029, ne fait pas partie des plans du staff technique sous la direction de l'entraîneur Emre Belözoğlu pour la seconde moitié de la saison, ce qui a conduit à son exclusion du stage de l'équipe à Antalya. Le club turc devrait évaluer les offres pour le départ du joueur, soit sous forme de prêt, soit par un transfert définitif au cours de la période actuelle."
+      }
+    },
+    {
+      "term": "متى اذان المغرب",
+      "countries": [
+        "SA"
+      ],
+      "category": "world",
+      "news": "https://www.masrawy.com/islameyat/others-islamic_ppl_news/details/2026/12/29/3101001/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA-%D8%A7%D9%84%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D8%A7%D8%A1-29-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026-%D9%85%D9%88%D8%B9%D8%AF-%D8%A3%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8",
+      "why": {
+        "ar": "أعلنت الهيئة العامة للمساحة في مصر مواعيد الصلاة وموعد أذان المغرب ليوم الثلاثاء الموافق 29 ديسمبر 2026.",
+        "en": "The Egyptian General Survey Authority announced prayer times and the Maghrib prayer call for Tuesday, December 29, 2026.",
+        "fr": "L'Autorité générale égyptienne des levés a annoncé les horaires des prières et l'appel à la prière du Maghreb pour le mardi 29 décembre 2026."
+      },
+      "summary": {
+        "ar": "أعلنت الهيئة العامة للمساحة مواعيد الصلوات المفروضة اليوم الثلاثاء وفقاً للتوقيت المحلي لمدينة القاهرة والمحافظات المصرية، حيث حان وقت أذان وصلاة المغرب في تمام الساعة الخامسة وأربع دقائق مساءً بالتوقيت المحلي. ويأتي هذا التوقيت متزامناً مع بداية الأيام البيض من شهر جمادى الآخرة، حيث يحرص المسلمون على أداء الصلوات في أوقاتها المحددة والإكثار من الأدعية المستجابة والابتهالات الدينية التي تدعو إلى المغفرة وتيسير الأمور وقضاء الحوائج ورفع البلاء عن الأمة الإسلامية.",
+        "en": "The Egyptian General Survey Authority announced the times of the obligatory prayers for Tuesday according to the local time of Cairo and Egyptian governorates, where the Maghrib call to prayer and prayer time arrived at 5:04 PM local time. This timing coincides with the beginning of the White Days of Jumada al-Akhirah, as Muslims are keen to perform prayers at their designated times and increase supplications and religious invocations praying for forgiveness, facilitation of affairs, fulfillment of needs, and lifting of affliction from the Islamic nation.",
+        "fr": "L'Autorité générale égyptienne des levés a annoncé les horaires des prières obligatoires pour ce mardi selon l'heure locale du Le Caire et des gouvernorats égyptiens, l'appel à la prière et la prière du Maghreb ayant lieu à 17h04 heure locale. Ce timing coïncide avec le début des Jours Blancs de Joumada al-Akhira, les musulmans étant désireux d'accomplir les prières à leurs heures prescrites et de multiplier les invocations religieuses priant pour le pardon, la facilitation des affaires, l'exaucement des vœux et la fin des épreuves pour la nation islamique."
+      }
+    },
+    {
+      "term": "الشاب الهندي",
+      "countries": [
+        "DZ"
+      ],
+      "category": "culture",
+      "news": "https://www.elkhabar.com/culture/%D9%88%D9%81%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D9%86%D8%A7%D9%86-%D8%A7%D9%84%D8%B4%D8%A7%D8%A8-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D9%8A-277525",
+      "why": {
+        "ar": "توفي مغني الراي الجزائري الشهير بن لهواري أحمد المعروف بلقب \"الشاب الهندي\" بعد صراع طويل مع المرض في مدينة وهران.",
+        "en": "Famous Algerian Raï singer Ben Lehouari Ahmed, known as 'Cheb El Hindi', has passed away after a long battle with illness in Oran.",
+        "fr": "Le célèbre chanteur de raï algérien Ben Lehouari Ahmed, connu sous le nom de 'Cheb El Hindi', est décédé des suites d'une longue maladie à Oran."
+      },
+      "summary": {
+        "ar": "توفي الفنان الجزائري البارز في أداء أغنية الراي بن لهواري أحمد، المعروف فنياً بلقب \"الشاب الهندي\"، في مدينة وهران بعد صراع طويل مع المرض أنهاه بدخوله في غيبوبة بالمستشفى. ونعى الديوان الوطني لحقوق المؤلف والحقوق المجاورة الفنان الراحل، مشيداً بمسيرته الفنية الطويلة وعقود العطاء التي ترك خلالها بصمات واضحة وأعمالاً غنائية لاقت صدى واسعاً لدى جمهور الطابع الرايوي الأصيل. واعتبر محبو الفن الراحل رحيله خسارة كبيرة لساحة الأغنية التي دافع عن هويتها وأصالتها طوال حياته الفنية.",
+        "en": "Prominent Algerian Raï singer Ben Lehouari Ahmed, artistically known as 'Cheb El Hindi', passed away in the city of Oran after a long battle with illness that ended with him falling into a coma in the hospital. The National Office of Copyright and Neighboring Rights mourned the late artist, praising his long artistic career and decades of dedication during which he left clear marks and musical works that resonated widely with fans of authentic Raï music. Fans of Raï considered his passing a great loss to the musical scene whose identity and authenticity he defended throughout his artistic life.",
+        "fr": "Le célèbre chanteur de raï algérien Ben Lehouari Ahmed, connu artistiquement sous le nom de 'Cheb El Hindi', est décédé dans la ville d'Oran des suites d'une longue maladie qui s'est terminée par un coma à l'hôpital. L'Office national des droits d'auteur et des droits voisins a pleuré l'artiste décédé, saluant sa longue carrière artistique et ses décennies de dévouement au cours desquelles il a laissé des empreintes claires et des œuvres musicales qui ont eu un large écho auprès des amateurs de raï authentique. Les fans de raï ont considéré sa disparition comme une grande perte pour la scène musicale dont il a défendu l'identité et l'authenticité tout au long de sa vie artistique."
+      }
+    },
+    {
+      "term": "aurore bergé",
+      "countries": [
+        "FR"
+      ],
+      "category": "world",
+      "news": "https://france3-regions.franceinfo.fr/grand-est/bas-rhin/retourne-dans-ton-pays-de-merde-un-pere-de-famille-menace-dans-une-lettre-raciste-signee-d-une-croix-gammee-3472343.html",
+      "why": {
+        "ar": "أحالت الوزيرة الفرنسية أورور بيرجي رسالة عنصرية ومسيئة تحمل صليبًا معقوفًا تلقتها أسرة في إقليم الألزاس إلى القضاء.",
+        "en": "French Minister Aurore Bergé has referred a racist and abusive letter bearing a swastika received by a family in Alsace to the judiciary.",
+        "fr": "La ministre française Aurore Bergé a saisi la justice après qu'une famille en Alsace a reçu une lettre raciste et injurieuse portant une croix gammée."
+      },
+      "summary": {
+        "ar": "فتحت النيابة العامة في فرنسا تحقيقاً قضائياً عقب تلقي أب لأسرة تقيم في بلدة إرستاين بإقليم الراين الأسفل رسالة عنصرية مسيئة خلال أسبوع عيد الميلاد. وحملت الرسالة التي تم تداولها عبر منصات التواصل الاجتماعي عبارات تحث العائلة على مغادرة البلاد وتتضمن تهديدات صريحة وموقعة برسم صليب معقوف. ومن جهتها، تدخلت الوزيرة الفرنسية أورور بيرجي وأدانت هذه الأعمال المقيتة، محيلة الملف فوراً إلى السلطات القضائية المختصة لملاحقة الجناة وتقديمهم للعدالة وسط استنكار واسع من الرأي العام.",
+        "en": "The public prosecutor's office in France opened a judicial investigation after a father living in Erstein in the Bas-Rhin region received an abusive racist letter during Christmas week. The letter, which circulated widely on social media platforms, contained phrases urging the family to leave the country alongside explicit threats signed with a swastika drawing. For her part, French Minister Aurore Bergé intervened to condemn these hateful acts, immediately referring the file to the competent judicial authorities to prosecute the perpetrators and bring them to justice amid widespread public outrage.",
+        "fr": "Le parquet en France a ouvert une enquête judiciaire après qu'un père de famille résidant à Erstein, dans le Bas-Rhin, a reçu une lettre raciste et injurieuse pendant la semaine de Noël. La lettre, qui a largement circulé sur les réseaux sociaux, contenait des phrases exhortant la famille à quitter le pays ainsi que des menaces explicites signées par un dessin de croix gammée. De son côté, la ministre française Aurore Bergé est intervenue pour condamner ces actes haineux, saisissant immédiatement les autorités judiciaires compétentes pour poursuivre les auteurs et les traduire en justice au milieu d'une large indignation publique."
+      }
+    },
+    {
+      "term": "새해",
+      "countries": [
+        "KR"
+      ],
+      "category": "world",
+      "news": "https://www.yna.co.kr/view/AKR20261229148000061",
+      "why": {
+        "ar": "ألغت عدة مدن ومناطق في كوريا الجنوبية الفعاليات الجماهيرية لاحتفالات استقبال العام الجديد بسبب سوء الأحوال الجوية.",
+        "en": "Several cities and regions in South Korea cancelled public New Year welcoming events due to adverse weather conditions.",
+        "fr": "Plusieurs villes et régions de Corée du Sud ont annulé les événements publics d'accueil du Nouvel An en raison de conditions météorologiques défavorables."
+      },
+      "summary": {
+        "ar": "أعلنت السلطات المحلية في مقاطعات أول릉، وأولجين، وفوهان، ومدن أخرى في كوريا الجنوبية إلغاء فعاليات استقبال العام الجديد 2027 بشكل رسمى حفاظاً على سلامة المواطنين. وجاء قرار الإلغاء الجماعي نتيجة توقعات الأرصاد الجوية بسوء الأحوال الجوية وشدة الرياح واضطراب الأمواج في السواحل والمرتفعات. وفي المقابل، تواصل بعض المناطق الأخرى تنظيم فعاليات بديلة ومقيدة بإجراءات أمنية مشددة، مثل مسيرة الصعود الفجري نحو جبل توكسانسونغ في مدينة أوسان لتنظيم أنشطة كتابة الأمنيات ورسائل التفاؤل بالعام الجديد وسط تدابير مشددة لتنظيم حركة المرور.",
+        "en": "Local authorities in Ulleung, Uljin, Pohang, and other regions in South Korea officially cancelled public events to welcome the New Year 2027 to ensure citizen safety. The mass cancellation decision came as a result of weather forecasts predicting adverse weather conditions, strong winds, and rough seas along coasts and high altitudes. Meanwhile, some other regions continue to organize alternative and restricted events under strict security measures, such as the dawn hiking march towards Doksanseong fortress in Osan city to hold New Year wishing activities and optimism messages amid tight traffic control measures.",
+        "fr": "Les autorités locales des comtés d'Ulleung, d'Uljin, de Pohang et d'autres régions de Corée du Sud ont officiellement annulé les événements publics d'accueil du Nouvel An 2027 afin de garantir la sécurité des citoyens. La décision d'annulation massive est intervenue à la suite de prévisions météorologiques annonçant des conditions climatiques défavorables, des vents violents et une mer agitée le long des côtes et en altitude. Parallèlement, d'autres régions continuent d'organiser des événements alternatifs et restreints sous des mesures de sécurité strictes, telles que la marche de randonnée matinale vers la forteresse de Doksanseong dans la ville d'Osan pour mener des activités de vœux du Nouvel An et des messages d'optimisme au milieu de mesures strictes de contrôle de la circulation."
+      }
+    },
+    {
+      "term": "comisiones obreras",
+      "countries": [
+        "ES"
+      ],
+      "category": "world",
+      "news": "https://www.elmundo.es/internacional/2026/12/28/6b32b8a5e4d4d897198b4584.html",
+      "why": {
+        "ar": "نددت نقابة \"كوميسيونيس أوبريراس\" بنقص الموظفين مع بدء تشغيل الوحدات القضائية الجديدة في منطقة مورسيا الإسبانية.",
+        "en": "The Comisiones Obreras union denounced a shortage of staff with the launch of new judicial units in Spain's Murcia region.",
+        "fr": "Le syndicat Comisiones Obreras a dénoncé un manque de personnel avec le lancement de nouvelles unités judiciaires dans la région espagnole de Murcie."
+      },
+      "summary": {
+        "ar": "أعربت نقابة العمال الإسبانية البارزة \"كوميسيونيس أوبريراس\" (CC.OO.) عن قلقها الشديد واستنكارها للنقص الحاد في أعداد الموظفين والعاملين الإداريين مع انطلاق عمل الوحدات القضائية الجديدة في منطقة مورسيا. وأوضحت النقابة أن هذا العجز في الكوادر البشرية من شأنه أن يعرقل سير العدالة ويبطئ إنجاز القضايا المقدمة للمواطنين. وفي سياق نقابي آخر، احتفت النقابة بالنجاح والمتابعة الواسعة التي حققتها أول أيام الإضراب الذي نفذه عمال التوصيل (الرايدرز) للمطالبة بتحسين ظروف العمل والأجور.",
+        "en": "The prominent Spanish workers' union Comisiones Obreras (CC.OO.) expressed deep concern and denounced the acute shortage of administrative staff and personnel coinciding with the launch of operations in new judicial units in the Murcia region. The union explained that this shortage in human resources would hinder the administration of justice and slow down the processing of cases filed by citizens. In another union context, the union celebrated the success and widespread participation achieved on the first day of the strike carried out by delivery riders demanding improved working conditions and wages.",
+        "fr": "Le syndicat de travailleurs espagnol Comisiones Obreras (CC.OO.) a exprimé sa vive préoccupation et a dénoncé le manque aigu de personnel administratif et de fonctionnaires coïncidant avec le lancement des opérations de nouvelles unités judiciaires dans la région de Murcie. Le syndicat a expliqué que cette pénurie de ressources humaines entraverait le fonctionnement de la justice et ralentirait le traitement des dossiers présentés par les citoyens. Dans un autre contexte syndical, le syndicat s'est félicité du succès et de la participation massive enregistrés lors du premier jour de grève menée par les livreurs pour réclamer l'amélioration des conditions de travail et des salaires."
       }
     }
   ]
