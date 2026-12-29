@@ -1,24 +1,315 @@
 {
-  "updated": "2026-12-29T11:44:48.300Z",
+  "updated": "2026-12-29T12:02:32.047Z",
   "items": [
+    {
+      "term": "اليَمَن",
+      "countries": [
+        "SA",
+        "IQ"
+      ],
+      "category": "world",
+      "news": "https://www.aljazeera.net/news/liveblog/2026/12/28/%d8%a7%d9%84%d9%8a%d9%85%d9%86-%d9%85%d8%a8%d8%a7%d8%b4%d8%b1-%d8%a7%d9%84%d9%82%d9%88%d8%a7%d8%aa-%d8%a7%d9%84%d8%ad%d9%83%d9%88%d9%85%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d9%87%d8%af%d9%81-6",
+      "why": {
+        "ar": "قُتل قائد المنطقة العسكرية الرابعة وتصاعدت المعارك العنيفة وقصف المخا وتعز وسط اتساع رقعة المواجهات الميدانية.",
+        "en": "The commander of the fourth military region was killed amid intense fighting and shelling in Taiz and Mokha as confrontations escalated.",
+        "fr": "Le commandant de la quatrième région militaire a été tué au milieu de combats intenses et de bombardements à Taïz et Mokha."
+      },
+      "summary": {
+        "ar": "تشهد مدن يمنية عدة تصعيداً عسكرياً واسع النطاق بين القوات الحكومية وجماعة أنصار الله الحوثيين، تخللته معارك عنيفة وقصف مدفعي تركز في محيط مدينة تعز المحاصرة. وأعلنت قيادة محور تعز العسكري مقتل قائد المنطقة العسكرية الرابعة ضمن عمليات فجر اليمن، إضافة إلى استهداف منصة إطلاق صواريخ موجهة. وأسفرت هذه المواجهات المستمرة عن حركة نزوح واسعة للأهالي نحو مناطق صحراوية آمنة نسبياً في لحج، وسط ظروف معيشية صعبة للنازحين.",
+        "en": "Yemen is witnessing a wide-scale military escalation between government forces and Houthi fighters, marked by fierce battles and heavy shelling concentrated around the besieged city of Taiz. The Taiz military axis announced the death of the commander of the fourth military region during ongoing operations, alongside strikes targeting a guided missile launcher. The persistent fighting has triggered displacement among residents fleeing to relatively safe desert areas in Lahij, where they face difficult living conditions in makeshift camps.",
+        "fr": "Le Yémen connaît une escalade militaire à grande échelle entre les forces gouvernementales et les Houthis, marquée par de féroces combats et des bombardements concentrés autour de la ville assiégée de Taïz. L'axe militaire de Taïz a annoncé la mort du commandant de la quatrième région militaire lors d'opérations en cours, ainsi que des frappes contre un lance-missiles. Ces affrontements persistants ont provoqué des déplacements de civils fuyant vers des zones désertiques de Lahij, où ils font face à des conditions de vie difficiles."
+      }
+    },
     {
       "term": "donald trump",
       "countries": [
         "NG",
-        "SA",
-        "AE"
+        "SA"
       ],
       "category": "world",
       "news": "https://www.bbc.com/news/articles/c6d99q3lgje4o",
       "why": {
-        "ar": "أكد الرئيس الأمريكي دونالد ترامب أن كوبا تشكل تهديداً أمنياً بسبب برنامجها للطائرات المسيّرة، بينما شكك محللون في قدرات هavana العسكرية على شن هجمات ضد واشنطن.",
-        "en": "US President Donald Trump stated that Cuba posed a security threat due to its drone program, while analysts questioned Havana's military capabilities to launch attacks against Washington.",
-        "fr": "Le président américain Donald Trump a affirmé que Cuba représentait une menace sécuritaire en raison de son programme de drones, tandis que des analystes ont mis en doute les capacités militaires de La Havane à lancer des attaques contre…"
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب عن تنفيذ ضربة دقيقة ضد منشأة عسكرية وحوض بناء مركب في كوبا بعد اتهامها بإدارة برنامج متطور للطائرات المسيرة.",
+        "en": "US President Donald Trump announced a precision strike against a military facility and naval shipyard in Cuba after accusing it of running a sophisticated drone program.",
+        "fr": "Le président américain Donald Trump a annoncé une frappe de précision contre une installation militaire et un chantier naval à Cuba, l'accusant de mener un programme sophistiqué de drones."
       },
       "summary": {
-        "ar": "اتهمت إدارة الرئيس الأمريكي دونالد ترامب كوبا بإدارة برنامج عسكري خطير ومتطور يضم طائرات مسيّرة وصواريخ وزوارق هجومية، مما دفع بقوات الاحتلال لتنفيذ ضربة عسكرية مبكرة يوم الإثنين. وذكر ترامب أن هذه الأسلحة تشكل خطراً مباشراً على القوات الأمريكية وطرق الملاحة والبر الرئيسي للولايات المتحدة. من جانبهم، شكك بعض المحللين في قدرة الجيش الكوبي الفعلية على شن هجمات هجومية ضد أهداف أمريكية أو وجود نية حقيقية لدى النظام الكوبي للقيام بذلك. وفي المقابل، اعتبر مدير الاستخبارات الوطنية جاي كلايتون أن هذه القدرات تمثل تغيراً في المشهد الأمني بالمنطقة نظر لقرب كوبا من السواحل الأمريكية. وتتواصل التفاعلات السياسية والدبلوماسية وسط ترقب لتطورات الموقف بين البلدين.",
-        "en": "The administration of US President Donald Trump accused Cuba of running a dangerous and sophisticated military program involving drones, missiles, and attack boats, prompting a military strike on Monday morning. Trump stated that these weapons posed a direct threat to American forces, shipping lanes, and the US mainland. In contrast, some analysts questioned whether the Cuban military actually possesses the capability to launch offensive attacks against US targets or if the regime has any such intent. Meanwhile, Director of National Intelligence Jay Clayton argued that these capabilities represent a shift in the regional threat landscape given Cuba's proximity to the US. Political and diplomatic reactions continue to unfold as observers monitor further developments between the two nations.",
-        "fr": "L'administration du président américain Donald Trump a accusé Cuba de mener un programme militaire dangereux et sophistiqué comprenant des drones, des missiles et des bateaux d'attaque, ce qui a motivé une frappe militaire lundi matin. Trump a déclaré que ces armes constituaient une menace directe pour les forces américaines, les voies de navigation et le territoire continental des États-Unis. En revanche, certains analystes ont mis en doute la capacité réelle de l'armée cubaine à lancer des attaques offensives contre des cibles américaines ou l'existence d'une telle intention de la part du régime. De son côté, le directeur du renseignement national, Jay Clayton, a soutenu que ces capacités représentent un changement dans le paysage des menaces régionales en raison de la proximité de Cuba avec les États-Unis. Les réactions politiques et diplomatiques se poursuivent alors que les observateurs surveillent de près l'évolution de la situation entre les deux pays."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب تنفيذ ضربة عسكرية دقيقة استهدفت منشأة عسكرية وحوضاً للبحرية في كوبا، مبرراً الهجوم بوجود برنامج كوبي متطور للطائرات بدون طيار يهدد القوات الأمريكية وطرق الشحن والبر الرئيسي. وفي المقابل، حذرت هافانا من الرد على هذا التصعيد، بينما شكك بعض المحللين في قدرة الجيش الكوبي الفعلي على شن هجمات ضد أهداف أمريكية. وأشار مسؤولون في الاستخبارات الأمريكية إلى أن هذه القدرات تمثل تغيراً في المشهد الأمني الإقليمي، خاصة مع قرب القواعد العسكرية الأمريكية من الجزيرة.",
+        "en": "US President Donald Trump announced a precise military strike targeting a military facility and naval shipyard in Cuba, justifying the action by pointing to an alleged sophisticated Cuban drone program that threatened American forces, shipping lanes, and the US mainland. Havana warned of retaliation following the strike, while some analysts questioned the actual capability of the Cuban military to launch offensive attacks against US targets. US intelligence officials stated that these capabilities represent a shift in the regional threat landscape, given the proximity of American military installations.",
+        "fr": "Le président américain Donald Trump a annoncé une frappe militaire précise ciblant une installation militaire et un chantier naval à Cuba, justifiant l'attaque par l'existence d'un programme de drones cubain menaçant les forces américaines. La Havane a mis en garde contre des représailles, tandis que certains analystes ont remis en doute la capacité réelle de l'armée cubaine à lancer des attaques. Des responsables du renseignement américain ont indiqué que ces capacités représentent un changement dans le paysage des menaces régionales."
+      }
+    },
+    {
+      "term": "julián herranz casado",
+      "countries": [
+        "ES",
+        "IT"
+      ],
+      "category": "world",
+      "news": "https://www.abc.es/espana/andalucia/cordoba/muere-anos-cardenal-cordobes-julian-herranz-historico-20261229124029-nts.html",
+      "why": {
+        "ar": "توفي الكاردينال الإسباني خوليان هيرانز كاسادو، أبرز خبراء القانون الكانوني في الفاتيكان، في روما عن عمر ناهز 96 عاماً.",
+        "en": "Spanish Cardinal Julián Herranz Casado, a veteran Vatican canon lawyer, passed away in Rome at the age of 96.",
+        "fr": "Le cardinal espagnol Julián Herranz Casado, un éminent canoniste du Vatican, est décédé à Rome à l'âge de 96 ans."
+      },
+      "summary": {
+        "ar": "توفي الكاردينال الإسباني خوليان هيرانز كاسادو في العاصمة الإيطالية روما عن عمر ناهز 96 عاماً، بعد مسيرة امتدت لأكثر من ستة عشر عقداً من النشاط القانوني والرعوي في الفاتيكان. يُعد الراحل أحد أبرز المراجع المؤثرة في قانون الكنيسة، حيث بدأ عمله في الكوريا الرومانية عام 1960 وشارك في التحضير للمجمع الفاتيكاني الثاني، فضلاً عن دوره الرئيسي في صياغة قانون الكانون لعام 1983. خدم كاسادو تحت قيادة ستة بابوات وشارك كناخب في خمسة مجامع انتخابية بابوية خلال مسيرته الطويلة.",
+        "en": "Spanish Cardinal Julián Herranz Casado passed away in Rome at the age of 96, following more than six decades of legal and pastoral service in the Vatican. Considered one of the most influential authorities on canon law, he began his work in the Roman Curia in 1960 under Pope John XXIII, participating in preparations for the Second Vatican Council and playing a key role in the revision leading to the 1983 Code of Canon Law. Casado served under six popes and participated as an elector in five papal conclaves during his career.",
+        "fr": "Le cardinal espagnol Julián Herranz Casado est décédé à Rome à l'âge de 96 ans, après plus de six décennies d'activité juridique et pastorale au Vatican. Considéré comme l'une des autorités les plus influentes en droit canonique, il a débuté sa carrière à la Curie romaine en 1960 sous le pontificat de Jean XXIII, participant aux préparatifs du concile Vatican II et jouant un rôle clé dans la révision du Code de droit canonique de 1983. Il a servi sous six papes et a participé en tant qu'électeur à cinq conclaves."
+      }
+    },
+    {
+      "term": "البنك الأهلي المصري",
+      "countries": [
+        "EG",
+        "AE"
+      ],
+      "category": "business",
+      "news": "https://www.skynewsarabia.com/middle-east/1914384-%D8%A8%D9%86%D9%88%D9%83-%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D8%AA%D9%82%D9%8A%D8%AF-%D9%88%D8%B5%D9%88%D9%84-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA%D9%87%D9%85-%D9%8A%D8%AD%D8%AF%D8%AB",
+      "why": {
+        "ar": "بدأت بنوك مصرية بتقييد وصول عملاء الخارج إلى حساباتهم عبر التطبيقات الرقمية في إجراء احترازي لمواجهة الهجمات السيبرانية.",
+        "en": "Egyptian banks have begun restricting overseas customers' access to their accounts via digital apps as a precautionary measure against cyberattacks.",
+        "fr": "Des banques égyptiennes ont commencé à restreindre l'accès des clients à l'étranger à leurs comptes via des applications numériques à titre préventif."
+      },
+      "summary": {
+        "ar": "فاجأت بنوك حكومية وأجنبية في مصر عملاءها المقيمين في الخارج بقرارات تقييد الوصول إلى حساباتهم المصرفية عبر التطبيقات الرقمية دون سابق إنذار. وأوضح مصدر مسؤول في البنك الأهلي المصري أن هذا الإجراء يأتي ضمن تدابير احترازية مشددة لحماية أموال العملاء من تزايد الهجمات السيبرانية العالمية التي تعتمد على الذكاء الاصطناعي لفك شفرات التأمين. وأكد البنك عدم إلغاء المعاملات، مشيراً إلى اشتراط استخدام شريحة اتصال مصرية مفعلة عليها خدمة التجوال لإتمام عمليات الدخول بدلاً من شبكات الواي فاي الأجنبية.",
+        "en": "Government and foreign banks in Egypt surprised expatriate customers by restricting digital access to their bank accounts without prior notice. An official source at the National Bank of Egypt explained that this step is part of strict precautionary measures to protect client accounts from a surge in global cyberattacks utilizing artificial intelligence to crack security codes. The bank emphasized that transactions are not canceled, but access requires using an active Egyptian SIM card with roaming services enabled rather than foreign Wi-Fi networks.",
+        "fr": "Des banques gouvernementales et étrangères en Égypte ont restreint l'accès numérique des clients résidant à l'étranger à leurs comptes sans préavis. Une source officielle de la Banque nationale d'Égypte a expliqué que cette mesure s'inscrit dans le cadre de précautions strictes pour protéger les comptes contre l'augmentation des cyberattaques mondiales utilisant l'intelligence artificielle. La banque a précisé que les transactions ne sont pas annulées, mais que l'accès nécessite l'utilisation d'une carte SIM égyptienne avec itinérance active."
+      }
+    },
+    {
+      "term": "2027",
+      "countries": [
+        "US",
+        "MA"
+      ],
+      "category": "business",
+      "news": "https://www.newsweek.com/economists-raise-2027-inflation-interest-rate-fears-ahead-of-new-year-12879550",
+      "why": {
+        "ar": "تتزايد مخاوف الاقتصاديين حيال معدلات التضخم وأسعار الفائدة المتوقعة لعام 2027 وسط ضغوط سياسية ومؤشرات اقتصادية مستمرة.",
+        "en": "Economists' concerns regarding inflation and interest rates for 2027 are growing amid political pressures and persistent economic indicators.",
+        "fr": "Les inquiétudes des économistes concernant l'inflation et les taux d'intérêt pour 2027 augmentent au milieu de pressions politiques et d'indicateurs économiques persistants."
+      },
+      "summary": {
+        "ar": "تواجه السياسات النقدية الأمريكية توقعات اقتصادية مقلقة لعام 2027، في ظل استمرار التضخم عند مستويات أعلى بكثير من المستهدف البلمري البالغ 2 بالمئة، رغم تراجع أسعار الطاقة مؤخراً. وأظهرت بيانات مؤشر نفقات الاستهلاك الشخصي بقاء الأسعار مرتفعة، مما يعمق الخلافات المحتملة بين صانعي السياسات الاقتصادية ومطالب الإدارة الأمريكية بخفض أسعار الفائدة. ويحذر خبراء الاقتصاد من أن لزوجة التضخم وعدم تراجعه بالشكل المطلوب ستشكلان تحدياً رئيسياً للاحتياطي الفيدرالي في إدارة الاقتصاد خلال الفترة القادمة.",
+        "en": "U.S. monetary policy faces concerning economic forecasts for 2027 as inflation persists well above the central bank's long-term target of 2 percent, despite recent drops in energy prices. Personal Consumption Expenditures data revealed that price pressures remain elevated, fueling potential friction between economic policymakers and the administration's demands to slash interest rates. Economists warn that stubborn inflation failing to trend downward will pose a major challenge for the Federal Reserve in managing economic governance.",
+        "fr": "La politique monétaire américaine fait face à des prévisions économiques inquiétantes pour 2027, l'inflation persistant bien au-dessus de l'objectif de 2 % de la banque centrale malgré la baisse récente des prix de l'énergie. Les données sur les dépenses de consommation personnelle montrent que les pressions sur les prix restent élevées, alimentant d'éventuelles tensions entre les décideurs et les demandes de l'administration de baisser les taux d'intérêt. Les économistes préviennent que l'inflation tenace constituera un défi majeur pour la Réserve fédérale."
+      }
+    },
+    {
+      "term": "ösym",
+      "countries": [
+        "TR"
+      ],
+      "category": "world",
+      "news": "https://www.hurriyet.com.tr/bilgi/galeri/saglik-bakanligi-sozlesmeli-personel-atamalari-ne-zaman-osym-kilavuzu-yayimlandi-mi-43430757",
+      "why": {
+        "ar": "أعلن مركز القياس والاختيار والتوجيه التركي ÖSYM عن بدء استقبال رغبات التعيين لموظفي وزارة الصحة بعقود ضمن التقويم الجديد.",
+        "en": "The Turkish Selection and Placement Center (ÖSYM) announced the opening of preferences for contracted health ministry staff appointments.",
+        "fr": "Le Centre de sélection et de placement turc (ÖSYM) a ouvert la période de choix pour les nominations de personnel contractuel du ministère de la Santé."
+      },
+      "summary": {
+        "ar": "أعلن مركز القياس والاختيار والتوجيه التركي عن تفاصيل دليل التفضيلات ومواعيد التقديم الخاصة بتعيين الموظفين المتعاقدين لصالح وزارة الصحة ضمن عملية التوظيف. وبحسب الإعلان الرسمي، يستمر استقبال خيارات المرادفين الحاصلين على درجات اختبار انتقاء الموظفين العموميين عبر الموقع الإلكتروني المخصص حتى تاريخ محدد من الأسبوع القادم دون وجود أي نية لتمديد المواعيد النهائية المحددة بدقة.",
+        "en": "The Turkish Selection and Placement Center has released the preference guide and application schedule for the recruitment of contracted personnel for the Ministry of Health. According to the official announcement, candidates holding the required public personnel selection examination scores can submit their preferences through the designated online portal until a set deadline next week, with authorities stressing that the application period will not be extended.",
+        "fr": "Le Centre de sélection et de placement turc a publié le guide des préférences et le calendrier de candidature pour le recrutement de personnel contractuel pour le ministère de la Santé. Selon l'annonce officielle, les candidats disposant des scores requis aux examens de sélection du personnel peuvent soumettre leurs choix via le portail en ligne désigné jusqu'à une date limite fixée pour la semaine prochaine, les autorités soulignant que la période ne sera pas prolongée."
+      }
+    },
+    {
+      "term": "emirates extreme el nino study",
+      "countries": [
+        "AE"
+      ],
+      "category": "science",
+      "news": "https://www.thenationalnews.com/news/uae/2026/12/29/uae-could-see-90-per-cent-more-rainfall-during-super-el-nino-study-suggests/",
+      "why": {
+        "ar": "أظهرت دراسة أكاديمية في الإمارات احتمال زيادة هطول الأمطار بنسبة تصل إلى 90 بالمئة خلال ظاهرة النينو القوية.",
+        "en": "An academic study in the UAE suggests the country could experience up to 90 percent more rainfall during extreme El Nino conditions.",
+        "fr": "Une étude académique aux Émirats suggère que le pays pourrait connaître jusqu'à 90 % de précipitations en plus lors d'un épisode d'El Nino extrême."
+      },
+      "summary": {
+        "ar": "توصلت دراسة علمية أجريت في جامعة خليفة إلى أن دولة الإمارات قد تشهد زيادة في معدلات هطول الأمطار تصل إلى 90 بالمئة فوق المعدل الطبيعي خلال فترات ظاهرة النينو المناخية الشديدة. وأشارت البحث إلى أن هذه الظاهرة قد تضيف نحو 16 إلى 17 يوماً ماطراً إضافياً، وترتبط أيضاً بانخفاض درجات الحرارة خلال الشتاء وارتفاعها صيفاً بمقدار درجتين مئويتين. وتأتي هذه النتائج في وقت تحذر فيه المنظمات الدولية من تأثيرات التغيرات المناخية العالمية على أنماط الطقس وشح المياه في الشرق الأوسط.",
+        "en": "A scientific study conducted at Khalifa University found that the UAE could experience up to 90 percent more rainfall than average during extreme El Nino conditions. The research indicates that stronger El Nino events could bring 16 to 17 extra wet days, and are associated with cooler winter temperatures alongside hotter summers with daily highs rising by up to 2°C. These findings arrive as international organizations warn of worsening water shortages and changing weather patterns across the Middle East due to global climate phenomena.",
+        "fr": "Une étude scientifique menée à l'Université Khalifa a révélé que les Émirats arabes unis pourraient connaître jusqu'à 90 % de précipitations en plus que la moyenne lors d'épisodes extrêmes d'El Niño. La recherche indique que ces événements intérieurs pourraient apporter 16 à 17 jours de pluie supplémentaires, tout en étant associés à des hivers plus frais et des étés plus chauds. Ces résultats interviennent alors que des organisations internationales mettent en garde contre l'aggravation des pénuries d'eau au Moyen-Orient."
+      }
+    },
+    {
+      "term": "aemet",
+      "countries": [
+        "ES"
+      ],
+      "category": "world",
+      "news": "https://www.20minutos.es/nacional/las-dos-espanas-nochevieja-una-despedira-ano-inmersa-lluvias-nieblas-heladas-otra-con-una-temperatura-20-grados_7078396_0.html",
+      "why": {
+        "ar": "أفادت وكالة الأرصاد الجوية الإسبانية AEMET بحدوث تغير حاد في الأحوال الجوية وهطول أمطار وثلوج وانخفاض في درجات الحرارة مع مطلع العام الجديد.",
+        "en": "The Spanish meteorological agency AEMET reported a sharp change in weather conditions with rain, snow, and dropping temperatures ahead of the new year.",
+        "fr": "L'agence météorologique espagnole AEMET a fait état d'un changement brutal des conditions météorologiques avec de la pluie, de la neige et une baisse des températures."
+      },
+      "summary": {
+        "ar": "تشهد إسبانيا تبايناً واضحاً في الأحوال الجوية تزامناً مع احتفالات نهاية العام، حيث أعلنت وكالة الأرصاد الجوية وفريق الخبراء عن اقتراب جبهة باردة محملة بالأمطار والرياح لتنهي الأجواء المستقرة السابقة. وتوقعت الأرصاد انخفاضاً ملحوظاً في درجات الحرارة وصقيعاً في المناطق الداخلية والشمالية مع تساقط الثلوج في المرتفعات المنخفضة بدءاً من الأول من يناير. في المقابل، تستمر المناطق الساحلية على البحر المتوسط وفي إقليم أندلسيا في تسجيل درجات حرارة معتدلة تصل إلى 20 درجة مئوية خلال منتصف النهار.",
+        "en": "Spain is experiencing a stark contrast in weather conditions as the year draws to a close, with the state meteorological agency and forecasters warning of an incoming cold front bringing widespread rain and wind to end the mild spell. Forecasters predicted a significant drop in temperatures, inland frosts, and low-altitude snow starting January 1st. Conversely, Mediterranean coastal areas and Andalusia are expected to enjoy milder daytime temperatures reaching up to 20 degrees Celsius during peak hours.",
+        "fr": "L'Espagne connaît un net contraste météorologique à l'approche de la fin d'année, l'agence météorologique nationale et les prévisionnistes annonçant l'arrivée imminente d'un front froid apportant pluies et vents. Les météorologues prévoient une baisse sensible des températures, des gelées à l'intérieur des terres et de la neige à basse altitude dès le 1er janvier. En revanche, les zones côtières de la Méditerranée et l'Andalousie devraient continuer à jouir de températures douces atteignant 20 degrés Celsius en journée."
+      }
+    },
+    {
+      "term": "julián quiñones",
+      "countries": [
+        "IT"
+      ],
+      "category": "sports",
+      "news": "https://www.marca.com/futbol/liga-arabia-saudi/2026/12/29/muere-mujer-julian-quinones.html",
+      "why": {
+        "ar": "أعلن نادي القادسية السعودي وفاة عيناء اللاعب الدولي المكسيكي جوليان كينيونيس مقدماً تعازيه الحارة له.",
+        "en": "Saudi club Al Qadsiah announced the passing of the wife of Mexican international player Julián Quiñones, expressing its deepest condolences.",
+        "fr": "Le club saoudien d'Al Qadsiah a annoncé le décès de l'épouse de l'international mexicain Julián Quiñones, exprimant ses plus sincères condoléances."
+      },
+      "summary": {
+        "ar": "توفيت السيدة أنا غابرييلا، زوجة اللاعب المكسيكي الدولي جوليان كينيونيس والمهاجم في صفوف نادي القادسية السعودي. وأصدر النادي بياناً رسمياً عبر منصاته يقدم فيه خالص التعاسير والمواساة للاعب وأسرته في هذا المصاب الأليم، داعياً الجميع إلى احترام خصوصية العائلة خلال هذه الفترة الصعبة. ولم يصدر اللاعب أي تعليق علني حتى الآن، وسط تفاعل واسع من الأوساط الرياضية والجماهيرية لتعزية اللاعب الذي قضى عطلة عيد الميلاد في مسقط رأسه بالمكسيك.",
+        "en": "Ana Gabriela, the wife of Mexican international footballer and Al Qadsiah forward Julián Quiñones, has passed away. The Saudi club released an official statement expressing its sincere condolences and sympathy to the player and his family during this difficult time, urging the public to respect their privacy. The player has not yet made any public comments, amid widespread expressions of sympathy from the sports community following the tragic loss during the holiday period.",
+        "fr": "Ana Gabriela, l'épouse de l'international mexicain et attaquant d'Al Qadsiah Julián Quiñones, est décédée. Le club saoudien a publié un communiqué officiel exprimant ses sincères condoléances au joueur et à sa famille, tout en demandant de respecter leur vie privée en cette période difficile. Le joueur n'a pas encore fait de commentaires publics, tandis que la communauté sportive a exprimé son soutien massif à la suite de cette disparition survenue pendant les fêtes."
+      }
+    },
+    {
+      "term": "robbie williams denosh bennett tribute",
+      "countries": [
+        "AU"
+      ],
+      "category": "culture",
+      "news": "https://www.news.com.au/entertainment/music/robbie-williams-mourns-death-of-friend-and-bandmate-denosh-bennett/news-story/afc52e6900429ccf723fa6ab09276775",
+      "why": {
+        "ar": "نعى النوب البريطاني روبي ويليامز مغنية الكورال دينوش بينيت التي توفيت عن عمر 50 عاماً بعد صراع طويل مع المرض.",
+        "en": "British pop star Robbie Williams paid an emotional tribute to his backing vocalist Denosh Bennett, who passed away at 50 after battling cancer.",
+        "fr": "La popstar britannique Robbie Williams a rendu un hommage émouvant à sa choriste Denosh Bennett, décédée à 50 ans après un combat contre le cancer."
+      },
+      "summary": {
+        "ar": "توفيت المغنية ومؤدية الكورال دينوش بينيت، إحدى عضوات فرقة الفنان البريطاني روبي ويليامز، عن عمر ناهز 50 عاماً إثر صراع استمر ست سنوات مع مرض السرطان. ونشر ويليامز رسالة تأبين مؤثرة عبر فيها عن حزنه العميق لفقدان صديقته وزميلته، مشيداً بشجاعتها الكبيرة وقوتها في مواجهة المرض وشراستها في الدفاع عن حياتها وعملها الفني. وأشار زوجها الذي أعلن الخبر أولاً إلى أن رحيلها ترك فراغاً كبيراً في عائلة فريق العمل الموسيقي.",
+        "en": "Backing vocalist Denosh Bennett, a member of British pop star Robbie Williams' touring band, has died at the age of 50 after a six-year battle with cancer. Williams penned an emotional tribute expressing deep sorrow over the loss of his friend and colleague, praising her immense talent, fierce energy, and the courage with which she fought her illness. Her husband was the first to share the news, noting that her vibrant presence and powerful performances leaves a lasting legacy in their musical family.",
+        "fr": "La choriste Denosh Bennett, membre de la troupe de la popstar britannique Robbie Williams, est décédée à l'âge de 50 ans après un combat de six ans contre le cancer. Williams a publié un vibrant hommage exprimant sa profonde tristesse suite à la perte de son amie et collègue, saluant son immense talent et le courage avec lequel elle a lutté contre la maladie. Son mari a été le premier à annoncer la triste nouvelle, soulignant l'impact marquant de sa présence au sein de leur famille musicale."
+      }
+    },
+    {
+      "term": "فائدة",
+      "countries": [
+        "EG"
+      ],
+      "category": "business",
+      "news": "https://www.youm7.com/story/2026/12/27/%D9%85%D9%88%D8%AC%D8%A9-%D8%BA%D9%84%D8%A7%D8%A1-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D8%AA%D8%B6%D8%B1%D8%A8-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D8%A7-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%AA%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%88%D8%AA%D9%8F%D8%B9%D9%82%D8%AF-%D9%85%D9%87%D9%85%D8%A9/7669856",
+      "why": {
+        "ar": "تواصل الشركات الأمريكية رفع أسعار منتجاتها وسط طلب قوي، مما يهدد بإبقاء معدلات التضخم مرتفعة ويعقد جهود الاحتياطي الفيدرالي.",
+        "en": "US companies continue to raise product prices amid strong demand, threatening to keep inflation elevated and complicate Federal Reserve efforts.",
+        "fr": "Les entreprises américaines continuent d'augmenter leurs prix face à une forte demande, menaçant de maintenir une inflation élevée et de compliquer la tâche de la Fed."
+      },
+      "summary": {
+        "ar": "تتجه الشركات الأمريكية نحو استمرار سياسة رفع أسعار السلع والخدمات مستفيدة من مرونة المستهلكين، في خطوة تنذر بتثبيت التضخم عند مستويات فوق الهدف البالغ 2 بالمئة. وحسب تقارير اقتصادية حديثة، دفعت صدمات اقتصادية متتالية منذ الجائحة الشركات إلى تعديل استراتيجيات التسعير، مما يرفع متوسط توقعات زيادة الأسعار خلال الفترة المقبلة ويعقد مهمة مجلس الاحتياطي الفيدرالي في السيطرة على الأسعار لحماية القوة الشرائية للدولار.",
+        "en": "US companies are persisting with policies of raising prices for goods and services by capitalizing on consumer demand elasticity, a trend that threatens to anchor inflation above the 2 percent target. According to recent economic reports, successive economic shocks since the pandemic have prompted corporations to fundamentally alter pricing strategies, elevating expected price hikes and complicating the Federal Reserve's mission to curb inflation and protect the dollar's purchasing power.",
+        "fr": "Les entreprises américaines poursuivent leur politique de hausse des prix des biens et services en tirant parti de la flexibilité de la demande des consommateurs, une tendance qui menace de maintenir l'inflation au-dessus de l'objectif de 2 %. Selon de rrécents rapports économiques, des chocs économiques successifs ont poussé les entreprises à modifier leurs stratégies de prix, ce qui complique la mission de la Réserve fédérale pour ramener l'inflation à son taux cible."
+      }
+    },
+    {
+      "term": "selina grotian",
+      "countries": [
+        "DE"
+      ],
+      "category": "sports",
+      "news": "https://www.bild.de/sport/mehr-sport/weltcup-traenen-drama-um-unsere-olympia-heldin-aicher-6b337df3a4f50cb842f6bb12",
+      "why": {
+        "ar": "أجرى الاتحاد الألماني للتزلج تعديلات جذرية على تشكيلة كأس العالم للبياثلون، في حين غابت الموهوبة سيلينا غروتريان عن القائمة.",
+        "en": "The German Ski Association made radical changes to its Biathlon World Cup squad, with talented athlete Selina Grotian remaining absent.",
+        "fr": "La Fédération allemande de ski a apporté des changements radicaux à sa sélection pour la Coupe du monde de biathlon, Selina Grotian restant absente."
+      },
+      "summary": {
+        "ar": "أعلن الاتحاد الألماني للتزلج عن إعادة هيكلة جذرية لتشكيلته المشاركة في منافسات كأس العالم للبياثلون، وسط غياب مستمر للرياضية الشابة سيلينا غروتريان عن الفريق الأساسي. وتأتي هذه التغييرات في وقت تعاملت فيه وسائل الإعلام والرياضيون مع نتائج مخيبة للآمال وخروج مبكر لبعض نجوم الفريق في المسابقات الأخيرة، مما دفع المسؤولين إلى اتخاذ قرارات صارمة لإعادة بناء القدرات التنافسية للمنتخب الألماني في المحافل الدولية القادمة.",
+        "en": "The German Ski Association announced a radical restructuring of its squad for the Biathlon World Cup, with talented young athlete Selina Grotian continuing to miss out on selection. These roster changes come as German teams navigate setbacks and early exits in recent competitions, prompting sports officials to implement strict squad adjustments to rebuild the national team's competitive standing for upcoming international events.",
+        "fr": "La Fédération allemande de ski a annoncé une restructuration radicale de son équipe pour la Coupe du monde de biathlon, tandis que la jeune athlète Selina Grotian continue de manquer à l'appel. Ces changements interviennent alors que l'équipe traverse des difficultés et des éliminations précoces lors des dernières compétitions, poussant les responsables à prendre des mesures strictes pour reconstruire la compétitivité de la sélection nationale en vue des prochaines échéances."
+      }
+    },
+    {
+      "term": "la razón",
+      "countries": [
+        "ES"
+      ],
+      "category": "culture",
+      "news": "https://www.hola.com/actualidad/20261229943338/nuria-roca-juan-del-val-hija-olivia-abrazo-navidad-nueva-jersey/",
+      "why": {
+        "ar": "سافر الزوجان الإسبانيان نوريا روكا وخوان دل فال إلى نيوجيرسي للقاء ابنتهما صغرى بعد أربعة أشهر من الفراق الدراسي.",
+        "en": "Spanish couple Nuria Roca and Juan del Val traveled to New Jersey to reunite with their youngest daughter after four months apart.",
+        "fr": "Le couple espagnol Nuria Roca et Juan del Val s'est rendu dans le New Jersey pour retrouver leur fille cadette après quatre mois de séparation."
+      },
+      "summary": {
+        "ar": "سافر الثنائي الإسباني الشهير نوريا روكا وخوان دل فال برفقة أبنائهما إلى ولاية نيوجيرسي الأمريكية لتحقيق اللقاء المنتظر مع ابنتهم الصغرى أوليفيا، البالغة من العمر 16 عاماً، والتي تدرس هناك منذ أربعة أشهر. وعادة ما يقضي الزوجان احتفالات أعياد الميلاد في مسقط رأسهما بمدينة فالنسيا وسط التقاليد العائلية العريقة، لكنهما حرصا هذا العام على السفر عبر الأطلسي لتعويض فترة الغياب الطويلة واحتضان ابنتهما والتعرف على الأسرة المضيفة لها.",
+        "en": "Famous Spanish television personalities Nuria Roca and Juan del Val traveled with their older children to New Jersey for a long-awaited reunion with their 16-year-old daughter Olivia, who has been studying abroad for four months. While the couple traditionally celebrates the Christmas holidays surrounded by family in Valencia following local customs, they made the transatlantic trip this year to embrace their daughter and meet the host family she has been living with during her studies.",
+        "fr": "Le couple d'artistes espagnols Nuria Roca et Juan del Val s'est rendu avec ses enfants dans le New Jersey pour des retrouvailles très attendues avec leur fille cadette Olivia, 16 ans, qui étudie à l'étranger depuis quatre mois. Bien que le couple célèbre traditionnellement les fêtes de fin d'année en famille à Valence selon les coutumes locales, ils ont fait le voyage transatlantique cette année pour serrer leur fille dans leurs bras et rencontrer la famille d'accueil."
+      }
+    },
+    {
+      "term": "31 aralık",
+      "countries": [
+        "TR"
+      ],
+      "category": "world",
+      "news": "https://www.hurriyet.com.tr/bilgi/galeri/31-aralik-ve-1-ocakta-hastaneler-saglik-ocaklari-acik-mi-2027-yilbasi-calisma-saatleri-43430654",
+      "why": {
+        "ar": "أوضحت الجهات الرسمية في تركيا طبيعة عمل المستشفيات والمراكز الصحية والمدارس يوم الحادي والثلاثين من ديسمبر ويوم رأس السنة.",
+        "en": "Official authorities in Turkey clarified the operating hours of hospitals, health centers, and banks on December 31 and New Year's Day.",
+        "fr": "Les autorités officielles en Turquie ont clarifié les horaires d'ouverture des hôpitaux, centres de santé et banques les 31 décembre et 1er janvier."
+      },
+      "summary": {
+        "ar": "مع اقتراب نهاية العام، تساءل المواطنون في تركيا عن الوضع القانوني والخدمي ليومي الخميس 31 ديسمبر والجمعة 1 يناير من حيث دوام المؤسسات الرسمية والصحية. وأكدت المصادر الرسمية استنادا إلى قانون العطلات العامة أن يوم 31 ديسمبر ليس عطلة رسمية ولا نصف يوم، وعليه ستستمر المستشفيات الحكومية والمراكز الصحية والصيدليات في تقديم خدماتها الاعتيادية. وفي المقابل، يُعد يوم 1 يناير عطلة رسمية كاملة تغلق خلالها الدوائر الحكومية والمستوصفات أبوابها أمام المراجعين.",
+        "en": "As the year approaches its end, citizens in Turkey inquired about the working hours and legal status of public institutions, hospitals, and pharmacies on December 31 and January 1. Official sources clarified that based on national holiday laws, December 31 is neither a public holiday nor a half-day, meaning state hospitals, family health centers, and pharmacies will operate on normal working schedules. In contrast, January 1 is a full official public holiday, during which routine outpatient clinics and health centers remain closed.",
+        "fr": "À l'approche de la fin de l'année, les citoyens turcs se sont informés sur les horaires de fonctionnement des institutions publiques et des hôpitaux les 31 décembre et 1er janvier. Les sources officielles ont rappelé que, selon la législation sur les jours fériés, le jour du 31 décembre n'est ni un jour férié ni un demi-jour, et que les hôpitaux et pharmacies fonctionneront donc normalement. En revanche, le 1er janvier est un jour férié officiel complet, durant lequel les services de santé de routine seront fermés."
+      }
+    },
+    {
+      "term": "romelu lukaku",
+      "countries": [
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://www.sozcu.com.tr/lukaku-ayrilik-icin-sart-kostu-belcikali-golcuden-aziz-yildirim-i-kizdiracak-talep-p394443",
+      "why": {
+        "ar": "اشترط المهاجم البلجيكي روميلو لوكاكو حصوله على جزء كبير من مستحقاته المالية للموافقة على الرحيل عن صفوف نادي فنربخشة.",
+        "en": "Belgian striker Romelu Lukaku has demanded a significant portion of his financial dues to agree to leave Fenerbahce.",
+        "fr": "L'attaquant belge Romelu Lukaku a exigé le versement d'une grande partie de ses dus financiers pour accepter de quitter Fenerbahçe."
+      },
+      "summary": {
+        "ar": "وضع المهاجم البلجيكي روميلو لوكاكو شروطاً صارمة للموافقة على رحيله عن نادي فنربخشة التركي خلال فترة الانتقالات الشتوية الحالية. وتلقى اللاعب عرضاً جاداً من نادي سلتا فيغو الإسباني يتضمن عقداً لمدة عام براتب مغر، لكن لوكاكو طالب إدارة فنربخشة بدفع مبلغ كبير من إجمالي مستحقاته المالية المتأقيضة كشرط لفسخ العقد. وتبقى إدارة النادي التركي برئاسة رئيس النادي في مواجهة معضلة تلبية شروط اللاعب المالية المعقدة وسط ترقب الجماهير.",
+        "en": "Belgian striker Romelu Lukaku has set strict financial conditions to agree to his departure from Turkish club Fenerbahce during the winter transfer window. The player received an official proposal from Spanish La Liga side Celta Vigo offering a multi-year contract with a solid salary, but Lukaku demanded that Fenerbahce pay a major part of his remaining guaranteed wages to terminate his contract. Club management is now weighing how to handle the player's steep demands amid growing fan attention.",
+        "fr": "L'attaquant belge Romelu Lukaku a posé des conditions strictes pour accepter de quitter le club turc de Fenerbahçe lors du mercato hivernal. Le joueur a reçu une proposition du Celta Vigo en Liga, mais Lukaku a exigé que Fenerbahçe lui verse une grande partie de ses indemnités restantes pour résilier son contrat. La direction du club turc doit maintenant faire face aux exigences financières complexes du joueur, suscitant l'attention des supporters."
+      }
+    },
+    {
+      "term": "cemil ipekçi",
+      "countries": [
+        "TR"
+      ],
+      "category": "culture",
+      "news": "https://www.hurriyet.com.tr/kelebek/hayat/modaci-cemil-ipekci-hastaneye-kaldirildi-43430754",
+      "why": {
+        "ar": "نُقل مصمم الأزياء التركي الشهير جميل إيبكجي إلى المستشفى إثر تعرضه لوعكة صحية مفاجئة في منزله بمدينة بودروم.",
+        "en": "Famous Turkish fashion designer Cemil Ipekci was hospitalized after suffering a sudden health issue at his home in Bodrum.",
+        "fr": "Le célèbre couturier turc Cemil Ipekci a été hospitalisé après avoir soudainement mal ressenti à son domicile de Bodrum."
+      },
+      "summary": {
+        "ar": "تعرض مصمم الأزياء التركي البارز جميل إيبكجي لوعكة صحية طارئة في منزله الواقع بمنطقة بودروم التابعة لمحافظة موغلا التركية. وعلى الفور، استدعت بلاغات الأسر الإسعاف الطبي الذي توجه إلى منزله وقدم له الاسعافات الأولية الميدانية قبل نقله على متن سيارة إسعاف إلى مستشفى بودروم الحكومي لتلقي العلاج اللازم. ولم تصدر أي بيانات رسمية من المستشفى أو عائلته توضح طبيعة المرض أو تفاصيل حالته الصحية الحالية.",
+        "en": "Prominent Turkish fashion designer Cemil Ipekci suffered an emergency health setback at his residence in Bodrum, Mugla province. Emergency medical teams were dispatched to his home following an urgent call, providing initial first aid before transferring him by ambulance to the Bodrum State Hospital for comprehensive medical treatment. Neither the hospital nor his family members have yet issued an official statement detailing the exact nature of his sudden illness or his current health status.",
+        "fr": "Le célèbre couturier turc Cemil Ipekci a eu un problème de santé d'urgence à son domicile de Bodrum, dans la province de Mugla. Des équipes médicales d'urgence ont été dépêchées sur place pour lui prodiguer les premiers soins avant de le transporter en ambulance vers l'hôpital étatique de Bodrum. Ni l'hôpital ni sa famille n'ont encore publié de communiqué officiel détaillant la nature exacte de sa maladie soudaine ou son état de santé actuel."
+      }
+    },
+    {
+      "term": "فيدل كاسترو",
+      "countries": [
+        "SA"
+      ],
+      "category": "world",
+      "news": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85/%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%A7%D9%84%D9%84%D8%A7%D8%AA%D9%8A%D9%86%D9%8A%D8%A9/5358036-%D9%85%D8%A7%D8%B0%D8%A7-%D9%86%D8%B9%D8%B1%D9%81-%D8%B9%D9%86-%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%B3%D8%AA%D8%A9-%D8%A7%D9%84%D8%B0%D9%8A%D9%86-%D9%8A%D8%AF%D9%8A%D8%B1%D9%88%D9%86-%D9%83%D9%88%D8%A8%D8%A7%D8%9F",
+      "why": {
+        "ar": "تتولى ست قيادات رئيسية في كوبا إدارة شؤون البلاد وسط هيكل معقد يجمع الحزب وعائلة كاسترو والأجهزة العسكرية والأمنية.",
+        "en": "Six key leaders manage affairs in Cuba within a complex power structure involving the party, the Castro family, and military agencies.",
+        "fr": "Six dirigeants clés gèrent les affaires à Cuba au sein d'une structure de pouvoir complexe impliquant le parti, la famille Castro et les services militaires."
+      },
+      "summary": {
+        "ar": "ألقى تقرير صحفي الضوء على هيكلية السلطة في كوبا بعد عقود من حكم الراحل فيدل كاسترو وتنازل شقيقه راؤول عن قيادة الحزب، مبيناً أن الحكم بات يتوزع بين ثلاث مجموعات رئيسية تضم قيادة الحزب الشيوعي، عائلة كاسترو، والمؤسسة العسكرية. وأشار التقرير إلى وجود ستة قادة سياسيين وعسكريين بارزين يديرون المشهد الحالي في هافانا، وسط تعقيدات سياسية تواجه المفاوضات الدولية وتكهنات حول تأثيرات الضغوط الخارجية على النظام الكوبي ومستقبله.",
+        "en": "A press report highlighted the power structure in Cuba decades after Fidel Castro's revolution and his brother Raul stepping down from party leadership, noting that governance is now shared among three main groups: the Communist Party leadership, the Castro family, and the military and intelligence apparatus. The report pointed out that six prominent leaders currently steer events in Havana amid political complexities affecting international negotiations and speculation over how external pressure might impact the regime's future.",
+        "fr": "Un reportage de presse a mis en lumière la structure du pouvoir à Cuba des décennies après la révolution de Fidel Castro et le retrait de son frère Raúl, notant que la gouvernance est désormais partagée entre le parti communiste, la famille Castro et l'appareil militaire. Le rapport a souligné que six dirigeants de premier plan pilotent la situation actuelle à La Havane au milieu de complexités politiques affectant les négociations internationales et des spéculations sur l'impact des pressions extérieures."
       }
     }
   ]
