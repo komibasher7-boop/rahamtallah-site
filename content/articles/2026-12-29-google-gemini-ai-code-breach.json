@@ -1,0 +1,79 @@
+{
+  "slug": "2026-12-29-google-gemini-ai-code-breach",
+  "date": "2026-12-29",
+  "published": "2026-12-29T16:49:17.856Z",
+  "updated": "2026-12-29T16:49:17.856Z",
+  "title": "اختراق أمني يعرض كود نماذج \"جيميني\" الذكية للاختراق في عيد الميلاد",
+  "description": "أعلنت شركة غوغل عن تعرض بيئة اختبار سحابية لاختراق إلكتروني يومي 24 و 25 ديسمبر، استولى خلاله مخترق عبر بيانات اعتماد موظف على شفرات نموذجي الذكاء الاصطناعي \"جيميني 4 كربون\" و\"جيميني 4 هيدروجين\". وفي الوقت الذي أكدت…",
+  "tags": [
+    "غوغل",
+    "أمن سيبراني",
+    "ذكاء اصطناعي",
+    "جيميني",
+    "اختراق بيانات"
+  ],
+  "category": "tech",
+  "body": "## تفاصيل الاختراق الأمني في عطلة عيد الميلاد\n\nأعلنت شركة \"غوغل\" (Google) أنها واجهت اختراقاً أمنياً خلال عطلة عيد الميلاد، وتحديداً في يومي 24 و25 ديسمبر، حيث تمكن مهاجم من الوصول إلى بيئة اختبار سحابية مستقلة تستضيف نماذج الذكاء الاصطناعي التابعة للشركة. وبحسب ما نشرته منصات مثل \"9to5Google\" و\"إنجادجيت\" (Engadget)، فقد استغل المهاجم ثغرة مرتبطة ببيانات اعتماد تخص أحد موظفي الشركة لانتزاع والحصول على نسخ من الشفرات البرمجية لنماذج ذكاء اصطناعي متاحة للجمهور.\n\nوقد جرى الكشف عن هذا الحادث عبر مدونة رسمية شارك في كتابتها مسؤولون أمنيون في غوغل، بينهم هيثر أثكينز وكريس بيتز، حيث أشاروا إلى أن المهاجم فقد إمكانية الوصول لاحقاً، وتعمل الشركة حالياً بالتعاون مع وجهات إنفاذ القانون للتحقيق في الحادث وتحديد هوية المهاجم.\n\n## النماذج المستهدفة وطبيعة الأكواد المسروقة\n\nأوضحت التقارير، بما في ذلك ما ورد في موقع \"نوميراما\" (Numerama)، أن الاختراق طال نموذجي \"جيميني 4 كربون\" (Gemini 4 Carbon) و\"جيميني 4 هيدروجين\" (Gemini 4 Hydrogen). ويُعد نموذج \"كربون\" الأحدث والأقوى ضمن فئته مع قدرات متقدمة في مجالات الأمن السيبراني والترميز، بينما تم إطلاق \"هيدروجين\" في منتصف نوفمبر للمهام اليومية.\n\nوعلى الرغم من وضوح النماذج المستهدفة، أشارت المصادر إلى أن إعلان غوغل لم يوضح بشكل مفصل طبيعة «الكود» الذي تم نسخه؛ وما إذا كانت الشفرة تقتصر على أسطر البرمجة التي كتبها المهندسون أم تشمل أوزان النماذج والمليارات من المعلمات التي تحوي خبرات التدريب، وهو ما يجعل تقييم الأثر الحقيقي للاختراق أمراً صعباً.\n\n## موقف غوغل والتدابير الاحترازية\n\nفي المقابل، حرصت غوغل على طمأنة المستخدمين والأسواق عبر التأكيد على عدم وجود أي مؤشرات تدل على العبث بالنماذج، أو تورط داخلي، أو وصول غير مصرح به إلى بيانات العملاء والمستخدمين أو بيانات التدريب الخاصة بالنماذج. كما شددت الشركة على عدم رصد أي مؤشر يفيد بوصول الجاني إلى نماذج أخرى، خصوصاً تلك غير المبرمحة للطرح المستقبلي أو الأجيال القادمة.\n\nوأشارت التقارير المستندة إلى بيانات غوغل وشركة \"غرافا\" (Grafa) إلى أن هذا الحادث يأتي في سياق تصاعد ملحوظ في محاولات استهداف شركات التقنية المتقدمة. فقد ذكرت غوغل أنها رصدت مؤخراً «عدداً من المحاولات» للوصول إلى أكواد نماذج الذكاء الاصطناعي أو استخلاصها واختلاسها، وهو ما يتطابق جزئياً مع تقارير أخرى في القطاع مثل تلك المتعلقة بشركة الذكاء الاصطناعي الفرنسية \"ميسترال\" التي واجهت بدورها هجوماً سيبرانياً طال بعض بيئاتها الاختبارية.\n\n## التداعيات وآفاق المستقبل في قطاع التقنية\n\nتُسلط هذه الحادثة الضوء على التحديات الأمنية المتزايدة التي تواجهها شركات الذكاء الاصطناعي الكبرى في حماية ملكيتها الفكرية ونماذجها المتقدمة ضد الهجمات السيبرانية وعمليات الاستخلاص أو الاستنباط المعرفي. ومع اتخاذ غوغل لإجراءات تصعيدية تشمل تعزيز آليات الكشف التلقائي وضبط الحسابات بسرعة بالتعاون مع جهات إنفاذ القانون، يبقى على المتابعين مراقبة مدى تأثير هذه الثغرات على ثقة المطورين والمؤسسات في البيئات السحابية للاختبار والتطوير، وكيفية تعامل الشركات الكبرى مع محاولات التجسس الصناعي المستمرة في قطاع الذكاء الاصطناعي المتسارع.",
+  "sources": [
+    {
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "publisher": "Engadget"
+    },
+    {
+      "title": "Google suffers ‘cyber intrusion’ over Christmas, Gemini Carbon & Hydrogen code stolen",
+      "url": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
+      "publisher": "9to5Google"
+    },
+    {
+      "title": "Piratage chez Google : l’entreprise annonce s’être fait voler « du code » de Gemini 4 Carbon, son modèle d’IA le plus…",
+      "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+      "publisher": "Numerama"
+    },
+    {
+      "title": "Google discloses cyber theft of Gemini AI code over Christmas",
+      "url": "https://www.thenews.com.pk/latest/1429551-google-discloses-cyber-theft-of-gemini-ai-code-over-christmas",
+      "publisher": "The News International"
+    },
+    {
+      "title": "Google confirms code theft involving two Gemini models",
+      "url": "https://grafa.com/en/news/united-states/google-gemini-4-hydrogen-carbon-code-theft-cybersecurity-breach",
+      "publisher": "Grafa"
+    },
+    {
+      "title": "Google's Gemini models hit by cyber intrusion: Hackers obtain code from two AI models",
+      "url": "https://www.firstpost.com/tech/google-gemini-model-code-theft-cyber-intrusion-ai-security-14069800.html",
+      "publisher": "Firstpost"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Google discloses a cyber breach over Christmas where hackers stole source code from two of its Gemini AI models",
+  "photo_checked": "2026-12-29T16:49:17.915Z",
+  "kind": "story",
+  "summary": "أعلنت شركة غوغل عن تعرض بيئة اختبار سحابية لاختراق إلكتروني يومي 24 و 25 ديسمبر، استولى خلاله مخترق عبر بيانات اعتماد موظف على شفرات نموذجي الذكاء الاصطناعي \"جيميني 4 كربون\" و\"جيميني 4 هيدروجين\". وفي الوقت الذي أكدت فيه الشركة سلامة بيانات المستخدمين وعدم مساس النماذج غير المذكورة، أشارت تقارير إلى تنامي محاولات استخراج واختلاس الشفرات في قطاع التقنية.",
+  "key_points": [
+    "تعرضت بيئة اختبار سحابية مستقلة تابعة لغوغل لاختراق أمني يومي عيد الميلاد 24 و25 ديسمبر.",
+    "استغل المهاجم ثغرة تتعلق ببيانات اعتماد أحد الموظفين للحصول على نسخ من كود نموذجي \"جيميني 4 كربون\" و\"جيميني 4 هيدروجين\".",
+    "أكدت غوغل عدم وجود أي مؤشرات على العبث بالنماذج أو الوصول إلى بيانات العملاء أو المستخدمين أو بيانات التدريب.",
+    "كشفت الشركة عن رصد عدة محاولات سابقة للوصول إلى كود نماذج الذكاء الاصطناعي أو استخلاصها أو استخراجها من قبل جهات مختلفة."
+  ],
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/f27748cf3ff01c.webp",
+    "wide": "assets/photos/f27748cf3ff01c-wd8f4.webp",
+    "name": {
+      "ar": "خوادم البيانات في مركز تقني، مما يمثل البنية التحتية للحوسبة السحابية.",
+      "en": "Data servers in a technical facility, representing cloud computing infrastructure.",
+      "fr": "Serveurs de données dans une installation technique, représentant l'infrastructure du cloud computing."
+    },
+    "title": "Wikimedia Foundation Servers-8055 08.jpg",
+    "author": "Victorgrigas",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_08.jpg",
+    "year": 2012
+  },
+  "image": "assets/photos/f27748cf3ff01c-wd8f4.webp"
+}
