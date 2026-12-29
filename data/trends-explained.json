@@ -1,35 +1,60 @@
 {
-  "updated": "2026-12-29T19:33:03.811Z",
+  "updated": "2026-12-29T19:56:19.706Z",
   "items": [
     {
-      "term": "spurs vs brighton",
+      "term": "everton vs man city",
       "countries": [
+        "US",
         "IN",
         "FR",
-        "ES",
-        "NG",
+        "TR",
         "CA",
         "AU",
         "SA",
         "EG"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+      "news": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
       "why": {
-        "ar": "استضاف توتنهام هوتسبير فريق برايتون آند هوف ألبيون ضمن منافسات بطولة الدوري الإنجليزي الممتاز.",
-        "en": "Tottenham Hotspur faced Brighton & Hove Albion in a Premier League fixture.",
-        "fr": "Tottenham Hotspur a affronter Brighton & Hove Albion lors d'un match de Premier League."
+        "ar": "مانشستر سيتي يستعد لمواجهة إيفرتون في الدوري الإنجليزي الممتاز وسط تحذيرات من المدرب إنزو ماريسكا للاعبيه.",
+        "en": "Manchester City prepares to face Everton in the Premier League amid warnings from manager Enzo Maresca to his squad.",
+        "fr": "Manchester City se prépare à affronter Everton en Premier League, l'entraîneur Enzo Maresca avertissant ses joueurs de se méfier de leur adversaire."
       },
       "summary": {
-        "ar": "التقى توتنهام هوتسبير مع برايتون آند هوف ألبيون في مباراة حاسمة ضمن منافسات الدوري الإنجليزي الممتاز وسط ترقب جماهير وخبراء كرة القدم. وخلال التصريحات التي سبقت اللقاء، أثنى مدرب برايتون فابيان هورزلر على منافسه مؤكداً أن توتنهام يتواجد في مركز خادع وغير معبر عن إمكانياته الحقيقية في جدول الترتيب. من جهته، دخل برايتون المباراة وهو يقدم مستويات قوية بوصفه أحد أبرز الفرق الهجومية في البطولة هذا الموسم. وتسعى هذه المواجهة إلى تحديد مدى قدرة الفريقين على المضي قدماً في سباق المراكز المتقدمة وحجز مقاعد أوروبية. وشهدت التحضيرات تركيزاً كبيراً على الجوانب التكتيكية والبدنية نظراً لقوة المنافسة وتقارب المستويات بين الطرفين.",
-        "en": "Tottenham Hotspur met Brighton & Hove Albion in a crucial Premier League fixture amidst high anticipation from fans and football experts. Ahead of the match, Brighton manager Fabian Hurzeler praised his opponents, insisting that Tottenham are in a false position in the league table compared to their actual quality. Meanwhile, Brighton entered the match displaying strong form as one of the league's top attacking sides this season. The clash serves as an important test of both teams' ambitions to push forward in the race for advanced positions and European spots. Preparations focused heavily on tactical and physical aspects given the intense competition and close level between the two sides.",
-        "fr": "Tottenham Hotspur a rencontré Brighton & Hove Albion lors d'un match crucial de Premier League sous le regard attentif des supporters et des experts du football. Avant la rencontre, l'entraîneur de Brighton, Fabian Hurzeler, a fait l'éloge de ses adversaires, insistant sur le fait que Tottenham se trouve dans une position en trompe-l'œil au classement par rapport à sa véritable valeur. De son côté, Brighton aborde le match en affichant une forme solide en tant que l'une des meilleures formations offensives du championnat cette saison. Cette confrontation constitue un test important pour les ambitions des deux équipes dans la course aux places européennes. Les préparatifs se sont fortement concentrés sur les aspects tactiques et physiques compte tenu de la forte concurrence."
+        "ar": "يلتقي نادي مانشستر سيتي مع إيفرتون في الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز على ملعب غوديسون بارك. ووجه المدرب إنزو ماريسكا تحذيراً للاعبيه من صعوبة اللقاء رغم تراجع نتائج إيفرتون في الآونة الأخيرة. وتظهر الأرقام تاريخاً مميزاً للمهاجم إرلينغ هالاند الذي سجل سبعة أهداف في ست مواجهات سابقة ضد إيفرتون دون أن يتذوق طعم الهزيمة. كما ألمح ماريسكا إلى إمكانية إجراء تدوير في التشكيلة الأساسية بسبب ضغط المباريات المستمر كل ثلاثة أيام. ويسعى مانشستر سيتي لمواصلة الانتصارات والضغط على صدارة جدول الترتيب.",
+        "en": "Manchester City visits Everton for a Premier League fixture at Goodison Park. Head coach Enzo Maresca warned his players not to underestimate Everton despite their recent poor form. Striker Erling Haaland holds a strong record against the Toffees, having scored seven goals in six appearances without losing. Maresca also signaled potential squad rotation due to the heavy match schedule of playing every three days. Manchester City aims to secure three points to maintain pressure at the top of the Premier League table.",
+        "fr": "Manchester City se déplace sur le terrain d'Everton dans le cadre de la 18e journée de Premier League. L'entraîneur Enzo Maresca a mis en garde ses joueurs contre tout relâchement face à une équipe d'Everton en difficulté. L'attaquant Erling Haaland affiche un bilan impressionnant contre Everton, avec sept buts marqués en six matchs sans moindre défaite. Maresca a également évoqué des rotations dans son effectif en raison du rythme intense des matchs joués tous les trois jours. Manchester City cherche à s'imposer pour poursuivre sa course en haut du classement."
+      }
+    },
+    {
+      "term": "spurs vs brighton",
+      "countries": [
+        "FR",
+        "TR",
+        "NG",
+        "CA",
+        "AU",
+        "SA",
+        "AE",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+      "why": {
+        "ar": "توتنهام هوتسبر يستضيف برايتون آند هوف ألبيون في مواجهة ضمن الدوري الإنجليزي الممتاز على ملعب توتنهام.",
+        "en": "Tottenham Hotspur hosts Brighton & Hove Albion in a Premier League encounter at Tottenham Hotspur Stadium.",
+        "fr": "Tottenham Hotspur accueille Brighton & Hove Albion pour une affiche de Premier League au Tottenham Hotspur Stadium."
+      },
+      "summary": {
+        "ar": "يستقبل توتنهام هوتسبر فريق برايتون آند هوف ألبيون ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. ويدخل برايتون المباراة بصفته الفريق الأكثر تسجيلاً في الدوري هذا الموسم برصيد 36 هدفاً في 17 مباراة. وصرح مدرب برايتون فابيان هورزلر أن توتنهام يتواجد في مركز لا يعكس مستواه الحقيقي مشيداً بأداء الخصم. في المقابل يسعى توتنهام بقيادة روبرتو دي زيربي لتمديد سلسلة عدم الهزيمة على أرضه إلى سبع مباريات متتالية. وتقترب المواجهة بين الفريقين في ظل تنافس قوي على المراكز المؤهلة للمسابقات الأوروبية والصدارة.",
+        "en": "Tottenham Hotspur takes on Brighton & Hove Albion in an 18th-round Premier League clash at Tottenham Hotspur Stadium. Brighton enters the match as the highest-scoring team in the league this season with 36 goals in 17 matches. Brighton manager Fabian Hurzeler stated that Tottenham's league position does not reflect their actual quality on the pitch. Meanwhile, Spurs aim to extend their unbeaten home streak in the Premier League to seven matches. Both teams are looking to secure a vital victory to bolster their respective top-four and title ambitions.",
+        "fr": "Tottenham Hotspur affronte Brighton & Hove Albion lors de la 18e journée de Premier League au Tottenham Hotspur Stadium. Brighton aborde la rencontre en tant que meilleure attaque du championnat avec 36 buts inscrits en 17 matchs. L'entraîneur de Brighton Fabian Hurzeler a affirmé que la position de Tottenham au classement ne reflétait pas sa réelle valeur. De son côté, Tottenham cherche à prolonger sa série d'invincibilité à domicile à sept matchs consécutifs. Ce match s'annonce décisif pour les deux équipes dans la course aux places européennes et au sommet du classement."
       }
     },
     {
       "term": "hull vs leeds",
       "countries": [
-        "IN",
+        "FR",
         "TR",
         "NG",
         "CA",
@@ -41,19 +66,20 @@
       "category": "sports",
       "news": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
       "why": {
-        "ar": "التقى فريقا هال سيتي و ليدز يونايتد في مواجهة مرتقبة ضمن منافسات الدوري الإنجليزي الممتاز.",
-        "en": "Hull City and Leeds United met in an anticipated fixture in the Premier League.",
-        "fr": "Hull City et Leeds United se sont rencontrés lors d'une rencontre très attendue en Premier League."
+        "ar": "هال سيتي يستضيف ليدز يونايتد في ديربي يوركشاير ضمن منافسات الدوري الإنجليزي الممتاز.",
+        "en": "Hull City hosts Leeds United in a Yorkshire derby match at the MKM Stadium.",
+        "fr": "Hull City accueille Leeds United pour un derby du Yorkshire au MKM Stadium."
       },
       "summary": {
-        "ar": "استضاف ملعب إم كيه إم مباراة ديربي يوركشاير بين هال سيتي وليدز يونايتد ضمن الجولة الثامنةعد عشرة من الدوري الإنجليزي الممتاز في ختام مباريات العام. وتعتبر هذه المواجهة هي الأولى تاريخياً بين الفريقين في مسابقة البريميرليغ، مما زاد من حدة المنافسة وأهميتها الجماهيرية. دخل ليدز اللقاء وهو يحتل المركز السادس برصيد 27 نقطة، بينما تواجد هال سيتي في المركز التاسع برصيد 25 نقطة. واجه أصحاب الأرض تحديات تمثلت في غياب عدد من العناصر الأساسية بسبب الإيقاف والإصابات، في حين سعى ليدز لتعزيز مركزه المتقدم في جدول الترتيب. وتابعت الجماهير اللقاء باهتمام كبير لمعرفة ما ستسفر عنه نتيجة هذا الصراع المحلي الهام.",
-        "en": "The MKM Stadium hosted the Yorkshire derby between Hull City and Leeds United as part of the eighteenth round of the Premier League at the end of the year. This match marked the first-ever meeting between the two clubs in the Premier League competition, intensifying its competitive and communal significance. Leeds entered the fixture in sixth place with 27 points, while Hull City occupied ninth place with 25 points. The hosts faced squad challenges due to suspensions and injuries, whereas Leeds aimed to solidify their position in the upper half of the table. Supporters followed the encounter closely to see the outcome of this vital local clash.",
-        "fr": "Le stade MKM a accueilli le derby du Yorkshire entre Hull City et Leeds United dans le cadre de la dix-huitième journée de Premier League en cette fin d'année. Cette confrontation représentait la toute première rencontre de l'histoire entre les deux clubs en Premier League, intensifiant son importance compétitive. Leeds a abordé le match à la sixième place avec 27 points, tandis que Hull City occupait la neuvième place avec 25 points. Les locaux ont dû composer avec des absences dues à des suspensions et des blessures, tandis que Leeds cherchait à consolider sa place dans le haut du classement."
+        "ar": "يلتقي هال سيتي مع ليدز يونايتد على ملعب إم كيه إم في إطار الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. وتعد هذه المواجهة الأولى بين الناديين في تاريخ البريميرليغ رغم لقاءاتهما السابقة في البطولات الأخرى. يدخل ليدز المباراة وهو في المركز السادس برصيد 27 نقطة بينما يحتل هال سيتي المركز التاسع برصيد 25 نقطة. ويحافظ هال سيتي على سجله خالياً من الهزائم على أرضه هذا الموسم تحت قيادة المدرب سيرغي ياكيروفيتش. ويمتلك ليدز فرصة رفع رصيده إلى 30 نقطة وتوسيع الفارق حال تحقيق الفوز خارج دياره.",
+        "en": "Hull City hosts Leeds United at the MKM Stadium in the 18th round of the Premier League season. This encounter marks the very first time the two clubs face each other in Premier League history. Leeds United enters the match sitting sixth in the table with 27 points while Hull City occupies ninth place with 25 points. Hull City remains undefeated at home in the league this season under manager Serhiy Yakirovich. A victory for Leeds would push their tally to 30 points and extend the gap between the two regional rivals.",
+        "fr": "Hull City reçoit Leeds United au MKM Stadium dans le cadre de la 18e journée de Premier League. Cette rencontre constitue le tout premier affrontement entre les deux clubs dans l'histoire de la Premier League. Leeds United aborde ce derby à la 6e place avec 27 points tandis que Hull City pointe au 9e rang avec 25 points. Sous la direction de l'entraîneur Serhiy Yakirovich, Hull City reste invaincu à domicile en championnat cette saison. Un succès de Leeds porterait son total à 30 points et creuserait l'écart avec son rival local."
       }
     },
     {
       "term": "توتنهام ضد برايتون",
       "countries": [
+        "TR",
         "SA",
         "EG",
         "AE",
@@ -62,119 +88,60 @@
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.okaz.com.sa/sport/na/2283331",
+      "news": "https://m.dongqiudi.com/ar/article/100110011",
       "why": {
-        "ar": "تراجع توتنهام هوتسبير لمواجهة برايتون في الدوري الإنجليزي وسط انتقادات وجهها المدرب روبرتو دي زيربي لمهاجمه عمر مرموش.",
-        "en": "Tottenham Hotspur faced Brighton in the Premier League amid criticism directed by manager Roberto De Zerbi toward forward Omar Marmoush.",
-        "fr": "Tottenham Hotspur a affronter Brighton en Premier League sur fond de critiques adressées par l'entraîneur Roberto De Zerbi à l'attaquant Omar Marmoush."
+        "ar": "برايتون هوف ألبيون يواجه توتنهام هوتسبر في الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
+        "en": "Brighton & Hove Albion faces Tottenham Hotspur in matchweek 18 of the Premier League.",
+        "fr": "Brighton & Hove Albion affronte Tottenham Hotspur lors de la 18e journée de Premier League."
       },
       "summary": {
-        "ar": "خاض توتنهام هوتسبير مواجهة قوية أمام برايتون في الدوري الإنجليزي الممتاز وسط تركيز الإعلام على خيارات الجهاز الفني. وقبيل اللقاء، واصل مدرب توتنهام روبرتو دي زيربي توجيه انتقادات علنية للمهاجم المصري عمر مرموش بشأن مستواه وتطوير أدائه. وكان دي زيربي قد استبعد اللاعب في الجولة السابقة أمام بورنموث لعدم الجاهزية البدنية، مطامحاً في رؤية المزيد من الفعالية والقتالية من جانبه. وانضم مرموش إلى صفوف توتنهام خلال الانتقالات الصيفية قادماً من مانشستر سيتي على سبيل الإعارة مع إلزامية الشراء. وشارك الدولي المصري في عدة مواجهات بمختلف المسابقات منذ انضمامه، محاولاً حجز مكان أساسي له في تشكيلة الفريق اللندني.",
-        "en": "Tottenham Hotspur played a strong match against Brighton in the Premier League amid media focus on the coaching staff's selections. Prior to the game, Tottenham manager Roberto De Zerbi continued to openly criticize Egyptian forward Omar Marmoush regarding his performance and development. De Zerbi had previously excluded the player from the squad in the match against Bournemouth due to a lack of physical readiness, demanding more efficiency and combativeness from him. Marmoush joined Tottenham during the summer transfer window on loan from Manchester City with an obligation to buy. The Egyptian international has featured in several fixtures across various competitions since his arrival, striving to secure a regular spot in the London club's lineup.",
-        "fr": "Tottenham Hotspur a disputé un match intense contre Brighton en Premier League sur fond d'attention médiatique portée sur les choix de l'encadrement technique. Avant la rencontre, l'entraîneur de Tottenham, Roberto De Zerbi, a poursuivi ses critiques publiques à l'égard de l'attaquant égyptien Omar Marmoush concernant ses performances. De Zerbi avait précédemment écarté le joueur lors du match contre Bournemouth en raison d'un manque de préparation physique, exigeant davantage d'efficacité de sa part. Marmoush a rejoint Tottenham lors du mercato estival en provenance de Manchester City sous forme de prêt avec obligation d'achat. L'international égyptien a pris part à plusieurs rencontres toutes compétitions confondues depuis son arrivée, cherchant à s'imposer."
+        "ar": "تنطلق مباراة توتنهام هوتسبر وبرايتون هوف ألبيون ضمن الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز موسم 2026-2027. ويمتلك لاعب وسط برايتون جاك هينشلوود سجلاً لافتاً بتسجيله ثلاثة أهداف في آخر أربع مواجهات أمام توتنهام. وفاز برايتون في المباراتين اللتين سجل فيهما هينشلوود سابقاً بنتيجتي 4-2 و4-1. ويدخل هينشلوود المباراة بعد تسجيله هدفين في الجولة الماضية أمام فولهام. ويسعى برايتون لتحقيق الفوز لمواصلة مطاردة المراكز الأولى في جدول الترتيب.",
+        "en": "Tottenham Hotspur takes on Brighton & Hove Albion in matchweek 18 of the 2026-27 Premier League season. Brighton midfielder Jack Hinshelwood boasts a notable record of three goals in his last four games against Tottenham. Brighton won both previous matches in which Hinshelwood scored, recording 4-2 and 4-1 victories. Hinshelwood enters the fixture in strong form after scoring twice in a 4-0 win over Fulham in the previous round. Brighton aims for a victory to maintain their push near the top of the league standings.",
+        "fr": "Tottenham Hotspur reçoit Brighton & Hove Albion pour le compte de la 18e journée de la saison 2026-2027 de Premier League. Le milieu de terrain de Brighton Jack Hinshelwood affiche un bilan de trois buts lors de ses quatre derniers matchs contre Tottenham. Brighton s'est imposé lors des deux rencontres où Hinshelwood a marqué, sur les scores de 4-2 et 4-1. Hinshelwood aborde cette partie en grande forme après avoir inscrit un doublé lors de la victoire 4-0 contre Fulham. Brighton vise les trois points pour rester au contact des premières places du classement."
       }
     },
     {
-      "term": "anthony davis",
+      "term": "إيفرتون ضد مان سيتي",
       "countries": [
-        "IN",
-        "BR",
-        "MX",
+        "DE",
         "TR",
-        "AU"
+        "SA",
+        "EG",
+        "MA",
+        "DZ",
+        "IQ"
       ],
       "category": "sports",
-      "news": "https://sports.yahoo.com/nba/breaking-news/article/warriors-reportedly-trade-for-anthony-davis-send-draymond-green-kristaps-porzingis-to-wizards-in-blockbuster-swap-182956161.html",
+      "news": "https://m.dongqiudi.com/ar/article/100111101",
       "why": {
-        "ar": "أفادت تقارير بانتقال أنتوني ديفيس إلى غولدن سيتي وريورز في صفقة تبادلية كبرى ضمت درايموند غرين وكيستراس بورزينغيس.",
-        "en": "Reports indicated that Anthony Davis was traded to the Golden State Warriors in a blockbuster swap involving Draymond Green and Kristaps Porziņģis.",
-        "fr": "Des rapports ont indiqué qu'Anthony Davis a été transféré aux Golden State Warriors dans le cadre d'un échange majeur impliquant Draymond Green et Kristaps Porziņģis."
+        "ar": "إيفرتون يستقبل مانشستر سيتي في مواجهة مرتقبة بالدوري الإنجليزي الممتاز على ملعب غوديسون بارك.",
+        "en": "Everton hosts Manchester City in a Premier League match at Goodison Park.",
+        "fr": "Everton accueille Manchester City pour un match de Premier League à Goodison Park."
       },
       "summary": {
-        "ar": "شهدت أخبار دوري كرة السلة الأمريكي للمحترفين تطورات كبرى تمثلت في إبرام صفقة تبادلية ضخمة بين عدة أندية. وأكدت مصادر مطلعة انتقال النجم أنتوني ديفيس لصفوف فريق غولدن سيتي وريورز. وفي المقابل، تضمنت الصفقة إرسال اللاعب درايموند غرين وزمليه كيستراس بورزينغيس إلى نادي واشنطن ويزاردز. وتأتي هذه التغييرات في تشكيلات الفرق في إطار مساعي الأندية لتعزيز صفوفها وتحسين مواقعها التنافسية خلال الموسم الحالي. وأثارت هذه التنقلات واسعة النطاق نقاشات عديدة بين المتابعين والمحللين الرياضيين حول تأثيرها المباشر على حظوظ الأندية المعنية.",
-        "en": "Major developments shook the National Basketball Association with the execution of a massive blockbuster trade between franchises. Trusted sources confirmed that star player Anthony Davis is heading to the Golden State Warriors. In return, the complex swap involved sending Draymond Green and teammate Kristaps Porziņģis to the Washington Wizards. These roster shifts are part of the clubs' efforts to strengthen their lineups and improve their competitive standings during the current season. The large-scale transfers sparked widespread discussions among analysts and fans regarding their direct impact on the participating teams' prospects.",
-        "fr": "Des développements majeurs ont secoué la ligue nord-américaine de basketball avec la conclusion d'un échange d'envergure entre plusieurs franchises. Des sources informées ont confirmé le transfert de la vedette Anthony Davis vers les Golden State Warriors. En retour, cet échange complexe a impliqué l'envoi de Draymond Green et de son coéquipier Kristaps Porziņģis aux Washington Wizards. Ces mouvements de personnel s'inscrivent dans le cadre des efforts déployés par les clubs pour renforcer leurs effectifs et améliorer leurs classements compétitifs pour la saison en cours. Ces transferts de grande envergure ont suscité de nombreux débats parmi les observateurs."
+        "ar": "يحل مانشستر سيتي ضيفاً على إيفرتون في إطار منافسات الدوري الإنجليزي الممتاز لكرة القدم. وتكشف الإحصائيات عن خوض مهاجم مانشستر سيتي إيرلينغ هالاند ست مباريات أمام إيفرتون سجل خلالها سبعة أهداف. وحقق فريق مانشستر سيتي برفقة هالاند ثلاثة انتصارات وثلاثة تعادلات دون التعرض لأي هزيمة ضد إيفرتون. وحذر المدرب إنزو ماريسكا لاعبيه من صعوبة اللقاء مشيراً إلى احتمالية إجراء تغييرات وتدوير التشكيلة. ويمثل اللقاء فرصة لمانشستر سيتي لمواصلة تقليص الفارق مع أرسنال صاحب الصدارة.",
+        "en": "Manchester City travels to face Everton in a Premier League fixture at Goodison Park. Statistics show that Manchester City forward Erling Haaland has scored seven goals in six career appearances against Everton. City remains undefeated with Haaland against Everton, recording three wins and three draws. Manager Enzo Maresca warned his squad about the challenge presented by Everton and hinted at player rotation. The match provides Manchester City with an opportunity to keep pressure on league leaders Arsenal.",
+        "fr": "Manchester City se déplace sur la pelouse d'Everton à l'occasion d'une rencontre de Premier League. Les statistiques indiquent que l'attaquant Erling Haaland a inscrit sept buts en six matchs de carrière face à Everton. Avec Haaland dans ses rangs, Manchester City est invaincu contre Everton avec trois victoires et trois matchs nuls. L'entraîneur Enzo Maresca a prévenu ses joueurs de la difficulté du match tout en évoquant des rotations d'effectif. Cette affiche offre à Manchester City l'opportunité de maintenir la pression sur le leader du championnat, Arsenal."
       }
     },
     {
       "term": "هال سيتي ضد ليدز",
       "countries": [
         "SA",
-        "EG",
         "DZ",
         "IQ"
       ],
       "category": "sports",
       "news": "https://jadwallive.com/news/22722",
       "why": {
-        "ar": "التقى هال سيتي مع ليدز يونايتد على ملعب إم كيه إم في الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
-        "en": "Hull City met Leeds United at the MKM Stadium in the eighteenth round of the Premier League.",
-        "fr": "Hull City a rencontré Leeds United au stade MKM lors de la dix-huitième journée de Premier League."
+        "ar": "هال سيتي يستقبل ليدز يونايتد على ملعب إم كيه إم في مواجهة تاريخية بالدوري الإنجليزي الممتاز.",
+        "en": "Hull City hosts Leeds United at the MKM Stadium in a historical Premier League fixture.",
+        "fr": "Hull City accueille Leeds United au MKM Stadium pour une affiche historique en Premier League."
       },
       "summary": {
-        "ar": "احتضن ملعب إم كيه إم ديربي يوركشاير الذي جمع بين هال سيتي وليدز يونايتد في ختام مباريات العام ضمن الدوري الإنجليزي الممتاز. وتعتبر هذه المباراة هي الأولى التي تجمع الناديين في تاريخ المسابقة، مما أعطاها طابعاً استثنائياً. ودخل ليدز اللقاء وهو يحتل المركز السادس برصيد 27 نقطة، بينما تواجد هال سيتي في المركز التاسع برصيد 25 نقطة. وواجه أصحاب الأرض صعوبات تمثلت في غياب بعض العناصر للإيقاف والإصابات، وسط أمل بتحقيق نتيجة إيجابية تخولهم تجاوز منافسهم في الترتيب. من جهته، سعى ليدز لتوسيع الفارق والتقدم أكثر نحو مراكز المقدمة في جدول البريميرليغ.",
-        "en": "The MKM Stadium hosted the Yorkshire derby between Hull City and Leeds United at the end of the year in the Premier League. This match marked the first-ever meeting between the two clubs in the competition's history, giving it an exceptional character. Leeds entered the fixture occupying sixth place with 27 points, while Hull City sat in ninth place with 25 points. The hosts faced difficulties due to player absences from suspensions and injuries, hoping to secure a positive result that would allow them to surpass their opponents in the table. Meanwhile, Leeds aimed to extend the points gap and advance further toward the upper tiers of the Premier League.",
-        "fr": "Le stade MKM a accueilli le derby du Yorkshire opposant Hull City à Leeds United en fin d'année en Premier League. Cette rencontre marquait la toute première confrontation entre les deux clubs dans l'histoire de la compétition, lui conférant un caractère exceptionnel. Leeds a abordé le match à la sixième place avec 27 points, tandis que Hull City occupait la neuvième place avec 25 points. Les locaux ont dû faire face à des difficultés en raison d'absences de joueurs dues à des suspensions et des blessures, espérant obtenir un résultat positif pour dépasser leur adversaire au classement."
-      }
-    },
-    {
-      "term": "tottenham - brighton",
-      "countries": [
-        "MX",
-        "ES",
-        "TR"
-      ],
-      "category": "sports",
-      "news": "https://www.spurs-web.com/spurs-news/unbelievable-fabian-hurzeler-says-tottenham-are-in-false-position-premier-league-table/",
-      "why": {
-        "ar": "التقى توتنهام هوتسبير مع برايتون آند هوف ألبيون في مواجهة مرتقبة ضمن مباريات الدوري الإنجليزي الممتاز.",
-        "en": "Tottenham Hotspur met Brighton & Hove Albion in an anticipated fixture in the Premier League.",
-        "fr": "Tottenham Hotspur a rencontré Brighton & Hove Albion lors d'une rencontre très attendue en Premier League."
-      },
-      "summary": {
-        "ar": "استضاف ملعب توتنهام هوتسبير مباراته المنتظرة ضد برايتون آند هوف ألبيون لحساب الجولات الحاسمة من الدوري الإنجليزي الممتاز. وقبيل اللقاء، أدلى مدرب برايتون فابيان هورزلر بتصريحات وصف فيها الخصم بأنه يتواجد في مركز خادع وغير عادل بجدول الترتيب بالنظر لإمكانياته. وسعى توتنهام لتمديد سلسلة مبارياته المتتالية بدون هزيمة على ملعبه وتقليص الفارق مع المراكز المؤهلة للبطولات الأوروبية. في المقابل، خاض برايتون اللقاء بهدف مواصلة مطاردة متصدر الترتيب أرسنال ومحاولة تقديم تحدٍ حقيقي على لقب البطولة. واتسمت المباراة بالتنافس الشديد نظراً لرغبة كلا الفريقين في السيطرة وفرض أسلوب لعبهما الهجومي.",
-        "en": "The Tottenham Hotspur Stadium hosted its anticipated match against Brighton & Hove Albion for the decisive rounds of the Premier League. Ahead of the fixture, Brighton manager Fabian Hurzeler made remarks describing the opponent as occupying a false and unfair position in the league table given their quality. Tottenham sought to extend their unbeaten home run and close the gap on the European qualification spots. Conversely, Brighton entered the match aiming to continue chasing league leaders Arsenal and mount a genuine challenge for the championship title. The encounter was characterized by intense competition due to both teams' desire to dominate and impose their attacking style of play.",
-        "fr": "Le Tottenham Hotspur Stadium a accueilli son match très attendu contre Brighton & Hove Albion pour les journées décisives de Premier League. Avant la rencontre, l'entraîneur de Brighton, Fabian Hurzeler, a qualifié son adversaire d'équipe occupant une position en trompe-l'œil au classement compte tenu de sa qualité. Tottenham cherchait à prolonger sa série d'invincibilité à domicile et à réduire l'écart avec les places qualificatives pour l'Europe. En face, Brighton abordait le match avec l'objectif de continuer à talonner le leader Arsenal et de lancer un véritable défi pour le titre."
-      }
-    },
-    {
-      "term": "tottenham – brighton",
-      "countries": [
-        "FR",
-        "MA",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-brighton-en-deplacement-mardi-a-tottenham-peut-il-etre-le-nouveau-leicester-champion-dangleterre-il-y-a-onze-ans_sto23367981/story.shtml",
-      "why": {
-        "ar": "واجه توتنهام نظيره برايتون في الدوري الإنجليزي وسط تحديات كبيرة وغياب عدد من اللاعبين عن صفوف الفريقين.",
-        "en": "Tottenham faced Brighton in the Premier League amid significant challenges and the absence of several players from both squads.",
-        "fr": "Tottenham a affronté Brighton en Premier League sur fond de défis importants et de l'absence de plusieurs joueurs des deux effectifs."
-      },
-      "summary": {
-        "ar": "The Premier League match between Tottenham and Brighton featured complex circumstances marked by the absence of numerous players due to injuries and suspensions. Brighton entered the fixture amid fan and media comparisons to Leicester City's historic feat from years prior, aiming to continue their strong performances. Meanwhile, Tottenham attempted to leverage home advantage to overcome squad absences and secure a positive result to boost their league position. Brighton manager Fabian Hurzeler stressed ahead of the match the difficulty of the fixture and the opponent's strength regardless of their current standing. The physical and technical challenges generated a fierce contest throughout the match.",
-        "en": "",
-        "fr": "Le match de Premier League entre Tottenham et Brighton a été marqué par des circonstances complexes caractérisées par l'absence de nombreux joueurs en raison de blessures et de suspensions. Brighton a abordé la rencontre au milieu de comparaisons faites par les supporters avec l'exploit historique de Leicester City, cherchant à poursuivre ses belles performances. De son côté, Tottenham a tenté de tirer parti de l'avantage du terrain pour surmonter les absences de son effectif. L'entraîneur de Brighton, Fabian Hurzeler, a souligné avant la rencontre la difficulté du match et la force de l'adversaire."
-      }
-    },
-    {
-      "term": "hull city – leeds united",
-      "countries": [
-        "FR",
-        "MA",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
-      "why": {
-        "ar": "التقى هال سيتي مع ليدز يونايتد ضمن منافسات الدوري الإنجليزي الممتاز وسط استعدادات فنية وتحديثات للتشكيلات.",
-        "en": "Hull City met Leeds United in the Premier League amidst tactical preparations and lineup updates.",
-        "fr": "Hull City a rencontré Leeds United en Premier League sur fond de préparatifs tactiques et de mises à jour des compositions."
-      },
-      "summary": {
-        "ar": "Hull City played a strong match against Leeds United at the MKM Stadium for the Premier League. Preparations for the fixture saw remarks from Leeds manager Daniel Farke regarding the readiness of certain players such as Ampadu, Okafor, and Gudmundsson. Conversely, the hosts faced additional tactical and physical challenges resulting from influential squad absences. Both teams sought through this important encounter to claim all three points to improve their standings in the domestic league table. The match was characterized by high competitiveness as each side strived to assert territorial dominance.",
-        "en": "",
-        "fr": "Hull City a disputé un match intense contre Leeds United au stade MKM pour le compte de la Premier League. Les préparatifs de la rencontre ont été marqués par des déclarations de l'entraîneur de Leeds, Daniel Farke, concernant la condition de certains joueurs tels qu'Ampadu, Okafor et Gudmundsson. En face, les locaux ont dû faire face à des défis tactiques et physiques supplémentaires découlant d'absences influentes au sein de l'effectif. Les deux équipes cherchaient à travers cette rencontre importante à empocher les trois points."
+        "ar": "يستضيف هال سيتي نظيره ليدز يونايتد في ديربي يوركشاير ضمن الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. وتعتبر هذه المباراة المواجهة الأولى بين الفريقين في تاريخ الدوري الإنجليزي الممتاز. يحتل ليدز المركز السادس برصيد 27 نقطة بينما يأتي هال سيتي في المركز التاسع برصيد 25 نقطة. ولم يتلق هال سيتي أي هزيمة على ملعبه في الدوري هذا الموسم حتى الآن. ويسعى ليدز لتحقيق الفوز والوصول إلى 30 نقطة لتعزيز موقعه في المنافسة على المراكز المتقدمة.",
+        "en": "Hull City faces Leeds United in a Yorkshire derby during matchweek 18 of the Premier League. This match represents the very first fixture between the two clubs in Premier League history. Leeds United sits sixth in the standings with 27 points, while Hull City is ninth with 25 points. Hull City has not suffered a single home defeat in the league so far this season. Leeds aims for a win to reach 30 points and strengthen its position in the top half of the table.",
+        "fr": "Hull City affronte Leeds United dans un derby du Yorkshire lors de la 18e journée de Premier League. Ce match constitue la toute première confrontation entre les deux clubs en Premier League. Leeds United occupe la sixième place avec 27 points, tandis que Hull City se classe neuvième avec 25 points. Hull City n'a subi aucune défaite à domicile en championnat jusqu'à présent cette saison. Leeds cherche à l'emporter pour atteindre 30 points et consolider sa position dans la première moitié du tableau."
       }
     },
     {
@@ -187,71 +154,33 @@
       "category": "world",
       "news": "https://www.i24news.tv/en/news/israel/politics/artc-netanyahu-refuses-to-vacate-prime-minister-s-residence-in-jerusalem-exclusive",
       "why": {
-        "ar": "رفض رئيس الوزراء السابق بنيامين نتنياهو إخلاء مقر إقامة رئيس الوزراء في القدس لحين استكمال أعمال التجديد بمنزله الخاص.",
-        "en": "Former Prime Minister Benjamin Netanyahu refused to vacate the prime minister’s residence in Jerusalem until renovations on his private home are completed.",
-        "fr": "L'ancien Premier ministre Benjamin Netanyahu a refusé de quitter la résidence du Premier ministre à Jérusalem jusqu'à ce que les rénovations de sa maison privée soient terminées."
+        "ar": "بنيامين نتنياهو يرفض إخلاء المقر الرسمي لرئيس الوزراء في القدس تمهيداً لانتقال خلفه غادي أيزنكوت.",
+        "en": "Benjamin Netanyahu refuses to vacate the official Prime Minister's residence in Jerusalem for his successor Gadi Eisenkot.",
+        "fr": "Benyamin Netanyahou refuse de quitter la résidence officielle du Premier ministre à Jérusalem pour son successeur Gadi Eisenkot."
       },
       "summary": {
-        "ar": "أفادت تقارير إخبارية بأن رئيس الوزراء السابق بنيامين نتنياهو يرفض إخلاء المقر الرسمي لرئيس الوزراء في القدس حيث يقيم برفقة زوجته سارة. وبحسب الاتفاق السابق مع رئيس الوزراء الحالي غادي آيزنكوت، كان مفترضاً أن يغادر نتنياهو المجمع السكني لتمكين خلفه من الانتقال إليه. ومع ذلك، أبلغ نتنياهو الجهات المعنية بأنه لن يغادر حتى تنتهي الأجهزة الأمنية ومكتب رئيس الوزراء من إنجاز أعمال تجديد منزله الخاص الواقع في شارع غزة بالقدس. ولم تبدأ أعمال الصيانة حتى الآن ولا توجد معرفة دقيقة بموعد انتهائها، مما أعاد للأذهان حادثة مشابهة وقعت في عام 2021 عندما طلب منه الإخلاء سابقاً. وواجه جهاز الأمن الداخلي والجهات القضائية وضعاً معقداً تطلب التعامل بحساسية مع ملف تسليم المقر.",
-        "en": "News reports indicated that former Prime Minister Benjamin Netanyahu is refusing to vacate the official prime minister’s residence in Jerusalem, where he lives with his wife Sara. According to a previous agreement with current Prime Minister Gadi Eisenkot, Netanyahu was supposed to leave the residential compound to allow his successor to move in. However, Netanyahu informed the relevant authorities that he will not move out until security agencies and the Prime Minister’s Office complete renovations on his private home on Gaza Street in Jerusalem. Maintenance work has yet to begin and there is no known completion date, recalling a similar incident in 2021 when he was previously asked to vacate. Internal security services and judicial authorities faced a delicate situation requiring a sensitive approach to the handover process.",
-        "fr": "Des informations de presse ont indiqué que l'ancien Premier ministre Benjamin Netanyahu refuse de quitter la résidence officielle du Premier ministre à Jérusalem, où il vit avec son épouse Sara. Selon un accord préalable avec l'actuel Premier ministre Gadi Eisenkot, Netanyahu était censé quitter le complexe résidentiel pour permettre à son successeur de s'installer. Cependant, Netanyahu a fait savoir aux autorités concernées qu'il ne partirait pas tant que les services de sécurité et le bureau du Premier ministre n'auraient pas achevé les travaux de rénovation de sa maison privée située rue Gaza à Jérusalem. Les travaux n'ont pas encore commencé et aucune date de fin n'est connue."
+        "ar": "يرفض رئيس الوزراء السابق بنيامين نتنياهو مغادرة المقر الرسمي لرئيس الوزراء في القدس الذي يعيش فيه مع زوجته سارة. وبموجب اتفاق سابق كان من المفترض أن يخلي نتنياهو المقر بحلول العاشر من يناير للسماح لخلفه غادي أيزنكوت بالانتقال إليه. وذكر نتنياهو أنه لن ينتقل حتى يكتمل تجديد منزله الخاص في شارع غزة بالقدس بواسطة جهاز الشاباك أو مكتب رئيس الوزراء. وتسبب هذا التأخير في بقاء أيزنكوت في سكن مؤقت حتى إخلاء المقر الرسمي. وتكرر هذا المشهد سابقاً في عام 2021 عندما تأخر إخلاء المقر لرئيس الوزراء الأسبق نفتالي بينيت.",
+        "en": "Former Prime Minister Benjamin Netanyahu is refusing to vacate the official prime minister's residence in Jerusalem. Under an agreement with Prime Minister Gadi Eisenkot, Netanyahu was expected to move out by January 10 to clear space for his successor. Netanyahu informed officials he will not leave until security upgrades on his private Jerusalem home are completed. Consequently, Eisenkot remains in temporary housing while waiting for the official compound to be freed. A similar situation occurred in 2021 when delays impacted the transition to former Prime Minister Naftali Bennett.",
+        "fr": "L'ancien Premier ministre Benyamin Netanyahou refuse d'évacuer la résidence officielle du Premier ministre à Jérusalem. Selon un accord conclu avec le Premier ministre Gadi Eisenkot, Netanyahou devait quitter les lieux d'ici le 10 janvier. Netanyahou a indiqué qu'il ne déménagerait pas tant que les travaux dans sa maison privée de Jérusalem ne seraient pas achevés. En conséquence, Eisenkot réside actuellement dans un logement temporaire en attendant la libération de la résidence. Un incident similaire s'était déjà produit en 2021 lors de la transition avec l'ancien Premier ministre Naftali Bennett."
       }
     },
     {
-      "term": "south africa vs india",
+      "term": "مولودية الجزائر ضد الساورة",
       "countries": [
-        "AU",
-        "AE"
+        "EG",
+        "DZ"
       ],
       "category": "sports",
-      "news": "https://www.bcci.tv/videos/s-shafali-verma-sets-the-tone-for-2nd-t20i-in-potchefstroom-q037o",
+      "news": "https://www.365scores.com/ar/news/magazine/%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B9%D8%A7%D8%B5%D9%85%D8%A9-%D8%B6%D8%AF-%D8%B4%D8%A8%D8%A7%D8%A8-%D8%AA%D9%85%D9%88/",
       "why": {
-        "ar": "التقت منتخب الهند للسيدات مع نظيره الجنوب إفريقي في المباراة الثانية ضمن سلسلة مباريات T20I في بوتشفستروم.",
-        "en": "The India women's cricket team met South Africa in the second T20I fixture in Potchefstroom.",
-        "fr": "L'équipe féminine de cricket de l'Inde a rencontré l'Afrique du Sud lors du deuxième match T20I à Potchefstroom."
+        "ar": "شباب تموشنت يفوز على اتحاد العاصمة بهدفين دون رد في الدوري الجزائري للمحترفين.",
+        "en": "Chabab Temouchent defeats USM Alger 2-0 in the Algerian Ligue 1 matchday 12.",
+        "fr": "Le Chabab Temouchent s'impose 2-0 face à l'USM Alger lors de la 12e journée de Ligue 1 algérienne."
       },
       "summary": {
-        "ar": "استضافت مدينة بوتشفستروم فعاليات المباراة الثانية ضمن سلسلة مباريات T20I للكريكيت النسائي بين منتخبي الهند وجنوب إفريقيا. ونجحت اللاعبة الهندية شيفالي فيرما في وضع بصمتها القوية وقيادة إيقاع اللعب لصالح فريقها منذ البداية. وتأتي هذه المواجهات في إطار التحضيرات والاستعدادات المكثفة للبطولات الدولية الكبرى القادمة، وعلى رأسها بطولة كابونز تروفي. وتسعى الهند من خلال هذه الجولة إلى حسم سلسلة المباريات لصالحها وتأكيد تفوقها الفني. وشهدت المباراة منافسة قوية وندية عالية بين لاعبات الفريقين في مختلف جوانب اللعبة.",
-        "en": "The city of Potchefstroom hosted the second women's T20I cricket fixture between the national teams of India and South Africa. Indian player Shafali Verma successfully made her mark and set the tone for her team's gameplay from the start. These matches form part of intensive preparations and build-up for upcoming major international tournaments, most notably the Champions Trophy. India aimed through this series to seal the T20I matches in their favor and confirm their sporting dominance. The encounter witnessed strong competition and high rivalry between the players from both sides across various facets of the game.",
-        "fr": "La ville de Potchefstroom a accueilli la deuxième rencontre de cricket T20I féminin entre les sélections nationales de l'Inde et de l'Afrique du Sud. La joueuse indienne Shafali Verma a su imprimer sa marque et donner le ton du jeu pour son équipe dès le début. Ces matchs s'inscrivent dans le cadre de préparatifs intenses en vue des grands tournois internationaux à venir, notamment le Champions Trophy. L'Inde cherchait à travers cette série à remporter les matchs T20I et à confirmer sa suprématie sportive."
-      }
-    },
-    {
-      "term": "smriti mandhana",
-      "countries": [
-        "IN",
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://www.cricinfo.com/story/icc-rankings-india-s-smriti-mandhana-and-shafali-verma-gain-in-end-of-year-updates-1568738",
-      "why": {
-        "ar": "حافظت اللاعبة سمريتي ماندانا على صدارة التصنيف العالمي للاعبات الكريكيت الصادر عن المجلس الدولي للعبة.",
-        "en": "Smriti Mandhana maintained her top position in the end-of-year ICC women's cricket rankings update.",
-        "fr": "Smriti Mandhana a conservé sa première place dans la mise à jour de fin d'année du classement ICC du cricket féminin."
-      },
-      "summary": {
-        "ar": "شهد التحديث الأخير لتصنيفات المجلس الدولي للكريكت (ICC) بنهاية العام تقدماً ملحوظاً للعديد من النجمات وتثبيتاً لمواقع المتميزات. وحافظت اللاعبة الهندية البارزة سمريتي ماندانا على صدارة تصنيف التابع للـ ICC بفضل مستوياتها الثابتة والمتألقة طوال الفترة الماضية. وتزامن هذا الإنجاز مع تقييم عام لمسار الكريكت الهندي في عام 2026 الذي شهد بروز بطلات جديدات وتحقيق انتصارات تاريخية وتغيرات في قيادة الأجيال داخل المنتخب. وتلعب ماندانا دوراً محورياً في نجاحات فريقها على المستويين القاري والدولي وسط إشادة واسعة من المحللين والجماهير.",
-        "en": "The latest end-of-year update to the International Cricket Council (ICC) rankings witnessed notable progress for several stars and consolidation for top performers. Prominent Indian player Smriti Mandhana maintained her position atop the ICC rankings thanks to her consistent and brilliant performances throughout the past period. This milestone coincided with a general review of Indian cricket in 2026, a year characterized by the emergence of new heroes, historic triumphs, and a generational shift in leadership within the national team. Mandhana plays a pivotal role in her team's successes at both continental and international levels, drawing widespread praise from analysts and fans alike.",
-        "fr": "La dernière mise à jour de fin d'année du classement du Conseil international du cricket (ICC) a témoigné des progrès notables de plusieurs vedettes et de la confirmation des meilleures joueuses. La célèbre joueuse indienne Smriti Mandhana a conservé la première place du classement ICC grâce à ses performances constantes et brillantes tout au long de la période écoulée. Cette étape a coïncidé avec une évaluation générale du parcours du cricket indien en 2026, une année marquée par l'émergence de nouveaux héros, des triomphes historiques et un changement de génération au sein de l'équipe nationale."
-      }
-    },
-    {
-      "term": "hull city - leeds",
-      "countries": [
-        "MX",
-        "ES"
-      ],
-      "category": "sports",
-      "news": "https://www.skysports.com/football/news/13627892/premier-league-predictions-and-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more",
-      "why": {
-        "ar": "التقى هال سيتي مع ليدز يونايتد ضمن مباريات الدوري الإنجليزي الممتاز وسط توقعات تحليلية وتألق لحراس المرمى.",
-        "en": "Hull City met Leeds United in the Premier League amid analytical predictions and standout goalkeeping performances.",
-        "fr": "Hull City a rencontré Leeds United en Premier League sur fond de pronostics analytiques et de performances remarquables des gardiens de but."
-      },
-      "summary": {
-        "ar": "جمع اللقاء المرتقب في الدوري الإنجليزي الممتاز بين فريقي هال سيتي و ليدز يونايتد في مواجهة حاسمة. وقدم المحللون وتجارب التوقعات رؤى تحليلية شاملة للمباراة متوقعين صراعاً تكتيكياً قوياً بين الجانبين. ولفت حارس مرمى هال سيتي، كونستانتينوس تزولاكيس، الأنظار إليه بقوة باعتباره أحد أبرز حراس البطولة هذا الموسم محققاً أعلى نسبة تصديات في الدوري. وفي المقابل، سعى ليدز يونايتد للتعامل مع قوة دفاع الخصم واستغلال فرصه الهجومية لتحقيق نتيجة إيجابية خارج قواعده. وأضفت هذه المعطيات الفنية مزيداً من الإثارة على مجريات المباراة بين الفريقين.",
-        "en": "The anticipated Premier League fixture brought together Hull City and Leeds United in a decisive encounter. Pundits and prediction experts provided comprehensive analytical insights into the match, anticipating a strong tactical battle between the sides. Hull City goalkeeper Konstantinos Tzolakis drew significant attention as one of the league's standout keepers this season, boasting the highest save percentage in the competition. Meanwhile, Leeds United sought to navigate the opponent's defensive resilience and capitalize on their attacking chances to secure a positive result away from home. These technical details added extra excitement to the unfolding match between the clubs.",
-        "fr": "La rencontre très attendue de Premier League a mis aux prises Hull City et Leeds United dans un match décisif. Les pronostiqueurs et experts ont fourni des analyses approfondies de la rencontre, anticipant une bataille tactique serrée entre les deux camps. Le gardien de Hull City, Konstantinos Tzolakis, a attiré l'attention en tant que l'un des portiers les plus en vue de la saison, affichant le pourcentage d'arrêts le plus élevé du championnat. En face, Leeds United a cherché à composer avec la solidité défensive de l'adversaire et à capitaliser sur ses opportunités offensives pour obtenir un résultat positif à l'extérieur."
+        "ar": "حقق فريق شباب تموشنت فوزاً مفاجئاً على اتحاد العاصمة بنتيجة 2-0 في الجولة الثانية عشرة من الدوري الجزائري. وأقيمت المباراة على ملعب عمر أوسياف بإدارة الحكم الدولي مصطفى غربال. افتتح سيد أحمد عيساوي التسجيل لصالح شباب تموشنت في الدقيقة 58 قبل أن يضيف عبد الله مداح الهدف الثاني في الدقيقة 90. وحرمت هذه الهزيمة فريق اتحاد العاصمة من فرصة خطف صدارة الدوري ليتجمد رصيده عند 24 نقطة في المركز الثالث. وفي المقابل رفع شباب تموشنت رصيده إلى 14 نقطة ليصعد إلى المركز العاشر في ترتيب الدوري.",
+        "en": "Chabab Temouchent secured a surprising 2-0 victory against USM Alger in matchday 12 of the Algerian Ligue 1. The match took place at the Omar Oucief Stadium under the control of international referee Mustapha Ghorbal. Seyd Ahmed Aissaoui scored the opening goal in the 58th minute before Abdellah Meddah sealed the win in the 90th minute. The defeat denied USM Alger the opportunity to take the lead in the standings, leaving them third with 24 points. Meanwhile, Chabab Temouchent raised their total to 14 points, moving up to tenth place.",
+        "fr": "Le Chabab Temouchent a décroché une victoire surprise 2-0 contre l'USM Alger lors de la 12e journée de la Ligue 1 algérienne. La rencontre s'est déroulée au stade Omar Oucief sous l'arbitrage de l'arbitre international Mustapha Ghorbal. Seyd Ahmed Aissaoui a ouvert le score à la 58e minute avant qu'Abdellah Meddah ne double la mise à la 90e minute. Cette défaite prive l'USM Alger de la tête du classement, l'équipe restant 3e avec 24 points. De son côté, le Chabab Temouchent porte son total à 14 points et remonte à la 10e place."
       }
     },
     {
@@ -263,71 +192,109 @@
       "category": "sports",
       "news": "https://www.bbc.com/sport/football/live/c9e88dkd1kdgt",
       "why": {
-        "ar": "التقى فريقا ريكسهام وبلاكبيرن روفرز في مواجهة لحساب مسابقة دوري البطولة الإنجليزية (تشامبيونشيب).",
-        "en": "Wrexham and Blackburn Rovers met in a fixture counting for the EFL Championship competition.",
-        "fr": "Wrexham et Blackburn Rovers se sont rencontrés lors d'un match comptant pour le championnat d'EFL Championship."
+        "ar": "بلاكبرن روفرز يحقق فوزاً ثميناً خارج أرضه أمام ريكسهام في منافسات دوري البطولة الإنجليزية.",
+        "en": "Blackburn Rovers secures a valuable away win against Wrexham in the EFL Championship.",
+        "fr": "Blackburn Rovers s'impose à l'extérieur face à Wrexham en EFL Championship."
       },
       "summary": {
-        "ar": "احتضنت ملاعب كرة القدم الإنجليزية مواجهة جديدة جمعت بين ريكسهام وبلاكبيرن روفرز ضمن منافسات دوري البطولة الإنجليزية (تشامبيونشيب). وحظيت المباراة باهتمام واسع ومتابعة إعلامية مكثفة نظراً لتفاصيل التشكيلات وتاريخ الناديين في المسابقات المحلية. وسعى كلا الفريقين لتحقيق الفوز وحصد النقاط الثلاث لتعزيز موقعهما في جدول ترتيب البطولة الطويل والشاق. وشهد اللقاء تنافساً بدنياً وتكتيكياً قوياً بين اللاعبين على أرضية الملعب طوال فترات المباراة. وعمل الجهاز الفني لكل فريق على وضع التكتيك المناسب لتجاوز عقبة المنافس.",
-        "en": "English football grounds hosted a new fixture between Wrexham and Blackburn Rovers as part of the EFL Championship competition. The match received widespread attention and intensive media coverage due to squad details and the history of both clubs in domestic competitions. Both teams sought to secure victory and claim all three points to improve their standings in the long and grueling championship table. The encounter witnessed strong physical and tactical competition between the players on the pitch throughout the match. The coaching staff of each side worked to deploy the appropriate tactics to overcome their opponent.",
-        "fr": "Les terrains de football anglais ont accueilli une nouvelle confrontation entre Wrexham et Blackburn Rovers dans le cadre du championnat de l'EFL Championship. Le match a suscité une large attention et une couverture médiatique intense en raison des détails des compositions et de l'historique des deux clubs dans les compétitions nationales. Les deux équipes cherchaient à s'imposer et à empocher les trois points pour consolider leur position au classement. La rencontre a été le théâtre d'une rude bataille physique et tactique sur le terrain tout au long du match."
+        "ar": "التقى نادي ريكسهام مع ضيفه بلاكبرن روفرز في مباراة حاسمة ضمن منافسات دوري البطولة الإنجليزية. ونجح فريق بلاكبرن روفرز في فرض سيطرته والتقدم في النتيجة خلال أوقات المباراة. وشهدت الدقائق الأخيرة إضافة سبع دقائق كوقت بدل ضائع حاول فيها ريكسهام تعديل النتيجة. واستطاع بلاكبرن الحفاظ على تقدمه والدفاع عن مرماه بنجاح حتى الصافرة النهائية. وبهذا الانضباط نجح بلاكبرن روفرز في انتزاع فوز مهم وخارج دياره لتعزيز موقع الفريق في جدول الترتيب.",
+        "en": "Wrexham hosted Blackburn Rovers in an intense EFL Championship encounter. Blackburn Rovers managed to control key periods of the game and secure the lead on the road. The match headed into seven minutes of added time as Wrexham pushed hard to find an equalizer. Blackburn defensively held firm during the final minutes to deny the host team any late comeback. The impressive away victory earns Blackburn Rovers crucial points in the Championship standings.",
+        "fr": "Wrexham a accueilli Blackburn Rovers lors d'une affiche disputée de EFL Championship. Blackburn Rovers a su maîtriser les temps forts du match pour prendre l'avantage à l'extérieur. La fin de rencontre a été marquée par sept minutes de temps additionnel où Wrexham a poussé pour égaliser. La défense de Blackburn a tenu bon dans les derniers moments pour empêcher le retour de l'équipe hôte. Cette belle victoire à l'extérieur permet à Blackburn Rovers de glaner des points précieux en championnat."
       }
     },
     {
-      "term": "everton – manchester city",
+      "term": "casa pia vs famalicão",
       "countries": [
-        "FR",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/everton-manchester-city-live/691468",
-      "why": {
-        "ar": "التقى فريقا إيفرتون ومانشستر سيتي وجهاً لوجه في مباراة حية ضمن منافسات الدوري الإنجليزي الممتاز.",
-        "en": "Everton and Manchester City met head-to-head in a live Premier League fixture.",
-        "fr": "Everton et Manchester City se sont affrontés lors d'un match en direct de Premier League."
-      },
-      "summary": {
-        "ar": "شهد الدوري الإنجليزي الممتاز قمة كرة قدم تجمع بين نادي إيفرتون وضيفه القوي مانشستر سيتي في مباراة نارية نقلت على الهواء مباشرة. وتابعت الجماهير ووسائل الإعلام تفاصيل اللقاء لحظة بلحظة مع تحديثات النتائج والتشكيلات المتوقعة. ودخل مانشستر سيتي المباراة بهدف حصد النقاط الثلاث ومواصلة الضغط على فرق الصدارة في سباق اللقب. وفي المقابل، سعى إيفرتون لاستغلال عاملي الأرض والجمهور لتقديم أداء بطولي ومباغتة الضيوف بنتيجة إيجابية. وعكس اللقاء ندية كبيرة وتكتيكاً عالياً بين مدربي الفريقين طوال الدقائق.",
-        "en": "The Premier League witnessed a football clash bringing together Everton and visitors Manchester City in a live televised fixture. Fans and media outlets followed the details of the match moment by moment with score updates and anticipated lineups. Manchester City entered the fixture aiming to claim all three points and continue putting pressure on the leaders in the title race. Conversely, Everton sought to leverage home advantage to deliver a heroic performance and surprise the visitors with a positive result. The match reflected great competitiveness and high-level tactics between the managers throughout the minutes.",
-        "fr": "La Premier League a été le théâtre d'un affrontement de football opposant Everton à son visiteur Manchester City lors d'un match retransmis en direct. Les supporters et les médias ont suivi les détails de la rencontre minute par minute avec des mises à jour des scores et des compositions. Manchester City est entré dans le match avec l'objectif de décrocher les trois points et de continuer à mettre la pression sur les leaders dans la course au titre. En face, Everton a cherché à tirer parti de l'avantage du terrain pour signer une performance de choix."
-      }
-    },
-    {
-      "term": "العين ضد عجمان",
-      "countries": [
-        "AE",
-        "IQ"
-      ],
-      "category": "sports",
-      "news": "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575044",
-      "why": {
-        "ar": "تغلب فريق العين على ضيفه عجمان بثلاثية نظيفة في المباراة المؤجلة من الدوري الإماراتي.",
-        "en": "Al Ain defeated visiting Ajman 3-0 in a rescheduled UAE Pro League match.",
-        "fr": "Al Ain a battu son visiteur Ajman sur le score de 3-0 lors d'un match reporté de la UAE Pro League."
-      },
-      "summary": {
-        "ar": "حقق فريق العين فوزاً مثيراً بنتيجة 3-0 على ضيفه عجمان في المواجهة المؤجلة من الجولة السابعة ضمن منافسات دوري أدنوك للمحترفين على ملعب هزاع بن زايد. وساهمت الأهداف العكسية (النيران الصديقة) بشكل كبير في تمهيد الطريق أمام العين، حيث سجل ثنائي عجمان عبدالرحمن راقان وإسماعيل مؤمن بالخطأ في مرماهما بالدقيقتين 7 و59، قبل أن يضيف ماتياس بلاسيوس الهدف الثالث في الدقيقة 84. ورغم التأخر، قدم عجمان أداءً متميزاً وفشل في استغلال فرصه المحققة أمام تألق الحارس خالد عيسى. وبفضل هذا الفوز، رفع العين رصيده إلى 26 نقطة في المركز الثاني، بينما تجمد رصيد عجمان عند 15 نقطة في المركز السابع.",
-        "en": "Al Ain achieved a 3-0 victory over visiting Ajman in their rescheduled seventh-round match of the ADNOC Pro League at the Hazza bin Zayed Stadium. Own goals played a major role in paving the way for Al Ain, as Ajman's Abdulrahman Rakan and Ismail Momen scored past their own keeper in the 7th and 59th minutes, before Matias Palacios added a third in the 84th minute. Despite trailing, Ajman delivered a strong performance but failed to capitalize on clear chances against the brilliance of goalkeeper Khalid Eisa. With this win, Al Ain raised their tally to 26 points in second place, while Ajman remained at 15 points in seventh place.",
-        "fr": "Al Ain a remporté une victoire 3-0 face à son visiteur Ajman lors d'un match en retard de la septième journée de la UAE Pro League au stade Hazza bin Zayed. Des buts contre leur camp ont largement contribué au succès d'Al Ain, les joueurs d'Ajman Abdulrahman Rakan et Ismail Momen ayant marqué dans leur propre cage aux 7e et 59e minutes, avant que Matias Palacios n'ajoute un troisième but à la 84e minute. Malgré son retard, Ajman a livré une belle prestation mais a pêché dans la concrétisation face à la vigilance du gardien Khalid Eisa. Grâce à ce succès, Al Ain porte son total à 26 points à la deuxième place."
-      }
-    },
-    {
-      "term": "watford vs wolves",
-      "countries": [
-        "US",
+        "ID",
         "NG"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/cwnvvjnj10lqt",
+      "news": "https://www.tufutbolero.com/id/berita/casa-pia-vs-famalicao-famalicao-menang-3-dari-5-duel-61b607",
       "why": {
-        "ar": "التقى فريقا واتفورد و وولفرهامبتون واندررز في مواجهة لحساب دوري البطولة الإنجليزية.",
-        "en": "Watford and Wolverhampton Wanderers met in a fixture for the EFL Championship.",
-        "fr": "Watford et Wolverhampton Wanderers se sont rencontrés lors d'une confrontation pour l'EFL Championship."
+        "ar": "فاماليكاو يحل ضيفاً على كازا بيا في الجولة السادسة عشرة من الدوري البرتغالي الممتاز.",
+        "en": "Famalicão visits Casa Pia for matchweek 16 of the Portuguese Primeira Liga.",
+        "fr": "Famalicão se déplace sur le terrain de Casa Pia pour la 16e journée de Primeira Liga portugaise."
       },
       "summary": {
-        "ar": "التقت أندية دوري البطولة الإنجليزية (تشامبيونشيب) في مباراة جديدة جمعت بين فريقي واتفورد و وولفرهامبتون واندررز. وشهدت المواجهة اهتماماً جماهيرياً وإعلامياً واسعاً لمتابعة تفاصيل البث الحي والقنوات الناقلة وتشكيلات الفريقين. وسعى كل نادٍ لتقديم أداء قوي يحقق طموحات جماهيره ويحسن موقعه في جدول الترتيب العام للمسابقة. وحرص المدربان على إشراك العناصر الأفضل لديهم للتعامل مع مجريات اللقاء بحذر وفعالية. وتميزت المباراة بالندية والالتزام الخططي طوال دقائق اللعب.",
-        "en": "EFL Championship clubs met in a new fixture bringing together Watford and Wolverhampton Wanderers. The encounter received widespread fan and media attention regarding live broadcast details, television channels, and team lineups. Each club sought to deliver a strong performance that fulfills its supporters' ambitions and improves its position in the overall league standings. Both managers ensured they deployed their best assets to navigate the match with caution and efficiency. The fixture was characterized by competitiveness and tactical discipline throughout the minutes of play.",
-        "fr": "Les clubs de l'EFL Championship se sont retrouvés lors d'une nouvelle confrontation opposant Watford à Wolverhampton Wanderers. La rencontre a suscité un large intérêt auprès des supporters et des médias concernant les détails de la retransmission en direct et les compositions d'équipes. Chaque club cherchait à livrer une solide performance pour répondre aux attentes de ses supporters et améliorer sa position au classement général. Les deux entraîneurs ont veillé à aligner leurs meilleurs éléments pour aborder le match avec prudence."
+        "ar": "تواجه نادي كازا بيا مع فاماليكاو على ملعب بلدية ريو مايور ضمن الجولة السادسة عشرة من الدوري البرتغالي. وأدار المباراة الحكم لويس ميغيل برانكو غودينيو وسط منافسة قوية بين الفريقين. يدخل كازا بيا اللقاء وهو في المركز السادس عشر برصيد 11 نقطة من أصل 15 مباراة. وفي المقابل يحتل فاماليكاو المركز العاشر برصيد 17 نقطة متفوقاً في المواجهات المباشرة الأخيرة بين الناديين. ويسعى الفريقان لتحقيق نتيجة إيجابية لتحسين موقعهما في جدول الترتيب العام للدوري البرتغالي.",
+        "en": "Casa Pia hosted Famalicão at the Estadio Municipal de Rio Maior in matchweek 16 of the Primeira Liga. Referee Luis Miguel Branco Godinho officiated the match between the two Portuguese sides. Casa Pia entered the fixture sitting 16th in the table with 11 points from 15 matches. Famalicão occupied 10th position with 17 points, having won three of the last five head-to-head clashes between the teams. Both clubs aimed for a positive result to improve their positions in the league standings.",
+        "fr": "Casa Pia a affronté Famalicão au Estadio Municipal de Rio Maior lors de la 16e journée de Primeira Liga. L'arbitre Luis Miguel Branco Godinho a dirigé cette rencontre indécise du championnat portugais. Casa Pia a abordé ce match à la 16e place du classement avec 11 points en 15 rencontres. Famalicão occupait le 10e rang avec 17 points, fort de trois victoires sur les cinq derniers duels directs. Les deux formations cherchaient un résultat positif pour se donner de l'air au classement."
+      }
+    },
+    {
+      "term": "omar marmoush",
+      "countries": [
+        "GB",
+        "ID"
+      ],
+      "category": "sports",
+      "news": "https://www.football.london/tottenham-hotspur-fc/fixtures-results/de-zerbi-names-unbelievable-tottenham-35107480",
+      "why": {
+        "ar": "روبرتو دي زيربي ينتقد أداء المهاجم عمر مرموش رغم فوز توتنهام على بورنموث في الدوري الإنجليزي.",
+        "en": "Roberto De Zerbi criticizes Omar Marmoush's performance despite Tottenham's 1-0 victory over Bournemouth.",
+        "fr": "Roberto De Zerbi critique la prestation d'Omar Marmoush malgré la victoire 1-0 de Tottenham contre Bournemouth."
+      },
+      "summary": {
+        "ar": "حققت نادي توتنهام هوتسبر الفوز بنتيجة 1-0 على بورنموث في الدوري الإنجليزي الممتاز بفضل هدف جيمس ماديسون. ورغم النتيجة الإيجابية ومواصلة الفريق لسلسلة عدم الهزيمة أثار المدرب روبرتو دي زيربي الجدل في المؤتمر الصحفي. وأشاد دي زيربي بأربعة من لاعبي توتنهام بينما وجه انتقادات علنية ومباشرة للاعب الهجوم عمر مرموش. وتناول المدرب الإيطالي عدة ملاحظات وعيوب في أداء مرموش خلال المباراة في ظل الظروف الجوية الصعبة. وتأتي هذه التصريحات في وقت يسعى فيه توتنهام لمواصلة تحسين نتائجه والمنافسة على المراكز الأوروبية.",
+        "en": "Tottenham Hotspur secured a 1-0 win against Bournemouth in the Premier League thanks to a first-half goal from James Maddison. Despite extending their unbeaten home streak, head coach Roberto De Zerbi made striking post-match comments. De Zerbi praised four key Tottenham players while openly criticizing forward Omar Marmoush's performance. The manager highlighted specific flaws in Marmoush's execution during the tough, windy conditions at Tottenham Hotspur Stadium. The comments come as Spurs aim to maintain momentum in their fight for European qualification.",
+        "fr": "Tottenham Hotspur s'est imposé 1-0 contre Bournemouth en Premier League grâce à un but précoce de James Maddison. Malgré cette victoire qui prolonge l'invincibilité à domicile de l'équipe, l'entraîneur Roberto De Zerbi s'est illustré en conférence de presse. De Zerbi a salué la prestation de quatre joueurs clés de Tottenham tout en critiquant ouvertement l'attaquant Omar Marmoush. Le technicien italien a pointé du doigt plusieurs manques dans le jeu de Marmoush durant cette rencontre jouée sous des conditions météo difficiles. Ces remarques surviennent alors que Tottenham cherche à maintenir sa dynamique pour viser l'Europe."
+      }
+    },
+    {
+      "term": "hull city",
+      "countries": [
+        "BR",
+        "ID"
+      ],
+      "category": "sports",
+      "news": "https://m.dongqiudi.com/tr/news/548570",
+      "why": {
+        "ar": "لاعب وسط ليدز يونايتد أنطون ستاخ يلمح لعودته قبل مواجهة هال سيتي بعد غيابه بسبب الإصابة.",
+        "en": "Leeds United midfielder Anton Stach hints at his return ahead of the match against Hull City following an injury.",
+        "fr": "Le milieu de terrain de Leeds United Anton Stach laisse entendre qu'il revient à la compétition avant d'affronter Hull City."
+      },
+      "summary": {
+        "ar": "نشر لاعب الوسط الألماني أنطون ستاخ منشوراً على شبكات التواصل الاجتماعي يلمح فيه لجاهزيته لمواجهة هال سيتي. وكان ستاخ قد غاب عن خسارة ليدز يونايتد الأخيرة أمام أستون فيلا بنتيجة 0-2 بسبب إصابة في الأضلاع. وأكد المدرب دانييل فاركه أن إصابة اللاعب ليست خطيرة وأنه يأمل في ضمه للقائمة المسافرة إلى المباراة. ويعد ستاخ ركيزة أساسية في تشكيلة ليدز رغم مشاركته كبديل في مبارياته السابقة قبيل الإصابة. ويسعى ليدز لاستعادة خدمات لاعبيه المصابين لتعزيز موقعه في جدول ترتيب الدوري الإنجليزي الممتاز.",
+        "en": "German midfielder Anton Stach signaled a potential return to action ahead of Leeds United's Premier League clash against Hull City. Stach missed Leeds' recent 2-0 defeat to Aston Villa after sustaining a rib injury. Manager Daniel Farke noted that Stach's injury was not severe and expressed hope of including him in the matchday squad. Stach has been a vital squad member for Farke despite featuring as a substitute in several matches leading up to his injury. Leeds aims to welcome back key players to strengthen their squad for the upcoming fixtures.",
+        "fr": "Le milieu de terrain allemand Anton Stach a laissé entendre sur les réseaux sociaux qu'il pourrait rejouer face à Hull City. Stach avait manqué la récente défaite 2-0 de Leeds United contre Aston Villa en raison d'une blessure aux côtes. L'entraîneur Daniel Farke a précisé que la blessure n'était pas grave et qu'il espérait intégrer le joueur au groupe retenu. Stach demeure un élément important pour l'effectif de Leeds malgré un temps de jeu récent comme remplaçant. Leeds espère récupérer ses joueurs majeurs pour aborder au mieux les prochaines échéances de Premier League."
+      }
+    },
+    {
+      "term": "anthony davis",
+      "countries": [
+        "TR",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
+      "why": {
+        "ar": "واشنطن ويزاردز يتفق على نقل أنثوني ديفيس إلى غولدن ستايت ووريورز مقابل درايموند غرين في صفقة كبرى.",
+        "en": "The Washington Wizards agree to trade Anthony Davis to the Golden State Warriors in exchange for Draymond Green.",
+        "fr": "Les Washington Wizards concluent un transfert envoyant Anthony Davis aux Golden State Warriors en échange de Draymond Green."
+      },
+      "summary": {
+        "ar": "وافق نادي واشنطن ويزاردز على إنهاء صفقة تبادلية ضخمة تنقل النجم أنثوني ديفيس إلى غولدن ستايت ووريورز. وتتضمن الصفقة انتقال درايموند غرين وكريستابس بورزينغيس وموسيس مودي إلى صفوف واشنطن ويزاردز. وسينضم ديفيس إلى ستيفن كوري في غولدن ستايت للمنافسة على لقب المنطقة الغربية في دوري كرة السلة الأمريكي للمحترفين. وكان ديفيس يمتلك معدل 24.2 نقطة و11.3 متابعة مع ويزاردز هذا الموسم بعد انتقاله السابق من دالاس. بينما يغادر غرين فريق ووريورز بعد مسيرة حافلة استمرت 14 عاماً حقق خلالها أربعة ألقاب NBA.",
+        "en": "The Washington Wizards agreed to trade ten-time NBA All-Star Anthony Davis to the Golden State Warriors. In return, Golden State is sending four-time NBA champion Draymond Green, Kristaps Porziņģis, and Moses Moody to Washington. Davis will pair up with Stephen Curry at Golden State to launch another title run in the Western Conference. Davis averaged 24.2 points and 11.3 rebounds per game during his 27 appearances with the Wizards this season. The deal ends Green's 14-year tenure with the Warriors, where he won four NBA championships.",
+        "fr": "Les Washington Wizards ont accepté de transférer Anthony Davis aux Golden State Warriors dans le cadre d'un échange majeur. En contrepartie, Golden State envoie à Washington Draymond Green, quadruple champion NBA, ainsi que Kristaps Porziņģis et Moses Moody. Davis s'associera à Stephen Curry chez les Warriors pour viser les premiers rôles dans la Conférence Ouest. Cette saison, Davis tourna à 24,2 points et 11,3 rebonds par match lors de ses 27 rencontres avec Washington. Cet échange met fin à la carrière de 14 ans de Green chez les Warriors, marquée par quatre titres NBA."
+      }
+    },
+    {
+      "term": "raúl castro",
+      "countries": [
+        "MX",
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.dw.com/es/the-telegraph-ra%C3%BAl-castro-pidi%C3%B3-que-lo-mataran-si-iba-a-ser-capturado/a-80312959",
+      "why": {
+        "ar": "تقارير تتحدث عن تعليمات أصدرها الرئيس الكوبي السابق راؤول كاسترو لعائلته لمنع أسره في حال أي تدخل خارجي.",
+        "en": "Reports state former Cuban President Raúl Castro instructed his family to kill him rather than allow his live capture.",
+        "fr": "Des informations rapportent que l'ancien président cubain Raúl Castro a ordonné à sa famille de le tuer plutôt que d'être capturé vivant."
+      },
+      "summary": {
+        "ar": "أفادت مصادر صحفية أن الرئيس الكوبي السابق راؤول كاسترو البالغ من العمر 95 عاماً وجه تعليمات لعائلته بإنهاء حياته في حال حدوث تدخل عسكري أمريكي. وذكرت التقارير أن كاسترو يفضل الموت على الوقوع في أسر القوات الأمريكية. وتزايدت مخاوف كاسترو عقب توجيه اتهامات فدرالية أمريكية له ترتبط بأحداث إسقاط طائرات مدنية عام 1996. كما أثرت حادثة احتجاز الرئيس الفنزويلي نيكولاس مادورو في يناير ونقله إلى نيويورك على التطورات الأخيرة في المنطقة. وتأتي هذه الأنباء وسط تصاعد شديد في حدة التوتر السياسي والعسكري بين واشنطن وهافانا.",
+        "en": "Reports indicate that 95-year-old former Cuban President Raúl Castro instructed his family to kill him if US forces attempt to capture him alive. According to sources cited by media outlets, Castro expressed that he would rather die than fall into US custody. His concerns reportedly escalated following US federal murder charges related to the 1996 downing of civilian aircraft. The recent capture and transfer of Venezuelan President Nicolás Maduro to New York in January further heightened anxieties in Havana. These developments unfold amid severe diplomatic and military tensions between the United States and Cuba.",
+        "fr": "Selon des rapports, l'ancien président cubain Raúl Castro, âgé de 95 ans, a demandé à sa famille de le tuer si les forces américaines tentaient de le capturer vivant. Castro aurait affirmé à ses proches qu'il préférait mourir plutôt que de tomber entre les mains des États-Unis. Ces craintes se sont intensifiées après son inculpation par la justice fédérale américaine en lien avec le crash d'avions civils en 1996. La récente capture et le transfert à New York du président vénézuélien Nicolás Maduro en janvier ont également renforcé l'inquiétude à La Havane. Cette situation survient dans un contexte de fortes tensions diplomatiques et militaires entre Washington et La Havane."
       }
     },
     {
@@ -339,32 +306,69 @@
       "category": "sports",
       "news": "https://sportstar.thehindu.com/cricket/womens-cricket/sree-charani-t20-wickets-record-india-vs-south-africa-2nd-t20i-calendar-year/article71870055.ece",
       "why": {
-        "ar": "حققت اللاعبة الهندية شري تشاراني إنجازاً تاريخياً بكونها أول رامية تحقق 50 ويكيت في عام ميلادي واحد ضمن مباريات T20I.",
-        "en": "Indian bowler Sree Charani achieved a historic milestone as the first bowler from Test-playing nations to record 50 T20I wickets in a calendar year.",
-        "fr": "La joueuse indienne Sree Charani a réalisé un exploit historique en devenant la première lanceuse à inscrire 50 wickets en T20I au cours d'une année civile."
+        "ar": "اللاعبة الهندية سري شاراني تصبح أول لاعبة من الدول الخوضة لمباريات التست تحصد 50 ويكيت في T20I خلال عام واحد.",
+        "en": "Indian bowler Sree Charani becomes the first player from a Test-playing nation to take 50 T20I wickets in a single calendar year.",
+        "fr": "La joueuse indienne Sree Charani devient la première d'une nation de Test à passer la barre des 50 guichets T20I en une année civile."
       },
       "summary": {
-        "ar": "حققت لاعبة الكريكت الهندية شري تشاراني إنجازاً تاريخياً غير مسبوق خلال المباراة الثانية لمنتخب بلادها للسيدات ضد جنوب إفريقيا. وأصبحت تشاراني البالغة من العمر 22 عاماً أول رامية من الدول الممارسة للـ Test تبلغ حاجز 50 ويكيت في مباريات T20I خلال سنة ميلادية واحدة. ونجحت اللاعبة اليسارية في انتزاع اليكيت الخمسين مع أول كرة لها في اللقاء عندما أطاحت باللاعبة سوني لوس. وتحتل تشاراني حالياً صدارة تصنيف الراميات في مباريات T20I برصيد متميز من النقاط، مما يؤكد تفوقها المطرد منذ ظهورها الأول على الساحة الدولية.",
-        "en": "Indian cricketer Sree Charani achieved a historic and unprecedented milestone during her team's second women's T20I match against South Africa. The 22-year-old became the first bowler from a Test-playing nation to reach the landmark of 50 T20I wickets in a single calendar year. The left-arm spinner successfully claimed her fiftieth wicket with her very first ball of the match by dismissing Sune Luus. Charani currently sits atop the women's T20I bowling rankings with an impressive tally of rating points, confirming her consistent excellence since her international debut.",
-        "fr": "La cricketeuse indienne Sree Charani a réalisé un exploit historique et sans précédent lors du deuxième match T20I féminin de son équipe contre l'Afrique du Sud. La joueuse de 22 ans est devenue la première lanceuse d'une nation jouant les test-matches à atteindre la barre des 50 wickets en T20I au cours d'une seule année civile. La lanceuse gauchère a réussi à obtenir son cinquantième wicket dès sa toute première balle du match en éliminant Sune Luus. Charani occupe actuellement la première place du classement des lanceuses en T20I."
+        "ar": "حققت اللاعبة الهندية سري شاراني إنجازاً تاريخياً بعد الوصول إلى 50 ويكيت في مباريات T20 الدولية خلال عام 2026. وأصبحت شاراني أول لاعبة أو لاعب من الدول التي تخوض مباريات التست يحقق هذا الرقم في سنة تقويمية واحدة. وجاء الإنجاز بعد إخراجها للاعبة سوني لوس من أول كرة لها في المباراة الثانية ضد جنوب أفريقيا. وتتصدر شاراني حالياً التصنيف العالمي لرمي الكريكيت للسيدات برصيد 789 نقطة متفوقة على زميلتها ديبيتي شارما. ومنذ ظهورها الأول عام 2025 حصدت شاراني 64 ويكيت في 36 مباراة دولية.",
+        "en": "Indian left-arm spinner Sree Charani created history by reaching 50 T20 International wickets in the calendar year 2026. She became the very first player, male or female, from a Test-playing nation to achieve this landmark in a single year. Charani secured the record wicket with her first delivery of the second T20I match against South Africa by dismissing Sune Luus. The 22-year-old currently holds the top ranking in women's T20I bowling with 789 rating points. Since her international debut in 2025, she has taken 64 wickets across 36 matches at an impressive average.",
+        "fr": "La lanceuse indienne Sree Charani a marqué l'histoire en atteignant le cap des 50 guichets en T20 Internationaux au cours de l'année 2026. Elle devient la toute première joueuse ou joueur d'une nation de Test à réaliser un tel exploit sur une année civile. Charani a franchi cette étape dès sa première balle lors du deuxième T20I contre l'Afrique du Sud en éliminant Sune Luus. Âgée de 22 ans, elle occupe la tête du classement mondial des lanceuses en T20I avec 789 points. Depuis ses débuts internationaux en 2025, elle cumule 64 guichets en 36 rencontres avec une moyenne remarquable."
       }
     },
     {
-      "term": "eurojackpot",
+      "term": "deepti sharma",
+      "countries": [
+        "SA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.cnbctv18.com/sports/ind-v-sa-underbowling-deepti-sharma-could-prove-costly-for-india-against-south-africa-20062136.htm",
+      "why": {
+        "ar": "نائب كابتن منتخب الهند تشرح أسباب تقليل أدوار ديبيتي شارما في الرمي خلال المواجهة ضد جنوب أفريقيا.",
+        "en": "India vice-captain Shafali Verma explains the tactical decisions regarding Deepti Sharma's limited bowling against South Africa.",
+        "fr": "La vice-capitaine indienne Shafali Verma explique les choix tactiques réduisant le temps de lancer de Deepti Sharma face à l'Afrique du Sud."
+      },
+      "summary": {
+        "ar": "أوضحت نائب كابتن منتخب الهند للكريكيت شفالي فيرما أن التكتيك والمواجهات المباشرة كانا السبب في تقليل مشاركة ديبيتي شارما في الرمي. واقتصرت شارما على رمي شوط واحد فقط تلقت فيه 10 ركضات خلال المباراة الأولى أمام جنوب أفريقيا. وأشارت فيرما إلى أن الفريق اعتمد على إشراك الرمة سري شاراني لمواجهة لاعبات محددات مثل ماريزان كاب. وتعتبر ديبيتي شارما أفضل رامة في تاريخ مباريات T20 للسيدات برصيد 168 ويكيت في 149 مباراة. وأكدت الإدارة الفنية سعيها لتقديم الدعم والتحفيز لشارما لمنحها أدواراً أكبر في المباريات القادمة من السلسلة.",
+        "en": "India vice-captain Shafali Verma explained that tactical matchups dictated the decision to restrict Deepti Sharma to just one over against South Africa. Sharma bowled a single over in the opening T20I match in Benoni, conceding 10 runs as India limited South Africa to 157 runs. Verma highlighted that specific batter-bowler matchups prompted the team to utilize Sree Charani against key South African batters like Marizanne Kapp. Sharma remains the leading wicket-taker in women's T20I history with 168 wickets from 149 matches. The Indian team management plans to offer Sharma more bowling opportunities in the remaining fixtures of the series.",
+        "fr": "La vice-capitaine indienne Shafali Verma a expliqué que des choix tactiques avaient conduit à limiter Deepti Sharma à un seul over contre l'Afrique du Sud. Sharma n'a lancé qu'un seul over lors du premier match T20I à Benoni, concédant 10 points durant la rencontre. Verma a souligné que des duels spécifiques entre batteuses et lanceuses avaient privilégié l'utilisation de Sree Charani face à des joueuses comme Marizanne Kapp. Sharma demeure la meilleure preneuse de guichets de l'histoire du T20I féminin avec 168 guichets en 149 matchs. L'encadrement indien prévoit de lui accorder davantage de temps de jeu lors des matchs restants de la série."
+      }
+    },
+    {
+      "term": "meteoroloji genel müdürlüğü",
+      "countries": [
+        "TR"
+      ],
+      "category": "science",
+      "news": "https://www.sozcu.com.tr/yilbasinda-7-ile-kar-geliyor-iste-yeni-yila-kar-altinda-girecek-sehirler-p394634",
+      "why": {
+        "ar": "الهيئة العامة للأرصاد الجوية في تركيا تصدر توقعات الطقس لليلة رأس السنة في مختلف الولايات.",
+        "en": "Turkey's State Meteorological Service issues weather predictions for New Year's Eve across various provinces.",
+        "fr": "La Direction générale de la météorologie de Turquie publie ses prévisions météo pour le réveillon du Nouvel An dans le pays."
+      },
+      "summary": {
+        "ar": "أصدرت الهيئة العامة للأرصاد الجوية في تركيا توقعاتها الجوية الخاصة بليلة رأس السنة ليومي 31 ديسمبر و1 يناير. وأشارت التوقعات إلى تراجع موجات الأمطار والثلوج في أغلب المناطق مع سيادة طقس بارد وجاف في المدن الكبرى. وتوقعت الهيئة عدم تساقط الثلوج في إسطنبول وأنقرة وإزمير مع تسجيل درجات حرارة منخفضة وتكون الضباب ليلاً. بينما يستمر تساقط الثلوج في بعض ولايات شرق الأناضول مثل كارس وأرداهان وآغري وأرتوين. ودعت السلطات المواطنين إلى توخي الحذر من الصقيع في الطرقات أثناء الاحتفالات بعيد رأس السنة.",
+        "en": "The Turkish State Meteorological Service published its official weather forecast for New Year's Eve and New Year's Day. According to the predictions, recent rain and snow spells will weaken across most parts of the country before the holiday. Major cities including Istanbul, Ankara, and Izmir are expected to experience cold but dry conditions without snowfall. However, snowfall is anticipated to continue in eastern provinces such as Kars, Ardahan, and Ağrı. Temperatures in Ankara are projected to drop below freezing, leading to potential frost and fog overnight.",
+        "fr": "La Direction générale de la météorologie de Turquie a publié ses prévisions météo pour la nuit du réveillon et le jour du Nouvel An. Selon l'organisme, les chutes de pluie et de neige récentes s'atténueront sur la majeure partie du territoire turc. Les grandes métropoles comme Istanbul, Ankara et Izmir connaîtront un temps froid mais sec, sans précipitations neigeuses. En revanche, la neige continuera de tomber dans plusieurs provinces de l'Est de l'Anatolie comme Kars ou Ardahan. Des gelées nocturnes et du brouillard sont également attendus dans plusieurs régions du pays."
+      }
+    },
+    {
+      "term": "van gerwen",
       "countries": [
         "DE"
       ],
-      "category": "business",
-      "news": "https://muenster.t-online.de/region/muenster/id_101594796/drei-lottomillionaere-in-nrw-ueber-weihnachten.html",
+      "category": "sports",
+      "news": "https://www.sport1.de/news/darts-sport/pdc-darts-wm/2026/12/darts-wm-heute-live-im-free-tv-stream-ticker-mit-max-hopp-bunting-van-gerwen",
       "why": {
-        "ar": "أعلنت يانصيب يوروجاكبوت عن فوز ثلاثة أشخاص بجوائز مليونية كبرى في ولاية شمال الراين وستفاليا قبل عطلة عيد الميلاد.",
-        "en": "The Eurojackpot lottery announced that three players in North Rhine-Westphalia became millionaires with major prizes just before Christmas.",
-        "fr": "La loterie Eurojackpot a annoncé que trois joueurs de Rhénanie-du-Nord-Westphalie sont devenus millionnaires avec de gros gains juste avant Noël."
+        "ar": "مايكل فان جيروين يواجه رايان جويس في المرحلة الثالثة من بطولة العالم للدارتس 2027 في لندن.",
+        "en": "Michael van Gerwen faces Ryan Joyce in the third round of the 2027 World Darts Championship in London.",
+        "fr": "Michael van Gerwen affronte Ryan Joyce au troisième tour du Championnat du monde de fléchettes 2027 à Londres."
       },
       "summary": {
-        "ar": "تحولت عطلة عيد الميلاد لأيام لا تُنسى لثلاثة أشخاص محظوظين في ولاية شمال الراين وستفاليا الألمانية بعد فوزهم بجوائز مالية كبرى عبر ألعاب اليانصيب. وأعلنت شركة اليانصيب (Westlotto) أن تذاكر الحظ التي تم شراؤها قبل عيد الميلاد بقليل في مناطق غوترسلوه وميتمان ودويسبورغ حققت أرباحاً مليونية. وحصل فائز من منطقة ميتمان على ما يقرب من 2.3 مليون يورو يوم عيد الميلاد الأول بفضل مسابقة يوروجاكبوت وتخمينه الصحيح للأرقام. وفي السحب التالي يوم عيد الميلاد الثاني لمسابقة لوترو 6 من 49، فاز مشاركان آخران من غوترسلوه ودويسبورغ بمبلغ 1.8 مليون يورو لكل منهما. وأثارت هذه الأنباء تفاعلاً واسعاً حول حظوظ الفائزين بتلك الجوائز الضخمة.",
-        "en": "Christmas holidays turned into unforgettable days for three lucky individuals in the German state of North Rhine-Westphalia after winning major financial prizes through lottery games. Westlotto announced that lucky tickets purchased shortly before Christmas in the districts of Gütersloh, Mettmann, and Duisburg yielded millionaire earnings. A winner from Mettmann received nearly 2.3 million euros on the first day of Christmas thanks to the Eurojackpot draw and correctly matching his numbers. In the subsequent draw on the second day of Christmas for the Lotto 6aus49 game, two other participants from Gütersloh and Duisburg each won 1.8 million euros. This news sparked widespread interaction regarding the winners' luck in securing such massive prizes.",
-        "fr": "Les vacances de Noël se sont transformées en jours inoubliables pour trois heureux gagnants dans le Land allemand de Rhénanie-du-Nord-Westphalie après avoir remporté de superbes gains aux jeux de tirage. Westlotto a annoncé que des tickets achetés peu avant Noël dans les districts de Gütersloh, Mettmann et Duisbourg ont rapporté des gains de millionnaires. Un gagnant de Mettmann a ainsi empoché près de 2,3 millions d'euros le jour de Noël grâce à un tirage Eurojackpot et des numéros correctement devinés. Lors du tirage suivant, le lendemain de Noël pour le loto 6aus49, deux autres participants de Gütersloh et Duisbourg ont remporté chacun 1,8 million d'euros."
+        "ar": "تقام منافسات اليوم السادس عشر من بطولة العالم للدارتس 2027 في قاعة ألكسندرا بالاس بالعاصمة البريطانية لندن. ويلتقي البطل الهولندي مايكل فان جيروين الفائز باللقب ثلاث مرات مع الإنجليزي رايان جويس في الجلسة المسائية. ويدخل فان جيروين المواجهة تحت ضغط حماية نقاطه في التصنيف العالمي لتفادي التراجع خارج قائمة أفضل 16 لاعباً. وفي نتائج الجلسة الصباحية تغلبت عدة أسماء بارزة حيث فاز ستيفن بونتينغ على الأسطورة ريموند فان بارنيفيلد بنتيجة 4-1. وتتواصل البطولة باتجاه أدوار الستة عشر وسط منافسة محتدمة بين نجوم اللعبة حول العالم.",
+        "en": "Day 16 of the 2027 World Darts Championship continues at Alexandra Palace in London with decisive third-round action. Three-time world champion Michael van Gerwen takes the stage during the evening session against Ryan Joyce. Van Gerwen faces high stakes as an early exit would cause him to drop out of the top 16 in the world rankings. In earlier matches, Stephen Bunting defeated darts legend Raymond van Barneveld by 4 sets to 1. The tournament moves toward the last 16 round with top contenders battling for the coveted world title.",
+        "fr": "La 16e journée du Championnat du monde de fléchettes 2027 se poursuit à l'Alexandra Palace de Londres. Le triple champion du monde néerlandais Michael van Gerwen affronte Ryan Joyce lors de la session du soir. Une victoire est impérative pour Van Gerwen afin d'éviter une chute au-delà de la 16e place du classement mondial. Dans les rencontres précédentes, Stephen Bunting s'est imposé 4-1 contre la légende Raymond van Barneveld. La compétition entre dans sa phase décisive avec le début des huitièmes de finale."
       }
     }
   ]
