@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-29T09:58:22.387Z",
+  "updated": "2026-12-29T10:18:58.588Z",
   "items": [
+    {
+      "id": "d41cbe04",
+      "title": "Plus de 21 000 failles corrigées en deux mois : le scanner cybersécurité d’Anthropic fait ses preuves",
+      "link": "https://www.01net.com/actualites/plus-de-21-000-failles-corrigees-en-deux-mois-le-scanner-cybersecurite-danthropic-fait-ses-preuves.html",
+      "source": "01net",
+      "lang": "fr",
+      "summary": "Il y a deux mois, Anthropic lançait son OSS Scanner, un outil gratuit pour repérer des vulnérabilités dans les projets open source. Un outil qui fait ses preuves : 21 000 failles de sécurité identifiées, et autant de failles déjà corrigées.",
+      "image": "https://www.01net.com/app/uploads/2026/12/Canva1920_128020-1344x896.jpg",
+      "date": "2026-12-29T10:10:50.000Z"
+    },
+    {
+      "id": "a068e3f7",
+      "title": "Une Tesla bloquée 9 minutes à un passage à niveau : Elon Musk promet un correctif pour le FSD",
+      "link": "https://www.numerama.com/vroom/2409331-une-tesla-bloquee-9-minutes-a-un-passage-a-niveau-elon-musk-promet-un-correctif-pour-le-fsd.html",
+      "source": "Numerama",
+      "lang": "fr",
+      "summary": "Elon Musk a promis le 27 décembre 2026 un correctif pour le FSD de Tesla, qu'il juge « trop paranoïaque » aux passages à niveau. Une Tesla équipée du FSD en version 15.2 est restée plus de neuf minutes à l'arrêt devant des voies libres.",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/tesla-fsd-passage-niveau-3.jpg?resize=1200,675&key=a2b831d2",
+      "date": "2026-12-29T10:09:04.000Z"
+    },
+    {
+      "id": "183f2d31",
+      "title": "I tested a 10MB Chrome alternative that blocks ads and uses less RAM",
+      "link": "https://www.androidauthority.com/via-browser-lightweight-chrome-alternative-android-3749932/",
+      "source": "Android Authority",
+      "lang": "en",
+      "summary": "Don't judge this browser by its size.",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Android-phone-in-hand-showing-Via-Browser-homepage-scaled.jpg",
+      "date": "2026-12-29T10:01:03.000Z"
+    },
+    {
+      "id": "cc3449d0",
+      "title": "Finalement, un répit pour les PV : le site des amendes est toujours fermé après un piratage, mais les retardataires auront droit à un délai « de tolérance »",
+      "link": "https://www.numerama.com/cyberguerre/2409399-finalement-un-repit-pour-les-pv-le-site-des-amendes-est-toujours-ferme-apres-un-piratage-mais-les-retardataires-auront-droit-a-un-delai-de-tolerance.html",
+      "source": "Numerama",
+      "lang": "fr",
+      "summary": "Les automobilistes qui n'ont pas pu payer leur contravention à temps ne devraient pas être sanctionnés. L'administration n'a toutefois pas précisé combien de jours elle leur accordait.",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/virements-1.png?resize=1200,675&key=78474d58",
+      "date": "2026-12-29T09:59:01.000Z"
+    },
     {
       "id": "17d9cf7b",
       "title": "Vous n’avez plus de stockage sur votre iPhone ? Un bug des AirPods Pro est peut-être responsable",
@@ -1560,46 +1600,6 @@
       "summary": "The battery drain mystery has reached the boss.",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/04/Nothing-phone-4a-rear-cameras-scaled.jpg",
       "date": "2026-12-28T09:05:31.000Z"
-    },
-    {
-      "id": "907cd9b2",
-      "title": "725 km d’autonomie ou un prix contenu : le dilemme de Renault pour son futur Espace électrique",
-      "link": "https://www.01net.com/actualites/725-km-autonomie-ou-prix-contenu-dilemme-renault-futur-espace-electrique.html",
-      "source": "01net",
-      "lang": "fr",
-      "summary": "Renault souhaite que le concept E-Space devienne réalité. Mais la marque au losange réfléchit encore à la plateforme qui sera utilisée. La nouvelle base RG EV Medium 2.0 est candidate, tout comme l’architecture SDV sur laquelle repose le dernier Trafic.",
-      "image": "https://www.01net.com/app/uploads/2026/12/renault-e-space-2-1344x896.jpg",
-      "date": "2026-12-28T09:03:40.000Z"
-    },
-    {
-      "id": "b9720578",
-      "title": "Samsung’s 14-inch ‘Origin’ Android laptop makes its first appearance in a new leak",
-      "link": "https://www.androidauthority.com/samsung-galaxy-book-android-first-look-3750100/",
-      "source": "Android Authority",
-      "lang": "en",
-      "summary": "Samsung's next laptop might have more in common with your phone.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/01/Samsung-Galaxy-Book-6-Ultra-2-of-7.jpg",
-      "date": "2026-12-28T08:58:54.000Z"
-    },
-    {
-      "id": "c37b1e0a",
-      "title": "« C’était un test » : un ingénieur d’Anthropic admet que Claude Desktop inspectait en douce le PC de certains utilisateurs",
-      "link": "https://www.numerama.com/tech/2408639-cetait-un-test-un-ingenieur-danthropic-admet-que-claude-desktop-inspectait-en-douce-le-pc-de-certains-utilisateurs.html",
-      "source": "Numerama",
-      "lang": "fr",
-      "summary": "Un module chiffré intégré à Claude Desktop pouvait relever des informations sur l'ordinateur de certains utilisateurs. Anthropic affirme avoir voulu repérer les fermes de comptes et les revendeurs d'accès, et dit avoir mis fin à l'expérience.",
-      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/11/1-1.png?resize=1200,675&key=e4ac081f",
-      "date": "2026-12-28T08:56:54.000Z"
-    },
-    {
-      "id": "2202fac2",
-      "title": "« Ne plus mettre sur la route des produits pas au point » : le mea culpa de Volkswagen et Audi aux concessionnaires",
-      "link": "https://www.numerama.com/vroom/2408637-ne-plus-mettre-sur-la-route-des-produits-pas-au-point-le-mea-culpa-de-volkswagen-et-audi-aux-concessionnaires.html",
-      "source": "Numerama",
-      "lang": "fr",
-      "summary": "Dans un enregistrement retranscrit par Manager Magazin, plusieurs responsables de Volkswagen et Audi présentent leurs excuses à des concessionnaires allemands. Un aveu de faiblesse qui détonne, quelques minutes après une charge en règle de l'un d'eux contre…",
-      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2022/09/vw-zwickau-usine.jpg?resize=1200,675&key=9674108f",
-      "date": "2026-12-28T08:39:10.000Z"
     }
   ]
 }
