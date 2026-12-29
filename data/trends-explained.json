@@ -1,6 +1,27 @@
 {
-  "updated": "2026-12-29T05:08:46.323Z",
+  "updated": "2026-12-29T05:37:52.209Z",
   "items": [
+    {
+      "term": "australia vs new zealand",
+      "countries": [
+        "GB",
+        "DE",
+        "IT",
+        "SA"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/cricket/live/cmr4gzkd3qrwt",
+      "why": {
+        "ar": "فاز منتخب نيوزيلندا للكريكت بالأفضلية في اليوم الرابع من الاختبار الثالث ضد أستراليا في ملبورن بعد تسجيل توم بلونديل للقرن.",
+        "en": "New Zealand took control on day four of the third Test against Australia in Melbourne as Tom Blundell scored a century.",
+        "fr": "La Nouvelle-Zélande a pris l'avantage lors de la quatrième journée du troisième Test contre l'Australie à Melbourne grâce à un siècle de Tom Blundell."
+      },
+      "summary": {
+        "ar": "أقيمت اليوم الرابع من المباراة الاختبارية الثالثة في الكريكت بين منتخبَي أستراليا ونيوزيلندا في مدينة ملبورن. ونجح اللاعب النيوزيلندي توم بلونديل في تسجيل قرن ليضع فريقه في موقف قوي خلال اللقاء. وواجه المنتخب الأسترالي صعوبات ميدانية وسط أجواء حارة في الملعب. وتستمر منافسات المباراة لمتابعة النتيجة النهائية بين الفريقين.",
+        "en": "The fourth day of the third men's Test match between Australia and New Zealand took place in Melbourne. New Zealand batsman Tom Blundell scored a century to put his team in a strong position. The Australian team struggled in the hot weather conditions during play. The match continues as both sides compete for the final result.",
+        "fr": "La quatrième journée du troisième match Test masculin entre l'Australie et la Nouvelle-Zélande s'est déroulée à Melbourne. Le batteur néo-zélandais Tom Blundell a inscrit un siècle pour placer son équipe en position de force. L'équipe australienne a souffert sur le terrain en raison des fortes chaleurs. La rencontre se poursuit pour déterminer l'issue finale entre les deux nations."
+      }
+    },
     {
       "term": "suns vs warriors",
       "countries": [
@@ -10,109 +31,55 @@
         "AE"
       ],
       "category": "sports",
-      "news": "https://www.sportsgambler.com/betting-tips/basketball/golden-state-warriors-vs-phoenix-suns-prediction-odds-6020027/",
+      "news": "https://www.espn.com/nba/recap?gameId=401910209",
       "why": {
-        "ar": "تغلب فريق دالاس مافريكس على فونيكس صنز بنتيجة 117-109 بفضل تألق كوبر فلاج الذي سجل 41 نقطة و15 تمريرة حاسمة.",
-        "en": "The Dallas Mavericks defeated the Phoenix Suns 117-109, led by Cooper Flagg's 41 points and 15 assists.",
-        "fr": "Les Dallas Mavericks ont battu les Phoenix Suns 117-109, portés par les 41 points et 15 passes décisives de Cooper Flagg."
+        "ar": "تغلب فريق فينيكس صنز على غولدن ستايت ووريورز بنتيجة 110-107 في دوري السلة الأمريكي للمحترفين.",
+        "en": "The Phoenix Suns defeated the Golden State Warriors 110-107 in an NBA regular-season game in Phoenix.",
+        "fr": "Les Suns de Phoenix ont battu les Warriors de Golden State 110-107 lors d'un match de saison régulière de la NBA à Phoenix."
       },
       "summary": {
-        "ar": "قاد اللاعب كوبر فلاج فريق دالاس مافريكس لتحقيق فوز مثير بنتيجة 117-109 على فونيكس صنز بعد أن نجح في تعويض تأخر فريقه بفارق 14 نقطة في وقت متأخر من الربع الثالث. سجل فلاج 41 نقطة و15 تمريرة حاسمة، محققاً رقماً قياسياً ومكرراً لإنجازات موسمه المميز. أنهى دالاس اللقاء بسلسلة هجومية قوية بنتيجة 15-2 ليحقق انتصاره الرابع على التوالي. وفي المقابل، سجل ديفين بوكر 31 نقطة لصونظ، لكن الفريق مني بهزيمته الثانية على التوالي.",
-        "en": "Cooper Flagg led the Dallas Mavericks to a 117-109 comeback victory over the Phoenix Suns after erasing a 14-point deficit late in the third quarter. Flagg finished with 41 points and 15 assists, matching stellar numbers from his rookie campaign. Dallas closed the game on a 15-2 run to secure their fourth consecutive victory. Meanwhile, Devin Booker scored 31 points for the Suns, who suffered their second straight loss following a five-game winning streak.",
-        "fr": "Cooper Flagg a mené les Dallas Mavericks à une victoire 117-109 en remontant un déficit de 14 points en fin de troisième quart-temps face aux Phoenix Suns. Flagg a inscrit 41 points et délivré 15 passes décisives. Dallas a terminé le match sur une série de 15-2 pour s'offrir un quatrième succès consécutif. De son côté, Devin Booker a marqué 31 points pour les Suns, qui concèdent leur deuxième défaite d'affilée."
+        "ar": "التقى فريقا فينيكس صنز وغولدن ستايت ووريورز في مباراة ضمن منافسات دوري السلة الأمريكي للمحترفين يوم 28 ديسمبر 2026. وقاد اللاعب ديفين بوكر فريق الصنز بعد تسجيله 32 نقطة خلال المواجهة. وغاب النجم ستيفن كوري عن صفوف ووريورز خلال المباراة. وانتهت المباراة بفوز فينيكس صنز بنتيجة 110 مقابل 107. ويسعى الفريقان لتحسين موقعهما في ترتيب البطولة بعد هذه النتيجة.",
+        "en": "The Phoenix Suns faced the Golden State Warriors in an NBA regular-season game on December 28, 2026. Devin Booker scored 32 points to lead the Suns to victory on their home court. The Golden State Warriors played the match without their star player Stephen Curry. Phoenix held off a late push to win the game 110-107. Both teams continue their regular-season campaigns following this contest.",
+        "fr": "Les Suns de Phoenix ont affronté les Warriors de Golden State lors d'un match de saison régulière de la NBA le 28 décembre 2026. Devin Booker a inscrit 32 points pour guider Phoenix vers la victoire à domicile. Les Warriors de Golden State ont disputé la rencontre en l'absence de leur joueur vedette Stephen Curry. Phoenix a résisté pour l'emporter sur le score de 110 à 107. Les deux franchises poursuivent leur parcours en saison régulière après cet affrontement."
       }
     },
     {
-      "term": "porto vs nacional",
+      "term": "dejounte murray",
       "countries": [
-        "NG",
-        "EG"
-      ],
-      "category": "sports",
-      "news": "https://www.sportsgambler.com/betting-tips/football/porto-vs-nacional-prediction-lineups-odds-2026-12-28/",
-      "why": {
-        "ar": "يستضيف نادي بورتو نظيره ناسيونال على ملعب دراغاو ضمن منافسات الدوري البرتغالي الممتاز.",
-        "en": "Porto hosts Nacional at Estadio do Dragao in a Primeira Liga fixture.",
-        "fr": "Porto affronte Nacional à l'Estadio do Dragao lors d'un match de Primeira Liga."
-      },
-      "summary": {
-        "ar": "يدخل نادي بورتو مبارياته في صدارة جدول ترتيب الدوري البرتغالي الممتاز برصيد 43 نقطة من 15 مباراة، متفوقاً بثلاث نقاط عن أقرب ملاحقيه، مع سعيه لتعزيز صدارته. وفي المقابل، يحتل نادي ناسيونال المركز الحادي عشر برصيد 17 نقطة من 15 مباراة بعد تعادله الأخير مع موريرينسي. يسعى بورتو لاستعادة صلابته الدفاعية بعد استقبابه لعدة أهداف في مبارياته الأخيرة، مستعيناً بسجله القوي على ملعبه وسجل مواجهاته المباشرة النظيفة ضد ناسيونال.",
-        "en": "Porto enters the fixture sitting at the top of the Primeira Liga table with 43 points from 15 matches, holding a three-point lead as they look to strengthen their position. Meanwhile, Nacional is positioned 11th with 17 points after drawing their previous match against Moreirense. Porto aims to rediscover defensive discipline after conceding several goals in recent outings, supported by a strong home record and a history of clean sheets against Nacional.",
-        "fr": "Porto aborde cette rencontre en tête du classement de la Primeira Liga avec 43 points en 15 matchs, possédant une avance de trois unités. De son côté, Nacional occupe la 11e place avec 17 points après un match nul contre Moreirense. Porto cherche à retrouver sa solidité défensive après avoir encaissé plusieurs buts récemment, s'appuyant sur un bilan solide à domicile et des antécédents favorables face à Nacional."
-      }
-    },
-    {
-      "term": "celtics – cavaliers",
-      "countries": [
-        "DE",
-        "FR"
-      ],
-      "category": "sports",
-      "news": "https://bleacherreport.com/articles/25550074-cavs-vs-celtics-game-recap-box-score-stats-highlights-harden-tatum-mitchell-george",
-      "why": {
-        "ar": "حقق بوسطن سلتيكس فوزه الثاني عشر على التوالي بتغلبه على كليفلاند كافالييرز بنتيجة 134-120.",
-        "en": "The Boston Celtics secured their 12th consecutive victory by defeating the Cleveland Cavaliers 134-120.",
-        "fr": "Les Boston Celtics ont décroché leur 12e victoire d'affilée en battant les Cleveland Cavaliers 134-120."
-      },
-      "summary": {
-        "ar": "قاد اللاعب بايتون بريتشارد فريق بوسطن سلتيكس لتسجيل فوزه الثاني عشر على التوالي بفوزه العريض 134-120 على كليفلاند كافالييرز. سجل بريتشارد 28 نقطة قادماً من مقاعد البدلاء، وأضاف جايسون تايتوم 22 نقطة و7 تمريرات حاسمة، بينما ساهم بول جورج بـ 20 نقطة. وبهذا الفوز، يعزز سلتيكس صدارته للقسم الشرقي برصيد 24 فوزاً مقابل 8 هزائم، بينما توقفت سلسلة الانتصارات الأربع المتتالية لكليفلاند الذي تراجع للمרتبة الثامنة.",
-        "en": "Payton Pritchard scored 28 points off the bench to lead the Boston Celtics to their 12th consecutive win, a 134-120 victory over the Cleveland Cavaliers. Jayson Tatum added 22 points and seven assists, while Paul George contributed 20 points. With this result, the Celtics improved to 24-8 atop the Eastern Conference, while the Cavaliers saw their four-game winning streak snapped, dropping to eighth place.",
-        "fr": "Payton Pritchard a inscrit 28 points en sortant du banc pour mener les Boston Celtics à leur 12e victoire consécutive, 134-120 contre les Cleveland Cavaliers. Jayson Tatum a ajouté 22 points et 7 passes décisives, et Paul George a marqué 20 points. Les Celtics consolident ainsi leur première place dans la Conférence Est avec un bilan de 24-8, tandis que les Cavaliers voient s'arrêter leur série de quatre victoires."
-      }
-    },
-    {
-      "term": "nuggets vs timberwolves",
-      "countries": [
-        "GB",
+        "BR",
+        "MX",
         "ID"
       ],
       "category": "sports",
-      "news": "https://www.sportsgambler.com/betting-tips/basketball/minnesota-timberwolves-vs-denver-nuggets-prediction-odds-6020026/",
+      "news": "https://valleyofthesuns.com/jamaree-bouyea-become-suns-odd-man-out-arrival-dejounte-murray",
       "why": {
-        "ar": "يواجه مينيسوتا تيمبرولفز نظيره دنفر ناغتس في مباراة قوية ضمن منافسات الدوري الأمريكي للمحترفين لكرة السلة.",
-        "en": "The Minnesota Timberwolves battle the Denver Nuggets in an upcoming NBA regular season matchup.",
-        "fr": "Les Minnesota Timberwolves affronteront les Denver Nuggets dans le cadre du championnat NBA."
+        "ar": "ساهم انضمام ديجونتي موراي إلى فينيكس صنز في تحسين أداء الفريق، مما جعل زميله جعماري بوييا خارج الحسابات الرئيسية للتشكيلة.",
+        "en": "Dejounte Murray's arrival at the Phoenix Suns helped improve the team's competitiveness while making Jamaree Bouyea expendable on the roster.",
+        "fr": "L'arrivée de Dejounte Murray aux Suns de Phoenix a amélioré la compétitivité de l'équipe tout en rendant Jamaree Bouyea disponible pour un départ."
       },
       "summary": {
-        "ar": "يلتقي فريقا مينيسوتا تيمبرولفز ودنفر ناغتس في مواجهة جديدة ضمن الدوري الأمريكي للمحترفين لكرة السلة وسط سعي الطرفين لتحسين مراكزهم. يدخل تيمبرولفز اللقاء بعد تعرضهم لخسارتين متتاليتين، رغم الأداء القوي للاعبيهم مثل جادن ماكدانييلز ورودي غوبير. وفي المقابل، يسعى دنفر ناغتس لمواصلة عروضه القوية وسجل انتصاراته الأخيرة بقيادة جمال موري ونيكولا يوكيتش، في حين تشير السجلات إلى تقاسم الفريقين للانتصارات في آخر عشر مواجهات مباشرة بينهما.",
-        "en": "The Minnesota Timberwolves and Denver Nuggets face off in a regular season NBA fixture as both teams look to assert themselves. The Timberwolves enter the contest following back-to-back defeats, despite strong performances from players like Jaden McDaniels and Rudy Gobert. Meanwhile, the Denver Nuggets aim to maintain their recent winning momentum, led by Jamal Murray and Nikola Jokic, with historical head-to-head records showing an even split over their last ten meetings.",
-        "fr": "Les Minnesota Timberwolves et les Denver Nuggets s'affrontent lors d'un match de saison régulière de la NBA. Les Timberwolves abordent la rencontre après deux défaites consécutives, malgré les prestations de Jaden McDaniels et Rudy Gobert. De leur côté, les Denver Nuggets cherchent à poursuivre leur dynamique positive sous l'impulsion de Jamal Murray et Nikola Jokic, les confrontations directes récentes affichant un bilan parfaitement équilibré."
+        "ar": "ظهر فريق فينيكس صنز بمستوى أكثر تنافسية في دوري السلة الأمريكي عقب انضمام اللاعب ديجونتي موراي إلى الصفوف. وارتبط هذا التحسن بعودة اللاعب ديفين بوكر إلى مستواه المميز برغم بعض الثغرات لدى موراي. وأدى وجود موراي إلى جعل حارس الفريق جعماري بوييا غير أساسي في خيارات الإدارة. وتسعى إدارة النادي إلى فتح المجال لبوييا للانتقال إلى فريق آخر لاستغلال مكان في التشكيلة بشكل أفضل. وكانت المساهمات الدفاعية السابقة للفريق تضم بوييا وجوردان غودوين في الموسم الماضي.",
+        "en": "The Phoenix Suns have shown increased competitiveness following the arrival of guard Dejounte Murray. This improvement has coincided with Devin Booker returning to All-NBA form alongside Murray on the court. However, Murray's integration has made 27-year-old guard Jamaree Bouyea expendable within the team's roster strategy. The Suns' front office is expected to look at ways to reallocate that roster spot while allowing Bouyea to play elsewhere. Last season, Bouyea contributed defensively alongside Jordan Goodwin when Phoenix was a top-10 defensive team.",
+        "fr": "Les Suns de Phoenix affichent une meilleure compétitivité depuis l'arrivée du meneur Dejounte Murray dans leur effectif. Cette progression est également liée au retour en forme de Devin Booker aux côtés de Murray. Cependant, la présence de Murray a rendu le joueur de 27 ans Jamaree Bouyea superflu dans la rotation de l'équipe. La direction de la franchise envisage d'utiliser cette place dans l'effectif pour renforcer l'équipe tout en permettant à Bouyea de trouver du temps de jeu ailleurs. La saison dernière, Bouyea avait contribué aux performances défensives de Phoenix aux côtés de Jordan Goodwin."
       }
     },
     {
-      "term": "plane crash in owerri",
+      "term": "الطقس",
       "countries": [
-        "NG"
+        "EG",
+        "AE"
       ],
       "category": "world",
-      "news": "https://punchng.com/just-in-owerri-aircraft-crash-death-toll-rises-to-four-one-survives/",
+      "news": "https://www.youm7.com/story/2026/12/28/%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7671179",
       "why": {
-        "ar": "ارتفعت حصيلة قتلى تحطم طائرة بالقرب من مطار سام مباكوي في أوري نيجيريا إلى أربعة قتلى مع نجاة شخص واحد.",
-        "en": "The death toll from an aircraft crash near Sam Mbakwe International Cargo Airport in Owerri, Nigeria, has risen to four, with one survivor.",
-        "fr": "Le bilan d'un accident d'avion survenu près de l'aéroport international de Owerri au Nigeria s'élève à quatre morts, avec un seul survivant."
+        "ar": "حذرت الهيئة العامة للأرصاد الجوية في مصر والإمارات من تقلبات جوية وانخفاض في درجات الحرارة مع فرص لسقوط أمطار واضطراب في الملاحة البحرية.",
+        "en": "Weather authorities in Egypt and the UAE issued warnings for rainy weather, temperature drops, and rough sea conditions across several regions.",
+        "fr": "Les services météorologiques en Égypte et aux Émirats arabes unis ont émis des alertes concernant des pluies, une baisse des températures et une mer agitée."
       },
       "summary": {
-        "ar": "أعلنت سلطات المطارات الفيدرالية في نيجيريا أن حصيلة قتلى تحطم طائرة ركاب من نوع إمبراير 145 تابعة لشركة إكس إي جيت قد ارتفعت إلى أربعة قتلى، بينما نجا شخص واحد فقط يتلقى العلاج في مستشفى القوات الجوية. وقع الحادث خارج أسوار مطار سام مباكوي الدولي في منطقة لوغارا بولاية إيمو عندما كانت الطائرة في رحلة لالتقاط ركاب من أوري. قامت فرق الطوارئ والإنقاذ التابعة للسلطات بالاستجابة الفورية للبلاغ ونشر طواقمها الأمنية والطبية لموقع الحادث بينما تتواصل التحقيقات لتحديد هويات الضحايا.",
-        "en": "The Federal Airports Authority of Nigeria confirmed that four people died and one survived after an Embraer 145 aircraft crashed near the Sam Mbakwe International Cargo Airport in Owerri, Imo State. The plane was reportedly on a mission to pick up passengers when the accident occurred outside the airport perimeter in the Logara axis. Emergency response teams and rescue services were immediately deployed to the site, and the sole survivor was transferred to an Air Force hospital for medical attention.",
-        "fr": "L'autorité fédérale des aéroports du Nigéria a confirmé que quatre personnes ont péri et qu'un seul passager a survécu au crash d'un avion Embraer 145 près de l'aéroport international de Owerri, dans l'État d'Imo. L'appareil effectuait un vol pour récupérer des passagers lorsqu'il s'est écrasé hors du périmètre aéroportuaire. Les services de secours ont immédiatement été déployés sur les lieux, et le rescapé a été transféré vers un hôpital de l'armée de l'air."
-      }
-    },
-    {
-      "term": "steve smith catch",
-      "countries": [
-        "IN"
-      ],
-      "category": "sports",
-      "news": "https://sports.ndtv.com/cricket/ricky-ponting-refuses-to-speak-australia-greats-reaction-to-glenn-phillips-catch-is-viral-12517062",
-      "why": {
-        "ar": "أثار التقاط اللاعب النيوزيلندي غلين فيليبس للكرة بيد واحدة إعجاباً واسعاً وأطاح بالنجم الأسترالي ستيف سميث خلال اختبار بوكسينغ داي في ملبورن.",
-        "en": "New Zealand's Glenn Phillips stunned cricket fans with a brilliant one-handed catch to dismiss Australia's Steve Smith during the Boxing Day Test in Melbourne.",
-        "fr": "Le Néo-Zélandais Glenn Phillips a réalisé une spectaculaire prise de balle à une main pour éliminer l'Australien Steve Smith lors du Test de Boxing Day à Melbourne."
-      },
-      "summary": {
-        "ar": "خلال اليوم الثاني من مباراة اختبار بوكسينغ داي على ملعب كريكت في ملبورن، تمكن اللاعب النيوزيلندي غلين فيليبس من تنفيذ واحدة من أجمل لقطات الحراسة في تاريخ اللعبة بإبعاد النجم الأسترالي ستيف سميث بكرة مذهلة بيد واحدة. استغل فيليبس تمريرة قوية ليلتقط الكرة بانقسام رائع قربه من العشب، مما أدى إلى خروج سميث بعد تسجيله 27 نقطة وتغيير دفة المباراة لصالح نيوزيلندا. أثارت اللقطة تفاعلات واسعة بين الجماهير والمحللين، بما في ذلك ردود فعل صامتة ومنبهرة من أسطورة الكريكت الأسترالي ريكي بونتينغ.",
-        "en": "During day two of the Boxing Day Test at the Melbourne Cricket Ground, New Zealand fielder Glenn Phillips produced a spectacular one-handed diving catch to dismiss Australia's Steve Smith. Smith attempted to clip a delivery from Matt Henry, but Phillips flew to his right to grab the ball just inches off the turf. The dismissal ended Smith's innings at 27 runs and shifted the momentum of the match, sparking viral reactions across social media and leaving former captain Ricky Ponting completely speechless.",
-        "fr": "Lors de la deuxième journée du Test du Boxing Day à Melbourne, le Néo-Zélandais Glenn Phillips a réalisé une spectaculaire interception à une main en plongeant pour éliminer l'Australien Steve Smith. Cette action décisive a mis fin à l'innings de Smith à 27 runs et a fait basculer la dynamique du match. L'exploit athlétique a rapidement fait le tour des réseaux sociaux, suscitant des réactions incrédules de la part des commentateurs et des légendes du cricket."
+        "ar": "كشفت الهيئة العامة للأرصاد الجوية المصرية عن استمرار الأجواء الشتوية الباردة يوم 28 ديسمبر 2026 في أغلب المحافظات. وتوقعت الهيئة سقوط أمطار خفيفة إلى متوسطة ورعدية بنسبة تصل إلى 40% على السواحل الشمالية وشمال الوجه البحري والقاهرة الكبرى. كما تنشط الرياح بسرعة تتراوح بين 30 و40 كم/ساعة، مما يزيد الشعور بالبرودة. وحذرت الأرصاد من اضطراب الملاحة البحرية بشواطئ مرسى مطروح والإسكندرية ودمياط مع ارتفاع الأمواج بين 3 و4 أمتار. وعلى صعيد آخر، تشهد دولة الإمارات أمطاراً وانخفاضاً ملحوظاً في درجات الحرارة اعتباراً من الأربعاء.",
+        "en": "The Egyptian Meteorological Authority reported cold winter weather conditions across most governorates on December 28, 2026. Moderate to heavy rainfall, potentially accompanied by thunder, is expected with up to 40% probability on the northern coast and Lower Egypt. Wind speeds are forecasted between 30 and 40 km/h, increasing the cold sensation. Maritime navigation warnings were issued for Mediterranean coastal areas due to waves reaching 3 to 4 meters high. Meanwhile, the United Arab Emirates expects rainfall and a noticeable drop in temperatures starting Wednesday.",
+        "fr": "L'Autorité météorologique égyptienne a annoncé le maintien de conditions hivernales fraîches sur l'ensemble du territoire le 28 décembre 2026. Des pluies modérées à fortes, parfois orageuses, sont prévues avec une probabilité de 40 % sur les côtes nord et le delta du Nil. Des vents oscillant entre 30 et 40 km/h renforceront la sensation de froid. Les autorités ont mis en garde contre une mer très agitée sur la côte méditerranéenne avec des vagues de 3 à 4 mètres. Par ailleurs, les Émirats arabes unis prévoient des pluies et une baisse sensible des températures dès mercredi."
       }
     },
     {
@@ -124,32 +91,109 @@
       "category": "tech",
       "news": "https://www.informador.mx/tecnologia/gta-vi-en-pc-fecha-de-salida-precio-requerimientos-y-mas-20261228-0104.html",
       "why": {
-        "ar": "تتواصل التكهنات حول موعد إطلاق لعبة غراند ثفت أوتو 6 (GTA 6) لمنصة أجهزة الكمبيوتر الشخصية في عام 2027.",
-        "en": "Speculation continues regarding the potential release date of Grand Theft Auto VI (GTA 6) on personal computers in 2027.",
-        "fr": "Les spéculations persistent quant à la date de sortie potentielle de Grand Theft Auto VI (GTA 6) sur PC en 2027."
+        "ar": "تشير تقارير صحفية إلى احتمال إطلاق لعبة Grand Theft Auto VI على أجهزة الحاسوب الشخصي في الربع الأول من عام 2027 بعد صدورها على الكونسول.",
+        "en": "Reports suggest Grand Theft Auto VI may be released on PC in early 2027, following its launch on PlayStation 5 and Xbox Series X|S.",
+        "fr": "Des rapports indiquent que Grand Theft Auto VI pourrait sortir sur PC début 2027, après son lancement sur PlayStation 5 et Xbox Series X|S."
       },
       "summary": {
-        "ar": "على الرغم من إطلاق لعبة غراند ثفت أوتو 6 (GTA 6) رسمياً لأجهزة بلايستيشن 5 وإكس بوكس سيريس إكس/إس في أواخر عام 2026، إلا أن الشركة الناشرة روكستار غيمز لم تؤكد حتى الآن موعداً رسمياً لإصدار النسخة الخاصة بأجهزة الكمبيوتر الشخصي. تشير تقارير صحفية واستناداً إلى مصادر صناعية متعددة إلى إمكانية طرح النسخة على الحواسيب خلال الربع الأول من عام 2027، وسط اهتمام متزايد بس سوق أجهزة الكمبيوتر من قبل الشركة الأم تيك-تو إنتراكتيف دون الإعلان عن تفاصيل محددة.",
-        "en": "Despite Grand Theft Auto VI (GTA 6) launching on PlayStation 5 and Xbox Series X|S consoles, developer Rockstar Games has yet to officially confirm a release date for a personal computer version. Industry reports and media sources suggest the PC port could arrive during the first quarter of 2027. While Take-Two Interactive leadership acknowledges the growing importance of the PC market, no concrete launch details or pricing strategies have been publicly announced by the company.",
-        "fr": "Bien que Grand Theft Auto VI (GTA 6) soit sorti sur PlayStation 5 et Xbox Series X|S, l'éditeur Rockstar Games n'a pas encore officialisé de date de sortie pour les ordinateurs personnels. Des rapports de l'industrie suggèrent une possible arrivée sur PC au cours du premier trimestre 2027. Bien que la maison mère Take-Two Interactive reconnaisse l'importance croissante du marché des PC, aucun détail concret n'a pour l'instant été validé par la société."
+        "ar": "لا تزال شركة روكستار جيمز تلتزم الصمت بشأن الموعد الرسمي لإطلاق لعبة Grand Theft Auto VI على أجهزة الحاسوب الشخصي. وكانت اللعبة قد صدرت لجهازي بلايستيشن 5 وإكس بوكس سيريس في 19 نوفمبر 2026. ونقلت تقارير عن مصادر في صناعة الألعاب احتمال طرح نسخة الحاسوب خلال الربع الأول من عام 2027. وأكد شتراوس زيلنيك، المدير التنفيذي لشركة تيك-تو إنتراكتيف، الأهمية المتزايدة لسوق الحاسوب دون تقديم مواعيد محددة. وتستمر الجماهير في انتظار تأكيد رسمي حول موعد وسعر اللعبة على المنصة.",
+        "en": "Rockstar Games has not officially confirmed the PC release date for Grand Theft Auto VI, which debuted on PlayStation 5 and Xbox Series X|S on November 19, 2026. Industry reports citing anonymous sources suggest the PC version could arrive in the first quarter of 2027. Strauss Zelnick, CEO of Take-Two Interactive, highlighted the growing importance of the PC gaming market while refraining from confirming concrete launch plans. The official Rockstar website currently lists the game only for console platforms. Pricing and detailed technical specifications for the PC version remain unconfirmed.",
+        "fr": "Rockstar Games n'a pas encore confirmé officiellement la date de sortie sur PC de Grand Theft Auto VI, disponible sur PlayStation 5 et Xbox Series X|S depuis le 19 novembre 2026. Selon des informations du secteur citant des sources anonymes, la version PC pourrait arriver au premier trimestre 2027. Strauss Zelnick, PDG de Take-Two Interactive, a souligné l'importance croissante du marché du jeu sur PC sans annoncer de calendrier précis. Pour l'instant, le titre est uniquement répertorié pour les consoles de Sony et Microsoft sur le site officiel. Le prix et les caractéristiques de la version ordinateur restent à préciser."
       }
     },
     {
-      "term": "ظاهرة جوية",
+      "term": "nuggets vs timberwolves",
       "countries": [
-        "EG"
+        "GB",
+        "ID"
       ],
-      "category": "world",
-      "news": "https://www.youm7.com/story/2026/12/28/%D8%AA%D9%82%D9%84%D8%A8%D8%A7%D8%AA-%D8%AC%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D8%B9%D9%84%D9%89-%D8%B9%D8%AF%D8%A9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B1%D8%B5%D8%A7%D8%AF-%D8%AA%D8%AD%D8%B0%D8%B1-%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B7%D9%82%D8%B3/7671179",
+      "category": "sports",
+      "news": "https://www.sportsgambler.com/betting-tips/basketball/minnesota-timberwolves-vs-denver-nuggets-prediction-odds-6020026/",
       "why": {
-        "ar": "حذرت هيئة الأرصاد الجوية في مصر من تقلبات جوية وأمطار متفرقة واضطراب في حركة الملاحة البحرية بعدة محافظات.",
-        "en": "The Egyptian Meteorological Authority warned of unstable weather conditions, scattered rainfall, and maritime navigation disruptions across several governorates.",
-        "fr": "L'autorité météorologique égyptienne a mis en garde contre des conditions climatiques instables, des pluies éparses et des perturbations de la navigation maritime."
+        "ar": "فاز دنفر ناجتس على إنديانا بايسرز قبل مواجهته المرتقبة ضد مينيسوتا تيمبروولفز في دوري السلة الأمريكي.",
+        "en": "The Denver Nuggets achieved their fourth straight win ahead of their matchup against the Minnesota Timberwolves.",
+        "fr": "Les Nuggets de Denver ont décroché une quatrième victoire consécutive avant d'affronter les Timberwolves du Minnesota."
       },
       "summary": {
-        "ar": "أعلنت الهيئة العامة للأرصاد الجوية في مصر استمرار الأجواء الشتوية المعتدلة نهاراً والباردة ليلاً على أغلب أنحاء البلاد. وأشارت الهيئة إلى فرص سقوط أمطار خفيفة إلى متوسطة ورعدية أحياناً على محافظات السواحل الشمالية وشمال الوجه البحري ومدن القناة، مع امتدادها بشكل ضعيف لتشمل القاهرة الكبرى. كما حذرت الأرصاد من نشاط رياح قوية تتراوح سرعتها بين 50 و70 كم/ساعة، مما يؤدي إلى اضطراب شديد في الملاحة البحرية على السواحل وارتفاع الأمواج إلى أربعة أمتار.",
-        "en": "Egypt's General Authority of Meteorological Services announced the continuation of cool daytime and cold nighttime winter conditions across the country. The authority forecasted chances of light to moderate, occasionally thundery, rainfall over northern coastal areas, Lower Egypt, and the Canal cities, with weaker chances extending toward Greater Cairo. Furthermore, authorities warned of strong winds reaching up to 70 km/h, causing severe maritime navigation disruptions and waves rising to four meters along the coasts.",
-        "fr": "L'Autorité générale de la météorologie en Égypte a annoncé la persistance d'un temps hivernal sur l'ensemble du pays. Des prévisions font état de pluies éparses, parfois orageuses, sur les côtes nord et le delta du Nil, avec de faibles probabilités d'extension vers Le Caire. L'agence a également émis une alerte aux vents violents atteignant 70 km/h, provoquant de fortes perturbations de la navigation maritime et des vagues de quatre mètres de hauteur le long des côtes."
+        "ar": "يدخل فريق دنفر ناجتس مباراته أمام مينيسوتا تيمبروولفز بعد تحقيقه أربعة انتصارات متتالية في دوري السلة الأمريكي للمحترفين. وتغلب ناجتس في مباراته الأخيرة على إنديانا بايسرز بنتيجة 125-102، حيث سجل جمال ماري 38 نقطة ونيكولا يوكيتش 24 نقطة و12 تمريرة حاسمة. وفي المقابل، تعرض تيمبروولفز لخسارتين متتاليتين، كان أحدثهما أمام غولدن ستايت ووريورز بنتيجة 105-104 رغم تسجيل جادين ماكدانييلز 22 نقطة. وكانت المواجهة الأخيرة بين الفريقين قد انتهت لفائدة مينيسوتا بنتيجة 110-98. ويسعى دنفر لمواصلة سلسلة انتصاراته وتجاوز عقبة تيمبروولفز في المباراة القادمة.",
+        "en": "The Denver Nuggets enter their matchup against the Minnesota Timberwolves riding a four-game winning streak in the NBA. Denver secured a 125-102 victory over the Indiana Pacers in their previous game, led by Jamal Murray's 38 points and Nikola Jokic's 24 points and 12 assists. Conversely, Minnesota suffered back-to-back losses, most recently a 105-104 defeat against the Golden State Warriors despite Jaden McDaniels scoring 22 points. The Timberwolves won the previous head-to-head meeting between the two teams by a score of 110-98. Both teams are looking to build momentum as the regular season progresses.",
+        "fr": "Les Nuggets de Denver abordent leur affrontement contre les Timberwolves du Minnesota sur une série de quatre victoires consécutives en NBA. Denver s'est imposé 125-102 face aux Pacers de l'Indiana lors de son dernier match, mené par 38 points de Jamal Murray et 24 points de Nikola Jokic. De leur côté, les Timberwolves restent sur deux défaites consécutives, dont un revers 105-104 contre Golden State malgré les 22 points de Jaden McDaniels. La dernière confrontation entre les deux franchises s'était conclue par un succès du Minnesota 110-98. Les deux équipes cherchent à consolider leur position au classement général."
+      }
+    },
+    {
+      "term": "celtics - cavaliers",
+      "countries": [
+        "ES",
+        "IT"
+      ],
+      "category": "sports",
+      "news": "https://www.aol.com/articles/watch-cleveland-cavaliers-vs-boston-155445000.html",
+      "why": {
+        "ar": "يواجه بوسطن سيلتكس فريق كليفلاند كافالييرز في قمة مباريات احتفالات رأس السنة ضمن دوري السلة الأمريكي.",
+        "en": "The Boston Celtics host the Cleveland Cavaliers in a high-profile NBA doubleheader on NBC and Peacock.",
+        "fr": "Les Celtics de Boston reçoivent les Cavaliers de Cleveland lors d'une affiche de la NBA retransmise sur NBC et Peacock."
+      },
+      "summary": {
+        "ar": "تقام مساء الاثنين 28 ديسمبر مباراة تجمع بين بوسطن سيلتكس وكليفلاند كافالييرز في قاعة بوسطن ضمن منافسات دوري السلة الأمريكي. وتأتي هذه المواجهة في إطار فعاليات \"هوليداي هوبس\" التي تنظمها شبكة إن بي سي مع نهاية عام 2026. وتتيح منصة بيكوك للمشاهدين تقنيات عرض جديدة تشمل الخرائط الحرارية وإحصاءات الاستحواذ في الوقت الفعلي. وتُتبع المباراة بمواجهة أخرى تجمع مينيسوتا تيمبروولفز ودنفر ناجتس عبر البث المباشر. ويسعى كلا الفريقين لحصد الفوز في الأسبوع الأخير من العام المالي للبطولة.",
+        "en": "The Boston Celtics host the Cleveland Cavaliers at TD Garden on Monday evening, December 28, in a key NBA matchup. The game opens a nationally televised Holiday Hoops doubleheader on NBC and Peacock to close out 2026. Peacock is featuring enhanced interactive viewing modes, including real-time possession overlays and heat maps for viewers. The broadcast will be followed immediately by a second game between the Minnesota Timberwolves and the Denver Nuggets. Both teams aim to end the calendar year with a victory in front of a national audience.",
+        "fr": "Les Celtics de Boston accueillent les Cavaliers de Cleveland le lundi 28 décembre dans le cadre de la saison régulière de la NBA. Ce match constitue l'affiche d'ouverture d'une double confrontation spéciale diffusée sur NBC et Peacock pour marquer la fin de l'année 2026. La plateforme Peacock propose pour l'occasion des fonctionnalités interactives comme des cartes thermiques et des statistiques en temps réel. La rencontre sera suivie de l'affrontement entre les Timberwolves du Minnesota et les Nuggets de Denver. Les deux équipes cherchent à décrocher un succès important avant le passage à la nouvelle année."
+      }
+    },
+    {
+      "term": "denver nuggets",
+      "countries": [
+        "BR",
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.nytimes.com/athletic/7894516/2026/12/28/demar-derozan-released-denver-nuggets-nba/",
+      "why": {
+        "ar": "اتفق فريق دنفر ناجتس واللاعب المخضرم ديمار ديروزان على فسخ العقد بينهما بالتراضي بعد أقل من نصف موسم.",
+        "en": "The Denver Nuggets and veteran forward DeMar DeRozan agreed to part ways after less than half a season together.",
+        "fr": "Les Nuggets de Denver et le vétéran DeMar DeRozan ont convenu de se séparer après moins d'une demi-saison ensemble."
+      },
+      "summary": {
+        "ar": "توصل نادي دنفر ناجتس إلى اتفاق مع اللاعب المخضرم ديمار ديروزان لفسخ عقده بالتراضي وإطلاقه حراً. وجاء هذا القرار بعد مرور أقل من نصف موسم على انضمام ديروزان إلى صفوف الفريق. وقدم ديروزان اعتذاره للاعبي الفريق والمدربين قبل مغادرته الرسمية للنادي. ويتزامن هذا التغيير في التشكيلة مع مواجهة الفريق المرتقبة ضد مينيسوتا تيمبروولفز بمشاركة النجم نيكولا يوكيتش. ويسعى دنفر ناجتس لإعادة تنظيم صفوفه لمواصلة المنافسة في دوري السلة الأمريكي للمحترفين.",
+        "en": "The Denver Nuggets have agreed to release veteran forward DeMar DeRozan from his contract by mutual consent. The decision comes after DeRozan spent less than half a season with the franchise following his signing. Reports indicate that DeRozan apologized to Nuggets players and coaching staff before his official release. The roster move occurs as Denver prepares for upcoming regular-season games against Western Conference rivals like the Minnesota Timberwolves. The Nuggets will now adjust their rotation as they continue their NBA campaign.",
+        "fr": "Les Nuggets de Denver ont trouvé un accord pour libérer le vétéran DeMar DeRozan de son contrat. Cette décision intervient après moins d'une demi-saison passée par le joueur au sein de la franchise. DeRozan a présenté ses excuses aux joueurs et au corps médical et technique de l'équipe avant son départ officiel. Ce mouvement d'effectif survient alors que Denver prépare ses prochaines échéances en saison régulière contre les Timberwolves du Minnesota. Les Nuggets vont devoir réorganiser leur rotation pour la suite du championnat."
+      }
+    },
+    {
+      "term": "raptors - pelicans",
+      "countries": [
+        "ES",
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://www.espn.com/nba/recap?gameId=401910207",
+      "why": {
+        "ar": "استعاد تورونتو رابتورز نغمة الفوز بتغلبه على نيو أورلينز بيليكانز بنتيجة 108-95 في دوري السلة الأمريكي.",
+        "en": "The Toronto Raptors beat the New Orleans Pelicans 108-95 at home in an NBA regular-season matchup.",
+        "fr": "Les Raptors de Toronto s'imposent à domicile 108-95 face aux Pelicans de La Nouvelle-Orléans en NBA."
+      },
+      "summary": {
+        "ar": "حقق فريق تورونتو رابتورز فوزاً أرضياً على ضيفه نيو أورلينز بيليكانز بنتيجة 108 مقابل 95 في دوري السلة الأمريكي يوم 28 ديسمبر 2026. وتألق اللاعب آر جي باريت في المباراة حيث سجل 27 نقطة لقيادة فريقه نحو الانتصار. واستعاد رابتورز التوازن على ملعبه بعد هذا الفوز. بينما تواصلت معاناة نيو أورلينز بيليكانز وتعرض لخسارته الحادية عشرة في الموسم. ويسعى الفريقان لتعديل نتائجهما في المباريات القادمة من الموسم المنتظم.",
+        "en": "The Toronto Raptors secured a 108-95 home victory against the New Orleans Pelicans on December 28, 2026. RJ Barrett put on a standout performance, scoring 27 points to lead Toronto's offense. The win allowed the Raptors to bounce back on their home court after recent struggles. Meanwhile, the Pelicans suffered their 11th defeat of the regular season as their tough stretch continued. Both franchises are now preparing for their upcoming fixtures on the NBA schedule.",
+        "fr": "Les Raptors de Toronto ont remporté une victoire à domicile 108-95 contre les Pelicans de La Nouvelle-Orléans le 28 décembre 2026. RJ Barrett s'est illustré durant la rencontre en inscrivant 27 points pour porter l'attaque de Toronto. Ce succès permet aux Raptors de retrouver le sourire devant leur public. En revanche, les Pelicans concèdent leur 11e défaite de la saison régulière et poursuivent une série difficile. Les deux équipes se tournent désormais vers leurs prochains matchs de championnat."
+      }
+    },
+    {
+      "term": "tottenham vs brighton",
+      "countries": [
+        "MX",
+        "ID"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/c9144l1lke20t",
+      "why": {
+        "ar": "وجه حارس مرمى برايتون بارت فيرباتشين تحذيراً لزملائه قبل المواجهة المرتقبة ضد توتنهام هوتسبير في الدوري الإنجليزي.",
+        "en": "Brighton goalkeeper Bart Verbruggen issued a warning to his teammates ahead of their Premier League clash against Tottenham Hotspur.",
+        "fr": "Le gardien de Brighton Bart Verbruggen a mis en garde ses coéquipiers avant leur match de Premier League contre Tottenham Hotspur."
+      },
+      "summary": {
+        "ar": "يستعد نادي توتنهام هوتسبير لاستضافة برايتون أند هوف ألبوين ضمن منافسات الدوري الإنجليزي الممتاز لكرة القدم. ووجه الحارس الهولندي لبرايتون، بارت فيرباتشين، رسالة حازمة لزملائه في الفريق داعياً إياهم لعدم التهاون قبل اللقاء الصعب. ويدخل برايتون المباراة بهدف تحقيق نتيجة إيجابية لتعزيز موقعه في جدول الترتيب. بينما يسعى توتنهام لاستغلال عاملي الأرض والجمهور لحصد النقاط الثلاث. وتتضمن تحضيرات الفريقين مراجعة الإحصاءات والغيابات في الصفوف قبل صافرة البداية.",
+        "en": "Tottenham Hotspur and Brighton & Hove Albion prepare to face each other in an upcoming Premier League fixture. Brighton goalkeeper Bart Verbruggen delivered a firm message to his squad, emphasizing the need to stay focused and avoid complacency. Brighton enters the match looking to secure key points to maintain their standing in the league table. Tottenham aims to utilize their home advantage to claim victory in front of their supporters. Both teams are finalizing their tactical preparations and squad news ahead of kickoff.",
+        "fr": "Tottenham Hotspur et Brighton & Hove Albion s'affrontent lors d'une rencontre à venir en Premier League. Le gardien de Brighton, Bart Verbruggen, a envoyé un message clair à ses coéquipiers pour les inciter à ne pas se relâcher. Brighton aborde ce déplacement avec l'ambition d'engranger des points précieux pour le classement. Tottenham compte de son côté profiter de l'avantage du terrain pour s'imposer devant ses supporters. Les deux formations peaufinent leurs compositions d'équipe avant le coup d'envoi."
       }
     },
     {
@@ -160,50 +204,86 @@
       "category": "world",
       "news": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/28/sao-silvestre-antecipa-largadas-por-previsao-de-calor-extremo-em-sp-veja-novos-horarios.ghtml",
       "why": {
-        "ar": "شهدت البرازيل استعدادات مكثفة وتغييرات في مواعيد الفعاليات الرياضية تزامناً مع موجة حرارة شديدة تضرب عدة مدن.",
-        "en": "Brazil saw intensive preparations and schedule adjustments for sporting events amid a severe extreme heatwave affecting multiple cities.",
-        "fr": "Le Brésil a connu des préparatifs intensifs et des ajustements d'horaires d'événements sportifs en raison d'une vague de chaleur extrême touchant plusieurs villes."
+        "ar": "قرر منظمو سباق \"ساو سيلفيستري\" في البرازيل تقديم مواعيد الانطلاق بسبب توقعات بموجة حر شديد تشمل عشر مدن عشية رأس السنة.",
+        "en": "Organizers of the São Silvestre race in Brazil advanced start times due to extreme heat forecasts affecting ten cities on New Year's Eve.",
+        "fr": "Les organisateurs de la course de São Silvestre au Brésil ont avancé les départs en raison de prévisions de chaleur extrême dans dix villes."
       },
       "summary": {
-        "ar": "أعلنت السلطات في البرازيل عن اتخاذ إجراءات احترازية وتحت طائلة التوقعات بارتفاع درجات الحرارة القياسية في عدة مدن مع اقتراب عشية رأس السنة الجديدة. وفي مدينة ساو باولو، تقرر تقديم مواعيد انطلاق سباق سان سيلوستر التقليدي لتجنب ذروة الحرارة الشديدة وحماية المشاركين. كما أصدرت وزارة الصحة تحذيرات بشأن تأثيرات موجات الحر القاسية في عشر مدن على الأقل، مقدمة إرشادات صحية ونصائح لتبريد الجسم وتجنب المخاطر الصحية المرتبطة بالطقس الحار.",
-        "en": "Authorities in Brazil implemented precautionary measures and schedule adjustments ahead of extreme heatwave forecasts affecting several cities as the New Year approaches. In Sao Paulo, organizers decided to move forward the start times of the traditional Saint Sylvester Road Race to protect runners from severe midday temperatures. Additionally, the Ministry of Health warned of extreme heat conditions across at least ten cities, issuing public health guidelines and tips to keep cool and avoid heat-related illnesses.",
-        "fr": "Les autorités brésiliennes ont pris des mesures précautionneuses et ajusté les horaires de manifestations sportives en prévision d'une vague de chaleur extrême touchant plusieurs villes à l'approche du Nouvel An. À Sao Paulo, le départ de la course traditionnelle de la Saint-Sylvestre a été avancé pour protéger les participants des températures excessives. Le ministère de la Santé a également averti des risques liés à la chaleur dans dix villes au moins, en publiant des conseils de prévention."
+        "ar": "أعلنت اللجنة المنظمة لسباق \"ساو سيلفيستري\" الشهير في مدينة ساو باولو البرازيلية تعديل مواعيد انطلاق السباق وإجراءها في وقت مبكر. وجاء هذا القرار بسبب توقعات الأرصاد الجوية بحدوث موجة حر شديد يوم عشية رأس السنة. وصرح وزير الصحة البرازيلي بأن هناك توقعات بتعرض عشر مدن على الأقل لدرجات حرارة قياسية ومفرطة. وتضمن التوجيهات الرسمية نصائح للمواطنين والمشاركين لحماية أجسادهم وتفادي الإجهاد الحراري. وتستعد الأجهزة الطبية لمتابعة الفعاليات الميدانية لضمان سلامة المتسابقين والجمهور.",
+        "en": "Organizers of the historic São Silvestre road race in São Paulo, Brazil, have brought forward start times for the event. The schedule change responds to meteorological forecasts predicting extreme heat conditions on New Year's Eve. Brazil's Minister of Health confirmed that at least ten cities are expected to experience severe heat levels during the holiday period. Authorities have issued public health advice detailing measures to prevent heat stroke and dehydration. Emergency services and medical teams are preparing additional support along the race route to ensure participant safety.",
+        "fr": "Les organisateurs de la célèbre course pédestre de São Silvestre à São Paulo ont décidé d'avancer les horaires de départ de l'épreuve. Cette modification résulte des prévisions météorologiques annonçant une vague de chaleur extrême pour le réveillon du Nouvel An. Le ministre de la Santé du Brésil a indiqué que dix villes du pays étaient particulièrement exposées à ces températures élevées. Les autorités ont diffusé des recommandations sanitaires pour aider la population et les coureurs à se rafraîchir. Des dispositifs médicaux renforcés seront déployés le long du parcours pour prévenir les malaises."
       }
     },
     {
-      "term": "千葉市 事件",
+      "term": "mein schiff flow routenänderung",
       "countries": [
-        "JP"
+        "DE"
       ],
       "category": "world",
-      "news": "https://news.yahoo.co.jp/articles/e2a290cfbd3f558bf49d2d81e2da66e18746d785",
+      "news": "https://www.schiffe-und-kreuzfahrten.de/news/drastische-aenderung-der-mein-schiff-flow-festtagsreise-komplett-neue-route-drei-ziele-gestrichen-zwei-neu/24462/",
       "why": {
-        "ar": "عثرت الشرطة اليابانية على جثث أربعة أشخاص، من بينهم طفلان، داخل حوض استحمام في منزل بمدينة تشيبا مع وجود أدلة تشير إلى احتمال وقوع حادث انتحار جماعي.",
-        "en": "Japanese police discovered the bodies of four people, including two children, inside a bathtub in a Chiba city home, investigating a potential murder-suicide.",
-        "fr": "La police japonaise a découvert les corps de quatre personnes, dont deux enfants, dans une baignoire d'une maison de Chiba, ouvrant une enquête pour meurtre et suicide."
+        "ar": "غيرت السفينة السياحية \"ماين شيف فلو\" مسار رحلتها لإلغاء ثلاث وجهات وتجنب عاصفة قوية في المحيط الأطلسي.",
+        "en": "The cruise ship Mein Schiff Flow altered its itinerary, canceling three ports of call to bypass a severe North Atlantic storm.",
+        "fr": "Le navire de croisière Mein Schiff Flow a modifié son itinéraire et annulé trois escales pour éviter une tempête dans l'Atlantique Nord."
       },
       "summary": {
-        "ar": "تلقى مركز الشرطة في مدينة تشيبا اليابانية بلاغاً من أقارب عائلة تفيد بعدم القدرة على التواصل مع أفرادها، لتقوم الشرطة باقتحام المنزل والعثور على أربعة جثث هامدة داخل الحمام. تبين أن الضحايا هم زوجان في الثلاثينات من العمر إلى جانب طفلتهم البالغة من العمر أربع سنوات وطفلهم الرضيع ذي العام الواحد. لم تظهر على الجثث أي آثار لعنف جسدي، بينما عثرت الشرطة على موقد فحم صغير (ننتان) بجانب حوض الاستحمام، مما ترجح معه احتمالية وقوف حادث انتحار جماعي خلف الوفيات التي مر عليها عدة أيام.",
-        "en": "Chiba Central Police received an emergency call from concerned relatives who could not reach family members, leading officers to discover four deceased individuals in the bathroom of a residence. The victims are believed to be a married couple in their 30s along with their 4-year-old daughter and 1-year-old son. Police found no visible signs of struggle or physical trauma on the bodies, but recovered a charcoal briquette near the bathtub, leading investigators to examine the incident as a potential family suicide case.",
-        "fr": "La police de Chiba a découvert les corps sans vie de quatre personnes, un couple quadragénaire et leurs deux jeunes enfants, dans la salle de bains d'un domicile après un signalement de proches sans nouvelles. Aucun signe de lutte n'a été constaté sur les corps, mais des briquettes de charbon ont été retrouvées près de la baignoire. Les enquêteurs privilégient l'hypothèse d'un drame familial de type suicide collectif."
+        "ar": "اضطرت السفينة السياحية \"ماين شيف فلو\" التابعة لشركة توي كروزس إلى إجراء تعديل كبير في مسار رحلتها \"أيام العيد في غرب أوروبا\" يوم 28 ديسمبر 2026. وتسبب منخفض جوي عاصف في شمال المحيط الأطلسي متوجه نحو خليج بسكاي والقناة الإنجليزية في إلغاء التوقف في آ كورونيا بإسبانيا، ولو هافر بفرنسا، وزيبروغ ببلجيكا. وغادرت السفينة ميناء لشبونة بسرعة عالية للعبور المبكر والآمن للمناطق المهددة بالأمواج العالية والرياح الشديدة. وتمت إضافة ميناء أوسلو كوجهة جديدة ضمن التعديل الاضطراري للرحلة. وأبلغت إدارة السفينة الركاب بالتغييرات لضمان سلامتهم وتوفير أيام بديلة في البحر.",
+        "en": "TUI Cruises' newest vessel, Mein Schiff Flow, was forced to make a major route change during its 11-day Western Europe holiday cruise on December 28, 2026. A severe storm system moving across the North Atlantic toward the Bay of Biscay brought high waves and gale-force winds, prompting safety concerns. As a result, scheduled stops in A Coruña (Spain), Le Havre (France), and Zeebrugge (Belgium) were canceled. The ship departed Lisbon at high speed to pass through the storm zone safely before weather conditions deteriorated. Oslo was added as a replacement destination alongside extra days at sea to adjust the holiday itinerary.",
+        "fr": "Le paquebot Mein Schiff Flow de TUI Cruises a dû modifier brutalement son itinéraire lors de sa croisière de 11 jours en Europe de l'Ouest le 28 décembre 2026. Une violente dépression sur l'Atlantique Nord se dirigeant vers le golfe de Gascogne et la Manche a provoqué de fortes vagues et des vents violents. En conséquence, les escales prévues à La Corogne (Espagne), Le Havre (France) et Zeebruges (Belgique) ont été annulées. Le navire a quitté Lisbonne à grande vitesse pour traverser les zones à risque avant l'arrivée de la tempête. La ville d'Oslo a été ajoutée comme nouvelle destination pour remplacer les escales supprimées."
       }
     },
     {
-      "term": "ウィンターカップ 2026",
+      "term": "parigi",
+      "countries": [
+        "IT"
+      ],
+      "category": "world",
+      "news": "https://corrieredelveneto.corriere.it/notizie/venezia-mestre/cronaca/26_dicembre_28/diretta-a-venezia-ad-atene-sbaglia-volo-e-si-ritrova-a-parigi-la-figlia-nessuno-l-ha-controllata-per-arrivare-a-destinazione-poi-129a901d-f966-47e2-ad41-7c1fa53f5xlk.shtml",
+      "why": {
+        "ar": "وصلت سيدة يونانية يبلغ عمرها 80 عاماً بالخطأ إلى باريس بعد استقلالها الطائرة الخاطئة في مطار أثينا خلال رحلتها إلى البندقية.",
+        "en": "An 80-year-old Greek woman accidentally landed in Paris after boarding the wrong flight at Athens airport on her way to Venice.",
+        "fr": "Une femme grecque de 80 ans a atterri par erreur à Paris après avoir embarqué dans le mauvais avion à l'aéroport d'Athènes."
+      },
+      "summary": {
+        "ar": "تعرضت سيدة يونانية تدعى أثينا سيديري وتبلغ من العمر 80 عاماً لموقف غريب يوم 22 ديسمبر أثناء سفرها لقضاء الأعياد مع ابنتها. وكانت السيدة تستعد للسفر من مطار أثينا إلى البندقية للانتقال منها إلى مدينة ترييستي الإيطالية. إلا أنها ركبت بالخطأ طائرة تابعة لشركة \"ويز إير\" متجهة إلى العاصمة الفرنسية باريس. وقالت ابنتها يوانا إن والدتها وصلت إلى المطار مبكراً ولكن لم يتم فحص تذكرتها بالشكل الصحيح عند البوابة. وواصلت السيدة رحلتها لاحقاً للوصول إلى وجهتها النهائية بعد هذه الجولة الاضطرارية.",
+        "en": "Athina Sideri, an 80-year-old Greek passenger, experienced an unexpected journey on December 22 while traveling to visit her daughter in Italy. She arrived early at Athens Eleftherios Venizelos Airport intending to fly to Venice and proceed to Trieste. However, she mistakenly boarded a Wizz Air flight bound for Paris instead of her scheduled destination. Her daughter, Ioanna Papaioannou, publicly questioned how her mother passed boarding checks without a valid ticket for that flight. The elderly traveler eventually managed to reach Italy following the accidental detours across Europe.",
+        "fr": "Athina Sideri, une passagère grecque de 80 ans, a connu une mésaventure le 22 décembre alors qu'elle devait rejoindre sa fille en Italie. Partie de l'aéroport d'Athènes pour s'envoler vers Venise puis Trieste, elle est montée par erreur à bord d'un vol Wizz Air à destination de Paris. Sa fille Ioanna Papaioannou s'est étonnée de l'absence de contrôle adéquat lors de l'embarquement à l'aéroport de départ. Après son atterrissage impromptu dans la capitale française, la voyageuse a pu finalement reprendre un vol vers sa destination finale."
+      }
+    },
+    {
+      "term": "nordkurier",
+      "countries": [
+        "DE"
+      ],
+      "category": "world",
+      "news": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/strasse-gesperrt-unfall-auf-der-b96-bei-neustrelitz,mvregioneubrandenburg-6278.html",
+      "why": {
+        "ar": "لقي شخص مصرعه وأصيب آخرون بجروح خطيرة إثر حادث سير بين ثلاث سيارات على الطريق الفيدرالي B96 بالقرب من نويشتريليتز في ألمانيا.",
+        "en": "A 64-year-old man died and two others were seriously injured in a head-on traffic collision on the B96 highway near Neustrelitz, Germany.",
+        "fr": "Un homme de 64 ans est mort et deux autres personnes ont été grièvement blessées dans un accident de la route sur la B96 près de Neustrelitz."
+      },
+      "summary": {
+        "ar": "توفي رجل يبلغ من العمر 64 عاماً صباح الاثنين 28 ديسمبر 2026 في حادث مروري على الطريق الفيدرالي B96 قرب نويشتريليتز بولاية مكلنبورغ فوبورمرن الألمانية. ووقع الحادث عندما انحرفت سيارة تقودها امرأة تبلغ من العمر 37 عاماً إلى المسار المعاكس واصطدمت بسيارة المتوفى. كما اصطدمت سيارة ثالثة بموقع الحادث مباشرة بعد الصدمة الأولى. وأسفر الحادث عن إصابة مرافقة المتوفى وسائقة السيارة الأولى بجروح خطيرة نُقلتا على إثرها إلى المستشفى. وأغلقت السلطات الطريق B96 لعدة ساعات واستعانت بمروحية إنقاذ لنقل المصابين وإتمام الفحوصات.",
+        "en": "A 64-year-old male driver died on Monday morning, December 28, 2026, following a severe traffic accident on the B96 federal road near Neustrelitz, Germany. According to police reports, a 37-year-old female driver swerved into oncoming traffic, striking the victim's Mitsubishi head-on. A third vehicle subsequently crashed into the accident scene shortly after the initial collision. The victim's female passenger and the driver who caused the crash both sustained severe injuries and were transported to the hospital. Authorities closed the B96 highway for several hours and deployed a rescue helicopter to assist at the scene.",
+        "fr": "Un homme de 64 ans a perdu la vie le lundi 28 décembre 2026 dans un grave accident de la route sur la B96 près de Neustrelitz, en Allemagne. Selon les éléments fournis par la police, une conductrice de 37 ans s'est déportée sur la voie inverse avant de percuter de plein fouet le véhicule de la victime. Une troisième voiture est ensuite entrée en collision avec les véhicules accidentés. La passagère du conducteur décédé et la conductrice responsable ont été grièvement blessées et hospitalisées. La route fédérale B96 a été fermée à la circulation pendant plusieurs heures et un hélicoptère de secours a été mobilisé."
+      }
+    },
+    {
+      "term": "vivant 映画",
       "countries": [
         "JP"
       ],
-      "category": "sports",
-      "news": "https://news.yahoo.co.jp/articles/745242a7d40b5052f676291c1ba2a3b2c40a9091",
+      "category": "culture",
+      "news": "https://news.yahoo.co.jp/articles/f025d35d754d5baf36bedc05dfc6d23808d6d5d8",
       "why": {
-        "ar": "توج فريق توكايداي فوكوؤكا ببطولة الشتاء الوطنية لكرة السلة للفتيات في اليابان لأول مرة في تاريخه بعد فوزه المثير في النهائي.",
-        "en": "Tokaidai Fukuoka won the national high school girls' winter basketball championship in Japan for the first time in history after a thrilling final.",
-        "fr": "L'équipe de Tokaidai Fukuoka a remporté pour la première fois le championnat national de basketball féminin des lycées au Japon à l'issue d'une finale haletante."
+        "ar": "تجاوزت إيرادات فيلم \"VIVANT\" السينمائي 14.6 مليار ين ياباني ليصبح ثالث أعلى الفيلم اليابانية الحية دخلاً في التاريخ.",
+        "en": "The live-action movie VIVANT surpassed 14.6 billion yen in box office earnings, ranking third among all Japanese live-action films.",
+        "fr": "Le film en prise de vues réelles VIVANT a dépassé les 14,6 milliards de yens de recettes, se classant troisième parmi les films japonais du genre."
       },
       "summary": {
-        "ar": "حقق فريق مدرسة توكايداي فوكوؤكا إنجازاً تاريخياً بتتويجه بلقب بطولة الشتاء الوطنية لكرة السلة للفتيات (وينتر كاب) لأول مرة، إثر تغلبه الصعب بنتيجة 52-51 على فريق ساкураكا غاكوين حامل الألقاب في العاصمة طوكيو. وبهذا الفوز، أكمل الفريق ثنائية الموسم الحالي بعد فوزه السابق ببطولة الدوري الممتاز تحت 18 عاماً. قاد المدرب المتميز يوسُكي ميازاكي فريقه بحنكة تدريبية عالية، معتمداً على تعزيز الثقة والقدرات الفردية للاعبات لتحقيق هذا الانتصار التاريخي رغم البدايات المتواضعة للفريق.",
-        "en": "Tokaidai Fukuoka secured a historic victory by winning the national high school girls' winter basketball championship for the first time, defeating powerhouse Sakuraga Gakuen 52-51 in the final held in Tokyo. The triumph completed a domestic double for Tokaidai Fukuoka following their earlier victory in the U18 top league. Head coach Yusuke Miyazaki guided the team through a dramatic comeback victory, emphasizing player individuality and a supportive team culture to overcome the record-holding opponents.",
-        "fr": "Tokaidai Fukuoka a décroché son tout premier titre national au tournoi de basketball féminin des lycées d'hiver en battant l'équipe de Sakuraga Gakuen 52-51 lors d'une finale intense à Tokyo. Ce sacre couronne une saison exceptionnelle pour le club, qui réalise le doublé après sa victoire en ligue U18. L'entraîneur Yusuke Miyazaki a mené son équipe vers ce triomphe historique en misant sur l'épanouissement personnel des joueuses et un esprit d'équipe soudé."
+        "ar": "حقق النسخة السينمائية من مسلسل \"VIVANT\" إنجازاً كبيراً بتجاوز إيراداتها حاجز 14.6 مليار ين ياباني في شباك التذاكر. وعبر الممثل الرئيسي ماساتو ساكاي عن اندهاشه وامتنانه لهذا النجاح الكبير الذي لم يكن يتوقعه. وأعلنت شبكة تي بي إس عن بث إديشن خاص للفيلم احتفالاً بتجاوز الإيرادات 13 مليار ين وتأكيد مكانته السينمائية. وتدور أحداث العمل حول الصراع السياسي وتداخل العلاقات بين المنظمات الخاصة وجهاز الأمن القومي في اليابان. وعبّر ساكاي عن استعداده للمشاركة في أي أجزاء قادمة إذا طُلب منه ذلك.",
+        "en": "The feature film adaptation of VIVANT achieved major box office success in Japan, crossing 14.6 billion yen in total revenue. Lead actor Masato Sakai expressed surprise and gratitude over the film's earnings, stating the numbers were beyond his imagination. TBS scheduled a special television edition to celebrate the movie reaching the top three highest-grossing Japanese live-action films. The storyline continues the political drama exploring clandestine security units, family ties, and espionage. Sakai also voiced his enthusiasm for participating in future sequels if the project continues.",
+        "fr": "L'adaptation cinématographique de la série VIVANT a franchi la barre des 14,6 milliards de yens de recettes au box-office japonais. L'acteur principal Masato Sakai a exprimé sa surprise et sa gratitude face à ce succès commercial massif. La chaîne TBS a programmé une émission spéciale pour célébrer le passage du film au troisième rang des plus grands succès du cinéma japonais en prise de vues réelles. L'intrigue prolonge le drame politique et d'espionnage centré sur des organisations secrètes et des conflits géopolitiques. Masato Sakai s'est dit prêt à reprendre son rôle dans de futures suites si l'opportunité se présentait."
       }
     },
     {
@@ -211,71 +291,35 @@
       "countries": [
         "KR"
       ],
-      "category": "culture",
+      "category": "business",
       "news": "https://www.etnews.com/20261229000126",
       "why": {
-        "ar": "اختارت شركة إل جي هيلث كير المغني جون بارك سفيراً لعلامتها التجارية، بينما تعود المغنية لي سورا لتقديم البرامج الإذاعية.",
-        "en": "LG Health Care selected singer John Park as its new brand ambassador, while singer Lee Sora returns to radio broadcasting after a long hiatus.",
-        "fr": "LG Health Care a choisi le chanteur John Park comme ambassadeur de sa marque, tandis que la chanteuse Lee Sora fait son retour à la radio après une longue absence."
+        "ar": "اختارت شركة \"إل جي للرعاية الصحية\" المغني جون بارك سفيراً لعلامتها التجارية المختصة بعناية فروة الرأس \"دكتور نوفيد\".",
+        "en": "LG Household & Health Care appointed singer John Park as the new brand ambassador for its scalp care brand Dr.NOVID.",
+        "fr": "LG Household & Health Care a nommé le chanteur John Park ambassadeur de sa marque de soins du cuir chevelu Dr.NOVID."
       },
       "summary": {
-        "ar": "أعلنت شركة إل جي للحياة والصحة عن اختيار المغني المعروف جون بارك كأحدث سفراء لعلامتها التجارية الخاصة بالعناية بفروة الرأس 'دكتور نوفيد'، مشيرة إلى أن شخصيته الصادقة والمحترفة تتناسب مع قيم المنتج. وفي سياق فني منفصل، أعلنت شبكة إم بي سي الإذاعية عن عودة المغنية المخضرمة لي سورا لتقديم البرامج الإذاعية من خلال ديسك جيكي بعد انقطاع دام نحو سبعة عشر عاماً. كما أُعلن عن مشاركة فنانات أخريات في مشاريع صوتية وثقافية جديدة.",
-        "en": "LG Health Care announced that singer John Park has been appointed as the new brand ambassador for its scalp-care brand 'Dr. NOVID', citing his authentic and sincere public image. In other entertainment news, broadcaster MBC announced the return of veteran singer Lee Sora as a radio DJ for the first time in 17 years. Additionally, other K-pop and music figures continue to engage in new audiobooks and collaborative branding projects.",
-        "fr": "LG Health Care a nommé le chanteur John Park comme nouvel ambassadeur de sa marque de soins capillaires 'Dr. NOVID', saluant son authenticité. Par ailleurs, le réseau de radiodiffusion MBC a annoncé le retour de la chanteuse vétérane Lee Sora en tant qu'animatrice radio après une interruption de dix-sept ans. D'autres artistes musicaux participent également à de nouveaux projets d'audiolivres et de campagnes promotionnelles."
+        "ar": "أعلنت شركة \"إل جي للرعاية الصحية والمنزلية\" الكورية يوم 29 ديسمبر اختيار المغني جون بارك سفيراً لعلامتها التجارية \"دكتور نوفيد\". وأوضحت الشركة أن صورة جون بارك الصادقة تتوافق مع قيم العلامة المتخصصة في علم فروة الرأس. وتم إطلاق العلامة التجارية في أبريل الماضي وحققت مبيعات تجاوزت 200 ألف قطعة خلال سبعة أشهر. وتتضمن خطة التسويق إطلاق محتوى تفاعلي وصور عبر مواقع التواصل الاجتماعي للترويج لمنتجات الشامبو ومكافحة تساقط الشعر. كما تواصل الشركة توسيع نطاق توزيع منتجاتها في الأسواق العالمية ومنها المتاجر الأمريكية.",
+        "en": "LG Household & Health Care announced on December 29 that singer John Park has been selected as the ambassador for its scalp science brand Dr.NOVID. The company stated that Park's sincere image aligns well with the brand's objective of offering scalp care solutions. Launched in April, Dr.NOVID achieved over 200,000 cumulative product sales within its first seven months on the market. Park's initial promotional activities will feature interactive social media content focusing on anti-dandruff and hair loss shampoo products. LG Household & Health Care is also expanding its global footprint by introducing related brands into international retail outlets.",
+        "fr": "LG Household & Health Care a annoncé le 29 décembre l'élection du chanteur John Park comme ambassadeur de sa marque spécialisée Dr.NOVID. L'entreprise a précisé que l'image authentique de l'artiste correspondait aux valeurs scientifiques et capillaires de la gamme. Lancée en avril, la marque Dr.NOVID a dépassé les 200 000 ventes cumulées en seulement sept mois d'exploitation. La campagne démarrera sur les réseaux sociaux avec des contenus mettant en avant des shampooings anti-chute et anti-pelliculaires. Par ailleurs, le groupe sud-coréen continue de développer ses marques de soins sur les marchés internationaux."
       }
     },
     {
-      "term": "예금",
+      "term": "plane crash in owerri",
       "countries": [
-        "KR"
+        "NG"
       ],
-      "category": "business",
-      "news": "https://www.hankyung.com/article/2026122854886",
+      "category": "world",
+      "news": "https://www.bbc.com/pidgin/articles/cklyyj28wxd0o",
       "why": {
-        "ar": "شهدت الأسواق المالية في كوريا الجنوبية تضخم حجم الودائع المصرفية والمدخرات وسط توقعات متباينة بشأن أسعار الفائدة والعملات الأجنبية.",
-        "en": "South Korean financial markets saw a massive surge in bank deposits and savings as economic uncertainties sparked mixed outlooks on exchange rates.",
-        "fr": "Les marchés financiers sud-coréens ont enregistré une forte augmentation des dépôts bancaires et de l'épargne dans un contexte d'incertitudes économiques et de prévisions contrastées."
+        "ar": "لقي أربعة أشخاص حتفهم ونجا شخص واحد إثر تحطم طائرة من طراز إمبراير ERJ-145 بالقرب من مطار أويزي في ولاية إيمو بجنوب شرق نيجيريا.",
+        "en": "Four people died and one survivor was rescued after an XEJet Embraer ERJ-145 aircraft crashed near Owerri Airport in Nigeria.",
+        "fr": "Quatre personnes sont mortes et un survivant a été secouru après le crash d'un avion XEJet près de l'aéroport d'Owerri au Nigeria."
       },
       "summary": {
-        "ar": "سجلت الأصول المصرفية وحجم الودائع في كوريا الجنوبية نمواً ملحوظاً بلغ مستويات قياسية تزامناً مع إقبال المستثمرين على تأمين مدخراتهم في أوقات التذبذب الاقتصادي. وأظهرت البيانات المالية زيادة ودائع العملات الأجنبية كالين الياباني والدولار الأمريكي في ظل تباين التوقعات حول اتجاهات سعر الصرف المستقبلية وتأثيرها على مؤشر كوسبي للأوراق المالية. وفي سياق متصل، طُرحت مقترحات تشريعية تهدف إلى تنظيم القطاع المالي والمحافظة على استقرار شبكة الأمان المصرفي بالدولة.",
-        "en": "South Korean banking assets and household deposits expanded significantly to massive volumes as investors rushed to secure funds amid economic fluctuations. Financial reports indicated growth in foreign currency deposits, including Japanese yen and US dollars, as analysts debated contrasting outlooks on exchange rates and their impact on the Kospi stock index. Meanwhile, related legislative initiatives were proposed to regulate financial institutional relocations and maintain overall economic safety nets.",
-        "fr": "Les actifs bancaires et les dépôts des ménages en Corée du Sud ont enregistré une forte croissance alors que les investisseurs cherchent à sécuriser leur épargne face aux fluctuations économiques. Les données financières ont montré une augmentation des dépôts en devises étrangères, le yen et le dollar en tête, dans un climat d'incertitude sur les taux de change. Par ailleurs, des mesures législatives ont été proposées pour maintenir la stabilité du filet de sécurité du secteur financier."
-      }
-    },
-    {
-      "term": "australia vs new zealand",
-      "countries": [
-        "SA"
-      ],
-      "category": "sports",
-      "news": "https://www.theguardian.com/sport/live/2026/dec/29/australia-v-new-zealand-third-test-boxing-day-four-cricket-mcg-live-updates",
-      "why": {
-        "ar": "تواصلت منافسات اليوم الرابع من اختبار بوكسينغ داي بين منتخبي أستراليا ونيوزيلندا للكريكت وسط ندية وتنافس كبيرين.",
-        "en": "The fourth day of the Boxing Day Test cricket match between Australia and New Zealand continued with intense competition.",
-        "fr": "La quatrième journée du Test de cricket du Boxing Day entre l'Australie et la Nouvelle-Zélande s'est poursuivie avec une intense compétition."
-      },
-      "summary": {
-        "ar": "شهد اليوم الرابع من مباراة اختبار بوكسينغ داي التقليدية بين منتخبي أستراليا ونيوزيلندا على ملعب ملبورن للكريكيت أداءً تنافسياً عالياً. سعى المنتخب الأسترالي لتقليص فارق النتائج بعد الأدوار الأولى التي شهدت تألقاً دفاعياً وهجومياً للطرفين، بما في ذلك اللقطات الدفاعية المذهلة مثل التقاطة غلين فيليبس الشهيرة. واصل اللاعبون تقديم مستويات استثنائية وسط تغطية إعلامية وتعليق إذاعي مكثف يتابع مجريات اللقاء لحظة بلحظة.",
-        "en": "Day four of the traditional Boxing Day Test match between the Australia and New Zealand national cricket teams at the Melbourne Cricket Ground featured high-stakes competitive action. The Australian side worked to cut into their first-innings deficit following impressive bowling and fielding displays from New Zealand, highlighted by standout defensive moments like Glenn Phillips' remarkable catch. Play continued under close media scrutiny and live radio commentary covering every session.",
-        "fr": "La quatrième journée du traditionnel Test du Boxing Day de cricket opposant l'Australie à la Nouvelle-Zélande au Melbourne Cricket Ground a offert un spectacle de haut niveau. L'équipe australienne a tenté de combler son retard sur ses premières manches face à une formation néo-zélandaise combative, illustrée par des actions défensives remarquables. La rencontre s'est déroulée sous le regard attentif des supporters et des médias suivant chaque phase de jeu."
-      }
-    },
-    {
-      "term": "anthony edwards",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.espn.com/soccer/story/_/id/50903491/timberwolves-kuminga-weeks-shoulder-sprain",
-      "why": {
-        "ar": "تلقى فريق مينيسوتا تيمبرولفز ضربة موجعة بتأكد غياب اللاعب جوناثان كومينغا لعدة أسابيع بسبب الإصابة في ظل استمرار غياب أنتوني إدواردز.",
-        "en": "The Minnesota Timberwolves faced a major setback with Jonathan Kuminga sidelined for several weeks with a shoulder sprain, amidst Anthony Edwards' ongoing absence.",
-        "fr": "Les Minnesota Timberwolves ont subi un coup dur avec l'absence prolongée de Jonathan Kuminga en raison d'une entorse à l'épaule, venant s'ajouter à celle d'Anthony Edwards."
-      },
-      "summary": {
-        "ar": "يواجه فريق مينيسوتا تيمبرولفز ظروفاً صعبة وتحديات كبيرة في تشكيلته الأساسية بعد تلقي تقارير طبية تفيد بغياب اللاعب جوناثان كومينغا لفترة تتراوح بين ثلاثة إلى أربعة أسابيع بسبب إصابة بالتواء في الكتف. وتأتي هذه الإصابة لتزيد من أعباء الفريق الذي يعاني مسبقاً من غياب نجمه البارز أنتوني إدواردز لفترة أثارت تساؤلات الجماهير حول موعد عودته المرتقبة للملاعب لمساعدة زملائه في منافسات الدوري.",
-        "en": "The Minnesota Timberwolves received concerning roster updates as forward Jonathan Kuminga is expected to miss three to four weeks with a shoulder sprain. This latest injury blow compounds squad depth issues for the team, which is already navigating the absence of star player Anthony Edwards. Fans and analysts continue to monitor updates regarding when Edwards will be cleared to return and rejoin the active lineup.",
-        "fr": "Les Minnesota Timberwolves font face à des complications d'effectif suite à l'annonce de l'indisponibilité de Jonathan Kuminga pour trois à quatre semaines en raison d'une entorse à l'épaule. Ce nouveau coup dur s'ajoute à l'absence prolongée de leur vedette Anthony Edwards, dont la date de retour effective suscite de nombreuses interrogations chez les supporters et les observateurs du championnat."
+        "ar": "تحطمت طائرة ركاب صغيرة تابعة لشركة \"إكس إي جيت\" بالقرب من مطار سام مباكوي الدولي في مدينة أويزي بولاية إيمو النيجيرية يوم 29 ديسمبر. وأكدت الهيئة الفيدرالية للمطارات في نيجيريا مصرع أربعة أشخاص وإنقاذ شخص واحد نُقل إلى المستشفى لتلقي العلاج. وتتسع الطائرة المنكوبة، وهي من طراز إمبراير ERJ-145، لـ 50 مقعداً وكانت قادمة من العاصمة أبوجا لنقل ركاب من أويزي. وكان وزير الطيران فيستوس كيامو قد أعلن سابقاً عن مقتل شخص وفقدان ثلاثة قبل تأكيد حصيلة الوفيات النهائية. وتواصل السلطات التحقيق في ملابسات السقوط الذي وقع خارج حرم المطار أثناء محاولة الهبوط.",
+        "en": "An XEJet Embraer ERJ-145 aircraft crashed near Sam Mbakwe International Cargo Airport in Owerri, Imo State, Nigeria, on December 29. The Federal Airports Authority of Nigeria (FAAN) confirmed that four people on board died while one survivor was rescued and hospitalized. The 50-seater aircraft with registration 5N-BZN was en route from Abuja to pick up passengers in Owerri when the incident occurred. Aviation Minister Festus Keyamo initially reported one confirmed death and three missing persons before updated recovery details were released. Emergency responders secured the crash site in the Logara area outside the airport perimeter while investigations began.",
+        "fr": "Un avion Embraer ERJ-145 de la compagnie XEJet s'est écrasé près de l'aéroport international Sam Mbakwe d'Owerri, dans l'État d'Imo au Nigeria, le 29 décembre. L'Autorité fédérale des aéroports du Nigeria (FAAN) a confirmé la mort de quatre personnes et le sauvetage d'un unique survivant hospitalisé. L'appareil de 50 places effectuait un vol en provenance d'Abuja pour prendre des passagers à Owerri au moment du drame. Le ministre de l'Aviation, Festus Keyamo, avait d'abord fait état d'un mort et de trois disparus avant la mise à jour du bilan. Une enquête a été ouverte pour déterminer les causes de l'accident survenu en phase d'approche."
       }
     },
     {
@@ -286,32 +330,14 @@
       "category": "sports",
       "news": "https://www.theguardian.com/sport/2026/dec/28/detroit-lions-new-york-giants-jahmyr-gibbs-monday-night-football",
       "why": {
-        "ar": "تغلب ديترويت ليونز على نيويورك جياينتس بنتيجة 17-10 ليحجز موعداً مرتقباً لمواجهة حاسمة في دوري كرة القدم الأمريكية.",
-        "en": "The Detroit Lions held off the New York Giants 17-10 to secure a crucial win and set up an upcoming divisional showdown.",
-        "fr": "Les Detroit Lions ont battu les New York Giants 17-10 pour s'assurer une victoire cruciale avant un match décisif de division."
+        "ar": "فاز ديترويت لايونز على نيو يورك جاينتس بنتيجة 17-10 ليضمن مقعده في مواجهة تحديد بطل الشمال ضمن دوري كرة القدم الأمريكية.",
+        "en": "The Detroit Lions defeated the New York Giants 17-10 on Monday Night Football to set up an NFC North title decider.",
+        "fr": "Les Lions de Detroit ont battu les Giants de New York 17-10 lors du Monday Night Football pour se qualifier pour la finale de division."
       },
       "summary": {
-        "ar": "نجح فريق ديترويت ليونز في تحقيق فوز صعب بنتيجة 17-10 على نيويورك جياينتس ضمن منافسات دوري كرة القدم الأمريكية (NFL) في مباراة أُقيمت على ليلة الاثنين. تألق اللاعب جاحمير غيبس بتسجيله هدفين حاسمين ساهم في صمود الفريق بوجه محاولات العودة المتأخرة من جانب الخصم. بهذا الانتصار، تمكن ليونز من النجاة من نهاية صعبة للمباراة وحجزوا مقعداً لإجراء مواجهة مرتقبة وحاسمة على لقب القسم الشمالي لاتحاد كرة القدم.",
-        "en": "The Detroit Lions fended off a late-game surge from the New York Giants to secure a 17-10 victory on Monday Night Football. Jahmyr Gibbs scored twice to power Detroit's offense, helping the team survive a rocky finish after a tense battle. With this hard-fought win, the Lions improved their standing and set the stage for an epic upcoming divisional showdown against their rivals for the NFC North title.",
-        "fr": "Les Detroit Lions ont résisté à une fin de match sous tension pour s'imposer 17-10 face aux New York Giants lors du Monday Night Football. Jahmyr Gibbs a inscrit deux touchdowns décisifs pour porter l'attaque de Detroit, permettant aux siens de préserver leur avance malgré une fin de rencontre difficile. Cette victoire cruciale permet aux Lions de valider leur élan et de préparer leur prochain choc décisif dans la division."
-      }
-    },
-    {
-      "term": "nuggets",
-      "countries": [
-        "US"
-      ],
-      "category": "sports",
-      "news": "https://www.espn.com/nba/story/_/id/50902680/sources-nuggets-granting-veteran-demar-derozan-release",
-      "why": {
-        "ar": "توصل فريق دنفر ناغتس إلى اتفاق لإنهاء التعاقد مع المخضرم ديمار ديروزان بعد أقل من نصف موسم قضاه مع الفريق.",
-        "en": "The Denver Nuggets and veteran guard DeMar DeRozan officially agreed to part ways after less than half a season together.",
-        "fr": "Les Denver Nuggets et le vétéran DeMar DeRozan se sont officiellement séparés après moins d'une demi-saison passée ensemble."
-      },
-      "summary": {
-        "ar": "أعلنت مصادر رياضية موثوقة أن نادي دنفر ناغتس قرر الاستغناء عن خدمات اللاعب المخضرم ديمار ديروزان ومنحه حق الرحيل وإنهاء عقده باتفاق متبادل، وذلك بعد أقل من نصف موسم قضاها اللاعب في صفوف الفريق. جاء هذا القرار وسط تغييرات تقييمية يجريها النادي على تشكيلته ورغبته في تعديل خطط الفريق، مما أثار ردود فعل واسعة وتحليلات متباينة بين المحللين الرياضيين حول مستقبل اللاعب وتأثير رحيله على أداء الفريق.",
-        "en": "Reliable sources reported that the Denver Nuggets have agreed to grant veteran player DeMar DeRozan his release, parting ways after less than half a season together. The surprising roster move sparked extensive reactions and analytical commentary across sports media regarding the motives behind the exit and what it means for both the player's career trajectory and the team's ongoing strategy moving forward in the NBA season.",
-        "fr": "Des sources bien informées ont indiqué que les Denver Nuggets ont libéré le vétéran DeMar DeRozan d'un commun accord, mettant un terme à leur collaboration après moins d'une demi-saison. Cette décision inattendue a suscité de nombreux commentaires et analyses dans les médias sportifs concernant l'impact de ce départ sur la suite de la saison pour la franchise et pour la suite de la carrière du joueur."
+        "ar": "حقق فريق ديترويت لايونز فوزاً مهماً على نيو يورك جاينتس بنتيجة 17 مقابل 10 ضمن منافسات الأسبوع 16 من دوري كرة القدم الأمريكية (NFL). وسجل اللاعب جاهمير جيبس هدفين (تاتشداون) خلال المباراة ليقود فريقه إلى هذا الانتصار الثمين. وصمد دفاع اللايونز في اللحظات الأخيرة للـ \"ماينداي نايت فوتبول\" لتأكيد الفوز على ملعب الجاينتس. وبهذا الفوز حجز ديترويت مقعده في مواجهة حسم لقب مجموعة NFC North في الأسبوع القادم. وفي المقابل واصل فريق الجاينتس تعثره في جدول الترتيب العام للبطولة.",
+        "en": "The Detroit Lions secured a 17-10 victory over the New York Giants during Monday Night Football in Week 16 of the NFL season. Running back Jahmyr Gibbs delivered a star performance, scoring two touchdowns to power Detroit's offense. The Lions' defense held firm in the closing minutes to stop a late Giants comeback attempt. The victory officially booked Detroit a spot in a winner-take-all showdown for the NFC North division title. Meanwhile, the Giants continue to struggle near the bottom of their division as the regular season nears its end.",
+        "fr": "Les Lions de Detroit se sont imposés 17-10 contre les Giants de New York lors du Monday Night Football de la 16e semaine de NFL. Le running back Jahmyr Gibbs a été le grand artisan de cette victoire en inscrivant deux touchdowns. La défense de Detroit a résisté dans les dernières minutes pour repousser les ultimes tentatives des Giants. Ce succès permet aux Lions de se qualifier pour un choc décisif visant le titre de la division NFC Nord. De leur côté, les Giants concèdent un nouveau revers en cette fin de saison régulière."
       }
     }
   ]
