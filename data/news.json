@@ -1,6 +1,56 @@
 {
-  "updated": "2026-12-29T16:07:02.518Z",
+  "updated": "2026-12-29T16:27:04.082Z",
   "items": [
+    {
+      "id": "69d3ac50",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "image": "",
+      "date": "2026-12-29T16:17:00.000Z"
+    },
+    {
+      "id": "6df88d81",
+      "title": "This slim but mighty magnetic Qi2 power bank is over $45 off",
+      "link": "https://9to5google.com/2026/12/29/baseus-qi2-slim-battery-goes-on-sale/",
+      "source": "9to5Google",
+      "lang": "en",
+      "summary": "Since Qi2 gained support on newer Android devices, and with Pixel devices having built-in magnetic support, slim magnetic battery packs have easily become an essential accessory. One of our favorite Qi2 battery choices just went on sale. more…",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/01/Baseus-magsafe-5000mah-2.jpg?quality=82&strip=all&w=1600",
+      "date": "2026-12-29T16:16:07.000Z"
+    },
+    {
+      "id": "8b2cce2c",
+      "title": "Harry Potter sur HBO : tous les détails cachés et clins d’œil que vous avez peut-être manqués dans les deux premiers épisodes",
+      "link": "https://www.numerama.com/pop-culture/2409691-harry-potter-sur-hbo-tous-les-details-caches-et-clins-doeil-que-vous-avez-peut-etre-manques-dans-les-deux-premiers-episodes.html",
+      "source": "Numerama",
+      "lang": "fr",
+      "summary": "La série Harry Potter de HBO ne manque pas de petits détails destinés aux fans de la saga. En seulement deux épisodes, les plus attentifs auront sûrement pointé leur TV du doigt plusieurs fois. Voici les clins d'œil, références et autres secrets dissimulés…",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/harry-potter-hbo.png?resize=1200,675&key=3894cd3b",
+      "date": "2026-12-29T16:13:37.000Z"
+    },
+    {
+      "id": "c9b68d72",
+      "title": "Guerre en Ukraine : Starlink prend une décision controversée",
+      "link": "https://www.01net.com/actualites/guerre-en-ukraine-starlink-prend-une-decision-controversee.html",
+      "source": "01net",
+      "lang": "fr",
+      "summary": "Ce 23 décembre, SpaceX a reconnu avoir plafonné à environ 130 km/h la vitesse de déplacement des terminaux Starlink en Ukraine depuis mi-octobre. L'armée ukrainienne utilise des antennes Starlink sur ses drones, ce qui n'était pas prévu dans les contrats…",
+      "image": "https://www.01net.com/app/uploads/2026/12/guerre-ukraine-starlink-1344x756.jpg",
+      "date": "2026-12-29T16:10:43.000Z"
+    },
+    {
+      "id": "b8b7f260",
+      "title": "Google says a hacker stole code from two of its Gemini AI models",
+      "link": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "It's unclear exactly what the attacker obtained.",
+      "image": "https://www.engadget.com/img/gallery/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/l-intro-1798560401.jpg",
+      "date": "2026-12-29T16:10:24.000Z"
+    },
     {
       "id": "a0f413d6",
       "title": "Mauvaise nouvelle pour les abonnés Canal+ : leurs données ont pu fuiter, voici ce que l’on sait",
@@ -20,6 +70,16 @@
       "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
       "image": "",
       "date": "2026-12-29T16:05:00.000Z"
+    },
+    {
+      "id": "eb38f403",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "link": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
+      "lang": "en",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/wooting-100he-announcement.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "date": "2026-12-29T16:04:50.000Z"
     },
     {
       "id": "2738c203",
@@ -57,7 +117,7 @@
       "link": "https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/",
       "source": "9to5Google",
       "lang": "en",
-      "summary": "Google announced today that a “cyber intrusion” last week resulted in the attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
+      "summary": "Google announced today that a “cyber intrusion” last week resulted in an attacker obtaining the code of Gemini 4 Hydrogen and Gemini 4 Carbon. more…",
       "image": "https://9to5google.com/wp-content/uploads/sites/4/2025/08/google-logo-4.jpg?quality=82&strip=all&w=1600",
       "date": "2026-12-29T15:57:12.000Z"
     },
@@ -1540,66 +1600,6 @@
       "summary": "We found the previews in Android Canary 2612, where a long-press also shows you a file's key details.",
       "image": "https://www.androidauthority.com/wp-content/uploads/2026/05/Android-robot-on-phone-stock-photo-1.jpg",
       "date": "2026-12-28T14:47:22.000Z"
-    },
-    {
-      "id": "bc7fd5c7",
-      "title": "Common problems with FaceTime and how to fix them",
-      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "FaceTime is a delight until it isn't. Here are the most common problems Apple users run into and a few easy ways to get your calls working again.",
-      "image": "https://www.engadget.com/img/gallery/common-problems-with-facetime-and-how-to-fix-them/l-intro-1797271852.jpg",
-      "date": "2026-12-28T14:45:00.000Z"
-    },
-    {
-      "id": "c325baf0",
-      "title": "الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام",
-      "link": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d9%87%d9%86%d8%af-%d9%85%d9%8a%d8%aa%d8%a7-%d8%ad%d8%b0%d9%81-%d8%a7%d9%84%d9%85%d9%86%d8%b4%d9%88%d8%b1%d8%a7%d8%aa/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "تعترض الحكومة الهندية على حذف مقاطع قد يكفي وسمها، فيما تعزو ميتا ارتفاع عدد المواد المقيّدة إلى تطبيق القواعد المحلية وإزالة نسخ متطابقة. نُشر المقال الهند تطالب ميتا بمراجعة الحذف الآلي لمنشورات فيسبوك وإنستاجرام أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-28T14:25:30.000Z"
-    },
-    {
-      "id": "fddea404",
-      "title": "بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية",
-      "link": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d8%aa%d8%ad%d9%88%d9%8a%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b4%d8%b1%d9%83%d8%a7%d8%aa/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "قيود على بعض التحويلات الليلية وموافقات إضافية للمستفيدين الجدد، وبنك هانغتشو يدعو الشركات إلى إجراء مراجعة بشرية لأوامر الدفع قبل التنفيذ. نُشر المقال بنوك صينية تشدّد الرقابة على تحويلات الشركات بعد سرقات إلكترونية أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-28T14:25:05.000Z"
-    },
-    {
-      "id": "7d44f832",
-      "title": "سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا",
-      "link": "https://aitnews.com/2026/12/28/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%ae%d9%88%d8%a7%d8%af%d9%85-%d8%a5%d9%86%d9%81%d9%8a%d8%af%d9%8a%d8%a7/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "تواجه «ميجاسبيد» تهمتين في سنغافورة تتعلّقان بنقل خوادم قيمتها نحو 161.84 مليون دولار. وأجّلت المحكمة النظر في القضية إلى 22 فبراير 2027. نُشر المقال سنغافورة تتّهم «ميجاسبيد» بالتآمر لنقل 576 خادمًا برقاقات إنفيديا أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-28T14:24:35.000Z"
-    },
-    {
-      "id": "020840db",
-      "title": "الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي",
-      "link": "https://aitnews.com/2026/12/28/%d8%a7%d9%84%d8%b5%d9%8a%d9%86-%d9%82%d8%a7%d9%86%d9%88%d9%86-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "يقترح المشروع الصيني، في 81 مادة، تصنيف أنظمة الذكاء الاصطناعي وإخضاعها لرقابة متدرّجة، ويحدّد المسؤولية عن الإخلال بواجبات السلامة. نُشر المقال الصين تبدأ مراجعة مشروع قانون شامل للذكاء الاصطناعي أولًا على البوابة التقنية .",
-      "image": "",
-      "date": "2026-12-28T14:24:14.000Z"
-    },
-    {
-      "id": "12ee6352",
-      "title": "«بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية",
-      "link": "https://aitnews.com/2026/12/28/%d8%b9%d9%88%d8%af%d8%a9-%d8%a8%d9%84%d8%a7%d9%83-%d8%a8%d9%88%d8%b1%d8%af-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%a7%d8%ae%d8%aa%d8%b1%d8%a7%d9%82/",
-      "source": "البوابة العربية للأخبار التقنية",
-      "lang": "ar",
-      "summary": "أظهرت لوحة «بلاك بورد» عودة خدمتها السحابية المخصّصة للسعودية، مع استمرار تعطل بعض الخدمات المساندة. وأكدت جامعة فاروس بالإسكندرية عودة المنصّة بالكامل لديها. نُشر المقال «بلاك بورد» تعود لمعظم المؤسسات.. وخدمتها السحابية تعمل في السعودية أولًا على البوابة…",
-      "image": "",
-      "date": "2026-12-28T14:23:48.000Z"
     }
   ]
 }
