@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, MIN_TREND_WORDS } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -110,9 +110,11 @@ async function gatherSources(story, max = 6) {
     seen.add(host);
     try {
       const page = await get(s.url, 12000);
+      const date = pageDate(page.text, page.url);
+      if (date && Date.now() - new Date(date).getTime() > MAX_SOURCE_DAYS * 864e5) { log(`  · ${host}: old article (${date})`); continue; }   // the same storm, match or trial of another year
       const text = readable(page.text);
       if (text.length < 700) { log(`  · ${host}: too little text`); continue; }
-      out.push({ title: clip(s.title, 160), url: safeUrl(page.url) || s.url, publisher: clip(s.publisher || host, 60), text: clip(text, 3500) });
+      out.push({ title: clip(s.title, 160), url: safeUrl(page.url) || s.url, publisher: clip(s.publisher || host, 60), text: clip(text, 6000), date });
       log(`  ✓ ${host} (${text.length} chars)`);
     } catch (e) { log(`  · ${host}: ${e.message}`); }
     if (out.length >= max) break;
@@ -191,7 +193,11 @@ async function explainTrends() {
   // read the main article of each trend, so the summary can be complete (facts only from it and the headlines)
   await Promise.all(list.map(async (g) => {
     if (!g.link) return;
-    try { const page = await get(g.link, 10000); g.text = clip(readable(page.text), 1400); } catch { g.text = ''; }
+    try {
+      const page = await get(g.link, 10000), date = pageDate(page.text, page.url);
+      g.date = date;
+      g.text = date && Date.now() - new Date(date).getTime() > MAX_SOURCE_DAYS * 864e5 ? '' : clip(readable(page.text), 1400);
+    } catch { g.text = ''; }
   }));
   const { out } = await gemini(`Below are today's Google Trends searches from countries around the world, each with the news headline(s) Google attached to it.
 Pick the 18 most newsworthy and safe ones (prefer searches trending in several countries; exclude betting, adult content, private persons and pure gossip).
@@ -249,7 +255,7 @@ async function writeTrendArticles(items, groups) {
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
     const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 5);
-    if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text });
+    if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text, date: g.date });
     if (publishersOf({ sources }) < MIN_TREND_SOURCES) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${MIN_TREND_SOURCES})`); continue; }
     // Cross-language duplicate guard via shared source URLs before calling Gemini
     const srcKeys = new Set(sources.map((s) => canonicalUrlKey(s.url)).filter(Boolean));
@@ -265,21 +271,21 @@ People in ${t.countries.join(', ')} are searching for "${t.term}" right now. New
 Below are ${sources.length} articles from different publishers about it.
 Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
 Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
-Arabic article: 450-750 words, 2-4 "## " subheadings, short paragraphs. Then the SAME article faithfully in English and in French.
+Arabic article: 600-900 words (shorter is refused), 2-4 "## " subheadings, short paragraphs. Then the SAME article faithfully in English and in French.
 Return JSON only:
 {"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"≤200 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
 ${SUBJECT_RULES}
 
-${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 3000)}`).join('\n\n')}`);
+${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 5000)}`).join('\n\n')}`);
       const body = a.body || {};
-      if (String(body.ar || '').trim().split(/\s+/).length < MIN_TREND_WORDS || !a.title?.ar) throw new Error('article too short');
+      if (String(body.ar || '').trim().split(/\s+/).length < READY_WORDS || !a.title?.ar) throw new Error('article too short');
       const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
       if (used.length && publishersOf({ sources: used }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
       writeJson(file, {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
         title: a.title, description: a.description || {}, key_points: a.key_points || {}, body,
-        sources: (used.length ? used : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher })),
+        sources: (used.length ? used : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher, ...(s.date ? { date: s.date } : {}) })),
         image: pics.get(t.term.toLowerCase()) || '', news: t.news || '',
       });
       n++;
@@ -309,19 +315,22 @@ for (const [i, s] of queue.entries()) {
   try {
     const { out: a, model } = await gemini(`You are a senior analyst at RAHAMTALLAH. Below are ${sources.length} articles from different publishers about: "${s.topic}".
 Write an ORIGINAL Arabic analysis for Arab readers. Rules:
+- Today is ${today()}. Every source gives its date: never present an older event as today's news; if the sources describe different events, keep only today's.
 - Use ONLY facts that appear in these sources; when sources disagree, say so. Never invent numbers, quotes, names or dates.
 - Do NOT translate or copy sentences: synthesise in your own words — what happened, the background, why it matters (for the Arab world when relevant), the different positions, and what to watch next.
-- Neutral, clear Modern Standard Arabic; short paragraphs; ## subheadings; 800–1200 words. Name publishers inside the text where useful ("بحسب رويترز").
+- Neutral, clear Modern Standard Arabic; short paragraphs; ## subheadings; 800–1200 words (under 600 is refused: explain the background, the figures, each position and what comes next). Name publishers inside the text where useful ("بحسب رويترز").
 - In "used", list the numbers of the sources you actually relied on.
 
-${sources.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${x.text}`).join('\n\n')}
+${sources.map((x, k) => `[${k + 1}] ${x.publisher}${x.date ? ` (${x.date})` : ''} — ${x.title}\n${x.text}`).join('\n\n')}
 
 Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"photo_subjects":[]}
 
 ${SUBJECT_RULES}`);
+    const words = String(a.body_markdown || '').trim().split(/\s+/).length;
+    if (words < READY_WORDS) throw new Error(`article too short (${words} words, needs ${READY_WORDS})`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
     const cited = used.length >= MIN_SOURCES ? used : sources;
-    const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher }) => ({ title, url, publisher })) }, { engine: `gemini:${model}`, topic: s.topic });
+    const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher, date }) => ({ title, url, publisher, date })) }, { engine: `gemini:${model}`, topic: s.topic });
     const file = path.join(ROOT, 'content', 'articles', `${saved.slug}.json`);
     const full = readJson(file, {});
     // a story about people or teams shows their real photo; any other story a real archive photo

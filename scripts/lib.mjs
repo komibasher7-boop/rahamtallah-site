@@ -209,6 +209,32 @@ const siteOf = (u) => { try { return new URL(u).hostname.replace(/^(www|m|amp)\.
 export const publishersOf = (a) => new Set((a?.sources || []).map((s) => siteOf(s.url)).filter(Boolean)).size;
 export const isStrongTrend = (a) => publishersOf(a) >= MIN_TREND_SOURCES && String(a?.body?.ar || '').trim().split(/\s+/).length >= MIN_TREND_WORDS;
 
+// ---------- quality (what is offered to search engines, lists and ads) ----------
+/** A story stands on its own from this many Arabic words; shorter ones stay readable at their address only. */
+export const READY_WORDS = 450;
+/** News must rest on recent coverage: an older source may describe another event with the same name. */
+export const MAX_SOURCE_DAYS = 21;
+const OLD_DAYS = 300;
+const DATED = readJson(path.join(DATA, 'source-dates.json'), {});   // publication day of the sources used before each source kept its own "date"
+/** Age in days of each dated source on the day the story came out. */
+const sourceAges = (a) => (a?.sources || []).map((s) => s.date || DATED[s.url]).filter(Boolean).map((d) => (new Date(a.published || a.date) - new Date(d)) / 864e5).filter((n) => !isNaN(n));
+/** Built on coverage from another year: not published (the file stays, its address leads to the section). */
+export const isWithdrawn = (a) => sourceAges(a).some((n) => n > OLD_DAYS);
+/** Complete, from 3 publishers or more, and mostly on fresh coverage. */
+export const isReady = (a) => {
+  const ages = sourceAges(a), words = String((typeof a?.body === 'string' ? a.body : a?.body?.ar) || '').trim().split(/\s+/).length;
+  return words >= READY_WORDS && publishersOf(a) >= MIN_TREND_SOURCES && !isWithdrawn(a)
+    && ages.filter((n) => n > 30).length < 2 && ages.filter((n) => n > 14).length < Math.max(2, ages.length / 2);
+};
+/** Publication day written in a page (or in its address), '' when unknown. */
+export function pageDate(html, url = '') {
+  const h = String(html).slice(0, 900000);
+  const m = h.match(/"datePublished"\s*:\s*"([^"]+)"/) || h.match(/(?:article:published_time|datePublished|pubdate|publish-date|parsely-pub-date)"?[^>]{0,40}content="([^"]+)"/i) || h.match(/content="([^"]+)"[^>]{0,40}(?:article:published_time|datePublished)/i);
+  const x = String(url).match(/\/(20\d\d)[/-](\d{1,2})(?:[/-](\d{1,2}))?(?:\/|-|$)/);
+  const d = new Date(m ? m[1] : x && +x[2] < 13 ? `${x[1]}-${x[2].padStart(2, '0')}-${(x[3] || '28').padStart(2, '0')}T00:00:00Z` : NaN);
+  return isNaN(d) || d.getUTCFullYear() < 2005 ? '' : d.toISOString().slice(0, 10);
+}
+
 /** Remembers the address of a removed page: the site then sends visitors and search engines to `to` instead of a 404. */
 export function rememberMoved(from, to, langs = SITE_LANGS) {
   const f = path.join(DATA, 'moved.json'), all = readJson(f, {});
@@ -274,7 +300,7 @@ export function saveArticle(a, { engine = 'ai', topic = '', allowDuplicate = fal
   const body = String(a.body_markdown || a.body || '').trim();
   if (title.length < 8 || body.length < 600) throw new Error('article too short');
   const sources = (Array.isArray(a.sources) ? a.sources : [])
-    .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url), ...(s.publisher ? { publisher: clip(stripHtml(s.publisher), 60) } : {}) }))
+    .map((s) => ({ title: clip(stripHtml(s.title || s.url || ''), 120), url: safeUrl(s.url), ...(s.publisher ? { publisher: clip(stripHtml(s.publisher), 60) } : {}), ...(s.date ? { date: s.date } : {}) }))
     .filter((s) => s.url).slice(0, 12);
   const rawSlug = slugify(a.slug) || hash(title, 6);
   if (!allowDuplicate) {
