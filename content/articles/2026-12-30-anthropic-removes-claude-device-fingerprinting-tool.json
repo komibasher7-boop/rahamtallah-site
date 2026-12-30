@@ -1,0 +1,86 @@
+{
+  "slug": "2026-12-30-anthropic-removes-claude-device-fingerprinting-tool",
+  "date": "2026-12-30",
+  "published": "2026-12-30T00:22:08.799Z",
+  "updated": "2026-12-30T00:22:08.799Z",
+  "title": "أنثروبيك تسحب أداة \"أمبر فينشتش\" لفحص الأجهزة من تطبيقات كلود إثر عاصفة من الانتقادات",
+  "description": "سحبت شركة أنثروبيك أداة برمجية غير مصرح بها كانت تجمع بيانات أجهزة مستخدمي تطبيق كلود، مؤكدة أنها كانت جزءاً من اختبار لمنع الاحتيال استمر بين 15 و27 ديسمبر 2026، وسط موجة غضب واسعة من المدافعين عن الخصوصية.",
+  "tags": [
+    "أنثروبيك",
+    "كلود",
+    "الذكاء الاصطناعي",
+    "الخصوصية",
+    "أمن المعلومات"
+  ],
+  "category": "tech",
+  "body": "أقدمت شركة الذكاء الاصطناعي \"أنثروبيك\" على إزالة وحدة برمجية وُصفت بـ\"المثيرة للريبة\" من تطبيقات سطح المكتب والهواتف الذكية الخاصة بمساعدها الذكي \"كلود\"، وذلك عقب موجة انتقادات واسعة وعاصفة من ردود الفعل الغاضبة حول انتهاك خصوصية المستخدمين ومخاوف أمنية متزايدة، بحسب ما أفادت تقارير صحفية تقنية متعددة يوم 29 ديسمبر 2026.\n\n## تفاصيل أداة الفحص والاكتشاف\n\nبدأت القصة عندما اكتشف مطور صيني يُعرف باسم \"وايلد فاريابل\" (WildVariable) وحدة برمجية غير معلنة تحمل اسم \"أمبر فينشتش\" (Umber Finch) داخل نسخة ويندوز من تطبيق سطح المكتب لكلود. وأظهر الفحص أن الوحدة أجرت 153 استعلاماً للنظام وأنشأت تقريراً يضم 136 حقل بيانات تخص أجهزة المستخدمين دون إخطار مسبق. وشملت المعلومات المجمعة تفاصيل المواصفات العتادية، وأرقام الأجهزة التسلسلية، وحالة برامج مكافحة الفيروسات، وتشفير الأقراص، فضلاً عن رصد استخدام الشبكات الافتراضية الخاصة (VPN) والخوادم الوسيطة، وبيانات المنطقة الزمنية واللغة والبلد.\n\nمن جانبها، أوضحت الشركة بحسب ما نقلته \"رويترز\" و\"ذا فيرج\" و\"إنجادجيت\" أن هذه الوحدة كانت جزءاً من \"اختبار لمنع الاحتيال\" جرى تنفيذه في الفترة من 15 إلى 27 ديسمبر 2026، واستهدف أقل من 10 بالمئة من حسابات الأفراد والمستخدمين المشتركين في الفئات المجتمعية والمميزة على تطبيق سطح المكتب، مع استثناء حسابات الفرق والشركات ومستخدمي واجهات برمجة التطبيقات (API). وبينما أكدت أن الكود البرمجي كان أوسع نطاقاً مما يتطلبه الاختبار الفعلي وأنه كان من الممكن أن يتيح الوصول لبيانات لم يتم جمعها، شددت الشركة بوضوح على أن الأداة لم تقرأ المحادثات أو المستندات أو أي نصوص قام المستخدمون بكتابتها.\n\n## تبريرات الشركة ومواقف الأطراف المعنية\n\nبررت أنثروبيك هذا الاختبار بوجود ارتفاع ملحوظ في إساءة استخدام الحسابات، تمثل في محاولات منظمة لإنشاء حسابات وهمية بكميات كبيرة وإعادة بيعها لمستخدمين محظورين أو لأشخاص يقيمون في مناطق لا تتوفر فيها خدمات كلود. وفي أعقاب الجدل، صرح المهندس في فريق كلود كود، أدي أوسماني، متخذًا مسافة من القرار بالقول إنه لم يشارك في إطلاقه ودفع فوراً من أجل سحبه، ليقوم لاحقاً بنشر اعتذار رسمي باسم الشركة عبر منصة \"إكس\"، معترفاً بأن الوضع لم يكن مقبولاً وأن المستخدمين لديهم الحق الكامل في الشعور بالغضب جراء نقص التواصل والشفافية.\n\nوفي السياق نفسه، أشارت تقارير إلى أن أسهم شركة أنثروبيك شهدت تراجعاً طفيفاً نسبته 2.48 بالمئة لتصل إلى 150.34 دولاراً مع انتهاء الاختبار والجدل المثار حوله قبل أن تعوض جزءاً من خسائرها لاحقاً. كما طالت الانتقادات أيضاً التطبيقات الخاصة بأنظمة أندرويد وآي أو إس التي تضمنت شفرات اختبار شبيهة سارعت الشركة لتعطيلها وإزالتها عبر التحديثات القادمة.\n\n## الآفاق المستقبلية والخطوات القادمة\n\nتعهدت أنثروبيك بحذف كافة البيانات التي جُمعت خلال هذا الاختبار، باستثناء الحالات التي تفرض فيها القوانين الاحتفاظ بها، ودعت المستخدمين إلى تحديث تطبيقات سطح المكتب لأحدث إصدار (مثل الإصدار 20.3155.2 الذي يزيل الأكواد غير النشطة تلقائياً، مع ضرورة التحديث اليدوي لمستخدمي نظام لينكس). وبينما يواجه المستخدمون عبر منصات مثل ريديت تداعيات هذه الأزمة عبر التفكير في إلغاء الاشتراكات أو المطالبة باسترداد الأموال، أكدت الشركة التزامها بتحسين مستوى الشفافية وإعادة بناء الثقة مع عملائها خلال العام الجديد عند إجراء أي تقييمات أمنية لاحقة.",
+  "sources": [
+    {
+      "title": "Anthropic removes device fingerprinting code from Claude apps following public backlash",
+      "url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "publisher": "Engadget",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publisher": "The Verge",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "« J’ai insisté pour qu’il soit retiré » : face à la gronde, Anthropic supprime en urgence le mouchard glissé dans…",
+      "url": "https://www.numerama.com/cyberguerre/2409293-jai-insiste-pour-quil-soit-retire-face-a-la-gronde-anthropic-supprime-en-urgence-le-mouchard-glisse-dans-claude-et-son-ingenieur-refile-la-patate-chaude.html",
+      "publisher": "Numerama",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Anthropic Pulls Claude 'Spyware' That Scanned User Devices",
+      "url": "https://www.macrumors.com/2026/12/29/anthropic-removes-claude-spyware/",
+      "publisher": "MacRumors",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Anthropic (ANT) Stock: Slides as Claude Ends Device Tracking Test, Pledges Data Deletion",
+      "url": "https://blockonomi.com/anthropic-ant-stock-slides-as-claude-ends-device-tracking-test-pledges-data-deletion/",
+      "publisher": "Blockonomi",
+      "date": "2026-12-29"
+    },
+    {
+      "title": "Anthropic removes Claude Desktop code after privacy concerns",
+      "url": "https://www.dailysabah.com/business/tech/anthropic-removes-claude-desktop-code-after-privacy-concerns",
+      "publisher": "Daily Sabah",
+      "date": "2026-12-29"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Anthropic removes the device fingerprinting and screening tool from its Claude desktop and mobile applications following widespread user privacy backlash and security concerns.",
+  "photo_checked": "2026-12-30T00:22:08.863Z",
+  "kind": "story",
+  "summary": "سحبت شركة أنثروبيك أداة برمجية غير مصرح بها كانت تجمع بيانات أجهزة مستخدمي تطبيق كلود، مؤكدة أنها كانت جزءاً من اختبار لمنع الاحتيال استمر بين 15 و27 ديسمبر 2026، وسط موجة غضب واسعة من المدافعين عن الخصوصية.",
+  "key_points": [
+    "شمل الاختبار أقل من 10% من الحسابات الفردية والمجتمعية والمميزة عبر تطبيق سطح المكتب، بينما استُثني مستخدمو الشركات.",
+    "كشف المطور الصيني المعروف باسم WildVariable أن وحدة \"أمبر فينشتش\" أجرت 153 استعلاماً نظامياً وجمعت 136 حقل بيانات.",
+    "أكدت الشركة أن الأداة لم تقرأ المحادثات أو المستندات، وأنها بدأت بحذف البيانات المجمعة وتعطيل التعليمات البرمجية المماثلة في تطبيقات أندرويد وآي أو إس.",
+    "قدم المهندس أدي أوسماني اعتذاراً علنياً نيابة عن الشركة، معترفاً بنقص الشفافية ووعوداً بتشديد مراجعة التحديثات المستقبلية."
+  ],
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "related": true,
+    "file": "assets/photos/ba6c234f1a944c.webp",
+    "wide": "assets/photos/ba6c234f1a944c-wc5dd.webp",
+    "name": {
+      "ar": "صورة أرشيفية لمركز بيانات وتقنيات الذكاء الاصطناعي",
+      "en": "20230625 09 11 50-Greenshot crop",
+      "fr": "Photo d’archives d’un centre de données et de calcul IA"
+    },
+    "title": "20230625 09 11 50-Greenshot crop.png",
+    "author": "Software: Nomic, Inc. Screenshot: PantheraLeo1359531 😺 ( talk )",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:20230625_09_11_50-Greenshot_crop.png",
+    "year": 2023
+  },
+  "image": "assets/photos/ba6c234f1a944c-wc5dd.webp"
+}
