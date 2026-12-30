@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T10:35:49.157Z",
+  "updated": "2026-12-30T10:56:16.035Z",
   "items": [
     {
       "term": "general dynamics f-16 fighting falcon",
@@ -11,14 +11,33 @@
       "category": "world",
       "news": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona",
       "why": {
-        "ar": "اصطدمت طائرتان مقاتلتان من طراز F-16 على مدرج مطار توسان الدولي في ولاية أريزونا الأمريكية أثناء تدريب عسكري.",
-        "en": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport in Arizona during a training exercise.",
-        "fr": "Deux avions de chasse F-16 sont entrés en collision sur le tarmac de l'aéroport international de Tucson, en Arizona, lors d'un exercice d'entraînement."
+        "ar": "تصادمت طائرتان مقاتلتان من طراز F-16 على مدرج مطار توسون الدولي في ولاية أريزونا الأمريكية مما تسبب في اندلاع حريقين.",
+        "en": "Two F-16 fighter jets collided on the tarmac at Tucson International Airport in Arizona, causing fires on both aircraft.",
+        "fr": "Deux avions de chasse F-16 sont entrés en collision sur la piste de l'aéroport international de Tucson en Arizona, provoquant des incendies."
       },
       "summary": {
-        "ar": "وقع الاصطدام عندما صدمت طائرة F-16 مؤخرة طائرة أخرى كانت قد تلقت تعليمات من مراقبة الحركة الجوية بالتوقف. اندلعت النيران في كلتا الطائرتين، لكن طواقم الطوارئ تمكنت من إخمادها بسرعة في الموقع. نجا الطياران، وهما من الجناح 162 التابع للحرس الوطني في أريزونا، دون إصابات واضحة. بدأت إدارة الطيران الفيدرالية والحرس الوطني تحقيقات في أسباب الحادث الأرضي. واجهت عمليات الطيران في المطار تأخيرات مؤقتة بعد الحادث الذي وقع في قاعدة مورس الجوية المتصلة بالمطار.",
-        "en": "The collision occurred when a trailing F-16 rear-ended another jet that had been instructed by air traffic control to stop. Both aircraft caught fire, which was quickly extinguished by emergency crews on the scene. The pilots, part of the Arizona National Guard's 162nd Wing, escaped without significant injuries. The FAA and National Guard have launched investigations into the cause of the ground incident. Flight operations at the airport faced temporary delays following the accident at the Morris Air National Guard Base section of the airport.",
-        "fr": "La collision s'est produite lorsqu'un F-16 a percuté l'arrière d'un autre jet qui avait reçu l'ordre du contrôle aérien de s'arrêter. Les deux appareils ont pris feu, mais les flammes ont été rapidement maîtrisées par les équipes de secours sur place. Les pilotes, membres de la 162e escadre de la Garde nationale de l'Arizona, s'en sont sortis sans blessures apparentes. La FAA et la Garde nationale ont ouvert des enquêtes pour déterminer les causes de cet incident au sol. Les opérations aériennes à l'aéroport ont subi des retards temporaires suite à l'accident survenu sur la base Morris de la Garde nationale."
+        "ar": "تصادمت طائرتان من طراز F-16 تتبعان للتقسيم 162 في الحرس الوطني الجوي بولاية أريزونا على مدرج مطار توسون الدولي. وقع الحادث بعد أن أصدر مراقب الحركة الجوية تعليمات للطائرة الأولى بالتوقف، فتصادمت الطائرة الثانية بذيلها. ونجا كلاً من الطيارين دون إصابات ظاهرة وتم نقلهما للتقييم الطبي بينما أخمدت فرق الطوارئ النيران. وأعلنت إدارة الطيران الاتحادية فتح تحقيق واستعدادها لنشر تقرير أولي في وقت قريب. كما حذرت شركة ساوثويست إيرلاينز من إمكانية حدوث تأخير أو إلغاء للرحلات الجوية من وإلى المطار.",
+        "en": "Two F-16 fighter jets assigned to the Arizona National Guard's 162nd Wing collided on the tarmac at Tucson International Airport. The incident occurred around 1 p.m. local time after an air traffic controller instructed the lead aircraft to stop, causing the trailing jet to strike its tail. Both pilots escaped without apparent injuries and underwent medical evaluation, while emergency crews successfully extinguished the fires on both aircraft. The Federal Aviation Administration announced it will investigate the collision and publish a preliminary report soon. Following the accident, Southwest Airlines warned passengers that flights to and from Tucson could face delays or cancellations.",
+        "fr": "Deux chasseurs F-16 de la 162e aile de la Garde nationale de l'Arizona sont entrés en collision sur la piste de l'aéroport international de Tucson. L'incident s'est produit vers 13h00 locale lorsqu'un contrôleur aérien a demandé au premier appareil de s'arrêter, entraînant le choc du second contre sa queue. Les deux pilotes ont survécu sans blessures apparentes et ont été soumis à des examens médicaux pendant que les pompiers éteignaient les incendies. La Federal Aviation Administration a ouvert une enquête et prévoit de publier un rapport préliminaire rapidement. À la suite de cet événement, Southwest Airlines a prévenu que les vols au départ ou à destination de Tucson pourraient subir des retards ou des annulations."
+      }
+    },
+    {
+      "term": "alerta meteorológica",
+      "countries": [
+        "MX",
+        "ES"
+      ],
+      "category": "science",
+      "news": "https://oem.com.mx/elsoldetijuana/local/habilitan-albergues-con-capacidad-para-600-personas-ante-lluvias-en-tijuana-33753292",
+      "why": {
+        "ar": "أعلنت السلطات في المكسيك وإسبانيا عن تحذيرات وإجراءات طوارئ مواجهةً لأمطار غزيرة وأمواج عاتية.",
+        "en": "Authorities in Mexico and Spain issued weather alerts and emergency preparations due to heavy rains and massive ocean waves.",
+        "fr": "Les autorités au Mexique et en Espagne ont émis des alertes météorologiques en raison de fortes pluies et de vagues géantes."
+      },
+      "summary": {
+        "ar": "أعدت السلطات في تيخوانا بالمكسيك الملاجئ لاستيعاب 600 شخص تحسباً للفيضانات الناجمة عن الأمطار الغزيرة. وفي الوقت نفسه، فعّلت إسبانيا الإنذار البرتقالي على طول ساحل فيغو وبونتيقيدرا بسبب توقع أمواج يصل ارتفاعها إلى سبعة أمتار. وتأتي هذه الإجراءات للحد من الأضرار لحماية المواطنين والممتلكات قبل نهاية العام. وتواصل أجهزة الدفاع المدني متابعة التطورات الجوية ميدانياً لتطبيق خطط الطوارئ.",
+        "en": "Emergency shelters with a capacity for 600 people were set up in Tijuana, Mexico, in anticipation of heavy rainfall. Meanwhile, authorities in Spain activated an orange weather alert for the coast of Vigo and Pontevedra due to expected sea waves reaching up to seven meters high. Local authorities are urging residents to take safety precautions ahead of the New Year's celebrations. Civil defense services remain on standby to monitor shifting weather patterns and respond to potential disruptions.",
+        "fr": "Des abris d'urgence d'une capacité de 600 personnes ont été ouverts à Tijuana au Mexique pour faire face à de fortes pluies. En Espagne, les autorités ont déclenché l'alerte orange sur la côte de Vigo et Pontevedra en raison de vagues pouvant atteindre sept mètres de hauteur. Ces mesures ont été prises pour protéger les habitants et les infrastructures à l'approche du Nouvel An. Les services de protection civile poursuivent la surveillance météo pour intervenir en cas d'inondations ou de dégâts."
       }
     },
     {
@@ -28,16 +47,16 @@
         "AE"
       ],
       "category": "world",
-      "news": "https://www.aljazeera.net/news/2026/12/30/%D9%83%D9%8A%D9%85-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D8%AD-%D8%A7%D9%84%D9%86%D9%88%D9%88%D9%8A-%D8%B6%D9%85%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%A8%D9%82%D8%A7%D8%A1-%D9%81%D9%8A-%D8%B9%D8%A7%D9%84%D9%85",
+      "news": "https://arabic.cnn.com/world/article/2026/12/30/kim-jong-un-condemns-us-over-cuba-strikes",
       "why": {
-        "ar": "تعهد الزعيم الكوري الشمالي كيم جونغ أون بتوسيع ترسانة بلاده النووية، مستشهداً بعدم الاستقرار الدولي والتحركات العسكرية الأمريكية.",
-        "en": "North Korean leader Kim Jong Un pledged to expand his country's nuclear arsenal, citing international instability and U.S. military actions.",
-        "fr": "Le dirigeant nord-coréen Kim Jong Un s'est engagé à étendre l'arsenal nucléaire de son pays, invoquant l'instabilité internationale et les actions militaires américaines."
+        "ar": "أدان الزعيم الكوري الشمالي كيم جونغ أون الضربات الأمريكية على كوبا واصفاً إياها بالانتهاك الخطير للسيادة.",
+        "en": "North Korean leader Kim Jong Un condemned US strikes on Cuba, calling them a serious violation of sovereignty.",
+        "fr": "Le dirigeant nord-coréen Kim Jong Un a condamné les frappes américaines sur Cuba, les qualifiant de grave violation de la souveraineté."
       },
       "summary": {
-        "ar": "وصف كيم جونغ أون، في خطاب أمام البرلمان، البرنامج النووي بأنه ضمانة للبقاء ضد القوى الأجنبية العدوانية. وانتقد الغارات الجوية الأمريكية في كوبا والعمليات العسكرية في فنزويلا وإيران لتبرير موقفه. وأعلن كيم عن نشر صواريخ باليستية عابرة للقارات (ICBM) قادرة على الوصول إلى الأراضي الأمريكية. ومن المقرر أن تدخل وحدتان عسكريتان استراتيجيتان جديدتان مخصصتان لهذه الصواريخ حالة الاستعداد القتالي في يناير. وأكد أن السيادة مشروطة فقط بالدول التي تمتلك قدرات ردع قوية وضربات استباقية.",
-        "en": "During a speech to the North Korean parliament, Kim Jong Un described the nuclear program as a guarantee of survival against aggressive foreign powers. He specifically criticized U.S. air strikes in Cuba and military operations in Venezuela and Iran to justify his stance. Kim announced the deployment of new intercontinental ballistic missiles (ICBMs) capable of reaching the United States mainland. Two new strategic military units dedicated to ICBMs are set to enter combat readiness in January. He emphasized that only nations with strong preemptive strike capabilities can maintain their sovereignty.",
-        "fr": "Lors d'un discours devant le parlement nord-coréen, Kim Jong Un a décrit le programme nucléaire comme une garantie de survie contre les puissances étrangères agressives. Il a spécifiquement critiqué les frappes aériennes américaines à Cuba et les opérations militaires au Venezuela et en Iran pour justifier sa position. Kim a annoncé le déploiement de nouveaux missiles balistiques intercontinentaux (ICBM) capables d'atteindre le continent américain. Deux nouvelles unités militaires stratégiques dédiées aux ICBM doivent entrer en état d'alerte au combat en janvier. Il a souligné que seules les nations dotées de fortes capacités de frappe préventive peuvent maintenir leur souveraineté."
+        "ar": "انتقد الزعيم الكوري الشمالي كيم جونغ أون الهجوم الأمريكي على كوبا واصفاً إياه بالانتهاك الخطير للسيادة وبأنه عمل بربري. وعلى الرغم من هذه الإدانات، أعرب كيم عن وجود مشاعر إيجابية وتفاهم تجاه الرئيس الأمريكي دونالد ترامب. وفي الوقت نفسه، أكد كيم استمرار دعمه لروسيا وسط التوترات الدولية الراهنة. وأشارت التقرير أيضاً إلى تنديد شخصيات سياسية أمريكية بهذه الضربات واعتبرها غير مبررة وتمنح ضوءاً أخضراً للآخرين للتصعيد.",
+        "en": "North Korean leader Kim Jong Un denounced US military strikes on Cuba, characterizing them as a dangerous and barbaric violation of national sovereignty. Despite his harsh criticism of the military action, Kim expressed that he retains good personal feelings toward US President Donald Trump. At the same time, North Korea reaffirmed its steadfast support for Russia on the international stage. Domestic backlash in the US was also highlighted, with Senator Bernie Sanders criticizing the strikes as unjustified and dangerous.",
+        "fr": "Le dirigeant nord-coréen Kim Jong Un a fermement condamné les frappes militaires américaines sur Cuba, les qualifiant d'atteinte barbare à la souveraineté. Malgré ces déclarations virulentes contre l'action militaire, il a affirmé conserver de bons sentiments à l'égard de Donald Trump. Parallèlement, la Corée du Nord réitère son soutien inébranlable à la Russie. Aux États-Unis, ces frappes ont également suscité des critiques de la part de personnalités politiques dénonçant une décision injustifiée."
       }
     },
     {
@@ -49,14 +68,14 @@
       "category": "world",
       "news": "https://www.telegraph.co.uk/news/2026/12/30/streeting-putin-against-launching-nuclear-armed-satellite/",
       "why": {
-        "ar": "حذر مسؤولون دفاعيون أوروبيون من تقارير استخباراتية تشير إلى أن روسيا تستعد لإطلاق قمر صناعي مزود بقدرات نووية إلى الفضاء.",
-        "en": "European defense officials are warning of intelligence reports indicating Russia is preparing to launch a nuclear-enabled satellite into space.",
-        "fr": "Les responsables de la défense européenne s'inquiètent de rapports de renseignement indiquant que la Russie s'apprête à lancer un satellite nucléaire dans l'espace."
+        "ar": "حذر وزير الدفاع البريطاني ويس ستريتينغ من خطر سباق تسلح في الفضاء عقب تقارير استخباراتية حول نية روسيا إطلاق قمر صناعي نووي.",
+        "en": "UK Defence Secretary Wes Streeting warned against a space arms race amid intelligence reports that Russia is preparing a nuclear satellite.",
+        "fr": "Le ministre britannique de la Défense Wes Streeting a mis en garde contre une course aux armements spatiaux alors que la Russie préparerait un satellite nucléaire."
       },
       "summary": {
-        "ar": "أعرب وزير الدفاع البريطاني ويس ستريتينج عن قلقه من سباق تسلح نووي محتمل في الفضاء، واصفاً تسليح الفضاء بأنه تهديد للمصالح العالمية. وتشير تقارير استخباراتية ألمانية تمت مشاركتها مع حلفاء الناتو إلى أن القمر الصناعي 'Sputnik-S' قد يُطلق في غضون 60 يوماً لاستهداف أقمار صناعية أخرى. وصرح المستشار الألماني فريدريش ميرز أن هذه التطورات تظهر استعداد روسيا لتصعيد الصراع خارج الحدود البرية. القمر الصناعي مصمم لإحداث دمار شامل للبنية التحتية المدارية، مما أثار مناقشات عاجلة بين وزراء الدفاع الأوروبيين. أصبح ردع مثل هذه القدرات أولوية قصوى على أجندة دفاع الناتو.",
-        "en": "UK Defence Secretary Wes Streeting expressed concerns over a potential nuclear space race, labeling the weaponization of space as a threat to global interests. German intelligence reports shared with NATO allies suggest the 'Sputnik-S' satellite could be launched within 60 days to target other satellites. Chancellor Friedrich Merz stated these developments show Russia's willingness to escalate the conflict beyond terrestrial boundaries. The satellite is reportedly designed for mass destruction of orbital infrastructure, prompting urgent discussions among European counterparts. Deterring such capabilities has become a top priority for NATO's defense agenda.",
-        "fr": "Le secrétaire britannique à la Défense, Wes Streeting, a exprimé ses inquiétudes quant à une potentielle course aux armements nucléaires spatiaux, qualifiant la militarisation de l'espace de menace pour les intérêts mondiaux. Des rapports de renseignement allemands partagés avec les alliés de l'Otan suggèrent que le satellite 'Sputnik-S' pourrait être lancé sous 60 jours pour cibler d'autres satellites. Le chancelier Friedrich Merz a déclaré que ces développements montrent la volonté de la Russie d'aggraver le conflit au-delà des frontières terrestres. Le satellite serait conçu pour la destruction massive d'infrastructures orbitales, provoquant des discussions urgentes entre partenaires européens."
+        "ar": "حذر وزير الدفاع البريطاني ويس ستريتينغ من مخاطر تحويل الفضاء إلى ساحة للمواجهات العسكرية في أعقاب تقارير استخباراتية ألمانية شاركتها مع حلفاء الناتو. وتفيد التقرير بأن روسيا تستعد لإطلاق قمر صناعي يحمل اسم \"سبوتنيك-إس\" مجهز بقوة نووية لقادرة على تدمير الأقمار الصناعية الأخرى. وأوضح المستشار الألماني فريدريش ميرتس أن هذه المعطيات تظهر مدى استعداد موسكو للتصعيد. وأكد ستريتينغ أن منع التهديدات النووية في الفضاء يجب أن يمثل أولوية رئيسية للتحالف الغربي.",
+        "en": "British Defence Secretary Wes Streeting warned that a nuclear space race is not in anyone's interest following intelligence indicating Russia may launch a nuclear-armed satellite. According to German intelligence shared among NATO allies, Moscow has developed a satellite named \"Sputnik-S\" capable of destroying other satellites, which could be launched within 60 days. German Chancellor Friedrich Merz noted that the reports show how far Russia is willing to escalate current geopolitical tensions. Streeting emphasized that deterring nuclear and anti-satellite capabilities in space must become a top priority for defense ministers.",
+        "fr": "Le ministre britannique de la Défense Wes Streeting a averti qu'une militarisation nucléaire de l'espace constituerait un danger majeur après des révélations du renseignement allemand diffusées à l'OTAN. Selon ces informations, la Russie s'apprêterait à lancer un satellite baptisé « Spoutnik-S » capable de détruire d'autres engins en orbite sous 60 jours. Le chancelier allemand Friedrich Merz a souligné que ces projets illustrent la volonté d'escalade du Kremlin. Streeting a affirmé que la dissuasion dans l'espace doit désormais devenir une priorité stratégique pour les alliés de l'OTAN."
       }
     },
     {
@@ -68,32 +87,14 @@
       "category": "world",
       "news": "https://www.bbc.com/arabic/articles/cr4ggplw8pg9o",
       "why": {
-        "ar": "تعرضت ناقلة نفط في مصفاة جازان بالمملكة العربية السعودية لضربة بمقذوف، مما أدى إلى إطلاق إنذار طوارئ في المنطقة.",
-        "en": "A projectile struck an oil tanker at the Jazan refinery in Saudi Arabia, prompting an emergency alert in the region.",
-        "fr": "Un projectile a frappé un pétrolier à la raffinerie de Jazan en Arabie saoudite, déclenchant une alerte d'urgence dans la région."
+        "ar": "تعرضت ناقلة نفط لضربة بمقذوف مجهول بالقرب من مصفاة جازان في المملكة العربية السعودية.",
+        "en": "An oil tanker was hit by an unknown projectile near the Jazan refinery in Saudi Arabia.",
+        "fr": "Un pétrolier a été frappé par un projectile inconnu près de la raffinerie de Jazan en Arabie saoudite."
       },
       "summary": {
-        "ar": "أفادت هيئة عمليات التجارة البحرية البريطانية أن ناقلة أصيبت بمقذوف مجهول في منشأة أرامكو المملوكة للدولة بالقرب من الحدود اليمنية. تم الإبلاغ عن سلامة الطاقم وعدم وجود أثر بيئي، لكن الحادث تزامناً مع إعلان الحوثيين عن عمليات عسكرية ضد منشآت طاقة سعودية. تعد مصفاة جازان مركزاً صناعياً كبيراً قادراً على تكرير 400 ألف برميل من النفط الخام يومياً. أصدر الدفاع المدني تحذيرات مبكرة للسكان مع تصاعد التوترات في ممر البحر الأحمر. يأتي هذا الهجوم في أعقاب غارات جوية على مناطق ساحلية يمنية واستمرار النشاط العسكري الإقليمي.",
-        "en": "The UK Maritime Trade Operations reported that a tanker was hit by an unknown projectile at the state-owned Aramco facility near the Yemeni border. While the crew is reported safe and no environmental impact has been detected, the incident coincides with Houthi claims of military operations against Saudi energy targets. The Jazan refinery is a major industrial hub capable of processing 400,000 barrels of crude oil per day. Civil defense authorities issued early warnings to residents as tensions escalated in the Red Sea corridor. This attack follows recent strikes on Yemeni coastal areas and ongoing regional military activity.",
-        "fr": "L'agence maritime britannique UKMTO a rapporté qu'un pétrolier a été touché par un projectile inconnu dans l'installation d'Aramco près de la frontière yéménite. Bien que l'équipage soit sain et sauf et qu'aucun impact environnemental n'ait été détecté, l'incident coïncide avec des revendications houthies d'opérations militaires contre des cibles énergétiques saoudiennes. La raffinerie de Jazan est un pôle industriel majeur capable de traiter 400 000 barils de brut par jour. La défense civile a émis des alertes précoces pour les résidents alors que les tensions s'intensifient en mer Rouge. Cette attaque fait suite à de récentes frappes sur les zones côtières yéménites."
-      }
-    },
-    {
-      "term": "luke littler world darts championship",
-      "countries": [
-        "GB"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo",
-      "why": {
-        "ar": "تأهل البطل المدافع لوك ليتلر إلى ربع نهائي بطولة العالم للدارتس بعد فوزه على كور ديكر بنتيجة 4-1.",
-        "en": "Defending champion Luke Littler advanced to the quarter-finals of the PDC World Darts Championship after defeating Cor Dekker 4-1.",
-        "fr": "Le tenant du titre Luke Littler s'est qualifié pour les quarts de finale du championnat du monde de fléchettes PDC après avoir battu Cor Dekker 4-1."
-      },
-      "summary": {
-        "ar": "واصل الشاب البالغ من العمر 17 عاماً دفاعه عن لقبه في قصر ألكسندرا بفوز مقنع ليضرب موعداً في ربع النهائي مع روب كروس. وكان كروس قد تأهل بعد إنهاء المسيرة التاريخية لبو غريفز بنتيجة 4-2، رغم محاولة العودة القوية من غريفز. شهدت البطولة مفاجآت كبيرة أخرى بخروج البطل لثلاث مرات مايكل فان جيروين على يد ريان جويس في الدور الثالث. كما تأهل لاعبون بارزون مثل ستيفن بانتينغ وديف تشيسنال إلى دور الـ16. يظل ليتلر هو المرشح الأوفر حظاً للفوز بلقبه العالمي الثالث على التوالي.",
-        "en": "The 17-year-old sensation continued his title defense at Alexandra Palace with a convincing victory to secure a New Year's Day clash against Rob Cross. Cross reached the last eight by ending Beau Greaves' historic run with a 4-2 win, despite a spirited comeback attempt from Greaves. The tournament saw major upsets elsewhere as three-time champion Michael van Gerwen was knocked out by Ryan Joyce in the third round. Other notable players like Stephen Bunting and Dave Chisnall also progressed to the final 16. Littler remains the favorite as he aims for a third consecutive world title.",
-        "fr": "La sensation de 17 ans a poursuivi la défense de son titre à l'Alexandra Palace avec une victoire convaincante, s'assurant un duel contre Rob Cross le jour du Nouvel An. Cross a atteint les quarts de finale en mettant fin au parcours historique de Beau Greaves par une victoire 4-2. Le tournoi a connu d'autres surprises majeures, notamment l'élimination du triple champion Michael van Gerwen par Ryan Joyce au troisième tour. D'autres joueurs notables comme Stephen Bunting et Dave Chisnall ont également progressé vers les huitièmes de finale. Littler reste le favori pour remporter un troisième titre mondial consécutif."
+        "ar": "أفادت هيئة عمليات التجارة البحرية البريطانية بأن ناقلة نفط تعرضت لاستهداف بمقذوف مجهول بالقرب من مصفاة جازان الواقعة جنوب السعودية. وأكدت الهيئة أن طاقم الناقلة بخير ولم يتم تسجيل أي أضرار بيئية في الموقع. وأطلق الدفاع المدني السعودي إنذاراً مبكراً بالمنطقة تحذيراً من المخاطر الجوية والعسكرية. وتبلغ الطاقة التكريرية لمصفاة جازان التابعة لشركة أرامكو 400 ألف برميل يومياً وتقع على بعد 70 كيلومتراً من الحدود اليمنية.",
+        "en": "The United Kingdom Maritime Trade Operations reported that an oil tanker was struck by an unknown projectile near the Jazan refinery in Saudi Arabia. Officials confirmed that the ship's crew is safe and no environmental impact or spills were identified following the incident. Saudi Civil Defense activated an early warning system in the Jazan region to alert residents to potential safety risks. The Jazan refinery, owned by state oil giant Aramco, processes up to 400,000 barrels of crude oil per day and is located about 70 kilometers north of the Yemeni border.",
+        "fr": "L'agence britannique de sécurité maritime UKMTO a rapporté qu'un pétrolier a été touché par un projectile d'origine inconnue près de la raffinerie de Jazan en Arabie saoudite. L'équipage du navire est sain et sauf et aucun impact environnemental n'a été détecté selon les autorités maritimes. La défense civile saoudienne a déclenché une alerte préventive dans la région de Jazan par mesure de sécurité. La raffinerie de Jazan, exploitée par la compagnie Aramco, possède une capacité de traitement de 400 000 barils de pétrole brut par jour."
       }
     },
     {
@@ -104,32 +105,14 @@
       "category": "science",
       "news": "https://www.kurdistan24.net/ar/story/963843/%D8%B7%D9%82%D8%B3-%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D8%A3%D9%85%D8%B7%D8%A7%D8%B1-%D9%88%D8%AB%D9%84%D9%88%D8%AC-%D9%88%D8%A7%D9%86%D8%AE%D9%81%D8%A7%D8%B6-%D9%81%D9%8A-%D8%AF%D8%B1%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D8%B1%D8%A7%D8%B1%D8%A9",
       "why": {
-        "ar": "أصدرت هيئات الأرصاد الجوية في العراق ومصر تحذيرات بشأن منخفض جوي قطبي يجلب انخفاضاً حاداً في درجات الحرارة وأمطاراً وثلوجاً.",
-        "en": "Meteorological agencies in Iraq and Egypt have issued warnings regarding a polar cold front bringing significant temperature drops, rain, and snow.",
-        "fr": "Les agences météorologiques d'Irak et d'Égypte ont émis des alertes concernant un front froid polaire entraînant une baisse des températures, de la pluie et de la neige."
+        "ar": "تحذر الأرصاد الجوية في العراق ومصر من موجة انخفاض حاد في درجات الحرارة وأمطار وثلوج بسبب منخفض جوي قطبي.",
+        "en": "Weather authorities in Iraq and Egypt warned of severe cold, rain, and snow caused by a polar weather front.",
+        "fr": "Les services météorologiques en Irak et en Égypte avertissent de fortes baisses de température, de pluies et de neige dues à une dépression polaire."
       },
       "summary": {
-        "ar": "من المتوقع أن تشهد المناطق الشمالية والوسطى في العراق أمطاراً غزيرة وتساقطاً للثلوج فوق المناطق الجبلية اعتباراً من يوم الخميس. وتشير التوقعات إلى انخفاض درجات الحرارة لتسجل السليمانية 7 درجات وبغداد 16 درجة مئوية. كما حذرت السلطات المصرية المواطنين من موجة البرد القادمة التي ستؤثر على المحافظات الساحلية والشمالية. ومن المتوقع أن يستمر هذا النظام الجوي لعدة أيام قبل أن يستقر مع بداية الأسبوع المقبل. ونصح المسؤولون الجمهور باتخاذ الاحتياطات اللازمة لمواجهة التغير المفاجئ في الظروف الجوية.",
-        "en": "Iraq's northern and central regions are expected to experience heavy rainfall and snowfall over mountainous areas starting Thursday. Temperatures are predicted to plummet, with cities like Sulaymaniyah recording lows of 7 degrees Celsius and Baghdad dropping to 16 degrees. Egyptian authorities have also alerted citizens to the approaching cold snap, which will likely impact coastal and northern provinces. The weather system is expected to last for several days before stabilizing at the start of the next week. Officials have advised the public to take precautions against the sudden shift in conditions.",
-        "fr": "Les régions du nord et du centre de l'Irak devraient connaître de fortes pluies et des chutes de neige sur les zones montagneuses à partir de jeudi. Les températures vont chuter, avec des minimales de 7 degrés à Souleimaniye et 16 degrés à Bagdad. Les autorités égyptiennes ont également alerté les citoyens sur l'arrivée d'une vague de froid qui touchera les provinces côtières et du nord. Ce système météorologique devrait durer plusieurs jours avant de se stabiliser au début de la semaine prochaine. Les autorités conseillent au public de prendre des précautions face à ce changement soudain."
-      }
-    },
-    {
-      "term": "épargne",
-      "countries": [
-        "FR"
-      ],
-      "category": "business",
-      "news": "https://www.laprovence.com/article/economie/94866987182337/epargne-livret-a-lep-combien-dinterets-allez-vous-toucher-le-31-decembre-avec-un-livret-rempli-au-plafond",
-      "why": {
-        "ar": "يترقب المدخرون الفرنسيون دفع الفوائد من الحسابات المنظمة مع تقلب أسعار الفائدة لعام 2026.",
-        "en": "French savers are anticipating interest payments from regulated accounts as rates for the Livret A and LDDS fluctuate through 2026.",
-        "fr": "Les épargnants français attendent le versement des intérêts des comptes réglementés alors que les taux du Livret A et du LDDS ont fluctué en 2026."
-      },
-      "summary": {
-        "ar": "بلغ متوسط العائد السنوي لحسابات الادخار الشهيرة مثل Livret A حوالي 1.60% في عام 2026 بعد عدة تعديلات من قبل وزارة الاقتصاد. ومن المقرر أن ينخفض سعر الفائدة على Livret A إلى 1.5% في فبراير من مستواه الحالي البالغ 1.7%. في المقابل، حافظ حساب الادخار الشعبي (LEP) على سعر ثابت بنسبة 2.5% طوال العام للأسر ذات الدخل المحدود. قد يرى المدخرون الذين لديهم أرصدة متوسطة مئات اليورو من الفوائد تضاف إلى حساباتهم في بداية العام الجديد. كما تسمح القواعد الجديدة للعمال بسحب ما يصل إلى 7500 يورو من خطط ادخار الموظفين بشروط معينة.",
-        "en": "The annual net return for popular savings accounts like the Livret A averaged 1.60% in 2026, following several rate adjustments by the Ministry of Economy. The Livret A rate is scheduled to drop to 1.5% in February from its current 1.7%, reflecting changing economic conditions. Meanwhile, the Livret d’Épargne Populaire (LEP) maintained a stable 2.5% rate throughout the year for low-income households. Savers with average balances could see hundreds of euros in interest credited to their accounts at the start of the new year. New rules also allow workers to withdraw up to 7,500 euros from employee savings plans under specific conditions.",
-        "fr": "Le rendement net annuel des comptes d'épargne populaires comme le Livret A s'est établi en moyenne à 1,60 % en 2026, après plusieurs ajustements du ministère de l'Économie. Le taux du Livret A devrait passer à 1,5 % en février, contre 1,7 % actuellement. En revanche, le Livret d'épargne populaire (LEP) a maintenu un taux stable de 2,5 % toute l'année pour les ménages modestes. Les épargnants pourraient voir des centaines d'euros d'intérêts crédités sur leurs comptes au début de la nouvelle année. De nouvelles règles permettent également aux salariés de retirer jusqu'à 7 500 euros de leur épargne salariale sous certaines conditions."
+        "ar": "أعلنت هيئة الأنواء الجوية العراقية عن توقعات بتأثر البلاد بإنخفاض ملموس في درجات الحرارة مع تساقط للأمطار والثلج على المناطق الجبلية الشمالية. وستشهد المحافظات الشمالية درجات حرارة متدنية تصل إلى 7 درجات في السليمانية و10 درجات في أربيل ونينوى. وفي مصر حذرت هيئات الأرصاد من موجة برودة شديدة وأمطار تضرب البلاد خلال الأسبوع نتيجة المنخفض القطبي. ومن المتوقع أن تبدأ الأجواء بالاستقرار التدريجي مع حلول مطلع الأسبوع المقبل.",
+        "en": "Iraq's meteorological authority announced an impending drop in temperatures across the country, accompanied by rain and snowfall in northern mountainous regions. Northern Iraqi cities expect low daily highs, ranging from 7°C in Sulaymaniyah to 10°C in Erbil and Mosul, while central regions will see cooler conditions. Meanwhile, Egyptian meteorologists warned of severe cold temperatures and heavy rainfall throughout the week due to the same polar front. Weather patterns are expected to stabilize gradually heading into early next week.",
+        "fr": "L'autorité météorologique irakienne a annoncé une baisse importante des températures accompagnée de pluies et de chutes de neige dans les régions montagneuses du nord. Les températures maximales dans le nord de l'Irak devraient osciller entre 7°C à Souleimaniye et 10°C à Erbil et Mossoul. En Égypte, les météorologues ont également émis un avertissement concernant une vague de froid intense et de la pluie durant la semaine. Un retour progressif à la normale est prévu à partir du début de la semaine prochaine."
       }
     },
     {
@@ -138,52 +121,70 @@
         "IN"
       ],
       "category": "business",
-      "news": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "news": "https://m.economictimes.com/markets/stocks/news/rs-69928-crore-deal-smbc-to-take-control-of-yes-bank-proposes-open-offer-at-rs-22-1/share/articleshow/137166237.cms",
       "why": {
-        "ar": "تستعد مؤسسة سوميتومو ميتسوي المصرفية (SMBC) للاستحواذ على حصة 62% في بنك يس الهندي في صفقة بقيمة 7.5 مليار دولار.",
-        "en": "Sumitomo Mitsui Banking Corporation (SMBC) is set to acquire a 62% stake in India’s YES Bank in a deal valued at $7.5 billion.",
-        "fr": "La Sumitomo Mitsui Banking Corporation (SMBC) va acquérir une participation de 62 % dans la YES Bank indienne pour 7,5 milliards de dollars."
+        "ar": "أعلنت مجموعة Sumitomo Mitsui المصرفية اليابانية عن استحواذها على حصة 62% في يس بنك الهندي في صفقة بقيمة 7.5 مليار دولار.",
+        "en": "Japan's Sumitomo Mitsui Banking Corporation agreed to acquire a 62% stake in India's Yes Bank in a $7.5 billion deal.",
+        "fr": "La banque japonaise Sumitomo Mitsui va acquérir une participation de 62 % dans l'établissement indien Yes Bank pour 7,5 milliards de dollars."
       },
       "summary": {
-        "ar": "تمثل هذه الصفقة التاريخية أكبر زيادة لرأس مال الأسهم على الإطلاق لبنك في القطاع الخاص الهندي. تأتي الصفقة في وقت أعلن فيه بنك يس عن تحسن تشغيلي كبير، حيث قفز صافي أرباح الربع الثاني بنسبة 65% ليصل إلى 1080 كرور روبية. ومن المتوقع أن يعزز الاستحواذ من قبل العملاق المصرفي الياباني قاعدة رأس مال البنك ويدعم مسار نموه. يرى المحللون الماليون في هذه الخطوة تصويتاً قوياً بالثقة في القطاع المصرفي الهندي. وتأتي هذه الخطوة بعد شهور من التكهنات بشأن المستقبل الاستراتيجي للبنك وهيكل ملكيته.",
-        "en": "This landmark transaction represents the largest-ever equity capital raise by an Indian private sector bank. The deal comes as YES Bank reports a significant operational turnaround, with its second-quarter net profit surging 65% year-on-year to ₹1,080 crore. The acquisition by the Japanese banking giant is expected to strengthen YES Bank’s capital base and support its growth trajectory. Financial analysts view this as a major vote of confidence in the Indian banking sector. The move follows months of speculation regarding the bank's strategic future and ownership structure.",
-        "fr": "Cette transaction historique représente la plus importante levée de fonds jamais réalisée par une banque privée indienne. L'accord intervient alors que YES Bank affiche un redressement opérationnel significatif, son bénéfice net ayant bondi de 65 % sur un an. L'acquisition par le géant bancaire japonais devrait renforcer la base de capital de YES Bank et soutenir sa croissance. Les analystes financiers y voient une preuve de confiance majeure envers le secteur bancaire indien. Cette décision fait suite à des mois de spéculations sur l'avenir stratégique de la banque et sa structure d'actionnariat."
+        "ar": "وافقت إدارة يس بنك الهندي على صفقة كبرى تمنح مجموعة Sumitomo Mitsui المصرفية اليابانية (SMBC) حصة أغلبية تبلغ 62%. وتبلغ قيمة هذه الصفقة المعلمية حوالي 69,928 كرور روبية هندية، ما يعادل 7.5 مليار دولار أمريكي. واقترحت المجموعة اليابانية تقديم عرض مفتوح للشراء بسعر 22.1 روبية للسهم الواحد. وتهدف هذه الخطوة إلى تعزيز رأس مال البنك الهندي وتوسيع الوجود الاستثماري الياباني في القطاع المالي في الهند.",
+        "en": "Sumitomo Mitsui Banking Corporation (SMBC) has secured approval to acquire a controlling 62% stake in India's Yes Bank. The landmark financial transaction is valued at up to Rs 69,928 crore, approximately $7.5 billion. As part of the agreement, the Japanese lender proposed an open offer to shareholders at Rs 22.1 per share. This major investment is expected to inject substantial capital into Yes Bank and expand SMBC's presence in India's growing banking market.",
+        "fr": "Le groupe bancaire japonais Sumitomo Mitsui (SMBC) a obtenu l'accord pour acquérir une participation majoritaire de 62 % dans la banque indienne Yes Bank. Cette transaction historique est évaluée à près de 69 928 crores de roupies, soit environ 7,5 milliards de dollars. Le prêteur japonais a proposé une offre publique d'achat au prix de 22,1 roupies par action. Ce projet vise à renforcer les fonds propres de Yes Bank tout en étendant la présence de SMBC sur le marché financier indien."
       }
     },
     {
-      "term": "panne de courant",
+      "term": "nick woltemade",
       "countries": [
-        "FR"
+        "DE"
       ],
-      "category": "world",
-      "news": "https://www.lefigaro.fr/international/guerre-en-ukraine-plus-de-50-missiles-et-350-drones-lances-par-moscou-affirme-zelensky-20261230",
+      "category": "sports",
+      "news": "https://www.kicker.de/woltemade-benennt-ziele-und-zieht-einen-undav-vergleich-1284958/artikel",
       "why": {
-        "ar": "تسببت الهجمات الصاروخية والطائرات المسيرة الروسية التي استهدفت البنية التحتية للطاقة في أوكرانيا في انقطاع واسع للكهرباء وحصار مئات العمال تحت الأرض.",
-        "en": "Russian missile and drone strikes targeting Ukraine's energy infrastructure have caused widespread power outages and left hundreds of miners trapped underground.",
-        "fr": "Des frappes de missiles et de drones russes visant les infrastructures énergétiques ukrainiennes ont provoqué des pannes d'électricité massives et bloqué des mineurs sous terre."
+        "ar": "تحدث اللاعب نك فولتماده عن طموحاته مع نادي يوفنتوس الإيطالي ورد على انتقادات أداءه الكروي.",
+        "en": "Footballer Nick Woltemade discussed his achievements and responded to critics regarding his performance at Juventus.",
+        "fr": "Le footballeur Nick Woltemade a évoqué ses objectifs à la Juventus Turin et répondu aux critiques sur ses performances."
       },
       "summary": {
-        "ar": "أفاد الرئيس فولوديمير زيلينسكي بإطلاق أكثر من 50 صاروخاً و350 طائرة مسيرة في هجوم ليلي واسع النطاق استهدف منشآت المياه والتدفئة والكهرباء. أدت الهجمات إلى انقطاع كامل للكهرباء في وسط أوكرانيا، مما تسبب في حصار 223 عاملاً داخل منجم بسبب فقدان الطاقة. وقعت هذه الضربات قبل ساعات قليلة من هدنة رأس السنة الجديدة التي كان من المقرر أن تبدأ. حذر المسؤولون الأوكرانيون من أن خطر الهجمات الصاروخية لا يزال مرتفعاً طوال اليوم. وتواصل طواقم الطوارئ العمل لاستعادة الخدمات الأساسية للمواطنين المتضررين.",
-        "en": "President Volodymyr Zelensky reported that over 50 missiles and 350 drones were launched in a massive overnight assault across several regions. The attacks focused on water, heating, and electricity facilities, resulting in a total blackout in central Ukraine. In one incident, 223 miners were stranded deep underground due to the sudden loss of power at their facility. These strikes occurred just hours before a planned New Year's truce was set to begin. Ukrainian officials warned that the threat of further missile attacks remains high throughout the day.",
-        "fr": "Le président Volodymyr Zelensky a rapporté que plus de 50 missiles et 350 drones ont été lancés lors d'un assaut nocturne massif. Les attaques ont visé les installations d'eau, de chauffage et d'électricité, entraînant une panne totale dans le centre de l'Ukraine. Dans un incident, 223 mineurs se sont retrouvés bloqués sous terre en raison de la perte soudaine de courant. Ces frappes ont eu lieu quelques heures seulement avant une trêve prévue pour le Nouvel An. Les autorités ukrainiennes ont prévenu que la menace de nouvelles attaques restait élevée pour le reste de la journée."
+        "ar": "أدلى المهاجم نك فولتماده بتصريحات تناول فيها تجربته الحالية مع نادي يوفنتوس الإيطالي وأهدافه القادمة. وقارن فولتماده الانسجام الكروي الذي يشعر به مع زملائه في الفريق بتجربته السابقة مع اللاعب دينيز أونداف. كما استغل الفرصة للرد على الانتقادات الموجهة إليه من قبل بعض النقاد الرياضيين حول مستواه الرقمي. وأكد اللاعب التزامه الكامل بالعمل الجاد وتكثيف الجهود لمساعدة الفريق على تحقيق نتائج إيجابية في البطولات.",
+        "en": "Footballer Nick Woltemade addressed media queries regarding his career targets and recent form at Italian club Juventus. He drew comparisons between his current chemistry on the pitch and his past successful partnership with Deniz Undav. Woltemade also took the opportunity to firmly push back against critics who questioned his tactical performance. He expressed confidence in his development and pledged to continue contributing positively to his team's upcoming matches.",
+        "fr": "L'attaquant Nick Woltemade s'est exprimé sur ses ambitions et son adaptation au sein du club italien de la Juventus Turin. Il a comparé la complicité qu'il développe sur le terrain à son expérience passée aux côtés de Deniz Undav. Le joueur a également profité de cette intervention pour répliquer aux critiques concernant son rendement offensif. Woltemade se dit pleinement concentré sur sa progression et déterminé à aider son équipe à atteindre ses objectifs."
       }
     },
     {
-      "term": "uçak",
+      "term": "東北新幹線 運転見合わせ",
+      "countries": [
+        "JP"
+      ],
+      "category": "tech",
+      "news": "https://news.yahoo.co.jp/pickup/6608189",
+      "why": {
+        "ar": "توقفت حركة قطارات التوهوكو شينكانسن بين توكيو وموريوكا مؤقتاً بعد رصد صوت غير طبيعي على متن أحد القطارات.",
+        "en": "Tohoku Shinkansen bullet train operations were temporarily suspended between Tokyo and Morioka after detecting an abnormal sound.",
+        "fr": "La circulation du Shinkansen Tohoku a été temporairement suspendue entre Tokyo et Morioka en raison d'un bruit anormal."
+      },
+      "summary": {
+        "ar": "أعلنت شركة سكة حديد شرق يابان (JR East) عن إيقاف مؤقت لحركة قطارات التوهوكو شينكانسن بين محطتي توكيو وموريوكا. وجاء هذا القرار بعد أن أبلغ طاقم قطار \"يامابيكو 146\" عن سماع صوت غريب وغير طبيعي بين محطتي شيروإيشي زاو وفكوشيما. وصدرت التعليمات بإيقاف القطار فورا لإجراء فحوصات السلامة اللازمة وتقييم حالة السكة الحديدية. وتسبب التوقف المؤقت في تأثيرات وازدحام على خطوط سريعة أخرى خلال فترة ازدحام نهاية العام.",
+        "en": "East Japan Railway Company (JR East) temporarily suspended operations on the Tohoku Shinkansen line between Tokyo and Morioka stations. The disruption occurred around 4:00 p.m. after the Yamabiko 146 train came to an emergency stop between Shiroishi-Zao and Fukushima stations due to an abnormal sound. Maintenance crews conducted safety inspections on the train and surrounding tracks to ensure operational integrity. The service halt created delays across connected railway routes during the busy year-end travel period before operations were resumed.",
+        "fr": "La compagnie JR East a temporairement interrompu la circulation des trains à grande vitesse Shinkansen Tohoku entre Tokyo et Morioka. L'interruption est survenue vers 16h00 après l'arrêt d'urgence du train Yamabiko 146, dont l'équipage a détecté un bruit anormal entre Shiroishi-Zao et Fukushima. Des équipes techniques ont été déployées pour vérifier l'état du matériel et des voies de chemin de fer. Cet incident a provoqué des retards sur plusieurs lignes connectées en pleine période de déplacements de fin d'année."
+      }
+    },
+    {
+      "term": "motorlu taşıtlar vergisi",
       "countries": [
         "TR"
       ],
-      "category": "world",
-      "news": "https://www.hurriyet.com.tr/sporarena/fenerbahce-efsanesi-okocha-olumden-dondu-43431392",
+      "category": "business",
+      "news": "https://www.ntv.com.tr/ntvpara/emekli-maasina-kaynak-olacak-mtvde-indirim-beklenmiyor-1757901",
       "why": {
-        "ar": "لقي أربعة من أفراد طاقم طائرة خاصة مصرعهم في نيجيريا أثناء رحلة لنقل أسطورة كرة القدم المعتزل جاي جاي أوكوتشا.",
-        "en": "A private jet crash in Nigeria killed four crew members while traveling to pick up retired football legend Jay-Jay Okocha.",
-        "fr": "Le crash d'un jet privé au Nigeria a tué quatre membres d'équipage alors qu'il allait chercher la légende du football Jay-Jay Okocha."
+        "ar": "أعلنت وزارة الخزانة والمالية التركية عن زيادة ضريبة المركبات الإليه بنسبة 27.8% لتوفير موارد لتمويل رواتب المتقاعدين.",
+        "en": "Turkey's Ministry of Treasury and Finance announced a 27.8% increase in the Motor Vehicle Tax to help fund pension adjustments.",
+        "fr": "Le ministère turc des Finances a annoncé une hausse de 27,8 % de la taxe sur les véhicules à moteur pour financer les retraites."
       },
       "summary": {
-        "ar": "فقدت الطائرة من طراز Embraer ERJ-145، التي تديرها شركة XE Jet، الاتصال بمراقبة الحركة الجوية بعد طلب الإذن بالهبوط في أبوجا. عثرت فرق الإنقاذ على الحطام في قرية أفيوغو، وأكدت وفاة القبطان الأوكراني وثلاثة من أفراد الطاقم. كان أوكوتشا في انتظار الرحلة ونجا لأنه لم يكن على متنها وقت وقوع الحادث. تأخرت الرحلة عدة مرات قبل المحاولة المميتة للهبوط في العاصمة. بدأت سلطات الطيران النيجيرية تحقيقاً لتحديد الأسباب الدقيقة وراء الحادث الأليم.",
-        "en": "The Embraer ERJ-145 aircraft, operated by XE Jet, lost contact with air traffic control after requesting landing permission in Abuja. Search teams discovered the wreckage in Afiogu village, confirming the deaths of the Ukrainian captain and three other crew members. Former Super Eagles star Jay-Jay Okocha was awaiting the flight and escaped harm as he was not on board at the time of the crash. The flight had been delayed multiple times before the fatal attempt to land in the capital. Nigerian aviation authorities have launched an investigation into the cause of the accident.",
-        "fr": "L'avion Embraer ERJ-145, exploité par XE Jet, a perdu le contact avec le contrôle aérien après avoir demandé l'autorisation d'atterrir à Abuja. Les secours ont découvert l'épave dans le village d'Afiogu, confirmant le décès du capitaine ukrainien et de trois membres d'équipage. L'ancienne star des Super Eagles, Jay-Jay Okocha, attendait le vol et est sain et sauf car il n'était pas à bord. Le vol avait été retardé plusieurs fois avant cette tentative d'atterrissage fatale. Les autorités de l'aviation nigériane ont ouvert une enquête pour déterminer les causes de l'accident."
+        "ar": "قررت وزارة الخزانة والمالية التركية رفع ضريبة المركبات الآلية (MTV) بنسبة إعادة التقييم البالغة 27.83%. ووفقاً للبيانات الرسمية، سترتفع قيمة الضريبة على السيارات ذات المحركات سعة 1.6 لتر لتتجاوز 15 ألف ليرة تركية. وستُخصص العوائد المالية الإضافية المتأتية من هذه الزيادة لدعم تعديلات وزيادات أجور المتقاعدين في عام 2027. وسيبدأ البرلمان التركي مناقشة مشروع القانون الخاص بهذه التعديلات الماليّة في شهر يناير لحسم نسبة الزيادات النهائية.",
+        "en": "Turkey's Ministry of Treasury and Finance confirmed that the Motor Vehicle Tax (MTV) will increase by the revaluation rate of 27.83%. Under the new adjustments, the tax for vehicles with 1.6-liter engines is expected to exceed 15,000 Turkish liras. Revenue generated from this tax increase will directly support planned pension hikes for retirees in 2027. The Turkish Parliament is set to begin an intensive legislative schedule in early January to review and vote on the proposal.",
+        "fr": "Le ministère turc du Trésor et des Finances a confirmé une augmentation de la taxe sur les véhicules à moteur (MTV) fixée au taux de revalorisation de 27,83 %. Cette revalorisation portera la taxe sur les voitures à moteur de 1,6 litre à plus de 15 000 lires turques. Les recettes fiscales supplémentaires serviront à financer la hausse des pensions de retraite prévue pour 2027. Le Parlement turc examinera ce projet de loi au début du mois de janvier pour une adoption définitive."
       }
     },
     {
@@ -194,14 +195,14 @@
       "category": "sports",
       "news": "https://www.sportsnet.ca/nba/article/lebron-james-records-fastest-triple-double-of-career-as-76ers-beat-kings/",
       "why": {
-        "ar": "أصبح ليبرون جيمس أول لاعب في تاريخ NBA يسجل 'تريبل دبل' في سن 41 عاماً، ليقود فيلادلفيا سفنتي سيكسرز إلى فوز ساحق.",
-        "en": "LeBron James became the first player in NBA history to record a triple-double at age 41, leading the Philadelphia 76ers to a dominant victory.",
-        "fr": "LeBron James est devenu le premier joueur de l'histoire de la NBA à réaliser un triple-double à 41 ans, menant les 76ers de Philadelphie à la victoire."
+        "ar": "حقق اللاعب ليبرون جيمس أسرع ثلاثية مزدوجة في مسيرته وقاد فيلادلفيا سيفنتي سيكسرز للفوز على سكرامنتو كينغز.",
+        "en": "LeBron James recorded the fastest triple-double of his career to lead the Philadelphia 76ers past the Sacramento Kings.",
+        "fr": "LeBron James a réalisé le triple-double le plus rapide de sa carrière, menant les Philadelphia 76ers à la victoire contre les Kings."
       },
       "summary": {
-        "ar": "عشية عيد ميلاده الـ42، سجل جيمس 16 نقطة و10 متابعات و11 تمريرة حاسمة في 23 دقيقة فقط ضد ساكرامنتو كينغز. انتهت المباراة بفوز سيكسرز 128-85، مما يبرز هيمنة جيمس المستمرة في موسمه الاحترافي الـ24. كسر جيمس رقمه القياسي الخاص كأكبر لاعب يحقق 'تريبل دبل'، وهو إنجاز حققه خمس مرات منذ بلوغه سن الأربعين. وأشار جيمس إلى أنه لم يتوقع أبداً اللعب لهذا العمر، لكنه يركز على استغلال كل فرصة متاحة. جاء هذا الأداء في نفس الملعب الذي شهد ظهوره الأول في الدوري كشاب في الثامنة عشرة من عمره عام 2003.",
-        "en": "On the eve of his 42nd birthday, James tallied 16 points, 10 rebounds, and 11 assists in just 23 minutes against the Sacramento Kings. The 76ers won the game 128-85, highlighting James' continued dominance in his 24th professional season. He broke his own record as the oldest player to achieve a triple-double, a feat he has now accomplished five times since turning 40. James reflected on his longevity, noting he never expected to play this long but remains focused on maximizing his opportunities. His performance came in the same arena where he made his NBA debut as an 18-year-old in 2003.",
-        "fr": "À la veille de son 42e anniversaire, James a accumulé 16 points, 10 rebonds et 11 passes décisives en seulement 23 minutes contre les Kings de Sacramento. Les 76ers ont remporté le match 128-85, soulignant la domination continue de James pour sa 24e saison professionnelle. Il a battu son propre record du plus vieux joueur à réaliser un triple-double, un exploit réussi cinq fois depuis ses 40 ans. James a confié qu'il n'avait jamais prévu de jouer aussi longtemps mais qu'il restait concentré sur chaque opportunité. Cette performance a eu lieu dans la salle même où il a fait ses débuts en NBA à 18 ans en 2003."
+        "ar": "سجل ليبرون جيمس ثلاثية مزدوجة (تربل دبل) حاسم خلال 23 دقيقة فقط ليعزز رصيده التاريخي كأكبر لاعب يسجل هذه الأرقام في الدوري الأمريكي للمحترفين. وقاد جيمس فريقه فيلادلفيا سيفنتي سيكسرز للتغلب على سكرامنتو كينغز بنتيجة 128-85 عشية عيد ميلاده الثاني والأربعين. وأنهى جيمس المباراة برصيد 16 نقطة و10 متابعات و11 تمريرة حاسمة في أدائه المتميز. وعبر جيمس عقب اللقاء عن امتنانه لمواصلة اللعب وتحقيق الإنجازات في عامه الرابع والعشرين بالبطولة.",
+        "en": "LeBron James recorded the fastest triple-double of his 24-year NBA career, leading the Philadelphia 76ers to a 128-85 victory over the Sacramento Kings. Playing on the eve of his 42nd birthday, James broke his own record as the oldest player in league history to achieve a triple-double. He completed the game with 16 points, 10 rebounds, and 11 assists in just 23 minutes of play. Reflecting on his longevity after the win, James expressed gratitude for still being able to perform at the highest level.",
+        "fr": "LeBron James a réussi le triple-double le plus rapide de sa carrière en NBA, menant les 76ers de Philadelphie à une victoire 128-85 contre les Kings de Sacramento. La veille de son 42e anniversaire, il a amélioré son propre record du plus ancien joueur de l'histoire de la ligue à réaliser une telle performance. En seulement 23 minutes sur le terrain, James a cumule 16 points, 10 rebonds et 11 passes décisives. Après la rencontre, il s'est réjoui de sa longévité exceptionnelle au plus haut niveau du basket mondial."
       }
     },
     {
@@ -212,14 +213,14 @@
       "category": "world",
       "news": "https://www.abc.net.au/news/2026-12-30/2027-new-laws-regulations-changes-come-into-effect/107529830",
       "why": {
-        "ar": "تستعد أستراليا لتنفيذ تغييرات تشريعية واسعة النطاق اعتباراً من 1 يناير، تشمل قيوداً على إعلانات القمار وتعديلات في الضمان الاجتماعي.",
-        "en": "Australia is set to implement significant legislative changes starting January 1, including gambling advertisement restrictions and social security adjustments.",
-        "fr": "L'Australie s'apprête à mettre en œuvre d'importants changements législatifs à partir du 1er janvier, notamment des restrictions sur les publicités pour les jeux d'argent."
+        "ar": "تدخل قوانين وضوابط جديدة في أستراليا حيز التنفيذ اعتبارا من الأول من يناير تشمل قيوداً على إعلانات المراهنات وتغييرات في الأسعار.",
+        "en": "A series of new laws and regulations, including restrictions on gambling ads, take effect in Australia on January 1.",
+        "fr": "Une série de nouvelles lois et réglementations, incluant des restrictions sur la publicité pour les jeux d'argent, entre en vigueur en Australie le 1er janvier."
       },
       "summary": {
-        "ar": "تشمل إصلاحات رأس السنة الجديدة حملة قوية على إعلانات القمار، حيث سيتم حظرها أثناء البث الرياضي المباشر وتحديدها بثلاثة إعلانات فقط في الساعة خلال اليوم. كما سيُمنع الرياضيون والمؤثرون من الترويج لخدمات المراهنة. بالإضافة إلى ذلك، سيتلقى طلاب الجامعات في تخصصات مثل التمريض والتدريس مدفوعات تدريبية جديدة لدعمهم. وستشهد رسوم جوازات السفر زيادة، مع تعديل أسعار مدفوعات 'سنترلينك' لتعكس السياسة الاقتصادية الجديدة. تهدف هذه التغييرات إلى معالجة المخاوف الاجتماعية وتكاليف المعيشة.",
-        "en": "The New Year's Day reforms include a major crackdown on gambling ads, banning them during live sports and limiting them to three per hour during daytime broadcasts. Athletes and influencers will no longer be allowed to promote betting services, and sponsorships on uniforms will be prohibited. Additionally, university students in fields like nursing and teaching will receive new placement payments to support their training. Fees for passports will increase, and various Centrelink payment rates will be adjusted to reflect the new economic policy. These wide-ranging changes were passed by the government earlier in the year to address social and cost-of-living concerns.",
-        "fr": "Les réformes du Nouvel An incluent une répression majeure des publicités pour les jeux d'argent, interdites pendant le sport en direct. Les athlètes et influenceurs ne pourront plus promouvoir les services de paris, et les parrainages sur les uniformes seront proscrits. De plus, les étudiants universitaires en soins infirmiers et en enseignement recevront de nouvelles allocations de stage. Les frais de passeport augmenteront et divers taux de paiement de Centrelink seront ajustés. Ces changements ont été adoptés par le gouvernement pour répondre aux préoccupations sociales et au coût de la vie."
+        "ar": "تبدأ أستراليا في تطبيق مجموعة شاملة من القوانين واللوائح التنظيمية الجديدة مع بداية العام الجديد في الأول من يناير. وتتضمن التغييرات فرض قيود صارمة على إعلانات المراهنات الرياضية وتحديد حد أقصى للإعلانات التلفزيونية والإذاعية وحظر مشاركة الرياضيين والمشاهير في الترويج لها. كما تشمل القرارات زيادة في رسوم جوازات السفر وتحديثات على إعانة سنترلينك وخدمات الرعاية الصحية ميدكير. وستستفيد فئات واسعة من الطلاب في مجالات التمريض والتعليم من الدعم المالي والتعديلات الحكومية الجديدة.",
+        "en": "Australia is set to introduce various new laws, regulatory updates, and government rate adjustments starting on January 1. The changes feature a severe crackdown on gambling advertising, limiting television ads to three per hour during peak day times and banning athlete endorsements. Additionally, passport fees and Centrelink benefit rates will undergo scheduled updates alongside Medicare system adjustments. Nursing, teaching, and social work students will also become eligible for placement allowances under the new government framework.",
+        "fr": "L'Australie met en place un ensemble de nouvelles lois et de réglementations qui prendront effet à partir du 1er janvier. Parmi les mesures phares figure une restriction stricte des publicités pour les jeux d'argent, interdisant l'utilisation d'athlètes et de célébrités pour leur promotion. Des révisions de tarifs s'appliqueront également aux frais de passeport, tandis que les allocations Centrelink et Medicare seront réajustées. De plus, des indemnités financières prévues par le gouvernement entreront en vigueur pour les étudiants en soins infirmiers et en enseignement."
       }
     },
     {
@@ -230,104 +231,104 @@
       "category": "world",
       "news": "https://www.aljazeera.net/news/liveblog/2026/12/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A8%D8%AD%D8%B1%D9%8A-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
       "why": {
-        "ar": "تعرضت ناقلة نفط لهجوم بمقذوف في مضيق هرمز، مما أدى إلى تصعيد التوترات البحرية في الممرات المائية الحيوية بالشرق الأوسط.",
-        "en": "A tanker was struck by a projectile in the Strait of Hormuz, further escalating maritime tensions in the Middle East's vital waterways.",
-        "fr": "Un pétrolier a été frappé par un projectile dans le détroit d'Ormuz, aggravant les tensions maritimes au Moyen-Orient."
+        "ar": "أصيبت ناقلة نفط بمقذوف في مضيق هرمز دون وقوع إصابات بين أفراد طاقمها.",
+        "en": "An oil tanker was struck by a projectile in the Strait of Hormuz, with no injuries reported among the crew.",
+        "fr": "Un pétrolier a été touché par un projectile dans le détroit d'Hormuz sans faire de blessés parmi l'équipage."
       },
       "summary": {
-        "ar": "أكدت هيئة عمليات التجارة البحرية البريطانية تلقي بلاغ متأخر عن هجوم على سفينة في الممر المائي الاستراتيجي. نجا الطاقم من الحادث، لكن الهجوم يأتي في سياق زيادة الأعمال العدائية التي تشمل أطرافاً إقليمية متعددة. وربط مجلس الأمن القومي الإيراني التوترات الأخيرة بالسياسة الخارجية الأمريكية والنزاعات الجارية. وقع الحادث وسط تقارير عن انفجارات أخرى شملت ناقلات في المنطقة. نصحت شركات الأمن البحري السفن بتوخي الحذر الشديد أثناء عبور ممرات الطاقة الرئيسية في المنطقة.",
-        "en": "The United Kingdom Maritime Trade Operations (UKMTO) confirmed receiving a late report of an attack on a vessel in the strategically vital waterway. While the crew is safe, the incident follows a pattern of increasing hostilities involving various regional actors. Iran's National Security Council linked recent regional tensions to U.S. foreign policy shifts and ongoing conflicts. The strike occurred amidst reports of other explosions involving tankers in the area. Maritime security firms have advised vessels to exercise caution while transiting the region's key energy corridors.",
-        "fr": "L'UKMTO a confirmé avoir reçu un rapport tardif d'une attaque contre un navire dans cette voie navigable stratégique. Bien que l'équipage soit en sécurité, l'incident s'inscrit dans un contexte d'hostilités croissantes impliquant divers acteurs régionaux. Le Conseil national de sécurité iranien a lié les tensions récentes aux changements de politique étrangère américaine. La frappe est intervenue alors que d'autres explosions de pétroliers ont été signalées dans la zone. Les sociétés de sécurité maritime conseillent aux navires de faire preuve de prudence lors du passage dans les couloirs énergétiques clés de la région."
+        "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية عن تعرض ناقلة نفط لهجوم بمقذوف في المياه الدولية بمضيق هرمز. وأكدت المصادر البحرية أن جميع أفراد الطاقم بخير ولم يتم تسجيل إصابات أو أضرار بيئية جسيمة. وتأتي هذه التطورات في ظل تصاعد التوترات العسكرية والأمنية الملاحة البحرية في المنطقة. ومن جانبه، صرح أمين مجلس الأمن القومي الإيراني محسن رضائي تعليقاً على الأحداث الإقليمية الجارية وموقف بلاده السياسي.",
+        "en": "The United Kingdom Maritime Trade Operations reported that an oil tanker was hit by an unknown munition in the Strait of Hormuz. Marine safety sources confirmed that the vessel's crew members are safe and that no environmental disaster was observed following the impact. The incident comes amid continuing security instability and military tensions along key maritime trade routes in the Middle East. Meanwhile, Iranian officials made statements regarding regional security developments and ongoing geopolitical shifts.",
+        "fr": "L'organisation britannique UKMTO a indiqué qu'un pétrolier a été touché par un projectile non identifié dans le détroit d'Hormuz. Les rapports de sécurité maritime confirment que l'équipage est sain et sauf et qu'aucun dommage environnemental majeur n'a été constaté. Cet incident survient dans un contexte de vive tension sécuritaire entourant les voies de navigation pétrolière de la région. En parallèle, des responsables iraniens ont commenté la situation géopolitique régionale."
       }
     },
     {
-      "term": "sporting director",
-      "countries": [
-        "GB"
-      ],
-      "category": "sports",
-      "news": "https://www.football365.com/news/man-utd-bournemouth-man-reaches-verdict-joining-red-devils-deal-very-close-claim",
-      "why": {
-        "ar": "يجري نادي توتنهام هوتسبير محادثات لتعيين المدير الرياضي السابق لإنتر ميلان، بييرو أوسيليو، للانضمام إلى طاقمه الإداري.",
-        "en": "Tottenham Hotspur is reportedly in talks to hire former Inter Milan sporting director Piero Ausilio to join their recruitment team.",
-        "fr": "Tottenham Hotspur serait en pourparlers pour embaucher l'ancien directeur sportif de l'Inter Milan, Piero Ausilio."
-      },
-      "summary": {
-        "ar": "تهدف هذه الخطوة إلى تعزيز القسم الفني في توتنهام إلى جانب المدير الحالي يوهان لانج، حيث يتطلع النادي لتحسين استراتيجيته في سوق الانتقالات. وفي سياق متصل، رفض تياغو بينتو رئيس نادي بورنموث عرضاً للقيام بدور مماثل في مانشستر يونايتد رغم الشائعات. يسعى مانشستر يونايتد لتعيين بديل لجيسون ويلكوكس بعد تولي ماوريسيو بوكيتينو منصب المدير الفني. طلب بوكيتينو تعيين قائد فني جديد للإشراف على العمليات الكروية للنادي. تعكس هذه التغييرات في الإدارة العليا توجهاً لدى أندية الدوري الإنجليزي لإعادة هيكلة أطقمها التنفيذية في منتصف الموسم.",
-        "en": "The move aims to bolster Spurs' technical department alongside current director Johan Lange as the club looks to refine its transfer strategy. Meanwhile, AFC Bournemouth chief Tiago Pinto has reportedly declined a similar role at Manchester United, despite rumors of a close deal. Manchester United is seeking a replacement for Jason Wilcox following the appointment of Mauricio Pochettino as head coach. Pochettino has reportedly requested a new technical lead to oversee the club's football operations. These high-level management changes reflect a trend of Premier League clubs restructuring their executive staff mid-season.",
-        "fr": "Cette initiative vise à renforcer le département technique des Spurs aux côtés du directeur actuel Johan Lange pour affiner la stratégie de transfert. Parallèlement, le chef de l'AFC Bournemouth, Tiago Pinto, aurait décliné un rôle similaire à Manchester United malgré les rumeurs. Manchester United cherche un remplaçant à Jason Wilcox après la nomination de Mauricio Pochettino comme entraîneur. Pochettino aurait demandé un nouveau responsable technique pour superviser les opérations footballistiques. Ces changements reflètent une tendance des clubs de Premier League à restructurer leur direction en milieu de saison."
-      }
-    },
-    {
-      "term": "agressão",
+      "term": "dallas mavericks x miami heat",
       "countries": [
         "BR"
       ],
-      "category": "world",
-      "news": "https://g1.globo.com/rr/roraima/noticia/2026/12/30/cubanos-que-fogem-da-ilha-descobrem-sobre-ataques-dos-eua-em-viagem-ao-brasil-assustados.ghtml",
+      "category": "sports",
+      "news": "https://dallassportsjournal.com/zaccharie-risacher-mavericks-heat-first-punch-halftime/",
       "why": {
-        "ar": "أدان برلمانيون ومواطنون برازيليون الغارات الجوية الأمريكية الأخيرة على كوبا، مطالبين بإنهاء ما وصفوه بالعدوان.",
-        "en": "Brazilian lawmakers and citizens have condemned recent U.S. military strikes on Cuba, calling for an end to the 'aggression.'",
-        "fr": "Des parlementaires et des citoyens brésiliens ont condamné les récentes frappes militaires américaines contre Cuba, demandant la fin de 'l'agression'."
+        "ar": "فاز فريق دالاس مافيريكس على ميامي هيت بنتيجة 115-99 بعد مواجهة شهدت تألق اللاعب كوبر فلاغ وتصدي الفريق لعودة الخصم.",
+        "en": "The Dallas Mavericks defeated the Miami Heat 115-99 following a strong performance led by Cooper Flagg.",
+        "fr": "Les Dallas Mavericks ont battu le Miami Heat 115-99 grâce notamment à une prestation remarquable de Cooper Flagg."
       },
       "summary": {
-        "ar": "وقع 67 برلمانياً برازيلياً بياناً يحثون فيه الكونجرس الأمريكي على منع المزيد من العمليات العسكرية ضد كوبا. تسببت هذه الضربات في حالة من القلق بين المغتربين الكوبيين في البرازيل، الذين يخشون على سلامة عائلاتهم. وصف المؤرخون والمحللون السياسيون في المنطقة هذه الهجمات بأنها انتهاك للسيادة الوطنية. تأتي هذه الاحتجاجات بعد تقارير عن غارات جوية استهدفت منشآت كوبية، ربطتها الإدارة الأمريكية بمخاوف أمنية إقليمية. سلطت هذه التداعيات الدبلوماسية الضوء على الفجوة المتزايدة بين الولايات المتحدة وجيرانها في أمريكا اللاتينية.",
-        "en": "A group of 67 Brazilian parliamentarians signed a statement urging the U.S. Congress to prevent further military actions against the island nation. The strikes have caused alarm among Cuban expatriates in Brazil, who fear for the safety of their families back home. Historians and political analysts in the region have characterized the attacks as an infringement on national sovereignty. The outcry in Brazil follows reports of U.S. air strikes targeting Cuban facilities, which the U.S. administration linked to broader regional security concerns. The diplomatic fallout has highlighted the widening gap between the U.S. and its Latin American neighbors.",
-        "fr": "Un groupe de 67 parlementaires brésiliens a signé une déclaration exhortant le Congrès américain à empêcher de nouvelles actions militaires contre l'île. Les frappes ont alarmé les expatriés cubains au Brésil, qui craignent pour la sécurité de leurs familles. Des historiens et analystes politiques de la région ont qualifié ces attaques d'atteinte à la souveraineté nationale. Ce tollé au Brésil fait suite aux rapports de frappes aériennes américaines visant des installations cubaines. Les retombées diplomatiques soulignent le fossé grandissant entre les États-Unis et leurs voisins d'Amérique latine."
+        "ar": "حقق فريق دالاس مافيريكس فوزه الخامس على التوالي بتغلبه على ميامي هيت بنتيجة 115-99 في دوري السلة الأمريكي للمحترفين. وتألق اللاعب كوبر فلاغ بتسجيله 39 نقطة في مباراة تاريخية قاد بها فريقه لبناء تقدم كبير في الشوط الأول. وعلى الرغم من تقليص ميامي هيت للفارق إلى ثلاث نقاط خلال الربع الثالث، رد دالاس بسلسلة 12-0 ليستعيد السيطرة. وأكد المهاجم زاكاري ريساكر أن رد فعل دالاس كان حاسماً لمنع الخصم من فرض أسلوبه.",
+        "en": "The Dallas Mavericks secured their fifth consecutive victory by defeating the Miami Heat 115-99 at the American Airlines Center. Cooper Flagg delivered a standout performance, scoring 39 points to put Dallas ahead by 26 points at halftime. Although Miami mounted a comeback in the third quarter to cut the deficit to 100-97, Dallas responded with a 12-0 run to seal the win. Forward Zaccharie Risacher contributed 13 points, including a late three-pointer, and highlighted the team's defensive composure.",
+        "fr": "Les Mavericks de Dallas ont décroché une cinquième victoire consécutive en battant le Heat de Miami sur le score de 115 à 99. Cooper Flagg s'est illustré en inscrivant 39 points, permettant à Dallas de compter jusqu'à 26 points d'avance à la mi-temps. Malgré un retour de Miami qui a réduit l'écart à trois points au troisième quart-temps, Dallas a réagi par une série de 12-0 pour plier le match. L'ailier Zaccharie Risacher a apporté 13 points et salué la solidité collective de son équipe face à la pression."
       }
     },
     {
-      "term": "nick woltemade",
+      "term": "dortmund",
       "countries": [
         "DE"
       ],
-      "category": "sports",
-      "news": "https://www.sport1.de/news/internationaler-fussball/serie-a/2026/12/woltemade-will-bei-juventus-turin-bleiben",
-      "why": {
-        "ar": "أعرب المهاجم الألماني نيك ولتيميد عن رغبته في البقاء بصفة دائمة مع نادي يوفنتوس بعد فترة إعارة ناجحة من نيوكاسل يونايتد.",
-        "en": "German striker Nick Woltemade expressed his desire to stay at Juventus permanently following a successful loan spell from Newcastle United.",
-        "fr": "L'attaquant allemand Nick Woltemade a exprimé son souhait de rester définitivement à la Juventus après son prêt réussi de Newcastle."
-      },
-      "summary": {
-        "ar": "أثار اللاعب البالغ من العمر 24 عاماً الإعجاب في تورينو، خاصة بعد أدائه القوي في الفوز 3-0 على روما حيث لعب دور 'المهاجم المتأخر'. شكر ولتيميد المدرب لوتشيانو سباليتي لتوفير بيئة داعمة سمحت له بالتألق في مركزه الجديد. كما أشار إلى وجود تفاهم تكتيكي قوي مع زميله راندال كولو مواني، مشبهاً إياه بشراكته السابقة مع دينيز أونداف. رغم الانتقادات السابقة، أصبح المهاجم الألماني جزءاً أساسياً من التشكيلة التكتيكية ليوفنتوس مؤخراً. يبقى مستقبله رهناً بالمفاوضات بين يوفنتوس وناديه الأصلي نيوكاسل.",
-        "en": "The 24-year-old forward has impressed in Turin, particularly after a strong performance in a 3-0 victory against AS Roma where he played as a 'nine-and-a-half.' Woltemade credited manager Luciano Spalletti for providing a supportive environment that has allowed him to excel in his new role. He noted a strong tactical connection with teammate Randal Kolo Muani, comparing it to his previous partnership with Deniz Undav. Despite earlier criticism of his play, the German attacker has become a key part of Juventus' recent tactical setup. His future remains subject to negotiations between Juventus and his parent club, Newcastle.",
-        "fr": "L'attaquant de 24 ans a impressionné à Turin, notamment après une solide performance lors d'une victoire 3-0 contre l'AS Rome. Woltemade a salué l'entraîneur Luciano Spalletti pour avoir créé un environnement favorable qui lui a permis d'exceller dans son nouveau rôle. Il a noté une forte connexion tactique avec son coéquipier Randal Kolo Muani, la comparant à son duo précédent avec Deniz Undav. Malgré des critiques initiales, l'attaquant allemand est devenu un élément clé du dispositif de la Juventus. Son avenir dépend désormais des négociations entre la Juve et Newcastle."
-      }
-    },
-    {
-      "term": "トルコ",
-      "countries": [
-        "JP"
-      ],
       "category": "world",
-      "news": "https://news.yahoo.co.jp/articles/3884239d54f33303a6d634114f049e30806392f4",
+      "news": "https://www1.wdr.de/nrw/dortmund/explosion-dortmund-nordstadt-pizzeria-100.html",
       "why": {
-        "ar": "أعلنت تركيا نقل أنظمة صواريخ S-400 الروسية إلى دولة ثالثة لتسهيل شراء طائرات F-35 الأمريكية.",
-        "en": "Turkey has announced the removal of its Russian-made S-400 missile systems to a third country to facilitate the purchase of U.S. F-35 fighter jets.",
-        "fr": "La Turquie a annoncé le transfert de ses systèmes de missiles russes S-400 vers un pays tiers pour faciliter l'achat de jets F-35 américains."
+        "ar": "ألحق انفجار أضراراً كبيرة بواجهة مطعم بيتزا في مدينة دورتموند الألمانية دون تسجيل إصابات بشرية.",
+        "en": "An explosion caused significant structural damage to a pizzeria in Dortmund, Germany, leaving no casualties.",
+        "fr": "Une explosion a provoqué d'importants dégâts matériels sur la façade d'une pizzeria à Dortmund sans faire de blessés."
       },
       "summary": {
-        "ar": "صرحت وزارة الدفاع التركية أن النقل هو خطوة لحل العقبات القانونية والسياسية مع الولايات المتحدة بشأن المشتريات العسكرية. ورغم تقارير سابقة أشارت إلى احتمال ذهاب الصواريخ لإندونيسيا، إلا أن المسؤولين هناك نفوا ذلك. وكانت تركيا قد استُبعدت من برنامج F-35 في عام 2019 بعد اقتناء النظام الروسي، الذي زعمت واشنطن أنه غير متوافق مع تقنيات الناتو. يُنظر إلى إبعاد صواريخ S-400 كتحول كبير في استراتيجية الدفاع التركية لاستعادة الوصول إلى التكنولوجيا الغربية المتقدمة. ومن المقرر عقد مؤتمر صحفي لتقديم تفاصيل حول الوجهة النهائية للمعدات.",
-        "en": "The Turkish Ministry of Defense stated that the transfer is a move to resolve legal and political obstacles with the United States regarding military procurement. While previous reports suggested the missiles might go to Indonesia, Indonesian officials have denied such plans. Turkey was removed from the F-35 program in 2019 after acquiring the Russian air defense system, which Washington claimed was incompatible with NATO technology. The removal of the S-400s is seen as a major shift in Turkey's defense strategy to regain access to advanced Western stealth technology. A formal press conference is scheduled to provide further details on the destination.",
-        "fr": "Le ministère turc de la Défense a déclaré que ce transfert vise à résoudre les obstacles juridiques et politiques avec les États-Unis concernant les achats militaires. Bien que des rapports suggéraient que les missiles iraient en Indonésie, Jakarta a démenti. La Turquie avait été exclue du programme F-35 en 2019 après l'acquisition du système russe, jugé incompatible avec la technologie de l'Otan par Washington. Le retrait des S-400 est considéré comme un changement majeur de stratégie pour regagner l'accès à la technologie furtive occidentale. Une conférence de presse détaillera la destination du matériel."
+        "ar": "وقع انفجار قوي في وقت مبكر من الصباح أمام مطعم بيتزا في المنطقة الشمالية بمدينة دورتموند الألمانية. وأسفر الانفجار عن تدمير زجاج واجهة المحل التجاري بالكامل وإلحاق أضرار جزئية بالسيارات المتوقفة في الموقع. وحضرت الشرطة وفرق الطوارئ فوراً للتحقيق واستدعاء مهندس إنشائي لمعاينة المبنى للتأكد من سلامته السكنية. وأكد المتحدث باسم الشرطة عدم وجود إصابات بشرية جراء الحادث، بينما تتواصل التحقيقات لتحديد طبيعة المادة المتفجرة المستخدمة.",
+        "en": "An explosion woke residents early in the morning in the Nordstadt district of Dortmund, Germany. Police arriving at the scene found destroyed windows at a local pizzeria and damage to several parked vehicles nearby. Authorities dispatched a structural engineer to assess the building, who confirmed that the structure remained safe for residents to occupy. No injuries were reported, and police confirmed that a pyrotechnic device exploded at the entrance. Criminal investigators have launched an inquiry to determine whether commercial fireworks or explosives were used.",
+        "fr": "Une forte explosion a secoué tôt le matin le quartier Nordstadt de la ville de Dortmund en Allemagne. Arrivés sur place, les policiers ont constaté la destruction complète des vitrines d'une pizzeria ainsi que des dégâts sur plusieurs voitures stationnées. Un expert en bâtiment a été dépêché pour s'assurer que la structure de l'immeuble ne présentait aucun danger pour les résidents. L'incident n'a fait aucun blessé et la police a confirmé la détonation d'un engin pyrotechnique à l'entrée. La police criminelle a ouvert une enquête pour déterminer la nature exacte de l'explosif utilisé."
       }
     },
     {
-      "term": "gta 6",
+      "term": "cyberattaque cadastre",
       "countries": [
-        "ES"
+        "FR"
       ],
       "category": "tech",
-      "news": "https://www.tmz.com/2026/12/28/rockstar-games-sued-by-actor-over-gta-vi/",
+      "news": "https://www.lefigaro.fr/secteur/high-tech/trente-cinq-millions-de-proprietaires-pourraient-avoir-ete-pirates-apres-la-cyberattaque-des-services-du-cadastre-20261229",
       "why": {
-        "ar": "رفع الممثل جورج أنتوني ريتشاردسون دعوى قضائية ضد شركة 'روكستار جيمز'، بدعوى استخدام صورته دون إذن لشخصية في لعبة Grand Theft Auto VI.",
-        "en": "Actor George Anthony Richardson has filed a lawsuit against Rockstar Games, alleging the unauthorized use of his likeness for a character in Grand Theft Auto VI.",
-        "fr": "L'acteur George Anthony Richardson a intenté un procès contre Rockstar Games, alléguant l'utilisation non autorisée de son image pour un personnage de GTA VI."
+        "ar": "كشفت تقارير عن تسريب بيانات 35 مليون مالك عقار في فرنسا إثر هجوم إلكتروني استهدف خدمات السجل العقاري.",
+        "en": "Reports revealed a cyberattack targeting the French land registry service may have compromised data belonging to 35 million property owners.",
+        "fr": "Une cyberattaque visant le cadastre français aurait compromis les données personnelles de 35 millions de propriétaires."
       },
       "summary": {
-        "ar": "يزعم ريتشاردسون أنه بينما تقاضى أجراً مقابل التمثيل الصوتي والتقاط الحركة، فإن شخصية 'Boobie' تحمل ملامح وجه وجسد تتجاوز الحقوق الممنوحة في عقده. تتهم الدعوى المرفوعة في نيويورك الشركة بخرق العقد والإثراء غير المشروع. وبحسب ما ورد، نفت روكستار استخدام صورته الجسدية، مؤكدة استخدام صوته فقط. حققت لعبة GTA VI بالفعل نجاحاً تاريخياً، حيث حصدت 3.79 مليار دولار في يوم مبيعاتها الأول. يسلط هذا النزاع القانوني الضوء على التوترات المستمرة بشأن حقوق الشخصية وإعادة الإنشاء الرقمي في صناعة الألعاب.",
-        "en": "Richardson claims that while he was paid for voice and motion capture work, the character 'Boobie' features facial and physical traits that exceed the rights granted in his contract. The lawsuit, filed in New York, accuses the gaming giant of breach of contract and unjust enrichment. Rockstar has reportedly denied using his physical likeness, stating only his voice was utilized for the project. GTA VI has already achieved historic success, reportedly earning $3.79 billion on its first day of sales. This legal dispute highlights ongoing tensions regarding personality rights and digital recreation in the high-stakes gaming industry.",
-        "fr": "Richardson affirme que bien qu'il ait été payé pour sa voix et la capture de mouvement, le personnage 'Boobie' présente des traits physiques qui dépassent les droits accordés par son contrat. La plainte déposée à New York accuse l'éditeur de rupture de contrat et d'enrichissement injustifié. Rockstar aurait nié avoir utilisé son apparence physique, affirmant que seule sa voix a été utilisée. GTA VI a déjà connu un succès historique, rapportant 3,79 milliards de dollars dès le premier jour de vente. Ce litige souligne les tensions sur les droits de la personnalité et la récréation numérique dans le jeu vidéo."
+        "ar": "أعلن موقع FrenchBreaches المتخصص في الأمن السيبراني أن هجوماً إلكترونياً استهدف خدمة الاستعلام عن السجل العقاري في فرنسا. وزعم الهكر الاستيلاء على 81 مليون سجل عقاري تتضمن معلومات 35 مليون شخص طبيعي و3.5 مليون شخص اعتباري. وأوضحت التقارير التقنية أن الأرقام قد تحتوي على تكرارات ولا تعني بالضرورة عدداً مساوياً من الأفراد المنفصلين. وتأتي هذه الواقعة بعد تقارير أخرى كشفت عن اختراق حسابات مستخدمين ومواقع رسمية أخرى.",
+        "en": "A major cyberattack targeting the online consultation system of the French land registry has reportedly exposed millions of personal records. According to data breach alert platform FrenchBreaches, a hacker claimed responsibility for stealing 81 million property registry entries. The leak includes approximately 35 million records linked to individual property owners and 3.5 million associated with corporate entities. Technical experts noted that the number of unique individuals affected might be lower due to potential duplicate identifiers. Authorities and cybersecurity specialists are assessing the full extent of the data breach.",
+        "fr": "Une cyberattaque d'envergure ayant visé le service de consultation du cadastre en France a entraîné le vol potentiel de données massives. Selon le site spécialisé FrenchBreaches, un pirate informatique revendique l'extraction de 81 millions d'enregistrements cadastraux. Ces données comprennent environ 35 millions d'identifiants associés à des personnes physiques et 3,5 millions à des personnes morales. Les experts précisent toutefois qu'un même individu peut posséder plusieurs identifiants, réduisant le nombre de victimes uniques. Cet incident survient dans un contexte de multiplication des cyberattaques visant des sites officiels."
+      }
+    },
+    {
+      "term": "épargne",
+      "countries": [
+        "FR"
+      ],
+      "category": "business",
+      "news": "https://www.editions-tissot.fr/actualite/droit-du-travail/epargne-salariale-vers-un-deblocage-exceptionnel-et-de-nouvelles-obligations-a-la-charge-de-lemployeur",
+      "why": {
+        "ar": "أصدرت الحكومة الفرنسية قانوناً يتيح للموظفين السحب الاستثنائي لمبالغ تصل إلى 7,500 يورو من مدخراتهم في الشركة.",
+        "en": "A new French law allows employees to make an exceptional early withdrawal of up to €7,500 from their employee savings plans.",
+        "fr": "Une nouvelle loi en France autorise le déblocage exceptionnel jusqu'à 7 500 euros de l'épargne salariale des employés."
+      },
+      "summary": {
+        "ar": "نُشر قانون جديد يتيح للموظفين في فرنسا إمكانية السحب المبكر والاستثنائي لمدخراتهم العمالية لحد أقصى يبلغ 7,500 يورو. ويسري هذا الإجراء لمدة عام كامل ويشمل الأموال المستثمرة في خطط المشاركة والأرباح المودعة قبل الأول من يناير 2027. ويستثني القانون الأموال المخصصة لخطط التقدير التقاعدي (PER) والاستثمارات في الشركات التضامنية. ويهدف هذا التشريع إلى تقديم الدعم المالي للعائلات ومواجهة الالتزامات المعيشية مع فرض التزامات إعلامية جديدة على أصحاب العمل.",
+        "en": "France published a new law allowing workers to request an exceptional early withdrawal of up to €7,500 from their employee savings accounts. Valid for one year, the measure applies to profit-sharing funds deposited into company savings plans prior to January 1, 2027. The law explicitly excludes funds invested in retirement savings plans (PER) and social utility enterprises. Employees must use the withdrawn funds for specific qualifying family or personal expenditure needs. Employers are also required to meet new disclosure and negotiation obligations under the updated legislation.",
+        "fr": "Une nouvelle loi publiée autorise les salariés en France à effectuer un déblocage anticipé exceptionnel de leur épargne salariale jusqu'à 7 500 euros. Valable pendant un an, ce dispositif concerne les sommes issues de la participation et de l'intéressement placées avant le 1er janvier 2027. Sont exclus de cette mesure les montants investis dans des plans d'épargne retraite (PER) et les entreprises solidaires. Les fonds récupérés doivent servir à financer des projets ou dépenses familiales spécifiques. La loi impose également de nouvelles obligations d'information et de négociation aux employeurs."
+      }
+    },
+    {
+      "term": "이정현 검사",
+      "countries": [
+        "KR"
+      ],
+      "category": "world",
+      "news": "https://www.donga.com/news/Politics/article/all/20261230/135293868/2",
+      "why": {
+        "ar": "تولى مرشح الادعاء العام إيجونغ هيون قيادة التحقيقات والمهام الجديدة في إدارة النيابة العامة بكوريا الجنوبية.",
+        "en": "South Korea's Prosecutor General nominee Lee Jeong-hyun assumed leadership to guide reform and legal processes.",
+        "fr": "Le candidat au poste de procureur général Lee Jeong-hyun a pris la tête des orientations judiciaires en Corée du Sud."
+      },
+      "summary": {
+        "ar": "تولى إيجونغ هيون مرشح منصب النائب العام الأول في حكومة الرئيس لي جاي ميونغ مهامه الجديدة في كوريا الجنوبية. وأكد إيجونغ هيون التزامه العمل وفقاً للقانون والمبادئ الصارمة وبما يتوافق مع تطلعات المواطنين. وتواجه القيادة الجديدة للنيابة العامة تحديات ملفات قضائية معقدة وقضايا محلية بارزة تشمل تحقيقات مع شركات كبرى ومواقف الأحزاب السياسية. وتطالب قوى سياسية ونقابية بالتعامل الحاسم والسريع مع القضايا المفتوحة.",
+        "en": "Lee Jeong-hyun, nominated as the first Prosecutor General under South Korea's President Lee Jae-myung, took on his leadership responsibilities. In his initial remarks, Lee emphasized his commitment to conducting investigations strictly in accordance with the law and public expectations. The incoming top prosecutor faces significant hurdles, including managing major corporate cases and navigating political demands from rival parties. Labor groups and political figures are calling for swift legal action and thorough investigations regarding ongoing high-profile controversies.",
+        "fr": "Nommé premier procureur général sous le gouvernement du président Lee Jae-myung en Corée du Sud, Lee Jeong-hyun a pris ses fonctions. Il a affirmé sa volonté de conduire les actions de la justice dans le respect strict de la loi et des principes républicains. Le nouveau chef du ministère public doit faire face à des dossiers complexes impliquant de grandes entreprises et des affaires politiques sensibles. Diverses organisations politiques et syndicales appellent à des poursuites fermes et rapides dans les enquêtes en cours."
       }
     }
   ]
