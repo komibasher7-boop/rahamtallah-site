@@ -1,6 +1,44 @@
 {
-  "updated": "2026-12-30T15:01:39.174Z",
+  "updated": "2026-12-30T15:20:41.032Z",
   "items": [
+    {
+      "term": "amad diallo",
+      "countries": [
+        "GB",
+        "NG"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.co.uk/sport/football/articles/cqzrrl5lxvlgo",
+      "why": {
+        "ar": "فتح نادي مانشستر يونايتد الباب أمام رحيل مهاجمه الإيفواري أماد ديالو في الانتقالات الشتوية المقبلة لدعم صفوف المدرب ماوريسيو بوكيتينو.",
+        "en": "Manchester United is open to selling winger Amad Diallo in January if it helps fund squad reinforcements for manager Mauricio Pochettino.",
+        "fr": "Manchester United est ouvert à un départ de l'ailier Amad Diallo en janvier si cela permet de renforcer l'effectif de Mauricio Pochettino."
+      },
+      "summary": {
+        "ar": "يستعد نادي مانشستر يونايتد الإنجليزي لدراسة عروض لبيع مهاجمه الإيفواري أماد ديالو خلال فترة الانتقالات الشتوية في شهر يناير المقبل. وتأتي هذه الخطوة في إطار سعي النادي لتوفير موارد ودعم المدرب ماوريسيو بوكيتينو لتعزيز مراكز حاسمة تشمل خط الدفاع والهجوم. وشارك ديالو البالغ من العمر 24 عاماً بشكل محدود في المباريات الأخيرة تحت قيادة بوكيتينو بعد تراجع مستواه منذ بطولة كأس أمم إفريقيا الماضية. ورغم ارتباطه بعقد ممتد حتى عام 2030، يفضل النادي البيع النهائي أو الإعارة مع خيار الشراء بدلاً من الإعارة العادية.",
+        "en": "Manchester United is reportedly open to the departure of Ivorian winger Amad Diallo during the upcoming January transfer window. The potential exit aims to create financial and squad space to bolster manager Mauricio Pochettino's squad, with central defence and the striker position identified as key priorities. Diallo has seen limited playing time under Pochettino in recent weeks following a dip in form since the Africa Cup of Nations. Although his contract runs until 2030, United would likely favor a permanent transfer or a loan with an obligation to buy rather than a standard loan.",
+        "fr": "Manchester United est ouvert à l'idée de laisser partir son ailier ivoirien Amad Diallo lors du mercato de janvier. Cette décision vise à libérer des opportunités pour renforcer l'effectif de l'entraîneur Mauricio Pochettino, notamment en défense centrale et en attaque. Le joueur de 24 ans a bénéficié d'un temps de jeu très limité lors des derniers matchs après une baisse de forme observée depuis la Coupe d'Afrique des nations. Bien que lié au club jusqu'en 2030, un transfert sec ou un prêt avec option d'achat serait privilégié par la direction mancunienne."
+      }
+    },
+    {
+      "term": "شباب الأهلي ضد كلباء",
+      "countries": [
+        "EG",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.albayan.ae/sports/uae-stadiums/adnoc-pro-league/1575029",
+      "why": {
+        "ar": "حقق نادي شباب الأهلي فوزاً مستحقاً على نظيره كلباء بثنائية نظيفة في دوري أدنوك للمحترفين ليوسع فارق الصدارة.",
+        "en": "Shabab Al Ahli defeated Kalba 2-0 in the UAE Pro League to extend their lead at the top of the standings.",
+        "fr": "Shabab Al Ahli s'est imposé 2-0 face à Kalba en championnat des Émirats arabes unis pour conforter sa place de leader."
+      },
+      "summary": {
+        "ar": "استضاف نادي شباب الأهلي نظيره كلباء على استاد راشد في المباراة المؤجلة من الجولة السابعة لدوري أدنوك للمحترفين لكرة القدم. ونجح شباب الأهلي في تحقيق الفوز بهدفين نظيفين حملا توقيع كارتابيا وإيغور، ليعوض خسارته السابقة أمام الوحدة. وبهذا الانتصار الثمين، وسع الفريق الفارق في صدارة جدول الترتيب إلى 11 نقطة. وفي المقابل، ظل نادي كلباء في المركز التاسع برصيد 12 نقطة، ساعياً لتفادي مناطق الهبوط في الجولات القادمة.",
+        "en": "Shabab Al Ahli hosted Kalba at Rashid Stadium in a rescheduled match from the seventh round of the ADNOC Pro League. Shabab Al Ahli secured a 2-0 victory thanks to goals from Cartabia and Igor, successfully bouncing back from their previous defeat against Al Wahda. The win allowed the league leaders to extend their advantage at the top of the standings to 11 points. Meanwhile, Kalba remained in ninth place with 12 points as they continue their efforts to distance themselves from the relegation zone.",
+        "fr": "Shabab Al Ahli a accueilli Kalba au stade Rashid lors d'un match en retard de la septième journée du championnat professionnel ADNOC. Shabab Al Ahli l'a emporté sur le score de 2-0 grâce à des buts de Cartabia et Igor, se rachetant ainsi de sa défaite précédente face à Al Wahda. Ce succès permet au leader de creuser l'écart en tête du classement pour porter son avance à 11 points. De son côté, Kalba demeure à la neuvième place avec 12 points, cherchant à s'éloigner de la zone de relégation."
+      }
+    },
     {
       "term": "s-400 missile system",
       "countries": [
@@ -10,89 +48,70 @@
       "category": "world",
       "news": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country",
       "why": {
-        "ar": "أعلنت وزارة الدفاع التركية مغادرة منظومات الدفاع الجوي الروسية الصنع من طراز \"إس-400\" أراضيها لتسوية الخلاف مع الولايات المتحدة بشأن مقاتلات \"إف-35\".",
-        "en": "Turkey's Defence Ministry announced that its Russian-made S-400 air defence systems have departed the country in an effort to resolve a dispute with the United States over F-35 fighter jets.",
-        "fr": "Le ministère turc de la Défense a annoncé que ses systèmes de défense antiaérienne S-400 de fabrication russe avaient quitté le pays afin de lever l'obstacle à l'achat d'avions de chasse F-35 américains."
+        "ar": "أعلنت وزارة الدفاع التركية خروج منظومات الدفاع الجوي الروسية S-400 من البلاد في خطوة لإزالة العقبات أمام صفقة مقاتلات F-35.",
+        "en": "Turkey announced that its Russian-made S-400 missile defense systems have been removed from the country in a bid to clear hurdles for F-35 fighter jets.",
+        "fr": "La Turquie a annoncé que ses systèmes de défense antimissile S-400 de fabrication russe avaient quitté le pays afin de lever les obstacles à l'achat de chasseurs F-35."
       },
       "summary": {
-        "ar": "أكدت وزارة الدفاع التركية أن منظومات الدفاع الجوي الروسية الصنع \"إس-400\" قد غادرت أراضي البلاد بشكل رسمي. وأرسلت أنقرة رسالة رسمية بهذا الشأن إلى وزير الدفاع الأمريكي لإزالة العقبة الرئيسية أمام شراء مقاتلات \"إف-35\". وكان شراء تركيا لهذه المنظومات في عام 2019 قد تسبب في فرض عقوبات أمريكية عليها واستبعادها من برنامج مقاتلات \"إف-35\". واشترط الكونغرس الأمريكي حظر بيع المقاتلات لأنقرة طالما بقيت المنظومات الروسية بحوزتها. وتأتي هذه الخطوة بعد محادثات أجرتها تركيا لبحث إمكانية نقل المنظومات إلى دول أخرى.",
-        "en": "Turkey's Defence Ministry confirmed that its Russian-made S-400 long-range air defence missile systems have left the country. Ankara sent an official letter regarding the departure to the US Secretary of Defense to remove a major obstacle to purchasing F-35 stealth fighter jets. The acquisition of the S-400 systems in 2019 triggered US sanctions against Turkey and led to its removal from the F-35 programme. US legislation had prohibited any sales of F-35 jets to Ankara while it remained in possession of the Russian defence hardware. The move follows discussions regarding potential alternative destinations for the missile defence equipment.",
-        "fr": "Le ministère turc de la Défense a confirmé que les systèmes de défense antiaérienne à longue portée S-400 d'origine russe ont quitté le territoire national. Ankara a transmis une lettre officielle au secrétaire américain à la Défense pour régler ce différend et pouvoir acquérir des avions de chasse F-35. L'achat de ces équipements en 2019 avait provoqué des sanctions américaines et l'exclusion de la Turquie du programme F-35. La législation américaine interdisait toute vente d'appareils F-35 à la Turquie tant qu'elle possédait ces systèmes de missile. Cette démarche fait suite à des discussions concernant le transfert de ces équipements vers d'autres pays."
+        "ar": "أعلنت وزارة الدفاع التركية رسمياً عن خروج منظومات الدفاع الجوي الصاروخي بعيدة المدى روسية الصنع من طراز S-400 من الأراضي التركية. وأكدت الوزارة إرسال رسالة رسمية بهذا الشأن من وزير الدفاع إلى وزير الدفاع الأمريكي. وكان امتلاك هذه المنظومات قد تسبب في فرض عقوبات أمريكية على تركيا العضو في حלט الناتو واستبعادها من برنامج مقاتلات الشبح F-35 عام 2019 بسبب مخاوف أمنية أمريكية. وتسعى أنقرة من خلال هذه الخطوة إلى تطبيع العلاقات العسكرية مع واشنطن وإحياء خطط شراء المقاتلات المذكورة.",
+        "en": "The Turkish Defense Ministry announced that the Russian-made S-400 long-range air and missile defense systems have officially departed the country. The ministry confirmed that a formal letter regarding the removal has been sent by the defense minister to the US Secretary of Defense. Turkey's 2019 acquisition of the systems previously led to US sanctions and its removal from the F-35 stealth fighter program over security concerns. Ankara aims through this move to clear key hurdles for acquiring F-35 aircraft from the United States.",
+        "fr": "Le ministère turc de la Défense a annoncé le départ du pays des systèmes de défense aérienne et antimissile S-400 de fabrication russe. Un courrier officiel concernant cette décision a été transmis par le ministre turc à son homologue américain. L'acquisition de ces équipements en 2019 avait entraîné des sanctions de Washington et l'exclusion de la Turquie du programme des chasseurs F-35 en raison de risques pour la sécurité des aéronefs américains. Par cette mesure, Ankara cherche à lever les obstacles majeurs à l'achat de ces avions de combat."
       }
     },
     {
-      "term": "مضيق هرمز",
+      "term": "lindsay clancy",
       "countries": [
-        "MA",
-        "IQ"
+        "GB",
+        "CA"
       ],
       "category": "world",
-      "news": "https://www.aljazeera.net/news/liveblog/2026/12/30/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF-%D8%A8%D8%AD%D8%B1%D9%8A-%D9%81%D9%8A-%D9%87%D8%B1%D9%85%D8%B2-%D9%88%D8%B7%D9%87%D8%B1%D8%A7%D9%86",
+      "news": "https://abcnews.com/US/prosecutors-lindsay-clancy-trial-ban-livestreaming-limit-pink/story?id=139160817",
       "why": {
-        "ar": "تعرضت ناقلة نفط لإصابة بمقذوف في مضيق هرمز وسط اضطرابات واسعة أدت إلى تراجع حاد في إمدادات الطاقة العالمية.",
-        "en": "An oil tanker was struck by a projectile in the Strait of Hormuz amid severe maritime disruptions that impacted global energy supplies.",
-        "fr": "Un pétrolier a été touché par un projectile dans le détroit d'Ormuz sur fond de perturbations majeures affectant les approvisionnements énergétiques mondiaux."
+        "ar": "طالب الادعاء في قضية ليندسي كلانسي حظر البث المباشر وتقييد ارتداء الملابس الوردي في المحكمة خلال إعادة المحاكمة المقررة في مارس.",
+        "en": "Prosecutors in the Lindsay Clancy trial are requesting a ban on livestreaming and restrictions on wearing pink clothing during the upcoming retrial.",
+        "fr": "Le procureur au procès de Lindsay Clancy demande l'interdiction de la retransmission en direct et des restrictions vestimentaires pour le nouveau procès en mars."
       },
       "summary": {
-        "ar": "أعلنت هيئة عمليات التجارة البحرية البريطانية تلقي بلاغ عن إصابة ناقلة نفط بمقذوف أثناء عبورها مضيق هرمز. وتستمر التطورات الميدانية في المنطقة بعد مرور عدة أشهر على اندلاع المواجهات وتوقيع مذكرة التفاهم الإيرانية الأمريكية. وتسببت الاضطرابات الملاحية في مضيق هرمز بقطع إمدادات طاقة ضخمة تقدر بنحو 2.8 مليار برميل من النفط و60 مليار متر مكعب من الغاز. وأكد أمين مجلس الأمن القومي الإيراني محسن رضائي موقف بلاده في ظل التوترات المتصاعدة. وتعد هذه الأزمة واحدة من أكبر الصدمات التي تعرضت لها إمدادات الطاقة البحرية العالمية.",
-        "en": "The United Kingdom Maritime Trade Operations reported that an oil tanker was struck by a projectile while navigating the Strait of Hormuz. The incident comes amid ongoing regional tensions and conflict involving the United States and Iran. Maritime disruptions in the strategic waterway have severely curtailed energy movement worldwide. Approximately 2.8 billion barrels of oil and 60 billion cubic metres of gas have been lost to global markets due to interrupted navigation. Iranian National Security Council Secretary Mohsen Rezaei commented on the situation as military and trade impacts continue.",
-        "fr": "L'agence britannique de sécurité maritime (UKMTO) a annoncé qu'un pétrolier avait été touché par un projectile lors de son passage dans le détroit d'Ormuz. Cet incident s'inscrit dans un contexte de vives tensions régionales et d'affrontements navals. Les perturbations répétées de la navigation dans ce canal stratégique ont lourdement affecté les marchés énergétiques. Environ 2,8 milliards de barils de pétrole et 60 milliards de mètres cubes de gaz ont été bloqués sur le marché mondial. Le secrétaire du Conseil suprême de sécurité nationale iranien, Mohsen Rezaei, s'est exprimé sur ces récents événements."
+        "ar": "تقدم الادعاء بمجموعة من الطلبات الجديدة إلى القاضي المشرف على قضية ليندسي كلانسي قبل موعد إعادة المحاكمة المقرر في شهر مارس المقبل. وتتعلق القضية باتهام كلانسي بقتل أطفالها الثلاثة، حيث طالب الادعاء بعزل هيئة المحكمة وحظر كاميرات التصوير المباشر داخل قاعة المحكمة. كما شملت الطلبات منع أفراد الجمهور من ارتداء ملابس وردية اللون تعبيراً عن الدعم للمتهمة ضمن مجال رؤية المحلفين. وتهدف هذه الإجراءات إلى منع تحويل المحاكمة الجنائية إلى برنامج تلفزيون واقعي وحماية نزاهة سير العدالة.",
+        "en": "Prosecutors in the case of Lindsay Clancy have filed motions ahead of her scheduled March retrial over the deaths of her three children. The requests include sequestering the jury, banning video cameras from the courtroom, and prohibiting members of the public from wearing pink clothing in support of the defendant within the jury's view. Prosecutors argued these measures are necessary to prevent the trial from turning into a reality television show and to ensure judicial integrity. Additional requests involve boosting courthouse security and barring supportive apparel.",
+        "fr": "Le parquet en charge du procès de Lindsay Clancy a déposé de nouvelles requêtes en vue du nouveau procès prévu en mars concernant la mort de ses trois enfants. Les procureurs demandent au juge d'isoler le jury, d'interdire les caméras de télévision dans la salle d'audience et d'interdire au public de porter des vêtements de couleur rose en soutien à l'accusée à la vue des jurés. Ces mesures visent à éviter que la procédure judiciaire ne se transforme en émission de téléréalité et à garantir l'équité du procès."
       }
     },
     {
-      "term": "diogenes santos",
+      "term": "ركلة جزاء",
       "countries": [
-        "NG",
-        "AU"
+        "EG",
+        "MA"
       ],
       "category": "sports",
-      "news": "https://ge.globo.com/sp/santos-e-regiao/futebol/times/santos/noticia/2026/12/30/diogenes-mae-filho-e-baba-quem-sao-as-quatro-vitimas-de-acidente-de-lancha-em-buzios.ghtml",
+      "news": "https://www.skynewsarabia.com/sport/1914677-%D9%84%D8%A7%D8%B9%D8%A8-%D9%8A%D8%B3%D8%AF%D8%AF-%D8%B1%D9%83%D9%84%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A1-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D8%A7%D9%84%D9%83%D8%A7%D8%A8%D8%AA%D9%86-%D9%85%D8%A7%D8%AC%D8%AF",
       "why": {
-        "ar": "لقي حارس مرمى نادي سانتوس البرازيلي ديوجينيس بنيسيوس ووالدته وطفله وجليسته حتفهم في حادث غرق لنج في ريو دي جانيرو.",
-        "en": "Santos FC goalkeeper Diógenes Vinicius, his mother, his 11-month-old son, and a nanny died after being thrown into the sea during a boat accident in Búzios, Brazil.",
-        "fr": "Le gardien de but du Santos FC, Diógenes Vinicius, sa mère, son fils de 11 mois et une nourrice sont décédés dans un accident de bateau à Búzios, au Brésil."
+        "ar": "أثار لاعب وسط في كينيا موجة واسعة من السخرية بعد تنفيذه ركلة جزاء بطريقة فريدة استغرقت 20 ثانية من مسافة 45 متراً.",
+        "en": "A football player in Kenya went viral after taking a penalty kick by running from the halfway line over a distance of 45 meters.",
+        "fr": "Un footballeur au Kenya a fait le buzz en tirant un penalty après une course d'élan de 45 mètres depuis la ligne médiane."
       },
       "summary": {
-        "ar": "عثرت فرق الإنقاذ في البرازيل على جثة حارس مرمى نادي سانتوس ديوجينيس بنيسيوس البالغ من العمر 25 عاماً في خليج بوزيوس. ووقع الحادث أثناء جولة ترفيهية عندما ضربت أمواج قوية قاربين، مما أدى إلى سقوط الراكبين في البحر. وتسبب الحادث في وفاة والدة الحارس وابنه البالغ من العمر 11 شهراً وجليسة الأطفال. وقامت الشرطة المدنية في ريو دي جانيرو باحتجاز قائد اللنج للتحقيق معه بتهمة الإهمال. وأعلن نادي سانتوس لكرة القدم الحداد الرسمي حزناً على وفاة لاعبه وأفراد أسرته.",
-        "en": "Brazilian rescue workers recovered the body of 25-year-old Santos FC goalkeeper Diógenes Vinicius following a boating accident off Armação de Búzios in Rio de Janeiro state. High waves battered two speedboats, throwing several passengers into the ocean. The crash also claimed the lives of Diógenes's mother, his 11-month-old son, and the child's nanny. Local police arrested the boat driver on suspicion of negligence as investigations began. Santos FC issued a statement expressing profound grief and declared an official period of mourning.",
-        "fr": "Les secouristes brésiliens ont retrouvé le corps de Diógenes Vinicius, gardien de but de 25 ans du Santos FC, après un accident de bateau à Armação de Búzios. De fortes vagues ont frappé deux embarcations, projetant les passagers à la mer. Le drame a également coûté la vie à la mère du joueur, à son fils âgé de 11 mois et à leur nourrice. La police civile de Rio de Janeiro a arrêté le pilote du bateau pour soupçon de négligence. Le club du Santos FC a exprimé sa profonde tristesse et a décrété un deuil officiel."
+        "ar": "أثار لاعب وسط فريق «آثي ريفر أول ستارز» الكيني موجة واسعة من التفاعل والتعليقات الساخرة على منصات التواصل الاجتماعي. وقام اللاعب موكا يوجين بتنفيذ ركلة جزاء حاسمة خلال نهائي كأس الحاكم بطريقة غير مألوفة، حيث انطلق من خط منتصف الملعب قاطعاً مسافة نحو 45 مترا. واستغرق اللاعب قرابة 20 ثانية في الركض قبل تسديد الكرة بنجاح في الشباك، مساهماً في تتويج فريقه باللقب بركلات الترجيح. وشبه الجماهير هذه الطريقة الفريدة باللقطات الشهيرة في مسلسل الكرتون «الكابتن ماجد»، بينما أكدت القوانين خلو اللوائح من تحديد أقصى مسافة للاقتراب من الكرة.",
+        "en": "A Kenyan midfielder went viral on social media after executing an unusual penalty kick during the Governor's Cup final. Playing for Athi River All Stars, player Moka Eugene chose to start his run-up from the halfway line rather than the edge of the penalty box. Eugene covered a distance of approximately 45 meters, taking nearly 20 seconds before successfully scoring to help his team win the title in a penalty shootout. The eccentric routine drew widespread comparisons to classic football anime series, while officials noted that rules do not specify a maximum distance for a penalty run-up.",
+        "fr": "Un milieu de terrain kényan a fait le buzz sur les réseaux sociaux en tirant un penalty de manière insolite lors de la finale de la Coupe du gouverneur. Le joueur d'Athi River All Stars a choisi de s'élancer depuis la ligne médiane, parcourant environ 45 mètres pendant près de 20 secondes avant de marquer et de contribuer à la victoire de son équipe aux tirs au but. Cette longue course a immédiatement rappelé aux supporters les scènes de la série animée « Olive et Tom », les règlements n'imposant aucune limite de distance pour l'élan d'un penalty."
       }
     },
     {
-      "term": "طهران",
+      "term": "polizei",
       "countries": [
-        "SA",
-        "IQ"
+        "DE"
       ],
       "category": "world",
-      "news": "https://www.alarabiya.net/iran/2026/12/30/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%A7%D9%8A%D8%B1%D8%A7%D9%86%D9%8A-%D8%B1%D8%B3%D9%85%D9%8A-%D9%8A%D8%AA%D9%87%D9%85-%D8%A7%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D8%A7%D9%84%D9%88%D9%82%D9%88%D9%81-%D9%88%D8%B1%D8%A7%D8%A1-%D8%A7%D8%BA%D8%AA%D9%8A%D8%A7%D9%84-%D8%B9%D8%A7%D9%84%D9%85-%D9%82%D8%B1%D8%A8-%D8%B7%D9%87%D8%B1%D8%A7%D9%86-",
+      "news": "https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58",
       "why": {
-        "ar": "اتهمت وسائل إعلام إيرانية رسمية إسرائيل بالوقوف وراء اغتيال العالم الإيراني علي أصغر أبهري بالقرب من طهران.",
-        "en": "Iranian official media accused Israel of carrying out the assassination of scientist Ali Asghar Abhari near Tehran.",
-        "fr": "Les médias officiels iraniens ont accusé Israël d'être responsable de l'assassinat du scientifique Ali Asghar Abhari près de Téhéran."
+        "ar": "ضبطت الشرطة الألمانية في دورتموند أكثر من 81 ألف قطعة ألعاب نارية و2 طن من المواد المفرقعة بحوزة شاب يبلغ من العمر 18 عاماً.",
+        "en": "German police in Dortmund seized over 81,000 fireworks and more than two tons of explosive materials from an 18-year-old.",
+        "fr": "La police allemande à Dortmund a saisi plus de 81 000 feux d'artifice et plus de deux tonnes de matériel explosif chez un jeune de 18 ans."
       },
       "summary": {
-        "ar": "اتهمت وسائل إعلام رسمية في إيران إسرائيل بالتورط في اغتيال العالم الإيراني علي أصغر أبهري. ووقع الحادث بالقرب من العاصمة طهران في العشرين من ديسمبر الجاري. وتأتي هذه الاتهامات في ظل تصاعد حدة التوترات الأمنية والعسكرية في المنطقة بين الطرفين. ولم تصدر السلطات الإسرائيلية تعليقاً فورياً على الاتهامات الموجهة إليها بشأن العملية. وتواصل الأجهزة الأمنية الإيرانية تحقيقاتها لمعرفة تفاصيل ملابسات الاغتيال.",
-        "en": "Iranian state media accused Israel of being responsible for the assassination of scientist Ali Asghar Abhari near Tehran. The targeted killing reportedly took place on December 20 in the vicinity of the Iranian capital. The allegations come against the backdrop of heightened security and military tensions across the region. Israeli authorities did not immediately issue any public statement regarding the accusations. Iranian law enforcement and security services are continuing their investigation into the circumstances of the incident.",
-        "fr": "Les médias d'État iraniens ont accusé Israël d'être à l'origine de l'assassinat du scientifique Ali Asghar Abhari près de Téhéran. L'opération s'est déroulée le 20 décembre aux abords de la capitale iranienne. Ces accusations interviennent dans un contexte de fortes tensions militaires et sécuritaires dans toute la région. Les autorités israéliennes n'ont pas fait de commentaire immédiat concernant ces accusations. Les services de sécurité iraniens poursuivent leur enquête sur les circonstances exactes de cet événement."
-      }
-    },
-    {
-      "term": "silvinei vasques",
-      "countries": [
-        "BR"
-      ],
-      "category": "world",
-      "news": "https://g1.globo.com/politica/noticia/2026/12/30/governo-cassa-aposentadoria-de-r-23-mil-de-silvinei-vasques-ex-diretor-da-prf-condenado-pelo-stf.ghtml",
-      "why": {
-        "ar": "ألغت الحكومة الفيدرالية البرازيلية التقاعد المخصص للمدير العام السابق للشرطة الاتحادية للطرق سيلفيني فاسكيز بناءً على قرار قضائي.",
-        "en": "The Brazilian government revoked the 23,000-real monthly pension of former Federal Highway Police director Silvinei Vasques following a Supreme Court ruling.",
-        "fr": "Le gouvernement fédéral brésilien a annulé la retraite de l'ancien directeur de la police routière fédérale Silvinei Vasques sur décision de la Cour suprême."
-      },
-      "summary": {
-        "ar": "نشرت الحكومة الفيدرالية البرازيلية في الجريدة الرسمية قراراً يقضي بإلغاء التقاعد المخصص للمدير العام السابق للشرطة الاتحادية للطرق سيلفيني فاسكيز. وصدر هذا الإجراء تنفيذاً لأمر قضائي أصدره ألكسندر دي مورايس القاضي في المحكمة الاتحادية العليا. وكان فاسكيز قد أحيل على التقاعد براتب كامل قدره 23 ألف ريال برازيلي في ديسمبر 2022 في نهاية عهد الرئيس السابق خاير بولسونارو. وتأتي هذه التطورات بعد صدور حكم من المحكمة الاتحادية العليا يقضي بفقدانه الوظيفة العامة. وتم توقيع القرار الإداري من قبل وزير الأمن العام بالإنابة ويلينغتون سيزار ليما إي سيلفا.",
-        "en": "The Brazilian federal government published a decree revoking the monthly pension of Silvinei Vasques, former director-general of the Federal Highway Police under Jair Bolsonaro. The administrative measure complies with an order issued by Supreme Federal Court Minister Alexandre de Moraes. Vasques had originally retired with full pay amounting to 23,000 reais per month in December 2022. The decision enforces a ruling from the Supreme Federal Court imposing the loss of public office on the former official. The order was formally signed by acting Public Security Minister Wellington César Lima e Silva.",
-        "fr": "Le gouvernement fédéral brésilien a publié au Journal officiel un arrêté annulant la pension de retraite de Silvinei Vasques, ancien directeur général de la police routière fédérale sous Jair Bolsonaro. Cette décision applique une ordonnance émise par le juge Alexandre de Moraes de la Cour suprême fédérale. M. Vasques avait pris sa retraite avec un salaire mensuel intégral de 23 000 reais en décembre 2022. Le décret concrétise la sanction de perte de la fonction publique prononcée à son encontre par la justice. Le texte a été signé par le ministre par intérim de la Sécurité publique, Wellington César Lima e Silva."
+        "ar": "عثرت قوات الشرطة والادعاء العام في مدينة دورتموند الألمانية على كميات ضخمة من الألعاب النارية غير القانونية. وجاء ذلك قبل احتفالات رأس السنة الجديدة، حيث دهمت الشرطة قبو منزل عائلي وضبطت أكثر من 81 ألف صاروخ ومفرقعة يبلغ وزنها الإجمالي أكثر من طنين. وكانت التحقيقات قد بدأت إثر مراقبة شاب يبلغ من العمر 18 عاماً يقوم بتحميل مفرقعات محظورة من طراز F4 في سيارة من أمام المنزل. وقد ألقت الشرطة القبض على الشاب مؤقتاً قبل إطلاق سراحه لعدم توفر أسباب التوقيف الاحتياطي، في حين تتواصل الإجراءات القانونية ضده.",
+        "en": "German police and prosecutors in Dortmund seized a massive cache of illegal fireworks stored in the basement of a residential building just days before New Year's Eve. Authorities discovered more than 81,000 firecrackers and rockets with a total weight exceeding two tons, including prohibited category F4 pyrotechnics. Investigators initially flagged the 18-year-old suspect after observing individuals loading fireworks from the property into a car. The teenager was temporarily detained and later released pending further criminal proceedings.",
+        "fr": "La police et le parquet de Dortmund, en Allemagne, ont saisi une quantité considérable de feux d'artifice illégaux dans la cave d'une maison d'habitation à l'approche du Nouvel An. Les forces de l'ordre ont dénombré plus de 81 000 pétards et fusées représentant un poids total supérieur à deux tonnes, incluant des articles pyrotechniques de catégorie F4 strictement interdits aux particuliers. L'enquête a débuté après que des agents ont surpris des personnes en train de charger des engins pyrotechniques dans un véhicule. Le suspect de 18 ans a été interpellé puis remis en liberté dans l'attente de poursuites."
       }
     },
     {
@@ -103,212 +122,32 @@
       "category": "culture",
       "news": "https://www.abc.net.au/news/2026-12-30/new-years-eve-explainer-national-fireworks-transport/107506932",
       "why": {
-        "ar": "تستعد المدن الأسترالية لاستقبال رأس السنة الجديدة عبر تنظيم عروض ألعاب نارية وفاليات مجتمعية واسعة في ميناء سيدني ومختلف الولايات.",
-        "en": "Australian capital cities prepared for New Year's Eve celebrations featuring community events and major fireworks displays over Sydney Harbour.",
-        "fr": "Les grandes villes australiennes ont préparé les célébrations du Réveillon du Nouvel An avec des spectacles de feux d'artifice à Sydney et dans tout le pays."
+        "ar": "تستعد المدن الأسترالية لاستقبال العام الجديد بفعاليات جماهيرية وعروض ضخمة للألعاب النارية تجتذب ملايين المحتفلين.",
+        "en": "Australian cities are preparing to welcome the New Year with major community events and massive fireworks displays expected to draw millions.",
+        "fr": "Les villes australiennes se préparent à célébrer le Nouvel An avec des rassemblements et des feux d'artifice majeurs qui attireront des millions de personnes."
       },
       "summary": {
-        "ar": "تنظم المدن الرئيسية في أستراليا احتفالات واسعة لاستقبال العام الجديد من خلال عروض الألعاب النارية والأنشطة العائلية. وتشهد مدينة سيدني عرضاً للألعاب النارية في الساعة التاسعة مساءً يليها العرض الرئيسي الذي يستمر 12 دقيقة عند منتصف الليل فوق جسر الميناء ودار الأوبرا. ووفرت السلطات المحلية مناطق مشاهدة مجانية وأخرى بتذاكر حول شواطئ الميناء لخدمة آلاف الزوار. كما خصصت هيئات النقل خدمات قطارات إضافية تبدأ من بعد الظهر وتستمر حتى يوم رأس السنة. وإلى جانب سيدني، تنظم مختلف الولايات الأسترالية فعاليات ترفيهية ومهرجانات موسيقية احتفالاً بالمناسبة.",
-        "en": "Australian capital cities are preparing to welcome the New Year with extensive community events, family entertainment, and fireworks. Sydney's harbour will feature a 9pm Calling Country display before a 12-minute midnight show illuminating the Harbour Bridge and Opera House. Local authorities established a mix of free and ticketed vantage points across foreshore reserves to accommodate huge crowds. Transport agencies announced additional train services running from mid-afternoon through to New Year's Day. Major road closures in Sydney's central business district and surrounding areas will begin early to manage event traffic.",
-        "fr": "Les grandes métropoles d'Australie s'apprêtent à célébrer le Nouvel An avec de nombreux événements communautaires et des feux d'artifice. À Sydney, un premier spectacle aura lieu à 21 heures avant le feu d'artifice principal de 12 minutes tiré à minuit au-dessus du Harbour Bridge et de l'Opéra. Les autorités de la ville ont aménagé plusieurs points de vue gratuits et payants le long de la baie. Des transports ferroviaires supplémentaires seront mis en service tout au long de la nuit jusqu'au premier janvier. Des fermetures de routes majeures ont été planifiées dans le centre-ville pour assurer la sécurité des spectateurs."
+        "ar": "تستعد المدن الأسترالية المختلفة لاستقبال نهاية العام وعروض الألعاب النارية التقليدية التي توفر ترفيه فعليات عائلية واحتفالات مجتمعية. وتتوقع مدينة سيدني وحدها حشد نحو 1.1 مليون محتفل حول الميناء لمتابعة العروض الضخمة المضيئة فوق جسر الميناء دار الأوبرا. وتشمل الفعاليات عرض \"دعوة البلد\" في تمام الساعة التاسعة مساءً يليه العرض الرئيسي عند منتصف الليل. وتوفر السلطات المحلية مواقع مشاهدة مجانية وأخرى بتذاكر مدفوعة، إلى جانب تشغيل خدمات قطارات إضافية وإغلاق شوارع رئيسية لتنظيم حركة الحشود الكبيرة.",
+        "en": "Cities across Australia are gearing up for New Year's Eve celebrations featuring family entertainment, community events, and iconic fireworks displays. Sydney expects around 1.1 million revellers to pack the harbor foreshore to witness the illuminated displays over the Sydney Harbour Bridge and the Opera House. Festivities will include an early 'Calling Country' fireworks show at 9 PM followed by the main midnight spectacle. Local councils have arranged a mix of free and ticketed viewing areas, alongside enhanced public transport services and central business district road closures to manage the crowds.",
+        "fr": "Les grandes villes australiennes se préparent à fêter le Nouvel An à travers des événements communautaires et des spectacles pyrotechniques d'envergure. À Sydney, environ 1,1 million de participants sont attendus autour de la baie pour assister aux illuminations au-dessus du Harbour Bridge et de l'Opéra. Le programme prévoit un premier feu d'artifice à 21 heures avant le grand spectacle de minuit. Les autorités locales ont organisé des zones d'observation gratuites et payantes, renforcé les transports en commun et prévu des fermetures de routes pour assurer la sécurité des spectateurs."
       }
     },
     {
-      "term": "பொங்கல்",
-      "countries": [
-        "IN"
-      ],
-      "category": "business",
-      "news": "https://www.polimernews.com/justnownews/rs-1000-cash-along-with-pongal-gift-hamper-announced-by-chief-minister-vijay-12964982",
-      "why": {
-        "ar": "أعلن رئيس وزراء ولاية تاميل نادو الهندية فيجاي تقديم حزمة هدايا عيد البونغال ومبلغ 1000 روبية نقدية لأكثر من 22 مليون أسرة.",
-        "en": "Tamil Nadu Chief Minister Vijay announced a Pongal gift package along with 1,000 rupees in cash for over 22.6 million eligible family cardholders.",
-        "fr": "Le ministre en chef du Tamil Nadu, Vijay, a annoncé un coffret de cadeaux pour la fête de Pongal accompagné de 1 000 roupies pour plus de 22,6 millions de foyers."
-      },
-      "summary": {
-        "ar": "أعلن رئيس وزراء ولاية تاميل نادو الهندية فيجاي عن توزيع حزمة هدايا خاصة بمناسبة عيد البونغال لعام 2027. وتتضمن المبادرة تقديم مبلغ 1000 روبية نقدية لكل أسرة حاملة لبطاقات التموين الخاصة بالأرز، والتي يستفيد منها أكثر من 22.6 مليون أسرة. كما تشمل المساعدة 19,748 أسرة من اللاجئين التاميل المقيمين في مخيمات إعادة التأهيل بالولاية. وتتضمن الحزمة توزيع ملابس مجانية على المستحقين في جميع مديريات تاميل نادو. وتبلغ الميزانية المخصصة لهذا البرنامج الحكومي حوالي 2,597.90 كرور روبية هندية.",
-        "en": "Tamil Nadu Chief Minister Vijay announced a special Pongal festival gift package for rice ration cardholders across the state for 2027. Under the scheme, over 22.6 million eligible families will receive a gift pack alongside a cash grant of 1,000 rupees each. The welfare package will also extend to 19,748 Sri Lankan Tamil refugee families residing in rehabilitation camps. Free dhotis and sarees are currently being dispatched to all districts as part of the festive distribution. The total financial outlay for the entire government initiative is estimated at 2,597.90 crore rupees.",
-        "fr": "Le ministre en chef du Tamil Nadu, Vijay, a annoncé un programme de cadeaux pour les fêtes de Pongal 2027 destiné aux détenteurs de cartes de rationnement. Plus de 22,6 millions de familles éligibles recevront un panier garni ainsi qu'une somme en espèces de 1 000 roupies. L'initiative bénéficiera également à 19 748 familles de réfugiés tamouls sri-lankais vivant dans des camps de réhabilitation. Des vêtements traditionnels gratuits sont en cours d'acheminement dans tous les districts de l'État. Le budget total alloué par le gouvernement à ce projet s'élève à 2 597,90 crores de roupies."
-      }
-    },
-    {
-      "term": "balogun",
-      "countries": [
-        "TR"
-      ],
-      "category": "sports",
-      "news": "https://www.goal.com/tr/haber/jorge-mendes-balogun-u-ocakta-monaco-dan-ayirmak-istiyor-milan-a-onerildi-premier-lig-den-rakipler-var-ve-fiyati-nispeten-dusuk/bltd7fe7404f6114191",
-      "why": {
-        "ar": "يطمح وكيل اللاعبين خورخي مينديز إلى نقل المهاجم الأمريكي فولارين بالوغون من نادي موناكو خلال فترة الانتقالات الشتوية في يناير.",
-        "en": "Sports agent Jorge Mendes is exploring options to move striker Folarin Balogun away from AS Monaco during the January transfer window.",
-        "fr": "L'agent Jorge Mendes cherche à transférer l'attaquant américain Folarin Balogun hors du AS Monaco lors du mercato d'hiver en janvier."
-      },
-      "summary": {
-        "ar": "يسعى وكيل الأعمال الشهير خورخي مينديز إلى إيجاد فريق جديد للمهاجم الأمريكي فولارين بالوغون مع اقتراب فترة الانتقالات الشتوية. وتردد اسم اللاعب البالغ من العمر 25 عاماً في أروقة عدة أندية أوروبية من بينها إيه سي ميلان الإيطالي وأندية في الدوري الإنجليزي الممتاز. وكان بالوغون قد انتقل إلى موناكو قادماً من أرسنال مقابل 30 مليون يورو بعقد يمتد حتى عام 2028. وسجل المهاجم 9 أهداف في 15 مباراة خاضها هذا الموسم رغم مشاركته المحدودة في الدوري الفرنسي بسبب الإصابة والخلافات السابقة مع إدارة النادي. وتراجع التوتر بين اللاعب وإدارة موناكو مؤخراً بعد تألقه وتسجيله 5 أهداف في آواخر مشاركاته.",
-        "en": "Football agent Jorge Mendes is actively offering AS Monaco striker Folarin Balogun to major European clubs ahead of the January transfer window. The 25-year-old United States international has attracted interest from AC Milan as well as teams in the English Premier League. Balogun joined Monaco from Arsenal for 30 million euros on a contract running until 2028, but has experienced a mixed campaign. Despite missing the early season through injury and facing internal club disputes, he has scored nine goals in 15 appearances. His recent form includes five goals in his last three matches, making a mid-season move viable.",
-        "fr": "L'agent de football Jorge Mendes propose l'attaquant de l'AS Monaco Folarin Balogun à plusieurs grands clubs européens avant le mercato de janvier. L'international américain de 25 ans intéresserait notamment le AC Milan et plusieurs équipes de Premier League anglaise. Balogun avait été recruited par Monaco en provenance d'Arsenal pour 30 millions d'euros avec un contrat s'étendant jusqu'en 2028. Malgré une blessure en début de saison et des tensions internes, le joueur a inscrit 9 buts en 15 matchs toutes compétitions confondues. Sa forme récente, avec 5 buts lors de ses 3 derniers matchs, relance les spéculations sur son avenir."
-      }
-    },
-    {
-      "term": "carros uber black",
-      "countries": [
-        "BR"
-      ],
-      "category": "business",
-      "news": "https://www.campograndenews.com.br/brasil/cidades/uber-vai-retirar-20-modelos-de-carros-das-categorias-comfort-e-black",
-      "why": {
-        "ar": "أعلنت شركة أوبر حظر 20 طرازاً من السيارات في فئتي \"كومفورت\" و\"بلاك\" في البرازيل اعتباراً من يناير 2027 لتعزيز مستوى الراحة.",
-        "en": "Uber announced it will exclude 20 car models from its Comfort and Black categories in Brazil starting January 11, 2027.",
-        "fr": "Uber a annoncé le retrait de 20 modèles de voitures de ses catégories Comfort et Black au Brésil à partir du 11 janvier 2027."
-      },
-      "summary": {
-        "ar": "قررت منصة أوبر استبعاد 20 طرازاً من السيارات من العمل ضمن فئتي \"كومفورت\" و\"بلاك\" في جميع أنحاء البرازيل ابتداءً من 11 يناير 2027. وجاء هذا القرار بناءً على استطلاعات رأي أُجريت مع الركاب حول المساحة الداخلية والتجهيزات ومستوى الراحة أثناء الرحلات. وتضم قائمة السيارات المتأثرة بطرازات مثل فيات أرغو وفولكس فاغن بولو وشيفرولت كروز ورينو داستر. وأوضحت الشركة أن هذا التحديث لا يمنع السائقين من مواصلة العمل بهذه السيارات، حيث يمكنهم تحويلها إلى فئات أخرى مثل \"أوبر إكس\". وستركز المنصة في فئة كومفورت على سيارات السيدان والدفع الرباعي المدمجة، بينما تخصص فئة بلاك للسيارات الأكثر فخامة واتساعاً.",
-        "en": "Ride-hailing platform Uber announced that 20 vehicle models will no longer qualify for its Comfort and Black categories in Brazil starting January 11, 2027. The decision follows extensive passenger surveys evaluating legroom, interior finishing, and overall ride quality. Popular models including the Fiat Argo, Volkswagen Polo, Chevrolet Cruze, and Renault Duster are affected by the new guidelines. Uber clarified that drivers using these vehicles can continue operating on the platform under basic services such as UberX. The platform aims to restrict Comfort to compact sedans and SUVs while keeping Black reserved for higher-end, spacious vehicles.",
-        "fr": "La plateforme Uber a annoncé l'exclusion de 20 modèles de véhicules de ses catégories Comfort et Black sur l'ensemble du territoire brésilien dès le 11 janvier 2027. Cette décision fait suite à des enquêtes auprès des usagers concernant l'espace intérieur, la finition et le confort général. Des modèles populaires tels que la Fiat Argo, la Volkswagen Polo, la Chevrolet Cruze et la Renault Duster sont concernés. Uber a précisé que les chauffeurs possédant ces voitures pourront continuer à travailler via l'option UberX. L'entreprise souhaite privilégier les berlines compactes pour l'option Comfort et les véhicules haut de gamme pour la catégorie Black."
-      }
-    },
-    {
-      "term": "りそな銀行 住宅ローン 金利",
+      "term": "tbs",
       "countries": [
         "JP"
       ],
-      "category": "business",
-      "news": "https://news.yahoo.co.jp/pickup/6608203",
-      "why": {
-        "ar": "أعلنت البنوك اليابانية الكبرى أسعار فائدة القروض العقارية لشهر يناير 2027، حيث رفعت بنك ريسونا الفائدة المتغيرة بينما خفضت ثلاثة بنوك الفائدة الثابتة.",
-        "en": "Major Japanese banks announced housing loan interest rates for January 2027, with Resona Bank raising its variable mortgage rate while others lowered fixed rates.",
-        "fr": "Les grandes banques japonaises ont annoncé leurs taux d'intérêt immobiliers pour janvier 2027, Resona Bank augmentant son taux variable."
-      },
-      "summary": {
-        "ar": "أعلنت البنوك الخمسة الكبرى في اليابان عن أسعار الفائدة المطبقة على القروض العقارية لشهر يناير 2027. وقامت ثلاثة بنوك، من بينها بنك ميتسوبيشي يو إف جي، بتخفيض أفضل أسعار الفائدة على القروض الثابتة لمدة 10 سنوات بنسب تراوحت بين 0.030% و0.160%. ويعكس هذا التخفيض التراجع الأخير في أسعار الفائدة طويلة الأجل في الأسواق المالية اليابانية. وفي المقابل، قام بنك ريسونا برفع أسعار الفائدة المتغيرة ليصل المعدل إلى 1.5%، بينما أبقت البنوك الأربعة الأخرى على أسعارها المتغيرة دون تغيير. وتأتي هذه التغييرات في ظل متابعة المقترضين للاتجاهات المستقبلية لأسعار الفائدة في البلاد.",
-        "en": "Japan's top five commercial banks announced their applied housing loan interest rates for January 2027. Three major institutions, including Mitsubishi UFJ Bank, reduced their top-tier rates for 10-year fixed mortgages by between 0.030 and 0.160 percentage points. The downward adjustment reflects the recent decline in long-term benchmark interest rates in Japan. Conversely, Resona Bank raised its variable mortgage interest rate to 1.5%, whereas the other four major lenders kept their variable rates unchanged. Variable rate loans remain the preferred option for a majority of home buyers in the country.",
-        "fr": "Les cinq grandes banques japonaises ont publié leurs taux d'intérêt pour les prêts immobiliers applicables en janvier 2027. Trois établissements, dont Mitsubishi UFJ Bank, ont réduit leurs taux préférentiels pour les prêts fixes sur 10 ans de 0,030 à 0,160 point. Cette baisse reflète le repli récent des taux d'intérêt à long terme sur le marché japonais. En revanche, Resona Bank a relevé son taux d'intérêt variable pour atteindre 1,5 %, tandis que les quatre autres banques ont maintenu leurs taux inchangés. Les prêts à taux variable restent le choix majoritaire des emprunteurs immobiliers au Japon."
-      }
-    },
-    {
-      "term": "denosh bennett",
-      "countries": [
-        "US"
-      ],
       "category": "culture",
-      "news": "https://www.pennlive.com/entertainment/2026/12/beloved-rb-singer-dies-at-50-after-cancer-battle-the-bravest-warrior.html",
+      "news": "https://news.yahoo.co.jp/articles/28abdc88c31626127aeed75d4979b1954eacdf57",
       "why": {
-        "ar": "توفيت المغنية الأمريكية دينوش بينيت عن عمر يناهز 50 عاماً بعد صراع دام ست سنوات مع مرض السرطان.",
-        "en": "R&B and soul singer Denosh Bennett, known for her appearance on Making the Band, died at age 50 following a six-year fight with cancer.",
-        "fr": "La chanteuse de R&B Denosh Bennett, révélée dans l'émission Making the Band, est décédée à l'âge de 50 ans des suites d'un cancer."
+        "ar": "تجاوز إيرادات الفيلم المقتبس من الدراما اليابانية الشهيرة VIVANT حاجز 100 مليار ين وسط تفاعل واسع داخل شبكة TBS.",
+        "en": "The theatrical release of the Japanese drama VIVANT surpassed 10 billion yen at the box office, generating strong reactions within TBS.",
+        "fr": "L'adaptation cinématographique de la série dramatique japonaise VIVANT a franchi le cap des 10 milliards de yens de recettes au box-office."
       },
       "summary": {
-        "ar": "توفيت مغنية الآر أند بي والصول الأمريكية دينوش بينيت عن عمر يناهز 50 عاماً بعد صراع استمر ست سنوات مع نوع نادٍ من السرطان. وأعلن زوجها المصور غريغ سيرادزان نبأ الوفاة عبر منشور على حسابهما، موضحاً أنها رحلت بسلام في 25 ديسمبر. واشتهرت بينيت بمشاركتها في برنامج تلفزيون الواقع \"ميكينغ ذا باند 3\" الذي عُرض على قناة أم تي في. وعملت المغنية لسنوات طويلة كمغنية خلفية وراقصة برفقة كبار النجوم مثل ماريا كاري وأليشيا كيز وريهانا وجستن تيمبرلك. وكان تشخيص إصابتها بأورام الغدد الصماء العصبي قد بدأ منذ عام 2020.",
-        "en": "R&B and soul singer Denosh Bennett passed away peacefully at the age of 50 following a six-year battle with cancer. Her husband, photographer Greg Sieradzan, confirmed her death on social media, stating she died on December 25. Bennett gained public recognition after auditioning for MTV's reality show \"Making the Band 3\". Throughout her career, she worked extensively as a backing vocalist and dancer for prominent artists including Mariah Carey, Alicia Keys, Rihanna, and Drake. She had been diagnosed in 2020 with neuroendocrine tumors, a rare form of cancer.",
-        "fr": "La chanteuse de R&B et de soul Denosh Bennett est décédée paisiblement à l'âge de 50 ans après un combat de six ans contre le cancer. Son mari, le photographe Greg Sieradzan, a confirmé son décès sur les réseaux sociaux, précisant qu'elle s'est éteinte le 25 décembre. Elle s'était fait connaître du grand public lors de sa participation à l'émission de télé-réalité \"Making the Band 3\" sur MTV. Au cours de sa carrière, elle a travaillé comme choriste et danseuse pour des artistes tels que Mariah Carey, Alicia Keys, Rihanna et Drake. Elle luttait depuis 2020 contre des tumeurs neuroendocrines, une forme rare de cancer."
-      }
-    },
-    {
-      "term": "gucci owner",
-      "countries": [
-        "GB"
-      ],
-      "category": "business",
-      "news": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
-      "why": {
-        "ar": "انخفضت أسهم مجموعة كيرينغ المالكة لعلامة غوتشي بنسبة 4% عقب تصريحات مسيئة أدلى بها مديرها التنفيذي لوكا دي ميو بشأن الزبائن الأثرياء.",
-        "en": "Shares of Gucci parent company Kering dropped 4% after chief executive Luca de Meo made derogatory comments about high-spending customers.",
-        "fr": "Les actions du groupe Kering, propriétaire de Gucci, ont chuté de 4 % après des propos controversés de son PDG Luca de Meo sur les clients fortunés."
-      },
-      "summary": {
-        "ar": "تراجعت أسهم شركة كيرينغ المالكة لعلامات تجارية شهيرة مثل غوتشي وإيف سان لوران بنسبة 4% في التداولات الصباحية. وجاء الهبوط عقب تداول مقطع فيديو للمدير التنفيذي لوكا دي ميو وصف فيه كبار الزبائن الأثرياء بـ\"المجانين\" وقال إنه يتم حلبهم \"كالبقرة\". وقدم دي ميو اعتذاراً رسمياً عن كلماته، مؤكداً أنه يأسف بشدة وأن تصريحاته كانت تعبيراً عن انتقاد ذاتي لأداء الشركة خلال فترة صعبة. وتأتي هذه التطورات في وقت تواجه فيه غوتشي تحديات تجارية واقتصادية في المبيعات العالمية. وأكد متحدث باسم عائلة بينو، المساهم الرئيسي في الشركة، استمرار ثقتهم في القيادة التنفيذية لرئيس الشركة.",
-        "en": "Shares in French luxury group Kering, the owner of fashion brands Gucci and Saint Laurent, fell by 4% in morning trading. The drop followed leaked video footage of Chief Executive Luca de Meo calling high-spending clients \"crazy\" and suggesting they could be milked \"like cows\". De Meo issued a formal apology, expressing deep regret and explaining that his comments reflected self-criticism regarding company practices during a tough period. The luxury conglomerate has been navigating commercial headwinds and slowing sales at its flagship brand Gucci. A spokesperson for the controlling Pinault family stated that shareholders retain confidence in De Meo despite the controversy.",
-        "fr": "Les actions du groupe de luxe Kering, propriétaire de Gucci et Yves Saint Laurent, ont dévissé de 4 % en bourse. Cette chute fait suite à la diffusion d'une vidéo où le directeur général Luca de Meo qualifiait les clients très fortunés de \"fous\" pouvant être traits \"comme des vaches\". M. de Meo a présenté des excuses publiques, disant regretter ses paroles et expliquant qu'il s'agissait d'une autocritique mal formulée lors d'une réunion interne. La maison Gucci traverse actuellement une période complexe marquée par le ralentissement de ses ventes mondiales. Un porte-parole de la famille Pinault, actionnaire principal, a réaffirmé sa confiance envers le dirigeant."
-      }
-    },
-    {
-      "term": "the chase death bambi",
-      "countries": [
-        "GB"
-      ],
-      "category": "culture",
-      "news": "https://www.mirror.co.uk/tv/tv-news/who-allegra-bambi-haines-chase-38017352",
-      "why": {
-        "ar": "كرم برنامج المسابقات البريطاني \"ذا تشيس\" ذكرى الزميلة الراحلة أليغرا بامبي هينز في نهاية حلقة خاصة بُثت بمناسبة عيد الميلاد.",
-        "en": "British game show The Chase aired a tribute to former team member Allegra Bambi Haines at the end of its festive special episode.",
-        "fr": "L'émission britannique The Chase a rendu hommage à son ancienne collaboratrice Allegra Bambi Haines à la fin d'un épisode spécial."
-      },
-      "summary": {
-        "ar": "عرض برنامج المسابقات الشهير \"ذا تشيس\" على قناة آي تي في تكريماً خاصاً لزميلتهم الراحلة أليغرا بامبي هينز في ختام الحلقة الاستثنائية. وظهرت عبارة التكريم على الشاشة مع نهاية شارة الحلقة لتخليد ذكرى هينز التي وُصفت بأنها فرد محبوب في عائلة البرنامج. وكانت هينز قد عملت في مجال حجز المشاهير وتأسيس وكالات المواهب في لندن على مدار أكثر من عقدين. وتوفيت أليغرا، التي تعود أصولها إلى جنوب ويلز، في التاسع من نوفمبر الماضي عن عمر يناهز 45 عاماً. وشارك في الحلقة الخاصة عدد من نجوم الرياضة والفن للتنافس لصالح الجمعيات الخيرية.",
-        "en": "ITV quiz show The Chase presented a dedication to late colleague Allegra Bambi Haines following a festive special broadcast. A message reading \"In memory of Allegra Bambi Haines, a beloved member of the Chase family\" appeared as the end credits rolled. Haines worked as a celebrity booker for television shows and founded a talent management agency based in London. She passed away on November 9 at the age of 45 after residing in London for over two decades. The Christmas special featured celebrity contestants competing to win money for designated charitable causes.",
-        "fr": "L'émission de jeux télévisés The Chase sur ITV a rendu un hommage à sa collègue disparue Allegra Bambi Haines à la fin d'une émission spéciale. Un message à sa mémoire a été diffusé à l'écran pendant le générique de fin de l'épisode. Mme Haines travaillait comme responsable de la réservation des célébrités et avait fondé une agence d'artistes à Londres. Originaire du pays de Galles, elle est décédée le 9 novembre dernier à l'âge de 45 ans. Cet épisode spécial réunissait plusieurs personnalités venues s'affronter au profit d'œuvres caritatives."
-      }
-    },
-    {
-      "term": "gilding darts",
-      "countries": [
-        "GB"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o",
-      "why": {
-        "ar": "حقق داريل غيرني ريمونتادا ممتازة بفوزه على جاني فان فين بنتيجة 4-3 في بطولة العالم لرمي السهام التي تنظمها الهيئة الاحترافية.",
-        "en": "Daryl Gurney executed a 4-3 comeback victory over second seed Gian van Veen at the PDC World Darts Championship to reach the last 16.",
-        "fr": "Daryl Gurney a réalisé une remontée spectaculaire en battant le numéro deux Gian van Veen 4-3 au Championnat du monde de fléchettes PDC."
-      },
-      "summary": {
-        "ar": "نجح المصنف 31 داريل غيرني في تحقيق عودة قوية أمام المصنف الثاني جاني فان فين في بطولة العالم لرمي السهام (PDC). وكان فان فين متقدماً بنتيجة 3-1 قبل أن يتمكن غيرني من الفوز بتسع شوط من أصل عشرة متتالية لينهي المباراة لصالحه بنتيجة 4-3. وشهدت المباراة تراجعاً في نسبة إنهاء الرميات المزدوجة للاعب الهولندي فان فين والتي بلغت 28% فقط. وتأهل غيرني بهذا الفوز إلى دور الـ16 للمرة الثانية فقط خلال السنوات الست الأخيرة في صالة ألكسندرا بالاس. وسيلتقي غيرني في الجولة القادمة مع بطل العالم مرتين غاري أندرسون الذي تأهل بدوره عقب فوزه 4-1 على جاستن هود.",
-        "en": "Northern Ireland's Daryl Gurney pulled off a remarkable 4-3 comeback win over second seed Gian van Veen at the PDC World Darts Championship. Van Veen, last year's runner-up, held a 3-1 lead before 31st seed Gurney won nine of the next ten legs at Alexandra Palace. The Dutch player struggled on checkout doubles throughout the match, finishing with a 28% success rate. Gurney's victory seals his spot in the last 16 of the tournament for only the second time in six years. He advances to face two-time world champion Gary Anderson, who defeated Justin Hood 4-1 earlier in the day.",
-        "fr": "Le Nord-Irlandais Daryl Gurney a réussi une incroyable remontée pour s'imposer 4-3 face à la tête de série numéro deux Gian van Veen au Championnat du monde de fléchettes PDC. Van Veen menait 3-1 avant que Gurney, classé 31e, ne remporte neuf des dix légendes suivantes à l'Alexandra Palace. Le joueur néerlandais a manqué de réussite sur les doubles, affichant un taux de réussite de seulement 28 %. Cette victoire permet à Gurney de se qualifier pour les huitièmes de finale pour la deuxième fois en six ans. Il affrontera au tour suivant le double champion du monde Gary Anderson, vainqueur de Justin Hood 4-1."
-      }
-    },
-    {
-      "term": "fast ds extension",
-      "countries": [
-        "IN"
-      ],
-      "category": "business",
-      "news": "https://m.economictimes.com/news/economy/finance/india-extends-deadline-to-declare-foreign-assets-under-fast-ds-scheme-to-january-31/articleshow/137173894.cms",
-      "why": {
-        "ar": "مدّدت الحكومة الهندية الموعد النهائي للإفصاح عن الأصول الأجنبية ضمن مخطط \"FAST-DS\" حتى 31 يناير 2027.",
-        "en": "The Indian government extended the deadline for taxpayers to declare foreign assets under the FAST-DS 2026 scheme until January 31, 2027.",
-        "fr": "Le gouvernement indien a prolongé d'un mois la date limite de déclaration des avoirs étrangers dans le cadre du programme FAST-DS."
-      },
-      "summary": {
-        "ar": "قررت وزارة المالية الهندية تمديد الموعد النهائي لتلقي إقرارات الأصول الأجنبية بموجب مخطط \"FAST-DS 2026\" حتى 31 يناير 2027. ويوفر هذا التمديد مهلة إضافية لمدة شهر كامل للمكلفين الذين لم يتمكنوا من تقديم بياناتهم بحلول نهاية ديسمبر. واستقطب المخطط الحكومي حتى الآن مشاركة أكثر من 28 ألف مكلف بإقرارات تجاوزت قيمتها 17 ألف كرور روبية. وتشترط الهيئات الضريبية الإفصاح عن الأصول المالية والأوراق النقدية والأصول الرقمية المشفرة المحتفظ بها خارج البلاد. وتهدف السلطات الهندية من خلال هذه المبادرة إلى تعزيز الشفافية المالية وتنظيم معالجة الحسابات والمعاملات الخارجية.",
-        "en": "The Indian Ministry of Finance extended the deadline for taxpayers to file declarations of foreign assets under the FAST-DS 2026 scheme to January 31, 2027. The one-month extension offers extra time to individuals who missed the initial December 31 cutoff date. Official figures show that over 28,000 taxpayers have already participated, declaring foreign assets exceeding 17,000 crore rupees. Under the disclosure initiative, residents must report overseas financial holdings, offshore accounts, and crypto asset transactions. The government introduced the framework to tighten tax compliance and monitor offshore financial flows.",
-        "fr": "Le ministère indien des Finances a reporté au 31 janvier 2027 la date limite de déclaration des avoirs détenus à l'étranger sous le régime FAST-DS 2026. Cette prolongation d'un mois offre un délai supplémentaire aux contribuables n'ayant pas rempli leurs formalités avant le 31 décembre. Selon les chiffres officiels, plus de 28 000 personnes ont déjà souscrit à ce dispositif, déclarant plus de 17 000 crores de roupies d'actifs. Le programme exige la divulgation des avoirs financiers, comptes bancaires et transactions en cryptomonnaies à l'étranger. L'objectif des autorités fiscales est de renforcer la transparence et la conformité des flux financiers internationaux."
-      }
-    },
-    {
-      "term": "explosion dortmund",
-      "countries": [
-        "DE"
-      ],
-      "category": "world",
-      "news": "https://www1.wdr.de/nrw/dortmund/explosion-dortmund-nordstadt-pizzeria-100.html",
-      "why": {
-        "ar": "تسببت عبوة ألعاب نارية في انفجار أمام مطعم بيتزا في مدينة دورتموند الألمانية دون وقوع إصابات بشرية.",
-        "en": "A pyrotechnic device exploded outside a pizzeria in Dortmund, Germany, causing structural damage to the building front but no injuries.",
-        "fr": "Une explosion provoquée par un engin pyrotechnique a endommagé la façade d'une pizzeria à Dortmund, en Allemagne, sans faire de blessés."
-      },
-      "summary": {
-        "ar": "أدى انفجار وقع في وقت مبكر من صباح الأربعاء إلى إلحاق أضرار مادية كبيرة بمطعم بيتزا في حي نوردشتادت بمدينة دورتموند الألمانية. وأفادت الشرطة المحلية بأن الانفجار نجم عن عبوة ألعاب نارية قوية تم تفعيلها عند المدخل الرئيسي للمطعم. وأسفر الانفجار عن تحطم الواجهة الزجاجية بالكامل وتحطم أجزاء من المبنى والسيارات المتوقفة في الشارع دون تسجيل إصابات. واستدعت السلطات مهندساً إنشائياً أكد بعد فحص المبنى عدم وجود خطر انهيار للمبنى السكني. وتواصل الشرطة جمع الأدلة والبحث عن شهود وتسجيلات الكاميرات لتحديد هوية المتورطين.",
-        "en": "An explosion occurred outside a pizzeria in the Nordstadt district of Dortmund early Wednesday morning, waking local residents. Police reported that a high-powered pyrotechnic device exploded at the entrance door of the restaurant. The blast shattered the storefront glass and damaged the building facade as well as several parked vehicles, though no injuries occurred. Structural engineers inspected the site shortly after and confirmed the building remains safe from collapse risks. Authorities are actively collecting forensic evidence and seeking witness footage to identify those responsible.",
-        "fr": "Une explosion s'est produite tôt mercredi matin devant une pizzeria du quartier de Nordstadt à Dortmund, réveillant les riverains. Selon la police locale, un engin pyrotechnique d'une puissance inhabituelle a détoné devant la porte d'entrée de l'établissement. Le souffle a entièrement détruit la vitrine du commerce et endommagé la façade ainsi que plusieurs voitures stationnées à proximité. Aucun blessé n'est à déplorer, et un expert en bâtiment a confirmé qu'il n'y avait pas de risque d'effondrement de la structure. La police a ouvert une enquête et recherche des témoins ainsi que des enregistrements vidéo."
-      }
-    },
-    {
-      "term": "krankenhaus",
-      "countries": [
-        "DE"
-      ],
-      "category": "culture",
-      "news": "https://www.bild.de/unterhaltung/stars-und-leute/frederic-prinz-von-anhalt-nach-skiunfall-im-krankenhaus-6b32cc9ba11b8fcd3184caea",
-      "why": {
-        "ar": "نُقل فريدريك برينز فون أنهالت إلى المستشفى بعد تعرضه للحادث أثناء ممارسة التزلج في سانت موريتز بسويسرا.",
-        "en": "Frédéric Prinz von Anhalt was hospitalized in St. Moritz, Switzerland, following a severe accident while skiing down a mountain slope.",
-        "fr": "Frédéric Prinz von Anhalt a été hospitalisé à Saint-Moritz, en Suisse, après avoir subi un grave accident de ski."
-      },
-      "summary": {
-        "ar": "تعرض فريدريك برينز فون انهالت البالغ من العمر 83 عاماً لحادث تزلج خطير أثناء قضاء عطلته في منتجع سانت موريتز بالألب السويسرية. وذكر التقرير أن فون أنهالت فقد توازنه وسقط بقوة على المنحدر الثلجي حيث اصطدم أحد زلاجاته بوجهه بشكل مباشر. وقامت فرق الإنقاذ بنقله فوراً إلى قسم الطوارئ في مستشفى أوبيرنغادين لتلقي العلاج اللازم. وتشمل إصاباته كسرين في الأضلاع وارتجاجاً في المخ وجرحاً قطعياً فوق العين تسبب في نزيف داخلي بالعين. وصرح الأطباء بأن تعافي كسور الأضلاع سيتطلب فترة علاج تمتد من أربعة إلى ستة أسابيع.",
-        "en": "83-year-old Frédéric Prinz von Anhalt was admitted to hospital following a skiing accident in the resort town of St. Moritz, Switzerland. Von Anhalt lost control on a slope, landing hard on the snow while one of his skis struck him directly in the face. Emergency responders transported him to the Oberengadin hospital emergency department for urgent treatment. Medical staff diagnosed him with two broken ribs, a concussion, and a facial laceration above his eye that caused bleeding. Doctors indicated his recovery period for the rib fractures will take between four and six weeks.",
-        "fr": "Frédéric Prinz von Anhalt, âgé de 83 ans, a été admis à l'hôpital après avoir été victime d'un accident de ski dans la station de Saint-Moritz, en Suisse. L'intéressé a perdu l'équilibre lors d'une descente et a été violemment frappé au visage par l'un de ses skis. Les secouristes l'ont rapidement transporté aux urgences de l'hôpital de l'Oberengadin pour y être pris en charge. Le bilan médical fait état de deux côtes cassées, d'une commotion cérébrale et d'une plaie ouverte au-dessus de l'œil. Les médecins prévoient une période de rétablissement de quatre à six semaines pour la guérison de ses fractures."
+        "ar": "حقق فيلم «VIVANT» المقتبس من مسلسل شبكة TBS التلفزيونية نجاحاً جماهيرياً كبيراً بعدما تخطت إيراداته في شباك التذاكر حاجز 10 مليار ين خلال عشرة أيام فقط من عرضه. وكان الموسم الثاني من المسلسل قد عرض في شهر يوليو الماضي مسجلاً نسب مشاهدة مرتفعة بلغت 21.8% في الحلقة الأخيرة. وأثار هذا الإنجاز ردود فعل واسعة وثقة كبيرة بين العاملين في القناة، مع تداول معلومات عن التخطيط لإنتاج موسم ثالث للعمل الدرامي الناجح بحلول عام 2028.",
+        "en": "The theatrical film based on the hit TBS drama series VIVANT achieved major box office success by surpassing the 10 billion yen milestone within just ten days of its release. The drama's second broadcast season concluded earlier in the year with strong average household viewership ratings. The film's rapid financial success has generated widespread excitement and confidence among staff members at the broadcasting network, with industry reports suggesting a third season of the popular series is planned for release in 2028.",
+        "fr": "Le film tiré de la série dramatique à succès VIVANT de la chaîne TBS a franchi le seuil des 10 milliards de yens de recettes au box-office dix jours seulement après sa sortie en salles. La deuxième saison de la série avait déjà réalisé d'excellentes audiences lors de sa diffusion estivale. Ce triomphe commercial suscite un enthousiasme notable au sein de la chaîne de télévision, tandis que des informations font état de projets de production pour une troisième saison prévue à l'horizon 2028."
       }
     },
     {
@@ -319,14 +158,176 @@
       "category": "culture",
       "news": "https://www.unotv.com/entretenimiento/luto-en-la-television-mexicana-mueren-gilda-mendez-jose-antonio-iturriaga-y-3-actrices-mas/",
       "why": {
-        "ar": "توفي الممثل المكسيكي خوسيه أنطونيو إيتورياغا عن عمر يناهز 56 عاماً وفق ما أعلنته الجمعية الوطنية للمترجمين في المكسيك.",
-        "en": "Mexican actor José Antonio Iturriaga, known for his work in popular telenovelas, died at the age of 56.",
-        "fr": "L'acteur mexicain José Antonio Iturriaga, connu pour ses rôles dans plusieurs telenovelas, est décédé à l'âge de 56 ans."
+        "ar": "نعى قطاع التمثيل في المكسيك وفاة عدد من الفنانين البارزين من بينهم خوسيه أنطونيو إيتورياغا وجيلدا مينديز.",
+        "en": "The Mexican entertainment industry mourned the passing of several prominent actors and performers, including José Antonio Iturriaga and Gilda Méndez.",
+        "fr": "Le monde du spectacle mexicain est en deuil après le décès de plusieurs personnalités et acteurs renommés, dont José Antonio Iturriaga et Gilda Méndez."
       },
       "summary": {
-        "ar": "أعلنت الجمعية الوطنية للمترجمين في المكسيك عن وفاة الممثل المكسيكي خوسيه أنطونيو إيتورياغا عن عمر يناهز 56 عاماً. وشارك إيتورياغا في العديد من المسلسلات المكسيكية الشهيرة مثل \"موتشاتشيتاس\" و\"امرأتان وطريق واحد\". وعبرت الجمعية عن خالص تعازيها لعائلة الممثل وأصدقائه دون الكشف عن الأسباب المحددة لوفاته. وتزامن هذا الإعلان مع رحيل عدد من الشخصيات الفنية المكسيكية الأخرى في الفترة نفسها. ولم تذكر عائلة الفنان تفاصيل إضافية بشأن ظروف الوفاة أو الترتيبات الخاصة بالمراسم.",
-        "en": "The National Association of Interpreters (ANDI) in Mexico confirmed the death of 56-year-old actor José Antonio Iturriaga. Iturriaga was widely recognized for his performances in television soap operas including \"Muchachitas\" and \"Dos mujeres y un camino\". ANDI expressed its condolences to the actor's family and friends on social media without specifying the exact cause of death. His passing coincided with the deaths of several other prominent figures in Mexican television acting. Neither the actor's family nor representatives have released further details regarding his passing.",
-        "fr": "L'Association nationale des interprètes (ANDI) au Mexique a confirmé le décès de l'acteur José Antonio Iturriaga à l'âge de 56 ans. M. Iturriaga s'était fait connaître par ses rôles dans des telenovelas populaires telles que \"Muchachitas\" ou \"Dos mujeres y un camino\". L'association a présenté ses condoléances à ses proches sur les réseaux sociaux sans préciser les causes exactes du décès. Sa disparition survient au cours d'une période marquée par le décès de plusieurs autres figures de la télévision mexicaine. Ni sa famille ni ses proches n'ont communiqué de détails supplémentaires sur les circonstances de son décès."
+        "ar": "أعلن اتحاد الممثلات والممثلين في المكسيك (ANDI) عن وفاة عدد من نجوم الشاشة والتلفزيون في يوم وصف بالأحسن للدراما المحلية. وتضمنت قائمة الراحلين الممثل خوسيه أنطونيو إيتورياغا عن عمر يناهز 56 عاماً، والفنانة جيلدا مينديز، إلى جانب ثلاثة فنانين آخرين هم أنا ماريا غيرا وكريستينا سرقسطة وبيتي روس. وقدم الاتحاد التعازي لعائلات الفنانين ومحبي أعمالهم التلفزيونية والسينمائية المتعددة دون الكشف عن الأسباب التفصيلية لبعض حالات الوفاة.",
+        "en": "The Mexican National Association of Interpreters (ANDI) announced the deaths of several prominent actors and television personalities in what marked a somber day for the country's entertainment industry. The losses included 56-year-old actor José Antonio Iturriaga and performer Gilda Méndez, alongside three other actors: Ana María Guerra, Cristina Zaragoza, and Betty Rouss. The association expressed condolences to the families and colleagues of the deceased artists, though specific causes of death for figures like Iturriaga were not publicly detailed.",
+        "fr": "L'Association nationale des interprètes du Mexique (ANDI) a annoncé le décès de plusieurs acteurs et personnalités de la télévision, marquant une journée de deuil pour le milieu artistique national. Parmi les artistes disparus figurent l'acteur José Antonio Iturriaga, âgé de 56 ans, ainsi que Gilda Méndez, Ana María Guerra, Cristina Zaragoza et Betty Rouss. L'organisation a adressé ses condoléances aux proches des défunts, sans toutefois préciser les causes exactes du décès d'Iturriaga."
+      }
+    },
+    {
+      "term": "وزارة الموارد البشرية والتنمية الاجتماعية",
+      "countries": [
+        "SA"
+      ],
+      "category": "business",
+      "news": "https://www.spa.gov.sa/N2767429",
+      "why": {
+        "ar": "استعرضت وزارة الموارد البشرية والتنمية الاجتماعية جهودها في تعزيز العمل التطوعي وتقديم خدمات مستفيدي الضمان الاجتماعي.",
+        "en": "Saudi Arabia's Ministry of Human Resources and Social Development highlighted its ongoing efforts in volunteering and social security services.",
+        "fr": "Le ministère saoudien des Ressources humaines et du Développement social a mis en avant ses initiatives en matière de bénévolat et d'aide sociale."
+      },
+      "summary": {
+        "ar": "رفعت وزارة الموارد البشرية والتنمية الاجتماعية في السعودية الشكر والتقدير للقيادة الرشيدة بمناسبة موافقة مجلس الوزراء على الترتيبات التنظيمية للمركز الوطني. واستعرضت الوزارة في سياق متصل جهودها الحثيثة في تعزيز وتطوير ثقافة العمل التطوعي في مختلف مناطق المملكة. كما أكدت على تيسير منظومة الخدمات المقدمة لمستفيدي الضمان الاجتماعي، تغطيةً لكافة مراحل المستفيدين بدءاً من التسجيل الإلكتروني وصولاً إلى صرف المستحقات المالية عبر القنوات المعتمدة.",
+        "en": "Saudi Arabia's Ministry of Human Resources and Social Development expressed gratitude to the leadership following the Council of Ministers' approval of new organizational arrangements for the national center. The ministry highlighted its continuous initiatives aimed at promoting and fostering a culture of volunteer work across the kingdom. Additionally, the ministry outlined improvements to its social security services, streamlining the complete user journey from initial electronic registration to the final disbursement of financial benefits for eligible beneficiaries.",
+        "fr": "Le ministère saoudien des Ressources humaines et du Développement social a exprimé sa gratitude envers la direction du pays suite à l'approbation par le Conseil des ministres des nouvelles dispositions organisationnelles du centre national. Le ministère a également mis en avant ses efforts pour encourager la culture du bénévolat dans tout le royaume. Par ailleurs, il a détaillé l'amélioration des services offerts aux bénéficiaires de la sécurité sociale, facilitant l'ensemble des démarches, de l'inscription en ligne jusqu'au versement effectif des aides financières."
+      }
+    },
+    {
+      "term": "gucci owner",
+      "countries": [
+        "GB"
+      ],
+      "category": "business",
+      "news": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+      "why": {
+        "ar": "قدم رئيس شركة كيرين المالكة لعلامة غوتشي اعتذاره بعد تصريحات وصفت العملاء أصحاب الإنفاق المرتفع بعبارات مسيئة.",
+        "en": "The CEO of Gucci's parent company Kering apologized after controversial remarks comparing high-spending clients to milked cows.",
+        "fr": "Le dirigeant de Kering, maison mère de Gucci, a présenté ses excuses après des propos controversés concernant les clients à fort pouvoir d'achat."
+      },
+      "summary": {
+        "ar": "قدم لوكا دي ميو، الرئيس التنفيذي لشركة «كيرين» المالكة لعلامة الأزياء الفاخرة «غوتشي» و«إيف سان لوران»، اعتذاره الرسمي إثر تسريب تصريحات أدلى بها خلال اجتماع داخلي. وكان المسؤول قد وصف العملاء الأثرياء الذين ينفقون مبالغ طائلة سنوياً بأنهم أشخاص يمكن حلبهم مثل الأبقار. وأدت هذه التصريحات إلى تراجع أسهم شركة كيرين بنسبة 4% في الأسواق المالية قبل أن تستعيد جزءاً من خسائرها. وأقر دي ميو بخطأ كلماته معرباً عن أسفه الشديد ومشيداً بأهمية العملاء الأوفياء للشركة.",
+        "en": "Luca de Meo, chief executive of Kering—the parent company of luxury fashion houses Gucci and Saint Laurent—issued a public apology following leaked footage from an internal meeting. In the video, de Meo was recorded making controversial remarks describing high-spending luxury clients as 'crazy' individuals who can be milked 'like cows'. The comments triggered a 4% drop in Kering shares before a partial market recovery. De Meo acknowledged his remarks were wrong and inappropriate, expressing deep regret and praising the value of the firm's loyal customers.",
+        "fr": "Luca de Meo, directeur général de Kering, maison mère de Gucci et Saint Laurent, a présenté ses excuses publiques à la suite de la diffusion d'une vidéo prise lors d'une réunion interne. Il y qualifiait les clients les plus dépensiers de personnes pouvant être « traites comme des vaches ». Ces propos ont entraîné une baisse de 4 % des actions de Kering en Bourse avant un léger rebond. Le dirigeant a reconnu l'inconvenance de ses propos et a exprimé de profonds regrets, soulignant l'importance cruciale de la clientèle fidèle."
+      }
+    },
+    {
+      "term": "the chase death bambi",
+      "countries": [
+        "GB"
+      ],
+      "category": "culture",
+      "news": "https://www.mirror.co.uk/tv/tv-news/who-allegra-bambi-haines-chase-38017352",
+      "why": {
+        "ar": "وجه برنامج المسابقات البريطاني «ذا تشيس» تحية مؤثرة لروح الراحلة أليغرا بامبي هاينز بعد وفاتها.",
+        "en": "The British quiz show The Chase aired an emotional tribute to late production team member Allegra Bambi Haines.",
+        "fr": "L'émission de jeux britannique The Chase a rendu un hommage émouvant à Allegra Bambi Haines, membre décédée de l'équipe."
+      },
+      "summary": {
+        "ar": "شهدت نهاية الحلقة الخاصة لعيد الميلاد من برنامج المسابقات التلفزيوني الشهير «ذا تشيس» على قناة ITV تقديم تحية وداع مؤثرة للراحلة أليغرا بامبي هاينز. وعملت الراحلة، المعروفة باسم بامبي، كمسؤولة عن استضافة وجلب المشاهير وأسست وكالة مواهب في لندن، قبل وفاتها عن عمر يناهز 45 عاماً. وتضمنت شارة النهاية للكتابة رسالة وفاء تنعي عضوة فريق العمل السابقة وتصفها بالعضو المحبوب في عائلة البرنامج، وسط تفاعل واسع من متابعي البرنامج.",
+        "en": "British quiz show The Chase broadcast an emotional dedication during the credits of its festive Christmas special to honor late colleague Allegra Bambi Haines. Known fondly as Bambi, she worked as a celebrity booker for the hit ITV program and founded a London talent agency before passing away at the age of 45. The closing credits featured a dedicated in-memoriam slate describing her as a beloved member of the production family, touching viewers who watched the repeat broadcast.",
+        "fr": "L'émission de jeux télévisée britannique The Chase a diffusé un hommage émouvant lors du générique de fin de son épisode spécial de Noël en mémoire d'Allegra Bambi Haines. Surnommée Bambi, elle officiait comme responsable du casting des célébrités et avait fondé une agence de talents à Londres avant de décéder à l'âge de 45 ans. Les cartons de fin d'émission ont salué sa mémoire en la qualifiant de membre chéri de la famille de l'émission."
+      }
+    },
+    {
+      "term": "andrew gilding",
+      "countries": [
+        "GB"
+      ],
+      "category": "sports",
+      "news": "https://robinhood.com/us/en/prediction-markets/darts/events/ryan-joyce-vs-dave-chisnall-dec-30-2026/",
+      "why": {
+        "ar": "تأهل اللاعبان أندرو غيلدن ومارتن شيندلر إلى الأدوار الإقصائية في بطولة العالم للسهام ضمن منافسات مشوقة.",
+        "en": "Darts players Andrew Gilding and Martin Schindler squared off in a competitive match during the World Darts Championship.",
+        "fr": "Les joueurs de fléchettes Andrew Gilding et Martin Schindler se sont affrontés dans un duel serré lors du Championnat du monde."
+      },
+      "summary": {
+        "ar": "شهدت منافسات بطولة العالم للسهام مواجهة قوية ومتقاربة بين اللاعبين أندرو غيلدن ومارتن شيندلر من أجل حجز مقعد في الدور ربع النهائي. وجرت المباريات وسط ترقب واسع من جماهير الرياضة ومتابعي أسواق التوقعات الرياضية التي راقبت أداء اللاعبين بدقة. ونجح الطرفان في تقديم مستويات مرتفعة عكست تنافسية عالية في البطولة الكبرى المقامة في أواخر شهر ديسمبر لعام 2026.",
+        "en": "The PDC World Darts Championship featured a closely contested match between players Andrew Gilding and Martin Schindler as both vied for a spot in the quarter-finals. The encounter drew significant attention from darts fans and sports prediction markets alike. Both competitors delivered high-level performances during the prestigious tournament events held in late December 2026.",
+        "fr": "Le Championnat du monde de fléchettes a offert un duel disputé entre Andrew Gilding et Martin Schindler pour l'obtention d'une place en quarts de finale. Cette rencontre a suscité un grand intérêt auprès des passionnés de la discipline et des plateformes de pronostics. Les deux joueurs ont fait preuve d'un engagement total tout au long de la compétition organisée fin décembre."
+      }
+    },
+    {
+      "term": "fast ds extension",
+      "countries": [
+        "IN"
+      ],
+      "category": "business",
+      "news": "https://m.economictimes.com/news/economy/finance/india-extends-deadline-to-declare-foreign-assets-under-fast-ds-scheme-to-january-31/articleshow/137173894.cms",
+      "why": {
+        "ar": "مددت الهند الموعد النهائي لإقرار الأصول الأجنبية عبر برنامج FAST-DS حتى الحادي والثلاثين من يناير.",
+        "en": "India extended the deadline for eligible taxpayers to declare foreign assets under the FAST-DS scheme until January 31.",
+        "fr": "L'Inde a prolongé jusqu'au 31 janvier la date limite permettant aux contribuables de déclarer leurs avoirs à l'étranger dans le cadre du dispositif FAST-DS."
+      },
+      "summary": {
+        "ar": "أعلنت السلطات الهندية ممثلة في المجلس المركزي للضرائب المباشرة عن تمديد الموعد النهائي للاستفادة من برنامج الإفصاح عن الأصول الأجنبية (FAST-DS) حتى تاريخ 31 يناير المقبل. وكان الموعد السابق مقرراً بنهاية شهر ديسمبر، إلا أن القرار جاء لإتاحة فرصة إضافية للمتخلفين عن الموعد. وشهد برنامج الإفصاح إقبالاً واسعاً شمل آلاف المليارات من الروبيات، إلى جانب اتخاذ إجراءات تنظيمية أخرى تتعلق بقطاع العملات الرقمية والتدفقات المالية الأجنبية.",
+        "en": "India's Central Board of Direct Taxes (CBDT) announced an extension of the deadline for eligible taxpayers to declare foreign assets under the FAST-DS scheme until January 31. The original December 31 deadline was extended to give taxpayers an additional month to complete disclosures. The foreign asset disclosure initiative has already drawn tens of thousands of participants and billions of rupees in declarations, coinciding with broader regulatory updates regarding crypto assets and foreign direct investments.",
+        "fr": "Le Conseil central des impôts directs en Inde (CBDT) a prolongé au 31 janvier la date limite permettant aux contribuables de déclarer leurs avoirs détenus à l'étranger dans le cadre du dispositif FAST-DS. Initialement fixée au 31 décembre, cette prolongation offre un mois supplémentaire aux usagers. Le programme de déclaration a déjà attiré de nombreux contribuables et enregistré des volumes financiers importants, parallèlement à de nouvelles directives concernant les crypto-monnaies et les investissements étrangers."
+      }
+    },
+    {
+      "term": "salary",
+      "countries": [
+        "IN"
+      ],
+      "category": "business",
+      "news": "https://timesofindia.indiatimes.com/business/india-business/infosys-changes-fy27-salary-structure-as-hikes-become-linked-to-sustained-performance-basic-pay-must-make-up-50-of-fixed-salary-potentially-increasing-pf-contributions-and-gratuity-benefits-for-employees/articleshow/137157675.cms",
+      "why": {
+        "ar": "عدلت شركة إنفوسيس الهندية هيكل الرواتب ليرتبط بزيادات الأجور المستندة إلى الأداء المستدام للموظفين.",
+        "en": "Indian tech firm Infosys restructured its salary framework, tying wage hikes and increments to sustained employee performance.",
+        "fr": "L'entreprise technologique indienne Infosys a modifié sa structure salariale, liant désormais les augmentations à la performance durable des employés."
+      },
+      "summary": {
+        "ar": "أعلنت شركة التكنولوجيا الهندية العملاقة «إنفوسيس» عن تعديل جذري في هيكل الرواتب والأجور للسنة المالية 27. وبموجب القواعد الجديدة، أصبحت زيادات الرواتب ومعدلات النمو مرتبطة بشكل مباشر بالأداء المستدام للموظفين بدلاً من المعايير التقليدية السابقة. وتتراوح نسبة الزيادة المتوقعة في رواتب شهر يناير بين 4 و6 بالمئة مع تطبيق لوائح تقييم محدثة تضمن ربط الحوافز بالإنتاجية الفعلية وتحقيق الأهداف المؤسسية.",
+        "en": "Major Indian IT services firm Infosys has restructured its salary and appraisal framework for the fiscal year, explicitly linking increments to sustained employee performance. Under the updated rules, salary hikes ranging between 4% and 6% are tied to productivity metrics rather than uniform increments. Employees await potential adjustments and appraisal evaluations with the upcoming January payroll cycle as the firm implements its new performance-linked remuneration policies.",
+        "fr": "La grande entreprise technologique indienne Infosys a procédé à une refonte de sa structure salariale pour l'exercice financier, conditionnant désormais les augmentations à la performance durable des salariés. Les hausses prévues se situent entre 4 et 6 % selon de nouvelles règles d'évaluation axées sur la productivité. Cette transition vise à lier plus étroitement les gratifications aux résultats individuels et collectifs lors des versements de paie."
+      }
+    },
+    {
+      "term": "explosion dortmund",
+      "countries": [
+        "DE"
+      ],
+      "category": "world",
+      "news": "https://www1.wdr.de/nrw/dortmund/explosion-dortmund-nordstadt-pizzeria-100.html",
+      "why": {
+        "ar": "أحدثت انفجار مفرقعة قوية أضراراً مادية في واجهة مطعم بيتزا بمدينة دورتموند الألمانية دون وقوع إصابات بشرية.",
+        "en": "An explosive device blast damaged the facade of a pizzeria in Dortmund, Germany, with no reported injuries.",
+        "fr": "Une explosion d'origine pyrotechnique a endommagé la façade d'une pizzeria à Dortmund, en Allemagne, ne faisant aucun blessé."
+      },
+      "summary": {
+        "ar": "هز دوي انفجار قوي منطقة دورتموند الشمالية في ألمانيا، مسفراً عن أضرار مادية بわれ واجهة مطعم بيتزا وبعض السيارات المجاورة. وتلقت الشرطة بلاغات من شهود عيان حول سماع أصوات انفجار في الساعات الأولى من الصباح الباكر. وأظهرت معاينة الشرطة وخبراء المفرقعات أن جسماً نارياً قوياً انفجر عند مدخل المحل التجاري، مستبعدين كونه مفرقعة تقليدية عادية بسبب قوة الانفجار. وأكد مهندس الإنشاءات عدم وجود خطر انهيار للمبنى، بينما واصلت السلطات التحقيق لكشف ملابسات الحادث.",
+        "en": "An explosion caused by an unidentified pyrotechnic device damaged the storefront and windows of a pizzeria in the Nordstadt district of Dortmund, Germany, without causing any injuries. Local residents reported hearing a loud blast in the early morning hours, prompting a swift response from police and emergency services. Structural engineers examined the building and confirmed there was no risk of collapse. Investigators are currently analyzing the remaining debris to determine the exact type of explosive device used in the incident.",
+        "fr": "Une explosion provoquée par un engin pyrotechnique a endommagé la vitrine et la façade d'une pizzeria située dans le quartier nord de Dortmund, en Allemagne, sans faire de blessés. Les services de police et les équipes d'intervention se sont rendus sur place après des signalements de riverains aux premières heures de la matinée. Un expert en statique a inspecté le bâtiment et a confirmé l'absence de risque d'effondrement, tandis que les autorités poursuivent les analyses pour identifier l'origine exacte de l'explosion."
+      }
+    },
+    {
+      "term": "église notre-dame de bellecombe à lyon",
+      "countries": [
+        "FR"
+      ],
+      "category": "world",
+      "news": "https://www.lefigaro.fr/lyon/lyon-encagoules-deux-individus-activement-recherches-apres-avoir-incendie-le-local-d-une-eglise-20261230",
+      "why": {
+        "ar": "فتحت الشرطة الفرنسية في ليون تحقيقاً للقبض على شخصين ملثمين أضرما النار عمداً في كنيسة نوتردام دو بيلكومب.",
+        "en": "French police in Lyon launched a manhunt for two masked individuals who intentionally set fire to a local church's waste storage.",
+        "fr": "La police française à Lyon recherche activement deux individus masqués soupçonnés d'avoir incendié le local poubelle d'une église."
+      },
+      "summary": {
+        "ar": "فتحت الشرطة الوطنية الفرنسية تحقيقاً جنائياً للبحث عن شخصين ملثمين قاما باقتحام باحة كنيسة «نوتردام دو بيلكومب» في الدائرة السادسة بمدينة ليون. وأقدم المشتبه بهما على إضرام النيران في غرفة النفايات الملحقة بالمبنى الديني في وقت متأخر من مساء الثلاثاء. وامتدت ألسنة اللهب لتطال واجهة الكنيسة الخارجية قبل أن تتدخل فرق الإطفاء وتسيطر على الحريق بسرعة. وأعرب أبرشية ليون عن إدانتها للحادث وتضامنها الكامل مع رعاة الكنيسة والمصلين وسط استمرار ملاحقة الجناة.",
+        "en": "French national police in Lyon opened an investigation and launched a search for two masked individuals who scaled the gates of the Notre-Dame de Bellecombe church in the 6th arrondissement. The suspects deliberately set fire to a garbage storage room attached to the religious building late Tuesday evening. The flames spread to the exterior facade before firefighters quickly extinguished the blaze. The Diocese of Lyon issued a statement condemning the arson and expressing support for the parish priests and local worshippers.",
+        "fr": "La police nationale française a ouvert une enquête et recherche activement deux individus masqués qui ont escaladé les grilles de l'église Notre-Dame de Bellecombe, dans le 6e arrondissement de Lyon. Les suspects ont mis le feu au local poubelle attenant à l'édifice religieux mardi en fin de soirée. Le feu s'est propagé à la façade avant d'être rapidement maîtrisé par les sapeurs-pompiers. Le diocèse de Lyon a exprimé sa consternation et son soutien aux fidèles de la paroisse."
+      }
+    },
+    {
+      "term": "caserma",
+      "countries": [
+        "IT"
+      ],
+      "category": "world",
+      "news": "https://www.rainews.it/tgr/fvg/articoli/2026/12/comandante-dei-carabinieri-punito-per-feste-con-alcol-in-caserma--8b5c2cac-c6c9-48c3-bca0-b1f2ab11bb78.html",
+      "why": {
+        "ar": "ثبت القضاء الإداري الإيطالي عقوبة تأديبية بحق قائد محطة للكارابينييري بسبب تنظيم حفلات ماجحة واستهلاك الكحول داخل الثكنة.",
+        "en": "An Italian administrative court upheld a disciplinary sanction against a Carabinieri station commander over unauthorized parties and alcohol use.",
+        "fr": "Un tribunal administratif italien a confirmé une sanction disciplinaire à l'encontre d'un commandant de gendarmerie pour des fêtes alcoolisées en caserma."
+      },
+      "summary": {
+        "ar": "رفضت المحكمة الإدارية الإيطالية طعناً مقدماً من قائد محطة تابعة لقوات الكارابينييري في إقليم فريولي، مؤكدة عقوبته التأديبية. وشملت المخالفات التي ارتكبها الضابط بين عامي 2024 و2025 ممارسة ضغوط على المرؤوسين وتنظيم سهرات متكررة داخل الثكنة العسكرية تخللها استهلاك الكحول وإصرار على مشاركة العناصر الشابة. ورغم حفظ قضية جُنائية سابقة مرتبطة بالواقعة لعدم كفاية الأدلة، أكدت المحكمة أن السلوكيات غير المهنية تبرر تماماً توقيع العقوبة الإدارية للحفاظ على الانضباط العسكري.",
+        "en": "An Italian regional administrative court rejected an appeal by a Carabinieri station commander in Friuli, upholding a strict disciplinary penalty against him. The officer faced penalties following investigations that revealed a pattern of improper behavior between 2024 and 2025, including organizing frequent drinking parties inside the barracks and pressuring junior female personnel to attend. Although a prior military criminal probe was dismissed for lack of evidence, the court ruled that the proven breaches of professional conduct fully justified disciplinary action to preserve military discipline.",
+        "fr": "Un tribunal administratif régional en Italie a rejeté le recours d'un commandant de gendarmerie (Carabinieri) dans le Frioul, confirmant une sanction disciplinaire à son encontre. L'officier avait été sanctionné pour des manquements graves commis entre 2024 et 2025, parmi lesquels l'organisation de soirées alcoolisées à l'intérieur de la caserne et des pressions exercées sur de jeunes militaires pour y participer. Bien qu'une procédure pénale ait été classée sans suite, la justice a estimé que les agissements constatés justifiaient pleinement la mesure disciplinaire."
       }
     }
   ]
