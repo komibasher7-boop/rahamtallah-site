@@ -1,23 +1,6 @@
 {
-  "updated": "2026-12-30T00:19:31.417Z",
+  "updated": "2026-12-30T00:40:06.813Z",
   "items": [
-    {
-      "term": "benfica vs sporting",
-      "countries": [
-        "IN",
-        "NG",
-        "SA",
-        "EG",
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://onefootball.com/en/video/ekstase-im-derby-de-lisboa-lukebakio-macht-den-deckel-drauf-benfica-lissabon-sporting-lissabon-44043952",
-      "why": {
-        "ar": "حقق بنفيكا فوزاً مثيراً بنتيجة 3-1 على سبورتينغ لشبونة في قمة الدوري البرتغالي.",
-        "en": "Benfica secured a 3-1 comeback victory against Sporting CP in the Portuguese Primeira Liga derby.",
-        "fr": "Benfica s'est imposé 3-1 en remontant le score face au Sporting CP lors du derby de la Primeira Liga."
-      }
-    },
     {
       "term": "إيفرتون ضد مان سيتي",
       "countries": [
@@ -27,17 +10,62 @@
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.alarabiya.net/sport/2026/12/30/%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%AA%D8%B9%D8%AB%D8%B1-%D8%A7%D9%85%D8%A7%D9%85-%D8%A7%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86-%D9%81%D9%8A-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9",
+      "news": "https://www.okaz.com.sa/sport/na/2283427",
       "why": {
-        "ar": "تعادل مانشستر سيتي سلباً مع مضيفه إيفرتون في الجولة 18 من الدوري الإنجليزي الممتاز.",
-        "en": "Manchester City were held to a goalless draw away against Everton in the Premier League.",
-        "fr": "Manchester City a concédé un match nul et vierge sur la pelouse d'Everton en Premier League."
+        "ar": "سقط مانشستر سيتي في فخ التعادل السلبي مع مضيفه إيفرتون ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
+        "en": "Manchester City were held to a goalless draw away against Everton in the eighteenth round of the English Premier League.",
+        "fr": "Manchester City a concédé un match nul et vierge sur la pelouse d'Everton lors de la dix-huitième journée du championnat d'Angleterre."
+      },
+      "summary": {
+        "ar": "سقط مانشستر سيتي في فخ التعادل السلبي مع مضيفه إيفرتون في المباراة التي أقيمت على ملعب «هيل ديكينسون» ضمن الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. وشهدت تشكيلة المدرب إنزو ماريسكا تعديلاً مفاجئاً باستبعاد الحارس دوناروما والدفع بالحارس جيرونيمو رولي بسبب أخطاء الأول الكارثية. ورغم حفاظ رولي على نظافة شباكه، فشل الهجوم في هز شباك إيفرتون. وبهذه النتيجة، رفع السيتي رصيدهم إلى 35 نقطة في المركز الثاني بفارق ثلاث نقاط عن أرسنال المتصدر، بينما وصل إيفرتون إلى 19 نقطة في المركز الثالث عشر.",
+        "en": "Manchester City played out a goalless draw against Everton at the Hill Dickinson Stadium in the eighteenth round of the Premier League. Manager Enzo Maresca made a surprise tactical change by dropping goalkeeper Gianluigi Donnarumma due to recent errors, handing Gerónimo Rulli a start in goal. Although Rulli kept a clean sheet, City failed to break down the Everton defence. The draw leaves Manchester City in second place with 35 points, three behind leaders Arsenal, while Everton move up to 19 points in thirteenth position.",
+        "fr": "Manchester City a concédé un match nul et vierge face à Everton lors de la dix-huitième journée de Premier League. L'entraîneur Enzo Maresca a procédé à un changement surprise en écartant le gardien Gianluigi Donnarumma pour titulariser Gerónimo Rulli en raison de performances en deçà des attentes. Bien que Rulli ait gardé sa cage inviolée, les Citizens n'ont pas réussi à trouver la faille. Ce résultat porte le total de Manchester City à 35 points à la deuxième place, à trois longueurs du leader Arsenal, tandis qu'Everton totalise 19 points à la treizième place."
+      }
+    },
+    {
+      "term": "benfica vs sporting",
+      "countries": [
+        "NG",
+        "SA",
+        "EG",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/cq9vvn4nreldt",
+      "why": {
+        "ar": "قلب بنفيكا تأخره ليحقق فوزاً ثميناً بنتيجة 3-1 على سبورتينغ لشبونة في الديربي ضمن الدوري البرتغالي.",
+        "en": "Benfica came from behind to secure a 3-1 victory against Sporting CP in the Lisbon derby in the Portuguese Primeira Liga.",
+        "fr": "Benfica a renversé le Sporting CP pour s'imposer 3-1 lors du derby de Lisbonne en Primeira Liga portugaise."
+      },
+      "summary": {
+        "ar": "استضاف بنفيكا غريمه سبورتينغ لشبونة في قمة الجولة السادسة عشرة من الدوري البرتغالي الممتاز ونجح في قلب تأخره إلى فوز مستحق بثلاثة أهداف مقابل هدف. افتتح سبورتينغ التسجيل بهدف حمل توقيع رودريغو زالازار، قبل أن يعود بنفيكا بقوة عبر أهداف فانجيليس بافليديس وجيانلوكا بريستياني ودودي لوكيباكيو. ساهم هذا الانتصار في تعزيز مسيرة بنفيكا وملاحقة صدارة جدول الترتيب وسط أجواء جماهيرية حماسية كبيرة في لشبونة.",
+        "en": "Benfica hosted Sporting CP in the sixteenth round of the Portuguese Primeira Liga and staged a comeback to win 3-1. Sporting initially took the lead through Rodrigo Zalazar, but Benfica responded decisively with goals from Vangelis Pavlidis, Gianluca Prestianni, and Dodi Lukebakio. The victory in the Lisbon derby keeps Benfica in strong contention near the top of the league standings following an intense encounter.",
+        "fr": "Benfica a accueilli le Sporting CP lors de la seizième journée de la Primeira Liga portugaise et s'est imposé 3-1 après avoir été mené au score. Le Sporting a ouvert la marque par Rodrigo Zalazar, avant que Benfica ne réagisse par l'intermédiaire de Vangelis Pavlidis, Gianluca Prestianni et Dodi Lukebakio. Cette victoire dans le derby de Lisbonne permet à Benfica de rester au contact du sommet du classement."
+      }
+    },
+    {
+      "term": "everton vs man city",
+      "countries": [
+        "SA",
+        "AE",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
+      "why": {
+        "ar": "حقق إيفرتون تعادلاً صعباً ومهمًا أمام ضيفه مانشستر سيتي بدون أهداف في الدوري الإنجليزي الممتاز.",
+        "en": "Everton earned a hard-fought goalless draw against visiting Manchester City in the English Premier League.",
+        "fr": "Everton a arraché un match nul mérité et sans buts face à Manchester City en Premier League."
+      },
+      "summary": {
+        "ar": "انتزع إيفرتون تعادلاً سلبيًا ثمينًا من مانشستر سيتي على ملعبه في الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. واجه مانشستر سيتي صعوبات هجومية رغم سيطرته على مجريات اللعب، بعدما أجرى مدربه إنزو ماريسكا تعديلات في التشكيلة الأساسية شملت إبعاد الحارس دوناروما. وعزز إيفرتون بهذا التعادل صلابته الدفاعية ليرفع رصيده إلى 19 نقطة مبتعداً عن مراكز الخطر، بينما فوترة السيتي فرصة تقليص الفارق مع أرسنال المتصدر.",
+        "en": "Everton secured a resilient goalless draw against Manchester City at home in the eighteenth round of the Premier League. Manchester City struggled to convert their possession into goals under manager Enzo Maresca, who made notable changes including benching regular goalkeeper Gianluigi Donnarumma. The hard-earned point lifts Everton to 19 points as they look to steer clear of the relegation battle, while City missed a chance to apply pressure on leaders Arsenal.",
+        "fr": "Everton a obtenu un match nul précieux et sans buts contre Manchester City lors de la dix-huitième journée du championnat anglais. Les Citizens ont éprouvé des difficultés offensives malgré les choix tactiques de l'entraîneur Enzo Maresca, qui a notamment décidé de se passer de son gardien titulaire. Ce résultat permet à Everton d'engranger un point important pour atteindre 19 unités au classement, tandis que Manchester City manque l'occasion de se rapprocher de la tête."
       }
     },
     {
       "term": "australia vs new zealand",
       "countries": [
-        "US",
         "DE",
         "FR",
         "AU"
@@ -45,9 +73,14 @@
       "category": "sports",
       "news": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/ball-by-ball-commentary",
       "why": {
-        "ar": "تواصلت المنافسة القوية بين منتخب أستراليا ونظيره النيوزيلندي في اليوم الأخير من الاختبار الثالث للكريكت.",
-        "en": "Australia and New Zealand battled fiercely on the final day of the third Test match.",
-        "fr": "L'Australie et la Nouvelle-Zélande se sont affrontées intensément lors de la dernière journée du troisième Test."
+        "ar": "تواصلت المنافسة القوية في اليوم الرابع من اختبار الكريكيت الثالث بين أستراليا ونيوزيلندا.",
+        "en": "The battle continued into the fourth and fifth days of the third Test match between Australia and New Zealand.",
+        "fr": "La lutte s'est poursuivie lors de la quatrième journée du troisième test-match de cricket entre l'Australie et la Nouvelle-Zélande."
+      },
+      "summary": {
+        "ar": "شهد اليوم الرابع من اختبار الكريكيت الثالث بين منتخبي أستراليا ونيوزيلندا صراعاً محتدماً على أرض المقطع. نجح المنتخب الأسترالي في بناء تقدم مهم مستفيداً من الأداء الصلب لبعض أبرز لاعبيه، وفي مقدمتهم ستيف سميث الذي سجل نصف قرن من النقاط دون أن يُحسب ضده أي خروج. وسعى الفريقان لحسم مجريات اللقاء ضمن سلسلة المباريات المقامة في أستراليا لموسم 2026-2027.",
+        "en": "The third Test match between Australia and New Zealand saw intense action heading into the fourth and fifth days of play. Australia battled to secure a crucial lead over New Zealand, bolstered by a resilient unbeaten half-century from veteran batsman Steve Smith. Both sides fought hard for dominance in the ongoing bilateral Test series hosted in Australia for the 2026-2027 season.",
+        "fr": "Le troisième test-match opposant l'Australie à la Nouvelle-Zélande a offert un spectacle intense lors des quatrième et cinquième jours de compétition. L'Australie a pris l'avantage dans la partie grâce notamment à une performance solide et un demi-siècle de courses inscrit sans être éliminé par Steve Smith. Les deux équipes se disputent la victoire finale dans le cadre de cette tournée en Australie."
       }
     },
     {
@@ -60,23 +93,72 @@
       "category": "sports",
       "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-4-%D8%AF%D9%82%D8%A7%D9%8A%D9%94%D9%82-%D8%AA%D9%83%D9%81%D9%8A--%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%AF%D9%8A-%D8%B2%D9%8A%D8%B1%D8%A8%D9%8A-%D8%A8%D8%A7%D9%94%D9%81%D8%B6%D9%84-%D8%B7%D8%B1%D9%8A%D9%82%D8%A9-%D9%85%D9%85%D9%83%D9%86%D8%A9/blt66a4c0006de0fe4f",
       "why": {
-        "ar": "تعادل توتنهام مع برايتون بهدف لمثله في المباراة التي شهدت تسجيل عمر مرموش هدفا مبكرا.",
-        "en": "Tottenham drew 1-1 with Brighton in a Premier League match where Omar Marmoush scored early.",
-        "fr": "Tottenham a fait match nul 1-1 contre Brighton lors d'un match de Premier League marqué par un but précoce d'Omar Marmoush."
+        "ar": "افتتح المصري عمر مرموش التسجيل لتوتنهام بعد أربع دقائق فقط في مواجهة برايتون بالدوري الإنجليزي.",
+        "en": "Egypt's Omar Marmoush scored for Tottenham just four minutes into their Premier League clash against Brighton.",
+        "fr": "L'international égyptien Omar Marmoush a ouvert le score pour Tottenham dès la quatrième minute face à Brighton en Premier League."
+      },
+      "summary": {
+        "ar": "رد المصري عمر مرموش بأفضل طريقة ممكنة على انتقادات مدربه روبرتو دي زيربي، بعدما افتتح التسجيل لتوتنهام أمام برايتون ضمن الجولة 18 من الدوري الإنجليزي الممتاز. وعاد مرموش إلى التشكيل الأساسي ليحتاج إلى أربع دقائق فقط لاستغلال تمريرة رأسية من ماتيس تيل وينطلق من منتصف الملعب مسجلاً هدف التقدم. وبهذا الهدف، رفع المهاجم المصري رصيده إلى هدفين بقميص السبيرز منذ انضمامه في الصيف الماضي، في مباراة انتهت بتعادل ومواجهة قوية بين الفريقين.",
+        "en": "Egyptian forward Omar Marmoush responded to recent criticism from manager Roberto De Zerbi by scoring early in Tottenham's Premier League match against Brighton. Recalled to the starting lineup for the eighteenth round fixture, Marmoush needed only four minutes to latch onto a headed pass from Mathys Tel and race through to score. The goal marks his second for Spurs since arriving from Manchester City in August, helping his side establish an early lead in an entertaining encounter.",
+        "fr": "L'attaquant égyptien Omar Marmoush a répondu de la meilleure des manières aux critiques de son entraîneur Roberto De Zerbi en marquant rapidement lors du match de Premier League entre Tottenham et Brighton. De retour dans le onze de départ, Marmoush n'a eu besoin que de quatre minutes pour convertir une passe de Mathys Tel et tromper la défense adverse. Ce deuxième réalisation sous les couleurs des Spurs vient couronner sa prestation dans cette rencontre."
       }
     },
     {
-      "term": "luke littler",
+      "term": "بنفيكا ضد سبورتينغ",
       "countries": [
-        "FR",
-        "IT"
+        "SA",
+        "EG",
+        "IQ"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/darts/live/cmlywgz4e8jvt",
+      "news": "https://m.dongqiudi.com/ar/article/100111227",
       "why": {
-        "ar": "تأهل لوك ليتلر إلى الدور ربع النهائي من بطولة العالم للفلېمش بعد تحقيقه فوزا هاما.",
-        "en": "Luke Littler advanced to the quarter-finals of the World Darts Championship following a victory.",
-        "fr": "Luke Littler s'est qualifié pour les quarts de finale du Championnat du monde de fléchettes après une victoire."
+        "ar": "قلب بنفيكا تأخره بهدف إلى فوز بنتيجة 3-1 على سبورتينغ لشبونة في قمة الدوري البرتغالي.",
+        "en": "Benfica overturned a deficit to defeat Sporting Lisbon 3-1 in a crucial clash in the Portuguese league.",
+        "fr": "Benfica a renversé la situation pour s'imposer 3-1 face au Sporting Lisbonne lors du sommet du championnat portugais."
+      },
+      "summary": {
+        "ar": "شهد ملعب بنفيكا مواجهة نارية أمام سبورتينغ لشبونة في الجولة السادسة عشرة من الدوري البرتغالي الممتاز، حيث انتهت المباراة بفوز أصحاب الأرض بنتيجة 3-1. تقدم سبورتينغ مبكراً عبر رودريغو زالازار، لكن بنفيكا عاد بقوة وسجل ثلاثية تناوب عليها فانجيليس بافليديس، وجيانلوكا بريستياني، ودودي لوكيباكيو. وأشعلت هذه النتيجة منافسات الدوري ومنحت بنفيكا دفعة معنوية كبيرة في سباق الصدارة.",
+        "en": "Benfica hosted Sporting Lisbon in the sixteenth round of the Portuguese Primeira Liga, securing a 3-1 victory after overcoming an early deficit. Rodrigo Zalazar initially put Sporting ahead, but Benfica responded decisively with goals from Vangelis Pavlidis, Gianluca Prestianni, and Dodi Lukebakio. The derby win provides Benfica with crucial momentum as they maintain pressure at the top of the league table.",
+        "fr": "Benfica a accueilli le Sporting Lisbonne pour le compte de la seizième journée de la Primeira Liga, s'imposant finalement 3-1. Après l'ouverture du score de Rodrigo Zalazar pour les visiteurs, Benfica a réagi par l'intermédiaire de Vangelis Pavlidis, Gianluca Prestianni et Dodi Lukebakio. Ce succès dans le derby relance pleinement les ambitions de Benfica dans le haut du tableau."
+      }
+    },
+    {
+      "term": "steve smith",
+      "countries": [
+        "GB",
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://www.theguardian.com/sport/live/2026/dec/30/australia-v-new-zealand-third-test-boxing-day-five-cricket-mcg-live-updates",
+      "why": {
+        "ar": "حقق الأسترالي ستيف سميث نصف قرن من النقاط دون إخراج في اختبار الكريكيت ضد نيوزيلندا.",
+        "en": "Australian batsman Steve Smith scored an unbeaten half-century in the third Test match against New Zealand.",
+        "fr": "Le batteur australien Steve Smith a réalisé un demi-siècle de courses sans être éliminé lors du troisième test-match contre la Nouvelle-Zélande."
+      },
+      "summary": {
+        "ar": "سجل اللاعب الأسترالي المخضرم ستيف سميث نصف قرن من النقاط دون أن يُخرج في اليوم الرابع من اختبار الكريكيت الثالث المقام ضد منتخب نيوزيلندا. ساهم هذا الأداء الثابت في قيادة المنتخب الأسترالي نحو بناء تقدم مهم خلال مجريات اليوم الأخير من المواجهة. وفي سياق منفصل بعيد عن ملاعب الكريكيت، شهدت الأخبار الرياضية الأمريكية استبعاد اللاعب السابق ستيف سميث من قائمة قاعة مشاهير كرة القدم الأمريكية للمرة السادسة.",
+        "en": "Veteran Australian cricketer Steve Smith anchored his team's innings with an unbeaten half-century on day four of the third Test against New Zealand, helping Australia build a vital lead. In separate American sports news, former NFL star Steve Smith was notably snubbed by Pro Football Hall of Fame voters for the sixth time, sparking discussions among analysts and fans regarding his career legacy.",
+        "fr": "Le joueur australien Steve Smith a réalisé une performance solide en inscrivant un demi-siècle de courses sans être éliminé lors de la quatrième journée du troisième test-match face à la Nouvelle-Zélande. Par ailleurs, dans l'actualité du football américain, l'ancien joueur Steve Smith a manqué pour la sixième fois son entré au Pro Football Hall of Fame, suscitant de nombreuses réactions outre-Atlantique."
+      }
+    },
+    {
+      "term": "spurs vs brighton",
+      "countries": [
+        "AE",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
+      "why": {
+        "ar": "سجل عمر مرموش هدفاً مبكراً لتوتنهام، لكن برايتون عاد في النتيجة ليخطف نقاط المباراة.",
+        "en": "Omar Marmoush scored early for Tottenham, but Brighton mounted a comeback to deny Spurs.",
+        "fr": "Omar Marmoush a ouvert la marque pour Tottenham, mais Brighton a inversé la tendance pour l'emporter."
+      },
+      "summary": {
+        "ar": "خاض توتنهام مواجهة قوية أمام برايتون ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. تمكن المهاجم المصري عمر مرموش من افتتاح التسجيل مبكراً لتوتنهام بعد مرور أربع دقائق فقط على بداية اللقاء مستغلاً تمريرة رأسية من ماتيس تيل. ورغم هذه البداية القوية، نجح برايتون في تنظيم صفوفه والعودة في النتيجة خلال الشوط الثاني ليحقق ريمونتادا وينتزع النقاط الثلاث من ملعب اللقاء.",
+        "en": "Tottenham faced Brighton in an action-packed Premier League fixture where Egyptian forward Omar Marmoush opened the scoring in just the fourth minute. Returning to the starting lineup, Marmoush capitalized on an assist from Mathys Tel to put Spurs ahead early. However, Brighton mounted a resilient second-half comeback to turn the match around and deny Tottenham the victory.",
+        "fr": "Tottenham a affronté Brighton lors d'une rencontre animée de Premier League, marquée par l'ouverture rapide du score de l'attaquant Omar Marmoush dès la quatrième minute. Bien lancé par ses coéquipiers, le joueur égyptien a concrétisé la domination initiale des Spurs. Cependant, Brighton a su réagir après la pause pour renverser le score et s'imposer au terme de ce match disputé."
       }
     },
     {
@@ -88,23 +170,33 @@
       "category": "sports",
       "news": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
       "why": {
-        "ar": "حقّق ليدز يونايتد فوزاً كبيراً بخماسية نظيفة على حساب هال سيتي في دوري البطولة الإنجليزية.",
-        "en": "Leeds United cruised to a 5-3 away victory against Hull City in the Championship.",
-        "fr": "Leeds United s'est largement imposé 5-0 sur la pelouse de Hull City en Championship."
+        "ar": "سحق ليدز يونايتد مضيفه هال سيتي بخمسة أهداف نظيفة ليقتحم مربع الذهبي في دوري الشامبيونشيب.",
+        "en": "Leeds United cruised to a 5-0 victory away against Hull City to move into the top four of the Championship.",
+        "fr": "Leeds United s'est largement imposé 5-0 sur la pelouse de Hull City pour intégrer le top 4 de la Championship."
+      },
+      "summary": {
+        "ar": "حقق فريق ليدز يونايتد تحت قيادة المدرب دانيال فاركي فوزاً كبيراً ومستحقاً بخمسة أهداف دون رد على حساب مضيفه هال سيتي. كسر ليدز بهذا الانتصار الساحق سجل هال سيتي الخالي من الهزائم على ملعبه، ليحصد النقاط الثلاث ويرتقي إلى المركز الرابع في جدول ترتيب دوري الدرجة الأولى الإنجليزي \"شامبيونشيب\".",
+        "en": "Leeds United delivered a commanding performance to defeat Hull City 5-0 away from home under manager Daniel Farke. The emphatic victory shattered Hull City's unbeaten home record in the Championship and propelled Leeds into the top four of the league standings as the promotion race intensifies.",
+        "fr": "Leeds United a écrasé Hull City sur le score sans appel de 5-0 à l'extérieur sous la direction de l'entraîneur Daniel Farke. Cette démonstration de force a mis fin à la série d'invincibilité à domicile de Hull City et permet à Leeds de s'emparer de la quatrième place du classement en Championship."
       }
     },
     {
-      "term": "kailum graves",
+      "term": "golden knights vs blackhawks",
       "countries": [
-        "GB",
-        "AU"
+        "US",
+        "CA"
       ],
-      "category": "culture",
-      "news": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "category": "sports",
+      "news": "https://www.nhl.com/news/vegas-golden-knights-chicago-blackhawks-game-preview-december-29-2026",
       "why": {
-        "ar": "واجه الكاتب الأسترالي كايلوم غريفز اتهامات واسعة النطاق بالاعتماد الكلي على الذكاء الاصطناعي التوليدي في أعماله.",
-        "en": "Australian writer Kailum Graves faced widespread accusations of wholesale reliance on generative AI for his literary works.",
-        "fr": "L'écrivain australien Kailum Graves fait l'objet de accusations généralisées d'utilisation massive de l'IA générative."
+        "ar": "التقى فريقا فيغاس غولدن نايتس وتامبا باي شيكاغو بلاكهوكس ضمن منافسات دوري الهوكي الوطني.",
+        "en": "The Vegas Golden Knights faced the Chicago Blackhawks in a regular-season National Hockey League matchup.",
+        "fr": "Les Vegas Golden Knights ont affronté les Chicago Blackhawks dans le cadre du championnat de la LNH."
+      },
+      "summary": {
+        "ar": "خاض فريق فيغاس غولدن نايتس مواجهة مرتقبة خارج ملعبه ضد شيكاغو بلاكهوكس ضمن دوري الهوكي الوطني للـNHL. دخل فيغاس اللقاء سعياً لكسر سلسلة من النتائج السلبية التنافسية بعد خسارته الأخيرة في الوقت الإضافي أمام مينيسوتا وايلد، بينما واصل شيكاغو خوض مبارياته وسط غياب بعض العناصر للإصابة مثل المهاجم باتريك كين الذي يعاني من تورم طفيف بعد عودته.",
+        "en": "The Vegas Golden Knights traveled to play the Chicago Blackhawks in a National Hockey League regular-season fixture. Vegas sought to bounce back from a tight overtime loss to the Minnesota Wild, while Chicago managed their lineup amidst minor injuries, including forward Patrick Kane dealing with lingering swelling. Both teams aimed to secure crucial points in a competitive stretch of the season.",
+        "fr": "Les Vegas Golden Knights ont affronté les Chicago Blackhawks lors d'une rencontre de la Ligue nationale de hockey. L'équipe de Vegas cherchait à se relancer après une courte défaite en prolongation face au Minnesota Wild, tandis que Chicago gérait plusieurs pépins physiques au sein de son effectif pour aborder ce match au sommet."
       }
     },
     {
@@ -116,9 +208,90 @@
       "category": "sports",
       "news": "https://www.bbc.com/sport/football/live/c5399nenz1z7t",
       "why": {
-        "ar": "تعادل شيفيلد يونايتد مع مضيفه ديربي كاونتي بهدفين لكل منهما بعد تأخره بهدفين في الشوط الأول.",
-        "en": "Sheffield United salvaged a 2-2 draw away against Derby County after trailing by two goals at halftime.",
-        "fr": "Sheffield United a arraché un match nul 2-2 sur le terrain de Derby County après avoir été mené de deux buts à la pause."
+        "ar": "تعادل شيفيلد يونايتد مع مضيفه ديربي كاونتي بهدفين لكل فريق بعد تأخره بهدفين في الشوط الأول.",
+        "en": "Sheffield United came from two goals down to salvage a 2-2 draw away against Derby County.",
+        "fr": "Sheffield United a arraché un match nul 2-2 sur le terrain de Derby County après avoir été mené par deux buts."
+      },
+      "summary": {
+        "ar": "نجح شيفيلد يونايتد في العودة بنتيجة التعادل 2-2 أمام مضيفه ديربي كاونتي في مباراة مثيرة بدوري الدرجة الأولى الإنجليزي. تقدم ديربي كاونتي بهدفين في الشوط الأول عن طريق ركلة جزاء نفذها كارلتون موريس وهدف ثانٍ سجله لارس-يورغن سالفيسن. وفي الشوط الثاني، قلص جوردان آيو الفارق لشيفيلد قبل أن يسجل بن بريرتون دياز هدف التعادل القاتل متأخراً، ليمدد ديربي سلسلته الخالية من الهزائم إلى سبع مباريات.",
+        "en": "Sheffield United staged a spirited second-half comeback to draw 2-2 away against Derby County in the Championship. Derby had built a comfortable two-goal lead by halftime courtesy of a Carlton Morris penalty and a close-range finish by Lars-Jorgen Salvesen. However, Jordan Ayew pulled one back for the Blades before former Derby loanee Ben Brereton Diaz secured the equalizer late in the game, extending Derby's unbeaten run to seven matches.",
+        "fr": "Sheffield United a réalisé une belle remontée pour arracher le match nul 2-2 sur la pelouse de Derby County en Championship. Mené de deux buts à la pause après des réalisations de Carlton Morris et Lars-Jorgen Salvesen, Sheffield a réagi en seconde période grâce à Jordan Ayew et à un but tardif de Ben Brereton Diaz, permettant aux deux équipes de se partager les points."
+      }
+    },
+    {
+      "term": "hornets vs magic",
+      "countries": [
+        "GB",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-charlotte-hornets-prediction-odds-6020023/",
+      "why": {
+        "ar": "حقق تشارلوت هورنتس فوزاً مهماً على أورلاندو ماجيك ضمن مباريات دوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Charlotte Hornets secured a strong victory against the Orlando Magic in the latest NBA regular-season action.",
+        "fr": "Les Charlotte Hornets l'ont emporté face au Orlando Magic lors d'une rencontre du championnat NBA."
+      },
+      "summary": {
+        "ar": "التقى فريقا أورلاندو ماجيك وتشارلوت هورنتس في مواجهة جديدة ضمن منافسات دوري كرة السلة الأمريكي للمحترفين (NBA). يدخل الفريقان اللقاء وسط مستويات متقاربة وسجل هجومي جيد، حيث يعتمد أورلاندو على تألق لاعبين مثل كيفن بورتر جونيور ودسمنت بين، بينما يقود تشارلوت اللاعب براندون ميلر ودينيس شرودر لتحقيق الانتصارات المتتالية في المباريات الأخيرة وتعزيز مواقعهم في جدول الترتيب.",
+        "en": "The Orlando Magic and the Charlotte Hornets faced off in an NBA regular-season contest following strong recent runs of form. Orlando relied on offensive contributions from Kevin Porter Jr. and Desmond Bane, while Charlotte countered with standout performances from Brandon Miller and Dennis Schröder. Both teams showcased their scoring abilities in an anticipated matchup within the league standings.",
+        "fr": "Le Orlando Magic et les Charlotte Hornets se sont affrontés dans le cadre du championnat NBA au terme de séries de victoires encourageantes. Orlando a pu compter sur des joueurs comme Kevin Porter Jr. et Desmond Bane, tandis que Charlotte s'est appuyé sur les performances de Brandon Miller et Dennis Schröder pour animer cette confrontation très disputée."
+      }
+    },
+    {
+      "term": "kailum graves",
+      "countries": [
+        "GB",
+        "CA"
+      ],
+      "category": "culture",
+      "news": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+      "why": {
+        "ar": "واجه الكاتب الأسترالي كايلوم غريفز اتهامات واسعة بالاعتماد الشامل على الذكاء الاصطناعي في أعماله الأدبية.",
+        "en": "Australian writer Kailum Graves faced widespread accusations of heavily relying on generative artificial intelligence for his debut literary works.",
+        "fr": "L'écrivain australien Kailum Graves a fait l'objet d'accusations généralisées concernant l'utilisation massive de l'intelligence artificielle générative pour ses écrits."
+      },
+      "summary": {
+        "ar": "تصدر الكاتب الأسترالي كايلوم غريفز العناوين بعد توجيه اتهامات له بالاستخدام الواسع وغير المتوقع لأدوات الذكاء الاصطناعي التوليدي في تأليف أعماله الأولى. وجاءت هذه الاتهامات بعد فوز غريفز بالعديد من الجوائز الأدبية المرموقة خلال عامه الأول ككاتب، مما أثار جدلاً واسعاً في الأوساط الثقافية والأدبية حول أصالة الأعمال الناتجة عن التقنيات الحديثة ومعايير جوائز الكتابة.",
+        "en": "Debut Australian author Kailum Graves found himself at the center of a literary controversy after being accused of wholesale reliance on generative artificial intelligence to produce his award-winning works. Graves, who had secured multiple literary prizes during his debut year in 2026, faced intense scrutiny from critics and peers regarding the authenticity of his writing and the integrity of modern literary awards.",
+        "fr": "L'écrivain débutant australien Kailum Graves s'est retrouvé au cœur d'une vive polémique après avoir été accusé d'avoir eu recours à l'intelligence artificielle générative pour rédiger ses ouvrages. Ayant remporté plusieurs prix littéraires prestigieux au cours de sa première année, l'auteur fait face à des interrogations croissantes sur l'authenticité de ses créations dans le milieu culturel."
+      }
+    },
+    {
+      "term": "benfica – sporting",
+      "countries": [
+        "MA",
+        "DZ"
+      ],
+      "category": "sports",
+      "news": "https://www.ojogo.pt/futebol/artigo/a-cronica-do-benfica-sporting-aguia-sabe-dar-a-volta-a-leao-atraido-pelos-ferros/18163945",
+      "why": {
+        "ar": "فاز بنفيكا على غريمه سبورتينغ لشبونة بنتيجة 3-1 في مباراة ديربي لشبونة بالدوري البرتغالي.",
+        "en": "Benfica defeated rivals Sporting Lisbon 3-1 in the Lisbon derby clash in the Portuguese league.",
+        "fr": "Benfica s'est imposé 3-1 face à son rival du Sporting Lisbonne lors du derby en championnat portugais."
+      },
+      "summary": {
+        "ar": "حسم بنفيكا ديربي لشبونة المثير لصالحه بفوزه 3-1 على سبورتينغ لشبونة ضمن منافسات الدوري البرتغالي الممتاز. بادر سبورتينغ بالتسجيل عن طريق رودريغو زالازار في الشوط الأول، قبل أن ينتفض أصحاب الأرض ويسجلوا ثلاثة أهداف متتالية عبر بافليديس وبريستياني ولوكيباكيو. ساعد هذا الفوز الثمين نادي بنفيكا على الحفاظ على مركزه المتقدم وملاحقة المتصدر بورتو في جدول الترتيب.",
+        "en": "Benfica secured a crucial 3-1 victory against Sporting Lisbon in the high-profile Lisbon derby within the Portuguese Primeira Liga. Sporting took an early lead through Rodrigo Zalazar, but Benfica mounted a strong comeback with goals from Pavlidis, Prestianni, and Lukebakio. The victory allows Benfica to maintain pace with league leaders Porto following an intense domestic showdown.",
+        "fr": "Benfica a remporté le derby de Lisbonne face au Sporting sur le score de 3-1 en Primeira Liga. Après l'ouverture du score de Rodrigo Zalazar pour les visiteurs, Benfica a renversé la vapeur grâce à des réalisations de Pavlidis, Prestianni et Lukebakio, consolidant ainsi sa place dans le haut du classement aux côtés de Porto."
+      }
+    },
+    {
+      "term": "hornets – magic",
+      "countries": [
+        "DE",
+        "FR"
+      ],
+      "category": "sports",
+      "news": "https://www.sportsgambler.com/betting-tips/basketball/orlando-magic-vs-charlotte-hornets-prediction-odds-6020023/",
+      "why": {
+        "ar": "التقى أورلاندو ماجيك مع تشارلوت هورنتس في مباراة مثيرة بدوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Orlando Magic went head-to-head against the Charlotte Hornets in an exciting regular-season NBA fixture.",
+        "fr": "Le Orlando Magic a affronté les Charlotte Hornets dans le cadre du championnat nord-américain de basketball NBA."
+      },
+      "summary": {
+        "ar": "خاض فريق أورلاندو ماجيك مواجهة قوية أمام تشارلوت هورنتس ضمن منافسات دوري كرة السلة الأمريكي للمحترفين (NBA). سعى أورلاندو لمواصلة نتائجه الإيجابية بعد فوزه الأخير على ميلووكي باكس بقيادة كيفن بورتر جونيور، بينما دخل تشارلوت اللقاء بعد سلسلة انتصارات متتالية خارج ملعبه بقيادة المتألق براندون ميلر ودينيس شرودر، في مباراة تميزت بمستويات هجومية عالية.",
+        "en": "The Orlando Magic squared off against the Charlotte Hornets in an action-packed regular-season NBA contest. Orlando aimed to extend their winning momentum following a victory over the Milwaukee Bucks led by Kevin Porter Jr., while Charlotte sought to maintain their streak on the road behind standout performances from Brandon Miller and Dennis Schröder in a high-scoring affair.",
+        "fr": "Le Orlando Magic a croisé le fer avec les Charlotte Hornets lors d'un match de saison régulière de NBA. Orlando cherchait à confirmer sa bonne forme après un succès face aux Milwaukee Bucks, tandis que Charlotte s'appuyait sur ses récents résultats positifs à l'extérieur pour disputer cette rencontre offensive."
       }
     },
     {
@@ -130,9 +303,33 @@
       "category": "sports",
       "news": "https://www.vi.nl/video/maresca-bevestigt-dat-kans-voor-rulli-bij-man-city-dichtbij-komt",
       "why": {
-        "ar": "شارك حارس المرمى خيرونيمو رولي أساسياً مع مانشستر سيتي وحافظ على نظافة شباكه أمام إيفرتون.",
-        "en": "Goalkeeper Gerónimo Rulli started for Manchester City and kept a clean sheet in the match against Everton.",
-        "fr": "Le gardien Gerónimo Rulli a été titularisé avec Manchester City et a gardé sa cage inviolée face à Everton."
+        "ar": "شارك الحارس الأرجنتيني جيرونيمو رولي أساسياً مع مانشستر سيتي وحافظ على نظافة شباكه أمام إيفرتون.",
+        "en": "Argentine goalkeeper Gerónimo Rulli started for Manchester City and kept a clean sheet against Everton.",
+        "fr": "Le gardien argentin Gerónimo Rulli a été titularisé avec Manchester City et a gardé sa cage inviolée face à Everton."
+      },
+      "summary": {
+        "ar": "شارك الحارس الأرجنتيني المخضرم جيرونيمو رولي أساسياً في تشكيلة مانشستر سيتي أمام إيفرتون، بعد قرار المدرب إنزو ماريسكا باستبعاد الحارس الإيطالي جانلويجي دوناروما إثر أخطائه المتكررة. ونجح رولي، البالغ من العمر 34 عاماً والذي انضم للفريق في أغسطس قادماً من مارسيليا، في الحفاظ على نظافة شباكه في اللقاء الذي انتهى بالتعادل السلبي، ليثبت جدارته بالفرصة التي منحها له الجهاز الفني.",
+        "en": "Experienced Argentine goalkeeper Gerónimo Rulli made his Premier League start for Manchester City against Everton, replacing the error-prone Gianluigi Donnarumma as decided by manager Enzo Maresca. The 34-year-old summer signing from Marseille successfully kept a clean sheet in the goalless draw, justifying the coaching staff's decision to hand him a crucial starting role between the posts.",
+        "fr": "Le gardien argentin Gerónimo Rulli a été titularisé dans les cages de Manchester City face à Everton, suite à la décision de l'entraîneur Enzo Maresca d'écarter Gianluigi Donnarumma en raison de ses récentes erreurs. Recruté l'été dernier en provenance de Marseille, le portier de 34 ans a réussi à garder sa cage inviolée lors de ce match nul."
+      }
+    },
+    {
+      "term": "southampton vs west ham",
+      "countries": [
+        "IN",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/articles/cw0kkgr75gglo?xtor=AL-72-%5Bpartner%5D-%5Bnewsbreak.com%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+      "why": {
+        "ar": "تغلب وست هام يونايتد على مضيفه ساوثهامبتون بثلاثية نظيفة في الدوري الإنجليزي الممتاز.",
+        "en": "West Ham United secured a comfortable 3-0 away victory against Southampton in the English Premier League.",
+        "fr": "West Ham United s'est nettement imposé 3-0 sur la pelouse de Southampton en Premier League."
+      },
+      "summary": {
+        "ar": "سقط فريق ساوثهامبتون على ملعبه «سانت ماري» بهزيمة قاسية بثلاثة اهداف دون رد أمام ضيفه وست هام يونايتد ضمن منافسات الدوري الإنجليزي الممتاز. وتألق في صفوف الهامرز اللاعب توماش سوتشيك الذي سجل هدفين قاد بهما فريقه لانتصار مستحق خارج الديار، مما وضع ضغوطاً إضافية على الجهاز الفني لساوثهامبتون بقيادة المدرب توندا إيكيرت بعد سلسلة النتائج السلبية.",
+        "en": "Southampton suffered a disappointing 3-0 defeat at St Mary's Stadium against visiting West Ham United in the Premier League. Midfielder Tomas Soucek stood out for the Hammers by scoring twice to seal a comprehensive away win, leaving Southampton head coach Tonda Eckert under mounting pressure following another setback for the Saints.",
+        "fr": "Southampton s'a incliné 3-0 à domicile au stade St Mary's face à West Ham United en Premier League. Le milieu de terrain Tomas Soucek a brillé en inscrivant un doublé pour offrir une victoire nette aux Hammers, compliquant un peu plus la situation de l'entraîneur de Southampton, Tonda Eckert."
       }
     },
     {
@@ -143,114 +340,14 @@
       "category": "business",
       "news": "https://www.t-online.de/mobilitaet/aktuelles/id_101596042/bmw-zurueckgerufen-brandrisiko-bei-diesen-modellen-droht-die-stilllegung.html",
       "why": {
-        "ar": "تُواجه عشرات آلاف سيارات بي إم دبليو في ألمانيا خطر إيقاف ترخيصها بسبب عدم إصلاح عطل في أنظمة الإشعال.",
-        "en": "Tens of thousands of BMW cars in Germany face potential registration suspensions due to unaddressed starter motor fire risks.",
-        "fr": "Des dizaines de milliers de BMW en Allemagne risquent une suspension d'immatriculation en raison de risques d'incendie liés au démarreur."
-      }
-    },
-    {
-      "term": "semilla",
-      "countries": [
-        "ES"
-      ],
-      "category": "health",
-      "news": "https://www.abc.es/sociedad/consumo-vuelve-ampliar-alerta-semillas-toxicas-marcas-20261229160533-nt.html",
-      "why": {
-        "ar": "وسّعت السلطات الإسبانية التحذير الصحي ليشمل المزيد من منتجات التوابل بسبب وجود بذور سامة.",
-        "en": "Spanish health authorities expanded a food alert to include additional spice products contaminated with toxic seeds.",
-        "fr": "Les autorités sanitaires espagnoles ont élargi une alerte alimentaire concernant des épices contaminées par des graines toxiques."
-      }
-    },
-    {
-      "term": "servicio de ciudadanía e inmigración de los estados unidos",
-      "countries": [
-        "US"
-      ],
-      "category": "world",
-      "news": "https://www.univision.com/noticias/estados-unidos/aviso-de-domicilio-ante-uscis-en-2027-10-dias-de-plazo-o-multas-carcel-o-deportacion-tomalo-en-cuenta",
-      "why": {
-        "ar": "أعلنت دائرة الهجرة والجنسية الأمريكية عن تحديثات تشترط إبلاغها بتغيير العنوان خلال عشرة أيام.",
-        "en": "USCIS announced policy updates requiring non-citizens to report address changes within ten days to avoid penalties.",
-        "fr": "L'USCIS a annoncé des mises à jour obligeant les non-citoyens à signaler tout changement d'adresse dans un délai de dix jours."
-      }
-    },
-    {
-      "term": "previsioni neve",
-      "countries": [
-        "IT"
-      ],
-      "category": "world",
-      "news": "https://www.repubblica.it/cronaca/2026/12/30/news/previsioni_meteo_oggi_30_dicembre-425834440/",
-      "why": {
-        "ar": "تشهد إيطاليا تقلبات جوية تشمل أمطاراً وثلوجاً وانخفاضاً ملحوظاً في درجات الحرارة خلال عطلة نهاية الأسبوع.",
-        "en": "Italy is experiencing weather instability with rain, snow, and a noticeable drop in temperatures over the weekend.",
-        "fr": "L'Italie connaît des conditions météorologiques instables avec de la pluie, de la neige et une baisse sensible des températures."
-      }
-    },
-    {
-      "term": "harry potter show actor replaced",
-      "countries": [
-        "GB"
-      ],
-      "category": "culture",
-      "news": "https://www.imdb.com/news/ni66171223/?ref_=nmnw_art_perm",
-      "why": {
-        "ar": "تم تغيير بعض الممثلين في مسلسل هاري بوتر التلفزيوني استعداداً للموسم الثاني.",
-        "en": "Several actors in HBO's television series adaptation of Harry Potter have been recast ahead of the second season.",
-        "fr": "Plusieurs acteurs de la série télévisée Harry Potter ont été remplacés en vue de la deuxième saison."
-      }
-    },
-    {
-      "term": "finale prodiges 2026",
-      "countries": [
-        "FR"
-      ],
-      "category": "culture",
-      "news": "https://www.france.tv/france-2/prodiges/9199309-la-grande-finale.html",
-      "why": {
-        "ar": "فازت الراقصة الشابة إيليا بالنسخة النهائية من برنامج المواهب الفرنسي 'بروديغ' لعام 2026.",
-        "en": "Young dancer Émilia won the grand finale of the French talent show 'Prodiges' for 2026.",
-        "fr": "La jeune danseuse Émilia a remporté la grande finale de l'émission de télé-crochet française 'Prodiges'."
-      }
-    },
-    {
-      "term": "sergio pasapalabra hoy",
-      "countries": [
-        "ES"
-      ],
-      "category": "culture",
-      "news": "https://www.antena3.com/programas/pasapalabra/sergio-cae-eliminado-salta-sorpresa-silla-azul_202612296b34055e182d56027dbc8073.html",
-      "why": {
-        "ar": "خرج المتسابق سيرخيو بشكل مفاجئ من برنامج المسابقات الشهير 'باسابالابرا' بعد منافسة طويلة.",
-        "en": "Contestant Sergio was surprisingly eliminated from the popular game show 'Pasapalabra' after an extensive run.",
-        "fr": "Le candidat Sergio a été éliminé de manière surprenante du jeu télévisé populaire 'Pasapalabra'."
-      }
-    },
-    {
-      "term": "everton fc contra manchester city",
-      "countries": [
-        "ES"
-      ],
-      "category": "sports",
-      "news": "https://as.com/futbol/internacional/everton-manchester-city-en-directo-premier-league-hoy-en-vivo-f202612-d/",
-      "why": {
-        "ar": "انتهت مواجهة إيفرتون ومانشستر سيتي في الدوري الإنجليزي الممتاز بالتعادل السلبي دون أهداف.",
-        "en": "The Premier League fixture between Everton and Manchester City ended in a scoreless stalemate.",
-        "fr": "La rencontre de Premier League entre Everton et Manchester City s'est soldée par un match nul et vierge."
-      }
-    },
-    {
-      "term": "southampton vs west ham",
-      "countries": [
-        "IN",
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/football/articles/cw0kkgr75gglo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-      "why": {
-        "ar": "تغلب نادي وست هام يونايتد على مضيفه ساوثهامبتون ضمن منافسات دوري البطولة الإنجليزية.",
-        "en": "West Ham United secured an away victory against Southampton in the Championship fixture.",
-        "fr": "West Ham United s'est imposé à l'extérieur contre Southampton lors d'un match de Championship."
+        "ar": "تواجه عشرات آلاف سيارات بي إم دبليو في ألمانيا خطر إيقاف ترخيصها بسبب تأخر إصلاح عيوب خطيرة في محرك البدء.",
+        "en": "Tens of thousands of BMW vehicles in Germany face potential registration suspensions due to delayed repairs for a fire hazard.",
+        "fr": "Des dizaines de milliers de véhicules BMW en Allemagne risquent une interdiction de circuler en raison de retards de réparation liés à un risque d'incendie."
+      },
+      "summary": {
+        "ar": "يواجه عشرات آلاف مالكي سيارات بي إم دبليو في ألمانيا خطر سحب تراخيص سياراتهم وإيقافها عن العمل مع اقتراب الموعد النهائي الذي حددته الهيئة الفيدرالية للنقل السيارات (KBA) في 15 يناير 2027. تأتي هذه الإجراءات بسبب وجود عيب في محرك البدء (المارش) قد يسبب خطر نشوب حريق حتى في حال كانت السيارة متوقفة. وتعاني مراكز الصيانة من نقص حاد في قطع الغيار الأصلية اللازمة لإصلاح مئات الآلاف من السيارات المشمولة بالاستدعاءات الواسعة.",
+        "en": "Tens of thousands of BMW owners in Germany face potential vehicle registration suspensions as a strict deadline approaches on January 15, 2027, set by the Federal Motor Transport Authority (KBA). The recalls stem from a faulty starter motor defect that poses a fire hazard even when vehicles are parked. Dealerships and affected customers have struggled with severe shortages of replacement parts required to complete the mandatory repairs.",
+        "fr": "Des dizaines de milliers de propriétaires de BMW en Allemagne risquent une interdiction de circuler alors qu'approche la date limite fixée au 15 janvier 2027 par l'Autorité fédérale des transports automobiles (KBA). Ces mesures font suite à un rappel massif motivé par un défaut de démarreur pouvant provoquer un incendie, même à l'arrêt. Les réparations peinent à être achevées en raison de pénuries de pièces de rechange dans les ateliers."
       }
     }
   ]
