@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:32:13.779Z",
+  "updated": "2026-12-30T07:02:19.670Z",
   "sudan": [
     {
       "id": "4496c616",
@@ -144,6 +144,15 @@
       "lang": "ar",
       "image": "http://www.bing.com/th?id=ONUT.buAwsoVt2mavEdcVqn0Hcg&pid=News",
       "date": "2026-12-29T15:11:00.000Z"
+    },
+    {
+      "id": "6e7b2a9b",
+      "title": "تصفيات أمم أفريقيا 2027: مواعيد مواجهتي مصر أمام أنجولا وجنوب السودان",
+      "link": "https://www.akhbrna.ae/sports/tsfyat-amm-afryqya-2027-mwaayd/",
+      "source": "akhbrna.ae",
+      "lang": "ar",
+      "image": "http://www.bing.com/th?id=ONUT.MlVYfiY-ZTWkAdWLfI5oPQ&pid=News",
+      "date": "2026-12-29T14:36:00.000Z"
     },
     {
       "id": "d01f9db9",
@@ -711,18 +720,63 @@
       "lang": "ar",
       "image": "",
       "date": "2026-12-28T18:15:07.000Z"
-    },
-    {
-      "id": "08d2f045",
-      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
-      "link": "https://www.yahoo.com/news/world/articles/thousands-flee-sudan-border-fighting-021139543.html",
-      "source": "Yahoo",
-      "lang": "en",
-      "image": "http://www.bing.com/th?id=ONUT.WdOjbnfiSWEvEgr42xlz9A&pid=News",
-      "date": "2026-12-28T18:11:00.000Z"
     }
   ],
   "sports": [
+    {
+      "id": "ac1945ea",
+      "title": "Connelly’s CFP preview: Breaking down all four quarterfinals",
+      "link": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
+      "source": "ESPN",
+      "lang": "en",
+      "image": "",
+      "date": "2026-12-30T06:49:59.000Z"
+    },
+    {
+      "id": "34483324",
+      "title": "L'émouvant témoignage de Luis Enrique sur sa fille Xana",
+      "link": "https://www.lequipe.fr/Football/Video/L-equipe-explore-documentaire-l-emouvant-temoignage-de-luis-enrique-sur-sa-fille-xana/20248412#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-30T06:45:00.000Z"
+    },
+    {
+      "id": "30b7cf68",
+      "title": "Potentiel à confirmer, grosse blessure en début de saison : qui est Kenan Yildiz, l'ailier de la Juventus ciblé par le PSG ?",
+      "link": "https://www.lequipe.fr/Football/Article/Potentiel-a-confirmer-grosse-blessure-en-debut-de-saison-qui-est-kenan-yildiz-l-ailier-de-la-juventus-cible-par-le-psg/1753768#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-jpg/kenan-yildiz-le-joueur-de-la-juventus-turin-est-dans-le-viseur-du-psg-pour-le-mercato-de-janvier-alamy-stock-photo-icon-sport/1500000002692873/0:0,919:613-828-552-75/c4a97.jpg",
+      "date": "2026-12-30T06:45:00.000Z"
+    },
+    {
+      "id": "6e2191e6",
+      "title": "Cooper Flagg fait plier le Heat avec un triple-double, Shai Gilgeous-Alexander revient avec 40 points",
+      "link": "https://www.lequipe.fr/Basket/Actualites/Cooper-flagg-fait-plier-le-heat-avec-un-triple-double-shai-gilgeous-alexander-revient-avec-40-points/1753797#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-30T06:36:25.000Z"
+    },
+    {
+      "id": "65840789",
+      "title": "Titulaire, Rayan Cherki n'a pas saisi sa chance contre Everton et Manchester City patine encore en Premier League",
+      "link": "https://www.lequipe.fr/Football/Article/Titulaire-rayan-cherki-n-a-pas-saisi-sa-chance-contre-everton-et-manchester-city-patine-encore-en-premier-league/1753795#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-30T06:30:00.000Z"
+    },
+    {
+      "id": "d1a0f480",
+      "title": "À vos baskets : dossards pour le 10 km de Montmartre à gagner !",
+      "link": "https://www.lequipe.fr/jeux/quiz-lequipe/?gameday=3230#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-30T06:21:00.000Z"
+    },
     {
       "id": "f27443b3",
       "title": "Who am I? Plus today's other quizzes",
@@ -956,15 +1010,6 @@
       "lang": "fr",
       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
       "date": "2026-12-30T05:11:00.000Z"
-    },
-    {
-      "id": "ac1945ea",
-      "title": "Connelly’s CFP preview: Breaking down all four quarterfinals",
-      "link": "https://www.espn.com/college-football/story/_/id/50902331/playoff-quarterfinal-megapreview",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-30T05:10:04.000Z"
     },
     {
       "id": "a6b4cbb5",
@@ -1397,51 +1442,6 @@
       "lang": "fr",
       "image": "https://medias.lequipe.fr/img-photo-jpg/tyson-walker-a-gauche-a-brille-a-martin-l-equipe/1500000002692875/119:156,1844:1306-828-552-75/6861b.jpg",
       "date": "2026-12-29T21:19:31.000Z"
-    },
-    {
-      "id": "f5595e35",
-      "title": "Le bain froid Jolt Ice Bath+ chute de 220 € pour Noël",
-      "link": "https://www.lequipe.fr/Guide-d-achat/Equipements-fitness-et-muscu/Actualites/Recuperez-comme-un-pro-a-la-maison-ce-bain-froid-jolt-ice-bath-chute-de-220-et-8364-pour-noel/1752212#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-29T21:00:00.000Z"
-    },
-    {
-      "id": "f96b184c",
-      "title": "« Elle a le potentiel pour battre n'importe qui » : Beau Greaves, talent générationnel et modèle pour une pratique féminine",
-      "link": "https://www.lequipe.fr/Flechettes/Article/-elle-a-le-potentiel-pour-battre-n-importe-qui-beau-greaves-talent-generationnel-et-modele-pour-une-pratique-feminine/1753675#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-29T21:00:00.000Z"
-    },
-    {
-      "id": "796bf5dd",
-      "title": "Le skipper Kevin Escoffier ne fait pas appel de sa condamnation pour agressions sexuelles",
-      "link": "https://www.lequipe.fr/Voile/Actualites/Le-skipper-kevin-escoffier-ne-fait-pas-appel-de-sa-condamnation-pour-agressions-sexuelles/1753766#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-jpg/kevin-escoffier-a-ete-condamne-le-14-decembre-a-deux-ans-de-prison-avec-sursis-pour-agressions-sexuelles-a-reau-l-equipe/1500000002692870/0:0,2000:1333-828-552-75/0b03d.jpg",
-      "date": "2026-12-29T20:58:18.000Z"
-    },
-    {
-      "id": "94b999dc",
-      "title": "Mercato : Romelu Lukaku vers un départ de Fenerbahçe, qui cherche déjà son remplaçant",
-      "link": "https://www.lequipe.fr/Football/Actualites/Mercato-romelu-lukaku-vers-un-depart-de-fenerbahce-qui-cherche-deja-son-remplacant/1753764#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-29T20:49:09.000Z"
-    },
-    {
-      "id": "3c9884e7",
-      "title": "مالديني: رونالدو هو جوهر كرة القدم بل جوهر الرياضة بأكملها",
-      "link": "https://www.eremnews.com/sports/0ncvgo3",
-      "source": "إرم نيوز",
-      "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.wcf7tAWMZoIB8Xlw7IUxgw&pid=News",
-      "date": "2026-12-29T20:49:00.000Z"
     }
   ]
 }
