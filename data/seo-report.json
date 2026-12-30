@@ -1,27 +1,26 @@
 {
-  "at": "2026-12-29T12:58:04.378Z",
-  "pages": 3100,
-  "indexable": 3048,
-  "redirects": 2109,
-  "mb": 273,
-  "merged": 62,
-  "mergedToday": 2,
+  "at": "2026-12-30T12:10:19.990Z",
+  "pages": 2974,
+  "indexable": 333,
+  "redirects": 2319,
+  "mb": 255,
+  "merged": 63,
+  "mergedToday": 1,
   "descriptionsRepaired": 0,
-  "issues": {
-    "short description": {
-      "n": 3,
-      "e": [
-        "en/terms/index.html",
-        "fr/terms/index.html",
-        "terms/index.html"
-      ]
-    }
-  },
+  "issues": {},
   "down": [],
-  "averageMs": 249,
-  "urlsSent": 250,
+  "averageMs": 100,
+  "urlsSent": 99,
   "indexNow": 200,
   "history": [
+    {
+      "at": "2026-12-30T12:10:19.990Z",
+      "pages": 2974,
+      "indexable": 333,
+      "mb": 255,
+      "issues": 0,
+      "ms": 100
+    },
     {
       "at": "2026-12-29T12:58:04.378Z",
       "pages": 3100,
