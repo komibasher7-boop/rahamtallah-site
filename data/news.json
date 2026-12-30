@@ -1,6 +1,76 @@
 {
-  "updated": "2026-12-29T22:36:40.041Z",
+  "updated": "2026-12-30T00:18:57.193Z",
   "items": [
+    {
+      "id": "6786eb11",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "image": "",
+      "date": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "561c1114",
+      "title": "The reason why some USB ports are white",
+      "link": "https://www.engadget.com/2354142/reason-why-usb-ports-white/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "Older USB hardware plays by different rules, and one clue on its connector reveals that. Learn to read the sign, where it misleads and how to confirm the rest.",
+      "image": "https://www.engadget.com/img/gallery/the-reason-why-some-usb-ports-are-white/l-intro-1797005346.jpg",
+      "date": "2026-12-30T00:00:00.000Z"
+    },
+    {
+      "id": "86f0d9a9",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "lang": "en",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating,…",
+      "image": "",
+      "date": "2026-12-29T23:24:45.000Z"
+    },
+    {
+      "id": "2db4cf3b",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "lang": "en",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "image": "",
+      "date": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "id": "0d30281e",
+      "title": "What Apple's iCloud link checks could mean for your security",
+      "link": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "Apple will scan public iCloud links for harmful content starting with iOS 27.3. Here's what gets checked, and what it means for your privacy.",
+      "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg",
+      "date": "2026-12-29T23:00:00.000Z"
+    },
+    {
+      "id": "d8b7e341",
+      "title": "Meta AI chief says 'humans are so stupid' in leaked comments",
+      "link": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+      "source": "Engadget",
+      "lang": "en",
+      "summary": "He also described the company's previous AI work as a \"s**t show.\"",
+      "image": "https://www.engadget.com/img/gallery/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/l-intro-1798584488.jpg",
+      "date": "2026-12-29T22:49:58.000Z"
+    },
+    {
+      "id": "1e753c59",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "lang": "en",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording…",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "date": "2026-12-29T22:44:41.000Z"
+    },
     {
       "id": "f458b2e6",
       "title": "AirPods Pro 3 update bug is filling phone storage with gigabytes of duplicate downloads",
@@ -67,7 +137,7 @@
       "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
       "source": "TechCrunch",
       "lang": "en",
-      "summary": "XPeng founder and CEO Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
       "image": "",
       "date": "2026-12-29T20:15:00.000Z"
     },
@@ -1530,76 +1600,6 @@
       "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/fishlasers-1152x648-1797692179.jpg",
       "date": "2026-12-28T19:35:02.000Z"
-    },
-    {
-      "id": "95e16504",
-      "title": "There's a good reason why USBs have decimal point formats",
-      "link": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers.",
-      "image": "https://www.engadget.com/img/gallery/theres-a-good-reason-why-usbs-have-decimal-point-formats/l-intro-1796923703.jpg",
-      "date": "2026-12-28T19:30:00.000Z"
-    },
-    {
-      "id": "1e67e1a4",
-      "title": "Claude’s desktop app had a hidden tool capable of collecting extensive details about your PC",
-      "link": "https://www.androidauthority.com/claude-desktop-hidden-device-scanner-removed-3750308/",
-      "source": "Android Authority",
-      "lang": "en",
-      "summary": "The tool was reportedly intended to catch account farms and Claude access resellers.",
-      "image": "https://www.androidauthority.com/wp-content/uploads/2026/07/Claude-Cowork-on-mobile-and-web-scaled.jpeg",
-      "date": "2026-12-28T19:11:05.000Z"
-    },
-    {
-      "id": "abf52307",
-      "title": "How Hinge is courting an AI-wary Gen Z",
-      "link": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-      "source": "TechCrunch",
-      "lang": "en",
-      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app…",
-      "image": "",
-      "date": "2026-12-28T19:08:14.000Z"
-    },
-    {
-      "id": "20a9dff9",
-      "title": "سماعات Galaxy Buds Active قد تأتي دون شحن لاسلكي",
-      "link": "https://www.tech-wd.com/wd/2026/12/28/%d8%b3%d9%85%d8%a7%d8%b9%d8%a7%d8%aa-galaxy-buds-active-%d9%82%d8%af-%d8%aa%d8%a3%d8%aa%d9%8a-%d8%af%d9%88%d9%86-%d8%b4%d8%ad%d9%86-%d9%84%d8%a7%d8%b3%d9%84%d9%83%d9%8a/",
-      "source": "عالم التقنية",
-      "lang": "ar",
-      "summary": "يشير ملف تسجيل في الاتحاد الأوروبي إلى أن سماعات Galaxy Buds Active المرتقبة من سامسونج قد تفتقر إلى الشحن اللاسلكي، ما يعني الاعتماد على كابل USB-C… مقال: سماعات Galaxy Buds Active قد تأتي دون شحن لاسلكي من عالم التقنية .",
-      "image": "https://www.tech-wd.com/wd/wp-content/uploads/2026/12/galaxy-buds-active.webp",
-      "date": "2026-12-28T19:05:32.000Z"
-    },
-    {
-      "id": "948b046c",
-      "title": "The simple way to stop videos from automatically playing in any browser",
-      "link": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
-      "source": "Engadget",
-      "lang": "en",
-      "summary": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments.",
-      "image": "https://www.engadget.com/img/gallery/the-simple-way-to-stop-videos-from-automatically-playing-in-any-browser/l-intro-1796834392.jpg",
-      "date": "2026-12-28T19:00:00.000Z"
-    },
-    {
-      "id": "243b2480",
-      "title": "تحديثات سامسونج الجديدة تصل إلى أجهزة Galaxy Tab S8 في مصر والسعودية والإمارات",
-      "link": "https://www.tech-wd.com/wd/2026/12/28/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab%d8%a7%d8%aa-%d8%b3%d8%a7%d9%85%d8%b3%d9%88%d9%86%d8%ac-%d8%a7%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%b5%d9%84-%d8%a5%d9%84%d9%89-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-ga/",
-      "source": "عالم التقنية",
-      "lang": "ar",
-      "summary": "طرحت سامسونج خلال 24 ساعة 143 عملية تحديث للبرنامج الثابت، ذهبت جميعها إلى أجهزة Galaxy Tab باستثناء اثنتين، بحسب بيانات SamMobile المنشورة في 28 ديسمبر. وتشمل… مقال: تحديثات سامسونج الجديدة تصل إلى أجهزة Galaxy Tab S8 في مصر والسعودية والإمارات من عالم…",
-      "image": "https://www.tech-wd.com/wd/wp-content/uploads/2026/12/galaxy-tab-s8.webp",
-      "date": "2026-12-28T18:54:40.000Z"
-    },
-    {
-      "id": "55bddf41",
-      "title": "Galaxy Z Fold 9 seems likely to revive S Pen support, Samsung app hints",
-      "link": "https://9to5google.com/2026/12/28/galaxy-z-fold-9-seems-likely-to-revive-s-pen-support-samsung-app-hints/",
-      "source": "9to5Google",
-      "lang": "en",
-      "summary": "Samsung’s S Pen stylus is beloved, but also only on a single smartphone at this point seeing as the Galaxy Z Fold series has dropped support. But, according to a new Samsung app update, the Galaxy Z Fold 9 could be reviving S Pen support. more…",
-      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/10/Galaxy-Z-Fold-8-v-fold-shape.jpg?quality=82&strip=all&w=1600",
-      "date": "2026-12-28T18:30:00.000Z"
     }
   ]
 }
