@@ -1,66 +1,68 @@
 {
-  "updated": "2026-12-30T03:03:57.926Z",
+  "updated": "2026-12-30T03:45:18.357Z",
   "items": [
+    {
+      "term": "cooper flagg",
+      "countries": [
+        "GB",
+        "BR",
+        "FR",
+        "MX",
+        "CA",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026",
+      "why": {
+        "ar": "دخل لاعب دالاس مافريكس كوبر فلاغ قائمة أفضل خمسة لاعبين لأول مرة في سباق الجائزة الكبرى، محققًا إنجازات تاريخية في موسمه الثاني.",
+        "en": "Dallas Mavericks forward Cooper Flagg entered the top five of the Kia MVP Ladder for the first time, continuing a historic start to his second NBA season.",
+        "fr": "L'ailier des Dallas Mavericks Cooper Flagg est entré pour la première fois dans le top cinq du classement MVP, marquant un début de saison historique."
+      },
+      "summary": {
+        "ar": "صعد كوبر فلاغ، لاعب نادي دالاس مافريكس، إلى المراكز الخمسة الأولى في سباق جائزة أفضل لاعب في الدوري الأمريكي للمحترفين لأول مرة في مسيرته. وقدم اللاعب أداء استثنائيا خلال الأسبوع، توج بحصوله على لقب أفضل لاعب في الغرب بمتوسط 36.3 نقطة و12.3 تمريرة حاسمة. وأصبح فلاغ أصغر لاعب في تاريخ الدوري يسجل أكثر من 35 نقطة و15 تمريرة حاسمة في مباراة واحدة. وساهم مستواه المتميز وتطور قدراته في صانع الألعاب في قيادة فريقه لتحقيق انتصارات متتالية، ليثبت جدارته كلاعب امتياز في موسمه الثاني.",
+        "en": "Dallas Mavericks forward Cooper Flagg has climbed into the top five of the Kia MVP Ladder for the first time in his career. Flagg secured his first Western Conference Player of the Week honor after averaging 36.3 points and 12.3 assists. He also made history as the youngest player in NBA history to record at least 35 points and 15 assists in a single game. His stellar playmaking and scoring have propelled Dallas to a winning streak, signaling that his development in his second season is well ahead of schedule.",
+        "fr": "L'ailier des Dallas Mavericks Cooper Flagg a fait son entrée dans le top cinq du classement du meilleur joueur de la NBA pour la première fois de sa carrière. Flagg a remporté son premier trophée de joueur de la semaine dans la Conférence Ouest après avoir tourné à 36,3 points et 12,3 passes décisives. Il est également devenu le plus jeune joueur de l'histoire de la NBA à réaliser un match d'au moins 35 points et 15 passes décisives. Ses performances de haut niveau permettent à Dallas d'enchaîner les victoires, confirmant son statut de joueur d'exception dès sa deuxième saison."
+      }
+    },
+    {
+      "term": "lakers vs rockets",
+      "countries": [
+        "GB",
+        "IN",
+        "ID",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://basketnews.com/news-262120-lakers-reveal-massive-luka-doncic-final-injury-report-vs-rockets.html",
+      "why": {
+        "ar": "عاد النجم لوكا دونتشيتش لتشكيلة لوس أنجلوس ليكرز لمواجهة هيوستن روكتس بعد تعافيه من الإصابة.",
+        "en": "Luka Doncic returned to the Los Angeles Lakers lineup for their marquee matchup against the Houston Rockets after recovering from a quad injury.",
+        "fr": "Luka Doncic a fait son retour dans l'effectif des Los Angeles Lakers pour leur match face aux Houston Rockets après une blessure à la cuisse."
+      },
+      "summary": {
+        "ar": "عاد السلوفيني لوكا دونتشيتش للمشاركة مع فريق لوس أنجلوس ليكرز في مباراته القوية أمام هيوستن روكتس. وكان دونتشيتش قد غاب عن آخر مباراتين للفريق بسبب كدمة في الفخذ تعرض لها خلال مواجهة دنفر ناغتس. ومع احتلال ليكرز المركز الثاني في الغرب وروكتس المركز الثالث، شكلت هذه المواجهة اختبارا حاسما لصدارة القسم. ويقود دونتشيتش الدوري في التهديف هذا الموسم بمتوسط 36 نقطة في المباراة الواحدة، مما يعزز فرص فريق المدرب في المنافسة.",
+        "en": "Slovenian superstar Luka Doncic returned to action for the Los Angeles Lakers in their marquee Western Conference matchup against the Houston Rockets. Doncic had missed the previous two games due to a right quad contusion suffered after bumping knees in a prior game against Denver. With the Lakers holding the second-best record in the West and Houston right behind them in third, his return provided a major boost to the squad. Doncic leads the NBA in scoring this season, averaging 36 points per game.",
+        "fr": "La superstar slovène Luka Doncic a fait son grand retour avec les Los Angeles Lakers pour leur affrontement crucial en Conférence Ouest contre les Houston Rockets. Doncic avait manqué les deux derniers matchs en raison d'une contusion à la cuisse droite contractée lors d'un choc face à Denver. Les Lakers occupant la deuxième place de la conférence et Houston la troisième, ce choc entre rivaux a bénéficié du retour du meilleur marqueur de la ligue, qui tourne à 36 points de moyenne cette saison."
+      }
+    },
     {
       "term": "benfica vs sporting",
       "countries": [
         "NG",
-        "SA",
         "EG",
         "AE"
       ],
       "category": "sports",
       "news": "https://www.bbc.com/sport/football/live/cq9vvn4nreldt",
       "why": {
-        "ar": "قاد الأرجنتيني جيانلوكا بريستياني فريق بنفيكا لتحقيق عودة ناجحة والفوز بنتيجة 3-1 على سبورتينغ لشبونة في ديربي الدوري البرتغالي.",
-        "en": "Gianluca Prestianni inspired Benfica to a 3-1 comeback victory against Sporting CP in the Lisbon derby in the Portuguese Primeira Liga.",
-        "fr": "Gianluca Prestianni a inspiré Benfica vers une victoire 3-1 en the match de retour contre le Sporting CP dans le derby de Lisbonne en Liga portugaise."
+        "ar": "قلب بنفيكا تأخره ليحقق فوزا ثمينا بنتيجة 3-1 على غريمه سبورتينغ في ديربي لشبونة بالدوري البرتغالي.",
+        "en": "Benfica secured a 3-1 comeback victory against Sporting CP in the Lisbon derby in the Portuguese Primeira Liga.",
+        "fr": "Benfica s'est imposé 3-1 en remontant au score face au Sporting CP lors du derby de Lisbonne en Primeira Liga."
       },
       "summary": {
-        "ar": "استضاف ملعب دا لوز قمة ديربي لشبونة في الدوري البرتغالي الممتاز، حيث نجح بنفيكا في قلب تأخره مبكراً بهدف رودريغو زالازار لصالح سبورتينغ لشبونة إلى فوز مستحق بنتيجة 3-1. أدرك فانجيليس بافليديس التعادل لأصحاب الأرض، قبل أن يضيف جيانلوكا بريستياني هدف التقدم، ويختتم البديل دودي لوكيباكيو الثلاثية في الدقائق الأخيرة. وشهدت المباراة تألق لاعب الوسط جواو بالينيا الذي قدم أداءً صلبًا في خط وسط بنفيكا أمام فريقه السابق طوال التسعين دقيقة. وبهذا الفوز، عزز بنفيكا تفوقه في المواجهة التاريخية وأكد جاهزيته للمنافسة بقوة على صدارة المسابقة.",
-        "en": "Estadio da Benfica hosted the Lisbon derby in the Portuguese Primeira Liga, where Benfica came from behind to secure a 3-1 victory over Sporting CP. Rodrigo Salazar had given Sporting an early lead, but Vangelis Pavlidis equalized before Gianluca Prestianni put Benfica ahead. Substitute Dodi Lukebakio sealed the win in stoppage time to cap off the impressive comeback. Midfielder Joao Palhinha also put in a stellar 90-minute defensive shift against his former club to help protect the lead. The result deals a blow to Sporting's campaign while boosting Benfica's title ambitions.",
-        "fr": "Le stade da Luz a accueilli le derby de Lisbonne en Liga portugaise, où Benfica a renversé le Sporting CP pour s'imposer 3-1. Rodrigo Salazar avait ouvert le score pour le Sporting, mais Vangelis Pavlidis a égalisé avant que Gianluca Prestianni ne donne l'avantage aux locaux. Le remplaçant Dodi Lukebakio a scellé la victoire dans les arrêts de jeu pour parachever ce retournement de situation. Le milieu de terrain Joao Palhinha a également livré une solide performance défensive de quatre-vingt-dix minutes contre son ancien club. Ce succès permet à Benfica de conforter sa position dans le championnat."
-      }
-    },
-    {
-      "term": "cooper flagg",
-      "countries": [
-        "GB",
-        "FR",
-        "MX",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026",
-      "why": {
-        "ar": "دخل الصاعد كوبر فلاغ المراكز الخمسة الأولى في سباق جائزة أفضل لاعب في الدوري الأمريكي لكرة السلة للمحترفين لأول مرة.",
-        "en": "Cooper Flagg reached the Top 5 of the Kia MVP Ladder for the first time in his career.",
-        "fr": "Cooper Flagg a atteint pour la première fois le Top 5 du classement MVP de la NBA."
-      },
-      "summary": {
-        "ar": "حقق لاعب دالاس مافريكس الشاب كوبر فلاغ إنجازاً بارزاً بدخوله قائمة الخمسة الأوائل في سباق جائزة الأفضل (MVP) بالدوري الأمريكي لكرة السلة للمحترفين. ويقدم فلاغ مستويات استثنائية في موسمه الثاني، متجاوزاً المراحل العمرية المعتادة لنضج اللاعبين بفضل تطور قدراته في التهديف صناعة اللعب. وسجل مؤخراً رقماً قياسياً كأصغر لاعب في تاريخ المسابقة يحقق 35 نقطة و15 تمريرة حاسمة في مباراة واحدة. وتؤكد هذه الأرقام والترشيحات المتزايدة مكانته كركيزة أساسية ومستقبلية لفريقه الساعي للمنافسة بقوة.",
-        "en": "Dallas Mavericks forward Cooper Flagg achieved a major milestone by breaking into the top five of the Kia MVP Ladder for the first time. Flagg is excelling in his second NBA season, displaying maturity and playmaking abilities well beyond his years. He recently made history as the youngest player in league history to record at least 35 points and 15 assists in a single game. His impressive statistics across the board have positioned him as a franchise cornerstone for Dallas and a serious contender for top individual honors.",
-        "fr": "L'ailier des Dallas Mavericks, Cooper Flagg, a franchi une étape majeure en intégrant pour la première fois le top 5 du classement MVP de la NBA. Flagg réalise des performances remarquables lors de sa deuxième saison dans la ligue, faisant preuve d'une maturité et d'une vision de jeu exceptionnelles. Il est récemment devenu le plus jeune joueur de l'histoire de la NBA à cumuler plus de 35 points et 15 passes décisives lors d'une même rencontre. Ses statistiques en constante augmentation confirment son statut de joueur vedette et d'élément moteur pour sa franchise."
-      }
-    },
-    {
-      "term": "إيفرتون ضد مان سيتي",
-      "countries": [
-        "AE",
-        "MA",
-        "IQ"
-      ],
-      "category": "sports",
-      "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%AF%D9%8A%D9%84-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%A8-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%AE%D8%AA%D9%81%D9%8A-%D9%88%D9%8A%D9%86%D8%AC%D9%88-%D8%A8%D9%86%D9%82%D8%B7%D8%A9-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%95%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86/blt27cfc063013f83d7",
-      "why": {
-        "ar": "تعادل مانشستر سيتي سلبيًا مع مضيفه إيفرتون في الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز.",
-        "en": "Manchester City were held to a scoreless draw away against Everton in the 18th round of the English Premier League.",
-        "fr": "Manchester City a concédé un match nul et vierge sur la pelouse d'Everton lors de la 18e journée du championnat d'Angleterre."
-      },
-      "summary": {
-        "ar": "فقد مانشستر سيتي نقطتين ثمينتين في صراع القمة بتعادله بدون أهداف مع مضيفه إيفرتون على ملعب هيل ديكنسون ضمن الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. قدم مانشستر سيتي عرضاً هجومياً باهتاً وخاليا من الخطورة الحقيقية، بينما كان إيفرتون الطرف الأفضل وأهدر عدة فرص محققة للتسجيل عبر تشارلي ألكاراز وكيرنان دوسبيري هول. ويُعد الحارس الأرجنتيني جيرونيمو رولي أبرز مكاسب السيتي في اللقاء بعد مشاركته الأساسية الأولى وحفاظه على نظافة شباكه بتصديرات حاسمة، ليبقى الفريقان في موقعيهما بجدول الترتيب وسط انتقادات لأداء الضيوف.",
-        "en": "Manchester City dropped crucial points in the Premier League title race after being held to a 0-0 draw by Everton at Hill Dickinson Stadium in the 18th round. City produced a lackluster and unconvincing attacking display, while Everton proved to be the more threatening side throughout the match, missing several clear chances through Charlie Alcaraz and Kiernan Dewsbury-Hall. The major positive for the visitors was Argentine goalkeeper Gerónimo Rulli, who made crucial saves on his first league start of the season to keep a clean sheet. The result leaves City frustrated as they fail to put pressure on the league leaders.",
-        "fr": "Manchester City a perdu des points précieux dans la course au titre en concédant un match nul 0-0 face à Everton au stade Hill Dickinson lors de la 18e journée de Premier League. Les Citizens ont livré une prestation offensive terne et inefficace, tandis que les Toffees se sont montrés beaucoup plus dangereux en se procurant plusieurs occasions franches. Le point positif pour Manchester City a été la performance du gardien argentin Gerónimo Rulli, auteur de plusieurs arrêts décisifs pour sa première titularisation de la saison en championnat afin de préserver sa cage inviolée."
+        "ar": "نجح نادي بنفيكا في قلب تأخره ليحقق فوزا مثيرا بنتيجة 3-1 على غريمه التقليدي سبورتينغ في ديربي لشبونة ضمن منافسات الدوري البرتغالي الممتاز. وتألق اللاعب جيانلوكا بريستياني بصناعته لأهداف حاسمة، قبل أن يسجل دودي لوكيباكيو هدف الحسم في الدقائق الأخيرة من اللقاء. ورفع هذا الفوز رصيد بنفيكا وأكد تفوقه في واحدة من أبرز مباريات القمة في كرة القدم البرتغالية مع نهاية العام.",
+        "en": "Benfica came from behind to defeat their arch-rivals Sporting CP 3-1 in the Lisbon derby in the Portuguese Primeira Liga. Gianluca Prestianni played a key role in orchestrating Benfica's comeback, while Dodi Lukebakio sealed the victory with a crucial goal in stoppage time. The win solidified Benfica's strong standing in the league table and provided a memorable conclusion to the year in Portuguese football.",
+        "fr": "Benfica a renversé la situation pour s'imposer 3-1 face à son grand rival du Sporting CP lors du derby de Lisbonne en Primeira Liga portugaise. Gianluca Prestianni a été l'artisan de la remontée des Aigles, tandis que Dodi Lukebakio a scellé la victoire dans les arrêts de jeu. Ce succès permet à Benfica de conforter sa position au sommet du championnat à l'issue de cette confrontation historique."
       }
     },
     {
@@ -71,36 +73,74 @@
         "IQ"
       ],
       "category": "sports",
-      "news": "https://jadwallive.com/news/23050",
+      "news": "https://www.sabanew.net/story/ar/158585",
       "why": {
-        "ar": "تغلب بنفيكا على غريمه سبورتينغ لشبونة بنتيجة 3-1 في قمة الدوري البرتغالي.",
-        "en": "Benfica defeated their arch-rivals Sporting CP 3-1 in a high-stakes Portuguese league derby.",
-        "fr": "Benfica a battu son rival du Sporting CP sur le score de 3-1 lors d'un choc au sommet du championnat portugais."
+        "ar": "حقق بنفيكا انتصارا مستحقا على سبورتينغ بنتيجة 3-1 بفضل تألق بريستياني في ديربي لشبونة.",
+        "en": "Benfica defeated Sporting 3-1 with stellar performances from Prestianni in the Portuguese Primeira Liga.",
+        "fr": "Benfica a battu le Sporting 3-1 grâce aux performances décisives de Prestianni dans le championnat portugais."
       },
       "summary": {
-        "ar": "حسم بنفيكا مواجهة ديربي لشبونة لصالحه بفوزه بنتيجة 3-1 على ملعب دا لوز ضمن منافسات الدوري البرتغالي. ورغم تقدم الضيوف مبكراً بهدف رودريغو زالازار، انتفض أصحاب الأرض ليدركوا التعادل عبر فانجيليس بافليديس ثم يتقدموا بهدف لجيانلوكا بريستياني، قبل أن يؤكد البديل دودي لوكيباكيو الانتصار بهدف ثالث في الوقت بدل الضائع. ولعب لاعب الوسط جواو بالينيا دوراً بارزاً طوال الدقائق التسعين في إفساد هجمات فريقه السابق وإغلاق المساحات. وبهذا الفوز الثمين، عزز بنفيكا تفوقه الفني ورفع من معنويات لاعبيه وجماهيره.",
-        "en": "Benfica secured a 3-1 victory against Sporting CP at the Estádio da Luz in the Portuguese Primeira Liga. Despite conceding an early goal to Rodrigo Salazar, Benfica fought back with goals from Vangelis Pavlidis and Gianluca Prestianni before substitute Dodi Lukebakio sealed the win in stoppage time. Midfielder Joao Palhinha played a crucial full 90-minute role, anchoring the midfield and breaking up plays against his former club. The crucial win reinforces Benfica's status at the top tier of Portuguese football and thrills their home supporters.",
-        "fr": "Benfica s'est imposé 3-1 face au Sporting CP au stade da Luz en Liga portugaise. Malgré un but encaissé d'entrée de jeu signé Rodrigo Salazar, les locaux ont réagi grâce à Vangelis Pavlidis et Gianluca Prestianni, avant que Dodi Lukebakio ne mette fin au suspense dans les arrêts de jeu. Le milieu de terrain Joao Palhinha a disputé l'intégralité de la rencontre, jouant un rôle défensif déterminant face à son club formateur. Cette victoire importante permet à Benfica de conforter ses ambitions dans le championnat national."
+        "ar": "تغلب فريق بنفيكا على ضيفه سبورتينغ بنتيجة 3-1 في ديربي لشبونة المثير ضمن الدوري البرتغالي لكرة القدم. وواصل اللاعب الشاب بريستياني تألقه هذا الموسم مسجلا وممررا، ليصل إلى رصيد مميز من المساهمات التهديفية. وجاء هذا الانتصار ليمنح بنفيكا دفعة قوية في جدول الترتيب العام وسط أجواء جماهيرية حماسية شهدتها المواجهة الكلاسيكية.",
+        "en": "Benfica secured a 3-1 victory over Sporting in an exciting Lisbon derby in the Portuguese Primeira Liga. Young standout Prestianni continued his impressive form this season, contributing significantly with goals and assists. The win gave Benfica a strong boost in the league standings amidst a thrilling atmosphere in this classic encounter.",
+        "fr": "Benfica s'est imposé 3-1 face au Sporting lors d'un derby de Lisbonne très disputé en Primeira Liga. Le jeune joueur Prestianni a poursuivi sa belle saison en accumulant les buts et les passes décisives. Cette victoire offre à Benfica un élan précieux au classement général dans une ambiance électrique."
       }
     },
     {
-      "term": "giannis antetokounmpo",
+      "term": "alexandr wang",
       "countries": [
-        "BR",
         "MX",
-        "CA"
+        "CA",
+        "AU"
       ],
-      "category": "sports",
-      "news": "https://www.nba.com/news/victor-wembanyama-giannis-antetokounmpo-first-fan-returns-nba-all-star-voting-2027",
+      "category": "tech",
+      "news": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
       "why": {
-        "ar": "تصدر ثنائي دوري السلة الأمريكي فيكتور ويمبانياما وجيانيس أنتيتوكومبو نتائج التصويت الجماهيري الأول لمباراة كل النجوم 2027.",
-        "en": "Victor Wembanyama and Giannis Antetokounmpo led the first fan voting returns for the 2027 NBA All-Star Game.",
-        "fr": "Victor Wembanyama et Giannis Antetokounmpo ont pris la tête des premiers votes des fans pour le All-Star Game NBA 2027."
+        "ar": "اعتذر رئيس الذكاء الاصطناعي في شركة ميتا الكسندر وانغ علنا عن تصريحات مسربة وصف فيها البشر بعبارات مهينة.",
+        "en": "Meta AI chief Alexandr Wang apologized for using derogatory language about humans during a private retreat.",
+        "fr": "Le responsable de l'IA chez Meta, Alexandr Wang, s'est excusé pour des propos désobligeants tenus lors d'une retraite privée."
       },
       "summary": {
-        "ar": "تصدر الفرنسي فيكتور ويمبانياما واليوناني جيانيس أنتيتوكومبو المرحلة الأولى من نتائج التصويت الجماهيري لمباراة كل النجوم في الدوري الأمريكي لكرة السلة للمحترفين لعام 2027. وحلّ ويمبانياما لاعب سان أنطونيو سبيرز في صدارة القسم الغربي وإجمالي اللاعبين بأكثر من 1.25 مليون صوت، بينما يتصدر أنتيتوكومبو نجم ميامي هيت القسم الشرقي بأكثر من 1.23 مليون صوت. ويعتمد اختيار التشكيلة الأساسية للمباراة بنسبة 50% على أصوات الجماهير، بالإضافة إلى آراء اللاعبين الحاليين ووسائل الإعلام، مما يعكس الشعبية الجارفة لهذين النجمين.",
-        "en": "Victor Wembanyama and Giannis Antetokounmpo topped the opening fan voting returns for the 2027 NBA All-Star Game. San Antonio's Wembanyama led all players overall with over 1.25 million votes in the Western Conference, while Miami's Antetokounmpo paced the Eastern Conference with over 1.23 million votes. Fan voting accounts for 50 percent of the criteria to determine the five starters for each conference, with current players and media members making up the rest. The strong early returns highlight the immense popularity and stellar performances of both superstars.",
-        "fr": "Victor Wembanyama et Giannis Antetokounmpo se sont installés en tête des premiers suffrages des supporters pour le All-Star Game NBA 2027. Le Français des San Antonio Spurs domine la Conférence Ouest et le classement général avec plus de 1,25 million de voix, tandis que le Grec de Miami Heat mène la Conférence Est. Les votes du public comptent pour 50 % dans la désignation des titulaires, complétés par les votes des joueurs et des médias. Ces premiers résultats témoignent de la popularité immense et de l'influence de ces deux joueurs majeurs."
+        "ar": "قدم الكسندر وانغ، رئيس أبحاث الذكاء الاصطناعي في شركة ميتا، اعتذارا رسميا عقب تسريب صوتي من خلوة خاصة وصف فيه البشر بلغة مسيئة واعتبر أن الذكاء الاصطناعي سيتفوق عليهم. وأثارت هذه التصريحات انتقادات واسعة على مستوى قطاع التكنولوجيا بشأن نظرة قيادات شركات التقنية الكبرى إلى مستقبل العنصر البشري في ظل التطور المتسارع لأنظمة الذكاء الاصطناعي.",
+        "en": "Meta AI chief Alexandr Wang issued a public apology after leaked audio surfaced from a private retreat in which he used derogatory language regarding humans and their displacement by AI. The remarks sparked widespread criticism within the tech industry concerning how leading artificial intelligence executives view the future of human labor in relation to rapidly advancing automated systems.",
+        "fr": "Le responsable de l'intelligence artificielle chez Meta, Alexandr Wang, a présenté ses excuses après la fuite d'un enregistrement audio issu d'une retraite privée, dans lequel il utilisait des termes désobligeants envers les humains et leur remplacement par l'IA. Ces déclarations ont suscité de vives critiques dans le secteur technologique quant à la vision des dirigeants sur l'avenir de l'humanité face aux progrès des machines."
+      }
+    },
+    {
+      "term": "إيفرتون ضد مان سيتي",
+      "countries": [
+        "MA",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A8%D8%AF%D9%8A%D9%84-%D8%AF%D9%88%D9%86%D8%A7%D8%B1%D9%88%D9%85%D8%A7-%D8%A7%D9%84%D9%85%D9%83%D8%B3%D8%A8-%D8%A7%D9%84%D9%88%D8%AD%D9%8A%D8%AF--%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1-%D8%B3%D9%8A%D8%AA%D9%8A-%D9%8A%D8%AE%D8%AA%D9%81%D9%8A-%D9%88%D9%8A%D9%86%D8%AC%D9%88-%D8%A8%D9%86%D9%82%D8%B7%D8%A9-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A7%D9%95%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86/blt27cfc063013f83d7",
+      "why": {
+        "ar": "تعادل مانشستر سيتي سلبا مع مضيفه إيفرتون في الدوري الإنجليزي الممتاز وسط تألق الحارس رولي.",
+        "en": "Manchester City was held to a 0-0 draw by Everton in the English Premier League, with goalkeeper Gerónimo Rulli securing a clean sheet.",
+        "fr": "Manchester City a concédé un match nul 0-0 face à Everton en Premier League, le gardien Gerónimo Rulli sauvant son équipe."
+      },
+      "summary": {
+        "ar": "فقد مانشستر سيتي نقطتين ثمينتين بتعادله السلبي مع مضيفه إيفرتون ضمن الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. وقدم مانشستر سيتي أداء هجوميا متواضعا، بينما أهدر أصحاب الأرض عدة فرص خطيرة للتسجيل. وكان الحارس الأرجنتيني جيرونيمو رولي، الذي شارك أساسيا على حساب جيانلويجي دوناروما، أبرز مكاسب السيتي بتصديه لعدة محاولات خطيرة والحفاظ على نظافة شباكه.",
+        "en": "Manchester City dropped two valuable points in the Premier League title race after a goalless draw away against Everton in round 18. City struggled offensively and was largely outplayed by an aggressive Everton side that created multiple scoring opportunities. Argentine goalkeeper Gerónimo Rulli, starting in place of Gianluigi Donnarumma, emerged as City's standout performer by making key saves to secure a clean sheet.",
+        "fr": "Manchester City a perdu deux points précieux dans la course au titre en Premier League après un match nul 0-0 sur la pelouse d'Everton lors de la 18e journée. Les Citizens ont livré une prestation offensive décevante face à des Toffees entreprenants et dangereux. Le gardien argentin Gerónimo Rulli, préféré à Gianluigi Donnarumma dans le onze de départ, a été le principal artisan du point arraché par son équipe grâce à plusieurs arrêts décisifs."
+      }
+    },
+    {
+      "term": "lakers - rockets",
+      "countries": [
+        "MX",
+        "TR"
+      ],
+      "category": "sports",
+      "news": "https://bolavip.com/en/nba/los-angeles-lakers-news-and-rumors-today-december-29-2026",
+      "why": {
+        "ar": "يستضيف لوس أنجلوس ليكرز نظيره هيوستن روكتس في مواجهة قوية ضمن دوري كرة السلة الأمريكي.",
+        "en": "The Los Angeles Lakers host the Houston Rockets in a marquee Western Conference matchup in the NBA.",
+        "fr": "Les Los Angeles Lakers accueillent les Houston Rockets dans un choc de la Conférence Ouest en NBA."
+      },
+      "summary": {
+        "ar": "يخوض لوس أنجلوس ليكرز مواجهة مرتقبة على ملعبه أمام هيوستن روكتس ضمن منافسات دوري كرة السلة الأمريكي للمحترفين. ويحتل الفريقان المركزين الثاني والثالث في جدول ترتيب القسم الغربي على التوالي. وفي ظل الإصابة المحتملة لنجم ليكرز لوكا دونتشيتش، يعتمد الفريق على تألق لاعبين مثل أوستين ريفز الذي قدم مستويات متميزة مؤخرا، بينما يسعى هيوستن بقيادة هجومه القوي لتعزيز تفوقه في المواجهات المباشرة هذا الموسم.",
+        "en": "The Los Angeles Lakers face the Houston Rockets in a high-stakes Western Conference showdown at Crypto.com Arena. Both teams sit near the top of the conference standings in second and third place. With Luka Doncic's playing status questionable due to injury, the Lakers are expected to lean heavily on standout guards like Austin Reaves, while the high-scoring Rockets look to leverage their league-leading offense to secure another victory in their season series.",
+        "fr": "Les Los Angeles Lakers affranchissent les Houston Rockets dans un choc crucial de la Conférence Ouest en NBA à la Crypto.com Arena. Les deux équipes occupent les deuxième et troisième places du classement. En raison de l'incertitude planant autour de la participation de Luka Doncic, les Lakers devraient s'appuyer sur des joueurs en forme comme Austin Reaves, tandis que les Rockets comptent sur leur redoutable attaque pour s'imposer."
       }
     },
     {
@@ -112,33 +152,33 @@
       "category": "sports",
       "news": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D9%81%D9%8A%D8%AF%D9%8A%D9%88-%D9%85%D8%B1%D9%85%D9%88%D8%B4-%D9%8A%D8%AA%D8%B1%D9%83-%D8%A8%D8%B5%D9%85%D8%AA%D9%87--%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85-%D9%8A%D9%81%D8%B1%D8%B7-%D9%81%D9%8A-%D8%AA%D9%82%D8%AF%D9%85%D9%87-%D8%A7%D9%94%D9%85%D8%A7%D9%85-%D8%A8%D8%B1%D8%A7%D9%8A%D8%AA%D9%88%D9%86/bltbd69e9b441f5efc5",
       "why": {
-        "ar": "فرض برايتون التعادل بنتيجة 1-1 على مضيفه توتنهام، في اللقاء الذي شهد تسجيل المهاجم المصري عمر مرموش هدفاً مبكراً لفريقه.",
-        "en": "Brighton held Tottenham to a 1-1 draw in a Premier League match featuring an early goal from Egyptian forward Omar Marmoush.",
-        "fr": "Brighton a arraché le match nul 1-1 sur la pelouse de Tottenham lors d'une rencontre de Premier League marquée par un but rapide de l'attaquant égyptien Omar Marmoush."
+        "ar": "تعادل توتنهام مع ضيفه برايتون بهدف لمثله في الدوري الإنجليزي الممتاز بعد هدف مبكر لعمر مرموش.",
+        "en": "Tottenham was held to a 1-1 draw by Brighton in the English Premier League, despite an early opening goal from Omar Marmoush.",
+        "fr": "Tottenham a concédé le match nul 1-1 face à Brighton en Premier League, malgré un but précoce d'Omar Marmoush."
       },
       "summary": {
-        "ar": "فرض فريق برايتون التعادل الإيجابي 1-1 على مضيفه توتنهام هوتسبير ضمن منافسات الجولة الثامنة عشرة من الدوري الإنجليزي الممتاز. ومنح المهاجم المصري عمر مرموش توتنهام بداية مثالية بتسجيله هدف التقدم في الدقيقة الرابعة بعد تلقيه تمريرة متقنة من ماتيس تيل، ليرد ميدانياً على انتقادات مدربه روبرتو دي زيربي. ورغم الهدف المبكر، استعاد برايتون توازنه ونجح في إدراك التعادل عند الدقيقة 33 عبر شارالامبوس كوستولاس. وعجز الفريقان عن استغلال الفرص المتاحة في الشوط الثاني ليكتفيا بتقاسم نقاط المباراة.",
-        "en": "Brighton claimed a 1-1 away draw against Tottenham Hotspur in the 18th round of the Premier League. Egyptian forward Omar Marmoush gave Spurs a dream start by scoring in just the fourth minute from a Mathys Tel assist, responding on the pitch to recent criticism from manager Roberto De Zerbi. Despite the early setback, Brighton regrouped and equalized in the 33rd minute through Charalambos Kostoulas. Both sides failed to convert their chances during a scoreless second half, resulting in a shared point at Tottenham Hotspur Stadium.",
-        "fr": "Brighton a tenu Tottenham en échec 1-1 au Tottenham Hotspur Stadium lors de la 18e journée de Premier League. L'attaquant égyptien Omar Marmoush a idéalement lancé les Spurs en ouvrant le score dès la quatrième minute sur un service de Mathys Tel, répondant de la meilleure des manières aux critiques de son entraîneur. Malgré cette entame difficile, Brighton a réagi et a égalisé à la 33e minute par l'intermédiaire de Charalambos Kostoulas. Aucune des deux équipes n'a su faire la différence en seconde période, entérinant un score de parité logique."
+        "ar": "فرط نادي توتنهام في تقدمه المبكر ليخطف برايتون تعادلا بهدف لمثله على ملعب توتنهام هوتسبير ضمن الجولة الثامنة عشرة من الدوري الإنجليزي. ومنح المهاجم المصري عمر مرموش التقدم لتوتنهام بعد مرور أربع دقائق فقط على انطلاق اللقاء، ردا على استبعاده السابق وانتقادات مدربه ليفاقم الفريق الضيف النتيجة لاحقا بهدف التعادل عبر شارالامبوس كوستولاس في الشوط الأول.",
+        "en": "Tottenham failed to hold onto their early lead and settled for a 1-1 draw against Brighton at Tottenham Hotspur Stadium in the Premier League. Egyptian forward Omar Marmoush opened the scoring for Spurs just four minutes into the match, delivering an immediate response to recent criticism from manager Roberto De Zerbi. However, Brighton leveled the score in the 33rd minute through Charalampos Kostoulas, and both teams failed to capitalize on chances in the second half.",
+        "fr": "Tottenham a manqué l'occasion de l'emporter et a concédé un match nul 1-1 face à Brighton à domicile en Premier League. L'attaquant égyptien Omar Marmoush a ouvert le score pour les Spurs dès la quatrième minute, répondant ainsi sur le terrain aux récentes critiques de son entraîneur. Brighton a toutefois égalisé à la 33e minute par l'intermédiaire de Charalampos Kostoulas, les deux formations ne parvenant pas à se départager en seconde période."
       }
     },
     {
-      "term": "derby county vs sheffield united",
+      "term": "hornets – magic",
       "countries": [
-        "NG",
-        "SA"
+        "DE",
+        "FR"
       ],
       "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/c5399nenz1z7t",
+      "news": "https://www.thesportsleader.com/2026/12/29/hornets-stifle-magic-for-9th-win-in-10-games/",
       "why": {
-        "ar": "تعادل شيفيلد يونايتد مع مضيفه ديربي كاونتي بنتيجة 2-2 بفضل هدف متأخر سجله بين بريريتون دياز في مرمى فريقه السابق.",
-        "en": "Sheffield United salvaged a 2-2 draw against Derby County thanks to a late goal by former player Ben Brereton Diaz.",
-        "fr": "Sheffield United a arraché le match nul 2-2 sur la pelouse de Derby County grâce à un but tardif de son ancien joueur Ben Brereton Diaz."
+        "ar": "حقق تشارلوت هورنتس فوزا كبيرا على أورلاندو ماجيك بنتيجة 102-79 محققا انتصاره التاسع في آخر عشر مباريات.",
+        "en": "The Charlotte Hornets defeated the Orlando Magic 102-79 to capture their ninth win in their last 10 games.",
+        "fr": "Les Charlotte Hornets ont battu le Orlando Magic 102-79 pour décrocher leur neuvième victoire en dix matchs."
       },
       "summary": {
-        "ar": "حقق شيفيلد يونايتد تعادلاً دراماتيكياً بنتيجة 2-2 مع مضيفه ديربي كاونتي في دوري الدرجة الأولى الإنجليزي. وكانت الأمور تسير لصالح أصحاب الأرض بعدما تقدموا بهدفين نظيفين في الشوط الأول عن طريق ركلة جزاء سجلها كارلتون موريس، تلاها هدف ثانٍ من لارس-يورغن سالفيسين. لكن شيفيلد انتفض في الشوط الثاني ليقلص الفارق عبر جوردان أيو، قبل أن ينجح المهاجم بين بريريتون دياز في تسجيل هدف التعادل القاتل في شباك فريقه السابق. وبهذه النتيجة، مدّد ديربي كاونتي سلسلة مبارياته بلا هزيمة ليبتعد مؤقتاً عن منطقة الهبوط مع اقتراب فترة الانتقالات الشتوية.",
-        "en": "Sheffield United mounted a dramatic second-half comeback to draw 2-2 against Derby County in the EFL Championship. Derby had stormed into a 2-0 halftime lead following a penalty converted by Carlton Morris and a close-range finish by Lars-Jorgen Salvesen. However, Jordan Ayew pulled one back for the Blades with a low strike just after the hour mark, and former Derby loanee Ben Brereton Diaz leveled the score late in the match. The draw extended Derby's unbeaten run to seven games as they navigate ongoing takeover talks near the relegation zone.",
-        "fr": "Sheffield United a arraché un match nul 2-2 sur le terrain de Derby County en Championship anglaise. Menés 2-0 à la pause après des réalisations de Carlton Morris sur penalty et de Lars-Jorgen Salvesen, les visiteurs ont réagi en seconde période. Jordan Ayew a réduit l'écart d'une frappe rasante avant que l'ancien joueur de Derby, Ben Brereton Diaz, n'égalise en fin de rencontre sur un service de Tyrese Campbell. Ce résultat permet à Derby County de prolonger sa série d'invincibilité tout en restant sous la menace de la zone relégable."
+        "ar": "واصل فريق تشارلوت هورنتس عروضه القوية بفوزه على ضيفه أورلاندو ماجيك بنتيجة 102-79 في دوري السلة الأمريكي. وسجل ناز ريد 20 نقطة وأضاف براندون ميلر وكريستيان أندرسون 18 نقطة لكل منهما، ليحقق الفريق انتصاره التاسع في آخر عشر مباريات. في المقابل، عانى أورلاندو هجوميا وسجل أدنى حصيلة له في الشوط الثاني هذا الموسم، متكبدًا خسارته الثانية على التوالي.",
+        "en": "The Charlotte Hornets extended their dominant run by defeating the visiting Orlando Magic 102-79 in the NBA. Naz Reid led the charge with 20 points and 10 rebounds, while Brandon Miller and reserve Christian Anderson each added 18 points as the Hornets won for the ninth time in 10 games. Meanwhile, the Magic struggled offensively, managing a season-low point total in the second half and having their two-game winning streak snapped.",
+        "fr": "Les Charlotte Hornets ont poursuivi leur excellente série en dominant le Orlando Magic sur le score de 102-79 en NBA. Naz Reid a inscrit 20 points et pris 10 rebonds, tandis que Brandon Miller et Christian Anderson ont ajouté 18 points chacun, offrant aux Hornets une neuvième victoire en dix rencontres. En face, le Magic a peiné offensivement en signant son plus faible total de points en seconde période cette saison."
       }
     },
     {
@@ -150,159 +190,163 @@
       "category": "sports",
       "news": "https://sapo.pt/artigo/xeque-mate-de-lukebakio-para-arrumar-derbi-eterno-video-6b343a034ecad1b7e5e8e979",
       "why": {
-        "ar": "حسم بنفيكا ديربي لشبونة بفوزه 3-1 على سبورتينغ بفضل هدف متأخر سجله دودي لوكيباكيو.",
-        "en": "Benfica secured a 3-1 derby win over Sporting CP, sealed by a late goal from substitute Dodi Lukebakio.",
-        "fr": "Benfica a scellé sa victoire 3-1 dans le derby face au Sporting grâce à un but tardif du remplaçant Dodi Lukebakio."
+        "ar": "حسم بنفيكا ديربي لشبونة بالفوز على سبورتينغ بنتيجة 3-1 بفضل هدف لوكيباكيو المتأخر.",
+        "en": "Benfica clinched the Lisbon derby with a 3-1 victory over Sporting, sealed by a late goal from Dodi Lukebakio.",
+        "fr": "Benfica a remporté le derby de Lisbonne en s'imposant 3-1 face au Sporting grâce à un but tardif de Dodi Lukebakio."
       },
       "summary": {
-        "ar": "تغلب بنفيكا على غريمه التقليدي سبورتينغ لشبونة بنتيجة 3-1 في قمة الدوري البرتغالي لكرة القدم على ملعب دا لوز. ونجح البديل دودي لوكيباكيو في إطلاق رصاصة الرحمة على اللقاء بتسجيله الهدف الثالث في الدقيقة الأولى من الوقت بدل الضائع للشوط الثاني، مستفيداً من تمريرة حاسمة من زميله جيانلوكا بريستياني عبر هجمة مرتدة سريعة. وبهذا الانتصار المهم، أثبت بنفيكا تفوقه في مواجهات العاصمة وأكد طموحاته الكبيرة في المنافسة على لقب المسابقة هذا الموسم.",
-        "en": "Benfica defeated cross-town rivals Sporting CP 3-1 at the Estádio da Luz in the Portuguese Primeira Liga. Substitute Dodi Lukebakio cemented the victory in the 91st minute by firing home during a swift counterattack initiated and assisted by Gianluca Prestianni. The clinical finish dashed Sporting's hopes of a late equalizer after they had dominated possession earlier. The win solidifies Benfica's standing at the summit of Portuguese football and highlights their impressive depth.",
-        "fr": "Benfica a pris le meilleur sur son rival historique du Sporting CP en s'imposant 3-1 au stade da Luz en Liga portugaise. Le remplaçant Dodi Lukebakio a scellé le succès des siens à la 91e minute en concluant une contre-attaque fulgurante menée par Gianluca Prestianni. Cette victoire nette permet à Benfica de conforter sa position de force dans le championnat et de s'affirmer comme un candidat sérieux au titre national."
+        "ar": "توج نادي بنفيكا تفوقه بالفوز بنتيجة 3-1 على سبورتينغ في ديربي لشبونة الحماسي مع نهاية العام. وأحرز المهاجم دودي لوكيباكيو الهدف الثالث والحاسم في الدقيقة الأولى من الوقت بدل الضائع للشوط الثاني، مستفيدا من تمريرة دقيقة من زميله بريستياني وارتطام الكرة بمدافع الخصم، ليؤكد انتصار فريق الأجواء الحمراء في قمة الدوري البرتغالي.",
+        "en": "Benfica sealed a 3-1 victory over Sporting in a thrilling end-of-year Lisbon derby. Forward Dodi Lukebakio scored the decisive third goal in stoppage time, capitalizing on a precise assist from Prestianni that deflected off a defender past the goalkeeper. The late strike cemented Benfica's triumph in the high-stakes Portuguese league clash.",
+        "fr": "Benfica a scellé sa victoire 3-1 face au Sporting lors d'un derby de Lisbonne haletant en fin d'année. L'attaquant Dodi Lukebakio a inscrit le troisième et dernier but dans les arrêts de jeu, profitant d'une passe décisive de Prestianni et d'un contre-favorable pour sceller le succès des Aigles dans cette affiche du championnat portugais."
       }
     },
     {
-      "term": "gerónimo rulli",
+      "term": "nhl",
       "countries": [
-        "EG",
-        "AE"
-      ],
-      "category": "sports",
-      "news": "https://www.vi.nl/video/maresca-bevestigt-dat-kans-voor-rulli-bij-man-city-dichtbij-komt",
-      "why": {
-        "ar": "حافظ الحارس الأرجنتيني جيرونيمو رولي على نظافة شباكه في أول مشاركة أساسية له مع مانشستر سيتي بالدوري الإنجليزي أمام إيفرتون.",
-        "en": "Argentine goalkeeper Gerónimo Rulli kept a clean sheet on his first Premier League start for Manchester City against Everton.",
-        "fr": "Le gardien argentin Gerónimo Rulli a gardé sa cage inviolée lors de sa première titularisation en Premier League avec Manchester City face à Everton."
-      },
-      "summary": {
-        "ar": "شارك الحارس الأرجنتيني جيرونيمو رولي أساسياً مع مانشستر سيتي لأول مرة في الدوري الإنجليزي الممتاز أمام إيفرتون، ونجح في الخروج بشباك نظيفة. وجاء الدفع برولي أساسياً من قِبل المدرب إنزو ماريسكا على حساب جيانلويجي دوناروما، بعد تراجع أداء الأخير في المباريات السابقة. وأنقذ رولي مرماه من عدة محاولات خطيرة ومحققة لأصحاب الأرض، ليبرهن على أحقيته بحراسة عرين السيتي ويمنح فريقه نقطة تعادل ثمينة خارج ملعبه في رحلة المنافسة على اللقب.",
-        "en": "Argentine goalkeeper Gerónimo Rulli made his first Premier League start for Manchester City against Everton, keeping a clean sheet in a 0-0 draw. Manager Enzo Maresca opted to start Rulli ahead of Gianluigi Donnarumma following the Italian goalkeeper's recent mistakes and inconsistent performances. Rulli justified the selection by making several crucial saves throughout the game to deny Everton's attacking threats. His solid performance provided a bright spot for City as they look to shore up their defensive options.",
-        "fr": "Le gardien argentin Gerónimo Rulli a connu sa première titularisation en Premier League avec Manchester City lors du déplacement sur la pelouse d'Everton, signant un clean sheet. L'entraîneur Enzo Maresca avait choisi d'écarter Gianluigi Donnarumma au profit de Rulli après les récentes erreurs du gardien italien. Rulli a parfaitement justifié la confiance de son coach en réalisant plusieurs interventions décisives pour préserver le match nul, s'affirmant comme une alternative crédible dans les cages mancuniennes."
-      }
-    },
-    {
-      "term": "nato",
-      "countries": [
-        "DE"
-      ],
-      "category": "world",
-      "news": "https://www.welt.de/politik/ausland/plus6b254c814a81c74d09009d85/ostflanke-der-krieg-schwappt-in-unsere-unmittelbare-naehe-ueber-und-die-nato-tut-sich-schwer.html",
-      "why": {
-        "ar": "حذرت فنلندا من مخاطر التصعيد العسكري على الجبهة الشرقية لحلف الناتو بعد سقوط صاروخ كروز روسي.",
-        "en": "Finland warned of escalating military risks along NATO's eastern flank following the downing of a Russian cruise missile.",
-        "fr": "La Finlande a mis en garde contre une escalade militaire sur le flanc oriental de l'OTAN après l'abattage d'un missile de croisière russe."
-      },
-      "summary": {
-        "ar": "أثار إسقاط صاروخ كروز روسي في الأراضي الفنلندية مخاوف متزايدة في هلسنكي بشأن امتداد تداعيات الحرب في أوكرانيا نحو دول الجوار الأوروبي. وحذرت السلطات الفنلندية من خطورة التصعيد المستمر على الجبهة الشرقية لحلف الناتو، وسط تباين واضح في مواقف الدول الأعضاء حول آليات الردع المناسبة. وفي سياق متصل، حذر القادة الأوروبيون من استراتيجيات موسكو الهادفة لشق صف الحلف، مما يضع التحالف العسكري أمام اختبار حقيقي للحفاظ على وحدة قواه في مواجهة التهديدات المتصاعدة.",
-        "en": "The downing of a Russian cruise missile inside Finnish territory has heightened concerns in Helsinki regarding the spillover of the Ukraine war. Finnish authorities warned of an escalating threat along NATO's eastern flank, though allied nations remain divided on the appropriate defensive responses. European leaders have also expressed concern over potential Russian strategies aimed at dividing the alliance. The incident underscores the growing security challenges facing member states as they attempt to formulate a cohesive deterrence policy.",
-        "fr": "L'interception d'un missile de croisière russe sur le territoire finlandais a accru les inquiétudes à Helsinki face aux répercussions de la guerre en Ukraine. Les autorités finlandaises ont mis en garde contre une escalade menaçante sur le flanc oriental de l'OTAN, bien que les pays alliés restent divisés sur la réponse à apporter. Les dirigeants européens ont également souligné les risques de voir Moscou exploiter des stratégies de division au sein de l'alliance. Cet événement met en lumière les défis sécuritaires majeurs auxquels sont confrontés les membres de l'organisation."
-      }
-    },
-    {
-      "term": "木村萌那 saho",
-      "countries": [
-        "JP"
-      ],
-      "category": "sports",
-      "news": "https://news.yahoo.co.jp/articles/dca45945223cd5115660e8dd0f14bf992b3027d9",
-      "why": {
-        "ar": "فازت البطلة ساهو على منافستها مونا كيمورا بالنقاط لتحتفظ بلقب وزن الذباب في بطولة كي-وان.",
-        "en": "Champion SAHO defeated challenger Mona Kimura by decision to retain her K-1 flyweight title.",
-        "fr": "La championne SAHO a battu la challengeuse Mona Kimura par décision des juges pour conserver son titre des poids mouches au K-1."
-      },
-      "summary": {
-        "ar": "احتفظت المقاتلة ساهو بلقب وزن الذباب في بطولة (K-1 World MAX) بعد فوزها بقرار الحكام على منافستها الشابة مونا كيمورا في مدينة يوكوهاما. وشهدت المواجهة ندية كبيرة، حيث حاولت كيمورا الملقبة بـ'تشون لي الحقيقية' الاعتماد على أسلوب الملاكمة واللكمات السريعة، إلا أن خبرة ساهو وحسن إدارتها للمسافات وضرباتها المؤثرة حسمت اللقاء لمصلحتها. وتعد هذه الخسارة الأولى لكيمورا في مسيرتها الاحترافية بعد ست مباريات، في حين سجلت ساهو دفاعها الناجح الرابع عن اللقب وسط أجواء جماهيرية حماسية.",
-        "en": "K-1 flyweight champion SAHO successfully defended her title with a unanimous decision victory over challenger Mona Kimura in Yokohama. Kimura, widely known on social media as the real-life Chun-Li, suffered the first defeat of her six-fight professional career. Despite implementing a boxing-heavy strategy and displaying great resilience, Kimura was repeatedly caught by SAHO's superior distance control and precise combinations. SAHO secured her fourth successful title defense, while Kimura vowed to learn from the setback and return stronger.",
-        "fr": "La championne des poids mouches SAHO a conservé sa ceinture lors du tournoi K-1 World MAX à Yokohama en s'imposant aux points face à la challengeuse Mona Kimura. Surnommée la 'Chun-Li de la vie réelle' et invaincue jusqu'alors en six combats professionnels, Kimura a tenté d'imposer son style de boxe et ses enchaînements rapides. Cependant, l'expérience et la précision de SAHO ont fait la différence pour lui offrir sa quatrième défense de titre réussie, tandis que Kimura a promis de progresser après ce premier échec de sa carrière."
-      }
-    },
-    {
-      "term": "previsioni neve",
-      "countries": [
-        "IT"
-      ],
-      "category": "world",
-      "news": "https://www.ansa.it/sito/notizie/cronaca/2026/12/29/a-capodanno-calo-termico-e-neve-con-larrivo-del-fronte-islandese_1755016c-c86f-4b1d-8b11-d971d19098f5.html",
-      "why": {
-        "ar": "تشهد إيطاليا انخفاضاً ملحوظاً في درجات الحرارة وتساقطاً للثلوج مع دخول جبهة هوائية قادمة من أيسلندا تزامنًا مع ليلة رأس السنة.",
-        "en": "Italy is braced for a significant temperature drop and snowfall as an Icelandic weather front arrives around New Year's Eve.",
-        "fr": "L'Italie se prépare à une baisse marquée des températures et à des chutes de neige avec l'arrivée d'un front islandais pour le Nouvel An."
-      },
-      "summary": {
-        "ar": "تستعد مناطق واسعة في إيطاليا لاستقبال موجة برد قارس وتساقط للثلوج مع اقتراب الاحتفالات بليل رأس السنة الميلادية. وتشير التوقعات الجوية إلى اندفاع 'جبهة أيسلندية' باردة تحمل معها أمطاراً متفرقة وانخفاضاً حاداً في درجات الحرارة خلال عطلة نهاية الأسبوع. ويهدف هذا التغير المناخي المفاجئ إلى إعادة الأجواء الشتوية المعتادة إلى البلاد، مما يدفع السلطات لمتابعة الحالة الجوية واتخاذ الاحتياطات اللازمة للتعامل مع تراكم الثلوج في المناطق الجبلية والمدن المتأثرة.",
-        "en": "Regions across Italy are preparing for a sharp drop in temperatures and impending snowfall as a cold Icelandic weather front sweeps into the country ahead of New Year's Eve. Meteorological forecasts indicate three consecutive days of rain and winter weather, bringing a sudden chill across the peninsula over the weekend. The seasonal shift will reintroduce classic winter conditions, prompting local authorities to monitor potential disruptions, particularly in mountainous and northern areas prone to heavy snow accumulation.",
-        "fr": "De nombreuses régions italiennes s'attendent à une baisse sensible des températures et à des chutes de neige avec l'arrivée d'un front froid en provenance d'Islande à l'approche du Nouvel An. Les prévisions météorologiques annoncent plusieurs jours de intempéries, marquant un net rafraîchissement sur l'ensemble de la péninsule pour le week-end. Ce changement climatique ramène un temps hivernal marqué, incitant les services compétents à surveiller la situation dans les zones susceptibles d'être touchées par les accumulations de neige."
-      }
-    },
-    {
-      "term": "grizzlies – spurs",
-      "countries": [
+        "GB",
         "FR"
       ],
       "category": "sports",
-      "news": "https://www.poundingtherock.com/spurs-game-previews/112937/game-preview-san-antonio-spurs-at-memphis-grizzlies",
+      "news": "https://www.pensburgh.com/general/84920/monday-standings-goodbye-2026",
       "why": {
-        "ar": "يحل سان أنطونيو سبيرز ضيفاً على ممفيس غريزليز ضمن منافسات دوري كرة السلة الأمريكي للمحترفين.",
-        "en": "The San Antonio Spurs travel to face the Memphis Grizzlies in a regular-season NBA matchup.",
-        "fr": "Les San Antonio Spurs se déplacent pour affronter les Memphis Grizzlies dans le cadre du championnat de la NBA."
+        "ar": "تستمر منافسات دوري الهوكي الوطني الأمريكي مع انطلاق عام 2027 وصدارة الفرق في المجموعات المختلفة.",
+        "en": "The National Hockey League continued its regular season schedule as teams navigated the standings heading into 2027.",
+        "fr": "La Ligue nationale de hockey a poursuivi sa saison régulière alors que les équipes font le point sur les classements à l'aube de 2027."
       },
       "summary": {
-        "ar": "يخوض فريق سان أنطونيو سبيرز مواجهة مرتقبة خارج أرضه أمام ممفيس غريزليز في مسار رحلة خارجية تضم أربع مباريات. ويعاني سبيرز من غيابات متكررة بسبب الإصابات التي طالت عددًا من ركائزه الأساسية في شهر ديسمبر، وسط احتمالية إراحة النجم الشاب فيكتور ويمبانياما كتدبير وقائي بعد إصابته في الكاحل. في المقابل، يواصل ممفيس غريزليز تقديم مستويات متميزة هذا الموسم وتحقيق نتائج إيجابية تضعه في صدارة الفرق المنافسة على مراكز الأدوار الإقصائية بالغرب بعد سلسلة التغييرات الجذرية في تشكيلته.",
-        "en": "The San Antonio Spurs visit the Memphis Grizzlies as they kick off a four-game road trip in the NBA. The Spurs have had to navigate several injuries throughout December, with uncertainties surrounding the availability of star center Victor Wembanyama following an ankle issue. Meanwhile, the Memphis Grizzlies have exceeded expectations this season, building a physical and youthful roster that currently sits well above the .500 mark and firmly in the playoff hunt within a competitive Western Conference.",
-        "fr": "Les San Antonio Spurs se rendent sur le parquet des Memphis Grizzlies pour lancer une série de quatre matchs à l'extérieur en NBA. Les Spurs ont dû faire face à de nombreuses absences sur blessure au mois de décembre, incitant le staff à la prudence concernant la participation de leur prodige Victor Wembanyama. De leur côté, les Memphis Grizzlies réalisent un début de saison remarquable en s'appuyant sur un effectif jeune et physique, se positionnant solidement dans la course aux phases finales à l'Ouest."
+        "ar": "شهدت منافسات دوري الهوكي الوطني الأمريكي استمرار مباريات الموسم العادي مع دخول المنافسات مرحلة جديدة مع مطلع عام 2027. وركزت التحليلات والتقارير الرياضية على تقييم أداء فرق مثل كارولينا هوريكانز ونيوجيرسي ديفلز، إلى جانب التوقعات الخاصة بتحركات اللاعبين والصفقات المحتملة خلال فترة الانتقالات الشتوية في مختلف أقسام المسابقة.",
+        "en": "The National Hockey League continued its regular season action as teams evaluated their standings and performance metrics heading into the start of 2027. Sports analysts and commentators examined recent performances from clubs like the Carolina Hurricanes and New Jersey Devils, while discussing bold predictions and potential roster adjustments across the league's divisions.",
+        "fr": "La Ligue nationale de hockey a poursuivi son calendrier régulier alors que les équipes dressent le bilan de leurs performances à l'approche de l'année 2027. Les analyses et commentaires se sont penchés sur les résultats de formations telles que les Carolina Hurricanes et les New Jersey Devils, tout en évoquant les perspectives de transferts et les prédictions pour la suite de la saison."
       }
     },
     {
-      "term": "성과급",
+      "term": "thunder vs bucks",
       "countries": [
-        "KR"
+        "GB",
+        "IN"
       ],
-      "category": "business",
-      "news": "https://www.yna.co.kr/view/AKR20261229135800002",
+      "category": "sports",
+      "news": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-oklahoma-city-thunder-prediction-odds-6020022/",
       "why": {
-        "ar": "توصلت نقابة بنك شينحان الكوري إلى اتفاق مبدئي يتضمن صرف مكافآت أداء سنوية بنسبة 350% إضافة إلى حوافز إضافية.",
-        "en": "Shinhan Bank's labor union in South Korea reached a tentative wage agreement featuring annual performance bonuses of 350% plus additional incentives.",
-        "fr": "Le syndicat de la Shinhan Bank en Corée du Sud a conclu un accord salarial provisoire prévoyant des primes de performance annuelles de 350 % plus des incitations."
+        "ar": "يلتقي أوكلاهوما سيتي ثاندر مع ميلووكي باكس في مواجهة مرتقبة ضمن دوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Oklahoma City Thunder face the Milwaukee Bucks in an upcoming NBA regular season matchup.",
+        "fr": "Le Oklahoma City Thunder affronte les Milwaukee Bucks dans une rencontre de saison régulière en NBA."
       },
       "summary": {
-        "ar": "أقرّت نقابة العاملين في بنك 'شينحان' الكوري الجنوبي اتفاقاً مبدئياً بشأن الأجور وظروف العمل ينص على صرف مكافآت أداء سنوية بمعدل 350% مضافاً إليها حوافز أخرى تتحدد بناءً على نتائج الإغلاق المالي للعام المقبل. ويأتي هذا الاتفاق في ظل تحقيق القطاع المصرفي لأرباح طائلة من عمليات الإقراض. وإلى جانب المكافآت، اعتمد البنك تعديلات على مواعيد العمل تشمل تأخير فتح الفروع نصف ساعة وإقرار نظام الإنهاء المبكر لاستقبال العملاء أيام الجمعة، تماشياً مع الاتفاقيات المبرمة بين اتحاد قطاع العمل المصرفي وأصحاب العمل.",
-        "en": "The labor union at South Korea's Shinhan Bank has provisionally approved a wage and collective bargaining agreement that includes annual performance bonuses set at 350 percent plus additional incentives. The exact supplementary amounts will be finalized following the bank's financial results closure. The agreement comes as banks face public scrutiny over robust earnings generated from interest-rate margins. Additionally, Shinhan Bank announced operational adjustments, including pushing branch opening times back by 30 minutes and introducing an early closing system for customer deposits on Fridays.",
-        "fr": "Le syndicat de la Shinhan Bank en Corée du Sud a validé un accord salarial provisoire prévoyant des primes de performance fixées à 350 %, assorties d'incitations supplémentaires qui seront définies lors de la clôture des comptes. Cette annonce intervient alors que le secteur bancaire réalise d'importants profits grâce aux marges d'intérêt. Par ailleurs, la banque a entériné des modifications de ses horaires d'ouverture et l'instauration d'un dispositif de fin de service anticipée le vendredi, en accord avec les directives syndicales du secteur financier."
+        "ar": "يخوض ميلووكي باكس مواجهة صعبة خارج ملعبه أمام أوكلاهوما سيتي ثاندر ضمن منافسات دوري السلة الأمريكي. ويدخل باكس اللقاء وسط سلسلة من النتائج السلبية في مبارياته الأخيرة، بينما يسعى ثاندر لمواصلة عروضه القوية بعد فوزه الأخير خارج ملعبه على هيوستن روكتس بقيادة جاريد ماكين. وتاريخيا، تميل الكفة لصالح ميلووكي في المواجهات المباشرة الأخيرة بين الطرفين.",
+        "en": "The Milwaukee Bucks take on the Oklahoma City Thunder in an NBA regular season contest. The Bucks enter the matchup looking to reverse a difficult stretch of recent games following a loss to Orlando, while the Thunder aim to extend their winning momentum after a strong road victory against Houston led by Jared McCain. Historically, Milwaukee has held the upper hand in recent head-to-head meetings between the two franchises.",
+        "fr": "Les Milwaukee Bucks se mesurent au Oklahoma City Thunder lors d'une rencontre de la saison régulière en NBA. Les Bucks cherchent à inverser une série de résultats négatifs après une défaite face à Orlando, tandis que le Thunder souhaite prolonger sa dynamique victorieuse après un succès à l'extérieur contre Houston mené par Jared McCain. Historiquement, Milwaukee a souvent pris le dessus lors de leurs confrontations directes."
       }
     },
     {
-      "term": "gram altın fiyatı",
+      "term": "mavericks – heat",
       "countries": [
+        "DE",
+        "FR"
+      ],
+      "category": "sports",
+      "news": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65014/mavericks-vs-heat-preview-dallas-hosts-miami-looks-to-extend-four-game-win-streak-cooper-flagg-giannis-antetokounmpo",
+      "why": {
+        "ar": "يستضيف دالاس مافريكس فريق ميامي هيت في مواجهة قوية بدوري كرة السلة الأمريكي للمحترفين.",
+        "en": "The Dallas Mavericks host the Miami Heat in a high-profile NBA regular season matchup.",
+        "fr": "Les Dallas Mavericks accueillent le Miami Heat dans une rencontre très attendue de saison régulière en NBA."
+      },
+      "summary": {
+        "ar": "يستعد دالاس مافريكس لاستضافة ميامي هيت في مباراة قوية بدوري السلة الأمريكي، حيث يسعى أصحاب الأرض لتحقيق انتصارهم الخامس على التوالي ومعادلة أطول سلسلة انتصارات لهم هذا الموسم. وتشهد المواجهة صراعا ثنائيا مرتقبا بين نجم دالاس المتألق كوبر فلاغ وعملاق ميامي جيانيس أنتيتوكومبو، اللذين يتبادلان التألق في سباق جائزة أفضل لاعب، بينما يسعى الفريقان لتعزيز موقعيهما في جدول الترتيب.",
+        "en": "The Dallas Mavericks prepare to host the Miami Heat in a marquee NBA matchup at the American Airlines Center. Dallas enters the game seeking a fifth consecutive victory to match their longest winning streak of the season. The contest features an exciting individual duel between standout rookie Cooper Flagg and Miami star Giannis Antetokounmpo, both of whom rank high on the league's MVP ladder as their respective teams push for better playoff positioning.",
+        "fr": "Les Dallas Mavericks s'apprêtent à recevoir le Miami Heat lors d'une affiche prestigieuse de la saison régulière en NBA à l'American Airlines Center. Dallas vise une cinquième victoire consécutive pour égaler sa plus longue série de la saison. Cette rencontre met aux prises deux figures majeures du classement des meilleurs joueurs, Cooper Flagg et Giannis Antetokounmpo, alors que les deux franchises cherchent à progresser au classement."
+      }
+    },
+    {
+      "term": "exo",
+      "countries": [
+        "MX",
+        "CA"
+      ],
+      "category": "culture",
+      "news": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
+      "why": {
+        "ar": "أعلنت شركة إس إم إنترتينمنت رسميا مغادرة الأعضاء تشن وبائكهيون وشيومين لفرقة الكي بوب إكسو.",
+        "en": "SM Entertainment officially announced the departure of Chen, Baekhyun, and Xiumin from the K-pop group EXO.",
+        "fr": "SM Entertainment a officiellement annoncé le départ de Chen, Baekhyun et Xiumin du groupe de K-pop EXO."
+      },
+      "summary": {
+        "ar": "أصدرت وكالة إس إم إنترتينمنت بيانا رسميا أعلنت فيه عن انتهاء العقود الحصرية للأعضاء تشين وبائكهيون وشيومين، ومغادرتهم لفرقة الكي بوب الشهيرة إكسو اعتباراً من الثامن من يناير المقبل. وأوضحت الشركة أنه لن يحق للأعضاء الثلاثة استخدام اسم أو شعار أو محتويات الفرقة وunit إكسو-سي بي إكس المرتبطة بها بعد انتهاء العقود، وسط تباين ردود الفعل بين المعجبين.",
+        "en": "SM Entertainment released an official statement announcing that members Chen, Baekhyun, and Xiumin are officially parting ways with the K-pop group EXO. The agency stated that their exclusive contracts will expire on January 7, and from January 8 onwards, the three members will no longer be part of EXO or permitted to use the group's name, logo, or related intellectual property rights. The news marks a significant milestone in the history of the group.",
+        "fr": "L'agence SM Entertainment a publié un communiqué officiel annonçant le départ des membres Chen, Baekhyun et Xiumin du groupe de K-pop EXO. L'agence a précisé que leurs contrats exclusifs prendront fin le 7 janvier et qu'à compter du 8 janvier, les trois artistes ne feront plus partie d'exo et ne pourront plus utiliser le nom, le logo ou les contenus protégés du groupe, marquant un tournant pour la formation."
+      }
+    },
+    {
+      "term": "erling haaland",
+      "countries": [
+        "IT",
         "TR"
       ],
-      "category": "business",
-      "news": "https://www.trthaber.com/haber/ekonomi/altinin-kilogram-fiyati-6-milyon-12-bin-liraya-dustu-968306.html",
+      "category": "sports",
+      "news": "https://www.oddschecker.com/us/insight/soccer/cng203-20261230-erling-haaland-to-be-the-premier-league-top-goalscorer-odds-cut-to-minus-526",
       "why": {
-        "ar": "شهد سعر كيلوغرام الذهب المعيارى في بورصة إسطنبول تراجعاً طفيفاً ليغلق عند مستوى 6 ملايين و12 ألف ليرة تركية.",
-        "en": "The standard kilogram price of gold on the Istanbul bourse edged down slightly to close at 6.012 million Turkish liras.",
-        "fr": "Le prix du kilogramme d'or standard sur le marché d'Istanbul a légèrement reculé pour clôturer à 6,012 millions de livres turques."
+        "ar": "تراجعت احتمالات المراهنات على تصدر إيرلينغ هالاند لقائمة هدافي الدوري الإنجليزي الممتاز.",
+        "en": "Betting odds for Erling Haaland to finish as the Premier League top goalscorer dropped significantly.",
+        "fr": "Les cotes de paris pour qu'Erling Haaland termine meilleur buteur de la Premier League ont fortement chuté."
       },
       "summary": {
-        "ar": "تراجع سعر كيلوغرام الذهب المعيارى في بورصة إسطنبول للمعادن الثمينة بنسبة طفيفة بلغت 0.13% ليستقر عند 6 ملايين و12 ألف ليرة تركية بنهاية تعاملات اليوم. وتراوح سعر الكيلوغرام خلال الجلسة بين أدنى مستوى عند 6 ملايين و5 آلاف ليرة وأعلى مستوى عند 6 ملايين و60 ألف ليرة. وشهد السوق حجماً إجمالياً للمعاملات بلغ نحو 8.2 مليار ليرة تركية، وسط نشاط مكثف للمؤسسات المالية والمصارف المشاركة في صفقات المعادن الثمينة.",
-        "en": "Standard gold prices per kilogram on the Istanbul Stock Exchange precious metals market decreased by 0.13 percent to close the day at 6.012 million Turkish liras, compared to the previous close of 6.020 million. Throughout the session, prices fluctuated between a low of 6.005 million liras and a peak of 6.060 million liras. Total transaction volume for gold reached approximately 8.2 billion liras with active participation from major Turkish banks and precious metal institutions.",
-        "fr": "Le cours du kilogramme d'or standard sur le marché des métaux précieux d'Istanbul a légèrement baissé de 0,13 % pour clôturer à 6,012 millions de livres turques, contre 6,020 millions la veille. Au cours de la séance, les prix ont fluctué entre un plus bas de 6,005 millions et un plus haut de 6,060 millions de livres. Le volume total des transactions sur l'or a atteint environ 8,2 milliards de livres turques, avec la participation active de plusieurs institutions financières et banques turques."
+        "ar": "شهدت أسواق المراهنات الرياضية تراجعا كبيرا في احتمالات فوز المهاجم النرويجي إيرلينغ هالاند بلقب هداف الدوري الإنجليزي الممتاز لهذا الموسم. وجاء هذا الانخفاض في الحظوظ وسط ترقب الجماهير والنقاد لمباريات فريق مانشستر سيتي، بما في ذلك المواجهة الأخيرة أمام إيفرتون، لتقييم مستواه التهديفي وقدرته على حسم صدارة هدافي المسابقة.",
+        "en": "Sports betting markets saw a sharp drop in odds for Norwegian striker Erling Haaland to secure the Premier League top goalscorer award this season. The shift in odds comes as fans and analysts closely monitor Manchester City's attacking performances and Haaland's scoring output following their recent fixture against Everton, assessing his dominance in the race for the golden boot.",
+        "fr": "Les marchés des paris sportifs ont enregistré une forte baisse des cotes concernant l'attaquant norvégien Erling Haaland pour le titre de meilleur buteur de la Premier League. Cette évolution intervient alors que les observateurs suivent de près les performances offensives de Manchester City et le rendement de Haaland pour évaluer ses chances dans la course au soulier d'or."
       }
     },
     {
-      "term": "13 yargı paketi infaz düzenlemesi",
+      "term": "everton – manchester city",
       "countries": [
-        "TR"
+        "MA"
       ],
-      "category": "world",
-      "news": "https://www.hurriyet.com.tr/bilgi/galeri/13-yargi-paketi-infaz-duzenlemesi-son-dakika-gelismeleri-13-yargi-paketi-ne-zaman-cikacak-meclise-sunuldu-mu-af-ve-denetimli-43431152",
+      "category": "sports",
+      "news": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
       "why": {
-        "ar": "أعلن وزير العدل التركي آقين غورليك عن قرب إحالة 'الحزمة القضائية الثالثة عشرة' إلى البرلمان متضمنة تعديلات لتسريع وتيرة المحاكمات.",
-        "en": "Turkish Justice Minister Akin Gürlek announced that the upcoming 13th Judicial Package will soon be submitted to parliament to expedite legal proceedings.",
-        "fr": "Le ministre turc de la Justice, Akin Gürlek, a annoncé que le 13e paquet de réformes judiciaires sera prochainement soumis au Parlement pour accélérer les procédures."
+        "ar": "تعادل إيفرتون مع مانشستر سيتي بدون أهداف في الدوري الإنجليزي الممتاز على ملعب هيل ديكنسون.",
+        "en": "Everton played out a 0-0 draw against Manchester City in the English Premier League at Hill Dickinson Stadium.",
+        "fr": "Everton a fait match nul 0-0 contre Manchester City en Premier League au Hill Dickinson Stadium."
       },
       "summary": {
-        "ar": "تتجه وزارة العدل التركية في وضع اللمسات الأخيرة على 'الحزمة القضائية الثالثة عشرة' تمهيداً لعرضها على البرلمان. وأوضح وزير العدل آقين غورليك، خلال اجتماعات تشاورية مع النواب، أن الحزمة تتضمن خطوات هامة لتسريع إجراءات التقاضي ومعالجة الثغرات التي تؤدي إلى إطالة أمد القضايا. كما تترقب أوساط المهتمين بالشأن القانوني وعائلات المحكومين ما ستحمله التعديلات الجديدة بشأن ملفات النفقة وقرارات المحكمة الدستورية ذات الصلة، بالإضافة إلى تفاصيل التنفيذ المرتقبة.",
-        "en": "The Turkish Ministry of Justice is finalizing the 13th Judicial Package ahead of its upcoming submission to the Grand National Assembly. Justice Minister Akin Gürlek confirmed during consultations with regional lawmakers that the package introduces significant measures designed to streamline judicial processes and eliminate procedural delays. Inmates' families and legal experts are also closely monitoring the package for anticipated reforms regarding alimony regulations following Constitutional Court rulings, as well as broader enforcement adjustments.",
-        "fr": "Le ministère turc de la Justice finalise le 13e paquet de réformes judiciaires en vue de sa présentation imminente au Parlement. Lors de réunions de consultation avec des législateurs, le ministre de la Justice Akin Gürlek a souligné que ce projet comprend des mesures majeures visant à accélérer les procédures judiciaires et à corriger les dysfonctionnements observés. Les observateurs et les familles attentives aux questions juridiques suivent de près ces préparatifs, notamment en ce qui concerne la révision des règles relatives aux pensions alimentaires et à l'application des peines."
+        "ar": "فرض إيفرتون تعادلا سلبيا على ضيفه القوي مانشستر سيتي في المباراة التي جمعت الفريقين على ملعب هيل ديكنسون ضمن الجولة الثامنة عشرة من الدوري الإنجليزي. وشهدت المباراة غياب الخطورة الهجومية المعتادة للضيوف وتألق الحارس جيرونيمو رولي في تشكيلة المدرب إنزو ماريسكا بعد استبعاد جيانلويجي دوناروما، بينما أهدر أصحاب الأرض عدة فرص لتحقيق الفوز.",
+        "en": "Everton secured a hard-fought 0-0 draw against Manchester City at Hill Dickinson Stadium in round 18 of the Premier League. City struggled to find their usual attacking rhythm under manager Enzo Maresca, who notably dropped Gianluigi Donnarumma in favor of Gerónimo Rulli. Everton created the better scoring chances throughout the match but failed to convert, leaving both teams to share the points.",
+        "fr": "Everton a arraché un match nul 0-0 face à Manchester City au Hill Dickinson Stadium lors de la 18e journée de Premier League. Les Citizens ont peiné à imposer leur jeu offensif sous la direction d'Enzo Maresca, qui a choisi de titulariser Gerónimo Rulli à la place de Gianluigi Donnarumma. Everton s'est procuré les meilleures occasions de la rencontre sans parvenir à marquer, permettant aux deux équipes de se partager les points."
+      }
+    },
+    {
+      "term": "bmw rückrufaktion brandgefahr",
+      "countries": [
+        "DE"
+      ],
+      "category": "business",
+      "news": "https://www.t-online.de/mobilitaet/aktuelles/id_101596042/bmw-zurueckgerufen-brandrisiko-bei-diesen-modellen-droht-die-stilllegung.html",
+      "why": {
+        "ar": "تواجه عشرات آلاف سيارات بي إم دبليو خطر حظر الاستخدام في ألمانيا بسبب تأخر إصلاح عيوب خطرة في محرك البدء.",
+        "en": "Tens of thousands of BMW vehicles in Germany face potential registration suspensions due to delayed starter motor repairs.",
+        "fr": "Des dizaines de milliers de véhicules BMW en Allemagne risquent une interdiction de circuler en raison de retards dans les réparations."
+      },
+      "summary": {
+        "ar": "يواجه مالكو عشرات الآلاف من سيارات بي إم دبليو في ألمانيا خطر حظر استخدام سياراتهم على الطرق العامة بسبب عدم إصلاح عيب في محرك البدء يسبب خطر نشوب حريق حتى أثناء توقف السيارة. وحددت السلطات الألمانية مهلة نهائية حتى منتصف يناير 2027 لإتمام عمليات الصيانة الإلزامية. وتشتكي مراكز الصيانة والعملاء من نقص حاد في قطع الغيار المطلوبة للقيام بالإصلاحات في الموعد المحدد.",
+        "en": "Owners of tens of thousands of BMW vehicles in Germany face potential vehicle registration suspensions as a mandatory deadline approaches for fixing a dangerous starter motor defect that poses a fire hazard even when parked. German transport authorities set a firm deadline of January 15, 2027, for the required repairs. However, affected customers and repair shops report severe shortages of replacement parts, complicating compliance before the deadline.",
+        "fr": "Les propriétaires de dizaines de milliers de véhicules BMW en Allemagne risquent une interdiction administrative de circuler à l'approche de la date limite fixée pour la réparation d'un défaut de démarreur présentant un risque d'incendie. Les autorités allemandes ont fixé au 15 janvier 2027 la date limite pour effectuer ces interventions obligatoires. Néanmoins, les clients et les ateliers signalent des pénuries de pièces de rechange, menaçant de nombreuses immatriculations."
+      }
+    },
+    {
+      "term": "hacker",
+      "countries": [
+        "IT"
+      ],
+      "category": "tech",
+      "news": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
+      "why": {
+        "ar": "تعرضت شركة جوجل لاختراق أمني تمكن خلاله قراصنة من سرقة الشيفرة البرمجية لنموذجين من نماذج الذكاء الاصطناعي.",
+        "en": "Google suffered a security breach where hackers stole the source code of two artificial intelligence models.",
+        "fr": "Google a subi une cyberattaque au cours de laquelle des pirates ont dérobé le code source de deux modèles d'intelligence artificielle."
+      },
+      "summary": {
+        "ar": "تعرضت شركة التكنولوجيا العملاقة جوجل لحادث اختراق أمني تمكن خلاله قراصنة معلوماتيون من الوصول وسرقة الشيفرة البرمجية الخاصة بنموذجين من نماذج الذكاء الاصطناعي التابعة للشركة. وأثار الحادث مخاوف أمنية واسعة بشأن حماية الملكية الفكرية وخوارزميات الذكاء الاصطناعي المتقدمة، بينما تواصل الجهات المختصة التحقيق في ملابسات الهجوم وكيفية حدوث الثغرة.",
+        "en": "Technology giant Google experienced a security breach in which hackers successfully stole the source code belonging to two of the company's artificial intelligence models. The incident raised significant security concerns regarding the protection of proprietary algorithms and advanced AI technology assets as investigations into the breach and potential vulnerabilities continue.",
+        "fr": "Le géant technologique Google a fait l'objet d'une cyberattaque au cours de laquelle des pirates ont réussi à dérober le code source de deux de ses modèles d'intelligence artificielle. Cet incident a soulevé d'importantes inquiétudes en matière de sécurité concernant la protection des technologies propriétaires, tandis que les enquêtes se poursuivent pour déterminer l'origine de la faille."
       }
     }
   ]
