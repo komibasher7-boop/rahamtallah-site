@@ -1,52 +1,16 @@
 {
- "at": "2026-12-31T13:51:34.289Z",
- "ok": false,
+ "at": "2026-12-31T14:50:56.650Z",
+ "ok": true,
  "stats": {
-  "pages": 429,
-  "sitemap": 417,
+  "pages": 453,
+  "sitemap": 438,
   "moved": 1,
-  "ms": 71,
-  "built": "Thu, 31 Dec 2026 13:51:02 GMT"
+  "ms": 278,
+  "built": "Thu, 31 Dec 2026 14:48:20 GMT"
  },
- "problems": [
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/topics/abdel-fattah-al-burhan/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/topics/abdel-fattah-al-burhan/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/topics/marco-rubio/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/topics/marco-rubio/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/topics/marco-rubio/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/topics/abdel-fattah-al-burhan/",
-   "d": "was in the sitemap"
-  }
- ],
- "done": [
-  {
-   "id": "986d99",
-   "text": "تحويل 2 من الصفحات المفقودة إلى قسمها"
-  }
- ],
+ "problems": [],
+ "done": [],
  "pending": [],
  "gsc": null,
- "text": "⚠️ rahamtallah.com: 6 مشكلة\nفُحصت 429 صفحة، منها 417 في sitemap، و1 عنوان قديم. متوسط الاستجابة 71 مللي ثانية.\n\n• صفحات مفقودة (404): 6\n   /en/topics/abdel-fattah-al-burhan/ (was in the sitemap)\n   /fr/topics/abdel-fattah-al-burhan/ (was in the sitemap)\n   /en/topics/marco-rubio/ (was in the sitemap)\n\n🔧 إصلاح تلقائي:\n• تحويل 2 من الصفحات المفقودة إلى قسمها (رقم 986d99)"
+ "text": "✅ rahamtallah.com: لا مشاكل\nفُحصت 453 صفحة، منها 438 في sitemap، و1 عنوان قديم. متوسط الاستجابة 278 مللي ثانية.\n\n✔️ انتهت: صفحات مفقودة (404)"
 }
