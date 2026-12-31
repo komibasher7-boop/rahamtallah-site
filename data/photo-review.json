@@ -634,5 +634,80 @@
     "result": "replaced",
     "picture": "The Dallas Morning News",
     "needs_permission": true
+  },
+  "covid-news-today-b6b4": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates are a map graphic, an AI-generated image, and a generic medical stock photo."
+  },
+  "emirates-ba24": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Boeing 777X photo has a prominent publisher banner overlay, and the other shows an unrelated Casablanca airport lounge."
+  },
+  "felix-bolanos-4022": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "replaced",
+    "picture": "Vozpópuli",
+    "needs_permission": true
+  },
+  "florence-pugh-7762": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates are a three-photo collage, a branded Telegraph filmstrip graphic, and a photo of Scarlett Johansson."
+  },
+  "genevieve-bujold-1eeb": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "All candidates are old archive photos or film stills (1970s, 2012, and a black-and-white scene)."
+  },
+  "geronimo-rulli-bb59": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "replaced",
+    "picture": "Sky Sports",
+    "needs_permission": true
+  },
+  "ivan-toney-444e": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "replaced",
+    "picture": "The Mirror",
+    "needs_permission": true
+  },
+  "jj-gabriel-219b": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "replaced",
+    "picture": "SPORTbible",
+    "needs_permission": true
+  },
+  "lebron-james-c4d4": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "replaced",
+    "picture": "oglobo.globo.com",
+    "needs_permission": true
+  },
+  "nato-5cae": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates include a Telegraph-branded photo, unrelated military and NATO flag photos, a file photo of Putin, and an uncaptioned photo of Mark Rutte who is not mentioned in the article."
+  },
+  "new-private-parking-rules-uk-cc67": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "All candidates are generic parking/driving stock photos or an unrelated portrait of Andy Burnham."
+  },
+  "permis-de-conduire-19c0": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates are an illustrative Matrix-code monitor shot, an unrelated driving photo, a France Identité graphic, a generic paper license stock photo, and a publisher logo."
+  },
+  "plan-cadastral-piratage-24b1": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates are an uncaptioned building photo with mismatched alt text, an illustrative graphic, and generic server racks."
+  },
+  "sbs-3cf2": {
+    "at": "2026-12-31T16:58:45.532Z",
+    "result": "title-card",
+    "reason": "Candidates are unrelated tech/entertainment images and a photo of Kim Ji-won from an unrelated August 2026 photocall."
   }
 }

@@ -94,62 +94,32 @@
       "publisher": "The Sun"
     }
   ],
-  "image": "assets/photos/adfbc7c992d0e1-w9502.webp",
+  "image": "assets/photos/c641fddc0e5396-w0356.webp",
   "news": "https://www.bbc.com/sport/football/articles/cmx2240r5p43o",
-  "photo_checked": "2026-12-23T18:40:16.959Z",
+  "photo_checked": "2026-12-31T16:58:45.532Z",
   "photos": [
     {
-      "file": "assets/photos/adfbc7c992d0e1.webp",
-      "wide": "assets/photos/adfbc7c992d0e1-w9502.webp",
+      "file": "assets/photos/c641fddc0e5396.webp",
+      "wide": "assets/photos/c641fddc0e5396-w0356.webp",
       "name": {
-        "en": "Ivan Toney",
-        "ar": "إيفان توني",
-        "fr": "Ivan Toney"
+        "ar": "المهاجم الإنجليزي إيفان توني بقميص نادي الأهلي السعودي الأخضر خلال إحدى المباريات.",
+        "en": "Striker Ivan Toney pictured wearing the green Al-Ahli jersey during a match.",
+        "fr": "L'attaquant Ivan Toney photographié sous le maillot vert d'Al-Ahli lors d'un match."
       },
-      "id": "Q16239819",
-      "title": "Ivan Toney England v Ghana 23 June 2026-047.jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Ivan_Toney_England_v_Ghana_23_June_2026-047.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/7af6cf274bef97.webp",
-      "wide": "assets/photos/7af6cf274bef97-wa37f.webp",
-      "name": {
-        "en": "Mauricio Pochettino",
-        "ar": "ماوريسيو بوتشيتينو",
-        "fr": "Mauricio Pochettino"
-      },
-      "id": "Q313000",
-      "title": "Mauricio Pochettino Belgium v USA 6 July 2026-263.jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mauricio_Pochettino_Belgium_v_USA_6_July_2026-263.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/2a8636ac51a24f.webp",
-      "wide": "assets/photos/2a8636ac51a24f-w9ca4.webp",
-      "name": {
-        "en": "Bruno Fernandes",
-        "ar": "برونو فرنانديز",
-        "fr": "Bruno Fernandes"
-      },
-      "id": "Q4979316",
-      "title": "Bruno Fernandes USMNT v Portugal Mar 31 2026-27 (cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_USMNT_v_Portugal_Mar_31_2026-27_(cropped).jpg",
-      "year": 2026,
-      "team": {
-        "en": "Manchester United F.C.",
-        "ar": "مانشستر يونايتد",
-        "fr": "Manchester United FC"
-      }
+      "title": "source:c641fddc0e5396",
+      "author": "The Mirror",
+      "publisher": "The Mirror",
+      "license": "© The Mirror",
+      "license_url": "https://www.mirror.co.uk/sport/football/transfer-news/ivan-toney-man-utd-transfer-38006115",
+      "source": "https://www.mirror.co.uk/sport/football/transfer-news/ivan-toney-man-utd-transfer-38006115",
+      "source_image_url": "https://i2-prod.mirror.co.uk/article37915955.ece/ALTERNATES/s1200d/0_Al-Ahli-v-Kawasaki-Frontale-AFC-Champions-League-Elite-Final.jpg",
+      "source_caption": "Ivan Toney",
+      "dhash": "67363635d1d1d154",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }
