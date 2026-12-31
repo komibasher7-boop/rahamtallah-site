@@ -88,23 +88,32 @@
       "publisher": "O Petróleo"
     }
   ],
-  "image": "assets/photos/c323adc31504e7-w3469.webp",
+  "image": "assets/photos/32da3a60bc1c9c-w6615.webp",
   "news": "https://valor.globo.com/financas/noticia/2026/12/18/bb-seguridade-vai-destinar-100percent-do-lucro-de-2026-ao-pagamento-de-dividendos.ghtml",
-  "photo_checked": "2026-12-19T06:45:45.082Z",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/c323adc31504e7.webp",
-    "wide": "assets/photos/c323adc31504e7-w3469.webp",
-    "name": {
-      "ar": "مبنى الكونغرس الوطني في برازيليا، البرازيل.",
-      "en": "National Congress building in Brasília, Brazil.",
-      "fr": "Bâtiment du Congrès national à Brasília, Brésil."
-    },
-    "title": "O Senado e o Céu de Brasília.jpg",
-    "author": "Bruno Tamm Rabello",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:O_Senado_e_o_C%C3%A9u_de_Bras%C3%ADlia.jpg",
-    "year": 2020
-  }
+  "photo_checked": "2026-12-31T16:58:16.837Z",
+  "photos": [
+    {
+      "file": "assets/photos/32da3a60bc1c9c.webp",
+      "wide": "assets/photos/32da3a60bc1c9c-w6615.webp",
+      "name": {
+        "ar": "مبنى مقر بنك البرازيل في العاصمة برازيليا",
+        "en": "Exterior of the Banco do Brasil headquarters building in Brasília",
+        "fr": "Façade du siège de Banco do Brasil à Brasília"
+      },
+      "title": "source:32da3a60bc1c9c",
+      "author": "valor.globo.com",
+      "publisher": "valor.globo.com",
+      "license": "© valor.globo.com",
+      "license_url": "https://valor.globo.com/financas/noticia/2026/12/18/bb-seguridade-vai-destinar-100percent-do-lucro-de-2026-ao-pagamento-de-dividendos.ghtml",
+      "source": "https://valor.globo.com/financas/noticia/2026/12/18/bb-seguridade-vai-destinar-100percent-do-lucro-de-2026-ao-pagamento-de-dividendos.ghtml",
+      "source_image_url": "https://s2-valor.glbimg.com/iQwRD_hV4gOYIt1gnD1wzB7iCPw=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/H/T/oyQBheQLmyHgFgNDjSMQ/sede-do-banco-do-brasil-bb-em-brasilia-divulgacao-bb.jpg",
+      "source_caption": "Sede do Banco do Brasil (BB), em Brasília — Foto: Divulgação/BB",
+      "dhash": "8b9b7369f170646c",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

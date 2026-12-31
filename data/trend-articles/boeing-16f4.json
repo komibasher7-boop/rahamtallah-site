@@ -82,23 +82,32 @@
       "date": "2026-12-31"
     }
   ],
-  "image": "assets/photos/ffe8722d6d85a6-w9c2e.webp",
+  "image": "assets/photos/649e45a7b49e6d-w0356.webp",
   "news": "https://nypost.com/2026/12/30/us-news/faa-orders-emergency-boeing-inspections-after-cracks-found-on-wings/",
-  "photo_checked": "2026-12-31T14:12:02.566Z",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/ffe8722d6d85a6.webp",
-    "wide": "assets/photos/ffe8722d6d85a6-w9c2e.webp",
-    "name": {
-      "ar": "طائرة بوينغ 757-200 على الأرض في المطار.",
-      "en": "A Boeing 757-200 aircraft parked at an airport.",
-      "fr": "Un avion Boeing 757-200 stationné dans un aéroport."
-    },
-    "title": "United Boeing 757-200 N58101 at San Francisco January 2026.jpg",
-    "author": "4300streetcar",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:United_Boeing_757-200_N58101_at_San_Francisco_January_2026.jpg",
-    "year": 2026
-  }
+  "photo_checked": "2026-12-31T16:58:16.837Z",
+  "photos": [
+    {
+      "file": "assets/photos/649e45a7b49e6d.webp",
+      "wide": "assets/photos/649e45a7b49e6d-w0356.webp",
+      "name": {
+        "ar": "طائرة ركاب من طراز بوينغ 757-200 تابعة لشركة يونايتد إيرلاينز أثناء التحليق",
+        "en": "A United Airlines Boeing 757-200 passenger jet in flight",
+        "fr": "Un avion de ligne Boeing 757-200 de United Airlines en vol"
+      },
+      "title": "source:649e45a7b49e6d",
+      "author": "Yahoo",
+      "publisher": "Yahoo",
+      "license": "© Yahoo",
+      "license_url": "https://www.yahoo.com/news/us/articles/faa-orders-boeing-jets-inspected-205909584.html",
+      "source": "https://www.yahoo.com/news/us/articles/faa-orders-boeing-jets-inspected-205909584.html",
+      "source_image_url": "https://s.yimg.com/lo/mysterio/api/98e059c385d6ab7d1323eb86411efcfd8c408da3b36ef78a846be56052487e23/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglobe_458%2F69bbe95e8461a7b5eb3b185f6597b85e.jpg",
+      "source_caption": "Brandon Sloter/Image of Sport/Newscom/The Mega Agency",
+      "dhash": "27879172feff1f1f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

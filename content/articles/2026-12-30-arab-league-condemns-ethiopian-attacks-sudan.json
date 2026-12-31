@@ -49,15 +49,15 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The Arab League adopts a resolution condemning Ethiopian attacks on Sudan and supporting its sovereignty",
-  "photo_checked": "2026-12-31T16:01:35.551Z",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
   "photos": [
     {
       "file": "assets/photos/9e5b5fd742ff36.webp",
       "wide": "assets/photos/9e5b5fd742ff36-w0356.webp",
       "name": {
-        "ar": "مسؤولون سعوديون خلال اجتماع طارئ لمجلس جامعة الدول العربية عبر الفيديو لبحث الهجمات على السودان",
-        "en": "Saudi officials during an emergency virtual Arab League ministerial meeting discussing the attacks on Sudan",
-        "fr": "Des responsables saoudiens lors d'une réunion ministérielle virtuelle d'urgence de la Ligue arabe discutant des attaques contre le Soudan"
+        "ar": "مسؤولون خلال الاجتماع الوزاري الطارئ لجامعة الدول العربية عبر الاتصال المرئي لبحث الهجمات على السودان",
+        "en": "Officials seated around a conference table during an emergency virtual Arab League ministerial meeting shown on a wall screen",
+        "fr": "Des responsables réunis autour d'une table de conférence lors d'une réunion ministérielle virtuelle d'urgence de la Ligue arabe affichée sur écran"
       },
       "title": "source:9e5b5fd742ff36",
       "author": "Saudi Gazette",
@@ -69,7 +69,9 @@
       "dhash": "a3c227359397d1d2",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/9e5b5fd742ff36-w0356.webp",

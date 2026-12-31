@@ -83,62 +83,32 @@
       "publisher": "Miami Herald"
     }
   ],
-  "image": "assets/photos/73ed4a88da8a1f-w7a59.webp",
+  "image": "assets/photos/734a3519c2da30-w9502.webp",
   "news": "https://www.espn.co.uk/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-  "photo_checked": "2026-12-20T06:51:24.439Z",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
   "photos": [
     {
-      "file": "assets/photos/73ed4a88da8a1f.webp",
-      "wide": "assets/photos/73ed4a88da8a1f-w7a59.webp",
+      "file": "assets/photos/734a3519c2da30.webp",
+      "wide": "assets/photos/734a3519c2da30-w9502.webp",
       "name": {
-        "en": "Cooper Flagg",
-        "ar": "Cooper Flagg",
-        "fr": "Cooper Flagg"
+        "ar": "لاعب دالاس مافريكس كوبر فلاغ يرتقي بالكرة نحو السلة متجاوزاً لاعب شيكاغو بولز زاك كولينز في دالاس",
+        "en": "Dallas Mavericks forward Cooper Flagg drives to the basket past Chicago Bulls forward Zach Collins during an NBA game in Dallas",
+        "fr": "L'ailier des Dallas Mavericks Cooper Flagg attaque le panier devant Zach Collins des Chicago Bulls lors d'un match à Dallas"
       },
-      "id": "Q115492038",
-      "title": "Duke at UNC, Mar 2025, Flagg.jpg",
-      "author": "Hameltion",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Duke_at_UNC,_Mar_2025,_Flagg.jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/7d648f15106a6f.webp",
-      "wide": "assets/photos/7d648f15106a6f-wbc95.webp",
-      "name": {
-        "en": "Tre Jones",
-        "ar": "Tre Jones",
-        "fr": "Tre Jones"
-      },
-      "id": "Q61677596",
-      "title": "Tre Jones - Keenan Hairston (cropped).jpg",
-      "author": "Keenan Hairston from Raleigh",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Tre_Jones_-_Keenan_Hairston_(cropped).jpg",
-      "year": 2019
-    },
-    {
-      "file": "assets/photos/09278462687f37.webp",
-      "wide": "assets/photos/09278462687f37-w9ca4.webp",
-      "name": {
-        "en": "Kyrie Irving",
-        "ar": "كايري إيرفينغ",
-        "fr": "Kyrie Irving"
-      },
-      "id": "Q348618",
-      "title": "Kyrie Irving - 51831823383.jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kyrie_Irving_-_51831823383.jpg",
-      "year": 2022,
-      "team": {
-        "en": "Dallas Mavericks",
-        "ar": "دالاس مافيريكس",
-        "fr": "Mavericks de Dallas"
-      }
+      "title": "source:734a3519c2da30",
+      "author": "The Dallas Morning News",
+      "publisher": "The Dallas Morning News",
+      "license": "© The Dallas Morning News",
+      "license_url": "https://www.dallasnews.com/sports/mavericks/article/cooper-flagg-last-win-as-a-teen-showed-character-22589970.php",
+      "source": "https://www.dallasnews.com/sports/mavericks/article/cooper-flagg-last-win-as-a-teen-showed-character-22589970.php",
+      "source_image_url": "https://s.hdnux.com/photos/01/70/20/61/31526011/5/rawImage.jpg",
+      "source_caption": "Dallas Mavericks forward Cooper Flagg (32) makes a move to the basket past Chicago Bulls forward Zach Collins (12) during the second quarter of an NBA basketball game, Saturday, Dec. 19, 2026, in Dallas. (AP Photo/Sam Hodde) Sam Hodde/AP Photo/Sam Hodde",
+      "dhash": "0783989e1b93dd94",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ]
 }

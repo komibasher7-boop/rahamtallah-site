@@ -40,15 +40,15 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "International diplomatic tensions and airspace restrictions rise following recent US military strikes and naval repositioning near Cuba",
-  "photo_checked": "2026-12-31T16:09:07.895Z",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
   "photos": [
     {
       "file": "assets/photos/402b272e6bcd2c.webp",
       "wide": "assets/photos/402b272e6bcd2c-w9502.webp",
       "name": {
-        "ar": "دمار في مبنى بمجمع للصناعات العسكرية جراء الضربات الأمريكية على كوبا",
-        "en": "Damage to a building in a military industrial complex as a result of US strikes on Cuba",
-        "fr": "Dommages causés à un bâtiment d'un complexe militaro-industriel à la suite des frappes américaines sur Cuba"
+        "ar": "أضرار في مبنى بمجمع صناعي عسكري في كوبا عقب الضربات الأمريكية",
+        "en": "Damage inside a blue-framed building at a military industrial complex in Cuba after US strikes",
+        "fr": "Dégâts à l'intérieur d'un bâtiment d'un complexe militaro-industriel à Cuba après les frappes américaines"
       },
       "title": "source:402b272e6bcd2c",
       "author": "الجزيرة نت",
@@ -61,7 +61,9 @@
       "dhash": "616b6a6c6e6c5ebb",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/402b272e6bcd2c-w9502.webp",

@@ -56,15 +56,15 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "NBA blockbuster trade sends Anthony Davis to the Golden State Warriors and Draymond Green to the Washington Wizards in a four-player swap",
-  "photo_checked": "2026-12-31T16:08:37.345Z",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
   "photos": [
     {
       "file": "assets/photos/eda395b74eacaf.webp",
       "wide": "assets/photos/eda395b74eacaf-wce36.webp",
       "name": {
-        "ar": "دراموند غرين بقميص غولدن ستايت واريورز",
-        "en": "Draymond Green in a Golden State Warriors uniform",
-        "fr": "Draymond Green sous le maillot des Golden State Warriors"
+        "ar": "لاعب كرة السلة دراموند غرين بقميص غولدن ستايت واريورز",
+        "en": "Basketball player Draymond Green in a Golden State Warriors jersey",
+        "fr": "Le basketteur Draymond Green sous le maillot des Golden State Warriors"
       },
       "title": "source:eda395b74eacaf",
       "author": "Heavy",
@@ -77,7 +77,9 @@
       "dhash": "c98185880a081212",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/eda395b74eacaf-wce36.webp",

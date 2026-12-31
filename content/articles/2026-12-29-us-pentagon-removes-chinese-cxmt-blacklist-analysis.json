@@ -45,31 +45,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The U.S. Pentagon removes Chinese memory chip giant CXMT from its trade blacklist to allow increased DRAM flow to federal contractors",
-  "photo_checked": "2026-12-31T16:22:12.749Z",
-  "photos": [
-    {
-      "file": "assets/photos/004e42fbfecb2b.webp",
-      "wide": "assets/photos/004e42fbfecb2b-w0356.webp",
-      "name": {
-        "ar": "شريحة ذاكرة من إنتاج شركة \"تشانغ شين\" (CXMT).",
-        "en": "A CXMT memory chip.",
-        "fr": "Une puce mémoire produite par CXMT."
-      },
-      "title": "source:004e42fbfecb2b",
-      "author": "Notebookcheck",
-      "publisher": "Notebookcheck",
-      "license": "© Notebookcheck",
-      "license_url": "https://www.notebookcheck.biz/Le-plus-grand-fabricant-chinois-de-memoire-vive-est-retire-de-la-liste-noire-de-l-armee-americaine-mais-une-interdiction-gouvernementale-reste-a-venir.1490848.0.html",
-      "source": "https://www.notebookcheck.biz/Le-plus-grand-fabricant-chinois-de-memoire-vive-est-retire-de-la-liste-noire-de-l-armee-americaine-mais-une-interdiction-gouvernementale-reste-a-venir.1490848.0.html",
-      "source_image_url": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/cxmt-header-4x3-1200x900.jpg",
-      "source_caption": "CXMT est le plus grand fabricant chinois de DRAM.",
-      "dhash": "0731060007fe1fc4",
-      "source_photo": true,
-      "needs_permission": true,
-      "verified_by": "vision+source"
-    }
-  ],
-  "image": "assets/photos/004e42fbfecb2b-w0356.webp",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
+  "image": "",
   "kind": "story",
   "summary": "في تحول استراتيجي لافت، قرر البنتاغون رفع شركة CXMT الصينية لرقائق الذاكرة من القائمة السوداء للشركات المرتبطة بالجيش. القرار الذي استند إلى ثغرات قانونية، يمنح شركة آبل ضوءاً أخضر لتنويع سلاسل إمدادها ومواجهة النقص العالمي في الرقائق.",
   "key_points": [

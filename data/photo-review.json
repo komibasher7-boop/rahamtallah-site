@@ -56,9 +56,9 @@
     "needs_permission": true
   },
   "2026-12-30-north-korea-kim-jong-un-policy-analysis-2026": {
-    "at": "2026-12-31T16:01:18.783Z",
+    "at": "2026-12-31T16:58:16.837Z",
     "result": "replaced",
-    "picture": "The Korea Times",
+    "picture": "فرانس 24",
     "needs_permission": true
   },
   "2026-12-30-us-pentagon-removes-cxmt-from-blacklist-dram-market-analysis": {
@@ -68,26 +68,24 @@
     "needs_permission": true
   },
   "2026-12-30-arab-league-condemns-ethiopian-attacks-sudan": {
-    "at": "2026-12-31T16:01:35.551Z",
-    "result": "replaced",
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "kept",
     "picture": "Saudi Gazette",
     "needs_permission": true
   },
   "2026-12-30-historic-congress-ai-safety-hearing-musk-altman-zuckerberg": {
-    "at": "2026-12-31T16:01:36.941Z",
-    "result": "replaced",
-    "picture": "The Philadelphia Inquirer",
-    "needs_permission": true
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "title-card",
+    "reason": "No photo of the upcoming hearing; candidates are a US Capitol stock photo, an earlier TikTok congressional hearing, an AI graphic, a CoinGape collage, and an October 2025 solo portrait of Elon Musk."
   },
   "2026-12-30-us-ai-chip-act-2026-global-tensions": {
-    "at": "2026-12-31T16:01:41.532Z",
-    "result": "replaced",
-    "picture": "BBC",
-    "needs_permission": true
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "title-card",
+    "reason": "Candidates are editorial illustrations, a chalkboard graphic, a Microsoft laptop motherboard, an unrelated ASML building exterior, and a BBC-watermarked Jensen Huang photo from another story."
   },
   "2026-12-30-meta-ai-chief-comments-controversy": {
-    "at": "2026-12-31T16:01:45.060Z",
-    "result": "replaced",
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "kept",
     "picture": "TechCrunch",
     "needs_permission": true
   },
@@ -101,26 +99,24 @@
     "reason": "Candidates are an OpenAI logo graphic, a generic smartphone silhouette with the ChatGPT logo, and a UI prompt screenshot."
   },
   "2026-12-30-nba-blockbuster-trade-anthony-davis-warriors-draymond-green": {
-    "at": "2026-12-31T16:08:37.345Z",
-    "result": "replaced",
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "kept",
     "picture": "Heavy",
     "needs_permission": true
   },
   "2026-12-29-sudan-ethiopia-unsc-border-crisis": {
-    "at": "2026-12-31T16:08:41.533Z",
-    "result": "replaced",
-    "picture": "BBC",
-    "needs_permission": true
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "title-card",
+    "reason": "No photo of the closed-door UNSC session; candidates are an archive empty chamber photo, an unrelated harbour, an earlier reinforcement arrival, a static border sign, and a BBC-watermarked duplicate of another article's photo."
   },
   "2026-12-30-anthropic-removes-claude-device-fingerprinting-tool": {
-    "at": "2026-12-31T16:08:48.400Z",
-    "result": "replaced",
-    "picture": "Engadget",
-    "needs_permission": true
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "title-card",
+    "reason": "All candidates are a 3D robot render, a cartoon illustration, or generic illustrative brand-logo photos on screens and keyboards."
   },
   "2026-12-29-us-strikes-cuba-tensions-politics-investigation": {
-    "at": "2026-12-31T16:09:07.895Z",
-    "result": "replaced",
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "kept",
     "picture": "الجزيرة نت",
     "needs_permission": true
   },
@@ -142,10 +138,9 @@
     "reason": "Candidates are an illustrative AI text graphic, a 2018 generic data center stock photo, and a split collage of two political leaders."
   },
   "2026-12-29-us-pentagon-removes-chinese-cxmt-blacklist-analysis": {
-    "at": "2026-12-31T16:22:12.749Z",
-    "result": "replaced",
-    "picture": "Notebookcheck",
-    "needs_permission": true
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "title-card",
+    "reason": "Candidates are an undated stock aerial view of the Pentagon, a digitally altered generic circuit board with an overlaid CXMT logo, and a 3D chip render."
   },
   "2026-12-29-mongolia-enthroned-10th-bogd-geopolitics-china": {
     "at": "2026-12-31T16:39:26.746Z",
@@ -175,8 +170,8 @@
     "reason": "Candidates consist of an archive 2021 Ballon d'Or photo, an unrelated awards arrival photo, and two event logo graphics."
   },
   "2026-12-29-sudan-ethiopia-border-clashes-gedaref-displacement": {
-    "at": "2026-12-31T16:22:30.520Z",
-    "result": "replaced",
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "kept",
     "picture": "The Hindu",
     "needs_permission": true
   },
@@ -621,5 +616,23 @@
     "result": "kept",
     "picture": "Like tears in rain derivative work: Kacir",
     "needs_permission": false
+  },
+  "bb-seguridade-dividendos-62fb": {
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "replaced",
+    "picture": "valor.globo.com",
+    "needs_permission": true
+  },
+  "boeing-16f4": {
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "replaced",
+    "picture": "Yahoo",
+    "needs_permission": true
+  },
+  "cooper-flagg-0893": {
+    "at": "2026-12-31T16:58:16.837Z",
+    "result": "replaced",
+    "picture": "The Dallas Morning News",
+    "needs_permission": true
   }
 }

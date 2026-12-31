@@ -55,15 +55,15 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Meta’s chief AI officer sparked widespread controversy after leaked comments revealed he called humans 'stupid' and predicted a post-AI future where human labor is obsolete.",
-  "photo_checked": "2026-12-31T16:01:45.060Z",
+  "photo_checked": "2026-12-31T16:58:16.837Z",
   "photos": [
     {
       "file": "assets/photos/345230ef2399ca.webp",
       "wide": "assets/photos/345230ef2399ca-wa498.webp",
       "name": {
-        "ar": "ألكسندر وانغ، مسؤول الذكاء الاصطناعي في شركة ميتا.",
-        "en": "Alexandr Wang, Meta's Chief AI Officer.",
-        "fr": "Alexandr Wang, responsable de l'IA chez Meta."
+        "ar": "ألكسندر وانغ، مسؤول الذكاء الاصطناعي في شركة ميتا",
+        "en": "Alexandr Wang, Chief AI Officer at Meta",
+        "fr": "Alexandr Wang, responsable de l'intelligence artificielle chez Meta"
       },
       "title": "source:345230ef2399ca",
       "author": "TechCrunch",
@@ -76,7 +76,9 @@
       "dhash": "376162aa2b0dcccc",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/345230ef2399ca-wa498.webp",
