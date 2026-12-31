@@ -1,16 +1,32 @@
 {
- "at": "2026-12-31T18:34:23.266Z",
- "ok": true,
+ "at": "2026-12-31T19:37:04.916Z",
+ "ok": false,
  "stats": {
-  "pages": 456,
-  "sitemap": 441,
+  "pages": 453,
+  "sitemap": 438,
   "moved": 1,
-  "ms": 193,
-  "built": "Thu, 31 Dec 2026 18:24:53 GMT"
+  "ms": 115,
+  "built": "Thu, 31 Dec 2026 18:35:06 GMT"
  },
- "problems": [],
+ "problems": [
+  {
+   "k": "404",
+   "u": "https://rahamtallah.com/trends/jj-gabriel-219b/",
+   "d": "was in the sitemap"
+  },
+  {
+   "k": "404",
+   "u": "https://rahamtallah.com/fr/trends/jj-gabriel-219b/",
+   "d": "was in the sitemap"
+  },
+  {
+   "k": "404",
+   "u": "https://rahamtallah.com/en/trends/jj-gabriel-219b/",
+   "d": "was in the sitemap"
+  }
+ ],
  "done": [],
  "pending": [],
  "gsc": null,
- "text": "✅ rahamtallah.com: لا مشاكل\nفُحصت 456 صفحة، منها 441 في sitemap، و1 عنوان قديم. متوسط الاستجابة 193 مللي ثانية."
+ "text": "⚠️ rahamtallah.com: 3 مشكلة\nفُحصت 453 صفحة، منها 438 في sitemap، و1 عنوان قديم. متوسط الاستجابة 115 مللي ثانية.\n\n• صفحات مفقودة (404): 3\n   /trends/jj-gabriel-219b/ (was in the sitemap)\n   /fr/trends/jj-gabriel-219b/ (was in the sitemap)\n   /en/trends/jj-gabriel-219b/ (was in the sitemap)"
 }
