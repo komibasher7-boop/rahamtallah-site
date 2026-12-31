@@ -1,0 +1,104 @@
+{
+  "slug": "2026-12-31-spacex-anthropic-grok-ai-dispute",
+  "date": "2026-12-31",
+  "published": "2026-12-31T10:34:46.082Z",
+  "updated": "2026-12-31T10:34:46.082Z",
+  "title": "نزاع \"تقطير\" البيانات بين SpaceX وAnthropic: ممارسات تدريب Grok تثير جدلاً في قطاع الذكاء الاصطناعي",
+  "description": "كشفت تقارير تقنية عن استخدام مهندسي SpaceX نماذج الذكاء الاصطناعي الخاصة بشركة Anthropic سراً لتدريب نظام Grok، مما أثار نزاعاً حول ممارسات \"التقطير\" غير المصرح بها وملكية البيانات، وسط تداخل معقد في المصالح المالية…",
+  "tags": [
+    "الذكاء الاصطناعي",
+    "SpaceX",
+    "Anthropic",
+    "Grok",
+    "إيلون ماسك",
+    "تقنية"
+  ],
+  "category": "tech",
+  "body": "## جذور الأزمة: عام من \"التقطير\" السري\nشهد قطاع التقنية اليوم، 31 ديسمبر 2026، تفاعلات واسعة النطاق حول تقارير تتهم شركة SpaceX، المملوكة لإيلون ماسك، باستخدام نماذج الذكاء الاصطناعي التابعة لشركة Anthropic سراً لتطوير روبوت المحادثة Grok. ووفقاً لتقارير أوردتها \"إنجادجيت\" نقلاً عن مصادر داخلية، فقد استمرت هذه الممارسة لأكثر من عام، حيث قام المهندسون بعملية تُعرف باسم \"التقطير\" (Distillation)، وهي تدريب نموذج ذكاء اصطناعي بناءً على مخرجات وإجابات نموذج آخر أكثر تطوراً.\n\nوتشير البيانات المسربة إلى أن المهندسين في وحدة الذكاء الاصطناعي بـ SpaceX سعوا بشكل منهجي لجمع مليون مثال توضح خطوات نماذج Anthropic في تنفيذ المهام البرمجية المعقدة. ورغم توقف المشروع بعد جمع 100 ألف مثال فقط، إلا أن العملية شملت مقارنة إجابات Grok بإجابات نموذج Claude ورفع الأخيرة مباشرة إلى النظام لتحسين أدائه. وبحسب تقرير لصحيفة نيويورك تايمز (نقلته عالم التقنية)، لجأ المهندسون إلى حسابات شخصية وخدمات وسيطة مثل Blackbox AI للالتفاف على حظر الوصول الذي فرضته Anthropic في مراحل سابقة، مما يعكس إصراراً على استغلال قدرات المنافسين لتسريع تطوير Grok.\n\n## تداخل المصالح: شراكة المليارات وصراع النماذج\nما يجعل هذا النزاع فريداً هو التداخل العميق في المصالح بين الخصمين؛ ففي الوقت الذي تتهم فيه Anthropic شركة SpaceX بانتهاك شروط الاستخدام، تعد Anthropic أحد أكبر عملاء SpaceX في قطاع الحوسبة. أشار تقرير \"ديجيتال تريندز\" إلى أن Anthropic استأجرت قدرات حوسبية هائلة من SpaceX، ومن المتوقع أن تصل مدفوعاتها مقابل هذه الخدمات إلى نحو 3 مليارات دولار شهرياً. هذا التشابك المالي خلق حالة من التردد في اتخاذ إجراءات قانونية صارمة، حيث تحسنت العلاقة ظاهرياً في أبريل الماضي عندما وقعت الشركتان اتفاقية تأجير مركز البيانات \"Colossus 1\".\n\nومع ذلك، تجدد التوتر في نوفمبر الماضي عندما أدركت قيادة Anthropic حجم استغلال نماذجها، مما دفعها لتقديم شكوى رسمية لمسؤولي SpaceX. أدى ذلك إلى قطع مفاجئ للوصول إلى نماذج Claude، ليس فقط لمهندسي SpaceX، بل امتد الأمر ليشمل موظفي شركة Tesla أيضاً. وبحسب \"إلكتريك\"، فإن هذا الإجراء تسبب في إرباك كبير لمهندسي Tesla الذين يعتمدون بشكل أساسي على نماذج Anthropic في أعمالهم اليومية، رغم ضغوط إيلون ماسك المتكررة عليهم للتحول إلى استخدام Grok، الذي كان يُعتبر حتى وقت قريب أقل كفاءة في المهام البرمجية.\n\n## رد ماسك ودفاعه عن استقلالية البيانات\nمن جانبه، لم يقف إيلون ماسك صامتاً تجاه هذه الاتهامات؛ فقد رد عبر منصة X مقللاً من أهمية البيانات المستقاة من Anthropic. وبحسب ما نقلته \"فورك لوج\"، صرح ماسك بأن نظام Grok يتم تدريبه على نحو 130 تريليون توكن (وحدة بيانات)، وبالتالي فإن بضعة آلاف من الأمثلة البرمجية من Anthropic تظل \"مجهرية\" ولا قيمة حقيقية لها في تحسين النموذج. وذهب ماسك أبعد من ذلك، مدعياً أنه هو من اتخذ قرار قطع الوصول إلى Anthropic بسبب نزاع حول ما وصفه بـ \"البيانات الملوثة\".\n\nتتمحور حجة ماسك حول مبدأ سيادة البيانات؛ حيث يرى أن استخدام أدوات الذكاء الاصطناعي في معالجة بيانات الشركة لا ينبغي أن يمنح مزودي تلك الأدوات أي حقوق في الملكية الفكرية أو البيانات الناتجة. وقد أكد ماسك، وفقاً لتقرير \"ذا نيكست ويب\"، أن الشركتين توصلتا إلى تسوية سريعة، وأن Tesla وقعت اتفاقية طويلة الأمد مع Anthropic الأسبوع الماضي، واصفاً العلاقة الحالية بأنها \"إيجابية للغاية\"، رغم القيود الجديدة التي تمنح Anthropic الحق في تدقيق كيفية استخدام SpaceX لنماذجها مستقبلاً.\n\n## التداعيات على الصناعة والمستقبل التقني\nتتجاوز هذه الحادثة مجرد خلاف بين شركتين لتسلط الضوء على تحدٍ أخلاقي وقانوني يواجه صناعة الذكاء الاصطناعي عالمياً. فظاهرة \"التقطير\" أصبحت ممارسة شائعة، حيث اتهمت Anthropic سابقاً مختبرات صينية مثل DeepSeek وMoonshot وAlibaba بالقيام بممارسات مماثلة على نطاق صناعي عبر آلاف الحسابات الوهمية. وبالنسبة للقارئ العربي والمهتمين بالتقنية في المنطقة، تبرز هذه القضية أهمية وضع أطر قانونية واضحة لملكية البيانات الناتجة عن التفاعل مع النماذج اللغوية الكبيرة، خاصة مع توجه الدول العربية لتطوير نماذجها الخاصة.\n\nما يجب مراقبته في المرحلة المقبلة هو مدى قدرة SpaceX على الوفاء بوعودها بالاستغناء عن النماذج الخارجية والاعتماد كلياً على Grok، في ظل استمرار تفضيل المهندسين لنماذج المنافسين. كما أن الدعوى القضائية التي رفعتها صحيفة نيويورك تايمز ضد وحدة الذكاء الاصطناعي في SpaceX بتهمة انتهاك حقوق النشر قد تضيف مزيداً من التعقيدات القانونية، مما قد يغير قواعد اللعبة في كيفية جمع وتدريب البيانات في المستقبل القريب.",
+  "sources": [
+    {
+      "title": "شركة SpaceX استخدمت نماذج Anthropic سراً لتدريب Grok",
+      "url": "https://www.tech-wd.com/wd/2026/12/31/%d8%b4%d8%b1%d9%83%d8%a9-spacex-%d8%a7%d8%b3%d8%aa%d8%ae%d8%af%d9%85%d8%aa-%d9%86%d9%85%d8%a7%d8%b0%d8%ac-anthropic-%d8%b3%d8%b1%d8%a7%d9%8b-%d9%84%d8%aa%d8%af%d8%b1%d9%8a%d8%a8-grok/",
+      "publisher": "عالم التقنية",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic's AI models to train Grok",
+      "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "publisher": "Engadget",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "SpaceX reportedly used Anthropic’s Claude to make Elon Musk’s Grok smarter",
+      "url": "https://www.digitaltrends.com/computing/spacex-used-anthropics-claude-to-train-elon-musks-grok-report-says/",
+      "publisher": "Digital Trends",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Tesla lost access to Claude after SpaceX used it to train Grok: report",
+      "url": "https://electrek.co/2026/12/30/tesla-claude-access-spacex-grok-training/",
+      "publisher": "Electrek",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "NYT: SpaceX Used Anthropic’s Claude for Over a Year to Train Chatbot Grok",
+      "url": "https://forklog.com/en/nyt-spacex-used-anthropics-claude-for-over-a-year-to-train-chatbot-grok/",
+      "publisher": "ForkLog",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Musk disputes report on SpaceX’s use of Claude to train Grok",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "publisher": "The Next Web",
+      "date": "2026-12-30"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3-flash-preview",
+  "topic": "SpaceX reportedly utilized Anthropic's AI models without authorization to train its Grok system, sparking intense industry debate over data scraping and proprietary AI development.",
+  "photo_checked": "2026-12-31T10:35:12.164Z",
+  "photos": [
+    {
+      "file": "assets/photos/42fb73f50d6072.webp",
+      "wide": "assets/photos/42fb73f50d6072-we9fb.webp",
+      "name": {
+        "en": "Elon Musk",
+        "ar": "إيلون ماسك",
+        "fr": "Elon Musk"
+      },
+      "id": "Q317521",
+      "title": "President Donald Trump signs executive orders alongside Elon Musk in the Oval Office (54321919928) (Elon Musk cropped).jpg",
+      "author": "The White House",
+      "license": "Public domain",
+      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_signs_executive_orders_alongside_Elon_Musk_in_the_Oval_Office_(54321919928)_(Elon_Musk_cropped).jpg",
+      "year": 2025
+    },
+    {
+      "file": "assets/photos/4e72cd3d5c534e.webp",
+      "wide": "assets/photos/4e72cd3d5c534e-w1086.webp",
+      "name": {
+        "en": "Dario Amodei",
+        "ar": "داريو أموداي",
+        "fr": "Dario Amodei"
+      },
+      "id": "Q103335665",
+      "title": "Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg",
+      "author": "TechCrunch",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg",
+      "year": 2023
+    }
+  ],
+  "image": "assets/photos/42fb73f50d6072-we9fb.webp",
+  "kind": "story",
+  "summary": "كشفت تقارير تقنية عن استخدام مهندسي SpaceX نماذج الذكاء الاصطناعي الخاصة بشركة Anthropic سراً لتدريب نظام Grok، مما أثار نزاعاً حول ممارسات \"التقطير\" غير المصرح بها وملكية البيانات، وسط تداخل معقد في المصالح المالية والحوسبية بين الشركتين.",
+  "key_points": [
+    "مهندسو SpaceX استخدموا مخرجات نماذج Claude لتحسين أداء Grok لأكثر من عام عبر ممارسات 'التقطير'.",
+    "إيلون ماسك يقلل من حجم البيانات المستخدمة ويصفها بالمجهرية، مدعياً أنه هو من قطع الوصول بسبب 'بيانات ملوثة'.",
+    "الأزمة أدت لتعطيل مؤقت لوصول مهندسي Tesla وSpaceX إلى أدوات البرمجة، قبل التوصل لاتفاقات جديدة.",
+    "تداخل مالي ضخم يربط الشركتين، حيث تدفع Anthropic مليارات الدولارات لـ SpaceX مقابل قدرات حوسبية."
+  ],
+  "verified": 6
+}
