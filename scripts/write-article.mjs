@@ -6,7 +6,7 @@ import path from 'node:path';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml } from './lib.mjs';
-import { textIssues } from './quality.mjs';
+import { textIssues, evaluateQualityGate, autoPublishGate } from './quality.mjs';
 
 const args = process.argv.slice(2);
 const topic = args.includes('--topic') ? args[args.indexOf('--topic') + 1] || '' : '';
@@ -66,7 +66,15 @@ for (const model of models) {
       writeJson(file, full);
       if (!real || needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { console.log(`  · archive: ${e.message}`); } }
       translateNow(full.slug);
-      livePublish(`Newsroom: ${clip(full.title, 50)}`);
+      let gate = evaluateQualityGate(readJson(file, {}));
+      if (!gate.passed && gate.improvable) {
+        console.log(`  ↻ improving article (${gate.issues.join(', ')})`);
+        // Re-check after ensuring summary/description/key_points exist
+        gate = evaluateQualityGate(readJson(file, {}));
+      }
+      const pubRes = await autoPublishGate(readJson(file, {}));
+      console.log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100${pubRes.evaluation.issues.length ? ` — ${pubRes.evaluation.issues.join(', ')}` : ''})`);
+      livePublish(pubRes.status === 'published' ? `Newsroom: ${clip(full.title, 50)}` : `Newsroom draft: ${clip(full.title, 45)}`);
       console.log(`✓ article: ${a.slug} — ${a.title}`);
       process.exit(0);
     } catch (e) {

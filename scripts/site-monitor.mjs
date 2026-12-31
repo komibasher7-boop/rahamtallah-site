@@ -235,13 +235,30 @@ function repair(problems, state) {
   }
   return done;
 }
-/** Stories of the last 3 days that pass the automatic check and wait for the owner: one proposal, never opened alone. */
+/** Stories of the last 3 days that pass the automatic check: auto-publish when enabled, else wait for owner review. */
 async function reviewQueue(state) {
   const gate = path.join(ROOT, 'data', 'quality.json');
-  if (read(gate, {}).gate !== 'approved') return;
-  const { audit } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
-  const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10), g = read(gate, {});
-  const wait = audit().filter((s) => s.class === 'strong' && s.at >= since && s.id.startsWith('articles/') && !g.approved?.[s.id] && !g.held?.[s.id]).slice(0, 10);
+  const g0 = read(gate, {});
+  if (g0.gate !== 'approved') return;
+  const { audit, autoPublishGate } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
+  const { listArticles } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'lib.mjs')).href);
+  const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
+  if (g0.autoPublish?.enabled === true) {
+    const recent = listArticles().filter((a) => String(a.published || a.date).slice(0, 10) >= since && !g0.approved?.[ `articles/${a.slug}/` ] && !g0.held?.[ `articles/${a.slug}/` ]);
+    let opened = 0;
+    for (const a of recent) {
+      const res = await autoPublishGate(a);
+      if (res.status === 'published') opened++;
+    }
+    if (opened > 0) {
+      const sha = commit(`Monitor: ${opened} article(s) auto-published by quality gate`, ['data/quality.json', 'data/auto-publish-log.json']);
+      if (sha) publish();
+      note({ id: newId(), action: 'auto-publish', count: opened, commit: sha });
+    }
+    state.pending = (state.pending || []).filter((p) => p.type !== 'publish-stories');
+    return;
+  }
+  const wait = audit().filter((s) => s.class === 'strong' && s.at >= since && s.id.startsWith('articles/') && !g0.approved?.[s.id] && !g0.held?.[s.id]).slice(0, 10);
   const pending = (state.pending ||= []), old = pending.find((p) => p.type === 'publish-stories');
   if (old && wait.length && wait.every((s) => old.data.ids.includes(s.id))) return;
   state.pending = pending.filter((p) => p !== old);
@@ -307,6 +324,30 @@ async function tell(text, kind) {
 
 async function main() {
   const state = read(STATE, {});
+  if (has('--autopublish')) {
+    const mode = val('--autopublish').toLowerCase();
+    const { setAutoPublish, readGate } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
+    let text;
+    if (mode === 'on' || mode === 'off') {
+      const cfgAp = setAutoPublish(mode === 'on');
+      const sha = commit(`Monitor: auto-publish ${mode}`, ['data/quality.json']);
+      if (sha) publish();
+      text = cfgAp.enabled ? '✅ تم تفعيل النشر التلقائي (بحد أقصى 5 مقالات قوية يومياً).' : '⏸️ تم إيقاف النشر التلقائي — ستبقى المقالات الجديدة كمسودات بانتظار موافقتك.';
+    } else {
+      const cur = readGate();
+      text = `حالة النشر التلقائي: ${cur.autoPublish?.enabled ? 'مفعّل ✅' : 'متوقف ⏸️'} (الحد اليومي: ${cur.autoPublish?.maxPerDay ?? 5})`;
+    }
+    console.log(text); await tell(text, 'answer'); return;
+  }
+  if (has('--hold')) {
+    const target = val('--hold');
+    const { holdArticle } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
+    const res = holdArticle(target, 'owner-hold');
+    const sha = commit(`Monitor: hold ${res.id} (back to draft)`, ['data/quality.json']);
+    if (sha) publish();
+    const text = `↩️ تم سحب المقال إلى المسودة (noindex): ${res.id}`;
+    console.log(text); await tell(text, 'answer'); return;
+  }
   if (has('--approve') || has('--undo')) {
     let text; try { text = has('--approve') ? approve(val('--approve'), state) : undo(val('--undo')); } catch (e) { text = `❌ لم يُنفّذ الطلب: ${String(e.stderr || e.message).slice(0, 200)}`; process.exitCode = 1; }
     console.log(text); save(STATE, state); await tell(text, 'answer'); return;

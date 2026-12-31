@@ -11,6 +11,8 @@ on:
     inputs:
       approve: { description: 'Number of a proposed change to accept', required: false }
       undo: { description: 'Number of a repair to take back', required: false }
+      hold: { description: 'Article slug/id to pull back to draft (noindex)', required: false }
+      autopublish: { description: 'on | off | status', required: false }
       daily: { description: '1 = full check with the daily summary', required: false }
 
 permissions:
@@ -32,6 +34,8 @@ jobs:
       MONITOR_DIR: ${{ github.workspace }}/../monitor-state
       APPROVE: ${{ github.event.inputs.approve }}
       UNDO: ${{ github.event.inputs.undo }}
+      HOLD: ${{ github.event.inputs.hold }}
+      AUTOPUBLISH: ${{ github.event.inputs.autopublish }}
       DAILY: ${{ github.event.inputs.daily }}
       TELEGRAM_BOT_TOKEN: ${{ secrets.MONITOR_TELEGRAM_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.MONITOR_TELEGRAM_CHAT }}
@@ -50,6 +54,8 @@ jobs:
         run: |
           if [ -n "$APPROVE" ]; then node scripts/site-monitor.mjs --approve "$APPROVE"
           elif [ -n "$UNDO" ]; then node scripts/site-monitor.mjs --undo "$UNDO"
+          elif [ -n "$HOLD" ]; then node scripts/site-monitor.mjs --hold "$HOLD"
+          elif [ -n "$AUTOPUBLISH" ]; then node scripts/site-monitor.mjs --autopublish "$AUTOPUBLISH"
           elif [ "$DAILY" = 1 ]; then node scripts/site-monitor.mjs --fix --daily
           else node scripts/site-monitor.mjs --fix; fi
       - name: Close the notebook

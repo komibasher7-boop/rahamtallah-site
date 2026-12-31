@@ -12,7 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
-import { textIssues } from './quality.mjs';
+import { textIssues, evaluateQualityGate, autoPublishGate } from './quality.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -354,7 +354,46 @@ ${SUBJECT_RULES}`);
     written++;
     log(`  ✓ ${full.title} — ${cited.length} sources${real ? ', real photo' : ', photo at the next check'}`);
     translateNow(full.slug);
-    livePublish(`Newsroom: ${clip(full.title, 50)}`);
+    const sourceTexts = cited.map((x) => x.text || '');
+    let gate = evaluateQualityGate(readJson(file, {}), { sourceTexts });
+    if (!gate.passed && gate.improvable) {
+      log(`  ↻ improving article to pass mandatory quality gate (${gate.issues.join(', ')})`);
+      try {
+        const curArt = readJson(file, {});
+        const { out: fixed } = await gemini(`You are a senior Arabic editor at RAHAMTALLAH. Improve this article so it passes every quality check.
+Defects found: ${gate.issues.join(', ')}.
+Requirements:
+- Keep ONLY facts present in the sources below (no invented numbers, names or dates).
+- Write 100% original prose in Modern Standard Arabic (no copying phrases from sources).
+- 700–1100 words, at least 4 "## " subheadings, clear title (15–120 chars), summary (>= 60 chars), 3–5 key_points, and explicitly cite at least 3 named publishers inside the prose ("بحسب ...", "وفقاً لـ ...").
+Return JSON: {"title":"...","summary":"...","key_points":["..."],"body_markdown":"..."}
+
+SOURCES:
+${cited.map((x, k) => `[${k + 1}] ${x.publisher} — ${x.title}\n${clip(x.text || '', 2500)}`).join('\n\n')}
+
+CURRENT DRAFT:
+TITLE: ${curArt.title}
+SUMMARY: ${curArt.summary || curArt.description}
+BODY:
+${curArt.body}`);
+        if (fixed?.body_markdown && String(fixed.body_markdown).trim().split(/\s+/).length >= READY_WORDS) {
+          curArt.title = clip(stripHtml(fixed.title || curArt.title), 140);
+          curArt.summary = clip(stripHtml(fixed.summary || curArt.summary || ''), 420);
+          curArt.description = clip(curArt.summary, 220);
+          if (Array.isArray(fixed.key_points) && fixed.key_points.length >= 3) {
+            curArt.key_points = fixed.key_points.map((p) => clip(stripHtml(p), 220)).filter(Boolean).slice(0, 5);
+          }
+          curArt.body = String(fixed.body_markdown).trim();
+          curArt.updated = new Date().toISOString();
+          writeJson(file, curArt);
+          translateNow(full.slug);
+          gate = evaluateQualityGate(readJson(file, {}), { sourceTexts });
+        }
+      } catch (e) { log(`  · improvement pass failed: ${e.message}`); }
+    }
+    const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts });
+    log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100${pubRes.evaluation.issues.length ? ` — ${pubRes.evaluation.issues.join(', ')}` : ''})`);
+    livePublish(pubRes.status === 'published' ? `Newsroom: ${clip(full.title, 50)}` : `Newsroom draft: ${clip(full.title, 45)}`);
   } catch (e) { log(`  ✗ ${e.message}`); }
   await sleep(2000);
 }

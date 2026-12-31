@@ -1,0 +1,187 @@
+// node --test scripts/quality.test.mjs
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import http from 'node:http';
+import {
+  evaluateQualityGate,
+  autoPublishGate,
+  setAutoPublish,
+  holdArticle,
+  sourceCopyCheck,
+} from './quality.mjs';
+import { today } from './lib.mjs';
+
+function makeArabicBody(wordsCount = 520, seed = 'الحوسبة السحابية') {
+  const sections = ['## الخلفية والتفاصيل', '## مواقف المصادر والبيانات', '## التأثير على القراء', '## ما القادم'];
+  const attrs = ['بحسب رويترز', 'وفقاً لتقرير ذي فيرج', 'أشارت بلومبرغ إلى أن', 'ذكرت وكالة أسوشيتد برس'];
+  const out = [];
+  let total = 0;
+  let idx = 0;
+  while (total < wordsCount) {
+    if (idx % 12 === 0 && sections.length) {
+      const h = sections.shift();
+      out.push('\n' + h + '\n');
+      total += h.split(/\s+/).length;
+    }
+    const attr = attrs[idx % attrs.length];
+    const line = `${attr} التطورات المتعلقة بملف ${seed} تشمل خطوات عملية ومراجعات فنية دقيقة ومستقلة رقم ${idx + 1}.`;
+    out.push(line);
+    total += line.split(/\s+/).length;
+    idx++;
+  }
+  return out.join(' ');
+}
+
+function makeTranslations(trDir, slug, wordsCount = 420) {
+  fs.mkdirSync(path.join(trDir, slug), { recursive: true });
+  const enWords = [];
+  const frWords = [];
+  let i = 0;
+  while (enWords.length < wordsCount) {
+    enWords.push(...`Analysis point ${++i} regarding technology governance and verified source updates.`.split(/\s+/));
+  }
+  i = 0;
+  while (frWords.length < wordsCount) {
+    frWords.push(...`Analyse détaillée numéro ${++i} sur les développements technologiques et sources vérifiées.`.split(/\s+/));
+  }
+  fs.writeFileSync(path.join(trDir, slug, 'en.json'), JSON.stringify({
+    lang: 'en', title: 'Verified global tech policy analysis report', summary: 'Detailed summary covering three independent publishers and key outcomes.', body: enWords.join(' '),
+  }));
+  fs.writeFileSync(path.join(trDir, slug, 'fr.json'), JSON.stringify({
+    lang: 'fr', title: 'Analyse vérifiée des politiques technologiques mondiales', summary: 'Résumé détaillé reposant sur trois éditeurs indépendants et points clés.', body: frWords.join(' '),
+  }));
+}
+
+function makeArticle(slug, overrides = {}) {
+  const d = today();
+  return {
+    slug,
+    date: d,
+    published: `${d}T10:00:00Z`,
+    title: 'تحليل شامل لتطورات الحوسبة السحابية ومعايير الأمان الجديدة',
+    description: 'تقرير تحليلي يوثق أحدث التغييرات التقنية بالاعتماد على ثلاث مصادر مستقلة موثوقة.',
+    summary: 'تقرير تحليلي يوثق أحدث التغييرات التقنية بالاعتماد على ثلاث مصادر مستقلة موثوقة.',
+    key_points: ['نقطة أولى موثقة من المصادر', 'نقطة ثانية حول التأثير العملي', 'نقطة ثالثة لما هو قادم'],
+    body: makeArabicBody(520, slug),
+    sources: [
+      { title: 'Source One', publisher: 'Reuters', url: 'https://reuters.com/tech/1', date: d },
+      { title: 'Source Two', publisher: 'The Verge', url: 'https://theverge.com/tech/2', date: d },
+      { title: 'Source Three', publisher: 'Bloomberg', url: 'https://bloomberg.com/tech/3', date: d },
+    ],
+    ...overrides,
+  };
+}
+
+test('mandatory quality gate approves strong original article, logs & sends Telegram notice', async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'qg-'));
+  const trDir = path.join(root, 'tr');
+  const gateFile = path.join(root, 'quality.json');
+  const logFile = path.join(root, 'auto-publish-log.json');
+  fs.writeFileSync(gateFile, JSON.stringify({ gate: 'approved', autoPublish: { enabled: true, maxPerDay: 5 }, approved: {}, held: {} }));
+
+  const sent = [];
+  const srv = http.createServer((req, res) => {
+    let b = '';
+    req.on('data', (c) => (b += c)).on('end', () => { sent.push(JSON.parse(b)); res.end('{"ok":true}'); });
+  });
+  await new Promise((r) => srv.listen(0, '127.0.0.1', r));
+  const prevEnv = { ...process.env };
+  process.env.TGBOT_API_BASE = `http://127.0.0.1:${srv.address().port}`;
+  process.env.TELEGRAM_BOT_TOKEN = 'test-token';
+  process.env.TELEGRAM_CHAT_ID = '999';
+  delete process.env.NO_TELEGRAM_SEND;
+
+  try {
+    const slug = `${today()}-strong-cloud-report`;
+    makeTranslations(trDir, slug);
+    const art = makeArticle(slug, { body: makeArabicBody(520, 'الحوسبة السحابية') });
+    const rawSources = [
+      'Completely different source phrasing about enterprise data centers and compliance audits worldwide.',
+      'Independent editorial discussing energy efficiency and server hardware roadmaps.',
+    ];
+    const res = await autoPublishGate(art, {
+      sourceTexts: rawSources,
+      existing: [],
+      gateFile,
+      logFile,
+      translationsDir: trDir,
+      siteUrl: 'https://rahamtallah.com',
+    });
+    assert.equal(res.status, 'published');
+    assert.equal(res.evaluation.passed, true);
+    assert.equal(res.evaluation.score, 100);
+    const g = JSON.parse(fs.readFileSync(gateFile, 'utf8'));
+    assert.equal(g.approved[`articles/${slug}/`].by, 'auto-gate');
+    assert.equal(sent.length, 1);
+    assert.match(sent[0].text, new RegExp(`https://rahamtallah.com/articles/${slug}/`));
+    assert.match(sent[0].text, /\/site hold/);
+    assert.match(sent[0].text, /\/site autopublish off/);
+  } finally {
+    process.env = prevEnv;
+    srv.close();
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
+
+test('quality gate blocks copied source text, duplicates, AdSense violations, and daily cap', async () => {
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), 'qg2-'));
+  const trDir = path.join(root, 'tr');
+  const gateFile = path.join(root, 'quality.json');
+  const logFile = path.join(root, 'auto-publish-log.json');
+  fs.writeFileSync(gateFile, JSON.stringify({ gate: 'approved', autoPublish: { enabled: true, maxPerDay: 5 }, approved: {}, held: {} }));
+  const prevNoTg = process.env.NO_TELEGRAM_SEND;
+  process.env.NO_TELEGRAM_SEND = '1';
+
+  try {
+    // 1. Source copy detection
+    const slugCopy = `${today()}-copied-story`;
+    makeTranslations(trDir, slugCopy);
+    const artCopy = makeArticle(slugCopy, { body: makeArabicBody(520, 'الذكاء الاصطناعي') });
+    const copyCheck = sourceCopyCheck(artCopy.body, [artCopy.body]);
+    assert.equal(copyCheck.copied, true);
+    const resCopy = await autoPublishGate(artCopy, { sourceTexts: [artCopy.body], existing: [], gateFile, logFile, translationsDir: trDir });
+    assert.equal(resCopy.status, 'held');
+    assert.ok(resCopy.evaluation.issues.some((i) => i.startsWith('source-copy')));
+
+    // 2. AdSense policy violation (hard block: improvable = false)
+    const slugAd = `${today()}-casino-promo`;
+    makeTranslations(trDir, slugAd);
+    const artAd = makeArticle(slugAd, { title: 'أفضل موقع كازينو أونلاين وربح مضمون 100% الآن' });
+    const evalAd = evaluateQualityGate(artAd, { existing: [], translationsDir: trDir });
+    assert.equal(evalAd.passed, false);
+    assert.equal(evalAd.improvable, false);
+    assert.ok(evalAd.issues.includes('adsense-policy'));
+
+    // 3. Duplicate against existing article
+    const slugDup = `${today()}-dup-story`;
+    makeTranslations(trDir, slugDup);
+    const artDup = makeArticle(slugDup, { body: makeArabicBody(520, 'الذكاء الاصطناعي') });
+    const evalDup = evaluateQualityGate(artDup, { existing: [artCopy], translationsDir: trDir });
+    assert.equal(evalDup.passed, false);
+    assert.ok(evalDup.issues.some((i) => i.startsWith('duplicate:') || i.startsWith('same-text:')));
+
+    // 4. Daily cap = 5
+    const g = JSON.parse(fs.readFileSync(gateFile, 'utf8'));
+    for (let i = 1; i <= 5; i++) g.approved[`articles/cap-${i}/`] = { at: today(), by: 'auto-gate' };
+    fs.writeFileSync(gateFile, JSON.stringify(g));
+    const slugCap = `${today()}-sixth-story`;
+    makeTranslations(trDir, slugCap);
+    const resCap = await autoPublishGate(makeArticle(slugCap, { body: makeArabicBody(520, 'الأمن السيبراني') }), { existing: [], gateFile, logFile, translationsDir: trDir });
+    assert.equal(resCap.status, 'draft');
+    assert.match(resCap.reason, /^daily-cap:/);
+
+    // 5. Pause & hold controls
+    setAutoPublish(false, gateFile);
+    assert.equal(JSON.parse(fs.readFileSync(gateFile, 'utf8')).autoPublish.enabled, false);
+    const holdRes = holdArticle(slugCap, 'owner-undo', gateFile);
+    assert.equal(holdRes.held, true);
+    assert.equal(JSON.parse(fs.readFileSync(gateFile, 'utf8')).held[`articles/${slugCap}/`], 'owner-undo');
+  } finally {
+    if (prevNoTg === undefined) delete process.env.NO_TELEGRAM_SEND;
+    else process.env.NO_TELEGRAM_SEND = prevNoTg;
+    fs.rmSync(root, { recursive: true, force: true });
+  }
+});
