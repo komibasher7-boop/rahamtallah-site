@@ -48,6 +48,36 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T17:58:01.665Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "Global security agencies rush to accelerate the transition to post-quantum cryptography standards as emerging cryptographic vulnerabilities threaten digital inf",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Global health concerns rise as the new COVID-19 variant PJ.2.1 is identified across multiple countries, prompting intensified monitoring.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "International tech industry discusses new investigative findings revealing how Chinese chip manufacturers continue to secure rare manufacturing components amid ",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Al Jazeera strongly condemns the tragic killing of its cameraman in a drone strike targeting a hotel in eastern Sudan, sparking widespread international and reg",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Real Madrid and Manchester United reach an agreement over the transfer of 16-year-old wonderkid JJ Gabriel on a multi-year deal.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
