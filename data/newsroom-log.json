@@ -78,6 +78,36 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T21:41:48.887Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "The U.S. government has licensed Starcloud to deploy up to 88,000 satellites for spatial computing and orbital data infrastructure.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Virginia has become the fifth U.S. state to declare a state of emergency in December due to escalating cybersecurity attacks and network intrusions.",
+          "status": "published"
+        },
+        {
+          "topic": "AI researchers note that artificial intelligence systems are increasingly discovering novel mathematical proofs and structures that even human experts find unus",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "Al Jazeera cameraman El-Tayeb Hassan was killed in a drone strike targeting a hotel in Gedaref, drawing widespread international and regional condemnation.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Victor Wembanyama recorded 31 points and led the San Antonio Spurs to their seventh consecutive victory.",
+          "status": "refused",
+          "reason": "article too short (387 words, needs 450), the sources hold too few facts"
+        }
+      ]
     }
   ]
 }
