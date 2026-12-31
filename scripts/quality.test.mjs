@@ -179,6 +179,23 @@ test('quality gate blocks copied source text, duplicates, AdSense violations, an
     const holdRes = holdArticle(slugCap, 'owner-undo', gateFile);
     assert.equal(holdRes.held, true);
     assert.equal(JSON.parse(fs.readFileSync(gateFile, 'utf8')).held[`articles/${slugCap}/`], 'owner-undo');
+
+    // 6. deferNotify queues live-verified notification (no premature 404 link before GitHub Pages deploys)
+    const gateFile2 = path.join(root, 'quality2.json');
+    const logFile2 = path.join(root, 'auto-publish-log2.json');
+    fs.writeFileSync(gateFile2, JSON.stringify({ gate: 'approved', autoPublish: { enabled: true, maxPerDay: 5 }, approved: {}, held: {} }));
+    const slugDef = `${today()}-deferred-live-notice`;
+    makeTranslations(trDir, slugDef);
+    const resDef = await autoPublishGate(makeArticle(slugDef, { body: makeArabicBody(520, 'الحوسبة الكمية') }), {
+      existing: [], gateFile: gateFile2, logFile: logFile2, translationsDir: trDir, deferNotify: true,
+    });
+    assert.equal(resDef.status, 'published');
+    assert.equal(resDef.notification.sent, false);
+    assert.equal(resDef.notification.waitLive, true);
+    const savedLog = JSON.parse(fs.readFileSync(logFile2, 'utf8'));
+    assert.equal(savedLog.length, 1);
+    assert.equal(savedLog[0].waitLive, true);
+    assert.equal(savedLog[0].sent, false);
   } finally {
     if (prevNoTg === undefined) delete process.env.NO_TELEGRAM_SEND;
     else process.env.NO_TELEGRAM_SEND = prevNoTg;

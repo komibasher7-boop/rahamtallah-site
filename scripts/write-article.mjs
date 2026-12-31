@@ -75,7 +75,7 @@ for (const model of models) {
         discardWeakDraft(full.slug);
         throw new Error(`rejected by permanent quality gate (${gate.issues.join(', ')})`);
       }
-      const pubRes = await autoPublishGate(readJson(file, {}));
+      const pubRes = await autoPublishGate(readJson(file, {}), { deferNotify: true });
       if (pubRes.reason === 'quality-failed') {
         discardWeakDraft(full.slug);
         throw new Error(`rejected by auto-publish quality gate (${pubRes.evaluation.issues.join(', ')})`);

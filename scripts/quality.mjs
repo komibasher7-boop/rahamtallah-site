@@ -254,6 +254,7 @@ export async function autoPublishGate(article, {
   logFile = AUTO_LOG,
   translationsDir = TR,
   siteUrl = '',
+  deferNotify = false,
 } = {}) {
   const g = readGate(gateFile);
   g.approved ||= {};
@@ -303,10 +304,11 @@ export async function autoPublishGate(article, {
     score: evalRes.score,
     metrics: evalRes.metrics,
     sent: false,
+    ...(deferNotify ? { waitLive: true } : {}),
   };
   entry.text = formatAutoPublishTelegram({ ...entry, id });
   if (!alreadyApproved) {
-    entry.sent = await sendTelegramNotice(entry.text);
+    entry.sent = deferNotify ? false : await sendTelegramNotice(entry.text);
     const logs = readJson(logFile, []);
     const next = [...(Array.isArray(logs) ? logs : []).filter((x) => x.articleId !== id), entry].slice(-50);
     writeJson(logFile, next);

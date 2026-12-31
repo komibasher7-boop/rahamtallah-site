@@ -409,7 +409,7 @@ ${curArt.body}`, { job: 'write' });
         }
       } catch (e) { log(`  · improvement pass failed: ${e.message}`); }
     }
-    const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts });
+    const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts, deferNotify: true });
     if (pubRes.reason === 'quality-failed') {
       discardWeakDraft(full.slug);
       tries.push({ topic: s.topic, status: 'refused', reason: pubRes.evaluation.issues.join(', ') });
