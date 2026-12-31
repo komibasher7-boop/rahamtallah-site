@@ -11,7 +11,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, isStrongTrend, isSearchTrend, publishersOf, rememberMoved, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -227,8 +227,8 @@ async function writeTrendArticles(items, groups) {
   for (const f of fs.readdirSync(TA_DIR)) {
     const fp = path.join(TA_DIR, f);
     const a = readJson(fp, {});
-    // good articles stay a month, weak ones are removed at once; the old address then leads to the trends page (never a 404)
-    if (!a.slug || !(Date.now() - new Date(a.date || 0) > (isStrongTrend(a) ? cfg.trendKeepDays || 30 : 0) * 864e5 || isNoiseTrendTerm(a.term))) continue;
+    // the best ones (in search engines) stay a year, good ones a month, weak ones are removed at once; the old address then leads to the trends page (never a 404)
+    if (!a.slug || !(Date.now() - new Date(a.date || 0) > (isSearchTrend(a) ? cfg.searchTrendKeepDays || 365 : isStrongTrend(a) ? cfg.trendKeepDays || 30 : 0) * 864e5 || isNoiseTrendTerm(a.term))) continue;
     rememberMoved(`trends/${a.slug}/`, 'trends/', Object.keys(a.body || {}).filter((l) => a.body[l] && a.title?.[l]));
     for (const p of a.photos || []) if (p.name?.en) rememberMoved(`topics/${slugify(p.name.en)}/`, 'news/');   // only used if that person's page disappears too
     fs.rmSync(fp, { force: true });

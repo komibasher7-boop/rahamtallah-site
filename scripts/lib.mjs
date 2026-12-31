@@ -226,6 +226,15 @@ export const isReady = (a) => {
   return words >= READY_WORDS && publishersOf(a) >= MIN_TREND_SOURCES && !isWithdrawn(a)
     && ages.filter((n) => n > 30).length < 2 && ages.filter((n) => n > 14).length < Math.max(2, ages.length / 2);
 };
+/** The best trend stories, the only ones offered to search engines with "trendsInSearch": "best" in config.json: longer and
+ *  better sourced than our own minimum, readable in the three languages, and about more than one match of the day. */
+export const SEARCH_TREND_WORDS = 500, SEARCH_TREND_SOURCES = 4;
+const FIXTURE_RE = /\s(vs?\.?|x|ضد|contre)\s|\s[-–—]\s/i;
+export const isSearchTrend = (a) => {
+  const n = (l) => String(a?.body?.[l] || '').trim().split(/\s+/).length;
+  return isReady(a) && n('ar') >= SEARCH_TREND_WORDS && ['en', 'fr'].every((l) => a.title?.[l] && n(l) >= 400)
+    && publishersOf(a) >= SEARCH_TREND_SOURCES && !FIXTURE_RE.test(String(a.term || ''));
+};
 /** Publication day written in a page (or in its address), '' when unknown. */
 export function pageDate(html, url = '') {
   const h = String(html).slice(0, 900000);

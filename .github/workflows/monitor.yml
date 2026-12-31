@@ -1,0 +1,59 @@
+name: Monitor
+
+# Looks at the live site every hour (scripts/site-monitor.mjs): is it up, robots.txt, sitemaps, 404, redirects, unwanted
+# noindex, canonical, hreflang. Repairs only what is safe and can be undone; bigger changes wait for the owner.
+# State, log, backups and messages are kept on the "monitor" branch; the phone's bot delivers the messages on Telegram.
+# Optional secrets: MONITOR_TELEGRAM_TOKEN + MONITOR_TELEGRAM_CHAT (send from here), GSC_KEY_JSON (Search Console).
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+    inputs:
+      approve: { description: 'Number of a proposed change to accept', required: false }
+      undo: { description: 'Number of a repair to take back', required: false }
+      daily: { description: '1 = full check with the daily summary', required: false }
+
+permissions:
+  contents: read
+
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write     # data/moved.json on main, everything else on the "monitor" branch
+      actions: write      # starts "Publish" after a repair
+    env:
+      GH_TOKEN: ${{ github.token }}
+      MONITOR_DIR: ${{ github.workspace }}/../monitor-state
+      APPROVE: ${{ github.event.inputs.approve }}
+      UNDO: ${{ github.event.inputs.undo }}
+      DAILY: ${{ github.event.inputs.daily }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.MONITOR_TELEGRAM_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.MONITOR_TELEGRAM_CHAT }}
+      GSC_KEY_JSON: ${{ secrets.GSC_KEY_JSON }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { fetch-depth: 0, filter: 'blob:none' }   # the history lets a repair be taken back
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: 22 }
+      - name: Open the notebook
+        run: |
+          git config user.name "site-monitor"; git config user.email "site-bot@users.noreply.github.com"
+          if git ls-remote --exit-code origin refs/heads/monitor >/dev/null; then git fetch -q origin monitor && git worktree add -q --detach "$MONITOR_DIR" FETCH_HEAD
+          else git worktree add -q --detach "$MONITOR_DIR" && git -C "$MONITOR_DIR" checkout -q --orphan monitor-new && git -C "$MONITOR_DIR" rm -rfq . ; fi
+      - name: Look and repair
+        run: |
+          if [ -n "$APPROVE" ]; then node scripts/site-monitor.mjs --approve "$APPROVE"
+          elif [ -n "$UNDO" ]; then node scripts/site-monitor.mjs --undo "$UNDO"
+          elif [ "$DAILY" = 1 ]; then node scripts/site-monitor.mjs --fix --daily
+          else node scripts/site-monitor.mjs --fix; fi
+      - name: Close the notebook
+        if: always()
+        run: |
+          cd "$MONITOR_DIR"; git add -A
+          git diff --cached --quiet || { git commit -q -m "Monitor: $(date -u +%FT%H:%MZ)"; git push -q origin HEAD:refs/heads/monitor; }

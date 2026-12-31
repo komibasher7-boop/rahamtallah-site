@@ -5,7 +5,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths-ignore: ['README.md', 'SECURITY.md', '.github/workflows/site.yml', '.github/workflows/trend-watch.yml', '.github/workflows/enrich.yml', '.github/workflows/clock.yml', '.github/workflows/seo.yml', 'data/seo-report.json']
+    paths-ignore: ['README.md', 'SECURITY.md', '.github/workflows/site.yml', '.github/workflows/trend-watch.yml', '.github/workflows/enrich.yml', '.github/workflows/clock.yml', '.github/workflows/seo.yml', '.github/workflows/monitor.yml', 'scripts/site-monitor.mjs', 'scripts/site-monitor.test.mjs', 'data/seo-report.json']
   workflow_dispatch:
   repository_dispatch:
     types: [publish]

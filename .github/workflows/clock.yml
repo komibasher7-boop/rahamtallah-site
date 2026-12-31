@@ -50,6 +50,11 @@ jobs:
           # leaves the work to the phone when it is back. Only a phone that is on but silent for 5 hours is replaced.
           AUTO=1; [ "$AGE" -ge 18000 ] && AUTO=0
           if [ "$AGE" -gt 10500 ]; then echo "full newsroom"; gh workflow run site.yml --ref main -f auto=$AUTO; else echo "trend watch"; gh workflow run trend-watch.yml --ref main -f auto=$AUTO; fi
+      - name: Monitor (GitHub's own hourly timer is often late)
+        continue-on-error: true
+        run: |
+          LAST=$(gh run list -w monitor.yml -L 1 --json createdAt -q '.[0].createdAt // empty')
+          [ $(( $(date +%s) - $(date -d "${LAST:-1970-01-01}" +%s) )) -lt 3300 ] || gh workflow run monitor.yml --ref main
       - name: Next round
         if: always()
         run: |
