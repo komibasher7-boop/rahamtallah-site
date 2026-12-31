@@ -373,7 +373,11 @@ async function main() {
       const cfgAp = setAutoPublish(mode === 'on');
       const sha = commit(`Monitor: auto-publish ${mode}`, ['data/quality.json']);
       if (sha) publish();
-      text = cfgAp.enabled ? '✅ تم تفعيل النشر التلقائي (بحد أقصى 5 مقالات قوية يومياً).' : '⏸️ تم إيقاف النشر التلقائي — ستبقى المقالات الجديدة كمسودات بانتظار موافقتك.';
+      text = cfgAp.enabled
+        ? (Number(cfgAp.maxPerDay ?? 0) > 0
+          ? `✅ تم تفعيل النشر التلقائي (بحد أقصى ${cfgAp.maxPerDay} مقالات قوية يومياً).`
+          : '✅ تم تفعيل النشر التلقائي (بلا حد يومي — يُنشر كل مقال قوي وأصيل يجتاز بوابة الجودة).')
+        : '⏸️ تم إيقاف النشر التلقائي — ستبقى المقالات الجديدة كمسودات بانتظار موافقتك.';
     } else {
       const cur = readGate();
       text = `حالة النشر التلقائي: ${cur.autoPublish?.enabled ? 'مفعّل ✅' : 'متوقف ⏸️'} (${Number(cur.autoPublish?.maxPerDay ?? 0) > 0 ? `الحد اليومي: ${cur.autoPublish.maxPerDay}` : 'بلا حد يومي — حسب الجودة'})`;
