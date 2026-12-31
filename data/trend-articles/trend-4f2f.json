@@ -79,23 +79,32 @@
       "date": "2026-12-29"
     }
   ],
-  "image": "assets/photos/0fafddd5df8582-wb609.webp",
+  "image": "assets/photos/1b567a57f4149b-w3ed4.webp",
   "news": "https://ua.news/ar/world/kim-chen-in-zasudiv-udari-ssha-po-kubi-ale-ne-vidmovivsia-vid-pidtrimki-rosiyi",
-  "photo_checked": "2026-12-30T09:29:58.432Z",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/0fafddd5df8582.webp",
-    "wide": "assets/photos/0fafddd5df8582-wb609.webp",
-    "name": {
-      "ar": "قاعة مانسوداي للأجساد التشريعية في بيونغ يانغ، كوريا الشمالية.",
-      "en": "Mansudae Assembly Hall in Pyongyang, North Korea.",
-      "fr": "La salle de l'Assemblée de Mansudae à Pyongyang, en Corée du Nord."
-    },
-    "title": "Mansudae Assembly Hall.JPG",
-    "author": "Nicor",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Mansudae_Assembly_Hall.JPG",
-    "year": 2012
-  }
+  "photo_checked": "2026-12-31T16:58:03.052Z",
+  "photos": [
+    {
+      "file": "assets/photos/1b567a57f4149b.webp",
+      "wide": "assets/photos/1b567a57f4149b-w3ed4.webp",
+      "name": {
+        "ar": "الزعيم الكوري الشمالي كيم جونغ أون يتحدث أمام ميكروفونات وخلفه العلم الوطني لكوريا الشمالية.",
+        "en": "North Korean leader Kim Jong Un speaking behind microphones in front of the North Korean national flag.",
+        "fr": "Le dirigeant nord-coréen Kim Jong Un s'exprimant derrière des micros devant le drapeau national nord-coréen."
+      },
+      "title": "source:1b567a57f4149b",
+      "author": "الجزيرة نت",
+      "publisher": "الجزيرة نت",
+      "license": "© الجزيرة نت",
+      "license_url": "https://www.aljazeera.net/news/2026/12/30/%d9%83%d9%8a%d9%85-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a-%d8%b6%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%a7%d8%a1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%84%d9%85",
+      "source": "https://www.aljazeera.net/news/2026/12/30/%d9%83%d9%8a%d9%85-%d8%a7%d9%84%d8%b3%d9%84%d8%a7%d8%ad-%d8%a7%d9%84%d9%86%d9%88%d9%88%d9%8a-%d8%b6%d9%85%d8%a7%d9%86%d8%a9-%d8%a7%d9%84%d8%a8%d9%82%d8%a7%d8%a1-%d9%81%d9%8a-%d8%b9%d8%a7%d9%84%d9%85",
+      "source_image_url": "https://www.aljazeera.net/wp-content/uploads/2026/12/14547318-1798608449.jpg?resize=1920%2C1440",
+      "source_caption": "كيم يعزز القوة التفاوضية لكوريا الشمالية بتعهده بالمضي قدما في تعزيز ترسانتها النووية (الأوروبية)",
+      "dhash": "7064acac6cccac02",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

@@ -77,15 +77,15 @@
   ],
   "image": "assets/photos/72b4bbfe44ccce-w955c.webp",
   "news": "https://www.almayadeen.net/press/unherd-%D9%84%D9%85%D8%A7%D8%B0%D8%A7-%D9%8A%D8%B9%D8%AF-%D9%85%D8%A7%D8%B1%D9%83%D9%88-%D8%B1%D9%88%D8%A8%D9%8A%D9%88-%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%AD%D8%AA%D9%85%D9%8A",
-  "photo_checked": "2026-12-19T07:03:37.744Z",
+  "photo_checked": "2026-12-31T16:58:03.052Z",
   "photos": [
     {
       "file": "assets/photos/72b4bbfe44ccce.webp",
       "wide": "assets/photos/72b4bbfe44ccce-w955c.webp",
       "name": {
-        "en": "Marco Rubio",
-        "ar": "ماركو روبيو",
-        "fr": "Marco Rubio"
+        "ar": "صورة رسمية لوزير الخارجية الأمريكي ماركو روبيو أمام العلم الأمريكي.",
+        "en": "Official portrait of U.S. Secretary of State Marco Rubio in front of an American flag.",
+        "fr": "Portrait officiel du secrétaire d'État américain Marco Rubio devant le drapeau des États-Unis."
       },
       "id": "Q324546",
       "title": "Official portrait of Secretary Marco Rubio.jpg",
@@ -93,39 +93,11 @@
       "license": "Public domain",
       "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
       "source": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio.jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/2e81285cdb6f20.webp",
-      "wide": "assets/photos/2e81285cdb6f20-w3b3b.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-      "author": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/83760b10115ca5.webp",
-      "wide": "assets/photos/83760b10115ca5-wfb82.webp",
-      "name": {
-        "en": "JD Vance",
-        "ar": "جيه دي فانس",
-        "fr": "JD Vance"
-      },
-      "id": "Q28935729",
-      "title": "March 2026 Official Vice Presidential Portrait of JD Vance.jpg",
-      "author": "Emily J. Higgins",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:March_2026_Official_Vice_Presidential_Portrait_of_JD_Vance.jpg",
-      "year": 2026
+      "year": 2025,
+      "dhash": "420c0e448c8c1a18",
+      "verified_by": "eye+review",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }

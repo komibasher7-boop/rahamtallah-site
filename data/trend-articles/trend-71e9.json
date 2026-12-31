@@ -75,41 +75,32 @@
       "publisher": "الجزيرة نت"
     }
   ],
-  "image": "assets/photos/2521df522b99b0-w6b20.webp",
+  "image": "assets/photos/61528b8986ad56-w9502.webp",
   "news": "https://arabic.xinhuanet.com/20261219/f2b06004b3ff4db5964724c9bc5bef1e/c.html",
-  "photo_checked": "2026-12-19T08:17:16.375Z",
+  "photo_checked": "2026-12-31T16:58:03.052Z",
   "photos": [
     {
-      "file": "assets/photos/2521df522b99b0.webp",
-      "wide": "assets/photos/2521df522b99b0-w6b20.webp",
+      "file": "assets/photos/61528b8986ad56.webp",
+      "wide": "assets/photos/61528b8986ad56-w9502.webp",
       "name": {
-        "en": "Abbas Araghchi",
-        "ar": "عباس عراقجي",
-        "fr": "Abbas Araghtchi"
+        "ar": "وزير الخارجية الإيراني عباس عراقجي يقف عند منصة أمام العلم الإيراني.",
+        "en": "Iranian Foreign Minister Abbas Araghchi standing at a podium in front of the Iranian flag.",
+        "fr": "Le ministre iranien des Affaires étrangères Abbas Araghchi à la tribune devant le drapeau iranien."
       },
-      "id": "Q7459020",
-      "title": "14031011 Abbas Araghchi.jpg",
-      "author": "Mohammad Hassanzadeh",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:14031011_Abbas_Araghchi.jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/d2bd3ff2d649a5.webp",
-      "wide": "assets/photos/d2bd3ff2d649a5-w9502.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 03.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_03.jpg",
-      "year": 2026
+      "title": "source:61528b8986ad56",
+      "author": "الجزيرة نت",
+      "publisher": "الجزيرة نت",
+      "license": "© الجزيرة نت",
+      "license_url": "https://www.aljazeera.net/news/2026/12/17/%d8%b9%d8%b1%d8%a7%d9%82%d8%ac%d9%8a-%d9%84%d9%86-%d9%86%d8%b1%d8%b6%d8%ae-%d9%84%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%b5%d9%84-%d8%af%d8%b9%d9%85-%d8%ad%d8%b2%d8%a8",
+      "source": "https://www.aljazeera.net/news/2026/12/17/%d8%b9%d8%b1%d8%a7%d9%82%d8%ac%d9%8a-%d9%84%d9%86-%d9%86%d8%b1%d8%b6%d8%ae-%d9%84%d9%84%d8%ad%d8%b5%d8%a7%d8%b1-%d9%88%d8%b3%d9%86%d9%88%d8%a7%d8%b5%d9%84-%d8%af%d8%b9%d9%85-%d8%ad%d8%b2%d8%a8",
+      "source_image_url": "https://www.aljazeera.net/wp-content/uploads/2026/12/ap_6b2192bb35c2f-1797362363.jpg?resize=1920%2C1440",
+      "source_caption": "عراقجي قال إن الولايات المتحدة وإسرائيل فقدتا الأمل في تحقيق أهدافهما عسكريا (أسوشيتد برس)",
+      "dhash": "f9cfccceedec4cd8",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }

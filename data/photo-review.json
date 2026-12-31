@@ -553,5 +553,73 @@
     "at": "2026-12-31T16:57:46.799Z",
     "result": "title-card",
     "reason": "All candidates are generic stock photos or representational graphics."
+  },
+  "scuderia-ferrari-eefc": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "sportbible.com",
+    "needs_permission": true
+  },
+  "shelao-5c78": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "Sporting News",
+    "needs_permission": true
+  },
+  "trend-33f8": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "title-card",
+    "reason": "Candidate 1 is a July 2026 archive satellite image with BBC News branding; candidate 2 is an unverified Yemen street scene; candidate 3 shows a container ship rather than the Jazan oil tanker incident."
+  },
+  "trend-362b": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "title-card",
+    "reason": "All candidates are generic jewelry stock photos, with candidate 2 also carrying a headline text banner."
+  },
+  "trend-4f2f": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "الجزيرة نت",
+    "needs_permission": true
+  },
+  "trend-71e9": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "الجزيرة نت",
+    "needs_permission": true
+  },
+  "trend-7eae": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "kept",
+    "picture": "U.S. Department of State",
+    "needs_permission": false
+  },
+  "trend-b67b": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "الجزيرة نت",
+    "needs_permission": true
+  },
+  "uidai-email-update-3ef5": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "title-card",
+    "reason": "All candidates are generic representational file photos of paper Aadhaar cards or text, logo, and AI-generated graphics rather than the specific announcement or mobile app."
+  },
+  "wdr-kolner-treff-dfb1": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "title-card",
+    "reason": "Candidates show a guest from an earlier Dec 12 episode and unrelated 2025/2026 film festival and book fair portraits rather than the Dec 18 year-end episode or its hosts."
+  },
+  "yes-bank-news-0f2c": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "replaced",
+    "picture": "business-standard.com",
+    "needs_permission": true
+  },
+  "alexander-zverev-42db": {
+    "at": "2026-12-31T16:58:03.052Z",
+    "result": "kept",
+    "picture": "Like tears in rain derivative work: Kacir",
+    "needs_permission": false
   }
 }

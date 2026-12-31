@@ -80,15 +80,15 @@
   ],
   "image": "assets/photos/34144c8d51385b-w9502.webp",
   "news": "https://magazine.tennistalker.it/2026/12/30/alcaraz-riyad-prende-terzo-posto-zverev/",
-  "photo_checked": "2026-12-31T16:53:37.841Z",
+  "photo_checked": "2026-12-31T16:58:03.052Z",
   "photos": [
     {
       "file": "assets/photos/34144c8d51385b.webp",
       "wide": "assets/photos/34144c8d51385b-w9502.webp",
       "name": {
-        "en": "Carlos Alcaraz",
-        "ar": "كارلوس ألكاراز",
-        "fr": "Carlos Alcaraz"
+        "ar": "لاعب التنس الإسباني كارلوس ألكاراز يحمل مضربه على أرض الملعب.",
+        "en": "Spanish tennis player Carlos Alcaraz holding his racket on the court.",
+        "fr": "Le joueur de tennis espagnol Carlos Alcaraz tenant sa raquette sur le court."
       },
       "id": "Q85518537",
       "title": "Carlos Alcaraz Roland Garros 2025 (cropped).jpg",
@@ -97,9 +97,10 @@
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Carlos_Alcaraz_Roland_Garros_2025_(cropped).jpg",
       "year": 2025,
-      "verified_by": "vision+caption",
+      "verified_by": "eye+review",
       "kind": "subject",
-      "confirmed": "2026-12-31"
+      "confirmed": "2026-12-31",
+      "dhash": "72f5f169e8f23424"
     }
   ]
 }

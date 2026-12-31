@@ -93,23 +93,31 @@
       "date": "2026-12-28"
     }
   ],
-  "image": "assets/photos/75e3ed1591f312-wf795.webp",
+  "image": "assets/photos/e7694a6d91e81f-we141.webp",
   "news": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
-  "photo_checked": "2026-12-30T10:40:31.749Z",
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/75e3ed1591f312.webp",
-    "wide": "assets/photos/75e3ed1591f312-wf795.webp",
-    "name": {
-      "ar": "مقر بنك آي سي آي سي آي في مومباي",
-      "en": "ICICI Bank headquarters building in Mumbai",
-      "fr": "Bâtiment du siège de la banque ICICI à Mumbai"
-    },
-    "title": "Icici-bandra kurla complex.jpg",
-    "author": "Wikimedia Commons",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Icici-bandra_kurla_complex.jpg"
-  }
+  "photo_checked": "2026-12-31T16:58:03.052Z",
+  "photos": [
+    {
+      "file": "assets/photos/e7694a6d91e81f.webp",
+      "wide": "assets/photos/e7694a6d91e81f-we141.webp",
+      "name": {
+        "ar": "الواجهة الخارجية لأحد فروع بنك «يس بنك» في شارع تجاري بالهند.",
+        "en": "Exterior of a YES Bank branch on a commercial street in India.",
+        "fr": "Façade d'une agence YES Bank dans une rue commerçante en Inde."
+      },
+      "title": "source:e7694a6d91e81f",
+      "author": "business-standard.com",
+      "publisher": "business-standard.com",
+      "license": "© business-standard.com",
+      "license_url": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "source": "https://www.business-standard.com/companies/news/smbc-yes-bank-acquisition-62-per-cent-stake-7-5-billion-deal-largest-fdi-financial-services-126123000690_1.html",
+      "source_image_url": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/30/thumb/fitandfill/1200X628/1798653240-3072.jpg",
+      "dhash": "339360a140938716",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

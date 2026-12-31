@@ -84,23 +84,31 @@
       "publisher": "Yahoo en Español Vida y Estilo"
     }
   ],
-  "image": "assets/photos/ce05ad59e94a61-w2f6d.webp",
+  "image": "assets/photos/12e37f2fad762f-w9502.webp",
   "news": "https://www.tycsports.com/gaming/parense-de-manos-2026-el-terrible-nocaut-de-andoni-a-shelao-lo-desmayo-y-se-largo-a-llorar-id775838.html",
-  "photo_checked": "2026-12-19T08:45:20.574Z",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/ce05ad59e94a61.webp",
-    "wide": "assets/photos/ce05ad59e94a61-w2f6d.webp",
-    "name": {
-      "ar": "استاد سيوداد دي فيسنتي لوبيز، مكان إقامة الحدث الرياضي.",
-      "en": "Estadio Ciudad de Vicente López, the venue for the sports event.",
-      "fr": "Estadio Ciudad de Vicente López, lieu de l'événement sportif."
-    },
-    "title": "Estadio platense.jpg",
-    "author": "EstudiantesFotografias",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Estadio_platense.jpg",
-    "year": 2013
-  }
+  "photo_checked": "2026-12-31T16:58:03.052Z",
+  "photos": [
+    {
+      "file": "assets/photos/12e37f2fad762f.webp",
+      "wide": "assets/photos/12e37f2fad762f-w9502.webp",
+      "name": {
+        "ar": "شيلاو وأندوني يتواجهان بقبضتيهما المرفوعتين أسفل حزام بطولة «بارينسي دي مانوس 4» قبيل نزالهما.",
+        "en": "Shelao and Andoni face off with raised fists beneath the Párense de Manos IV championship belt ahead of their bout.",
+        "fr": "Shelao et Andoni se font face, poings levés, sous la ceinture de champion de Párense de Manos IV avant leur combat."
+      },
+      "title": "source:12e37f2fad762f",
+      "author": "Sporting News",
+      "publisher": "Sporting News",
+      "license": "© Sporting News",
+      "license_url": "https://www.sportingnews.com/es/boxeo/news/parense-de-manos-4-resultados-videos-peleas-2026/d9d1dc45d6f825281df91618",
+      "source": "https://www.sportingnews.com/es/boxeo/news/parense-de-manos-4-resultados-videos-peleas-2026/d9d1dc45d6f825281df91618",
+      "source_image_url": "https://library.sportingnews.com/styles/crop_style_16_9_1280_webp/s3/2026-12/8acd2214-bc62-4530-9404-72c7b8852a59.jpg.webp?itok=nODTiumz",
+      "dhash": "0f4cc8aa4e7e7666",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }
