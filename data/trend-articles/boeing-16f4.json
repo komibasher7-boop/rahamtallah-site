@@ -82,8 +82,23 @@
       "date": "2026-12-31"
     }
   ],
-  "image": "",
+  "image": "assets/photos/ffe8722d6d85a6-w9c2e.webp",
   "news": "https://nypost.com/2026/12/30/us-news/faa-orders-emergency-boeing-inspections-after-cracks-found-on-wings/",
   "photo_checked": "2026-12-31T14:12:02.566Z",
-  "photo_tries": 1
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/ffe8722d6d85a6.webp",
+    "wide": "assets/photos/ffe8722d6d85a6-w9c2e.webp",
+    "name": {
+      "ar": "طائرة بوينغ 757-200 على الأرض في المطار.",
+      "en": "A Boeing 757-200 aircraft parked at an airport.",
+      "fr": "Un avion Boeing 757-200 stationné dans un aéroport."
+    },
+    "title": "United Boeing 757-200 N58101 at San Francisco January 2026.jpg",
+    "author": "4300streetcar",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:United_Boeing_757-200_N58101_at_San_Francisco_January_2026.jpg",
+    "year": 2026
+  }
 }
