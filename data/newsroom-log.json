@@ -21,6 +21,33 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2026-12-31T14:36:39.589Z",
+      "published": 4,
+      "tries": [
+        {
+          "topic": "China sets strict new privacy and compliance requirements for smart glasses and wearable devices, mandating thorough protection for bystanders.",
+          "status": "published"
+        },
+        {
+          "topic": "Global concerns mount as researchers and security agencies analyze the strategic transition timelines and emerging vulnerabilities regarding post-quantum crypto",
+          "status": "published"
+        },
+        {
+          "topic": "Global tech industry discusses new investigative findings revealing how Chinese chip manufacturers continue to secure rare manufacturing components and hardware",
+          "status": "published"
+        },
+        {
+          "topic": "Displacement crisis continues as humanitarian agencies and international organizations monitor ongoing population movements from Gedaref to Madani, Khartoum, an",
+          "status": "refused",
+          "reason": "article text quality issue (foreign-letters)"
+        },
+        {
+          "topic": "Boston Celtics extend their dominant winning streak to 13 games with a victory over the Chicago Bulls in professional basketball action.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
