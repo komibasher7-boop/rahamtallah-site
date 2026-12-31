@@ -12,20 +12,33 @@ const args = process.argv.slice(2);
 const MAX = Number(args.includes('--max') ? args[args.indexOf('--max') + 1] : 8);
 const CATS = ['tech', 'world', 'business', 'science', 'culture', 'sports', 'health', 'sudan', 'guide'];
 const models = cfg.geminiModels || ['gemini-flash-latest'];
+const dead = new Set(), busy = new Set();
 
 async function gemini(prompt) {
   let last;
-  for (const key of keys) for (const model of models) {
-    try {
-      const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-        method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
-        body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
-        signal: AbortSignal.timeout(120000),
-      });
-      const j = await r.json();
-      if (!r.ok) throw new Error(`${model}: HTTP ${r.status}`);
-      return extractJson((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
-    } catch (e) { last = e; }
+  for (const model of models) {
+    if (busy.has(model)) continue;
+    for (const key of keys) {
+      if (dead.has(`${key}|${model}`)) continue;
+      try {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+          body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
+          signal: AbortSignal.timeout(60000),
+        });
+        const j = await r.json().catch(() => ({}));
+        if (!r.ok) {
+          if (r.status === 429 || r.status === 404 || r.status === 403) dead.add(`${key}|${model}`);
+          if (r.status >= 500) busy.add(model);
+          throw new Error(`${model}: HTTP ${r.status}`);
+        }
+        return extractJson((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
+      } catch (e) {
+        last = e;
+        if (e.name === 'TimeoutError') busy.add(model);
+        if (busy.has(model)) break;
+      }
+    }
   }
   throw last;
 }

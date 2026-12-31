@@ -40,40 +40,52 @@ if (!force && !args.includes('--trends')) {
   if (why) { log(why); process.exit(0); }
 }
 
-// ---------- Gemini (rotates keys and models; no search tool needed) ----------
+// ---------- Gemini (rotates keys and models; skips 429/404 keys and 503/timed-out models fast) ----------
 const dead = new Set();
+const busy = new Set();
 async function gemini(prompt, opts = {}) {
   for (let round = 0; ; round++) {
     try { return await geminiOnce(prompt, opts); }
     catch (e) {
       // servers busy (503) or every key out of quota for now: wait and try again
       if (round >= 3) throw e;
-      const wait = 45000 * (round + 1);
+      const wait = 25000 * (round + 1);
       log(`  · all models busy — retrying in ${wait / 1000}s`);
       [...dead].forEach((k) => { if (!/429/.test(k)) dead.delete(k); });
+      busy.clear();
       await sleep(wait);
     }
   }
 }
-async function geminiOnce(prompt, { json = true, timeout = 180000, job = 'light' } = {}) {
+async function geminiOnce(prompt, { json = true, timeout, job = 'light' } = {}) {
   let last = new Error('no model answered');
+  const reqTimeout = timeout || (job === 'write' ? 75000 : 45000);
   const real = KEYS.filter((k) => k !== 'rb27');
   // this script picks the model; on the phone the bridge's own chain comes after them
-  const tries = [...(real.length ? modelsFor(job, cfg).map((m) => [m, real, true]) : []), ...(process.env.RB27_URL ? [['rb27', [KEYS[0]], false]] : [])];
+  const tries = [...(real.length ? modelsFor(job, cfg).map((m) => [m, real, true]) : []), ...(process.env.RB27_URL ? [['rb27', [KEYS[0] || 'rb27'], false]] : [])];
   for (const [model, keys, direct] of tries) {
+    if (direct && busy.has(model)) continue;
     for (const key of keys) {
       if (dead.has(`${key}|${model}`)) continue;
       try {
         const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${direct ? model : modelsFor(job, cfg)[0]}:generateContent`, {
           method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key, ...(direct ? { 'x-direct': '1' } : {}) },
           body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: json ? { responseMimeType: 'application/json' } : {} }),
-          signal: AbortSignal.timeout(timeout),
+          signal: AbortSignal.timeout(direct ? reqTimeout : 240000),
         });
         const j = await r.json().catch(() => ({}));
-        if (!r.ok) { if (r.status === 429 || r.status === 404) dead.add(`${key}|${model}`); throw new Error(`${model}: HTTP ${r.status}`); }
+        if (!r.ok) {
+          if (r.status === 429 || r.status === 404 || r.status === 403) dead.add(`${key}|${model}`);
+          if (direct && r.status >= 500) { busy.add(model); throw new Error(`${model}: HTTP ${r.status}`); }
+          throw new Error(`${model}: HTTP ${r.status}`);
+        }
         const text = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
         return { out: json ? extractJson(text) : text, model };
-      } catch (e) { last = e; log(`  · ${e.message}`); }
+      } catch (e) {
+        last = e;
+        log(`  · ${e.message}`);
+        if (direct && (e.name === 'TimeoutError' || busy.has(model))) { busy.add(model); break; }
+      }
     }
   }
   throw last;
@@ -260,9 +272,10 @@ async function writeTrendArticles(items, groups) {
     if (n >= MAX || doneToday + n >= perDay) continue;
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
-    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 5);
+    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 7);
     if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text, date: g.date });
-    if (publishersOf({ sources }) < MIN_TREND_SOURCES) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${MIN_TREND_SOURCES})`); continue; }
+    const minPubs = cfg.trendsInSearch === 'best' ? 4 : MIN_TREND_SOURCES;
+    if (publishersOf({ sources }) < minPubs) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${minPubs})`); continue; }
     // Cross-language duplicate guard via shared source URLs before calling Gemini
     const srcKeys = new Set(sources.map((s) => canonicalUrlKey(s.url)).filter(Boolean));
     const dupBySrc = existingTrends.find((ex) => {
@@ -278,7 +291,7 @@ Below are ${sources.length} articles from different publishers about it.
 Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
 Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
 Arabic article: 650-950 words (shorter is refused), 3-4 "## " subheadings, short paragraphs, and explicitly attribute key facts to at least 3 named publishers inside the prose ("بحسب ...", "وفقاً لـ ...", "أشار ...").
-Then write the SAME full article faithfully in English (450-750 words, 3-4 "## " subheadings) and in French (450-750 words, 3-4 "## " subheadings).
+Then write the SAME full article faithfully in English (480-750 words, 3-4 "## " subheadings) and in French (480-750 words, 3-4 "## " subheadings).
 Descriptions must be clear and 70-180 characters in each language.
 Return JSON only:
 {"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"70-180 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
@@ -289,8 +302,8 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
       const body = Object.fromEntries(['ar', 'en', 'fr'].filter((l) => typeof rawBody[l] === 'string' && rawBody[l].trim()).map((l) => [l, rawBody[l].trim()]));
       if (String(body.ar || '').trim().split(/\s+/).length < READY_WORDS || !a.title?.ar) throw new Error('article too short');
       const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
-      const finalSources = used.length >= MIN_TREND_SOURCES ? used : sources;
-      if (publishersOf({ sources: finalSources }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
+      const finalSources = used.length >= minPubs ? used : sources;
+      if (publishersOf({ sources: finalSources }) < minPubs) throw new Error(`fewer than ${minPubs} sources are really about this topic`);
       const cand = {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
@@ -305,7 +318,7 @@ ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(
         try {
           const { out: fixed } = await gemini(`You are a senior editor at RAHAMTALLAH. Fix every quality issue in this multilingual news article.
 Issues found: ${tGate.issues.join(', ')}.
-Rules: use ONLY facts from the sources; 100% original prose; Arabic 650-950 words with 3-4 "## " subheadings and >=3 explicit publisher attributions ("بحسب ...", "وفقاً لـ ..."); faithful full English (>=450 words) and French (>=450 words) versions; descriptions 70-180 chars.
+Rules: use ONLY facts from the sources; 100% original prose; Arabic 650-950 words with 3-4 "## " subheadings and >=3 explicit publisher attributions ("بحسب ...", "وفقاً لـ ..."); faithful full English (>=480 words) and French (>=480 words) versions; descriptions 70-180 chars.
 Return JSON: {"title":{"ar":"","en":"","fr":""},"description":{"ar":"","en":"","fr":""},"key_points":{"ar":[],"en":[],"fr":[]},"body":{"ar":"","en":"","fr":""}}
 
 SOURCES:

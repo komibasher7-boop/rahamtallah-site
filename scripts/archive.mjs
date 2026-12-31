@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, DATA, ARTICLES, readJson, writeJson, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
-import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos, PhotoSet } from './photos.mjs';
+import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos, PhotoSet, seriesKey } from './photos.mjs';
 
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
 const TA_DIR = path.join(DATA, 'trend-articles');
@@ -192,7 +192,10 @@ async function fromCommons(q, limit = 18, { sort = '' } = {}) {
       const f = p.imageinfo?.[0], m = f?.extmetadata || {}, v = (k) => stripHtml(m[k]?.value || '');
       if (!f || !/^image\/(jpeg|png|webp)$/.test(f.mime) || !FREE.test(v('LicenseShortName'))) return null;
       const url = f.thumburl || f.url, desc = clip(v('ImageDescription'), 300);
-      return { title: p.title.replace(/^File:/, ''), w: f.width, h: f.height, url, small: url.replace(/\/\d+px-/, '/500px-'), page: f.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year: Number((v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0]) || 0, desc, text: `${p.title} ${desc} ${v('Categories')}`, fromWiki: false };
+      const origYr = Number((v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0]) || 0;
+      const titleYr = Number((p.title.match(/\b(19\d{2}|20[0-2]\d)\b/) || [])[0]) || 0;
+      const year = origYr && titleYr && titleYr < origYr && origYr - titleYr >= 2 ? titleYr : (origYr || titleYr || 0);
+      return { title: p.title.replace(/^File:/, ''), w: f.width, h: f.height, url, small: url.replace(/\/\d+px-/, '/500px-'), page: f.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year, desc, text: `${p.title} ${desc} ${v('Categories')}`, fromWiki: false };
     }).filter(Boolean);
   }
   return [];
@@ -209,7 +212,10 @@ async function fromWikipedia(q) {
       const f = p.imageinfo?.[0], m = f?.extmetadata || {}, v = (k) => stripHtml(m[k]?.value || '');
       if (!f || !/^image\/(jpeg|png|webp)$/.test(f.mime) || !FREE.test(v('LicenseShortName'))) return null;
       const url = f.thumburl || f.url, desc = clip(v('ImageDescription'), 300);
-      return { title: p.title.replace(/^File:/, ''), w: f.width, h: f.height, url, small: url.replace(/\/\d+px-/, '/500px-'), page: f.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year: Number((v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0]) || 0, desc, text: `${p.title} ${desc} ${v('Categories')}`, fromWiki: true };
+      const origYr = Number((v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0]) || 0;
+      const titleYr = Number((p.title.match(/\b(19\d{2}|20[0-2]\d)\b/) || [])[0]) || 0;
+      const year = origYr && titleYr && titleYr < origYr && origYr - titleYr >= 2 ? titleYr : (origYr || titleYr || 0);
+      return { title: p.title.replace(/^File:/, ''), w: f.width, h: f.height, url, small: url.replace(/\/\d+px-/, '/500px-'), page: f.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year, desc, text: `${p.title} ${desc} ${v('Categories')}`, fromWiki: true };
     }).filter(Boolean);
   } catch { return []; }
 }
@@ -308,8 +314,10 @@ function relevanceScore(c, keywords, used) {
   if (c.w >= 1200) s += 3;
   if (ratio >= 1.35 && ratio <= 1.95) s += 3;
   const age = c.year ? new Date().getUTCFullYear() - c.year : 9;
-  s += age <= 2 ? 8 : age <= 4 ? 5 : age <= 8 ? 1 : age <= 15 ? -2 : -6;
-  if (!used.has(c.title)) s += 6; else s -= 8;
+  s += age <= 2 ? 10 : age <= 3 ? 8 : age <= 5 ? 4 : age <= 8 ? 1 : age <= 15 ? -3 : -7;
+  if (!used.has(c.title)) s += 6; else s -= 25;
+  const sh = used.seriesHits ? used.seriesHits(c.title) : 0;
+  if (sh) s -= 18 + sh * 4;
   if (c.desc && c.desc.length > 20) s += 1;
   if (/\b(old|19\d\d|black.?and.?white|bw|grave|cemetery|ruins|signpost|plaque|ticket|receipt|book.?page)\b/i.test(c.title)) s -= 4;
   return s;
@@ -326,16 +334,20 @@ export async function archiveFor(article, { queries, used = new PhotoSet(), hint
   const collected = [];
 
   const nowYear = new Date().getUTCFullYear();
+  const seenSeries = new Set();
   const collectFrom = (lists, relaxed) => {
     const pool = [];
     const sortedLists = lists.map((l) => l.filter((c) => usable(c, relaxed, allowArt) && !used.has(c.title))
-      .sort((a, b) => Number(b.year >= nowYear - 3) - Number(a.year >= nowYear - 3) || (b.year || 0) - (a.year || 0)));
+      .sort((a, b) => Number(!used.seriesHits?.(b.title)) - Number(!used.seriesHits?.(a.title)) || Number(b.year >= nowYear - 3) - Number(a.year >= nowYear - 3) || (b.year || 0) - (a.year || 0)));
     for (let k = 0; k < 14 && pool.length < 6; k++) {
       for (const filtered of sortedLists) {
         const c = filtered[k];
         if (!c || seen.has(c.title)) continue;
         if (used.has(c.title)) continue;   // one picture, one story
+        const sk = seriesKey(c.title) || c.title;
+        if (seenSeries.has(sk) && sortedLists.some((fl) => fl.some((x) => !seen.has(x.title) && !seenSeries.has(seriesKey(x.title) || x.title)))) continue;
         seen.add(c.title);
+        seenSeries.add(sk);
         pool.push(c);
         collected.push(c);
         if (pool.length >= 6) break;
@@ -348,7 +360,10 @@ export async function archiveFor(article, { queries, used = new PhotoSet(), hint
   if (!visionDead) {
     for (let i = 0; i < Math.min(qs.length, 4); i += 2) {
       const batch = qs.slice(i, i + 2);
-      const tasks = batch.map((q, bi) => fromCommons(q, 16, bi === 0 ? { sort: 'create_timestamp_desc' } : {}).catch((e) => { say(`    · ${e.message}`); return []; }));
+      const tasks = batch.flatMap((q, bi) => [
+        fromCommons(q, 16, bi === 0 ? { sort: 'create_timestamp_desc' } : {}).catch((e) => { say(`    · ${e.message}`); return []; }),
+        ...(bi === 0 ? [fromCommons(`${q} ${nowYear}`, 10).catch(() => []), fromCommons(`${q} ${nowYear - 1}`, 10).catch(() => [])] : []),
+      ]);
       if (i === 0) tasks.push(fromWikipedia(batch[0]).catch(() => []));
       const lists = await Promise.all(tasks);
       const pool = collectFrom(lists, false);
@@ -374,7 +389,10 @@ export async function archiveFor(article, { queries, used = new PhotoSet(), hint
   // ---------- TIER 2: related / close-to-event photo (fit >= 4 with Vision, or fast gather if Vision dead) ----------
   const searchQs = visionDead ? qs.slice(0, 3) : [...new Set([...qs.slice(3), ...fbQs])].slice(0, 3);
   if (collected.length < 6) {
-    const tasks = searchQs.slice(0, 2).map((q) => fromCommons(q, 20).catch(() => []));
+    const tasks = searchQs.slice(0, 2).flatMap((q) => [
+      fromCommons(q, 16, { sort: 'create_timestamp_desc' }).catch(() => []),
+      fromCommons(q, 16).catch(() => []),
+    ]);
     if (searchQs[0]) tasks.push(fromWikipedia(searchQs[0]).catch(() => []));
     if (!visionDead && searchQs[1]) tasks.push(fromOpenverse(searchQs[1]).catch(() => []));
     const extraLists = await Promise.all(tasks);
@@ -402,7 +420,11 @@ export async function archiveFor(article, { queries, used = new PhotoSet(), hint
   let safePool = [...collected];
   if (!safePool.length) {
     for (const q of [...fbQs, ...(CATEGORY_FALLBACKS[String(article.category || 'world').toLowerCase()] || CATEGORY_FALLBACKS.world)]) {
-      const list = (await fromCommons(q, 16).catch(() => [])).filter((c) => usable(c, true, allowArt) && !used.has(c.title));
+      const [recentList, relList] = await Promise.all([
+        fromCommons(q, 12, { sort: 'create_timestamp_desc' }).catch(() => []),
+        fromCommons(q, 12).catch(() => []),
+      ]);
+      const list = [...recentList, ...relList].filter((c) => usable(c, true, allowArt) && !used.has(c.title));
       if (list.length) { safePool.push(...list); break; }
     }
   }

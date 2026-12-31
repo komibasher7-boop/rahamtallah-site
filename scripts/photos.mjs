@@ -136,10 +136,27 @@ async function squad(teamId, n = 4) {
   return [...new Set((j.results?.bindings || []).map((b) => b.p.value.split('/').pop()))].slice(0, n);
 }
 
-/** One key per picture: crops, re-uploads and numbered copies of the same shot count as the same picture. */
-export const photoKey = (t) => norm(t).replace(/\.(jpe?g|png|webp)$/, '').replace(/\((?:[^()]*\b(?:crop\w*|cropped\w*|3x\d|4x\d|retouched|edited|portrait|\d{1,2})\b[^()]*)\)/g, '').replace(/\b(cropped\d*|crop|retouched|edited)\b/g, '').replace(/[^a-z0-9\u0600-\u06ff]+/g, ' ').trim();
-/** The pictures already on the site: a picture is printed with one story only. */
-export class PhotoSet extends Set { has(t) { return super.has(photoKey(t)); } add(t) { return super.add(photoKey(t)); } }
+/** One key per picture: crops, re-uploads, close-ups and numbered copies of the same shot count as the same picture. */
+export const photoKey = (t) => norm(t).replace(/\.(jpe?g|png|webp)$/, '').replace(/\((?:[^()]*\b(?:crop\w*|cropped\w*|close[- ]?up|detail|headshot|square|3x\d|4x\d|retouched|edited|portrait|\d{1,2})\b[^()]*)\)/g, '').replace(/\b(cropped\d*|crop|retouched|edited|close[- ]?up)\b/g, '').replace(/[^a-z0-9\u0600-\u06ff]+/g, ' ').trim();
+/** One key per shoot/event series so 10 burst shots from the same photo op are never picked across 10 stories. */
+export const seriesKey = (t) => photoKey(t).replace(/^[a-z]{1,4}\d{6,8}[a-z]{0,4}\s+\d{2,5}\s+/i, '').replace(/\s+(?!(?:19|20)\d\d)\d{1,4}$/, '').replace(/(?:19|20)\d\d\s+[a-z]\s+\d{1,3}\b.*$/, (m) => m.slice(0, 4)).trim();
+/** The pictures already on the site: a picture is printed with one story only, and shoots are diversified. */
+export class PhotoSet extends Set {
+  constructor(items = []) {
+    super();
+    this.series = new Map();
+    for (const x of items) if (x) this.add(x);
+  }
+  has(t) { return super.has(photoKey(t)); }
+  add(t) {
+    const k = photoKey(t), sk = seriesKey(t);
+    if (!k) return this;
+    super.add(k);
+    if (sk) this.series.set(sk, (this.series.get(sk) || 0) + 1);
+    return this;
+  }
+  seriesHits(t) { const sk = seriesKey(t); return sk ? (this.series.get(sk) || 0) : 0; }
+}
 
 export const FREE = /^(cc0|cc[ -]by([ -]sa)?([ -]\d|$)|public domain|pd\b|no restrictions)/i;
 const STATUE = /\b(statue|sculpt\w*|bust|bronze|monument|memorial|wax|mural|figurine|cosplay\w*|impersonator|lookalike)\b/i;
@@ -150,14 +167,16 @@ async function commons(params, n = 40) {
   return (j.query?.pages || []).map((p) => {
     const i = p.imageinfo?.[0], m = i?.extmetadata || {}, v = (k) => stripHtml(m[k]?.value || '');
     if (!i) return null;
-    const date = (v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0] || '';
-    return { title: p.title.replace(/^File:/, ''), w: i.width, h: i.height, mime: i.mime, thumb: i.thumburl || i.url, page: i.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year: Number(date) || 0, text: `${p.title} ${v('ImageDescription')}` };
+    const origYr = Number((v('DateTimeOriginal').match(/\b(19|20)\d{2}\b/) || [])[0]) || 0;
+    const titleYr = Number((p.title.match(/\b(19\d{2}|20[0-2]\d)\b/) || [])[0]) || 0;
+    const year = origYr && titleYr && titleYr < origYr && origYr - titleYr >= 2 ? titleYr : (origYr || titleYr || 0);
+    return { title: p.title.replace(/^File:/, ''), w: i.width, h: i.height, mime: i.mime, thumb: i.thumburl || i.url, page: i.descriptionurl, license: v('LicenseShortName'), licenseUrl: safeUrl(m.LicenseUrl?.value), author: clip(v('Artist') || v('Credit') || 'Wikimedia Commons', 70), year, text: `${p.title} ${v('ImageDescription')}` };
   }).filter(Boolean);
 }
 
-/** Usable photos of one person, best first (score from shape, age and how surely it shows the person). */
+/** Usable photos of one person, best first (score from shape, age, diversity across shoots, and identity fit). */
 async function photosOf(e, context, used) {
-  const search = (q, n = 40) => commons({ generator: 'search', gsrsearch: `filetype:bitmap ${q}`, gsrsort: 'create_timestamp_desc' }, n);
+  const search = (q, n = 40, sort = 'create_timestamp_desc') => commons({ generator: 'search', gsrsearch: `filetype:bitmap ${q}`, gsrsort: sort }, n);
   const last = norm(e.name.en).split(/\s+/).filter((w) => w.length > 2).pop() || '\u0000';
   const now = new Date().getUTCFullYear(), seen = new Set(), out = [];
   const ingest = (list, main = false) => {
@@ -169,29 +188,48 @@ async function photosOf(e, context, used) {
       const age = c.year ? now - c.year : 8;
       let score = main ? 2 : 0;
       score += ratio >= 1.2 && ratio <= 2 ? 2 : ratio >= 0.95 ? 1 : 0;
-      score += age <= 1 ? 6 : age <= 2 ? 5 : age <= 4 ? 3 : age <= 7 ? 0 : -4;
+      score += age <= 1 ? 8 : age <= 2 ? 7 : age <= 3 ? 5 : age <= 5 ? 2 : age <= 7 ? 0 : -4;
       score += shared(context, c.text).some((w) => !WEAK.has(w) && !norm(e.name.en).includes(w)) ? 1 : 0;
       if (/\b(and|with|vs|y|et|und|e|con)\b/i.test(c.title)) score -= 2;
-      out.push({ ...c, score, main });
+      if (/\bselfie\b/i.test(c.text)) score -= 6;
+      const sh = used.seriesHits ? used.seriesHits(c.title) : 0;
+      if (sh) score -= 24 + sh * 4;
+      out.push({ ...c, score, main, freshSeries: sh === 0 });
     }
   };
   if (e.image) ingest(await commons({ titles: `File:${e.image}` }), true);
-  ingest(await search(`haswbstatement:P180=${e.id}`), false);
-  const hasEnoughRecent = () => out.filter((c) => c.year && now - c.year <= 4).length >= 5;
-  if (e.category && !hasEnoughRecent()) ingest(await search(`incategory:"${e.category}"`), false);
-  if (!hasEnoughRecent() && e.name.en) {
-    ingest(await search(`"${e.name.en}" ${now}`, 24), false);
-    if (!hasEnoughRecent()) ingest(await search(`"${e.name.en}" ${now - 1}`, 24), false);
+  ingest(await search(`haswbstatement:P180=${e.id}`, 40, 'create_timestamp_desc'), false);
+  const distinctRecentSeries = () => new Set(out.filter((c) => c.year && now - c.year <= 4 && c.freshSeries).map((c) => seriesKey(c.title) || c.title)).size;
+  if (distinctRecentSeries() < 4) ingest(await search(`haswbstatement:P180=${e.id}`, 40, 'relevance'), false);
+  if (e.category && distinctRecentSeries() < 4) {
+    ingest(await search(`incategory:"${e.category}"`, 40, 'create_timestamp_desc'), false);
+    if (distinctRecentSeries() < 4) ingest(await search(`incategory:"${e.category}"`, 40, 'relevance'), false);
   }
-  // a recent picture exists → the old archive ones are not offered at all
-  const recent = out.filter((c) => c.year && now - c.year <= 4);
-  return (recent.length ? recent : out).sort((a, b) => b.score - a.score);
+  if (distinctRecentSeries() < 4 && e.name.en) {
+    for (const yr of [now, now - 1, now - 2]) {
+      if (distinctRecentSeries() >= 4) break;
+      ingest(await search(`"${e.name.en}" ${yr}`, 24, 'relevance'), false);
+    }
+  }
+  // Prefer genuinely unused shoots when available, and keep recent photos (<= 3y then <= 5y) ahead of old archive shots
+  const freshPool = out.filter((c) => c.freshSeries);
+  const base = freshPool.length ? freshPool : out;
+  const veryRecent = base.filter((c) => c.year && now - c.year <= 3);
+  const recent = veryRecent.length ? veryRecent : base.filter((c) => c.year && now - c.year <= 5);
+  const chosen = (recent.length ? recent : base).sort((a, b) => b.score - a.score);
+  // Keep at most 1 shot per series when multiple shoots exist so Vision picks across genuinely distinct photos
+  const bySeries = new Map();
+  for (const c of chosen) {
+    const sk = seriesKey(c.title) || c.title;
+    if (!bySeries.has(sk)) bySeries.set(sk, c);
+  }
+  return bySeries.size >= 2 ? [...bySeries.values()] : chosen;
 }
 
 /** Gemini looks at the candidates: which is the clearest respectful news photo, and where the face is. */
 async function look(groups, article) {
   const { title, summary } = asArticle(article);
-  const parts = [{ text: `You are the photo editor of a news site. Article: "${title}" — ${summary}\nPeople in the archive:\n${groups.map((g, i) => `PERSON ${i + 1}: ${g.e.name.en} — ${g.e.desc}`).join('\n')}\nIf that description shows a namesake and not the person of the article, answer 0 for this person. Below are candidate photos from a licensed archive, each with the name the archive gives to its subject. For each PERSON choose the one photo that works best in print: the named person is clearly the main subject, a real photograph (never a statue, painting or lookalike), face visible and sharp, dignified, recent, alone rather than in a group, no collage, no big text, nobody else dominating. Use 0 when none is acceptable. Also give the bounding box of that person's FACE in the chosen photo as box_2d [ymin, xmin, ymax, xmax], normalised to 0-1000; null when the face cannot be seen.\nReturn JSON only: {"picks":[{"person":1,"photo":2,"box_2d":[120,400,380,600]}]}` }];
+  const parts = [{ text: `You are the photo editor of a news site. Article: "${title}" — ${summary}\nPeople in the archive:\n${groups.map((g, i) => `PERSON ${i + 1}: ${g.e.name.en} — ${g.e.desc}`).join('\n')}\nIf that description shows a namesake and not the person of the article, answer 0 for this person. Below are candidate photos from a licensed archive, each with the name the archive gives to its subject. For each PERSON choose the one photo that works best in print: the named person is clearly the main subject, a real photograph (never a statue, painting, lookalike, or casual selfie when an official/press photo is available), face visible and sharp, dignified, recent, alone rather than in a group, no collage, no big text, nobody else dominating. Use 0 when none is acceptable. Also give the bounding box of that person's FACE in the chosen photo as box_2d [ymin, xmin, ymax, xmax], normalised to 0-1000; null when the face cannot be seen.\nReturn JSON only: {"picks":[{"person":1,"photo":2,"box_2d":[120,400,380,600]}]}` }];
   const shots = await Promise.all(groups.flatMap((g, gi) => g.cands.map(async (c, ci) => ({ g, gi, c, ci, r: await wiki(c.thumb.replace(/\/\d+px-/, '/500px-'), { accept: 'image/*' }).catch(() => null) }))));
   for (const { g, gi, c, ci, r } of shots) {
     if (!r) continue;
@@ -234,52 +272,68 @@ async function save(c, e, face) {
   return { file: rel, wide, name: e.name, id: e.id, title: c.title, author: c.author, license: c.license, license_url: licenseUrlOf({ license: c.license, licenseUrl: c.licenseUrl, source: c.page }), source: c.page, year: c.year || undefined };
 }
 
+const personLocks = new Map();
+function withPersonLock(key, fn) {
+  const prev = personLocks.get(key) || Promise.resolve();
+  const next = prev.catch(() => {}).then(fn);
+  personLocks.set(key, next);
+  return next.finally(() => { if (personLocks.get(key) === next) personLocks.delete(key); });
+}
+
 /** Photos for one article; [] when nobody could be shown with certainty. */
 export async function photosFor(article, subjects, used = new PhotoSet()) {
   const groups = [], ids = new Set(), title = asArticle(article).title;
+  const resolvedIds = [];
   const add = async (e, context) => {
     if (!e || ids.has(e.id) || groups.length >= MAX_PHOTOS) return false;
     ids.add(e.id);
     const cands = await photosOf(e, context, used);
     const own = cands.find((c) => c.main);
-    if (cands.length > 3) cands.splice(own && cands.indexOf(own) > 2 ? 2 : 3, cands.length, ...(own && cands.indexOf(own) > 2 ? [own] : []));
+    if (cands.length > 4) cands.splice(own && cands.indexOf(own) > 3 ? 3 : 4, cands.length, ...(own && cands.indexOf(own) > 3 ? [own] : []));
     if (cands.length) groups.push({ e, cands });
     return cands.length > 0;
   };
   for (const s of subjects.filter((x) => x.type === 'person')) {
     const e = await resolve(s);
     if (!e) { say(`    · ${s.wiki}: identity not certain — skipped`); continue; }
-    if (!await add(e, `${s.what} ${title}`)) say(`    · ${e.name.en}: no free photo`);
+    resolvedIds.push({ e, context: `${s.what} ${title}` });
   }
-  const teams = subjects.filter((x) => x.type === 'team');
-  for (const t of teams) {
-    if (groups.length >= MAX_PHOTOS) break;
-    const e = await resolve(t);
-    if (!e) { say(`    · ${t.wiki}: team not found`); continue; }
-    let left = teams.length > 1 ? 1 : 2;
-    const ids12 = await squad(e.id);
-    await loadEntities(ids12);
-    for (const id of ids12) { if (left <= 0) break; const pl = await entity(id); if (pl && await add({ ...pl, sure: true }, e.name.en)) { groups.at(-1).team = e.name; left--; } }
-  }
-  if (!groups.length) return [];
-  const out = [];   // out.retry = something was only temporarily unavailable
-  let picks = [];
-  try { picks = await look(groups, article); } catch (err) { say(`    · photo check: ${err.message}`); out.retry = true; }
-  for (const [gi, g] of groups.entries()) {
-    const p = picks.find((x) => Number(x.person) === gi + 1);
-    if (p && Number(p.photo) === 0) { say(`    · ${g.e.name.en}: no good photo`); continue; }
-    if (!p && !g.e.sure) { say(`    · ${g.e.name.en}: identity not certain — skipped`); continue; }
-    const face = faceBox(p?.box_2d);
-    if (p && !face) { say(`    · ${g.e.name.en}: face not clear enough`); continue; }
-    // nobody looked at the pictures: only the one the encyclopedia itself uses for this person is safe
-    let c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
-    if (c && used.has(c.title)) c = null;   // taken meanwhile by another story of this run
-    if (!c) continue;
-    used.add(c.title);   // claimed before the download, so that two stories never get it
-    try { out.push({ ...await save(c, g.e, face), ...(g.team ? { team: g.team } : {}) }); }
-    catch (err) { say(`    · ${g.e.name.en}: ${err.message.split('\n')[0]}`); }
-  }
-  return out;
+  const runSelect = async () => {
+    for (const { e, context } of resolvedIds) {
+      if (!await add(e, context)) say(`    · ${e.name.en}: no free photo`);
+    }
+    const teams = subjects.filter((x) => x.type === 'team');
+    for (const t of teams) {
+      if (groups.length >= MAX_PHOTOS) break;
+      const e = await resolve(t);
+      if (!e) { say(`    · ${t.wiki}: team not found`); continue; }
+      let left = teams.length > 1 ? 1 : 2;
+      const ids12 = await squad(e.id);
+      await loadEntities(ids12);
+      for (const id of ids12) { if (left <= 0) break; const pl = await entity(id); if (pl && await add({ ...pl, sure: true }, e.name.en)) { groups.at(-1).team = e.name; left--; } }
+    }
+    if (!groups.length) return [];
+    const out = [];   // out.retry = something was only temporarily unavailable
+    let picks = [];
+    try { picks = await look(groups, article); } catch (err) { say(`    · photo check: ${err.message}`); out.retry = true; }
+    for (const [gi, g] of groups.entries()) {
+      const p = picks.find((x) => Number(x.person) === gi + 1);
+      if (p && Number(p.photo) === 0) { say(`    · ${g.e.name.en}: no good photo`); continue; }
+      if (!p && !g.e.sure) { say(`    · ${g.e.name.en}: identity not certain — skipped`); continue; }
+      const face = faceBox(p?.box_2d);
+      if (p && !face) { say(`    · ${g.e.name.en}: face not clear enough`); continue; }
+      // nobody looked at the pictures: only the one the encyclopedia itself uses for this person is safe
+      let c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
+      if (c && used.has(c.title)) c = g.cands.find((x) => !used.has(x.title) && (!used.seriesHits?.(x.title) || g.cands.every((y) => used.seriesHits?.(y.title)))) || null;
+      if (!c) continue;
+      used.add(c.title);   // claimed before the download, so that two stories never get it
+      try { out.push({ ...await save(c, g.e, face), ...(g.team ? { team: g.team } : {}) }); }
+      catch (err) { say(`    · ${g.e.name.en}: ${err.message.split('\n')[0]}`); }
+    }
+    return out;
+  };
+  const lockKey = resolvedIds.map((x) => x.e.id).sort()[0] || '';
+  return lockKey ? withPersonLock(lockKey, runSelect) : runSelect();
 }
 
 export function usedPhotos() {

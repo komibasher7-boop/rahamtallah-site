@@ -55,10 +55,18 @@ const isCovered = (k, raw) => {
 };
 
 const big = (e) => e.countries.size >= 2 || e.traffic >= (cfg.watchMinTraffic || 100000) || e.best <= 2;
+const nowMs = Date.now();
 const fresh = [...terms.entries()].filter(([k, e]) => big(e) && !seen[k] && !isCovered(k, e.term));
-const now = new Date().toISOString();
-for (const [k] of terms) if (!seen[k]) seen[k] = now;
-for (const k of Object.keys(seen)) if (Date.now() - new Date(seen[k]) > 14 * 864e5) delete seen[k];   // remember for 14 days so old trends never reappear as "new"
+const now = new Date(nowMs).toISOString();
+// Keep remaining rising trends available across runs until actually covered in trend-articles/ (non-big trends stay suppressed for 14d; top batch gets a short 3h retry window in case writing stops early).
+const batchCap = Number(cfg.trendArticlesPerRun || 8);
+for (const [k, e] of terms) {
+  if (!big(e) && !seen[k]) seen[k] = now;
+}
+for (const [k] of fresh.slice(0, batchCap)) {
+  seen[k] = new Date(nowMs - (14 * 864e5 - 3 * 3600e3)).toISOString();
+}
+for (const k of Object.keys(seen)) if (nowMs - new Date(seen[k]) > 14 * 864e5) delete seen[k];
 
 const run = cfg.autoPublish?.trendArticles !== false && fresh.length >= (cfg.watchMinNew || 1) && runsToday < CAP;
 writeJson(STATE, { day: today(), runs: runsToday + (run ? 1 : 0), lastCheck: now, lastNew: fresh.slice(0, 12).map(([, e]) => e.term), seen });

@@ -63,7 +63,7 @@ jobs:
         continue-on-error: true
         run: |
           command -v cwebp >/dev/null || sudo apt-get install -y -qq webp >/dev/null || true
-          node scripts/research-stories.mjs --trends --trend-articles 4
+          node scripts/research-stories.mjs --trends --trend-articles 8
       - name: Real photos still missing
         timeout-minutes: 8
         continue-on-error: true

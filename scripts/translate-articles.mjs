@@ -18,12 +18,13 @@ const NAMES = Object.fromEntries((cfg.languages || []).map((l) => [l.code, l.en]
 const DIR = path.join(ROOT, 'content', 'translations');
 const real = KEYS.filter((k) => k !== 'rb27'), models = [...(real.length ? modelsFor('light', cfg) : []), ...(process.env.RB27_URL ? ['rb27'] : [])];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const dead = new Set();
+const dead = new Set(), busy = new Set();
 
 async function gemini(prompt) {
   let last = new Error('no model available');
   for (const model of models) {
     const direct = model !== 'rb27';   // on the phone the bridge's own chain comes last
+    if (direct && busy.has(model)) continue;
     for (const key of direct ? real : [KEYS[0]]) {
       if (dead.has(`${key}|${model}`)) continue;
       try {
@@ -31,15 +32,19 @@ async function gemini(prompt) {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key, ...(direct ? { 'x-direct': '1' } : {}) },
           body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
-          signal: AbortSignal.timeout(150000),
+          signal: AbortSignal.timeout(direct ? 60000 : 180000),
         });
         const j = await r.json().catch(() => ({}));
         if (!r.ok) {
           if (r.status === 429 || r.status === 404 || r.status === 403) dead.add(`${key}|${model}`);
+          if (direct && r.status >= 500) { busy.add(model); throw new Error(`${model}: HTTP ${r.status}`); }
           throw new Error(`${model}: HTTP ${r.status} ${(j.error?.message || '').slice(0, 120)}`);
         }
         return extractJson((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
-      } catch (e) { last = e; }
+      } catch (e) {
+        last = e;
+        if (direct && (e.name === 'TimeoutError' || busy.has(model))) { busy.add(model); break; }
+      }
     }
   }
   throw last;

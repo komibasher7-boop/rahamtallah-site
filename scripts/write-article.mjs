@@ -12,8 +12,9 @@ const args = process.argv.slice(2);
 const topic = args.includes('--topic') ? args[args.indexOf('--topic') + 1] || '' : '';
 const force = args.includes('--force');
 const cfg = config();
-const key = process.env.GEMINI_API_KEY || String(process.env.GEMINI_API_KEYS || '').split(',')[0].trim() || (process.env.RB27_URL ? 'rb27' : '');
-if (!key) { console.log('GEMINI_API_KEY missing — skipping article.'); process.exit(0); }
+const keys = [...new Set([...String(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
+if (!keys.length && process.env.RB27_URL) keys.push('rb27');
+if (!keys.length) { console.log('GEMINI_API_KEY missing — skipping article.'); process.exit(0); }
 
 const articles = listArticles();
 const doneToday = articles.filter((a) => a.date === today() && a.engine?.startsWith('gemini')).length;
@@ -27,8 +28,10 @@ const prompt = articlePrompt({
 });
 
 const models = modelsFor('write', cfg);
+const busy = new Set();
 let lastErr;
-for (const model of models) {
+for (const model of models) for (const key of keys) {
+  if (busy.has(model)) break;
   for (const grounded of [true, false]) {
     try {
       const body = { contents: [{ role: 'user', parts: [{ text: prompt }] }] };
@@ -37,10 +40,13 @@ for (const model of models) {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
         body: JSON.stringify(body),
-        signal: AbortSignal.timeout(180000),
+        signal: AbortSignal.timeout(75000),
       });
-      const j = await r.json();
-      if (!r.ok) throw new Error(`${model}: HTTP ${r.status} ${j.error?.message || ''}`.slice(0, 200));
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) {
+        if (r.status >= 500) busy.add(model);
+        throw new Error(`${model}: HTTP ${r.status} ${j.error?.message || ''}`.slice(0, 200));
+      }
       const text = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join('');
       const parsed = extractJson(text);
       // Grounding redirect links expire, so only the model's own source list (real article URLs) is kept.
@@ -66,10 +72,36 @@ for (const model of models) {
       writeJson(file, full);
       if (!real || needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { console.log(`  · archive: ${e.message}`); } }
       translateNow(full.slug);
-      let gate = evaluateQualityGate(readJson(file, {}));
+      let gate = evaluateQualityGate(readJson(file, {}), { sourceTexts: (parsed.sources || []).map((s) => `${s.title || ''} ${s.publisher || ''}`) });
       if (!gate.passed && gate.improvable) {
         console.log(`  ↻ improving article (${gate.issues.join(', ')})`);
-        gate = evaluateQualityGate(readJson(file, {}));
+        try {
+          const curArt = readJson(file, {});
+          const rFix = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+            body: JSON.stringify({
+              contents: [{ role: 'user', parts: [{ text: `Improve this Arabic news article to fix: ${gate.issues.join(', ')}. Keep ONLY facts already present, 700-1100 words, >=4 "## " headings, >=3 named publisher attributions ("بحسب ...", "وفقاً لـ ..."), clear title (15-120 chars), summary (>=60 chars), 3-5 key_points. Return JSON: {"title":"","summary":"","key_points":[],"body_markdown":""}\n\nCURRENT:\nTITLE: ${curArt.title}\nSUMMARY: ${curArt.summary || curArt.description}\nBODY:\n${curArt.body}` }] }],
+              generationConfig: { responseMimeType: 'application/json' },
+            }),
+            signal: AbortSignal.timeout(120000),
+          });
+          if (rFix.ok) {
+            const jFix = await rFix.json();
+            const fixed = extractJson((jFix.candidates?.[0]?.content?.parts || []).map((p) => p.text || '').join(''));
+            if (fixed?.body_markdown && String(fixed.body_markdown).trim().split(/\s+/).length >= READY_WORDS) {
+              curArt.title = clip(stripHtml(fixed.title || curArt.title), 140);
+              curArt.summary = clip(stripHtml(fixed.summary || curArt.summary || ''), 420);
+              curArt.description = clip(curArt.summary, 220);
+              if (Array.isArray(fixed.key_points) && fixed.key_points.length >= 3) curArt.key_points = fixed.key_points.map((p) => clip(stripHtml(p), 220)).filter(Boolean).slice(0, 5);
+              curArt.body = String(fixed.body_markdown).trim();
+              curArt.updated = new Date().toISOString();
+              writeJson(file, curArt);
+              translateNow(full.slug);
+              gate = evaluateQualityGate(readJson(file, {}));
+            }
+          }
+        } catch (e) { console.log(`  · improvement pass failed: ${e.message}`); }
       }
       if (!gate.passed) {
         discardWeakDraft(full.slug);
@@ -87,6 +119,8 @@ for (const model of models) {
     } catch (e) {
       lastErr = e;
       console.log(`✗ ${model}${grounded ? ' (search)' : ''}: ${e.message}`);
+      if (e.name === 'TimeoutError') busy.add(model);
+      if (busy.has(model)) break;
     }
   }
 }
