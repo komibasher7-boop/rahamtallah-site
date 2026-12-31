@@ -280,5 +280,32 @@
       "fr"
     ],
     "at": "2026-12-31"
+  },
+  "topics/abiy-ahmed/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-31"
+  },
+  "topics/vladimir-putin/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-31"
+  },
+  "topics/mark-zuckerberg/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "at": "2026-12-31"
   }
 }
