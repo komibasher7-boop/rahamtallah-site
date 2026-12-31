@@ -948,8 +948,8 @@ for (const [from, m] of Object.entries(moved)) for (const l of new Set([...CORE,
 }
 // a story that is missing in one of our languages: that address leads to the English or Arabic version instead of a 404
 for (const [dir, list] of [['articles', articles], ['trends', trendArts]]) for (const a of list) for (const l of CORE) {
-  const p = `${dir}/${a.slug}/`, to = ['en', 'ar', 'fr'].map((x) => PFX[x] + p).find(exists);
-  if (to) stub(PFX[l] + p, to);
+  const p = `${dir}/${a.slug}/`, to = ['en', 'fr', 'ar'].map((x) => PFX[x] + p).find(exists);
+  if (to && !stubs.some(([rel]) => rel === PFX[l] + p)) stub(PFX[l] + p, to);   // what data/moved.json says wins
 }
 // /es/, /de/… only hold stories: their bare addresses lead to the English pages
 for (const l of Object.keys(PFX)) if (!CORE.includes(l) && fs.existsSync(path.join(OUT, l))) for (const s of ['', 'news/', 'trends/']) stub(PFX[l] + s, PFX.en + s);
