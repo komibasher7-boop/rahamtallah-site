@@ -55,7 +55,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Santos goalkeeper Diógenes tragically died following a fatal boating accident in Brazil that claimed multiple lives.",
-  "photo_checked": "2026-12-31T16:01:18.357Z",
+  "photo_checked": "2026-12-31T16:37:47.326Z",
   "kind": "story",
   "summary": "توفي حارس مرمى نادي سانتوس البرازيلي ديوجينيس فينيسيوس عن عمر يناهز 25 عاماً، إثر حادث مأساوي تعرض له قارب كان يقله مع عائلته وأصدقائه قبالة سواحل ريو دي جانيرو. وأسفر الحادث عن وفاة ابنه الرضيع، ووالدته، ومربية الطفل، فيما فتحت السلطات تحقيقات موسعة مع مشغل القارب وسط تباين الروايات حول تفاصيل الحادث.",
   "key_points": [
@@ -86,7 +86,9 @@
       "dhash": "c55bab2132343673",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }

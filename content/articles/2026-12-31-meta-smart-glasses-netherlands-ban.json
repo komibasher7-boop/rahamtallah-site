@@ -54,30 +54,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "China sets strict new privacy and compliance requirements for smart glasses and wearable devices, mandating thorough protection for bystanders.",
-  "photo_checked": "2026-12-31T16:00:40.162Z",
+  "photo_checked": "2026-12-31T16:36:55.690Z",
   "photos": [
     {
-      "file": "assets/photos/726e2581b2870f.webp",
-      "wide": "assets/photos/726e2581b2870f-w203c.webp",
+      "file": "assets/photos/bb91465ec0a0a2.webp",
+      "wide": "assets/photos/bb91465ec0a0a2-w9502.webp",
       "name": {
-        "ar": "نظارات ميتا الذكية التي شملها قرار الحظر",
-        "en": "Meta smart glasses subject to the sales ban",
-        "fr": "Lunettes connectées Meta visées par l'interdiction de vente"
+        "ar": "رئيس شركة ميتا، مارك زوكربيرج، مرتدياً النظارات الذكية التي تواجه انتقادات واسعة في أوروبا.",
+        "en": "Meta CEO Mark Zuckerberg wearing smart glasses that are the subject of criticism in Europe.",
+        "fr": "Le patron de Meta, Mark Zuckerberg, avec des lunettes connectées qui sont au cœur des critiques en Europe."
       },
-      "title": "source:726e2581b2870f",
-      "author": "U.S. News Money",
-      "publisher": "U.S. News Money",
-      "license": "© U.S. News Money",
-      "license_url": "https://money.usnews.com/investing/news/articles/2026-12-24/factbox-smart-glasses-face-growing-global-privacy-pushback",
-      "source": "https://money.usnews.com/investing/news/articles/2026-12-24/factbox-smart-glasses-face-growing-global-privacy-pushback",
-      "source_image_url": "https://www.usnews.com/dims4/USNEWS/42b0d3d/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F4d%2F9b06a7eb241a64c5e3ebe0fe17bc74%2Ftag%3Areuters.com%2C2026%3Anewsml_LYNXMPEMBN0Q5%3A22026-12-24T124038Z_2_LYNXMPEMBN0Q5_RTROPTP_3_NETHERLANDS-META-SMART-GLASSES.JPG",
-      "dhash": "a7ad9ee2389acc68",
+      "title": "source:bb91465ec0a0a2",
+      "author": "Radio France Internationale",
+      "publisher": "Radio France Internationale",
+      "license": "© Radio France Internationale",
+      "license_url": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+      "source": "https://www.rfi.fr/fr/europe/20261225-les-pays-bas-interdisent-la-vente-des-lunettes-connect%C3%A9es-de-meta",
+      "source_image_url": "https://s.rfi.fr/media/display/4fd2df46-c725-11f1-9c23-29a2e29ae696/w:1280/p:16x9/2026-10-02T145852Z-783883101-RC21UGAFD1OE-RTRMADP-3-NETHERLANDS-META-SMART-GLASSES.jpg",
+      "source_caption": "Le patron de Meta, Mark Zuckerberg, avec des lunettes connectées qui sont le feu des critiques en Europe. (image d'illustration) © Carlos Barria / REUTERS",
+      "dhash": "38306d78f8dadaf8",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/726e2581b2870f-w203c.webp",
+  "image": "assets/photos/bb91465ec0a0a2-w9502.webp",
   "kind": "story",
   "summary": "أمر القضاء الهولندي بوقف فوري لبيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي وانتهاك خصوصية المارة، فيما تستعد الشركة لتقديم طعن قضائي وسط تدقيق أوروبي ودولي متزايد على الأجهزة القابلة للارتداء.",
   "key_points": [

@@ -55,7 +55,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The U.S. administration implemented a strict ban on prediction market wagers concerning ongoing wars and assassinations, shutting down controversial loopholes in online speculation platforms.",
-  "photo_checked": "2026-12-31T16:28:30.767Z",
+  "photo_checked": "2026-12-31T16:36:44.667Z",
   "image": "assets/photos/0e1e2c91d5507e-wbb5c.webp",
   "kind": "story",
   "summary": "وقع الرئيس الأمريكي دونالد ترامب في نهاية عام 2026 قانوناً يحظر المراهنة على الحروب والاغتيالات والعمليات العسكرية في أسواق التنبؤ، وذلك بعد سلسلة من الفضائح المتعلقة باستغلال معلومات سرية لتحقيق أرباح مالية من نزاعات دولية.",
@@ -86,7 +86,9 @@
       "dhash": "4b6363e7e7e9c9c9",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }

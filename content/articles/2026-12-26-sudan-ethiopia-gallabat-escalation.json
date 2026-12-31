@@ -49,26 +49,32 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "السودان يرفع سقف التصعيد مع إثيوبيا ويصف هجوم منطقة 'القلابات' بأنه 'إعلان حرب'، وسط اتهامات بمشاركة الجيش الإثيوبي في القتال إلى جانب قوات الدعم السريع.",
-  "photo_checked": "2026-12-26T19:01:06.537Z",
+  "photo_checked": "2026-12-31T16:34:15.438Z",
   "photos": [
     {
-      "file": "assets/photos/8912403cedf2eb.webp",
-      "wide": "assets/photos/8912403cedf2eb-wb6df.webp",
+      "file": "assets/photos/c6d86a0dcffbcb.webp",
+      "wide": "assets/photos/c6d86a0dcffbcb-w0356.webp",
       "name": {
-        "en": "Abiy Ahmed",
-        "ar": "آبي أحمد علي",
-        "fr": "Abiy Ahmed"
+        "ar": "مقاتلون على مركبات عسكرية خلال الاشتباكات على الحدود السودانية الإثيوبية",
+        "en": "Fighters on military vehicles during clashes on the Sudan-Ethiopia border",
+        "fr": "Combattants sur des véhicules militaires lors d'affrontements à la frontière entre le Soudan et l'Éthiopie"
       },
-      "id": "Q50365049",
-      "title": "Prime Minister of Ethiopia Abiy Ahmed Ali (cropped).jpg",
-      "author": "Ethiopia Prime Minister's Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_of_Ethiopia_Abiy_Ahmed_Ali_(cropped).jpg",
-      "year": 2025
+      "title": "source:c6d86a0dcffbcb",
+      "author": "thehindu",
+      "publisher": "thehindu",
+      "license": "© thehindu",
+      "license_url": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
+      "source": "https://www.thehindu.com/news/international/ethiopia-rejects-sudans-accusations-of-supporting-rsf-attacks/article71859110.ece",
+      "source_image_url": "https://th-i.thgim.com/public/incoming/6nrn90/article71859131.ece/alternates/LANDSCAPE_1200/AFP_E2ZE364.jpg",
+      "dhash": "6bebb2686a4b7673",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/8912403cedf2eb-wb6df.webp",
+  "image": "assets/photos/c6d86a0dcffbcb-w0356.webp",
   "kind": "story",
   "summary": "تصاعدت التوترات بين السودان وإثيوبيا بعد هجوم من قوات الدعم السريع على منطقة القلابات الحدودية انطلاقاً من الأراضي الإثيوبية بحسب الجيش السوداني، بينما رفضت إثيوبيا الاتهامات، وتحركت الخرطوم نحو مجلس الأمن والمنظمات الإقليمية.",
   "key_points": [

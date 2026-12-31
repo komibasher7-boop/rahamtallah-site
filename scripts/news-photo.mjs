@@ -61,11 +61,15 @@ export const sameShot = (a, b) => {
 
 const picturesOf = (x) => [...(x.photos || []), ...(x.archive ? [x.archive] : [])];
 export const everyStory = () => [...listArticles(), ...(fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(TA_DIR, f), null)).filter(Boolean) : [])];
-const hashes = new Map();
+// kept on disk: file names never change content, so a picture is measured once and not at every start
+const HASHES = path.join(ROOT, '.cache', 'photo-hash.json');
+const hashes = new Map(Object.entries(readJson(HASHES, {})));
+let fresh = 0;
+process.on('exit', () => { if (fresh) try { fs.mkdirSync(path.dirname(HASHES), { recursive: true }); writeJson(HASHES, { ...readJson(HASHES, {}), ...Object.fromEntries([...hashes].filter(([, v]) => v)) }); } catch {} });
 const hashOf = (p) => {
   if (p.dhash) return p.dhash;
   const file = path.join(ROOT, p.file || '');
-  if (!hashes.has(file)) hashes.set(file, p.file && fs.existsSync(file) ? dhash(file) : '');
+  if (!hashes.has(file)) fresh++, hashes.set(file, p.file && fs.existsSync(file) ? dhash(file) : '');
   return hashes.get(file);
 };
 
@@ -202,6 +206,19 @@ async function extraEventSources(article) {
   } catch { return []; }
 }
 
+/** Saves a chosen source picture (whole + 16:9 cut) and returns its record. */
+export function photoRecord(c, out, confirmed = {}) {
+  const rel = `assets/photos/${c.sha}.webp`, win = cropWindow(c.w, c.h, faceBox(out.face_box)), wide = tag(c.sha, win);
+  fs.copyFileSync(c.file, path.join(ROOT, rel));
+  webp(c.file, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
+  return {
+    file: rel, wide, name: { ar: clip(out.caption.ar, 220), en: clip(out.caption.en, 220), fr: clip(out.caption.fr || out.caption.en, 220) },
+    title: `source:${c.sha}`, author: c.publisher, publisher: c.publisher, license: `© ${c.publisher}`, license_url: c.page,
+    source: c.page, source_image_url: c.image, source_caption: c.caption || c.alt || undefined, dhash: c.dhash,
+    source_photo: true, needs_permission: true, verified_by: 'vision+source', ...confirmed,
+  };
+}
+
 /** A verified photo record from the story's sources (or other reliable sources covering the same event), or null. */
 export async function sourcePhoto(article, { stories = everyStory(), look = choose, confirm = confirmPicture, say = console.log, current = [], allowExtraSources = true } = {}) {
   const tmp = fs.mkdtempSync(path.join((fs.mkdirSync(PHOTOS, { recursive: true }), fs.mkdirSync(TMP, { recursive: true }), TMP), 'tmp-'));
@@ -256,15 +273,7 @@ export async function sourcePhoto(article, { stories = everyStory(), look = choo
     }
     const confirmed = { kind: sure.kind, confirmed: new Date().toISOString().slice(0, 10) };
     if (c.keep) return { ...c.keep, dhash: c.dhash, verified_by: c.keep.verified_by || 'vision+review', ...confirmed };
-    const rel = `assets/photos/${c.sha}.webp`, win = cropWindow(c.w, c.h, faceBox(out.face_box)), wide = tag(c.sha, win);
-    fs.copyFileSync(c.file, path.join(ROOT, rel));
-    webp(c.file, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
-    return {
-      file: rel, wide, name: { ar: clip(out.caption.ar, 220), en: clip(out.caption.en, 220), fr: clip(out.caption.fr || out.caption.en, 220) },
-      title: `source:${c.sha}`, author: c.publisher, publisher: c.publisher, license: `© ${c.publisher}`, license_url: c.page,
-      source: c.page, source_image_url: c.image, source_caption: c.caption || c.alt || undefined, dhash: c.dhash,
-      source_photo: true, needs_permission: true, verified_by: 'vision+source', ...confirmed,
-    };
+    return photoRecord(c, out, confirmed);
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 }
 

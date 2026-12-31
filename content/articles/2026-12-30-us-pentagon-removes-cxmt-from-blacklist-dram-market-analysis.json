@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The U.S. Pentagon removed Chinese memory chip manufacturer CXMT from its trade blacklist, a move analysts say could help Apple secure vital DRAM supply for future iPhones amid global chip tensions.",
-  "photo_checked": "2026-12-31T16:01:18.974Z",
+  "photo_checked": "2026-12-31T16:37:43.719Z",
   "image": "assets/photos/d0aa20428ee9ee-w86de.webp",
   "kind": "story",
   "summary": "ألغت وزارة الدفاع الأمريكية تصنيف شركة \"تشانغ شين\" الصينية لشرائح الذاكرة كشركة عسكرية، في خطوة إجرائية تعيد فتح أبواب التعاون مع عمالقة التكنولوجيا الغربيين مثل أبل وسط أزمة شح عالمية في شرائح الذاكرة.",
@@ -82,7 +82,9 @@
       "dhash": "dd3250acc5baf17b",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ]
 }

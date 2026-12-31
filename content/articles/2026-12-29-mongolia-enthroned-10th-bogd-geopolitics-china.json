@@ -50,31 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "منغوليا تنصب طفلاً في الحادية عشرة من عمره زعيماً روحياً جديداً وسط معارضة صينية",
-  "photo_checked": "2026-12-31T16:22:13.343Z",
+  "photo_checked": "2026-12-31T16:39:26.746Z",
   "photos": [
     {
-      "file": "assets/photos/da1d938681df05.webp",
-      "wide": "assets/photos/da1d938681df05-w0356.webp",
+      "file": "assets/photos/b8d6dccf59c181.webp",
+      "wide": "assets/photos/b8d6dccf59c181-waa91.webp",
       "name": {
-        "ar": "طفل في الحادية عشرة من عمره خلال مراسم تنصيبه زعيماً روحياً جديداً في منغوليا.",
-        "en": "An 11-year-old boy is enthroned as the new spiritual leader of Mongolia.",
-        "fr": "Un garçon de 11 ans a été intronisé en tant que nouveau chef spirituel de la Mongolie."
+        "ar": "الطفل البالغ من العمر 11 عاماً خلال مراسم تنصيبه الزعيم الروحي الجديد في منغوليا.",
+        "en": "The 11-year-old boy during his enthronement ceremony as Mongolia's new spiritual leader.",
+        "fr": "Le garçon de 11 ans lors de sa cérémonie d'intronisation en tant que nouveau chef spirituel de la Mongolie."
       },
-      "title": "source:da1d938681df05",
-      "author": "Midi Libre",
-      "publisher": "Midi Libre",
-      "license": "© Midi Libre",
-      "license_url": "https://www.midilibre.fr/2026/12/29/sur-le-trone-a-11-ans-la-mongolie-sacre-son-chef-bouddhiste-choisi-par-le-dalai-lama-un-camouflet-geant-qui-fait-bouillir-pekin-13723869.php",
-      "source": "https://www.midilibre.fr/2026/12/29/sur-le-trone-a-11-ans-la-mongolie-sacre-son-chef-bouddhiste-choisi-par-le-dalai-lama-un-camouflet-geant-qui-fait-bouillir-pekin-13723869.php",
-      "source_image_url": "https://images.midilibre.fr/api/v1/images/view/6b33a573e844ec15d503c1e2/hd/image.png?v=1",
-      "source_caption": "Un garçon de 11 ans a été intronisé ce mardi en tant que nouveau chef spirituel de la Mongolie. AP POOL",
-      "dhash": "1562f2b2b2b2b3e3",
+      "title": "source:b8d6dccf59c181",
+      "author": "El-Balad",
+      "publisher": "El-Balad",
+      "license": "© El-Balad",
+      "license_url": "https://www.el-balad.com/17080805",
+      "source": "https://www.el-balad.com/17080805",
+      "source_image_url": "https://www.el-balad.com/uploads/2026/12/29/mongolia-11-year-old-spiritual-leader-10-6eef308e_1200w.webp",
+      "source_caption": "Mongolia 11-year-old spiritual leader enthroned as 10th Bogd",
+      "dhash": "464a464e4a4e5415",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/da1d938681df05-w0356.webp",
+  "image": "assets/photos/b8d6dccf59c181-waa91.webp",
   "kind": "story",
   "summary": "شهدت العاصمة المنغولية أولان باتور مراسم تنصيب طفل في الحادية عشرة من عمره زعيماً روحياً جديداً للبوذية التبتية في البلاد، في خطوة تحمل رمزية تاريخية ودينية عميقة، وتثير في الوقت نفسه حساسية جيوسياسية بالغة مع الصين التي تتوجس من دور الدالاي لاما في اختيار القيادات الدينية.",
   "key_points": [

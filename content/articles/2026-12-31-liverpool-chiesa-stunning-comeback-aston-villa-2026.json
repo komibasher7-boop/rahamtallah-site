@@ -54,31 +54,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Federico Chiesa delivered a stunning performance, supplying crucial energy and sparking a historic five-goal comeback win for Liverpool against Aston Villa.",
-  "photo_checked": "2026-12-31T16:00:46.672Z",
+  "photo_checked": "2026-12-31T16:37:05.229Z",
   "photos": [
     {
-      "file": "assets/photos/748f36274be399.webp",
-      "wide": "assets/photos/748f36274be399-w9502.webp",
+      "file": "assets/photos/72624609b403d2.webp",
+      "wide": "assets/photos/72624609b403d2-w0da2.webp",
       "name": {
-        "ar": "لاعبو ليفربول يحتفلون خلال مباراتهم ضد أستون فيلا.",
-        "en": "Liverpool players celebrate during their match against Aston Villa.",
-        "fr": "Les joueurs de Liverpool célèbrent leur but lors du match contre Aston Villa."
+        "ar": "فيديريكو كييزا خلال مباراة ليفربول وأستون فيلا",
+        "en": "Federico Chiesa during Liverpool's match against Aston Villa",
+        "fr": "Federico Chiesa lors du match Liverpool contre Aston Villa"
       },
-      "title": "source:748f36274be399",
-      "author": "Sports Illustrated",
-      "publisher": "Sports Illustrated",
-      "license": "© Sports Illustrated",
-      "license_url": "https://www.si.com/soccer/liverpool-player-ratings-vs-aston-villa-reds-epic-comeback-12-30-26",
-      "source": "https://www.si.com/soccer/liverpool-player-ratings-vs-aston-villa-reds-epic-comeback-12-30-26",
-      "source_image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_100,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01mb4gqydbsf7k2ppg39.jpg",
-      "source_caption": "Liverpool scored five against their rivals for top four. | Darren Staples/AFP/Getty Images",
-      "dhash": "51696b6ba6a6a26d",
+      "title": "source:72624609b403d2",
+      "author": "جريدة الدستور",
+      "publisher": "جريدة الدستور",
+      "license": "© جريدة الدستور",
+      "license_url": "https://www.dostor.org/5830459",
+      "source": "https://www.dostor.org/5830459",
+      "source_image_url": "https://cdn.dostor.org/media/img/large/2026/12/31/2026_12_31_0_42_42_60_7443.png",
+      "source_caption": "ليفربول",
+      "dhash": "464b0b0b2a96ae12",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/748f36274be399-w9502.webp",
+  "image": "assets/photos/72624609b403d2-w0da2.webp",
   "kind": "story",
   "summary": "حقق ليفربول فوزاً استثنائياً على أستون فيلا بنتيجة 5-2 في ختام عام 2026، حيث قلب تأخره بهدفين إلى انتصار عريض بفضل تألق البدلاء وعلى رأسهم الإيطالي فيديريكو كييزا، في ليلة حطمت فيها كتيبة المدرب أندوني إيراولا أرقاماً قياسية وصعدت للمركز الرابع في الدوري الإنجليزي.",
   "key_points": [

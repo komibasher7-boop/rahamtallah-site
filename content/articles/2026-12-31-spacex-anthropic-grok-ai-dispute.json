@@ -56,30 +56,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "SpaceX reportedly utilized Anthropic's AI models without authorization to train its Grok system, sparking intense industry debate over data scraping and proprietary AI development.",
-  "photo_checked": "2026-12-31T16:00:49.793Z",
-  "photos": [
-    {
-      "file": "assets/photos/37168d3a0f0613.webp",
-      "wide": "assets/photos/37168d3a0f0613-w9502.webp",
-      "name": {
-        "ar": "أيقونات تطبيقات XChat ومنصة X وروبوت Grok.",
-        "en": "App icons for XChat, X, and the Grok AI.",
-        "fr": "Icônes des applications XChat, X et du chatbot Grok."
-      },
-      "title": "source:37168d3a0f0613",
-      "author": "Engadget",
-      "publisher": "Engadget",
-      "license": "© Engadget",
-      "license_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "source": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
-      "source_image_url": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
-      "dhash": "e0d9d4d4d1fffe7e",
-      "source_photo": true,
-      "needs_permission": true,
-      "verified_by": "vision+source"
-    }
-  ],
-  "image": "assets/photos/37168d3a0f0613-w9502.webp",
+  "photo_checked": "2026-12-31T16:37:06.792Z",
+  "image": "",
   "kind": "story",
   "summary": "كشفت تقارير تقنية عن استخدام مهندسي SpaceX نماذج الذكاء الاصطناعي الخاصة بشركة Anthropic سراً لتدريب نظام Grok، مما أثار نزاعاً حول ممارسات \"التقطير\" غير المصرح بها وملكية البيانات، وسط تداخل معقد في المصالح المالية والحوسبية بين الشركتين.",
   "key_points": [

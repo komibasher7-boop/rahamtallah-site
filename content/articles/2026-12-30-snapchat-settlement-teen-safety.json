@@ -48,7 +48,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Snapchat has agreed to pay $350 million to settle a major lawsuit involving underage social media addiction and child safety concerns.",
-  "photo_checked": "2026-12-31T16:00:53.302Z",
+  "photo_checked": "2026-12-31T16:37:25.300Z",
   "kind": "story",
   "summary": "وافقت شركة سناب المالكة لتطبيق سناب شات على تسوية بقيمة 350 مليون دولار مع ولايات أمريكية لمعالجة اتهامات بإدمان القصر، مع فرض قيود زمنية وتحديثات أمان جديدة.",
   "key_points": [
@@ -58,27 +58,5 @@
     "تأتي هذه الخطوة في أعقاب تسوية ضخمة أقدمت عليها شركة ميتا في وقت سابق من العام."
   ],
   "verified": 5,
-  "image": "assets/photos/9ab99d737595cc-w203c.webp",
-  "photos": [
-    {
-      "file": "assets/photos/9ab99d737595cc.webp",
-      "wide": "assets/photos/9ab99d737595cc-w203c.webp",
-      "name": {
-        "ar": "شعار شركة سناب في بورصة نيويورك.",
-        "en": "Snap Inc. branding displayed at the New York Stock Exchange.",
-        "fr": "La marque Snap Inc. affichée à la Bourse de New York."
-      },
-      "title": "source:9ab99d737595cc",
-      "author": "U.S. News & World Report",
-      "publisher": "U.S. News & World Report",
-      "license": "© U.S. News & World Report",
-      "license_url": "https://www.usnews.com/news/best-states/illinois/articles/2026-12-30/snap-to-pay-states-350-million-and-strengthen-teen-safety-on-snapchat",
-      "source": "https://www.usnews.com/news/best-states/illinois/articles/2026-12-30/snap-to-pay-states-350-million-and-strengthen-teen-safety-on-snapchat",
-      "source_image_url": "https://www.usnews.com/dims4/USNEWS/b2b2c31/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F70%2F4033d99768a00fda130e9fbecb17e5%2F85179c972a5b4c99886ad49876f2a50cSnap_Settlement_88_41.jpg",
-      "dhash": "bcbebfb78dffdbf2",
-      "source_photo": true,
-      "needs_permission": true,
-      "verified_by": "vision+source"
-    }
-  ]
+  "image": ""
 }

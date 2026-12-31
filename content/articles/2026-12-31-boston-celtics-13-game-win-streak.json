@@ -38,7 +38,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
   "topic": "Boston Celtics extend their dominant winning streak to 13 games with a victory over the Chicago Bulls in professional basketball action.",
-  "photo_checked": "2026-12-31T15:50:53.691Z",
+  "photo_checked": "2026-12-31T16:36:44.783Z",
   "photos": [
     {
       "file": "assets/photos/a17a67ded86aa8.webp",
@@ -59,7 +59,9 @@
       "dhash": "664b46173c2c2e24",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "vision+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/a17a67ded86aa8-w9502.webp",
