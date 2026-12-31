@@ -1,0 +1,92 @@
+{
+  "slug": "permis-de-conduire-19c0",
+  "term": "permis de conduire",
+  "date": "2026-12-31T14:15:03.269Z",
+  "updated": "2026-12-31T14:15:03.269Z",
+  "category": "tech",
+  "countries": [
+    "MA",
+    "DZ"
+  ],
+  "why": {
+    "ar": "تسببت مخاوف أمنية في تعليق موقع معالجة رخص القيادة وخدمات حكومية أخرى في فرنسا بشكل مؤقت.",
+    "en": "Security concerns prompted the temporary suspension of the French driver's license processing website and other public online services.",
+    "fr": "Des préoccupations de sécurité ont entraîné la suspension temporaire du site web de traitement des permis de conduire et d'autres services publics en ligne en France."
+  },
+  "summary": {
+    "ar": "أعلنت الإدارة العامة للمالية العامة في فرنسا عن إغلاق موقع الضرائب وخدمات إلكترونية أخرى بشكل احترازي حتى الرابع من يناير، بالتزامن مع تعليق العمل بموقع معالجة رخص القيادة بسبب شبهات تتعلق بعمليات اختراق إلكتروني. تأتي هذه الإجراءات الوقائية استجابة لتوجيهات رئيس الوزراء لتعزيز الأمن السيبراني وحماية البيانات الرسمية من أي هجمات محتملة.",
+    "en": "France's Directorate General of Public Finances announced the precautionary shutdown of the tax portal and other online services until January 4. This follows the temporary suspension of the driver's license processing website in the wake of a suspected cyberattack. These preventative measures comply with guidelines issued by the Prime Minister to safeguard public digital infrastructure and protect official data from potential threats.",
+    "fr": "La Direction générale des Finances publiques en France a annoncé la fermeture préventive du site des impôts et d'autres services en ligne jusqu'au 4 janvier, parallèlement à la suspension du site de traitement des permis de conduire à la suite d'une suspicion de cyberattaque. Ces mesures de précaution répondent aux directives du gouvernement pour sécuriser les infrastructures numériques."
+  },
+  "title": {
+    "ar": "فرنسا تعلق منصة رخص القيادة وخدمات حكومية إلكترونية إثر رصد اختراق سيبراني",
+    "en": "France Suspends Driver's License Portal and Public Websites Over Cyber Intrusion",
+    "fr": "La France suspend le traitement des permis de conduire après une intrusion informatique"
+  },
+  "description": {
+    "ar": "السلطات الفرنسية توقف موقع معالجة رخص القيادة وخدمات الضرائب عبر الإنترنت احترازياً بعد رصد اختراق في منصة وكالة العناوين المؤمنة France Titres دون تسجيل تسريب للبيانات.",
+    "en": "France temporarily suspended its driver's license platform and tax portal following a cyber intrusion into France Titres, acting under strict precautionary security measures.",
+    "fr": "La France a suspendu le site des permis de conduire et ses services fiscaux en ligne après une intrusion sur le système de France Titres, sans fuite de données constatée."
+  },
+  "key_points": {
+    "ar": [
+      "رصد اختراق رقمي في نظام وكالة France Titres المسؤول عن معالجة طلبات رخص القيادة.",
+      "المسؤولون أكدوا عدم تسجيل أي تسريب أو استخراج لبيانات المستخدمين حتى الآن.",
+      "إغلاق احترازي شمل موقع الضرائب وخدمات إلكترونية أخرى حتى مطلع الأسبوع التالي بأمر حكومي.",
+      "القرار جاء تطبيقاً لمبدأ الحيطة الصارم في ظل موجة هجمات إلكترونية غير مسبوقة تشهدها أوروبا."
+    ],
+    "en": [
+      "A digital intrusion was detected in the France Titres system processing driver's license applications.",
+      "Officials stated that no data was exfiltrated during the security incident.",
+      "The tax administration portal and all online tax services were also taken offline through Monday.",
+      "The shutdowns follow a precautionary doctrine ordered by the Prime Minister amid rising cyber threats in Europe."
+    ],
+    "fr": [
+      "Une intrusion a été détectée dans le système de France Titres dédié aux permis de conduire.",
+      "Aucune exfiltration de données personnelles n'a été constatée, selon les déclarations officielles.",
+      "Le portail impots.gouv.fr et les téléservices fiscaux ont été fermés par précaution jusqu'au lundi suivant.",
+      "Cette mise hors ligne applique la doctrine de précaution demandée par le Premier ministre face aux cyberattaques."
+    ]
+  },
+  "body": {
+    "ar": "## تعليق فوري لمنظومة رخص القيادة الرقمية\n\nأعلنت السلطات الفرنسية تعليق العمل بالمنصة الرقمية المخصصة لمعالجة رخص القيادة، عقب رصد اختراق أمني استهدف الأنظمة التابعة لوكالة «فرانس تيتر» (France Titres)، المعروفة سابقاً باسم الوكالة الوطنية للوثائق المؤمنة (ANTS). وجاء هذا الإجراء الاحترازي كخطوة استباقية تهدف إلى احتواء أي تداعيات محتملة للحادث السيبراني وضمان سلامة البنية التحتية الرقمية للدولة.\n\nوفقاً لما نقلته صحيفة «دي إتش لي سبور+» (DH Les Sports+)، أكد المسؤول الفرنسي لوران نونيز في تصريحات تلفزيونية عبر قناة «بي إف إم تي في» وقوع عملية تسلل رقمية إلى النظام المسؤول عن إدارة طلبات رخص القيادة. وأوضح نونيز أن هذا الاختراق لم يسفر عن أي استخراج أو سرقة لبيانات المواطنين، مشدداً على أن القرار الفوري بتعليق الخدمة اتُخذ لمنح الفرق التقنية الوقت الكافي لإجراء الفحوصات والتحقيقات اللازمة والتأكد من سد أي ثغرات محتملة.\n\nوشدد المسؤول ذاته على رفض التشكيك في قوة تدابير الأمان الفرنسية، نافياً بشدة أن تكون المنظومات الرقمية هشة أو مليئة بالثغرات، بل أشار إلى أن البلاد والقارة الأوروبية ككل تواجهان في الوقت الراهن موجة هجمات سيبرانية غير مسبوقة في تاريخهما.\n\n## إغلاق احترازي يطال بوابات الضرائب\n\nلم يتوقف الإجراء الأمني عند بوابة رخص القيادة؛ إذ امتدت تداعيات التحذير الأمني إلى منصات حكومية رئيسية أخرى. وبحسب ما أوردته شبكة «فرانس إنفو» (franceinfo)، أغلقت الإدارة العامة للمالية العامة (DGFiP) الموقع الرسمي للضرائب «impots.gouv.fr» وجميع الخدمات التابعة له عبر الإنترنت بشكل وقائي حتى صباح يوم الاثنين التالي.\n\nوأوضحت الإدارة المالية أن هذا القرار يستجيب بشكل مباشر لـ«عقيدة الحيطة والحذر» الصارمة التي وجه بها رئيس الوزراء، والتي تقضي بحظر الوصول فوراً وقطع الاتصال عن الأنظمة بمجرد ظهور أدنى شك في وجود نشاط غير معتاد أو تهديد أمني. ويهدف هذا الإجراء واسع النطاق إلى منع استغلال أي ثغرة عابرة قد تربط بين مختلف المنصات الرسمية للدولة.\n\nوتعكس هذه الإجراءات الحازمة المخاوف المتزايدة لدى باريس من العمليات الهجومية التي تستهدف البنية الرقمية. وأشار لوران نونيز إلى أن ما تشهده الساحة ينقسم بين أعمال تخريبية، وجرائم سيبرانية تقودها عصابات منظمة، أو محاولات تدخل وتجسس تقف خلفها جهات أجنبية تسعى لسرقة البيانات أو شل المرافق العامة، مستشهداً في هذا السياق بواقعة سابقة استهدفت أنظمة التبريد في المتاجر الكبرى ونسبتها الحكومة إلى إيران.\n\n## مسار المعاملات وبدائل المواطنين اليومية\n\nيأتي هذا التوقف في وقت تعتمد فيه الإجراءات الإدارية الفرنسية بشكل شبه كلي على الخدمات الرقمية. ووفقاً لتقرير صادر عن شبكة «سود راديو» (Sud Radio)، فإن بوابة «permisdeconduire.ants.gouv.fr» التابعة لوكالة «فرانس تيتر» تعد الشريان الوحيد لإصدار الرخص الجديدة بعد النجاح في الاختبارات، وتجديد الوثائق المنتهية، وتغيير البيانات الشخصية، فضلاً عن إجراءات استبدال الرخص الأجنبية، والتي يتم معظمها دون رسوم.\n\nوأشارت الشبكة الإذاعية إلى أن المواطنين يمرون عادة عبر نظام التحقق الوطني الموحد «فرانس كونيكت» (FranceConnect)، الذي يربط بين حسابات الضرائب ومنظومة التأمين الصحي ورخص القيادة، وهو ما يفسر حساسية أي اختراق قد يمس أياً من هذه البوابات المتشابكة. كما بينت أن المواطنين الذين لا يستطيعون التعامل مع المعاملات الإلكترونية أو يواجهون صعوبات يتاح لهم عادة اللجوء إلى «النقاط الرقمية» المزودة بحواسيب وأجهزة مسح ضوئي في المحافظات والمراكز الإدارية المحلية ومقرات «فرانس سيرفيسز».\n\n## خلفيات تحديث الوثائق والخطوات المقبلة\n\nترتبط المنصة المعطلة أيضاً بورشة تحديث واسعة النطاق لاستبدال الرخص الكلاسيكية القديمة المكونة من ثلاث طيات وردية بالنموذج البلاستيكي الأوروبي الحديث، وهو تحول يمتد سريانه الإلزامي حتى موعد نهائي حُدد في التاسع عشر من يناير من عام 2033، وفق ما أوضحته مصادر إعلامية متخصصة.\n\nورغم الضغوط الإدارية التي قد يتسبب فيها التوقف المؤقت لمئات الآلاف من طلبات المعاملات اليومية، تصر السلطات الفرنسية على أولوية السلامة الرقمية وحماية البيانات السيادية على استمرار الخدمات دون تدقيق كامل. ومن المنتظر أن تعلن الفرق المتخصصة عن نتائج التحقيقات التقنية وموعد إعادة فتح المنصات الحكومية فور استكمال تدابير العزل الأمني والتأكد من خلو النظام من أي برمجيات خبيثة أو بقايا للاختراق، وسط ترقب واسع من مستخدمي الخدمات العمومية في الداخل والخارج.",
+    "en": "## Swift Suspension of Driver's License Services\n\nFrench authorities temporarily shut down the official online platform dedicated to processing driver's licenses following a cybersecurity intrusion into the agency France Titres, formerly known as the National Agency for Secure Titles (ANTS). The precautionary suspension was implemented to prevent any potential damage while technical experts investigate the scope of the incident.\n\nSpeaking on BFMTV, French senior official Laurent Nuñez confirmed the breach into the infrastructure handling driver's license applications, as reported by DH Les Sports+. Nuñez made clear that despite the unauthorized intrusion, investigators found no evidence of data exfiltration. However, officials immediately took the service offline to carry out all necessary verifications and security reviews.\n\nNuñez dismissed claims that the country's digital defenses were vulnerable, firmly rejecting the notion that French systems were inadequate. He stressed that France and the wider European continent are currently confronting an unprecedented wave of cyberattacks. According to him, these threats encompass malicious vandalism, organized cybercrime, and state-sponsored foreign interference designed to conduct espionage, steal sensitive information, or sabotage public operations—recalling an earlier cyber incident affecting supermarket refrigeration systems that authorities attributed to Iran.\n\n## Precautionary Outages Extended to Tax Portals\n\nThe cybersecurity response quickly extended beyond the driver's license platform. According to franceinfo, the French General Directorate of Public Finances (DGFiP) also took down the official tax website, impots.gouv.fr, along with all associated online public services. The agency confirmed that the tax system would remain closed preventively until Monday morning.\n\nThe DGFiP explained that the shutdown conformed strictly to the precautionary doctrine instructed by the Prime Minister. Under this approach, administrators are directed to block system access at the slightest hint of danger or unauthorized activity to isolate critical government networks and protect user credentials.\n\n## Impact on Public Administrative Procedures\n\nThe suspension directly affects essential citizen services that have become largely paperless. As detailed by Sud Radio, the official France Titres portal handles virtually all administrative driving procedures, including initial applications following practical driving tests, the exchange of foreign driving licenses, name changes, and the ongoing transition from the older pink tri-fold paper license to the credit-card format.\n\nThe radio station noted that the portal heavily integrates with FranceConnect, a single-sign-on service connecting tax records, health insurance accounts, and identity databases, highlighting the systemic importance of shielding these intertwined networks. While users awaiting urgent title issuance must wait for system restoration, authorities continue to deploy localized digital points equipped with computers and scanners across prefectures, sub-prefectures, and France Services centers to assist users with physical procedures.\n\nTechnical investigations remain ongoing to confirm the exact nature of the intrusion into the driver's license servers. The government is expected to maintain its cautious stance until digital security audits confirm that public databases remain uncompromised.",
+    "fr": "## Suspension immédiate du traitement des permis de conduire\n\nLes autorités françaises ont suspendu temporairement le site internet dédié au traitement des demandes de permis de conduire après la détection d'une intrusion informatique visant l'opérateur France Titres, anciennement connu sous le nom d'Agence nationale des titres sécurisés (ANTS). Cette mise hors ligne préventive a été mise en œuvre afin de permettre aux équipes techniques de procéder aux analyses indispensables.\n\nInvité sur BFMTV, le haut fonctionnaire Laurent Nuñez a confirmé cette intrusion ciblant spécifiquement le système de gestion des permis de conduire, ainsi que l'a rapporté DH Les Sports+. Il a précisé que cet incident n'avait donné lieu à aucune exfiltration de données personnelles. Toutefois, l'administration a immédiatement pris la décision d'interrompre l'accès à la plateforme par mesure de prudence, le temps de sécuriser intégralement l'infrastructure.\n\nLaurent Nuñez a vivement rejeté l'idée que les défenses numériques du pays puissent constituer des passoires, affirmant que la France et l'Europe font face à une vague inédite d'attaques informatiques. Il a expliqué que ces offensives regroupent des actes de cybercriminalité, des malveillances isolées ou des ingérences étrangères à visée d'espionnage et de sabotage, évoquant notamment le piratage d'installations frigorifiques de supermarchés survenu en octobre et attribué à l'Iran par le gouvernement.\n\n## Les téléservices fiscaux également coupés par précaution\n\nLa réponse sécuritaire s'est rapidement étendue à d'autres pans cruciaux de l'administration numérique. Selon les informations de franceinfo, la Direction générale des Finances publiques (DGFiP) a fermé jeudi matin le site officiel impots.gouv.fr ainsi que l'ensemble de ses téléservices, une coupure programmée pour durer jusqu'au lundi suivant.\n\nLa DGFiP a souligné que cette mise à l'arrêt obéit à la doctrine de précaution formellement exigée par le Premier ministre. Cette directive impose aux services de l'État de bloquer immédiatement les systèmes informatiques dès qu'un doute survient, prévenant ainsi toute propagation d'éventuelles failles entre les différentes plateformes interconnectées de l'État.\n\n## Répercussions sur les démarches des usagers\n\nCette interruption perturbe des démarches administratives quotidiennes devenues presque exclusivement dématérialisées. Comme le rappelle Sud Radio, le portail permisdeconduire.ants.gouv.fr géré par France Titres centralise l'ensemble des démarches : première délivrance après examen, échange d'un titre étranger, déclaration d'erreur ou encore remplacement progressif du permis cartonné rose, valable jusqu'au 19 janvier 2033.\n\nLe média rappelle également que l'accès à ces démarches s'effectue couramment via FranceConnect, passerelle d'authentification commune reliant les impôts, l'Assurance maladie et d'autres services publics, ce qui justifie la vigilance extrême des autorités. Pour pallier la fermeture temporaire de la plateforme, les usagers conservent en temps normal la possibilité de solliciter les points numériques déployés dans les préfectures, sous-préfectures et maisons France Services.\n\nLes équipes de sécurité numérique poursuivent leurs vérifications pour s'assurer de l'intégrité globale du système avant une réouverture annoncée des services en ligne."
+  },
+  "sources": [
+    {
+      "title": "permis de conduire",
+      "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html",
+      "publisher": "franceinfo.fr",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "Téléphone au volant : la préfète des Deux-Sèvres n’est « pas persuadée » de l’efficacité de la suspension du permis pendant quinze jours",
+      "url": "https://www.lanouvellerepublique.fr/deux-sevres/telephone-au-volant-la-prefete-des-deux-sevres-n-est-pas-persuadee-de-l-efficacite-de-la-suspension-du-permis-pendant-quinze-jours-1798725690",
+      "publisher": "La Nouvelle République",
+      "date": "2026-12-31"
+    },
+    {
+      "title": "ANTS permis de conduire : toutes les démarches en ligne, délais, coûts et pièges à éviter",
+      "url": "https://www.sudradio.fr/on-parle-auto/ants-permis-de-conduire-demarches",
+      "publisher": "Sud Radio",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "Permis de conduire rose : à quelle date faudra-t-il le remplacer ?",
+      "url": "https://www.boursorama.com/budget/actualites/permis-de-conduire-rose-a-quelle-date-faudra-t-il-le-remplacer-c27d08e7318810e1702222bd8a1b2ed4",
+      "publisher": "Boursorama",
+      "date": "2026-12-30"
+    },
+    {
+      "title": "Cyberattaques - France: le site de traitement des permis de conduire suspendu en raison d'une cyberattaque",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/12/31/cyberattaques-france-le-site-de-traitement-des-permis-de-conduire-suspendu-en-raison-dune-cyberattaque-WNDJRSXFA5HRBAJLGG2WWELMFA/",
+      "publisher": "DH Les Sports+",
+      "date": "2026-12-31"
+    }
+  ],
+  "image": "",
+  "news": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/info-radio-france-cyberattaques-le-site-des-impots-suspendu-a-titre-preventif-jusqu-au-4-janvier_8351087.html",
+  "photo_checked": "2026-12-31T14:15:26.894Z",
+  "photo_tries": 1
+}
