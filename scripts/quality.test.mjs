@@ -1,3 +1,6 @@
+import { isSiteArt, isOldUpload, sameShot, photoIssues } from './news-photo.mjs';
+import { isCentral } from './photos.mjs';
+import crypto from 'node:crypto';
 // node --test scripts/quality.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -10,8 +13,7 @@ import {
   autoPublishGate,
   setAutoPublish,
   holdArticle,
-  sourceCopyCheck,
-} from './quality.mjs';
+  sourceCopyCheck, publishIssues, freshnessIssues } from './quality.mjs';
 import { today } from './lib.mjs';
 
 function makeArabicBody(wordsCount = 520, seed = 'الحوسبة السحابية') {
@@ -55,8 +57,15 @@ function makeTranslations(trDir, slug, wordsCount = 420) {
   }));
 }
 
+let shot = 0;
+const picture = () => {
+  const n = ++shot;
+  return { file: `assets/photos/test-${n}.webp`, wide: `assets/photos/test-${n}-w.webp`, title: `source:test-${n}`, source_image_url: `https://example.org/${n}.jpg`, verified_by: 'vision+source', dhash: hash16(n), name: { ar: 'صورة' } };
+};
+const hash16 = (n) => crypto.createHash('sha256').update(`shot-${n}`).digest('hex').slice(0, 16);
 function makeArticle(slug, overrides = {}) {
   const d = today();
+  const photo = picture();
   return {
     slug,
     date: d,
@@ -71,11 +80,13 @@ function makeArticle(slug, overrides = {}) {
       { title: 'Source Two', publisher: 'The Verge', url: 'https://theverge.com/tech/2', date: d },
       { title: 'Source Three', publisher: 'Bloomberg', url: 'https://bloomberg.com/tech/3', date: d },
     ],
+    photos: [photo],
+    image: photo.wide,
     ...overrides,
   };
 }
 
-test('mandatory quality gate approves strong original article, logs & sends Telegram notice', async () => {
+test('mandatory quality gate approves a strong original article, logs it and sends nothing to the chat', async () => {
   const root = fs.mkdtempSync(path.join(os.tmpdir(), 'qg-'));
   const trDir = path.join(root, 'tr');
   const gateFile = path.join(root, 'quality.json');
@@ -115,10 +126,8 @@ test('mandatory quality gate approves strong original article, logs & sends Tele
     assert.equal(res.evaluation.score, 100);
     const g = JSON.parse(fs.readFileSync(gateFile, 'utf8'));
     assert.equal(g.approved[`articles/${slug}/`].by, 'auto-gate');
-    assert.equal(sent.length, 1);
-    assert.match(sent[0].text, new RegExp(`https://rahamtallah.com/articles/${slug}/`));
-    assert.match(sent[0].text, /\/site hold/);
-    assert.match(sent[0].text, /\/site autopublish off/);
+    assert.equal(sent.length, 0);
+    assert.equal(JSON.parse(fs.readFileSync(logFile, 'utf8')).at(-1).text, undefined);
   } finally {
     process.env = prevEnv;
     srv.close();
@@ -180,22 +189,15 @@ test('quality gate blocks copied source text, duplicates, AdSense violations, an
     assert.equal(holdRes.held, true);
     assert.equal(JSON.parse(fs.readFileSync(gateFile, 'utf8')).held[`articles/${slugCap}/`], 'owner-undo');
 
-    // 6. deferNotify queues live-verified notification (no premature 404 link before GitHub Pages deploys)
+    // 6. the log keeps a trace only: nothing to deliver to the chat
     const gateFile2 = path.join(root, 'quality2.json');
     const logFile2 = path.join(root, 'auto-publish-log2.json');
     fs.writeFileSync(gateFile2, JSON.stringify({ gate: 'approved', autoPublish: { enabled: true, maxPerDay: 5 }, approved: {}, held: {} }));
-    const slugDef = `${today()}-deferred-live-notice`;
+    const slugDef = `${today()}-silent-publication`;
     makeTranslations(trDir, slugDef);
-    const resDef = await autoPublishGate(makeArticle(slugDef, { body: makeArabicBody(520, 'الحوسبة الكمية') }), {
-      existing: [], gateFile: gateFile2, logFile: logFile2, translationsDir: trDir, deferNotify: true,
-    });
+    const resDef = await autoPublishGate(makeArticle(slugDef, { body: makeArabicBody(520, 'الحوسبة الكمية') }), { existing: [], gateFile: gateFile2, logFile: logFile2, translationsDir: trDir });
     assert.equal(resDef.status, 'published');
-    assert.equal(resDef.notification.sent, false);
-    assert.equal(resDef.notification.waitLive, true);
-    const savedLog = JSON.parse(fs.readFileSync(logFile2, 'utf8'));
-    assert.equal(savedLog.length, 1);
-    assert.equal(savedLog[0].waitLive, true);
-    assert.equal(savedLog[0].sent, false);
+    assert.equal(JSON.parse(fs.readFileSync(logFile2, 'utf8'))[0].text, undefined);
 
     // 7. Unlimited daily publishing when maxPerDay === 0 (quality gate remains strict)
     const gateFileUnl = path.join(root, 'quality-unl.json');
@@ -206,7 +208,7 @@ test('quality gate blocks copied source text, duplicates, AdSense violations, an
     const slugUnl = `${today()}-thirteenth-strong-story`;
     makeTranslations(trDir, slugUnl);
     const resUnl = await autoPublishGate(makeArticle(slugUnl, { body: makeArabicBody(520, 'الطاقة المتجددة') }), {
-      existing: [], gateFile: gateFileUnl, logFile: logFileUnl, translationsDir: trDir, deferNotify: true,
+      existing: [], gateFile: gateFileUnl, logFile: logFileUnl, translationsDir: trDir,
     });
     assert.equal(resUnl.status, 'published');
   } finally {
@@ -214,4 +216,29 @@ test('quality gate blocks copied source text, duplicates, AdSense violations, an
     else process.env.NO_TELEGRAM_SEND = prevNoTg;
     fs.rmSync(root, { recursive: true, force: true });
   }
+});
+
+test('a story is not published with an unverified or already used picture, or with old news', () => {
+  const art = makeArticle('pictures');
+  assert.deepEqual(publishIssues(art, { stories: [] }), []);
+  assert.deepEqual(photoIssues({ ...art, photos: [], image: '' }, []), ['no-verified-photo']);
+  assert.deepEqual(photoIssues({ ...art, photos: [{ ...art.photos[0], verified_by: undefined }] }, []), ['no-verified-photo']);
+  assert.deepEqual(photoIssues(art, [{ slug: 'other', photos: art.photos }]), ['duplicate-photo:other']);
+  const old = new Date(Date.now() - 12 * 864e5).toISOString().slice(0, 10);
+  assert.deepEqual(freshnessIssues({ sources: art.sources.map((s) => ({ ...s, date: old })) }), ['stale-news']);
+  assert.deepEqual(freshnessIssues({ sources: art.sources.map(({ date, ...s }) => s) }), ['stale-news']);
+  // Mixed fresh + old (>5 days) sources must also be rejected as stale news
+  assert.deepEqual(freshnessIssues({ sources: [art.sources[0], art.sources[1], { ...art.sources[2], date: old }] }), ['stale-news']);
+});
+
+test('logos, old uploads and re-cuts of one shot are refused', () => {
+  assert.ok(isSiteArt('/wp-content/uploads/site-logo.png'));
+  assert.ok(isSiteArt('/img/default-share.jpg'));
+  assert.ok(!isSiteArt('/wp-content/uploads/2026/12/portrait-of-a-cameraman.jpg'));
+  assert.ok(isOldUpload('https://x.org/wp-content/uploads/2026/10/office.jpg', '2026-12-31'));
+  assert.ok(!isOldUpload('https://x.org/wp-content/uploads/2026/12/a.jpg', '2026-12-31'));
+  assert.ok(sameShot('00ff00ff00ff00ff', '00ff00ff00ff00fe'));
+  assert.ok(!sameShot('00ff00ff00ff00ff', 'ff00ff00ff00ff00'));
+  assert.ok(!isCentral({ title: 'Cameraman killed in Gedaref strike', summary: 'A drone hit a hotel.' }, { en: 'Ed Miliband' }));
+  assert.ok(isCentral({ title: 'Miliband announces sanctions' }, { en: 'Ed Miliband' }));
 });

@@ -12,6 +12,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, isReady, isWithdrawn, publishersOf, NOISE_TREND_RE, findDuplicateArticle, today, safeUrl } from './lib.mjs';
 import { entries, twins } from './similar.mjs';
+import { photoIssues } from './news-photo.mjs';
 
 export const GATE = path.join(DATA, 'quality.json');
 export const AUTO_LOG = path.join(DATA, 'auto-publish-log.json');
@@ -120,6 +121,15 @@ export function issuesOf(x, { translationsDir = TR } = {}) {
   return out;
 }
 
+/** Only today's news goes out: the newest source is at most 48 h old, at least two are from the last 3 days, and none is old. */
+export function freshnessIssues(x, now = Date.now()) {
+  const ages = (x?.sources || []).map((s) => (now - new Date(s?.date || NaN)) / 864e5).filter((n) => Number.isFinite(n));
+  return ages.some((n) => n <= 2) && ages.filter((n) => n <= 3).length >= 2 && !ages.some((n) => n > 5) ? [] : ['stale-news'];
+}
+
+/** The last checks before a story goes online by itself: fresh news, and a verified picture used nowhere else. */
+export const publishIssues = (x, { stories } = {}) => [...freshnessIssues(x), ...photoIssues(x, stories)];
+
 /**
  * Mandatory quality gate before automatic publishing:
  * 1. Originality (no copy from source texts)
@@ -200,24 +210,6 @@ const g0 = readGate();
 /** The address of a story may be offered to search engines. */
 export const isOpen = (id, x) => g0.gate !== 'approved' || (Boolean(g0.approved[id]) && !issuesOf(x).length);
 
-export function formatAutoPublishTelegram(entry) {
-  const m = entry.metrics || {};
-  return [
-    `✅ تم نشر مقال جديد تلقائياً على rahamtallah.com`,
-    `📰 ${entry.title}`,
-    `🔗 ${entry.url}`,
-    ``,
-    `📋 نتيجة بوابة الجودة (${entry.score}/100):`,
-    `• الأصالة: سليم (نسبة تطابق المصادر ${(m.sourceOverlapMax || 0) * 100}%، لا تكرار مع الموقع)`,
-    `• المصادر: ${m.publishers || 3} مصادر مستقلة موثوقة (${m.named || 3} استشهادات صريحة)`,
-    `• القيمة واللغة: ${m.words || 0} كلمة، ${m.headings || 3} محاور، AR + EN + FR، متوافق مع AdSense`,
-    ``,
-    `⚙️ للتحكم السريع:`,
-    `• سحب المقال لمسودة: /site hold ${entry.id}`,
-    `• إيقاف النشر التلقائي: /site autopublish off`,
-  ].join('\n');
-}
-
 export async function sendTelegramNotice(text) {
   if (process.env.NO_TELEGRAM_SEND === '1') return false;
   let token = process.env.TELEGRAM_BOT_TOKEN || process.env.MONITOR_TELEGRAM_TOKEN || '';
@@ -254,7 +246,6 @@ export async function autoPublishGate(article, {
   logFile = AUTO_LOG,
   translationsDir = TR,
   siteUrl = '',
-  deferNotify = false,
 } = {}) {
   const g = readGate(gateFile);
   g.approved ||= {};
@@ -262,6 +253,10 @@ export async function autoPublishGate(article, {
   const id = `articles/${article.slug}/`;
   const evalRes = evaluateQualityGate(article, { sourceTexts, existing, translationsDir });
   const day = today();
+  if (!g.approved[id]) {
+    const last = publishIssues(article, { stories: existing || undefined });
+    if (last.length) Object.assign(evalRes, { passed: false, improvable: false, issues: [...evalRes.issues, ...last], score: Math.max(0, evalRes.score - 15 * last.length) });
+  }
 
   if (!evalRes.passed) {
     delete g.approved[id];
@@ -294,6 +289,7 @@ export async function autoPublishGate(article, {
   const cfg = config();
   const base = (siteUrl || (cfg.domain ? `https://${cfg.domain}` : cfg.baseUrl || 'https://rahamtallah.com')).replace(/\/$/, '');
   const url = `${base}/${id}`;
+  // the owner asked for no message about published articles: the log keeps the trace, nothing is sent
   const entry = {
     id: `${Date.now()}-${crypto.randomBytes(2).toString('hex')}`,
     articleId: id,
@@ -303,17 +299,12 @@ export async function autoPublishGate(article, {
     at: new Date().toISOString(),
     score: evalRes.score,
     metrics: evalRes.metrics,
-    sent: false,
-    ...(deferNotify ? { waitLive: true } : {}),
   };
-  entry.text = formatAutoPublishTelegram({ ...entry, id });
   if (!alreadyApproved) {
-    entry.sent = deferNotify ? false : await sendTelegramNotice(entry.text);
     const logs = readJson(logFile, []);
-    const next = [...(Array.isArray(logs) ? logs : []).filter((x) => x.articleId !== id), entry].slice(-50);
-    writeJson(logFile, next);
+    writeJson(logFile, [...(Array.isArray(logs) ? logs : []).filter((x) => x.articleId !== id), entry].slice(-50));
   }
-  return { status: 'published', id, url, evaluation: evalRes, notification: entry };
+  return { status: 'published', id, url, evaluation: evalRes, entry };
 }
 
 export function setAutoPublish(enabled, gateFile = GATE) {

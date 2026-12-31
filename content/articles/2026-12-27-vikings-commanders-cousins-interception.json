@@ -43,63 +43,30 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Minnesota Vikings quarterback Kirk Cousins faced heavy criticism and boos from fans after a costly late interception ruined his team's shot to clinch an NFL playoff berth.",
-  "photo_checked": "2026-12-27T07:39:19.436Z",
+  "photo_checked": "2026-12-31T16:12:22.911Z",
   "photos": [
     {
-      "file": "assets/photos/3cf8eb86199839.webp",
-      "wide": "assets/photos/3cf8eb86199839-w9502.webp",
+      "file": "assets/photos/318f9321e9e3f3.webp",
+      "wide": "assets/photos/318f9321e9e3f3-w49f6.webp",
       "name": {
-        "en": "Kirk Cousins",
-        "ar": "كيرك كوزينز",
-        "fr": "Kirk Cousins"
+        "ar": "كيرك كوزينز كوارترباك مينيسوتا فايكنغز في مؤتمر صحفي بعد الخسارة أمام واشنطن كوماندرز.",
+        "en": "Minnesota Vikings quarterback Kirk Cousins speaks during a post-game press conference following the loss to the Washington Commanders.",
+        "fr": "Le quarterback des Minnesota Vikings, Kirk Cousins, lors d'une conférence de presse après la défaite contre les Washington Commanders."
       },
-      "id": "Q431248",
-      "title": "Cousins 2022.jpg",
-      "author": "All-Pro Reels",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Cousins_2022.jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/499243adfb1e34.webp",
-      "wide": "assets/photos/499243adfb1e34-w9502.webp",
-      "name": {
-        "en": "Jayden Daniels",
-        "ar": "جيدن دانيلز",
-        "fr": "Jayden Daniels"
-      },
-      "id": "Q66825384",
-      "title": "2026 Commanders vs Bengals - Jayden Daniel Post-Game Interview.jpg",
-      "author": "All-Pro Reels",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:2026_Commanders_vs_Bengals_-_Jayden_Daniel_Post-Game_Interview.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/763f847da0ba97.webp",
-      "wide": "assets/photos/763f847da0ba97-w9502.webp",
-      "name": {
-        "en": "Justin Jefferson",
-        "ar": "جاستن جيفرسون",
-        "fr": "Justin Jefferson"
-      },
-      "id": "Q69807017",
-      "title": "Jefferson 2022.jpg",
-      "author": "All-Pro Reels",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jefferson_2022.jpg",
-      "year": 2022,
-      "team": {
-        "en": "Minnesota Vikings",
-        "ar": "منيسوتا فايكنغز",
-        "fr": "Vikings du Minnesota"
-      }
+      "title": "source:318f9321e9e3f3",
+      "author": "KSTP",
+      "publisher": "KSTP",
+      "license": "© KSTP",
+      "license_url": "https://kstp.com/minnesota-sports/kirk-cousins-takes-responsibility-after-vikings-frustrating-loss-to-washington/",
+      "source": "https://kstp.com/minnesota-sports/kirk-cousins-takes-responsibility-after-vikings-frustrating-loss-to-washington/",
+      "source_image_url": "https://kstp.com/wp-content/uploads/2026/12/AP26361176195585-Cropped.jpg",
+      "dhash": "d646475b530d4d1f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/3cf8eb86199839-w9502.webp",
+  "image": "assets/photos/318f9321e9e3f3-w49f6.webp",
   "kind": "story",
   "summary": "فرط فريق مينيسوتا فايكنغز في فرصة حسم بطاقة التأهل للأدوار الإقصائية للبرنامج العام لدوري كرة القدم الأمريكية (NFL) بعد خسارته على ملعبه أمام واشنطن كوماندرز بنتيجة 17-10. وتلقى الفريق هجوماً ضارياً وصافرات استهجان من جماهيره بسبب تعثر هجومي متكرر وخطأ قاتل من المخضرم كيرك كوزينز في اللحظات الأخيرة.",
   "key_points": [

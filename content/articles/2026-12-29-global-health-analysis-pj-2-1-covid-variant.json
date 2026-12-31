@@ -49,7 +49,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Global health concerns rise as the new PJ 2.1 COVID-19 variant is identified across 21 countries on three continents",
-  "photo_checked": "2026-12-29T10:02:32.077Z",
+  "photo_checked": "2026-12-31T16:06:56.853Z",
   "kind": "story",
   "summary": "تحليل شامل لانتشار المتحور الجديد PJ.2.1 المعروف بـ 'بيريجوف' المنحدر من سلالة أوميكرون، والذي رصد في أكثر من 30 دولة. يسلط التقرير الضوء على الخصائص الجينية الفريدة للمتحور، وموقف منظمة الصحة العالمية، والتحديات الصحية المتوقعة مع تزايد حركة السفر العالمية.",
   "key_points": [
@@ -60,21 +60,5 @@
     "تحذيرات من تداخل أعراض المتحور مع الإنفلونزا الموسمية، مما يتطلب تعزيز الرقابة الجينية في المطارات والمراكز الصحية."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/6b7f45c01716e2.webp",
-    "wide": "assets/photos/6b7f45c01716e2-w2f06.webp",
-    "name": {
-      "ar": "المقر الرئيسي لمنظمة الصحة العالمية في جنيف، سويسرا.",
-      "en": "World Health Organization headquarters in Geneva, Switzerland.",
-      "fr": "Siège de l'Organisation mondiale de la Santé à Genève, en Suisse."
-    },
-    "title": "World Health Organisation headquarters, Geneva, north and west sides 2007.jpg",
-    "author": "Yann Forget",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:World_Health_Organisation_headquarters,_Geneva,_north_and_west_sides_2007.jpg",
-    "year": 2007
-  },
-  "image": "assets/photos/6b7f45c01716e2-w2f06.webp"
+  "image": ""
 }

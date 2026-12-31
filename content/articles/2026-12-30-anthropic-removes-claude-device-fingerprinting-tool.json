@@ -55,7 +55,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Anthropic removes the device fingerprinting and screening tool from its Claude desktop and mobile applications following widespread user privacy backlash and security concerns.",
-  "photo_checked": "2026-12-30T00:22:08.863Z",
+  "photo_checked": "2026-12-31T16:08:48.400Z",
   "kind": "story",
   "summary": "سحبت شركة أنثروبيك أداة برمجية غير مصرح بها كانت تجمع بيانات أجهزة مستخدمي تطبيق كلود، مؤكدة أنها كانت جزءاً من اختبار لمنع الاحتيال استمر بين 15 و27 ديسمبر 2026، وسط موجة غضب واسعة من المدافعين عن الخصوصية.",
   "key_points": [
@@ -65,22 +65,27 @@
     "قدم المهندس أدي أوسماني اعتذاراً علنياً نيابة عن الشركة، معترفاً بنقص الشفافية ووعوداً بتشديد مراجعة التحديثات المستقبلية."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/ba6c234f1a944c.webp",
-    "wide": "assets/photos/ba6c234f1a944c-wc5dd.webp",
-    "name": {
-      "ar": "صورة أرشيفية لمركز بيانات وتقنيات الذكاء الاصطناعي",
-      "en": "20230625 09 11 50-Greenshot crop",
-      "fr": "Photo d’archives d’un centre de données et de calcul IA"
-    },
-    "title": "20230625 09 11 50-Greenshot crop.png",
-    "author": "Software: Nomic, Inc. Screenshot: PantheraLeo1359531 😺 ( talk )",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:20230625_09_11_50-Greenshot_crop.png",
-    "year": 2023
-  },
-  "image": "assets/photos/ba6c234f1a944c-wc5dd.webp"
+  "image": "assets/photos/95cecd9879d935-wcf2f.webp",
+  "photos": [
+    {
+      "file": "assets/photos/95cecd9879d935.webp",
+      "wide": "assets/photos/95cecd9879d935-wcf2f.webp",
+      "name": {
+        "ar": "تطبيق كلود على جهاز محمول.",
+        "en": "The Claude app on a mobile device.",
+        "fr": "L'application Claude sur un appareil mobile."
+      },
+      "title": "source:95cecd9879d935",
+      "author": "Engadget",
+      "publisher": "Engadget",
+      "license": "© Engadget",
+      "license_url": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "source": "https://www.engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps/",
+      "source_image_url": "https://www.engadget.com/img/gallery/anthropic-removes-device-fingerprinting-code-from-claude-apps-following-public-backlash/l-intro-1798562369.jpg",
+      "dhash": "c8cf9d9c9d9c3031",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
+    }
+  ]
 }

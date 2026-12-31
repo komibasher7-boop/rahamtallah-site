@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "أوكرانيا تدخل نادي الصواريخ الباليستية بإنتاج محلي وتستهدف العمق الروسي لأول مرة",
-  "photo_checked": "2026-12-27T19:57:11.745Z",
+  "photo_checked": "2026-12-31T16:22:55.898Z",
   "kind": "story",
   "summary": "نجاح أوكرانيا في إدخال صواريخ بالستية محلية الصنع إلى الخدمة واستهداف العمق الروسي يمثل تحولاً جوهرياً في الحرب، حيث تسعى كييف لتجاوز القيود الغربية المفروضة على الأسلحة بعيدة المدى وتقليل اعتمادها العسكري الكلي على الحلفاء.",
   "key_points": [
@@ -61,21 +61,28 @@
     "التحول نحو الإنتاج المحلي يهدف لتجاوز الشروط الأمريكية المقيدة لاستخدام صواريخ 'أتاكمز' (ATACMS) داخل الأراضي الروسية."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/ad3c56f1535f25.webp",
-    "wide": "assets/photos/ad3c56f1535f25-wd236.webp",
-    "name": {
-      "ar": "هجوم بطائرة مسيرة على مبنى الكيملمان في موسكو",
-      "en": "A drone attack on the Kremlin building in Moscow",
-      "fr": "Une attaque de drone sur le bâtiment du Kremlin à Moscou"
-    },
-    "title": "2023 Kremlin drone attack.png",
-    "author": "CCTV camera",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:2023_Kremlin_drone_attack.png",
-    "year": 2023
-  },
-  "image": "assets/photos/ad3c56f1535f25-wd236.webp"
+  "image": "assets/photos/0dd1a915c70318-w9502.webp",
+  "photos": [
+    {
+      "file": "assets/photos/0dd1a915c70318.webp",
+      "wide": "assets/photos/0dd1a915c70318-w9502.webp",
+      "name": {
+        "ar": "جنود من لواء الصواريخ التاسع عشر الأوكراني يجهزون صاروخ 'إف بي 5' (فلامينغو) المجنح محلي الصنع لضربة في العمق الروسي.",
+        "en": "Officers of Ukraine's 19th Missile Brigade prepare a Ukrainian-made FP-5 Flamingo long-range cruise missile for a strike.",
+        "fr": "Des officiers de la 19e brigade de missiles ukrainienne préparent un missile de croisière longue portée FP-5 Flamingo de fabrication ukrainienne pour une frappe."
+      },
+      "title": "source:0dd1a915c70318",
+      "author": "Newsday",
+      "publisher": "Newsday",
+      "license": "© Newsday",
+      "license_url": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+      "source": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+      "source_image_url": "https://cdn.newsday.com/ace/c:N2NiMjM5MmEtZTI4NC00:ODUxZjlmZDgtYWFjNS00/landscape/1280",
+      "source_caption": "Officers of Ukraine's 19th Missile Brigade, known as \"Saint Barbara\", prepare a Ukrainian-made FP-5 Flamingo long-range cruise missile for a strike on Russia, at an undisclosed location in Ukraine, late Saturday, Dec. 26, 2026. Credit: AP/Efrem Lukatsky",
+      "dhash": "1b0507071e1e1f1f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
+    }
+  ]
 }

@@ -55,7 +55,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Global concerns mount as researchers and security agencies analyze the strategic transition timelines and emerging vulnerabilities regarding post-quantum cryptography standards.",
-  "photo_checked": "2026-12-31T14:24:50.361Z",
+  "photo_checked": "2026-12-31T15:59:31.542Z",
   "kind": "story",
   "summary": "تتصاعد التحذيرات الدولية وتحديداً الأمريكية بشأن الحاجة الملحة لتسريع الانتقال إلى معايير التشفير ما بعد الكمي وسط اكتشافات رياضية جديدة مرتبطة بتقنيات الذكاء الاصطناعي وتأثيرها على الخوارزميات التقليدية.",
   "key_points": [
@@ -64,22 +64,5 @@
     "تباين المواقف الدولية، حيث أكد المركز الوطني للأمن السيبراني في المملكة المتحدة أن التحديثات الأمريكية لم تغيّر تقييمه وجدوله الزمني."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/ffa620a88e2536.webp",
-    "wide": "assets/photos/ffa620a88e2536-w9502.webp",
-    "name": {
-      "ar": "معرض للأمن السيبراني وأنظمة القيادة الفضائية بالولايات المتحدة.",
-      "en": "Cyber expo and space command systems exhibition in the United States.",
-      "fr": "Exposition sur la cybersécurité et les systèmes de commandement spatial."
-    },
-    "title": "Vandenberg Hosts Space Systems Command Cyber Expo 2026 (9703092).jpg",
-    "author": "U.S. Space Force photo by Tech. Sgt. Draeke Layman",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Vandenberg_Hosts_Space_Systems_Command_Cyber_Expo_2026_(9703092).jpg",
-    "year": 2026
-  },
-  "image": "assets/photos/ffa620a88e2536-w9502.webp"
+  "image": ""
 }

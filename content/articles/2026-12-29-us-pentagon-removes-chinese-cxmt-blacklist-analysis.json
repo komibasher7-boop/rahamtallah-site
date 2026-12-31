@@ -45,42 +45,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The U.S. Pentagon removes Chinese memory chip giant CXMT from its trade blacklist to allow increased DRAM flow to federal contractors",
-  "photo_checked": "2026-12-29T10:05:24.188Z",
+  "photo_checked": "2026-12-31T16:22:12.749Z",
   "photos": [
     {
-      "file": "assets/photos/fa8de18600aced.webp",
-      "wide": "assets/photos/fa8de18600aced-w9785.webp",
+      "file": "assets/photos/004e42fbfecb2b.webp",
+      "wide": "assets/photos/004e42fbfecb2b-w0356.webp",
       "name": {
-        "en": "Pete Hegseth",
-        "ar": "بت هغسث",
-        "fr": "Pete Hegseth"
+        "ar": "شريحة ذاكرة من إنتاج شركة \"تشانغ شين\" (CXMT).",
+        "en": "A CXMT memory chip.",
+        "fr": "Une puce mémoire produite par CXMT."
       },
-      "id": "Q7172014",
-      "title": "Pete Hegseth Official Portrait (cropped).jpg",
-      "author": "U.S. Department of Defense",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Pete_Hegseth_Official_Portrait_(cropped).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/807318be94613e.webp",
-      "wide": "assets/photos/807318be94613e-w9502.webp",
-      "name": {
-        "en": "Howard Lutnick",
-        "ar": "هوارد لوتنيك",
-        "fr": "Howard Lutnick"
-      },
-      "id": "Q16194176",
-      "title": "Howard Lutnick 2025.jpg",
-      "author": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
-      "year": 2025
+      "title": "source:004e42fbfecb2b",
+      "author": "Notebookcheck",
+      "publisher": "Notebookcheck",
+      "license": "© Notebookcheck",
+      "license_url": "https://www.notebookcheck.biz/Le-plus-grand-fabricant-chinois-de-memoire-vive-est-retire-de-la-liste-noire-de-l-armee-americaine-mais-une-interdiction-gouvernementale-reste-a-venir.1490848.0.html",
+      "source": "https://www.notebookcheck.biz/Le-plus-grand-fabricant-chinois-de-memoire-vive-est-retire-de-la-liste-noire-de-l-armee-americaine-mais-une-interdiction-gouvernementale-reste-a-venir.1490848.0.html",
+      "source_image_url": "https://www.notebookcheck.biz/fileadmin/Notebooks/News/_nc5/cxmt-header-4x3-1200x900.jpg",
+      "source_caption": "CXMT est le plus grand fabricant chinois de DRAM.",
+      "dhash": "0731060007fe1fc4",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/fa8de18600aced-w9785.webp",
+  "image": "assets/photos/004e42fbfecb2b-w0356.webp",
   "kind": "story",
   "summary": "في تحول استراتيجي لافت، قرر البنتاغون رفع شركة CXMT الصينية لرقائق الذاكرة من القائمة السوداء للشركات المرتبطة بالجيش. القرار الذي استند إلى ثغرات قانونية، يمنح شركة آبل ضوءاً أخضر لتنويع سلاسل إمدادها ومواجهة النقص العالمي في الرقائق.",
   "key_points": [

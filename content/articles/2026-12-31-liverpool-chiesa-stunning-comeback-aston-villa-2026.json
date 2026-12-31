@@ -54,63 +54,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Federico Chiesa delivered a stunning performance, supplying crucial energy and sparking a historic five-goal comeback win for Liverpool against Aston Villa.",
-  "photo_checked": "2026-12-31T10:40:40.974Z",
+  "photo_checked": "2026-12-31T16:00:46.672Z",
   "photos": [
     {
-      "file": "assets/photos/062fb63d7a75b3.webp",
-      "wide": "assets/photos/062fb63d7a75b3-w9502.webp",
+      "file": "assets/photos/748f36274be399.webp",
+      "wide": "assets/photos/748f36274be399-w9502.webp",
       "name": {
-        "en": "Federico Chiesa",
-        "ar": "فيديريكو كييزا",
-        "fr": "Federico Chiesa"
+        "ar": "لاعبو ليفربول يحتفلون خلال مباراتهم ضد أستون فيلا.",
+        "en": "Liverpool players celebrate during their match against Aston Villa.",
+        "fr": "Les joueurs de Liverpool célèbrent leur but lors du match contre Aston Villa."
       },
-      "id": "Q26704703",
-      "title": "Federico Chiesa 06042025 (1).jpg",
-      "author": "Timmy96",
-      "license": "CC0",
-      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "source": "https://commons.wikimedia.org/wiki/File:Federico_Chiesa_06042025_(1).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/528580da0d90d0.webp",
-      "wide": "assets/photos/528580da0d90d0-wdda2.webp",
-      "name": {
-        "en": "Andoni Iraola",
-        "ar": "أندوني إيراولا",
-        "fr": "Andoni Iraola"
-      },
-      "id": "Q317216",
-      "title": "Andoni Iraola Liverpool FC 20261103 (3).JPG",
-      "author": "User:Zafer",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Andoni_Iraola_Liverpool_FC_20261103_(3).JPG",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/3a8c3c399ed64f.webp",
-      "wide": "assets/photos/3a8c3c399ed64f-wbb8c.webp",
-      "name": {
-        "en": "Cody Gakpo",
-        "ar": "كودي خاكبو",
-        "fr": "Cody Gakpo"
-      },
-      "id": "Q28801927",
-      "title": "Cody Gakpo Liverpool FC 20261103 (1) (cropped).JPG",
-      "author": "User:Zafer",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Cody_Gakpo_Liverpool_FC_20261103_(1)_(cropped).JPG",
-      "year": 2026,
-      "team": {
-        "en": "Liverpool F.C.",
-        "ar": "نادي ليفربول",
-        "fr": "Liverpool FC"
-      }
+      "title": "source:748f36274be399",
+      "author": "Sports Illustrated",
+      "publisher": "Sports Illustrated",
+      "license": "© Sports Illustrated",
+      "license_url": "https://www.si.com/soccer/liverpool-player-ratings-vs-aston-villa-reds-epic-comeback-12-30-26",
+      "source": "https://www.si.com/soccer/liverpool-player-ratings-vs-aston-villa-reds-epic-comeback-12-30-26",
+      "source_image_url": "https://images2.minutemediacdn.com/image/upload/c_crop,x_0,y_100,w_1024,h_576/c_fill,w_1440,ar_1440:810,f_auto,q_auto,g_auto/images/voltaxMediaLibrary/mmsport/si/01mb4gqydbsf7k2ppg39.jpg",
+      "source_caption": "Liverpool scored five against their rivals for top four. | Darren Staples/AFP/Getty Images",
+      "dhash": "51696b6ba6a6a26d",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/062fb63d7a75b3-w9502.webp",
+  "image": "assets/photos/748f36274be399-w9502.webp",
   "kind": "story",
   "summary": "حقق ليفربول فوزاً استثنائياً على أستون فيلا بنتيجة 5-2 في ختام عام 2026، حيث قلب تأخره بهدفين إلى انتصار عريض بفضل تألق البدلاء وعلى رأسهم الإيطالي فيديريكو كييزا، في ليلة حطمت فيها كتيبة المدرب أندوني إيراولا أرقاماً قياسية وصعدت للمركز الرابع في الدوري الإنجليزي.",
   "key_points": [

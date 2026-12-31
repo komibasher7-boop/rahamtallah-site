@@ -50,26 +50,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "بي واي دي تضغط على تسلا وتطلق تقنية القيادة المساعدة مجاناً مدى الحياة",
-  "photo_checked": "2026-12-29T13:27:30.151Z",
+  "photo_checked": "2026-12-31T16:22:15.689Z",
   "photos": [
     {
-      "file": "assets/photos/4187a273cdb88c.webp",
-      "wide": "assets/photos/4187a273cdb88c-we73a.webp",
+      "file": "assets/photos/7e421659a34db4.webp",
+      "wide": "assets/photos/7e421659a34db4-w9502.webp",
       "name": {
-        "en": "Wang Chuanfu",
-        "ar": "وانغ تشوانفو",
-        "fr": "Wang Chuanfu"
+        "ar": "لقطة شاشة من فيديو لشركة بي واي دي تظهر سيارة مجهزة بنظام 'عين الإله ج' تستخدم ميزة القيادة المساعدة في التنقل بمدينة مزدحمة ليلاً.",
+        "en": "A screenshot from a BYD video shows a vehicle equipped with the vision-only God's Eye C system using urban navigation assisted driving on a narrow city street at night.",
+        "fr": "Une capture d'écran d'une vidéo BYD montre un véhicule équipé du système 'God's Eye C' utilisant la conduite assistée en milieu urbain."
       },
-      "id": "Q716030",
-      "title": "Wang Chuanfu IAA 2023 1X7A0154.jpg",
-      "author": "Alexander-93",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Wang_Chuanfu_IAA_2023_1X7A0154.jpg",
-      "year": 2023
+      "title": "source:7e421659a34db4",
+      "author": "CnEVPost",
+      "publisher": "CnEVPost",
+      "license": "© CnEVPost",
+      "license_url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
+      "source": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
+      "source_image_url": "https://cnevpost.com/wp-content/uploads/2026/12/2026122712314451.jpg",
+      "source_caption": "A screenshot from a BYD video shows a vehicle equipped with the vision-only God's Eye C system using urban navigation assisted driving on a narrow city street at night. Credit: BYD",
+      "dhash": "b8a8b6dece461e3c",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/4187a273cdb88c-we73a.webp",
+  "image": "assets/photos/7e421659a34db4-w9502.webp",
   "kind": "story",
   "summary": "في خطوة استراتيجية جريئة، أعلنت شركة 'بي واي دي' عن إطلاق تقنية القيادة المساعدة في المدن مجاناً مدى الحياة لنحو 3 ملايين مستخدم في الصين، مما يضع ضغوطاً هائلة على تسلا والمنافسين المحليين الذين يتقاضون مبالغ باهظة مقابل هذه الميزات، وينقل حرب أسعار السيارات الكهربائية من العتاد إلى البرمجيات.",
   "key_points": [

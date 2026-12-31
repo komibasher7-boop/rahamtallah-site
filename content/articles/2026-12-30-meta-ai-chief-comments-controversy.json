@@ -55,42 +55,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Meta’s chief AI officer sparked widespread controversy after leaked comments revealed he called humans 'stupid' and predicted a post-AI future where human labor is obsolete.",
-  "photo_checked": "2026-12-30T06:36:45.688Z",
+  "photo_checked": "2026-12-31T16:01:45.060Z",
   "photos": [
     {
-      "file": "assets/photos/cbf7b755c62a8f.webp",
-      "wide": "assets/photos/cbf7b755c62a8f-wd108.webp",
+      "file": "assets/photos/345230ef2399ca.webp",
+      "wide": "assets/photos/345230ef2399ca-wa498.webp",
       "name": {
-        "en": "Alexandr Wang",
-        "ar": "ألكسندر وانج",
-        "fr": "Alexandr Wang"
+        "ar": "ألكسندر وانغ، مسؤول الذكاء الاصطناعي في شركة ميتا.",
+        "en": "Alexandr Wang, Meta's Chief AI Officer.",
+        "fr": "Alexandr Wang, responsable de l'IA chez Meta."
       },
-      "id": "Q112629173",
-      "title": "Alexandr Wang, Chief A.I. Officer, Meta.jpg",
-      "author": "Meta Platforms, Inc.",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Alexandr_Wang,_Chief_A.I._Officer,_Meta.jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/3401721ea48b86.webp",
-      "wide": "assets/photos/3401721ea48b86-w9502.webp",
-      "name": {
-        "en": "Mark Zuckerberg",
-        "ar": "مارك زوكربيرغ",
-        "fr": "Mark Zuckerberg"
-      },
-      "id": "Q36215",
-      "title": "Mark Zuckerberg (2025) (cropped) (b).jpg",
-      "author": "Jeff Sainlar; Social Producer and Editor, Meta",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped)_(b).jpg",
-      "year": 2025
+      "title": "source:345230ef2399ca",
+      "author": "TechCrunch",
+      "publisher": "TechCrunch",
+      "license": "© TechCrunch",
+      "license_url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source_image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Alexandr-Wang.jpg?w=1024",
+      "source_caption": "Image Credits: Ludovic Marin/AFP / Getty Images",
+      "dhash": "376162aa2b0dcccc",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/cbf7b755c62a8f-wd108.webp",
+  "image": "assets/photos/345230ef2399ca-wa498.webp",
   "kind": "story",
   "summary": "أثارت تصريحات مسربة لألكسندر وانغ، مسؤول الذكاء الاصطناعي في شركة ميتا، جدلاً واسعاً بعد وصفه للبشر بالغباء وتوقعه استبدال العمالة البشرية بالذكاء الاصطناعي. وفي حين اعتذر وانغ عن لغته مؤكداً إخراج تصريحاته عن سياقها، تباينت هذه الرؤية مع الخطاب العلني لمارك زوكربيرغ الذي يروج للذكاء الاصطناعي كأداة تمكين للعمال.",
   "key_points": [

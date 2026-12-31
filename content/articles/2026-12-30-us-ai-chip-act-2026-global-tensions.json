@@ -55,42 +55,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "قانون شرائح الذكاء الاصطناعي الأمريكي الجديد يثير توترات تجارية واسعة مع الصين وأوروبا",
-  "photo_checked": "2026-12-30T08:37:27.961Z",
+  "photo_checked": "2026-12-31T16:01:41.532Z",
   "photos": [
     {
-      "file": "assets/photos/a19833d177eb19.webp",
-      "wide": "assets/photos/a19833d177eb19-w5780.webp",
+      "file": "assets/photos/372f49fb5c8b86.webp",
+      "wide": "assets/photos/372f49fb5c8b86-w0356.webp",
       "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
+        "ar": "الرئيس التنفيذي لشركة إنفيديا جنسن هوانغ يقدم حواسيب جديدة.",
+        "en": "Nvidia CEO Jensen Huang presents new computers as he gives a keynote address.",
+        "fr": "Le PDG de Nvidia, Jensen Huang, présente de nouveaux ordinateurs lors d'une allocution."
       },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 10.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_10.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/e1fc3b789c02b3.webp",
-      "wide": "assets/photos/e1fc3b789c02b3-wbdb7.webp",
-      "name": {
-        "en": "Jensen Huang",
-        "ar": "جنسن هوانغ",
-        "fr": "Jensen Huang"
-      },
-      "id": "Q305177",
-      "title": "Jensen huang stanford 2026-04-30 037.jpg",
-      "author": "Anders Eidesvik",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_037.jpg",
-      "year": 2026
+      "title": "source:372f49fb5c8b86",
+      "author": "BBC",
+      "publisher": "BBC",
+      "license": "© BBC",
+      "license_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+      "source": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+      "source_image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "source_caption": "Image caption, The legislation comes after Nvidia's Jensen Huang admitted having an affair with a suspected Chinese spy.",
+      "dhash": "86e59e366e6e6e4c",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/a19833d177eb19-w5780.webp",
+  "image": "assets/photos/372f49fb5c8b86-w0356.webp",
   "kind": "story",
   "summary": "دخلت الحرب التكنولوجية بين واشنطن وبكين مرحلة غير مسبوقة مع إقرار الكونغرس لقانون 'تحديث رقابة الصادرات' الذي يفرض تتبعاً دقيقاً للرقائق المتقدمة ويغلق ثغرات الوصول السحابي، وسط معارضة شديدة من الاتحاد الأوروبي الذي يرى في القوانين الجديدة تعدياً على سيادته الاقتصادية.",
   "key_points": [

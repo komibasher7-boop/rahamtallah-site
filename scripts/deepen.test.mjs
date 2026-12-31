@@ -41,8 +41,10 @@ test('writing starts with the strong models, light work with the light ones', ()
 test('silence is reported once, with reasons, and not while stories go online', async () => {
   const d = fs.mkdtempSync(path.join(os.tmpdir(), 'nl-')), file = path.join(d, 'r.json'), logFile = path.join(d, 'l.json'), now = Date.parse('2026-12-31T10:00:00Z'), sent = [];
   const o = { file, logFile, send: async (t) => { sent.push(t); return false; }, now, articles: [{ published: '2026-12-30T19:54:38Z' }] };
-  const t = [{ topic: 'Oracle deal', status: 'refused', reason: 'article too short (383 words, needs 450)' }];
-  assert.equal((await recordRound(t, o)).told, true); assert.match(sent[0], /14 ساعة[\s\S]*Oracle deal[\s\S]*383 كلمة من 450/);
+  const quality = [{ topic: 'Oracle deal', status: 'refused', reason: 'article too short (383 words, needs 450)' }];
+  assert.equal((await recordRound(quality, { ...o, file: path.join(d, 'q.json') })).told, false);   // a refused story is not a fault
+  const t = [{ topic: 'Oracle deal', status: 'refused', reason: 'gemini: HTTP 429 quota' }];
+  assert.equal((await recordRound(t, o)).told, true); assert.match(sent[0], /14 ساعة/); assert.doesNotMatch(sent[0], /Oracle/);
   assert.equal((await recordRound(t, { ...o, now: now + 3 * 3600e3 })).told, false);
   assert.equal(JSON.parse(fs.readFileSync(logFile)).length, 1); assert.equal(JSON.parse(fs.readFileSync(file)).runs.length, 2);
   assert.equal((await recordRound(t, { ...o, file: path.join(d, 'x.json'), articles: [{ published: '2026-12-31T06:00:00Z' }] })).told, false);

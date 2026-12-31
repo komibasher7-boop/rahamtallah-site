@@ -254,7 +254,7 @@ async function reviewQueue(state) {
       const myappsGit = path.join(os.homedir(), 'MyApps', '.git');
       if (fs.existsSync(myappsGit)) {
         try {
-          await runAutoPrune({ root: ROOT, notify: true, pushSite: true });
+          await runAutoPrune({ root: ROOT, notify: false, pushSite: true });
         } catch (e) {
           await tell(`⚠️ تعذّر النسخ الاحتياطي أو الحذف التلقائي لـ ${plan.deleted.length} صفحة ضعيفة (لم يُحذف شيء): ${String(e.message).slice(0, 180)}`, 'alert');
         }
@@ -356,10 +356,14 @@ export function reportText({ problems, stats, done = [], pending = [], gsc = nul
   if (gsc) L.push('', gsc.error ? `Search Console: تعذّر الاتصال (${gsc.error})` : `Search Console، عيّنة ${gsc.checked}: ${Object.entries(gsc.states).map(([k, n]) => `${k} ${n}`).join('، ')}`);
   return L.join('\n').slice(0, 3800);
 }
+/** Faults that stop the site or its publication; everything else stays in the report, unsent. */
+const BLOCKING = ['site-down', 'down', 'stale', 'sitemap-drop', 'robots', 'noindex', 'repair-failed'];
+// only these reach the chat by themselves; 'daily' and 'info' are kept for /site check
+const PUSHED = ['alert', 'answer'];
 async function tell(text, kind) {
   const box = read(OUTBOX, []), m = { id: `${Date.now()}-${newId()}`, at: now(), kind, text, sent: false };
   const token = env('TELEGRAM_BOT_TOKEN'), chat = env('TELEGRAM_CHAT_ID');
-  if (token && chat) try { m.sent = (await fetch(`${env('TELEGRAM_API', 'https://api.telegram.org')}/bot${token}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }), signal: AbortSignal.timeout(20000) })).ok; } catch { /* the phone delivers it */ }
+  if (token && chat && PUSHED.includes(kind)) try { m.sent = (await fetch(`${env('TELEGRAM_API', 'https://api.telegram.org')}/bot${token}/sendMessage`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }), signal: AbortSignal.timeout(20000) })).ok; } catch { /* the phone delivers it */ }
   save(OUTBOX, [...box, m].slice(-30));
 }
 
@@ -410,11 +414,17 @@ async function main() {
   const gsc = daily ? await searchConsole(r.sitemap) : null;
   const kinds = [...new Set(r.problems.map((p) => p.k))].sort(), solved = (state.kinds || []).filter((k) => !kinds.includes(k));
   const pending = state.pending || [], fresh = pending.filter((p) => !p.told);
-  const text = reportText({ ...r, done, pending, gsc, solved });
+  const text = reportText({ ...r, done, pending: pending.filter((p) => p.type !== 'publish-stories'), gsc, solved });
+  // what needs the owner: a new blocking fault or a decision to take (never an article to read)
+  const faults = kinds.filter((k) => BLOCKING.includes(k) && !(state.kinds || []).includes(k));
+  const asks = fresh.filter((p) => p.type !== 'publish-stories');
+  const alert = [...(faults.length ? [`⚠️ ${HOST}: ${faults.map((k) => NAMES[k] || k).join('، ')}. للتفاصيل: /site check`] : []),
+    ...asks.map((p) => `🔐 ${HOST}: ${p.why}\nللموافقة: /site approve ${p.id}`)].join('\n');
   console.log(text);
   if (!has('--fix') && !has('--save')) return;
   const news = kinds.some((k) => !(state.kinds || []).includes(k)) || solved.length || done.length || fresh.length;
-  if (news || daily) await tell(text, daily && !news ? 'daily' : 'alert');
+  if (alert) await tell(alert, 'alert');
+  if (news || daily) await tell(text, daily ? 'daily' : 'info');
   for (const p of pending) p.told = true;
   if (daily) state.dailyDay = now().slice(0, 10);
   // the version to come back to: only a visit without any problem makes it

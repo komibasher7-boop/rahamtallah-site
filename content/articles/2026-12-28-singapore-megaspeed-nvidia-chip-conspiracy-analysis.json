@@ -50,26 +50,30 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "سنغافورة تتهم شركة «ميجاسبيد» بالتآمر لنقل 576 خادماً ببرقاقات إنفيديا المتطورة رغم القيود",
-  "photo_checked": "2026-12-28T15:15:34.349Z",
+  "photo_checked": "2026-12-31T16:22:43.198Z",
   "photos": [
     {
-      "file": "assets/photos/1cb0ad88aea0bd.webp",
-      "wide": "assets/photos/1cb0ad88aea0bd-w616e.webp",
+      "file": "assets/photos/718bba53e4b836.webp",
+      "wide": "assets/photos/718bba53e4b836-w36f0.webp",
       "name": {
-        "en": "Jensen Huang",
-        "ar": "جنسن هوانغ",
-        "fr": "Jensen Huang"
+        "ar": "شعار شركة «ميجاسبيد إنترناشونال» (Megaspeed International) في مكتبها بسنغافورة.",
+        "en": "Corporate signage for Megaspeed International at their office in Singapore.",
+        "fr": "Panneau d'entreprise de Megaspeed International dans ses bureaux à Singapour."
       },
-      "id": "Q305177",
-      "title": "Jensen huang stanford 2026-04-30 034.jpg",
-      "author": "Anders Eidesvik",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_034.jpg",
-      "year": 2026
+      "title": "source:718bba53e4b836",
+      "author": "فولو آي سي تي",
+      "publisher": "فولو آي سي تي",
+      "license": "© فولو آي سي تي",
+      "license_url": "https://followict.news/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d8%aa%d8%aa%d9%87%d9%85-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%b1%d8%b3%d9%85%d9%8a%d9%8b%d8%a7-%d8%a8%d8%aa%d9%87%d8%b1/",
+      "source": "https://followict.news/%d8%b3%d9%86%d8%ba%d8%a7%d9%81%d9%88%d8%b1%d8%a9-%d8%aa%d8%aa%d9%87%d9%85-%d9%85%d9%8a%d8%ac%d8%a7%d8%b3%d8%a8%d9%8a%d8%af-%d8%b1%d8%b3%d9%85%d9%8a%d9%8b%d8%a7-%d8%a8%d8%aa%d9%87%d8%b1/",
+      "source_image_url": "https://followict.news/wp-content/uploads/2026/12/images-2026-12-21T102035.944.jpeg",
+      "dhash": "1d8d9c0e0e1e1f1f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/1cb0ad88aea0bd-w616e.webp",
+  "image": "assets/photos/718bba53e4b836-w36f0.webp",
   "kind": "story",
   "summary": "تواجه شركة «ميجاسبيد إنترناشونال» اتهامات جنائية في سنغافورة بالتآمر لنقل خوادم متطورة تحتوي على رقاقات «إنفيديا» بقيمة 162 مليون دولار، في قضية تسلط الضوء على شبكات الالتفاف على القيود التقنية الدولية.",
   "key_points": [

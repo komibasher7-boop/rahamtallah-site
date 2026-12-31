@@ -40,58 +40,31 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "International diplomatic tensions and airspace restrictions rise following recent US military strikes and naval repositioning near Cuba",
-  "photo_checked": "2026-12-29T16:53:18.009Z",
+  "photo_checked": "2026-12-31T16:09:07.895Z",
   "photos": [
     {
-      "file": "assets/photos/e929fc9efd196c.webp",
-      "wide": "assets/photos/e929fc9efd196c-wbdb7.webp",
+      "file": "assets/photos/402b272e6bcd2c.webp",
+      "wide": "assets/photos/402b272e6bcd2c-w9502.webp",
       "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
+        "ar": "دمار في مبنى بمجمع للصناعات العسكرية جراء الضربات الأمريكية على كوبا",
+        "en": "Damage to a building in a military industrial complex as a result of US strikes on Cuba",
+        "fr": "Dommages causés à un bâtiment d'un complexe militaro-industriel à la suite des frappes américaines sur Cuba"
       },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 09.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_09.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/5a5b2b56055c4a.webp",
-      "wide": "assets/photos/5a5b2b56055c4a-w9502.webp",
-      "name": {
-        "en": "Marco Rubio",
-        "ar": "ماركو روبيو",
-        "fr": "Marco Rubio"
-      },
-      "id": "Q324546",
-      "title": "Marco Rubio meets with Republic of Korea Foreign Minister Cho Hyun at the Department of State in Washington, D.C., July 31, 2025.jpg",
-      "author": "U.S. Department of State",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Marco_Rubio_meets_with_Republic_of_Korea_Foreign_Minister_Cho_Hyun_at_the_Department_of_State_in_Washington,_D.C.,_July_31,_2025.jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/fa892a66905764.webp",
-      "wide": "assets/photos/fa892a66905764-w051e.webp",
-      "name": {
-        "en": "Miguel Díaz-Canel",
-        "ar": "ميغيل دياز كانيل",
-        "fr": "Miguel Díaz-Canel"
-      },
-      "id": "Q1932603",
-      "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
-      "author": "El divo de placetas",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
-      "year": 2025
+      "title": "source:402b272e6bcd2c",
+      "author": "الجزيرة نت",
+      "publisher": "الجزيرة نت",
+      "license": "© الجزيرة نت",
+      "license_url": "https://www.aljazeera.net/news/2026/12/29/%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d8%a8%d8%b1%d8%b1-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85-%d8%b9%d9%84%d9%89",
+      "source": "https://www.aljazeera.net/news/2026/12/29/%d8%a3%d8%b9%d8%b6%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d9%83%d9%88%d9%86%d8%ba%d8%b1%d8%b3-%d8%b1%d9%88%d8%a8%d9%8a%d9%88-%d8%a8%d8%b1%d8%b1-%d8%a7%d9%84%d9%87%d8%ac%d9%88%d9%85-%d8%b9%d9%84%d9%89",
+      "source_image_url": "https://www.aljazeera.net/wp-content/uploads/2026/12/CUBA-1-1798521739.jpg?resize=1920%2C1440",
+      "source_caption": "دمار في مبنى بمجمع للصناعات العسكرية جراء الضربات الأمريكية على كوبا (رويترز)",
+      "dhash": "616b6a6c6e6c5ebb",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/e929fc9efd196c-wbdb7.webp",
+  "image": "assets/photos/402b272e6bcd2c-w9502.webp",
   "kind": "story",
   "summary": "تصاعدت التوترات الدولية والإقليمية عقب تنفيذ مقاتلات أمريكية ضربات جوية استهدفت منشآت في مرفأ العاصمة الكوبية هافانا. وتأتي هذه التطورات في ظل خناق اقتصادي شديد تعانيه كوبا، وانقسام حاد داخل الكونغرس الأمريكي حول مبررات ضربة استباقية غاب عنها التهديد الوشيك، إلى جانب شبهات استغلال أسرار الأمن القومي في أسواق المراهنات الإلكترونية.",
   "key_points": [

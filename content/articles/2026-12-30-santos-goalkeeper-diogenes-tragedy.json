@@ -55,7 +55,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Santos goalkeeper Diógenes tragically died following a fatal boating accident in Brazil that claimed multiple lives.",
-  "photo_checked": "2026-12-30T15:47:16.451Z",
+  "photo_checked": "2026-12-31T16:01:18.357Z",
   "kind": "story",
   "summary": "توفي حارس مرمى نادي سانتوس البرازيلي ديوجينيس فينيسيوس عن عمر يناهز 25 عاماً، إثر حادث مأساوي تعرض له قارب كان يقله مع عائلته وأصدقائه قبالة سواحل ريو دي جانيرو. وأسفر الحادث عن وفاة ابنه الرضيع، ووالدته، ومربية الطفل، فيما فتحت السلطات تحقيقات موسعة مع مشغل القارب وسط تباين الروايات حول تفاصيل الحادث.",
   "key_points": [
@@ -65,22 +65,28 @@
     "التحقيقات الأولية تشير إلى أن القارب لم يغرق بل مال بفعل الرياح والأمواج القوية، مما أدى لقذف الركاب في المياه."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/bb5b097c393b2c.webp",
-    "wide": "assets/photos/bb5b097c393b2c-w9502.webp",
-    "name": {
-      "ar": "قوارب صيد قبالة سواحل ولاية ريو دي جانيرو في البرازيل",
-      "en": "Fishing boats off the coast of Rio de Janeiro, Brazil",
-      "fr": "Bateaux de pêche au large de Rio de Janeiro, Brésil"
-    },
-    "title": "ThiagoFreitas Monumento dos Tres Pescadores Armacao dos Buzios RJ (27180960928).jpg",
-    "author": "MTur Destinos",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:ThiagoFreitas_Monumento_dos_Tres_Pescadores_Armacao_dos_Buzios_RJ_(27180960928).jpg",
-    "year": 2018
-  },
-  "image": "assets/photos/bb5b097c393b2c-w9502.webp"
+  "image": "assets/photos/1e1fd2e80f3dbc-w0356.webp",
+  "photos": [
+    {
+      "file": "assets/photos/1e1fd2e80f3dbc.webp",
+      "wide": "assets/photos/1e1fd2e80f3dbc-w0356.webp",
+      "name": {
+        "ar": "حارس مرمى نادي سانتوس ديوجينيس فينيسيوس.",
+        "en": "Santos goalkeeper Diógenes Vinicius.",
+        "fr": "Le gardien de but du Santos, Diógenes Vinicius."
+      },
+      "title": "source:1e1fd2e80f3dbc",
+      "author": "CBS Sports",
+      "publisher": "CBS Sports",
+      "license": "© CBS Sports",
+      "license_url": "https://www.cbssports.com/soccer/news/santos-goalkeeper-diogenes-dies-at-age-25-following-boating-accident-in-brazil/",
+      "source": "https://www.cbssports.com/soccer/news/santos-goalkeeper-diogenes-dies-at-age-25-following-boating-accident-in-brazil/",
+      "source_image_url": "https://sportshub.cbsistatic.com/i/r/2026/12/30/246b651e-f6ae-45a9-95db-5f8391b3946b/thumbnail/1200x675/1503930581cdd5871ac3dc2b948d9fdc/gettyimages-2299206309.jpg",
+      "source_caption": "logo",
+      "dhash": "c55bab2132343673",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
+    }
+  ]
 }

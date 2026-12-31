@@ -49,63 +49,30 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Globe Soccer Awards 2026: Egypt's Al Ahly honored as historic club as Barcelona dominates nominations",
-  "photo_checked": "2026-12-28T18:25:33.056Z",
+  "photo_checked": "2026-12-31T16:22:27.837Z",
   "photos": [
     {
-      "file": "assets/photos/cab9a57ab702a8.webp",
-      "wide": "assets/photos/cab9a57ab702a8-w9502.webp",
+      "file": "assets/photos/bb0e26993ac542.webp",
+      "wide": "assets/photos/bb0e26993ac542-w0356.webp",
       "name": {
-        "en": "Kylian Mbappé",
-        "ar": "كيليان مبابي",
-        "fr": "Kylian Mbappé"
+        "ar": "شعار النادي الأهلي المصري بجانب شعار جوائز جلوب سوكر 2026.",
+        "en": "The logo of Al Ahly FC alongside the 2026 Globe Soccer Awards branding.",
+        "fr": "Le logo d'Al Ahly FC à côté de la marque des Globe Soccer Awards 2026."
       },
-      "id": "Q21621995",
-      "title": "Fabian Ruiz Kylian Mbappe France v Spain 7.24.26-050.jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Fabian_Ruiz_Kylian_Mbappe_France_v_Spain_7.24.26-050.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/c34c4165b42928.webp",
-      "wide": "assets/photos/c34c4165b42928-waea5.webp",
-      "name": {
-        "en": "Lamine Yamal",
-        "ar": "لامين يامال",
-        "fr": "Lamine Yamal"
-      },
-      "id": "Q113704154",
-      "title": "Lamine Yamal Argentina v Spain 19 July 2026-214 (new cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/1b33331677854c.webp",
-      "wide": "assets/photos/1b33331677854c-w9502.webp",
-      "name": {
-        "en": "Kehriba nene",
-        "ar": "محمود كهربا",
-        "fr": "Mahmoud Kahraba"
-      },
-      "id": "Q10557534",
-      "title": "Mahmoud Kahraba 2018.jpg",
-      "author": "Кирилл Венедиктов",
-      "license": "CC BY-SA 3.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mahmoud_Kahraba_2018.jpg",
-      "year": 2018,
-      "team": {
-        "en": "Al Ahly SC",
-        "ar": "النادي الأهلي المصري",
-        "fr": "Al Ahly SC"
-      }
+      "title": "source:bb0e26993ac542",
+      "author": "Sada Elbalad English",
+      "publisher": "Sada Elbalad English",
+      "license": "© Sada Elbalad English",
+      "license_url": "https://see.news/el-ahly-earns-historic-nomination-at-2026-globe-soccer-awards",
+      "source": "https://see.news/el-ahly-earns-historic-nomination-at-2026-globe-soccer-awards",
+      "source_image_url": "https://i2.wp.com/see.news/images/2026/12/ahlypng-1798370854-0.png?resize=1200,675&quality=72&strip=all&ssl=1",
+      "dhash": "d36a3339327334b4",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/cab9a57ab702a8-w9502.webp",
+  "image": "assets/photos/bb0e26993ac542-w0356.webp",
   "kind": "story",
   "summary": "استضافت مدينة دبي النسخة السابعة عشرة من حفل جوائز جلوب سوكر 2026، حيث هيمن نادي باريس سان جيرمان ونجومه على الجوائز، بينما توج الأهلي المصري بجائزة أفضل نادي تاريخي بتصويت الجماهير كالممثل العربي والأفريقي الوحيد، وشهد الحفل حضوراً كبيراً لنجوم الكرة العالمية وتكريم رموز الدوري الإسباني.",
   "key_points": [

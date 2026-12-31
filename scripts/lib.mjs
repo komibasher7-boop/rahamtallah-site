@@ -227,7 +227,7 @@ export const isStrongTrend = (a) => publishersOf(a) >= MIN_TREND_SOURCES && Stri
 /** A story stands on its own from this many Arabic words; shorter ones stay readable at their address only. */
 export const READY_WORDS = 450;
 /** News must rest on recent coverage: an older source may describe another event with the same name. */
-export const MAX_SOURCE_DAYS = 21;
+export const MAX_SOURCE_DAYS = 3;
 const OLD_DAYS = 300;
 const DATED = readJson(path.join(DATA, 'source-dates.json'), {});   // publication day of the sources used before each source kept its own "date"
 /** Age in days of each dated source on the day the story came out. */

@@ -360,7 +360,7 @@ const ldImages = (a) => {
   if (!out.length) push('assets/og.png', null);
   return out;
 };
-const ldAbout = (a) => ((a.photos || []).length ? { about: a.photos.map((p) => ({ '@type': 'Person', name: PL(p.name), sameAs: `https://www.wikidata.org/wiki/${p.id}` })) } : {});
+const ldAbout = (a) => ((a.photos || []).some((p) => p.id) ? { about: a.photos.filter((p) => p.id).map((p) => ({ '@type': 'Person', name: PL(p.name), sameAs: `https://www.wikidata.org/wiki/${p.id}` })) } : {});
 // first publication with its hour (older stories only kept the day) — normalised to full ISO-8601 UTC
 const isoDate = (v) => { const s = String(v || '').trim(); if (/^\d{4}-\d{2}-\d{2}$/.test(s)) return `${s}T00:00:00.000Z`; const d = new Date(s); return isNaN(d) ? BUILD : d.toISOString(); };
 const pubOf = (a) => isoDate(a.published || (String(a.updated || '').startsWith(String(a.date)) ? a.updated : a.date));
@@ -646,7 +646,7 @@ write('assets/style.css', css);
 
 // people who appear in at least two stories get their own page (internal links + searches for their name)
 const people = new Map();
-for (const [kind, list] of [['a', articles], ['t', trendArts]]) for (const x of list) for (const p of x.photos || []) {
+for (const [kind, list] of [['a', articles], ['t', trendArts]]) for (const x of list) for (const p of (x.photos || []).filter((v) => v.id)) {
   const t = people.get(p.id) || { id: p.id, name: p.name, photo: p, items: [] };
   t.items.push({ kind, x, at: String(pubOf(x)) });
   people.set(p.id, t);

@@ -3,9 +3,8 @@
 // Needs GEMINI_API_KEY. Without --force it skips when an article already exists for today
 // or when the daily limit (config.articlesPerDay) is reached.
 import path from 'node:path';
-import { attachArchive, needsPhoto } from './archive.mjs';
 import { cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml, modelsFor } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml, modelsFor, pageDate } from './lib.mjs';
 import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft } from './quality.mjs';
 
 const args = process.argv.slice(2);
@@ -58,11 +57,14 @@ for (const model of models) for (const key of keys) {
       if (publishersOf(parsed) < (cfg.minSources || 3)) throw new Error(`needs at least ${cfg.minSources || 3} independent sources`);
       const defects = textIssues(`${parsed.title || ''}\n${parsed.description || ''}\n${bodyMd}`, 'ar');
       if (defects.length) throw new Error(`text quality issue (${defects.join(', ')})`);
+      // each source gets its real publication day: the publish gate only lets fresh news through
+      await Promise.all(parsed.sources.map(async (s) => {
+        try { const r = await fetch(s.url, { signal: AbortSignal.timeout(12000), headers: { 'User-Agent': 'Mozilla/5.0' } }); s.date = r.ok ? pageDate(await r.text(), r.url) || '' : ''; } catch { s.date = ''; }
+      }));
       const a = saveArticle(parsed, { engine: `gemini:${model}`, topic });
       const file = path.join(ROOT, 'content', 'articles', `${a.slug}.json`);
       const full = readJson(file, {});
-      let real = false;
-      try { real = await attachPhotos(file, cleanSubjects(parsed.photo_subjects)); } catch (e) { console.log(`  · photos: ${e.message}`); }
+      try { await attachPhotos(file, cleanSubjects(parsed.photo_subjects)); } catch (e) { console.log(`  · photos: ${e.message}`); }
       Object.assign(full, readJson(file, {}), {
         kind: 'story',
         summary: clip(stripHtml(parsed.summary || parsed.description || ''), 420),
@@ -70,7 +72,6 @@ for (const model of models) for (const key of keys) {
         verified: (parsed.sources || []).length,
       });
       writeJson(file, full);
-      if (!real || needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { console.log(`  · archive: ${e.message}`); } }
       translateNow(full.slug);
       let gate = evaluateQualityGate(readJson(file, {}), { sourceTexts: (parsed.sources || []).map((s) => `${s.title || ''} ${s.publisher || ''}`) });
       if (!gate.passed && gate.improvable) {
@@ -107,7 +108,7 @@ for (const model of models) for (const key of keys) {
         discardWeakDraft(full.slug);
         throw new Error(`rejected by permanent quality gate (${gate.issues.join(', ')})`);
       }
-      const pubRes = await autoPublishGate(readJson(file, {}), { deferNotify: true });
+      const pubRes = await autoPublishGate(readJson(file, {}));
       if (pubRes.reason === 'quality-failed') {
         discardWeakDraft(full.slug);
         throw new Error(`rejected by auto-publish quality gate (${pubRes.evaluation.issues.join(', ')})`);

@@ -50,42 +50,31 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "منغوليا تنصب طفلاً في الحادية عشرة من عمره زعيماً روحياً جديداً وسط معارضة صينية",
-  "photo_checked": "2026-12-29T13:30:03.323Z",
+  "photo_checked": "2026-12-31T16:22:13.343Z",
   "photos": [
     {
-      "file": "assets/photos/ebd056cd3e5dbf.webp",
-      "wide": "assets/photos/ebd056cd3e5dbf-w7697.webp",
+      "file": "assets/photos/da1d938681df05.webp",
+      "wide": "assets/photos/da1d938681df05-w0356.webp",
       "name": {
-        "en": "Tenzin Gyatso",
-        "ar": "تينزن غياتسو",
-        "fr": "Tenzin Gyatso"
+        "ar": "طفل في الحادية عشرة من عمره خلال مراسم تنصيبه زعيماً روحياً جديداً في منغوليا.",
+        "en": "An 11-year-old boy is enthroned as the new spiritual leader of Mongolia.",
+        "fr": "Un garçon de 11 ans a été intronisé en tant que nouveau chef spirituel de la Mongolie."
       },
-      "id": "Q17293",
-      "title": "The Dalai Lama in 2012.jpg",
-      "author": "Christopher Michel",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:The_Dalai_Lama_in_2012.jpg",
-      "year": 2012
-    },
-    {
-      "file": "assets/photos/a29cdccf5245a0.webp",
-      "wide": "assets/photos/a29cdccf5245a0-wf53c.webp",
-      "name": {
-        "en": "Mao Ning",
-        "ar": "ماو نينغ",
-        "fr": "Mao Ning"
-      },
-      "id": "Q113716966",
-      "title": "Mao Ning (2023-05-24).jpg",
-      "author": "中国新闻社",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mao_Ning_(2023-05-24).jpg",
-      "year": 2023
+      "title": "source:da1d938681df05",
+      "author": "Midi Libre",
+      "publisher": "Midi Libre",
+      "license": "© Midi Libre",
+      "license_url": "https://www.midilibre.fr/2026/12/29/sur-le-trone-a-11-ans-la-mongolie-sacre-son-chef-bouddhiste-choisi-par-le-dalai-lama-un-camouflet-geant-qui-fait-bouillir-pekin-13723869.php",
+      "source": "https://www.midilibre.fr/2026/12/29/sur-le-trone-a-11-ans-la-mongolie-sacre-son-chef-bouddhiste-choisi-par-le-dalai-lama-un-camouflet-geant-qui-fait-bouillir-pekin-13723869.php",
+      "source_image_url": "https://images.midilibre.fr/api/v1/images/view/6b33a573e844ec15d503c1e2/hd/image.png?v=1",
+      "source_caption": "Un garçon de 11 ans a été intronisé ce mardi en tant que nouveau chef spirituel de la Mongolie. AP POOL",
+      "dhash": "1562f2b2b2b2b3e3",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/ebd056cd3e5dbf-w7697.webp",
+  "image": "assets/photos/da1d938681df05-w0356.webp",
   "kind": "story",
   "summary": "شهدت العاصمة المنغولية أولان باتور مراسم تنصيب طفل في الحادية عشرة من عمره زعيماً روحياً جديداً للبوذية التبتية في البلاد، في خطوة تحمل رمزية تاريخية ودينية عميقة، وتثير في الوقت نفسه حساسية جيوسياسية بالغة مع الصين التي تتوجس من دور الدالاي لاما في اختيار القيادات الدينية.",
   "key_points": [

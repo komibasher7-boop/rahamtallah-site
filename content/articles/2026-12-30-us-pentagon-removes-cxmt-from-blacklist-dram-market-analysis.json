@@ -50,8 +50,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The U.S. Pentagon removed Chinese memory chip manufacturer CXMT from its trade blacklist, a move analysts say could help Apple secure vital DRAM supply for future iPhones amid global chip tensions.",
-  "photo_checked": "2026-12-30T12:32:40.928Z",
-  "image": "assets/photos/7150980b23771c-w0bc1.webp",
+  "photo_checked": "2026-12-31T16:01:18.974Z",
+  "image": "assets/photos/d0aa20428ee9ee-w86de.webp",
   "kind": "story",
   "summary": "ألغت وزارة الدفاع الأمريكية تصنيف شركة \"تشانغ شين\" الصينية لشرائح الذاكرة كشركة عسكرية، في خطوة إجرائية تعيد فتح أبواب التعاون مع عمالقة التكنولوجيا الغربيين مثل أبل وسط أزمة شح عالمية في شرائح الذاكرة.",
   "key_points": [
@@ -62,20 +62,27 @@
     "تفاوت في حركة الأسعار بين هبوط الأسعار الفورية (Spot Prices) واستقرار عقود التوريد طويلة الأجل لشرائح الذاكرة."
   ],
   "verified": 5,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/7150980b23771c.webp",
-    "wide": "assets/photos/7150980b23771c-w0bc1.webp",
-    "name": {
-      "ar": "صورة مقربة لشريحة سيليكون تستخدم في صناعة الدوائر المتكاملة.",
-      "en": "Close-up of a silicon wafer used in integrated circuits fabrication.",
-      "fr": "Gros plan sur une tranche de silicium utilisée dans les circuits intégrés."
-    },
-    "title": "Wafer 20110212.jpg",
-    "author": "Sangitiana Fararano",
-    "license": "CC BY-SA 2.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Wafer_20110212.jpg",
-    "year": 2011
-  }
+  "photos": [
+    {
+      "file": "assets/photos/d0aa20428ee9ee.webp",
+      "wide": "assets/photos/d0aa20428ee9ee-w86de.webp",
+      "name": {
+        "ar": "شريحة ذاكرة من إنتاج شركة تشانغ شين لتقنيات الذاكرة (CXMT).",
+        "en": "A memory chip produced by ChangXin Memory Technologies (CXMT).",
+        "fr": "Une puce mémoire produite par ChangXin Memory Technologies (CXMT)."
+      },
+      "title": "source:d0aa20428ee9ee",
+      "author": "KMIB",
+      "publisher": "KMIB",
+      "license": "© KMIB",
+      "license_url": "https://www.kmib.co.kr/en/article/20261229501868",
+      "source": "https://www.kmib.co.kr/en/article/20261229501868",
+      "source_image_url": "https://3f3bm4nnaefgwrtq8izg16625.edge.naverncp.com/data2/content/image/2026/12/29/.cache/512/20261229501014.jpg",
+      "source_caption": "Courtesy of CXMT",
+      "dhash": "dd3250acc5baf17b",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
+    }
+  ]
 }

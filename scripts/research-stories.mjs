@@ -9,10 +9,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, modelsFor, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
-import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft, readGate, GATE } from './quality.mjs';
+import { publishIssues, textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft, readGate, GATE } from './quality.mjs';
 import { deepen, unsupportedFigures } from './deepen.mjs';
 import { recordRound } from './newsroom-log.mjs';
 
@@ -106,8 +105,11 @@ async function bingNews(q, mkt) {
     return [...text.matchAll(/<item>([\s\S]*?)<\/item>/g)].map(([, it]) => {
       const link = decode((it.match(/<link>([\s\S]*?)<\/link>/) || [])[1] || '');
       let url = link; try { url = new URL(link).searchParams.get('url') || link; } catch {}
-      return { title: stripHtml(decode((it.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '')), url: safeUrl(url), publisher: stripHtml(decode((it.match(/<News:Source>([\s\S]*?)<\/News:Source>/i) || [])[1] || '')) };
-    }).filter((x) => x.url && x.title);
+      const rawDate = decode((it.match(/<pubDate>([\s\S]*?)<\/pubDate>/i) || [])[1] || '');
+      const parsedDate = rawDate ? new Date(rawDate) : null;
+      const date = parsedDate && !isNaN(parsedDate) ? parsedDate.toISOString().slice(0, 10) : '';
+      return { title: stripHtml(decode((it.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || '')), url: safeUrl(url), publisher: stripHtml(decode((it.match(/<News:Source>([\s\S]*?)<\/News:Source>/i) || [])[1] || '')), date };
+    }).filter((x) => x.url && x.title && (!x.date || Date.now() - new Date(x.date).getTime() <= MAX_SOURCE_DAYS * 864e5));
   } catch (e) { log(`  · bing ${mkt}: ${e.message}`); return []; }
 }
 
@@ -121,9 +123,10 @@ function readable(html) {
 
 async function gatherSources(story, max = 6) {
   const secs = readJson(path.join(DATA, 'sections.json'), {});
-  const news = [...readJson(path.join(DATA, 'news.json'), { items: [] }).items, ...(secs.sudan || []), ...(secs.sports || [])];
+  const news = [...readJson(path.join(DATA, 'news.json'), { items: [] }).items, ...(secs.sudan || []), ...(secs.sports || [])]
+    .filter((n) => n.date && !isNaN(new Date(n.date)) && Date.now() - new Date(n.date).getTime() <= 48 * 3600e3);
   const words = String(story.query || story.topic).toLowerCase().split(/\s+/).filter((w) => w.length > 3);
-  const local = news.filter((n) => { const t = n.title.toLowerCase(); return words.filter((w) => t.includes(w)).length >= Math.min(2, words.length); }).map((n) => ({ title: n.title, url: n.link, publisher: n.source }));
+  const local = news.filter((n) => { const t = n.title.toLowerCase(); return words.filter((w) => t.includes(w)).length >= Math.min(2, words.length); }).map((n) => ({ title: n.title, url: n.link, publisher: n.source, date: String(n.date || '').slice(0, 10) }));
   const found = [...local, ...(await bingNews(story.query || story.topic, 'en-US')), ...(story.query_ar ? await bingNews(story.query_ar, 'ar-XA') : []), ...(story.query_fr ? await bingNews(story.query_fr, 'fr-FR') : [])];
   const seen = new Set(); const out = [];
   for (const s of found) {
@@ -132,12 +135,13 @@ async function gatherSources(story, max = 6) {
     seen.add(host);
     try {
       const page = await get(s.url, 12000);
-      const date = pageDate(page.text, page.url);
-      if (date && Date.now() - new Date(date).getTime() > MAX_SOURCE_DAYS * 864e5) { log(`  · ${host}: old article (${date})`); continue; }   // the same storm, match or trial of another year
+      const date = pageDate(page.text, page.url) || s.date || '';
+      if (!date) { log(`  · ${host}: undated article skipped`); continue; }
+      if (Date.now() - new Date(date).getTime() > MAX_SOURCE_DAYS * 864e5) { log(`  · ${host}: old article (${date})`); continue; }   // only fresh news passes
       const text = readable(page.text);
       if (text.length < 700) { log(`  · ${host}: too little text`); continue; }
       out.push({ title: clip(s.title, 160), url: safeUrl(page.url) || s.url, publisher: clip(s.publisher || host, 60), text: clip(text, 6000), date });
-      log(`  ✓ ${host} (${text.length} chars)`);
+      log(`  ✓ ${host} (${text.length} chars, ${date})`);
     } catch (e) { log(`  · ${host}: ${e.message}`); }
     if (out.length >= max) break;
   }
@@ -155,10 +159,11 @@ const allTrends = Object.entries(trends.google || {}).flatMap(([geo, l]) => {
   return (l || []).slice(0, 12).filter((t) => !isNoiseTrendTerm(t.title)).map((t) => ({ geo, ...t }));
 });
 const trendLines = allTrends.map((t) => `${t.geo} | ${t.title} | ${t.traffic || ''} | news: ${t.newsTitle || '-'}`).join('\n');
-const headlines = news.slice(0, 50).map((n) => `- [${n.source}] ${n.title}`).join('\n');
+const fresh48 = (arr) => (arr || []).filter((n) => n.date && !isNaN(new Date(n.date)) && Date.now() - new Date(n.date).getTime() <= 48 * 3600e3);
+const headlines = fresh48(news).slice(0, 50).map((n) => `- [${n.source}] (${String(n.date).slice(0, 10)}) ${n.title}`).join('\n');
 
 const sections = readJson(path.join(DATA, 'sections.json'), {});
-const secLines = (k) => (sections[k] || []).slice(0, 30).map((n) => `- [${n.source}] ${n.title}`).join('\n') || '(none)';
+const secLines = (k) => fresh48(sections[k]).slice(0, 30).map((n) => `- [${n.source}] (${String(n.date).slice(0, 10)}) ${n.title}`).join('\n') || '(none)';
 const multi = new Map();
 for (const t of allTrends) { const k = t.title.toLowerCase(); multi.set(k, (multi.get(k) || 0) + 1); }
 
@@ -339,15 +344,15 @@ ${JSON.stringify({ title: cand.title, description: cand.description, body: cand.
         throw new Error(`rejected by permanent quality gate (${tGate.issues.join(', ') || 'below search trend standard'})`);
       }
       writeJson(file, cand);
+      try { await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
+      const last = publishIssues(readJson(file, {}));
+      if (last.length) { fs.rmSync(file, { force: true }); throw new Error(`not published (${last.join(', ')})`); }
       const tg = readGate(GATE);
       tg.approved ||= {};
       tg.approved[`trends/${slug}/`] = { at: today(), by: 'auto-gate', score: tGate.score, words: tGate.metrics.words, publishers: tGate.metrics.publishers };
       writeJson(GATE, tg);
       n++;
       log(`    ✓ ${slug} (${tGate.score}/100, ${tGate.metrics.words}w, ${tGate.metrics.publishers} pubs)`);
-      let real = false;
-      try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
-      if (!real || needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
@@ -407,8 +412,7 @@ ${SUBJECT_RULES}`, { job: 'write' });
       verified: cited.length,
     });
     writeJson(file, full);
-    if (!real || needsPhoto(readJson(file, {}))) { try { real = await attachArchive(file); } catch (e) { log(`  · archive: ${e.message}`); } }
-    written++;
+        written++;
     log(`  ✓ ${full.title} — ${cited.length} sources${real ? ', real photo' : ', photo at the next check'}`);
     translateNow(full.slug);
     const sourceTexts = cited.map((x) => x.text || '');
@@ -448,7 +452,7 @@ ${curArt.body}`, { job: 'write' });
         }
       } catch (e) { log(`  · improvement pass failed: ${e.message}`); }
     }
-    const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts, deferNotify: true });
+    const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts });
     if (pubRes.reason === 'quality-failed') {
       discardWeakDraft(full.slug);
       tries.push({ topic: s.topic, status: 'refused', reason: pubRes.evaluation.issues.join(', ') });

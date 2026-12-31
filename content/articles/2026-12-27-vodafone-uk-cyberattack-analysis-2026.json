@@ -50,42 +50,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Vodafone confirms a significant cyberattack targeting its UK operations, raising major security concerns for millions of customers before the year-end holidays.",
-  "photo_checked": "2026-12-27T15:25:22.354Z",
+  "photo_checked": "2026-12-31T16:23:02.964Z",
   "photos": [
     {
-      "file": "assets/photos/d5e51b780bfd03.webp",
-      "wide": "assets/photos/d5e51b780bfd03-w0d6b.webp",
+      "file": "assets/photos/6df6042ab2119e.webp",
+      "wide": "assets/photos/6df6042ab2119e-w9502.webp",
       "name": {
-        "en": "Andy Burnham",
-        "ar": "أندي بيرنهام",
-        "fr": "Andy Burnham"
+        "ar": "رئيس الوزراء البريطاني آندي بيرنهام.",
+        "en": "British Prime Minister Andy Burnham.",
+        "fr": "Le Premier ministre britannique Andy Burnham."
       },
-      "id": "Q269909",
-      "title": "Prime Minister Andy Burnham arrives at 10 Downing Street (55405705142).jpg",
-      "author": "UK Prime Minister",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_arrives_at_10_Downing_Street_(55405705142).jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/391195348f59cd.webp",
-      "wide": "assets/photos/391195348f59cd-w9502.webp",
-      "name": {
-        "en": "Vladimir Putin",
-        "ar": "فلاديمير بوتين",
-        "fr": "Vladimir Poutine"
-      },
-      "id": "Q7747",
-      "title": "Vladimir Putin at the plenary session of the Third Russia–Africa Summit (2026) 3.jpg",
-      "author": "Russian Presidential Executive Office",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_at_the_plenary_session_of_the_Third_Russia%E2%80%93Africa_Summit_(2026)_3.jpg",
-      "year": 2026
+      "title": "source:6df6042ab2119e",
+      "author": "BFMTV",
+      "publisher": "BFMTV",
+      "license": "© BFMTV",
+      "license_url": "https://www.bfmtv.com/international/europe/angleterre/le-royaume-uni-accuse-la-russie-d-avoir-mene-une-cyberattaque-contre-son-secteur-energetique-en-juin_AD-202612140244.html",
+      "source": "https://www.bfmtv.com/international/europe/angleterre/le-royaume-uni-accuse-la-russie-d-avoir-mene-une-cyberattaque-contre-son-secteur-energetique-en-juin_AD-202612140244.html",
+      "source_image_url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/jrqRZEq_39Kgt-imt_uQvyWgIIE=/0x107:2048x1259/2048x0/images/Le-Premier-ministre-britannique-Andy-Burnham-a-Manchester-dans-le-nord-ouest-de-l-Angleterre-le-24-juillet-2026-2325427.jpg",
+      "source_caption": "Le Premier ministre britannique Andy Burnham à Manchester, dans le nord-ouest de l'Angleterre, le 24 juillet 2026. - JAMES SPEAKMAN / POOL / AFP",
+      "dhash": "848cccc4c4c4cc8c",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/d5e51b780bfd03-w0d6b.webp",
+  "image": "assets/photos/6df6042ab2119e-w9502.webp",
   "kind": "story",
   "summary": "تواجه المملكة المتحدة أزمة أمن سيبراني مزدوجة بعد تأكيد اختراق بيانات آلاف المشتركين في شركة فودافون بالتزامن مع كشف الحكومة عن هجمات روسية استهدفت قطاع الطاقة، مما يضع الأمن الرقمي البريطاني في اختبار هو الأصعب تاريخياً قبيل عطلات نهاية العام.",
   "key_points": [

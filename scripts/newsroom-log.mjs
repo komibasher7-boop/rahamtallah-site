@@ -16,6 +16,9 @@ export function reasonAr(r) {
   if (/publishers could be read|few-publishers/.test(s)) return 'أقل من 3 مصادر موثوقة يمكن قراءتها';
   if (/figures found/.test(s)) return 'أرقام لا توجد في المصادر';
   if (/repeats itself/.test(s)) return 'تكرار داخل النص';
+  if (/duplicate-photo/.test(s)) return 'الصورة مستخدمة بالفعل في مقال آخر';
+  if (/no-verified-photo/.test(s)) return 'لا توجد صورة حقيقية مطابقة للحدث';
+  if (/stale-news|old-sources/.test(s)) return 'الخبر قديم وليس من أخبار اليوم';
   if (/duplicate|same-text/.test(s)) return 'موضوع منشور من قبل';
   if (/source-copy/.test(s)) return 'تشابه كبير مع نص المصدر';
   if (/missing:|cut:/.test(s)) return 'الترجمة الإنجليزية أو الفرنسية ناقصة';
@@ -25,9 +28,11 @@ export function reasonAr(r) {
   return `لم يجتز فحص الجودة (${s.slice(0, 80)})`;
 }
 
+/** Only a technical breakdown needs the owner; a story refused by the quality checks just stays in the log. */
+export const TECHNICAL = /429|quota|no model|no text model|HTTP (401|403|5\d\d)|models busy|ENOTFOUND|ECONN|fetch failed|API key/i;
+
 export function silenceText(hours, tries, next) {
-  const lines = tries.slice(0, 6).map((t) => `• ${String(t.topic).slice(0, 90)}\n  السبب: ${reasonAr(t.reason)}`);
-  return [`ℹ️ لم يُنشر مقال جديد على rahamtallah.com منذ ${Math.round(hours)} ساعة.`, `السبب: لم تجتز أي مقالة فحص الجودة في آخر الجولات (المعايير لم تتغير).`, '', ...lines, '', `المحاولة القادمة: خلال ${next} ساعات تقريباً.`, 'لبدء جولة الآن: /site write'].join('\n');
+  return `⚠️ rahamtallah.com: النشر متوقف منذ ${Math.round(hours)} ساعة بسبب عطل (${reasonAr(tries[0]?.reason)}). المحاولة القادمة خلال ${next} ساعات تقريباً.`;
 }
 
 /** tries: [{ topic, status: 'published'|'refused'|'draft', reason }] */
@@ -39,9 +44,9 @@ export async function recordRound(tries, { error = '', now = Date.now(), file = 
   const newest = Math.max(0, ...(articles || listArticles()).filter((a) => a.ai !== false).map((a) => +new Date(a.published || a.date) || 0));
   const hours = (now - newest) / 3600e3;
   let told = false;
-  if (newest && hours >= SILENT_HOURS && now - new Date(log.toldAt || 0) >= REMIND_HOURS * 3600e3) {
-    const refused = log.runs.slice(-4).reverse().flatMap((r) => r.tries).filter((t) => t.status !== 'published');
-    const text = silenceText(hours, refused, 3), entry = { id: `${now}-${crypto.randomBytes(2).toString('hex')}`, kind: 'newsroom-silent', at: new Date(now).toISOString(), text, sent: false };
+  const refused = log.runs.slice(-4).reverse().flatMap((r) => r.tries).filter((t) => t.status !== 'published' && TECHNICAL.test(t.reason || ''));
+  if (newest && hours >= SILENT_HOURS && refused.length && now - new Date(log.toldAt || 0) >= REMIND_HOURS * 3600e3) {
+    const text = silenceText(hours, refused, 3), entry = { id: `${now}-${crypto.randomBytes(2).toString('hex')}`, kind: 'newsroom-fault', at: new Date(now).toISOString(), text, sent: false };
     entry.sent = Boolean(await send(text));   // from the cloud: the phone's bot reads the log and delivers it
     const l = readJson(logFile, []);
     writeJson(logFile, [...(Array.isArray(l) ? l : []), entry].slice(-50));

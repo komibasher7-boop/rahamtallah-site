@@ -6,7 +6,7 @@ const cfg = config();
 const feeds = cfg.newsFeeds || [];
 const file = path.join(DATA, 'news.json');
 const prev = readJson(file, { items: [] });
-const KEEP_DAYS = 4;
+const KEEP_DAYS = 2;
 const MAX = 160;
 
 const results = await Promise.allSettled(feeds.map(async (f) => {

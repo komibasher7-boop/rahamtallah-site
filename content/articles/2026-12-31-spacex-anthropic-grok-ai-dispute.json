@@ -56,42 +56,30 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "SpaceX reportedly utilized Anthropic's AI models without authorization to train its Grok system, sparking intense industry debate over data scraping and proprietary AI development.",
-  "photo_checked": "2026-12-31T10:35:12.164Z",
+  "photo_checked": "2026-12-31T16:00:49.793Z",
   "photos": [
     {
-      "file": "assets/photos/42fb73f50d6072.webp",
-      "wide": "assets/photos/42fb73f50d6072-we9fb.webp",
+      "file": "assets/photos/37168d3a0f0613.webp",
+      "wide": "assets/photos/37168d3a0f0613-w9502.webp",
       "name": {
-        "en": "Elon Musk",
-        "ar": "إيلون ماسك",
-        "fr": "Elon Musk"
+        "ar": "أيقونات تطبيقات XChat ومنصة X وروبوت Grok.",
+        "en": "App icons for XChat, X, and the Grok AI.",
+        "fr": "Icônes des applications XChat, X et du chatbot Grok."
       },
-      "id": "Q317521",
-      "title": "President Donald Trump signs executive orders alongside Elon Musk in the Oval Office (54321919928) (Elon Musk cropped).jpg",
-      "author": "The White House",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_signs_executive_orders_alongside_Elon_Musk_in_the_Oval_Office_(54321919928)_(Elon_Musk_cropped).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/cb4cdb3a3bc8b0.webp",
-      "wide": "assets/photos/cb4cdb3a3bc8b0-w9502.webp",
-      "name": {
-        "en": "Dario Amodei",
-        "ar": "داريو أموداي",
-        "fr": "Dario Amodei"
-      },
-      "id": "Q103335665",
-      "title": "Dario Amodei at TechCrunch Disrupt 2023 01.jpg",
-      "author": "TechCrunch",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01.jpg",
-      "year": 2023
+      "title": "source:37168d3a0f0613",
+      "author": "Engadget",
+      "publisher": "Engadget",
+      "license": "© Engadget",
+      "license_url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "source": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/",
+      "source_image_url": "https://www.engadget.com/img/gallery/spacex-reportedly-used-anthropics-ai-models-to-train-grok/l-intro-1798656793.jpg",
+      "dhash": "e0d9d4d4d1fffe7e",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/42fb73f50d6072-we9fb.webp",
+  "image": "assets/photos/37168d3a0f0613-w9502.webp",
   "kind": "story",
   "summary": "كشفت تقارير تقنية عن استخدام مهندسي SpaceX نماذج الذكاء الاصطناعي الخاصة بشركة Anthropic سراً لتدريب نظام Grok، مما أثار نزاعاً حول ممارسات \"التقطير\" غير المصرح بها وملكية البيانات، وسط تداخل معقد في المصالح المالية والحوسبية بين الشركتين.",
   "key_points": [

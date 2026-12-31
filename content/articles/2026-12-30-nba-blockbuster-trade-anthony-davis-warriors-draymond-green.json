@@ -56,58 +56,31 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "NBA blockbuster trade sends Anthony Davis to the Golden State Warriors and Draymond Green to the Washington Wizards in a four-player swap",
-  "photo_checked": "2026-12-30T03:27:20.857Z",
+  "photo_checked": "2026-12-31T16:08:37.345Z",
   "photos": [
     {
-      "file": "assets/photos/627f7c9d9e4d09.webp",
-      "wide": "assets/photos/627f7c9d9e4d09-w9502.webp",
+      "file": "assets/photos/eda395b74eacaf.webp",
+      "wide": "assets/photos/eda395b74eacaf-wce36.webp",
       "name": {
-        "en": "Anthony Davis",
-        "ar": "أنثوني ديفيس",
-        "fr": "Anthony Davis"
+        "ar": "دراموند غرين بقميص غولدن ستايت واريورز",
+        "en": "Draymond Green in a Golden State Warriors uniform",
+        "fr": "Draymond Green sous le maillot des Golden State Warriors"
       },
-      "id": "Q317008",
-      "title": "Anthony Davis pre-game (cropped).jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Anthony_Davis_pre-game_(cropped).jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/e02b50dbbd1034.webp",
-      "wide": "assets/photos/e02b50dbbd1034-w6330.webp",
-      "name": {
-        "en": "Draymond Green",
-        "ar": "درايموند غرين",
-        "fr": "Draymond Green"
-      },
-      "id": "Q2614593",
-      "title": "Draymond Green (33053301711).jpg",
-      "author": "Keith Allison from Hanover, MD, USA",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Draymond_Green_(33053301711).jpg",
-      "year": 2017
-    },
-    {
-      "file": "assets/photos/df248895fd031e.webp",
-      "wide": "assets/photos/df248895fd031e-wb66b.webp",
-      "name": {
-        "en": "Stephen Curry",
-        "ar": "ستيفن كاري",
-        "fr": "Stephen Curry"
-      },
-      "id": "Q352159",
-      "title": "Stephen Curry Shooting (cropped) (cropped).jpg",
-      "author": "Cyrus Saatsaz",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Stephen_Curry_Shooting_(cropped)_(cropped).jpg",
-      "year": 2017
+      "title": "source:eda395b74eacaf",
+      "author": "Heavy",
+      "publisher": "Heavy",
+      "license": "© Heavy",
+      "license_url": "https://heavy.com/sports/nba/golden-state-warriors/anthony-davis-draymond-green-trade-reactions-news/",
+      "source": "https://heavy.com/sports/nba/golden-state-warriors/anthony-davis-draymond-green-trade-reactions-news/",
+      "source_image_url": "https://heavy.com/wp-content/uploads/2026/12/golden-state-warriors-v-houston-rockets-houston-texas-november-11-draymond-4.jpg?resize=1024,683",
+      "source_caption": "Golden State Warriors v Houston Rockets",
+      "dhash": "c98185880a081212",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/627f7c9d9e4d09-w9502.webp",
+  "image": "assets/photos/eda395b74eacaf-wce36.webp",
   "kind": "story",
   "summary": "شهدت رابطة كرة السلة الأمريكية للمحترفين صفقة تبادلية تاريخية أعلن عنها الصحفي شامس شارانيا، انتقل بموجبها النجم أنتوني ديفيز إلى غولدن ستايت واريورز مقابل رحيل دراموند غرين وكريستابس بورزينغيس وموسيس مودي وبطاقة درافت مستقبلية إلى واشنطن ويزاردز. تمثل هذه الخطوة نهاية حقبة الذهبية لواريورز وتضحية استراتيجية لمنح ستيفن كوري فرصة أخيرة للمنافسة على اللقب.",
   "key_points": [

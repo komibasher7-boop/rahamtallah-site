@@ -38,58 +38,31 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
   "topic": "Boston Celtics extend their dominant winning streak to 13 games with a victory over the Chicago Bulls in professional basketball action.",
-  "photo_checked": "2026-12-31T14:36:26.209Z",
+  "photo_checked": "2026-12-31T15:50:53.691Z",
   "photos": [
     {
-      "file": "assets/photos/79e7651319d530.webp",
-      "wide": "assets/photos/79e7651319d530-w9502.webp",
+      "file": "assets/photos/a17a67ded86aa8.webp",
+      "wide": "assets/photos/a17a67ded86aa8-w9502.webp",
       "name": {
-        "en": "Jayson Tatum",
-        "ar": "جيسون تاتوم",
-        "fr": "Jayson Tatum"
+        "ar": "لاعب بوسطن سلتيكس جيسون تايتوم خلال المباراة ضد شيكاغو بولز.",
+        "en": "Boston Celtics forward Jayson Tatum in action against the Chicago Bulls.",
+        "fr": "L'ailier des Boston Celtics Jayson Tatum en action contre les Chicago Bulls."
       },
-      "id": "Q21623063",
-      "title": "Jayson Tatum, Olympic Games 2024.jpg",
-      "author": "Clément Bardot",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jayson_Tatum,_Olympic_Games_2024.jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/bb76ca1367a6ee.webp",
-      "wide": "assets/photos/bb76ca1367a6ee-w06fa.webp",
-      "name": {
-        "en": "Payton Pritchard",
-        "ar": "بايتون بريتشارد",
-        "fr": "Payton Pritchard"
-      },
-      "id": "Q32318040",
-      "title": "Payton Pritchard Celtics.jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Payton_Pritchard_Celtics.jpg",
-      "year": 2021
-    },
-    {
-      "file": "assets/photos/12758c8e04b9e3.webp",
-      "wide": "assets/photos/12758c8e04b9e3-wb799.webp",
-      "name": {
-        "en": "Paul George",
-        "ar": "بول جورج",
-        "fr": "Paul George"
-      },
-      "id": "Q973121",
-      "title": "1 paul george 2026 (cropped) (cropped).jpg",
-      "author": "Chensiyuan",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:1_paul_george_2026_(cropped)_(cropped).jpg",
-      "year": 2026
+      "title": "source:a17a67ded86aa8",
+      "author": "MassLive",
+      "publisher": "MassLive",
+      "license": "© MassLive",
+      "license_url": "https://www.masslive.com/celtics/2026/12/4-takeaways-as-celtics-down-bulls-for-13th-straight-victory.html",
+      "source": "https://www.masslive.com/celtics/2026/12/4-takeaways-as-celtics-down-bulls-for-13th-straight-victory.html",
+      "source_image_url": "https://www.masslive.com/resizer/v2/LKKKSY7OA5HPHCPDDXAGIEUDVM.jpg?auth=c59386cf5cd306b46cc857c6ea6d1e62401ad7b39fe2e7a325557ca473af5844&width=1280&smart=true",
+      "source_caption": "Boston Celtics forward Jayson Tatum (0) battles for a rebound against Chicago Bulls guard Buddy Hield (7) during the first half of an NBA basketball game in Chicago, Wednesday, Dec. 30, 2026. (AP Photo/Nam Y. Huh) AP Photo/Nam Y. Huh",
+      "dhash": "664b46173c2c2e24",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/79e7651319d530-w9502.webp",
+  "image": "assets/photos/a17a67ded86aa8-w9502.webp",
   "kind": "story",
   "summary": "حقق فريق بوسطن سلتيكس انتصاره الثالث عشر على التوالي بعد تغلبه على شيكاغو بولز 115-100، ليختتم شهر ديسمبر بسجل خالٍ من الهزائم لأول مرة منذ عام 1959. عزز هذا الفوز صدارة بوسطن للمنطقة الشرقية، مؤكداً عمق التشكيلة ومرونة الفريق تحت قيادة المدرب جو مازولا.",
   "key_points": [

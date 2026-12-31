@@ -56,42 +56,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "تصدر كيم جونغ أون لنتائج البحث العالمية وسط ترقب لقرارات الجمعية العامة لكوريا الشمالية",
-  "photo_checked": "2026-12-30T08:40:48.186Z",
+  "photo_checked": "2026-12-31T16:01:18.783Z",
   "photos": [
     {
-      "file": "assets/photos/f5803a399fbe3c.webp",
-      "wide": "assets/photos/f5803a399fbe3c-w9502.webp",
+      "file": "assets/photos/da41b1be945afe.webp",
+      "wide": "assets/photos/da41b1be945afe-w9502.webp",
       "name": {
-        "en": "Kim Jong-un",
-        "ar": "كيم جونغ أون",
-        "fr": "Kim Jong-un"
+        "ar": "الزعيم الكوري الشمالي كيم جونغ أون يترأس اجتماع اللجنة المركزية لحزب العمال في بيونغ يانغ.",
+        "en": "North Korean leader Kim Jong-un presides over an enlarged meeting of the Central Committee of the Workers' Party of Korea in Pyongyang.",
+        "fr": "Le dirigeant nord-coréen Kim Jong-un préside une réunion du Comité central du Parti des travailleurs à Pyongyang."
       },
-      "id": "Q56226",
-      "title": "Kim Jong-un waiting for Vladimir Putin (2024).jpg",
-      "author": "Office of the President of the Russian Federation",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_waiting_for_Vladimir_Putin_(2024).jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/70f2d28c0601eb.webp",
-      "wide": "assets/photos/70f2d28c0601eb-w9502.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026.jpg",
-      "year": 2026
+      "title": "source:da41b1be945afe",
+      "author": "The Korea Times",
+      "publisher": "The Korea Times",
+      "license": "© The Korea Times",
+      "license_url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media",
+      "source": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261219/n-korean-leader-presides-over-key-party-meeting-to-set-2027-policy-direction-state-media",
+      "source_image_url": "https://newsimg.koreatimes.co.kr/2026/12/19/5271a3ca-bbc2-4a6c-9fc4-4d720cf2af9b.jpg",
+      "source_caption": "North Korean leader Kim Jong-un presides over an enlarged meeting of the third plenary session of the ninth Central Committee of the ruling Workers' Party of Korea in Pyongyang, Friday, in this photo released Saturday by the state-run Korean Central News Agency. Yonhap",
+      "dhash": "78e84d353435f434",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/f5803a399fbe3c-w9502.webp",
+  "image": "assets/photos/da41b1be945afe-w9502.webp",
   "kind": "story",
   "summary": "شهدت نهاية عام 2026 تحركات سياسية وعسكرية مكثفة للزعيم الكوري الشمالي كيم جونغ أون، جمعت بين إحكام التوجهات الاقتصادية والعسكرية لعام 2027 وإرسال إشارات متناقضة للولايات المتحدة. فبينما ندد كيم بالضربات العسكرية الأمريكية على كوبا، جدد تمسكه بالترسانة النووية غير القابلة للتفاوض، ملوحاً بإمكانية تطوير العلاقات مع واشنطن إذا اعترفت بالوضع النووي لبيونغ يانغ.",
   "key_points": [

@@ -54,26 +54,30 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "China sets strict new privacy and compliance requirements for smart glasses and wearable devices, mandating thorough protection for bystanders.",
-  "photo_checked": "2026-12-31T14:24:23.290Z",
+  "photo_checked": "2026-12-31T16:00:40.162Z",
   "photos": [
     {
-      "file": "assets/photos/bc2b533f5dc74e.webp",
-      "wide": "assets/photos/bc2b533f5dc74e-w9afe.webp",
+      "file": "assets/photos/726e2581b2870f.webp",
+      "wide": "assets/photos/726e2581b2870f-w203c.webp",
       "name": {
-        "en": "Mark Zuckerberg",
-        "ar": "مارك زوكربيرغ",
-        "fr": "Mark Zuckerberg"
+        "ar": "نظارات ميتا الذكية التي شملها قرار الحظر",
+        "en": "Meta smart glasses subject to the sales ban",
+        "fr": "Lunettes connectées Meta visées par l'interdiction de vente"
       },
-      "id": "Q36215",
-      "title": "Mark Zuckerberg F8 2019 Keynote (32830578717) (cropped).jpg",
-      "author": "Anthony Quintano from Westminster, United States",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_F8_2019_Keynote_(32830578717)_(cropped).jpg",
-      "year": 2019
+      "title": "source:726e2581b2870f",
+      "author": "U.S. News Money",
+      "publisher": "U.S. News Money",
+      "license": "© U.S. News Money",
+      "license_url": "https://money.usnews.com/investing/news/articles/2026-12-24/factbox-smart-glasses-face-growing-global-privacy-pushback",
+      "source": "https://money.usnews.com/investing/news/articles/2026-12-24/factbox-smart-glasses-face-growing-global-privacy-pushback",
+      "source_image_url": "https://www.usnews.com/dims4/USNEWS/42b0d3d/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2F4d%2F9b06a7eb241a64c5e3ebe0fe17bc74%2Ftag%3Areuters.com%2C2026%3Anewsml_LYNXMPEMBN0Q5%3A22026-12-24T124038Z_2_LYNXMPEMBN0Q5_RTROPTP_3_NETHERLANDS-META-SMART-GLASSES.JPG",
+      "dhash": "a7ad9ee2389acc68",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/bc2b533f5dc74e-w9afe.webp",
+  "image": "assets/photos/726e2581b2870f-w203c.webp",
   "kind": "story",
   "summary": "أمر القضاء الهولندي بوقف فوري لبيع نظارات ميتا الذكية بسبب مخاطر التصوير الخفي وانتهاك خصوصية المارة، فيما تستعد الشركة لتقديم طعن قضائي وسط تدقيق أوروبي ودولي متزايد على الأجهزة القابلة للارتداء.",
   "key_points": [

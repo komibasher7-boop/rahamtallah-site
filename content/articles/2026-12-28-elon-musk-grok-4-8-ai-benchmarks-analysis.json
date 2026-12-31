@@ -49,42 +49,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "إيلون ماسك يستعرض النتائج المعيارية لنموذج «Grok 4.8» متوعداً بإعادة تعريف معايير الذكاء الاصطناعي",
-  "photo_checked": "2026-12-28T15:17:08.241Z",
+  "photo_checked": "2026-12-31T16:10:32.405Z",
   "photos": [
     {
-      "file": "assets/photos/85d9492669f305.webp",
-      "wide": "assets/photos/85d9492669f305-w9502.webp",
+      "file": "assets/photos/9ff5458f9cec05.webp",
+      "wide": "assets/photos/9ff5458f9cec05-waa91.webp",
       "name": {
-        "en": "Elon Musk",
-        "ar": "إيلون ماسك",
-        "fr": "Elon Musk"
+        "ar": "إيلون ماسك وشعار غروك",
+        "en": "Elon Musk and the Grok logo",
+        "fr": "Elon Musk et le logo Grok"
       },
-      "id": "Q317521",
-      "title": "P20250530DT-0007 President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk.jpg",
-      "author": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:P20250530DT-0007_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk.jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/d5f5ae71070cb4.webp",
-      "wide": "assets/photos/d5f5ae71070cb4-w8c90.webp",
-      "name": {
-        "en": "Tim Sweeney",
-        "ar": "تيم سويني",
-        "fr": "Tim Sweeney"
-      },
-      "id": "Q323671",
-      "title": "GDC 2016 TXT8604 Tim Sweeney (25730674112) (cropped2).jpg",
-      "author": "Official GDC",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:GDC_2016_TXT8604_Tim_Sweeney_(25730674112)_(cropped2).jpg",
-      "year": 2016
+      "title": "source:9ff5458f9cec05",
+      "author": "The News International",
+      "publisher": "The News International",
+      "license": "© The News International",
+      "license_url": "https://www.thenews.com.pk/latest/1429285-grok-48-reaches-no-6-on-ai-index-as-18t-looped-model-climbs-ahead-of-select-rivals",
+      "source": "https://www.thenews.com.pk/latest/1429285-grok-48-reaches-no-6-on-ai-index-as-18t-looped-model-climbs-ahead-of-select-rivals",
+      "source_image_url": "https://www.thenews.com.pk/assets/uploads/2026-12-27/1429285_031833_updates.jpg",
+      "source_caption": "Grok 4.8 reaches No. 6 on AI index as 1.8T looped model climbs ahead of select rivals",
+      "dhash": "ae2e9715958d9d4d",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/85d9492669f305-w9502.webp",
+  "image": "assets/photos/9ff5458f9cec05-waa91.webp",
   "kind": "story",
   "summary": "يستعرض التقرير القفزة النوعية لنموذج غروك 4.8 التابع لشركة xAI، معتمداً على معمارية الحلقات المتكررة التي عززت أداءه ليتفوق على منافسين بارزين، وسط طموحات ماسك للوصول إلى المركز الأول عبر نموذج مستقبلي أضخم.",
   "key_points": [

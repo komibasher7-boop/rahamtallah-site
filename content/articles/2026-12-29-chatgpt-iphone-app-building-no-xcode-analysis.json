@@ -50,26 +50,31 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "ChatGPT can now build and deploy iPhone apps directly without requiring the installation of Apple's Xcode software",
-  "photo_checked": "2026-12-29T10:01:26.394Z",
+  "photo_checked": "2026-12-31T16:07:25.229Z",
   "photos": [
     {
-      "file": "assets/photos/c3a96b6c165b0c.webp",
-      "wide": "assets/photos/c3a96b6c165b0c-w9502.webp",
+      "file": "assets/photos/9a6bbdba07a401.webp",
+      "wide": "assets/photos/9a6bbdba07a401-wfcc7.webp",
       "name": {
-        "en": "Sam Altman",
-        "ar": "سام ألتمان",
-        "fr": "Sam Altman"
+        "ar": "واجهة كودكس كلاود توضح إدخال أمر لبرمجة لعبة آي أو إس",
+        "en": "Codex Cloud prompt to add backflips to the iPhone snowboarding game Powderline.",
+        "fr": "Interface Codex Cloud montrant l'invite pour ajouter des sauts périgourdins à un jeu iOS."
       },
-      "id": "Q7407093",
-      "title": "Meeting with Masayoshi Son and Sam Altman (February 3, 2025).jpg",
-      "author": "首相官邸ホームページ / Office of the Prime Minister of Japan Official Website",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025).jpg",
-      "year": 2025
+      "title": "source:9a6bbdba07a401",
+      "author": "9to5Mac",
+      "publisher": "9to5Mac",
+      "license": "© 9to5Mac",
+      "license_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source_image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+      "source_caption": "Codex Cloud prompt to add backflips to the iPhone snowboarding game Powderline.",
+      "dhash": "6534271749513737",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/c3a96b6c165b0c-w9502.webp",
+  "image": "assets/photos/9a6bbdba07a401-wfcc7.webp",
   "kind": "story",
   "summary": "أطلقت OpenAI تحديثاً ثورياً عبر منصة Codex Cloud يتيح للمستخدمين بناء ومعاينة تطبيقات آيفون مباشرة من متصفح الهاتف، متجاوزة المتطلبات التقنية التقليدية وبرامج آبل المعقدة. هذه الخطوة تمثل تحولاً استراتيجياً نحو 'برمجة الانطباع' التي تفتح الباب لغير المتخصصين لدخول عالم تطوير التطبيقات.",
   "key_points": [

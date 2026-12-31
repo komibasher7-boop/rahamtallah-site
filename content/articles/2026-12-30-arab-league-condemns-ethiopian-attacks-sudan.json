@@ -49,26 +49,30 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "The Arab League adopts a resolution condemning Ethiopian attacks on Sudan and supporting its sovereignty",
-  "photo_checked": "2026-12-30T07:04:23.629Z",
+  "photo_checked": "2026-12-31T16:01:35.551Z",
   "photos": [
     {
-      "file": "assets/photos/0bd568047ac8e5.webp",
-      "wide": "assets/photos/0bd568047ac8e5-w9502.webp",
+      "file": "assets/photos/9e5b5fd742ff36.webp",
+      "wide": "assets/photos/9e5b5fd742ff36-w0356.webp",
       "name": {
-        "en": "Abiy Ahmed",
-        "ar": "آبي أحمد علي",
-        "fr": "Abiy Ahmed"
+        "ar": "مسؤولون سعوديون خلال اجتماع طارئ لمجلس جامعة الدول العربية عبر الفيديو لبحث الهجمات على السودان",
+        "en": "Saudi officials during an emergency virtual Arab League ministerial meeting discussing the attacks on Sudan",
+        "fr": "Des responsables saoudiens lors d'une réunion ministérielle virtuelle d'urgence de la Ligue arabe discutant des attaques contre le Soudan"
       },
-      "id": "Q50365049",
-      "title": "Abiy Ahmed Ali, Mohamed al-Menfi and William Ruto before the Third Russia–Africa Summit plenary session.jpg",
-      "author": "Russian Presidential Executive Office",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Abiy_Ahmed_Ali,_Mohamed_al-Menfi_and_William_Ruto_before_the_Third_Russia%E2%80%93Africa_Summit_plenary_session.jpg",
-      "year": 2026
+      "title": "source:9e5b5fd742ff36",
+      "author": "Saudi Gazette",
+      "publisher": "Saudi Gazette",
+      "license": "© Saudi Gazette",
+      "license_url": "https://saudigazette.com.sa/article/667307/saudi-arabia/saudi-arabia-reiterates-unwavering-support-for-sudans-sovereignty",
+      "source": "https://saudigazette.com.sa/article/667307/saudi-arabia/saudi-arabia-reiterates-unwavering-support-for-sudans-sovereignty",
+      "source_image_url": "https://saudigazette.com.sa/saudigazette/uploads/images/2026/12/29/2817269.webp",
+      "dhash": "a3c227359397d1d2",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/0bd568047ac8e5-w9502.webp",
+  "image": "assets/photos/9e5b5fd742ff36-w0356.webp",
   "kind": "story",
   "summary": "عقد مجلس جامعة الدول العربية اجتماعاً وزارياً طارئاً عبر المرئى الرقمي لمناقشة الهجمات على السودان، وأصدر بياناً يدين التدخلات والاعتداءات الإثيوبية على الأراضي السودانية، وسط مواقف عربية متسارعة لدعم وحدة السودان وسيادته وسلامة أراضيه.",
   "key_points": [

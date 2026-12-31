@@ -50,26 +50,30 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Mass displacement of over 10,000 civilians from border villages in Gedaref following military developments and clashes near Gallabat",
-  "photo_checked": "2026-12-29T02:42:29.472Z",
+  "photo_checked": "2026-12-31T16:22:30.520Z",
   "photos": [
     {
-      "file": "assets/photos/117306f8348ec2.webp",
-      "wide": "assets/photos/117306f8348ec2-w9502.webp",
+      "file": "assets/photos/14eae2301a40a5.webp",
+      "wide": "assets/photos/14eae2301a40a5-w0356.webp",
       "name": {
-        "en": "Abiy Ahmed",
-        "ar": "آبي أحمد علي",
-        "fr": "Abiy Ahmed"
+        "ar": "موجة نزوح جماعي للمواطنين من القرى الحدودية في ولاية القضارف هرباً من الاشتباكات العسكرية.",
+        "en": "Civilians fleeing from border villages in Gadarif state due to military clashes.",
+        "fr": "Vague de déplacement massif de citoyens des villages frontaliers de l'État de Gadarif fuyant les affrontements militaires."
       },
-      "id": "Q50365049",
-      "title": "Vladimir Putin and Abiy Ahmed with Zinash Tayachew at the Third Russia-Africa Summit (October 2026).jpg",
-      "author": "Russian Presidential Executive Office",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Abiy_Ahmed_with_Zinash_Tayachew_at_the_Third_Russia-Africa_Summit_(October_2026).jpg",
-      "year": 2026
+      "title": "source:14eae2301a40a5",
+      "author": "The Hindu",
+      "publisher": "The Hindu",
+      "license": "© The Hindu",
+      "license_url": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+      "source": "https://www.thehindu.com/news/international/sudan-declares-ethiopia-aggressor-state-as-thousands-flee-border-fighting/article71866234.ece",
+      "source_image_url": "https://th-i.thgim.com/public/news/national/dwjzk8/article71866260.ece/alternates/LANDSCAPE_1200/AFP__20261227__E3G46NQ__v1__HighRes__SudanEthiopiaArmyConflict.jpg",
+      "dhash": "0c0c060e9aa9b430",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source"
     }
   ],
-  "image": "assets/photos/117306f8348ec2-w9502.webp",
+  "image": "assets/photos/14eae2301a40a5-w0356.webp",
   "kind": "story",
   "summary": "دخل الصراع السوداني مرحلة جديدة شديدة الحساسية عقب اندلاع اشتباكات عسكرية عنيفة قرب معبر القلابات الحدودي بولاية القضارف، ممّا أسفر عن إعلان الخرطوم إثيوبيا «دولة معتدية» واستدعاء سفيرها. وقد تسبب هذا التصعيد في نزوح جماعي لآلاف المواطنين من القرى الحدودية وسط تحذيرات عربية ودولية من اتساع رقعة الحرب لتشمل القرن الأفريقي.",
   "key_points": [

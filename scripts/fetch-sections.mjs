@@ -6,7 +6,7 @@ import { DATA, config, fetchText, parseFeed, readJson, writeJson, clip, hash, de
 const cfg = config();
 const file = path.join(DATA, 'sections.json');
 const prev = readJson(file, {});
-const KEEP_DAYS = 4;
+const KEEP_DAYS = 2;
 const MAX = 80;
 
 function bing(xml) {

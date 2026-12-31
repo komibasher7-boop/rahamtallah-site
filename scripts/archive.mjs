@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, DATA, ARTICLES, readJson, writeJson, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
-import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos, PhotoSet, seriesKey } from './photos.mjs';
+import { attachPhotos, gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos, PhotoSet, seriesKey } from './photos.mjs';
 
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
 const TA_DIR = path.join(DATA, 'trend-articles');
@@ -443,17 +443,9 @@ export async function archiveFor(article, { queries, used = new PhotoSet(), hint
 }
 
 /** Finds, saves and credits the archive photo of one article file; true when it has one now. */
-export async function attachArchive(file, { queries, used = usedPhotos(), hint = '' } = {}) {
-  const a = readJson(file, null);
-  if (!a) return false;
-  const photo = await archiveFor(a, { queries, used, hint });
-  const cur = readJson(file, a);
-  if (photo) {
-    Object.assign(cur, { archive: photo, image: photo.wide });
-    delete cur.image_ai; delete cur.image_prompt; delete cur.photo_tries;
-  } else cur.photo_tries = (cur.photo_tries || 0) + 1;
-  writeJson(file, cur);
-  return Boolean(photo);
+export async function attachArchive(file) {
+  // Permanent rule: no "related" or thematic file photo. Only a verified picture of the story itself.
+  return attachPhotos(file, []);
 }
 
 /** Article files that still have no real local photo — main articles first, then trend articles, newest first. */

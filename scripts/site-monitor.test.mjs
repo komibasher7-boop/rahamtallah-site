@@ -60,7 +60,8 @@ test('a story that disappeared is redirected, with backup, log and undo', async 
     await w.run('--fix'); assert.equal(w.moved()['trends/two-1/'].to, 'trends/');
     const e = fs.readFileSync(path.join(w.dir, 'log.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l)).at(-1);
     assert.equal(e.action, 'redirects'); assert.equal(fs.readFileSync(path.join(w.dir, 'backups', e.backup), 'utf8'), '{}\n');
-    assert.ok(w.sent.some((t) => t.includes('إصلاح تلقائي')));
+    assert.ok(w.j('outbox.json').some((m) => m.text.includes('إصلاح تلقائي')));
+    assert.deepEqual(w.sent.filter((t) => t.includes('إصلاح تلقائي')), []);   // a self-repair needs nobody
     await w.run('--undo', e.id); assert.deepEqual(w.moved(), {});
   } finally { w.end(); }
 });
@@ -90,7 +91,7 @@ test('the same problem is told once, its end too', async () => {
     w.pages['/about/'] = w.html('/about/', { robots: 'noindex' });
     await w.run('--fix'); const n = w.sent.length; await w.run('--fix'); assert.ok(w.sent.length <= n + 1);
     const m = w.sent.length; await w.run('--fix'); assert.equal(w.sent.length, m);
-    w.pages['/about/'] = w.html('/about/'); await w.run('--fix'); assert.match(w.sent.at(-1), /انتهت/);
+    w.pages['/about/'] = w.html('/about/'); await w.run('--fix'); assert.match(w.j('outbox.json').at(-1).text, /انتهت/); assert.doesNotMatch(w.sent.at(-1), /انتهت/);
   } finally { w.end(); }
 });
 test('content quality detects thin and duplicate open stories', async () => {
