@@ -6,7 +6,7 @@ import path from 'node:path';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml } from './lib.mjs';
-import { textIssues, evaluateQualityGate, autoPublishGate } from './quality.mjs';
+import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft } from './quality.mjs';
 
 const args = process.argv.slice(2);
 const topic = args.includes('--topic') ? args[args.indexOf('--topic') + 1] || '' : '';
@@ -69,12 +69,19 @@ for (const model of models) {
       let gate = evaluateQualityGate(readJson(file, {}));
       if (!gate.passed && gate.improvable) {
         console.log(`  ↻ improving article (${gate.issues.join(', ')})`);
-        // Re-check after ensuring summary/description/key_points exist
         gate = evaluateQualityGate(readJson(file, {}));
       }
+      if (!gate.passed) {
+        discardWeakDraft(full.slug);
+        throw new Error(`rejected by permanent quality gate (${gate.issues.join(', ')})`);
+      }
       const pubRes = await autoPublishGate(readJson(file, {}));
-      console.log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100${pubRes.evaluation.issues.length ? ` — ${pubRes.evaluation.issues.join(', ')}` : ''})`);
-      livePublish(pubRes.status === 'published' ? `Newsroom: ${clip(full.title, 50)}` : `Newsroom draft: ${clip(full.title, 45)}`);
+      if (pubRes.reason === 'quality-failed') {
+        discardWeakDraft(full.slug);
+        throw new Error(`rejected by auto-publish quality gate (${pubRes.evaluation.issues.join(', ')})`);
+      }
+      console.log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100)`);
+      if (pubRes.status === 'published') livePublish(`Newsroom: ${clip(full.title, 50)}`);
       console.log(`✓ article: ${a.slug} — ${a.title}`);
       process.exit(0);
     } catch (e) {

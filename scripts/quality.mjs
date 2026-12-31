@@ -148,14 +148,21 @@ export function evaluateQualityGate(x, { sourceTexts = [], existing = null, tran
   const copyRes = sourceCopyCheck(body, sourceTexts);
   if (copyRes.copied) issues.push(`source-copy:${copyRes.maxRatio}`);
 
-  // Anti-duplicate against other site articles
+  // Anti-duplicate against other site articles AND trend articles
   const others = (existing || listArticles()).filter((a) => a.slug !== x.slug);
-  const dup = findDuplicateArticle({ slug: x.slug, title, topic: x.topic, sources: x.sources, date: x.date }, others, { maxDays: 14 });
+  const taDir = path.join(DATA, 'trend-articles');
+  const otherTrends = !existing && fs.existsSync(taDir)
+    ? fs.readdirSync(taDir).filter((f) => f.endsWith('.json')).map((f) => readJson(path.join(taDir, f), null))
+        .filter((t) => t?.slug && t.slug !== x.slug && t.body?.ar)
+        .map((t) => ({ slug: t.slug, title: t.title?.ar || t.term, topic: t.term, sources: t.sources || [], date: t.date, body: t.body.ar }))
+    : [];
+  const allOthers = [...others, ...otherTrends];
+  const dup = findDuplicateArticle({ slug: x.slug, title, topic: x.topic || x.term, sources: x.sources, date: x.date }, allOthers, { maxDays: 14 });
   if (dup) issues.push(`duplicate:${dup.article.slug}`);
   else {
     const pairs = sameText([
       { id: x.slug || 'cand', text: body },
-      ...others.slice(0, 120).map((a) => ({ id: a.slug, text: typeof a.body === 'string' ? a.body : a.body?.ar || '' })),
+      ...allOthers.slice(0, 160).map((a) => ({ id: a.slug, text: typeof a.body === 'string' ? a.body : a.body?.ar || '' })),
     ], 0.28);
     const hit = pairs.find(([a, b]) => a === (x.slug || 'cand') || b === (x.slug || 'cand'));
     if (hit) issues.push(`same-text:${hit[0] === (x.slug || 'cand') ? hit[1] : hit[0]}`);
@@ -326,6 +333,24 @@ export function holdArticle(idOrSlug, reason = 'owner-undo', gateFile = GATE) {
   g.held[id] = reason;
   writeJson(gateFile, g);
   return { id, existed, held: true };
+}
+
+/** Removes an unpublished weak draft so weak/noindex pages never accumulate on the site. */
+export function discardWeakDraft(slug, { root = ROOT, kind = 'article', translationsDir = TR, gateFile = GATE } = {}) {
+  if (!slug) return false;
+  const id = `${kind === 'trend' ? 'trends' : 'articles'}/${slug}/`;
+  const file = kind === 'trend'
+    ? path.join(root, 'data', 'trend-articles', `${slug}.json`)
+    : path.join(root, 'content', 'articles', `${slug}.json`);
+  if (fs.existsSync(file)) fs.rmSync(file, { force: true });
+  const trSlug = path.join(translationsDir, slug);
+  if (kind === 'article' && fs.existsSync(trSlug)) fs.rmSync(trSlug, { recursive: true, force: true });
+  const g = readGate(gateFile);
+  let changed = false;
+  if (g.approved?.[id]) { delete g.approved[id]; changed = true; }
+  if (g.held?.[id]) { delete g.held[id]; changed = true; }
+  if (changed) writeJson(gateFile, g);
+  return true;
 }
 
 /** All live stories with their class: strong (passes everything), improvable (complete but with defects or a double), weak. */

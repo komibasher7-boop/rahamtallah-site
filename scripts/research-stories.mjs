@@ -11,8 +11,8 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
-import { textIssues, evaluateQualityGate, autoPublishGate } from './quality.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
+import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft, readGate, GATE } from './quality.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -276,23 +276,32 @@ Return JSON only:
 ${SUBJECT_RULES}
 
 ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 5000)}`).join('\n\n')}`);
-      const body = a.body || {};
+      const rawBody = a.body || {};
+      const body = Object.fromEntries(['ar', 'en', 'fr'].filter((l) => typeof rawBody[l] === 'string' && rawBody[l].trim()).map((l) => [l, rawBody[l].trim()]));
       if (String(body.ar || '').trim().split(/\s+/).length < READY_WORDS || !a.title?.ar) throw new Error('article too short');
       const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
       if (used.length && publishersOf({ sources: used }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
-      writeJson(file, {
+      const cand = {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
         title: a.title, description: a.description || {}, key_points: a.key_points || {}, body,
         sources: (used.length ? used : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher, ...(s.date ? { date: s.date } : {}) })),
         image: pics.get(t.term.toLowerCase()) || '', news: t.news || '',
-      });
+      };
+      const tGate = evaluateQualityGate(cand, { sourceTexts: (used.length ? used : sources).map((s) => s.text || '') });
+      if (!tGate.passed || !isSearchTrend(cand)) {
+        throw new Error(`rejected by permanent quality gate (${tGate.issues.join(', ') || 'below search trend standard'})`);
+      }
+      writeJson(file, cand);
+      const tg = readGate(GATE);
+      tg.approved ||= {};
+      tg.approved[`trends/${slug}/`] = { at: today(), by: 'auto-gate', score: tGate.score };
+      writeJson(GATE, tg);
       n++;
       log(`    ✓ ${slug}`);
       let real = false;
       try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
       if (!real && needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
-      translateNow(slug);   // online in the language of its country from the first minute
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }
@@ -392,8 +401,13 @@ ${curArt.body}`);
       } catch (e) { log(`  · improvement pass failed: ${e.message}`); }
     }
     const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts });
+    if (pubRes.reason === 'quality-failed') {
+      discardWeakDraft(full.slug);
+      log(`  ✗ discarded weak draft (${pubRes.evaluation.issues.join(', ')})`);
+      continue;
+    }
     log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100${pubRes.evaluation.issues.length ? ` — ${pubRes.evaluation.issues.join(', ')}` : ''})`);
-    livePublish(pubRes.status === 'published' ? `Newsroom: ${clip(full.title, 50)}` : `Newsroom draft: ${clip(full.title, 45)}`);
+    if (pubRes.status === 'published') livePublish(`Newsroom: ${clip(full.title, 50)}`);
   } catch (e) { log(`  ✗ ${e.message}`); }
   await sleep(2000);
 }

@@ -27,7 +27,7 @@ const cfg = read(path.join(ROOT, 'config.json'), {});
 const SITE = env('MONITOR_SITE', `https://${cfg.domain}`).replace(/\/$/, ''), HOST = new URL(SITE).host;
 const LIMITS = { autoRedirects: 20, dropPct: 30, staleHours: 24, republishGapH: 3, slowMs: 5000, minWords: 300, ...(cfg.monitor || {}) };
 const STATE = path.join(DIR, 'state.json'), LOG = path.join(DIR, 'log.jsonl'), OUTBOX = path.join(DIR, 'outbox.json');
-const MOVED = path.join(ROOT, 'data', 'moved.json');
+const MOVED = path.join(ROOT, 'data', 'moved.json'), REMOVED = path.join(ROOT, 'data', 'removed.json');
 const now = () => new Date().toISOString();
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const un = (s) => String(s || '').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
@@ -138,9 +138,12 @@ async function check({ prev, full }) {
   // the main pages must stay open to search engines, the internal search must stay out
   for (const p of ['/', '/en/', '/fr/', '/news/', '/en/news/', '/fr/news/']) if (P.get(SITE + p)?.noindex && !inMap.has(SITE + p)) add('noindex', SITE + p);
   await pool(['/search/', '/en/search/', '/fr/search/'], 3, async (p) => { const r = await get(SITE + p); if (r.st === 200 && !readPage(r.body).noindex) add('search-open', SITE + p); });
-  // 4. addresses that search engines knew an hour ago still lead somewhere
+  // 4. addresses that search engines knew an hour ago still lead somewhere (unless intentionally deleted to 410 in removed.json)
+  const rem = read(REMOVED, {});
   let held = 0;
   await pool(before.filter((u) => !inMap.has(u)), 12, async (u) => {
+    const s = storyOf(u);
+    if (s && rem[s]) { held++; return; }
     const p = P.get(u);
     if (p) { if (p.st === 200 && p.noindex) held++; return; }
     const r = await get(u); if (r.st === 404) add('404', u, 'was in the sitemap'); else if (r.st === 200 && readPage(r.body).noindex) held++;
@@ -220,10 +223,10 @@ function repair(problems, state) {
     const id = newId(); publish(); state.republished = now(); note({ id, action: 'republish', why: lost.slice(0, 5) });
     done.push({ id, text: 'إعادة نشر آخر نسخة سليمة من الموقع' });
   }
-  // b) stories that disappeared: their address leads to the section
-  const known = read(MOVED, {}), langs = {}, stories = new Set();
+  // b) stories that disappeared unexpectedly: their address leads to the section (skip intentionally deleted 410 pages)
+  const known = read(MOVED, {}), rem = read(REMOVED, {}), langs = {}, stories = new Set();
   for (const p of problems.filter((x) => x.k === '404')) {
-    const s = storyOf(p.u); if (!s || known[s] || ['articles', 'trends'].some((d) => fs.existsSync(path.join(ROOT, d === 'articles' ? 'content/articles' : 'data/trend-articles', `${s.split('/')[1]}.json`)))) continue;
+    const s = storyOf(p.u); if (!s || known[s] || rem[s] || ['articles', 'trends'].some((d) => fs.existsSync(path.join(ROOT, d === 'articles' ? 'content/articles' : 'data/trend-articles', `${s.split('/')[1]}.json`)))) continue;
     stories.add(s); const l = new URL(p.u).pathname.match(/^\/([a-z]{2})\//)?.[1]; if (l) (langs[s] ||= []).push(l);
   }
   if (stories.size > LIMITS.autoRedirects) propose('redirects', `تحويل ${stories.size} صفحة مفقودة إلى أقسامها`, { stories: [...stories], langs });
@@ -235,13 +238,51 @@ function repair(problems, state) {
   }
   return done;
 }
-/** Stories of the last 3 days that pass the automatic check: auto-publish when enabled, else wait for owner review. */
+/** Stories of the last 3 days that pass the automatic check: auto-publish when enabled, else wait for owner review. Also enforces permanent weak-page pruning (backup first to MyApps private repo, then delete). */
 async function reviewQueue(state) {
   const gate = path.join(ROOT, 'data', 'quality.json');
   const g0 = read(gate, {});
-  if (g0.gate !== 'approved') return;
   const { audit, autoPublishGate } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
   const { listArticles } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'lib.mjs')).href);
+
+  // Permanent rule: detect any weak/duplicate/noindex pages that appeared later; back up to MyApps private repo first, then delete
+  const pruneScript = path.join(ROOT, 'scripts', 'prune-weak.mjs');
+  if (!DRY && fs.existsSync(pruneScript)) {
+    const { classifySite, runAutoPrune } = await import(pathToFileURL(pruneScript).href);
+    const plan = classifySite({ root: ROOT, gateFile: gate });
+    if (plan.deleted.length > 0) {
+      const myappsGit = path.join(os.homedir(), 'MyApps', '.git');
+      if (fs.existsSync(myappsGit)) {
+        try {
+          await runAutoPrune({ root: ROOT, notify: true, pushSite: true });
+        } catch (e) {
+          await tell(`⚠️ تعذّر النسخ الاحتياطي أو الحذف التلقائي لـ ${plan.deleted.length} صفحة ضعيفة (لم يُحذف شيء): ${String(e.message).slice(0, 180)}`, 'alert');
+        }
+      } else {
+        // Running in cloud CI without local MyApps clone: hold immediately as noindex and signal phone relay to backup+delete
+        const f = path.join(ROOT, 'data', 'quality.json');
+        const g = read(f, {});
+        g.approved ||= {}; g.held ||= {};
+        let heldChanged = false;
+        for (const it of plan.deleted) {
+          if (g.approved[it.id]) { delete g.approved[it.id]; heldChanged = true; }
+          if (!g.held[it.id]) { g.held[it.id] = `weak-pending-prune:${it.reasons[0] || 'weak'}`; heldChanged = true; }
+        }
+        if (heldChanged) {
+          fs.writeFileSync(f, JSON.stringify(g, null, 2) + '\n');
+          const sha = commit(`Monitor: hold ${plan.deleted.length} weak page(s) pending MyApps backup & deletion`, ['data/quality.json']);
+          if (sha) publish();
+        }
+        const sig = plan.deleted.map((d) => d.id).sort().join(',');
+        if (state.lastWeakSig !== sig) {
+          state.lastWeakSig = sig;
+          await tell(`⚠️ رصد المراقب ${plan.deleted.length} صفحة ضعيفة جديدة (أُوقفت مؤقتاً بـ noindex بانتظار النسخ الاحتياطي في MyApps ثم الحذف):\n${plan.deleted.slice(0, 5).map((d) => `• ${d.id} (${d.reasons.join(', ')})`).join('\n')}`, 'weak-prune-needed');
+        }
+      }
+    }
+  }
+
+  if (g0.gate !== 'approved') return;
   const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10);
   if (g0.autoPublish?.enabled === true) {
     const recent = listArticles().filter((a) => String(a.published || a.date).slice(0, 10) >= since && !g0.approved?.[ `articles/${a.slug}/` ] && !g0.held?.[ `articles/${a.slug}/` ]);
