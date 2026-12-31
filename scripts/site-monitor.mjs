@@ -376,7 +376,7 @@ async function main() {
       text = cfgAp.enabled ? '✅ تم تفعيل النشر التلقائي (بحد أقصى 5 مقالات قوية يومياً).' : '⏸️ تم إيقاف النشر التلقائي — ستبقى المقالات الجديدة كمسودات بانتظار موافقتك.';
     } else {
       const cur = readGate();
-      text = `حالة النشر التلقائي: ${cur.autoPublish?.enabled ? 'مفعّل ✅' : 'متوقف ⏸️'} (الحد اليومي: ${cur.autoPublish?.maxPerDay ?? 5})`;
+      text = `حالة النشر التلقائي: ${cur.autoPublish?.enabled ? 'مفعّل ✅' : 'متوقف ⏸️'} (${Number(cur.autoPublish?.maxPerDay ?? 0) > 0 ? `الحد اليومي: ${cur.autoPublish.maxPerDay}` : 'بلا حد يومي — حسب الجودة'})`;
     }
     console.log(text); await tell(text, 'answer'); return;
   }

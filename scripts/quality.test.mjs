@@ -196,6 +196,19 @@ test('quality gate blocks copied source text, duplicates, AdSense violations, an
     assert.equal(savedLog.length, 1);
     assert.equal(savedLog[0].waitLive, true);
     assert.equal(savedLog[0].sent, false);
+
+    // 7. Unlimited daily publishing when maxPerDay === 0 (quality gate remains strict)
+    const gateFileUnl = path.join(root, 'quality-unl.json');
+    const logFileUnl = path.join(root, 'auto-publish-log-unl.json');
+    const approvedMany = {};
+    for (let i = 1; i <= 12; i++) approvedMany[`articles/prev-${i}/`] = { at: today(), by: 'auto-gate' };
+    fs.writeFileSync(gateFileUnl, JSON.stringify({ gate: 'approved', autoPublish: { enabled: true, maxPerDay: 0 }, approved: approvedMany, held: {} }));
+    const slugUnl = `${today()}-thirteenth-strong-story`;
+    makeTranslations(trDir, slugUnl);
+    const resUnl = await autoPublishGate(makeArticle(slugUnl, { body: makeArabicBody(520, 'الطاقة المتجددة') }), {
+      existing: [], gateFile: gateFileUnl, logFile: logFileUnl, translationsDir: trDir, deferNotify: true,
+    });
+    assert.equal(resUnl.status, 'published');
   } finally {
     if (prevNoTg === undefined) delete process.env.NO_TELEGRAM_SEND;
     else process.env.NO_TELEGRAM_SEND = prevNoTg;

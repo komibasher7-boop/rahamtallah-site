@@ -274,9 +274,9 @@ export async function autoPublishGate(article, {
     return { status: 'draft', reason: 'autopublish-paused', id, evaluation: evalRes };
   }
 
-  const cap = Number(g.autoPublish?.maxPerDay ?? 5);
+  const cap = Number(g.autoPublish?.maxPerDay ?? 0);
   const autoToday = Object.values(g.approved).filter((v) => v && v.at === day && v.by === 'auto-gate').length;
-  if (!g.approved[id] && autoToday >= cap) {
+  if (!g.approved[id] && cap > 0 && autoToday >= cap) {
     return { status: 'draft', reason: `daily-cap:${autoToday}/${cap}`, id, evaluation: evalRes };
   }
 
@@ -318,7 +318,7 @@ export async function autoPublishGate(article, {
 
 export function setAutoPublish(enabled, gateFile = GATE) {
   const g = readGate(gateFile);
-  g.autoPublish = { ...(g.autoPublish || { maxPerDay: 5 }), enabled: Boolean(enabled) };
+  g.autoPublish = { ...(g.autoPublish || { maxPerDay: 0 }), enabled: Boolean(enabled) };
   writeJson(gateFile, g);
   return g.autoPublish;
 }

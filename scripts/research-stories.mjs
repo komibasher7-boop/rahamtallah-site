@@ -31,7 +31,7 @@ const log = (...a) => console.log(...a);
 
 // config.autoPublish: few stories, each one read by a person before search engines and lists get it (scripts/quality.mjs)
 const AUTO = cfg.autoPublish || {};
-const storiesLeft = () => (AUTO.storiesPerDay == null ? Infinity : AUTO.storiesPerDay - listArticles().filter((a) => a.ai && a.kind === 'story' && String(a.published || a.date).slice(0, 10) === today()).length);
+const storiesLeft = () => (!AUTO.storiesPerDay || Number(AUTO.storiesPerDay) <= 0 ? Infinity : Number(AUTO.storiesPerDay) - listArticles().filter((a) => a.ai && a.kind === 'story' && String(a.published || a.date).slice(0, 10) === today()).length);
 if (!force && !args.includes('--trends') && storiesLeft() <= 0) { log(`Daily limit of ${AUTO.storiesPerDay} new stories reached.`); process.exit(0); }
 
 // The daily allowance is spread over the day: a minimum gap between two runs, so a burst just after midnight cannot use it all up.

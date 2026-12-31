@@ -246,7 +246,7 @@
     }
   ],
   "storiesPerRun": 3,
-  "researchRunsPerDay": 6,
+  "researchRunsPerDay": 0,
   "trendsInSearch": "best",
   "trendArticlesPerDay": 15,
   "trendKeepDays": 30,
@@ -320,7 +320,7 @@
   "watchRunsPerDay": 0,
   "autoPublish": {
     "trendArticles": false,
-    "storiesPerDay": 5,
+    "storiesPerDay": 0,
     "extraTranslations": false
   }
 }
