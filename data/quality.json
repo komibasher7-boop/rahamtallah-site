@@ -548,13 +548,6 @@
       "words": 500,
       "publishers": 6
     },
-    "trends/jj-gabriel-219b/": {
-      "at": "2026-12-31",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 614,
-      "publishers": 4
-    },
     "trends/covid-news-today-b6b4/": {
       "at": "2026-12-31",
       "by": "auto-gate",
@@ -584,5 +577,7 @@
       "publishers": 6
     }
   },
-  "held": {}
+  "held": {
+    "trends/jj-gabriel-219b/": "weak-pending-prune:duplicate-article:articles/2026-12-31-real-madrid-jj-gabriel-man-utd-transfer/"
+  }
 }
