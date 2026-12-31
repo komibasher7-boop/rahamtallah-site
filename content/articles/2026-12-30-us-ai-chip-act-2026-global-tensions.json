@@ -55,8 +55,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "قانون شرائح الذكاء الاصطناعي الأمريكي الجديد يثير توترات تجارية واسعة مع الصين وأوروبا",
-  "photo_checked": "2026-12-31T16:58:16.837Z",
-  "image": "",
+  "photo_checked": "2026-12-31T17:15:11.354Z",
+  "image": "assets/photos/372f49fb5c8b86-w0356.webp",
   "kind": "story",
   "summary": "دخلت الحرب التكنولوجية بين واشنطن وبكين مرحلة غير مسبوقة مع إقرار الكونغرس لقانون 'تحديث رقابة الصادرات' الذي يفرض تتبعاً دقيقاً للرقائق المتقدمة ويغلق ثغرات الوصول السحابي، وسط معارضة شديدة من الاتحاد الأوروبي الذي يرى في القوانين الجديدة تعدياً على سيادته الاقتصادية.",
   "key_points": [
@@ -66,5 +66,30 @@
     "الرئيس ترامب يقرر تمرير القانون دون توقيعه الشخصي خوفاً من تضرر صادرات الزراعة الأمريكية لبكين.",
     "الصين تلوح بالرد عبر تقييد المواد الخام والأتربة النادرة الحيوية لصناعة التكنولوجيا العالمية."
   ],
-  "verified": 6
+  "verified": 6,
+  "photos": [
+    {
+      "file": "assets/photos/372f49fb5c8b86.webp",
+      "wide": "assets/photos/372f49fb5c8b86-w0356.webp",
+      "name": {
+        "ar": "جنسن هوانغ، الرئيس التنفيذي لشركة إنفيديا، يقدم أجهزة جديدة.",
+        "en": "Jensen Huang, CEO of Nvidia, presents new NVIDIA Vera computers.",
+        "fr": "Jensen Huang, PDG de Nvidia, présente de nouveaux ordinateurs NVIDIA Vera."
+      },
+      "title": "source:372f49fb5c8b86",
+      "author": "BBC",
+      "publisher": "BBC",
+      "license": "© BBC",
+      "license_url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+      "source": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?source=newscura",
+      "source_image_url": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
+      "source_caption": "Image caption, The legislation comes after Nvidia's Jensen Huang admitted having an affair with a suspected Chinese spy.",
+      "dhash": "86e59e366e6e6e4c",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }
