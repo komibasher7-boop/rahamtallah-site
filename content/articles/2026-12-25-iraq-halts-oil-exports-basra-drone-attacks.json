@@ -49,7 +49,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Iraq halts oil exports following drone attacks on three tankers near Basra",
-  "photo_checked": "2026-12-25T10:35:15.387Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "kind": "story",
   "summary": "توقف العراق تماماً عن تصدير النفط بعد سلسلة هجمات بطائرات مسيرة استهدفت ناقلات في مياه البصرة، مما أطلق إنذاراً اقتصادياً وأمنياً دفع بغداد لإرسال وفد رفيع إلى طهران لتجنب تداعيات المواجهة العسكرية في الخليج.",
   "key_points": [
@@ -60,21 +60,30 @@
     "الهجمات تأتي في سياق حرب أوسع بدأت في فبراير بين الولايات المتحدة وإسرائيل من جهة وإيران من جهة أخرى، أدت لإغلاق مضيق هرمز."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/7d7c4467e75cbf.webp",
-    "wide": "assets/photos/7d7c4467e75cbf-wa5bb.webp",
-    "name": {
-      "ar": "محطة البصرة النفطية في مياه الخليج قبالة السواحل العراقية",
-      "en": "The Al Basrah Oil Terminal in the Persian Gulf off Iraq",
-      "fr": "Le terminal pétrolier d'Al Basrah au large des côtes irakiennes"
-    },
-    "title": "US DoD ABOT - hrs 090827-A-9884M-003.jpg",
-    "author": "US Army Specialist Darryl L. Montgomery",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:US_DoD_ABOT_-_hrs_090827-A-9884M-003.jpg",
-    "year": 2009
-  },
-  "image": "assets/photos/7d7c4467e75cbf-wa5bb.webp"
+  "image": "assets/photos/74061f6e715c88-w0356.webp",
+  "photos": [
+    {
+      "file": "assets/photos/74061f6e715c88.webp",
+      "wide": "assets/photos/74061f6e715c88-w0356.webp",
+      "name": {
+        "ar": "ناقلات نفط راسية لتحميل الخام في ميناء البصرة النفطي بالمياه الإقليمية العراقية",
+        "en": "Oil tankers moored at the Basra Oil Terminal in Iraqi territorial waters off the coast of Basra.",
+        "fr": "Pétroliers amarrés au terminal pétrolier de Bassora dans les eaux territoriales irakiennes."
+      },
+      "title": "source:74061f6e715c88",
+      "author": "Alhurra",
+      "publisher": "Alhurra",
+      "license": "© Alhurra",
+      "license_url": "https://alhurra.com/en/63811",
+      "source": "https://alhurra.com/en/63811",
+      "source_image_url": "https://i0.wp.com/alhurra.com/wp-content/uploads/2026/12/2026-11-30T115733Z_1295902946_RC2B1GAP0QXQ_RTRMADP_3_OPEC-IRAQ-SUSPENSION.jpg?fit=1200%2C675&ssl=1",
+      "source_caption": "Oil tankers load crude oil at the Basra Oil Terminal in Iraqi territorial waters, off the coast of Basra, Iraq, August 5, 2025. REUTERS/Mohammed Aty/Archive Photo",
+      "dhash": "0b0302f214f1c3c1",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

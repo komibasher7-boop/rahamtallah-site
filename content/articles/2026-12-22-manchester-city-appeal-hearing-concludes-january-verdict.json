@@ -44,52 +44,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
   "topic": "Manchester City's appeal hearing against Premier League financial rules breach verdict concludes with ruling due in January",
-  "photo_checked": "2026-12-22T07:01:08.884Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "photos": [
     {
-      "file": "assets/photos/48a82ff29faa03.webp",
-      "wide": "assets/photos/48a82ff29faa03-w5a6b.webp",
+      "file": "assets/photos/c82f1ffdd43111.webp",
+      "wide": "assets/photos/c82f1ffdd43111-w9502.webp",
       "name": {
-        "en": "Erling Haaland",
-        "ar": "إيرلينغ هالاند",
-        "fr": "Erling Braut Haaland"
+        "ar": "واجهة ملعب الاتحاد معقل نادي مانشستر سيتي الإنجليزي",
+        "en": "Exterior of the Etihad Stadium, home of Manchester City.",
+        "fr": "Façade de l'Etihad Stadium, stade du club de Manchester City."
       },
-      "id": "Q28967995",
-      "title": "Erling Braut Haaland Norway.jpg",
-      "author": "Jahrenvisuals",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
-      "year": 2026,
-      "team": {
-        "en": "Manchester City F.C.",
-        "ar": "مانشستر سيتي",
-        "fr": "Manchester City FC"
-      }
-    },
-    {
-      "file": "assets/photos/cdf0aceb49c981.webp",
-      "wide": "assets/photos/cdf0aceb49c981-wcd42.webp",
-      "name": {
-        "en": "Gianluigi Donnarumma",
-        "ar": "جانلويجي دوناروما",
-        "fr": "Gianluigi Donnarumma"
-      },
-      "id": "Q20830808",
-      "title": "Norway Italy - June 2025 B 33 - Gianluigi Donnarumma (close-up).jpg",
-      "author": "Original: MichaelEmilio / Derivative work: Danyele",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_B_33_-_Gianluigi_Donnarumma_(close-up).jpg",
-      "year": 2025,
-      "team": {
-        "en": "Manchester City F.C.",
-        "ar": "مانشستر سيتي",
-        "fr": "Manchester City FC"
-      }
+      "title": "source:c82f1ffdd43111",
+      "author": "NewsBytes",
+      "publisher": "NewsBytes",
+      "license": "© NewsBytes",
+      "license_url": "https://www.newsbytesapp.com/news/sports/manchester-city-appeal-hearing-concludes-with-outcome-expected-next-month/story",
+      "source": "https://www.newsbytesapp.com/news/sports/manchester-city-appeal-hearing-concludes-with-outcome-expected-next-month/story",
+      "source_image_url": "https://i.cdn.newsbytesapp.com/images/l147_5041797894323.jpg",
+      "source_caption": "City have denied any wrongdoing",
+      "dhash": "f6af92eab3abc90f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/48a82ff29faa03-w5a6b.webp",
+  "image": "assets/photos/c82f1ffdd43111-w9502.webp",
   "kind": "story",
   "summary": "اختُتمت في العاصمة البريطانية لندن جلسة الاستئناف الخاصة بنادي مانشستر سيتي ضد قرار إدانته بانتهاك 114 قاعدة مالية في الدوري الإنجليزي الممتاز. ومن المنتظر أن تبلغ لجنة الاستئناف الطرفين بقرارها بحلول العشرين من يناير المقبل، وسط ترقب واسع لمستقبل النادي ومكانته في المسابقة.",
   "key_points": [

@@ -50,42 +50,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "ميتا تطلق تطبيق «Muse» للماك لتمكين الذكاء الاصطناعي من التحكم في أجهزة الكمبيوتر",
-  "photo_checked": "2026-12-23T09:47:21.657Z",
-  "photos": [
-    {
-      "file": "assets/photos/8a5bca608f264f.webp",
-      "wide": "assets/photos/8a5bca608f264f-wc53a.webp",
-      "name": {
-        "en": "Mark Zuckerberg",
-        "ar": "مارك زوكربيرغ",
-        "fr": "Mark Zuckerberg"
-      },
-      "id": "Q36215",
-      "title": "Mark Zuckerberg (2025) (cropped).jpg",
-      "author": "Jeff Sainlar; Social Producer and Editor, Meta",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_(2025)_(cropped).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/d2af9dd13163fe.webp",
-      "wide": "assets/photos/d2af9dd13163fe-w95fe.webp",
-      "name": {
-        "en": "John Ternus",
-        "ar": "جون تيرنوس",
-        "fr": "John Ternus"
-      },
-      "id": "Q106028933",
-      "title": "John Ternus at the Apple 50th Anniversary Kickoff.jpg",
-      "author": "Tessa Bury",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:John_Ternus_at_the_Apple_50th_Anniversary_Kickoff.jpg",
-      "year": 2026
-    }
-  ],
-  "image": "assets/photos/8a5bca608f264f-wc53a.webp",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
+  "image": "",
   "kind": "story",
   "summary": "توسع شركة ميتا قدرات مساعدها الذكي «ميوز» عبر إطلاق تطبيق مخصص لنظام ماك يتيح التحكم المباشر في البيانات المحلية، بالتزامن مع إطلاق نماذج متطورة لتوليد الفيديو والصور، وتعاون تقني مفاجئ مع آبل لتشغيل نماذج مفتوحة الأوزان على الأجهزة الاحترافية.",
   "key_points": [

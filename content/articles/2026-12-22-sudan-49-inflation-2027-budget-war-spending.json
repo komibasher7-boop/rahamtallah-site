@@ -34,7 +34,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
   "topic": "Sudan records 49% inflation as 2027 budget prioritizes war spending and curbing bank borrowing",
-  "photo_checked": "2026-12-22T06:57:45.943Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "kind": "story",
   "summary": "سجل التضخم السنوي في السودان 49% في نوفمبر 2026 بالتزامن مع إجازة مجلس الوزراء موجهات موازنة 2027 التي تضع المجهود الحربي وإعادة الإعمار في صدارة الأولويات. وتواجه الحكومة تحدياً مزدوجاً يتمثل في تمويل العمليات العسكرية وتوفير الخدمات الأساسية دون اللجوء إلى الاستدانة المصرفية المسببة للتضخم.",
   "key_points": [
@@ -44,22 +44,5 @@
     "يرى الخبير الاقتصادي هيثم فتحي أن نجاح الموازنة يرتبط بجودة الإدارة والحوكمة أكثر من توفر الموارد، مع توجه لتوقيع مشروعات إقليمية مع مصر وقطر."
   ],
   "verified": 3,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/e467668c3fd868.webp",
-    "wide": "assets/photos/e467668c3fd868-w8d7b.webp",
-    "name": {
-      "ar": "صورة أرشيفية من دارفور والسودان",
-      "en": "Administrator Mark Green Visits clinic in Darfur, Sudan (39018820024)",
-      "fr": "Photo d’archives du Darfour au Soudan"
-    },
-    "title": "Administrator Mark Green Visits clinic in Darfur, Sudan (39018820024).jpg",
-    "author": "USAID in Africa",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:Administrator_Mark_Green_Visits_clinic_in_Darfur,_Sudan_(39018820024).jpg",
-    "year": 2017
-  },
-  "image": "assets/photos/e467668c3fd868-w8d7b.webp"
+  "image": ""
 }

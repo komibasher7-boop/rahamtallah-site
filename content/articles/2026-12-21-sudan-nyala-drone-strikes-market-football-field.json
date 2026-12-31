@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Severe drone strikes hit a market and sports field in Nyala, South Darfur, causing dozens of civilian casualties including children",
-  "photo_checked": "2026-12-21T18:57:13.257Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "kind": "story",
   "summary": "سقط عشرات القتلى والجرحى من المدنيين، بينهم أطفال، إثر ضربات جوية بطائرات مسيرة استهدفت سوقاً محلياً وملعباً لكرة القدم في مدينة نيالا بعاصمة ولاية جنوب دارفور. يأتي هذا الهجوم في ظل تكرار استهداف الأسواق والمرافق المدنية في المدينة، وسط تضارب في حصيلة الضحايا وتصاعد المخاوف من اتساع رقعة الصراع السوداني.",
   "key_points": [
@@ -61,22 +61,29 @@
     "مخاوف إقليمية متزايدة مع تحركات عسكرية محاذية للحدود الإثيوبية في ولاية القضارف واحتمال فتح جبهات قتال جديدة."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/eb8954e297335a.webp",
-    "wide": "assets/photos/eb8954e297335a-w10bd.webp",
-    "name": {
-      "ar": "صورة أرشيفية من دارفور والسودان",
-      "en": "ElFasherDarfurSudan RomanDeckert18022015",
-      "fr": "Photo d’archives du Darfour au Soudan"
-    },
-    "title": "ElFasherDarfurSudan RomanDeckert18022015.jpg",
-    "author": "RomanDeckert",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:ElFasherDarfurSudan_RomanDeckert18022015.jpg",
-    "year": 2015
-  },
-  "image": "assets/photos/eb8954e297335a-w10bd.webp"
+  "image": "assets/photos/6af86414def7bd-w684c.webp",
+  "photos": [
+    {
+      "file": "assets/photos/6af86414def7bd.webp",
+      "wide": "assets/photos/6af86414def7bd-w684c.webp",
+      "name": {
+        "ar": "آثار حروق ورماد على الأرض أمام مبانٍ من الطوب في سوق دوماية بمدينة نيالا في جنوب دارفور",
+        "en": "Scorch marks and ash on the ground outside brick buildings at Domaya market in Nyala, South Darfur.",
+        "fr": "Traces de brûlures et cendres au sol devant des bâtiments en briques au marché de Domaya à Nyala, au Darfour du Sud."
+      },
+      "title": "source:6af86414def7bd",
+      "author": "Radio Dabanga",
+      "publisher": "Radio Dabanga",
+      "license": "© Radio Dabanga",
+      "license_url": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field",
+      "source": "https://www.dabangasudan.org/en/all-news/article/nyala-south-darfur-10-children-among-43-dead-as-drones-hit-market-sports-field",
+      "source_image_url": "https://www.dabangasudan.org/wp-content/uploads/2026/12/%D8%B3%D9%88%D9%82-%D8%AF%D9%88%D9%85%D8%A7%D9%8A%D8%A9.png",
+      "dhash": "570bc22f1f3e2e00",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

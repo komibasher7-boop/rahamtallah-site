@@ -50,58 +50,32 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "جوزيه مورينيو يثير ضجة عالمية بتصريحاته عن 'اليد السوداء' وعرقلة ريال مدريد",
-  "photo_checked": "2026-12-21T08:43:25.987Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "photos": [
     {
-      "file": "assets/photos/c18d0f3a0609e7.webp",
-      "wide": "assets/photos/c18d0f3a0609e7-w9502.webp",
+      "file": "assets/photos/e692bebe48a450.webp",
+      "wide": "assets/photos/e692bebe48a450-w0356.webp",
       "name": {
-        "en": "José Mourinho",
-        "ar": "جوزيه مورينيو",
-        "fr": "José Mourinho"
+        "ar": "جوزيه مورينيو جالساً على مقاعد بدلاء ريال مدريد خلال مباراة الدوري الإسباني أمام ديبورتيفو لا كورونيا في ديسمبر 2026",
+        "en": "José Mourinho seated on the Real Madrid bench during the La Liga match against Deportivo La Coruña in December 2026.",
+        "fr": "José Mourinho assis sur le banc du Real Madrid lors du match de Liga face au Deportivo La Corogne en décembre 2026."
       },
-      "id": "Q79983",
-      "title": "José Mourinho 20250206 (1).jpg",
-      "author": "Zafer",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mourinho_20250206_(1).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/21d3ee3cde88ff.webp",
-      "wide": "assets/photos/21d3ee3cde88ff-wb799.webp",
-      "name": {
-        "en": "Kylian Mbappé",
-        "ar": "كيليان مبابي",
-        "fr": "Kylian Mbappé"
-      },
-      "id": "Q21621995",
-      "title": "Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/c6012b9f8ea403.webp",
-      "wide": "assets/photos/c6012b9f8ea403-w25f4.webp",
-      "name": {
-        "en": "Vinícius Júnior",
-        "ar": "فينيسيوس جونيور",
-        "fr": "Vinicius Júnior"
-      },
-      "id": "Q28973866",
-      "title": "Vinícius Júnior Brazil V Morocco 13 June 2026-207 (cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Vin%C3%ADcius_J%C3%BAnior_Brazil_V_Morocco_13_June_2026-207_(cropped).jpg",
-      "year": 2026
+      "title": "source:e692bebe48a450",
+      "author": "Real France",
+      "publisher": "Real France",
+      "license": "© Real France",
+      "license_url": "https://real-france.fr/mourinho-vinicius-on-laura-quand-les-choses-deviendront-vraiment-serieuses/",
+      "source": "https://real-france.fr/mourinho-vinicius-on-laura-quand-les-choses-deviendront-vraiment-serieuses/",
+      "source_image_url": "https://real-france.fr/wp-content/uploads/2026/12/rc-deportivo-de-a-coruna-v-real-madrid-laliga-ea-sports-2026-27-1.jpg",
+      "dhash": "9c9c1c8e1c182817",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/c18d0f3a0609e7-w9502.webp",
+  "image": "assets/photos/e692bebe48a450-w0356.webp",
   "kind": "story",
   "summary": "يحلل هذا التقرير تصريحات جوزيه مورينيو المثيرة للجدل حول وجود «يد سوداء» تعرقل مسيرة ريال مدريد في الدوري الإسباني، مبيناً خلفيات صراعه مع التحكيم وإدارته المعقدة لنجوم الفريق في ظل فارق الثماني نقاط مع برشلونة.",
   "key_points": [

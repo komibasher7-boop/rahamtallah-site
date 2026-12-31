@@ -45,58 +45,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "واشنطن وبكين تقرران تمديد هدنة الرسوم الجمركية حتى يوليو المقبل لتجنب حرب تجارية شاملة",
-  "photo_checked": "2026-12-24T09:42:25.547Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "photos": [
     {
-      "file": "assets/photos/9b8db33c6f56c3.webp",
-      "wide": "assets/photos/9b8db33c6f56c3-w571b.webp",
+      "file": "assets/photos/40f010bc75562c.webp",
+      "wide": "assets/photos/40f010bc75562c-w69a1.webp",
       "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
+        "ar": "الرئيس الصيني شي جين بينغ والرئيس الأميركي دونالد ترمب جالسين جنباً إلى جنب خلال قمة مجموعة العشرين في فلوريدا",
+        "en": "Chinese President Xi Jinping and U.S. President Donald Trump seated at the G20 summit table in Florida.",
+        "fr": "Le président chinois Xi Jinping et le président américain Donald Trump assis à la table du sommet du G20 en Floride."
       },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 07.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_07.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/2e25349198729b.webp",
-      "wide": "assets/photos/2e25349198729b-wc2fb.webp",
-      "name": {
-        "en": "Xi Jinping",
-        "ar": "شي جين بينغ",
-        "fr": "Xi Jinping"
-      },
-      "id": "Q15031",
-      "title": "Xi Jinping on August 18, 2026 (cropped).jpg",
-      "author": "Presidencia de la República del Ecuador",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Xi_Jinping_on_August_18,_2026_(cropped).jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/54d7857d86985d.webp",
-      "wide": "assets/photos/54d7857d86985d-w5f2f.webp",
-      "name": {
-        "en": "Scott Bessent",
-        "ar": "سكوت بيسنت",
-        "fr": "Scott Bessent"
-      },
-      "id": "Q7435987",
-      "title": "Official portrait of Treasury Secretary Scott Bessent.jpg",
-      "author": "United States Department of the Treasury",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Treasury_Secretary_Scott_Bessent.jpg",
-      "year": 2025
+      "title": "source:40f010bc75562c",
+      "author": "teleSUR English",
+      "publisher": "teleSUR English",
+      "license": "© teleSUR English",
+      "license_url": "https://www.telesurenglish.net/united-states-china-extend-tariff-truce/",
+      "source": "https://www.telesurenglish.net/united-states-china-extend-tariff-truce/",
+      "source_image_url": "https://ikona.telesurenglish.net/content/uploads/2026/12/VUKM66YM2JF55DX56Y6DLTGELI-1.jpg.webp",
+      "source_caption": "Trump claimed that the deal was achieved because of his \"strong relationship\" with Chinese President Xi Jinping, with whom he had a \"four-hour dinner\" at the recent G20 summit in Florida. Photo: G20.",
+      "dhash": "17af95941e5eded6",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/9b8db33c6f56c3-w571b.webp",
+  "image": "assets/photos/40f010bc75562c-w69a1.webp",
   "kind": "story",
   "summary": "وافقت الولايات المتحدة والصين على تمديد الهدنة التجارية الحالية لمدة ستة أشهر إضافية حتى 10 يوليو 2027، مما يوفر استقراراً مؤقتاً للأسواق العالمية في ظل تصاعد التوتر حول تكنولوجيا الذكاء الاصطناعي والمعادن الاستراتيجية.",
   "key_points": [

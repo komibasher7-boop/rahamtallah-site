@@ -49,26 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "SpaceX successfully achieves the first-ever orbital double catch by recovering both the Starship spacecraft and its Super Heavy booster together in South Texas.",
-  "photo_checked": "2026-12-23T00:03:34.980Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "photos": [
     {
-      "file": "assets/photos/1af6ac1dcb4723.webp",
-      "wide": "assets/photos/1af6ac1dcb4723-w9502.webp",
+      "file": "assets/photos/5f508d14b24b92.webp",
+      "wide": "assets/photos/5f508d14b24b92-w6feb.webp",
       "name": {
-        "en": "Elon Musk",
-        "ar": "إيلون ماسك",
-        "fr": "Elon Musk"
+        "ar": "أذرع برج الإطلاق في تكساس تلتقط مركبة ستارشيب الفضائية أثناء هبوطها العمودي مع اشتعال محركاتها",
+        "en": "Launch tower arms catch the descending SpaceX Starship upper stage with engines firing at Starbase, Texas.",
+        "fr": "Les bras de la tour de lancement rattrapent le vaisseau Starship de SpaceX lors de sa descente verticale à Starbase, au Texas."
       },
-      "id": "Q317521",
-      "title": "P20250530MR-0804 President Donald Trump participates in a press conference with departing DOGE adviser Elon Musk.jpg",
-      "author": "The White House",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:P20250530MR-0804_President_Donald_Trump_participates_in_a_press_conference_with_departing_DOGE_adviser_Elon_Musk.jpg",
-      "year": 2025
+      "title": "source:5f508d14b24b92",
+      "author": "Ars Technica",
+      "publisher": "Ars Technica",
+      "license": "© Ars Technica",
+      "license_url": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+      "source_image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2311258450-1152x648.jpg",
+      "source_caption": "Starship performs a flip maneuver, tilting from horizontal to vertical on final descent to Starbase, Texas. Credit: Tim Warner/Getty Images",
+      "dhash": "13261312206242ca",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/1af6ac1dcb4723-w9502.webp",
+  "image": "assets/photos/5f508d14b24b92-w6feb.webp",
   "kind": "story",
   "summary": "نجحت شركة سبيس إكس في تنفيذ أول عملية استعادة مزدوجة لصاروخ مداري في التاريخ، حيث تمكنت أذرع برج الإطلاق في تكساس من التقاط كل من المعزز العمّلاق \"سوبر هيفي\" ومركبة \"ستارشيب\" معاً خلال الرحلة الاختبارية السادسة عشرة.",
   "key_points": [

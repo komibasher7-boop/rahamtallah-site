@@ -50,42 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "هجمات سيبرانية منسقة تستهدف مؤسسات حكومية في إسبانيا وفرنسا وتثير استنفاراً أمنياً في أوروبا",
-  "photo_checked": "2026-12-25T14:01:31.158Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "photos": [
     {
-      "file": "assets/photos/3475a976d98946.webp",
-      "wide": "assets/photos/3475a976d98946-w68b4.webp",
+      "file": "assets/photos/b86db2bd30e47b.webp",
+      "wide": "assets/photos/b86db2bd30e47b-w9502.webp",
       "name": {
-        "en": "Jean-Noël Barrot",
-        "ar": "جون نويل بارو",
-        "fr": "Jean-Noël Barrot"
+        "ar": "لافتة وزارة الداخلية الفرنسية خلف وزير الداخلية لوران نونيز خلال مؤتمر صحفي في ديسمبر 2026",
+        "en": "French Ministry of the Interior backdrop behind Interior Minister Laurent Nunez during a press briefing in December 2026.",
+        "fr": "L'inscription « Ministère de l'Intérieur » derrière le ministre français de l'Intérieur Laurent Nunez lors d'un point presse en décembre 2026."
       },
-      "id": "Q30339198",
-      "title": "Jean-Noël Barrot 2024 (cropped).jpg",
-      "author": "Belgian Presidency of the Council of the EU 2024 from Belgium",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jean-No%C3%ABl_Barrot_2024_(cropped).jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/e46c8bb6111e89.webp",
-      "wide": "assets/photos/e46c8bb6111e89-w723b.webp",
-      "name": {
-        "en": "Laurent Nuñez",
-        "ar": "Laurent Nuñez",
-        "fr": "Laurent Nuñez"
-      },
-      "id": "Q30729111",
-      "title": "Laurent Nuñez.jpg",
-      "author": "Arthur Empereur",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Laurent_Nu%C3%B1ez.jpg",
-      "year": 2019
+      "title": "source:b86db2bd30e47b",
+      "author": "Radio France Internationale",
+      "publisher": "Radio France Internationale",
+      "license": "© Radio France Internationale",
+      "license_url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+      "source": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque",
+      "source_image_url": "https://s.rfi.fr/media/display/9d0fd76a-ffe6-11f1-9a4e-c96e65c7c051/w:1280/p:16x9/AFP-20261219-HL-BVODANT-3425900-v1-HighRes-PoliticsPressConferenceNunezProtests.jpg",
+      "source_caption": "Les mots «ministère de l’Intérieur» sur fond blanc, avec le ministre de l’Intérieur Laurent Nunez au premier plan, floutés, lors du point de presse tenu le 19 décembre 2026. © Benjamin Vodan / Hans Lucas via AFP",
+      "dhash": "17078f8383c36b69",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/3475a976d98946-w68b4.webp",
+  "image": "assets/photos/b86db2bd30e47b-w9502.webp",
   "kind": "story",
   "summary": "تواجه دول أوروبية، لاسيما فرنسا وإسبانيا، موجة غير مسبوقة من الهجمات السيبرانية التي استهدفت البنية التحتية الإدارية والغذائية، وسط اتهامات رسمية لجهات أجنبية بالوقوف وراء هذه العمليات التخريبية التي تزامنت مع عطلات نهاية العام.",
   "key_points": [

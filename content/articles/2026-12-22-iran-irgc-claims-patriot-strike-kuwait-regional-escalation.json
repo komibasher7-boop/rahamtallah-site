@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite-preview",
   "topic": "Iran's IRGC claims missile attack on US Patriot air defense system in Kuwait amid widening regional conflict",
-  "photo_checked": "2026-12-22T06:44:49.115Z",
+  "photo_checked": "2026-12-31T16:56:11.372Z",
   "kind": "story",
   "summary": "أعلن الحرس الثوري الإيراني استهداف منظومة دفاع جوي أميركية من طراز باتريوت في قاعدة علي السالم الجوية بالكويت، في وقت أكدت فيه السلطات الكويتية التصدي لتهديدات جوية دون تأكيد وقوع أضرار. ويعكس التطور اتساع نطاق المواجهة الإقليمية المستمرة منذ فبراير الماضي لتشمل دول الخليج وممرات الملاحة الحيوية.",
   "key_points": [
@@ -60,22 +60,30 @@
     "يأتي التصعيد في سياق توترات متلاحقة شملت ضربة في جنوب العراق وإسقاط مسيّرة أميركية وحوادث ناقلات في مضيق هرمز."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/468dba1150dc3d.webp",
-    "wide": "assets/photos/468dba1150dc3d-w5a6b.webp",
-    "name": {
-      "ar": "صورة أرشيفية تعبيرية للشؤون الدولية",
-      "en": "Photograph of the session on diplomacy and security (Syria)",
-      "fr": "Photo d’archives illustrant l’actualité internationale"
-    },
-    "title": "Photograph of the session on diplomacy and security (Syria).jpg",
-    "author": "Government of Japan",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Photograph_of_the_session_on_diplomacy_and_security_(Syria).jpg",
-    "year": 2019
-  },
-  "image": "assets/photos/468dba1150dc3d-w5a6b.webp"
+  "image": "assets/photos/96376b1d29852d-w0356.webp",
+  "photos": [
+    {
+      "file": "assets/photos/96376b1d29852d.webp",
+      "wide": "assets/photos/96376b1d29852d-w0356.webp",
+      "name": {
+        "ar": "صورة جوية عبر الأقمار الاصطناعية تُظهر منشآت ومبانٍ متضررة في قاعدة علي السالم الجوية بالكويت",
+        "en": "Satellite view showing buildings and damaged structures at Ali Al Salem Air Base in Kuwait.",
+        "fr": "Vue satellite montrant des installations et des bâtiments endommagés à la base aérienne d'Ali Al Salem au Koweït."
+      },
+      "title": "source:96376b1d29852d",
+      "author": "India TV News",
+      "publisher": "India TV News",
+      "license": "© India TV News",
+      "license_url": "https://www.indiatvnews.com/news/world/iran-claims-attack-on-us-missile-defence-system-deployed-at-kuwait-airbase-amid-escalating-tensions-2026-12-22-1062500",
+      "source": "https://www.indiatvnews.com/news/world/iran-claims-attack-on-us-missile-defence-system-deployed-at-kuwait-airbase-amid-escalating-tensions-2026-12-22-1062500",
+      "source_image_url": "https://resize.indiatvnews.com/en/resize/newbucket/1200_-/2026/12/kuwait-airbase-iran-attack-1797902603.jpg",
+      "source_caption": "File picture of the Ali Al Salem Air Base in Kuwait Image Source : AP",
+      "dhash": "3230b2b5950a9261",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }
