@@ -923,14 +923,15 @@ html[dir=ltr] .post-title { line-height: 1.2; }
 }
 .post-act {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
   margin-top: 14px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding-bottom: 2px;
 }
-.post-act::-webkit-scrollbar { display: none; }
+@media (max-width: 480px) {
+  .post-act { gap: 6px; }
+  .post-act .pillbtn { padding: 7px 11px; font-size: .82rem; min-height: 38px; }
+}
 .post-fig { margin: 0 calc(var(--g) * -1); position: relative; }
 .post-fig img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--surface-2); }
 .post-fig figcaption { position: absolute; bottom: 10px; inset-inline-end: 12px; padding: 2px 10px; border-radius: 99px; background: rgb(0 0 0 / .5); color: #fff; font-size: .72rem; }
@@ -1233,19 +1234,21 @@ html[dir=rtl] .c > div { border-radius: 16px 4px 16px 16px; }
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-  animation: wmWrite 1.25s cubic-bezier(.5, 0, .2, 1) .15s both, wmShine 6s cubic-bezier(.6, 0, .25, 1) 1.4s 2;
+  animation: wmWrite .5s cubic-bezier(.4, 0, .2, 1) both, wmShine 6s cubic-bezier(.6, 0, .25, 1) 1.2s 2;
 }
+.drawer .wm, .foot-logo .wm { animation: none; clip-path: none; }
+.drawer .spin { animation: none; }
 :root[data-theme=dark] .wm { background-image: linear-gradient(100deg, #93c5fd 0%, #60a5fa 38%, #ffffff 48%, #2dd4bf 58%, #93c5fd 100%); }
 @media (prefers-color-scheme: dark) { :root[data-theme=system] .wm { background-image: linear-gradient(100deg, #93c5fd 0%, #60a5fa 38%, #ffffff 48%, #2dd4bf 58%, #93c5fd 100%); } }
 @keyframes wmWrite { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -10% 0 0); } }
 @keyframes wmShine { 0%, 62% { background-position: 100% 0; } 100% { background-position: 0 0; } }
-.brand:hover .wm { animation-duration: 1.25s, 1.6s; }
+.brand:hover .wm { animation-duration: .5s, 1.6s; }
 .foot-logo .wm { font-size: 1.85rem; }
 .big { gap: 6px; }
 .big .wm { font-size: clamp(2.3rem, 8.5vw, 3.5rem); }
 .bar .wm { font-size: 1.52rem; }
-@media (max-width: 400px) { .bar .wm { font-size: 1.38rem; } }
-@media (max-width: 325px) { .bar .wm { display: none; } }
+@media (max-width: 400px) { .bar .wm { font-size: 1.26rem; } }
+@media (max-width: 335px) { .bar .wm { display: none; } }
 
 /* ---------- Archive & Alternate Languages ---------- */
 .arch { margin: 0 0 2rem; }

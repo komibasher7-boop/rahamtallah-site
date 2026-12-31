@@ -24,7 +24,7 @@
     var col = isDark ? '#080c14' : '#f5f7fa';
     $$('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', col); });
   }
-  function setTheme(v) { swap(function () { d.setAttribute('data-theme', v); syncThemeColor(v); }); set('theme', v); marks(); }
+  function setTheme(v) { d.setAttribute('data-theme', v); syncThemeColor(v); set('theme', v); marks(); }
   function marks() { $$('[data-theme-set]').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-theme-set') === d.getAttribute('data-theme')); }); }
   var tb = $('#themeBtn');
   if (tb) tb.addEventListener('click', function () { var o = ['system', 'light', 'dark']; setTheme(o[(o.indexOf(d.getAttribute('data-theme')) + 1) % 3]); });
@@ -485,7 +485,7 @@
     if (!ck) return;
     $$('[data-ck-opt]', ck).forEach(function (i) { i.checked = !!(choice && choice[i.getAttribute('data-ck-opt')]); });
     custom(!!full);
-    ck.hidden = false; void ck.offsetWidth; ck.classList.add('show');
+    ck.hidden = false; requestAnimationFrame(function () { ck.classList.add('show'); });
   };
   var closeCookies = function () { if (!ck) return; ck.classList.remove('show'); setTimeout(function () { ck.hidden = true; }, 280); };
 
@@ -623,8 +623,8 @@
 
   // ---------- reader comfort: font size, dock, reading progress fallback, auto-hide top bar, TTS ----------
   var fs = parseFloat(get('fs') || '1');
-  var setFs = function (v) { fs = Math.min(1.4, Math.max(0.85, Math.round(v * 100) / 100)); d.style.setProperty('--fs', fs); set('fs', String(fs)); };
-  setFs(fs);
+  var setFs = function (v) { fs = Math.min(1.4, Math.max(0.85, Math.round(v * 100) / 100)); if (fs === 1) d.style.removeProperty('--fs'); else d.style.setProperty('--fs', fs); set('fs', String(fs)); };
+  if (fs !== 1) d.style.setProperty('--fs', fs);
   $$('[data-fs]').forEach(function (b) { b.addEventListener('click', function () { setFs(fs + 0.075 * +b.getAttribute('data-fs')); }); });
 
   var dock = $('.dock'), topBtn = $('[data-top]'), bar = $('.bar'), prog = $('.progress'), lastY = scrollY, busy = false;

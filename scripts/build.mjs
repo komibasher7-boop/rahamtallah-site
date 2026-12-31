@@ -1,6 +1,7 @@
 // Static site generator → dist/. Zero dependencies.
 // Arabic at /, English at /en/, French at /fr/ — each page fully in its language.
 // Any other language: the whole page is translated live in the browser (assets/app.js).
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
@@ -298,7 +299,7 @@ function small(rel, w = 640) {
   }
   return smallCache.get(key);
 }
-const setOf = (rel) => { const l = [320, 640].map((w) => [small(rel, w), w]).filter(([f]) => f); return l.length ? [...l.map(([f, w]) => `${ua(f)} ${w}w`), `${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w`].join(', ') : ''; };
+const setOf = (rel) => { const l = [320, 640, 800].map((w) => [small(rel, w), w]).filter(([f]) => f); return l.length ? [...l.map(([f, w]) => `${ua(f)} ${w}w`), `${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w`].join(', ') : ''; };
 const srcset = (rel, sizes) => { const l = setOf(rel); return l ? ` srcset="${l}" sizes="${sizes}"` : ''; };
 const SIZES = { lead: '(min-width:1000px) 760px, 100vw', mini: '132px', wide: '(min-width:760px) 640px, 100vw', '': '(min-width:760px) 380px, 100vw', post: '(min-width:840px) 780px, 100vw' };
 /** The first picture starts loading with the page: exactly the size this screen will show (never two downloads). */
@@ -454,11 +455,13 @@ const appsEmpty = () => `<div class="apps-empty"><svg viewBox="0 0 120 120" aria
 // Search Console code(s): the bare code, the whole <meta> tag pasted as is, or several of them
 const VERIFY_G = [].concat(cfg.googleVerification || []).flatMap((v) => { const m = [...String(v).matchAll(/content=["']([^"']+)["']/g)].map((x) => x[1]); return m.length ? m : [String(v).trim().replace(/^google-site-verification\s*[=:]\s*/i, '')]; }).filter((v) => /^[\w-]{10,100}$/.test(v));
 // When AdSense is active, never restrict script/frame/connect/form sources so Auto Ads, SafeFrames and CMP work with zero obstacles.
+const BOOT_INLINE = fs.readFileSync(path.join(ROOT, 'assets', 'boot.js'), 'utf8').replace(/^\s*\/\/.*$/gm, '').replace(/\s*\n\s*/g, ' ').trim();
+const BOOT_HASH = crypto.createHash('sha256').update(BOOT_INLINE).digest('base64');
 const CSP = ADS
   ? "object-src 'none'; base-uri 'self'; upgrade-insecure-requests"
   : [
     "default-src 'self'",
-    "script-src 'self' 'inline-speculation-rules'",
+    `script-src 'self' 'inline-speculation-rules' 'sha256-${BOOT_HASH}'`,
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' https: data:",
     "font-src 'self'",
@@ -506,6 +509,13 @@ ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">
 <meta property="og:image" content="${esc(ogImg)}">${!/og\.png$/.test(ogImg) ? '<meta property="og:image:type" content="image/webp">' : '<meta property="og:image:type" content="image/png">'}<meta property="og:image:width" content="${ogW}"><meta property="og:image:height" content="${ogH}"><meta property="og:image:alt" content="${esc(title || cfg.name)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title || cfg.name)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${esc(ogImg)}"><meta name="twitter:image:alt" content="${esc(title || cfg.name)}">
 ${extraHead}
+${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2')}" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${ua('assets/fonts/Cairo-latin.woff2')}" as="font" type="font/woff2" crossorigin>`}${ADS?.client && ads ? `
+<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
+<link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">` : ''}
+<link rel="stylesheet" href="${asset('assets/style.css')}">
+<script>${BOOT_INLINE}</script>${ADS?.client && ads ? `
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous" data-adsense></script>` : ''}
+<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}},{"not":{"href_matches":"${BASE}*search*"}}]},"eagerness":"moderate"}]}</script>
 ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
 <meta name="theme-color" content="#080c14" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
@@ -515,14 +525,6 @@ ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}"
 <link rel="apple-touch-icon" href="${ua('assets/icon-180.png')}">
 <link rel="manifest" href="${ua('manifest.webmanifest')}">
 <link rel="alternate" type="application/rss+xml" title="${esc(cfg.name)}" href="${u('feed.xml')}">
-${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2')}" as="font" type="font/woff2" crossorigin>` : `<link rel="preload" href="${ua('assets/fonts/Cairo-latin.woff2')}" as="font" type="font/woff2" crossorigin>`}
-<link rel="preload" href="${ua('assets/fonts/DancingScript-name.woff2')}" as="font" type="font/woff2" crossorigin>${ADS?.client && ads ? `
-<link rel="preconnect" href="https://pagead2.googlesyndication.com" crossorigin>
-<link rel="dns-prefetch" href="https://googleads.g.doubleclick.net">` : ''}
-<link rel="stylesheet" href="${asset('assets/style.css')}">
-<script src="${asset('assets/boot.js')}" data-base="${BASE}"></script>${ADS?.client && ads ? `
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous" data-adsense></script>` : ''}
-<script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}},{"not":{"href_matches":"${BASE}*search*"}}]},"eagerness":"moderate"}]}</script>
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
 <body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${cfg.domain ? ` data-host="${esc(cfg.domain)}"` : ''}${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
@@ -830,7 +832,7 @@ ${st.length < 3 && (sections[k] || []).length ? `<section class="block">${sh(new
     const leadTrend = featuredTrends.slice(0, 8).find((ta) => ta.image && !ta.archive?.related) || featuredTrends.find((ta) => ta.image) || featuredTrends[0];
     const restTrends = featuredTrends.filter((ta) => ta !== leadTrend);
     page({
-      path: 'trends/', title: S.trendsTitle[LI], active: 'trends', cls: 'trends-page', noindex: !searchTrends.length, ads: TREND_ADS, lastmod: newestOf([...searchTrends.map((a) => a.updated || a.date), explained.length && explainedRaw.updated]), description: S.trendsSub[LI],
+      path: 'trends/', title: S.trendsTitle[LI], active: 'trends', cls: 'trends-page', noindex: !searchTrends.length, ads: TREND_ADS, image: leadTrend ? absImg(leadTrend) : '', extraHead: leadTrend?.image ? preloadImg(leadTrend.image, SIZES.wide) : '', lastmod: newestOf([...searchTrends.map((a) => a.updated || a.date), explained.length && explainedRaw.updated]), description: S.trendsSub[LI],
       jsonld: [crumbs([[S.home[LI], abs()], [S.trends[LI], abs('trends/')]])],
       body: `<div class="wrap"><header class="ph trends-ph"><div class="trends-ph-top"><span class="trends-badge"><span class="tk-live" aria-hidden="true"></span>${T('now')}</span>${explainedRaw.updated ? `<span class="trends-up">${T('updated')} ${time(explainedRaw.updated)}</span>` : ''}</div><h1>${T('trendsTitle')}</h1><p>${T('trendsSub')}</p>${filterBar}</header>
 ${featuredTrends.length ? `<section class="trends-sec">${sh('latestTrends')}${leadTrend ? `<div class="trends-lead">${taCard(leadTrend, 'wide')}</div>` : ''}${restTrends.length ? `<div class="grid g3 trends-grid">${restTrends.map((ta) => taCard(ta)).join('')}</div>` : ''}</section>` : ''}
