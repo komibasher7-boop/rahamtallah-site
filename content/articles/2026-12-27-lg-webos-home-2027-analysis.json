@@ -44,7 +44,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "إل جي تكشف عن واجهة \"webOS Home\" الجديدة كلياً لإعادة تعريف تجربة التلفزيونات الذكية",
-  "photo_checked": "2026-12-31T18:01:34.922Z",
+  "photo_checked": "2026-12-31T20:01:06.373Z",
   "kind": "story",
   "summary": "كشفت شركة إل جي للإلكترونيات عن واجهة \"webOS Home\" الثورية لعام 2027، والتي تنتقل من نموذج \"التطبيقات أولاً\" إلى نموذج \"المحتوى أولاً\". يهدف النظام الجديد إلى توحيد تجربة البث والألعاب والرياضة في منصة ذكية مدعومة بالذكاء الاصطناعي وشراكات عالمية واسعة.",
   "key_points": [
@@ -55,5 +55,29 @@
     "مخاوف من زيادة المحتوى الممول والإعلانات ضمن الواجهة الجديدة كجزء من استراتيجية الربحية لشركة إل جي."
   ],
   "verified": 5,
-  "image": ""
+  "image": "assets/photos/3d328b0aba22f0-w98cb.webp",
+  "photos": [
+    {
+      "file": "assets/photos/3d328b0aba22f0.webp",
+      "wide": "assets/photos/3d328b0aba22f0-w98cb.webp",
+      "name": {
+        "ar": "واجهة مستخدم نظام webOS Home الجديدة من إل جي لعام 2027.",
+        "en": "LG's new webOS Home user interface for 2027.",
+        "fr": "La nouvelle interface utilisateur webOS Home de LG pour 2027."
+      },
+      "title": "source:3d328b0aba22f0",
+      "author": "iPhone",
+      "publisher": "iPhone",
+      "license": "© iPhone",
+      "license_url": "https://www.gsmdome.com/lg-details-webos-home-for-2027-tvs-with-content-first-navigation-and-ai-controls",
+      "source": "https://www.gsmdome.com/lg-details-webos-home-for-2027-tvs-with-content-first-navigation-and-ai-controls",
+      "source_image_url": "https://www.gsmdome.com/wp-content/uploads/2026/12/lg-webos-27-webos-home-televizoare-lg-cover-a99356-001.jpg",
+      "dhash": "414d6d716972a484",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

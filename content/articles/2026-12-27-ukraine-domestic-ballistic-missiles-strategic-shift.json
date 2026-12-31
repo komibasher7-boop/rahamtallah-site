@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "أوكرانيا تدخل نادي الصواريخ الباليستية بإنتاج محلي وتستهدف العمق الروسي لأول مرة",
-  "photo_checked": "2026-12-31T18:01:28.714Z",
+  "photo_checked": "2026-12-31T20:00:59.962Z",
   "kind": "story",
   "summary": "نجاح أوكرانيا في إدخال صواريخ بالستية محلية الصنع إلى الخدمة واستهداف العمق الروسي يمثل تحولاً جوهرياً في الحرب، حيث تسعى كييف لتجاوز القيود الغربية المفروضة على الأسلحة بعيدة المدى وتقليل اعتمادها العسكري الكلي على الحلفاء.",
   "key_points": [
@@ -61,5 +61,30 @@
     "التحول نحو الإنتاج المحلي يهدف لتجاوز الشروط الأمريكية المقيدة لاستخدام صواريخ 'أتاكمز' (ATACMS) داخل الأراضي الروسية."
   ],
   "verified": 6,
-  "image": ""
+  "image": "assets/photos/0dd1a915c70318-w9502.webp",
+  "photos": [
+    {
+      "file": "assets/photos/0dd1a915c70318.webp",
+      "wide": "assets/photos/0dd1a915c70318-w9502.webp",
+      "name": {
+        "ar": "جنود من اللواء الصاروخي التاسع عشر الأوكراني يستعدون لإطلاق صاروخ محلي الصنع.",
+        "en": "Officers of the Ukrainian 19th Missile Brigade prepare a domestically produced missile.",
+        "fr": "Des officiers de la 19e brigade de missiles ukrainienne préparent un missile de fabrication nationale."
+      },
+      "title": "source:0dd1a915c70318",
+      "author": "Newsday",
+      "publisher": "Newsday",
+      "license": "© Newsday",
+      "license_url": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+      "source": "https://www.newsday.com/news/nation/russia-ukraine-war-poland-drone-attack-p65467",
+      "source_image_url": "https://cdn.newsday.com/ace/c:N2NiMjM5MmEtZTI4NC00:ODUxZjlmZDgtYWFjNS00/landscape/1280",
+      "source_caption": "Officers of Ukraine's 19th Missile Brigade, known as \"Saint Barbara\", prepare a Ukrainian-made FP-5 Flamingo long-range cruise missile for a strike on Russia, at an undisclosed location in Ukraine, late Saturday, Dec. 26, 2026. Credit: AP/Efrem Lukatsky",
+      "dhash": "1b0507071e1e1f1f",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

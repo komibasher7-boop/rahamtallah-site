@@ -50,8 +50,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "ChatGPT can now build and deploy iPhone apps directly without requiring the installation of Apple's Xcode software",
-  "photo_checked": "2026-12-31T18:01:20.972Z",
-  "image": "",
+  "photo_checked": "2026-12-31T20:00:49.247Z",
+  "image": "assets/photos/9a6bbdba07a401-wfcc7.webp",
   "kind": "story",
   "summary": "أطلقت OpenAI تحديثاً ثورياً عبر منصة Codex Cloud يتيح للمستخدمين بناء ومعاينة تطبيقات آيفون مباشرة من متصفح الهاتف، متجاوزة المتطلبات التقنية التقليدية وبرامج آبل المعقدة. هذه الخطوة تمثل تحولاً استراتيجياً نحو 'برمجة الانطباع' التي تفتح الباب لغير المتخصصين لدخول عالم تطوير التطبيقات.",
   "key_points": [
@@ -61,5 +61,30 @@
     "منافسة محتدمة في هذا المجال مع منصات أخرى مثل Google Antigravity وGrok Build التي تسعى لتبسيط عملية البرمجة.",
     "آبل تواصل تشديد الرقابة على التطبيقات التي يتم إنشاؤها عبر الذكاء الاصطناعي لحماية نظامها البيئي المغلق."
   ],
-  "verified": 6
+  "verified": 6,
+  "photos": [
+    {
+      "file": "assets/photos/9a6bbdba07a401.webp",
+      "wide": "assets/photos/9a6bbdba07a401-wfcc7.webp",
+      "name": {
+        "ar": "واجهة منصة Codex Cloud التي تتيح للمستخدمين تعديل تطبيقات iOS مباشرة عبر الأوامر النصية.",
+        "en": "The Codex Cloud interface allowing users to modify iOS applications directly through text prompts.",
+        "fr": "L'interface de la plateforme Codex Cloud permettant aux utilisateurs de modifier des applications iOS directement via des invites textuelles."
+      },
+      "title": "source:9a6bbdba07a401",
+      "author": "9to5Mac",
+      "publisher": "9to5Mac",
+      "license": "© 9to5Mac",
+      "license_url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source_image_url": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&strip=all&resize=1200,628",
+      "source_caption": "Codex Cloud prompt to add backflips to the iPhone snowboarding game Powderline.",
+      "dhash": "6534271749513737",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

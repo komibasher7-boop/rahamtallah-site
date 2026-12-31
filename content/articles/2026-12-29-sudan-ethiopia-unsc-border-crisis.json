@@ -45,8 +45,8 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Sudan expresses deep disappointment as the UN Security Council holds a closed session regarding border attacks and Ethiopian escalations",
-  "photo_checked": "2026-12-31T18:01:18.033Z",
-  "image": "",
+  "photo_checked": "2026-12-31T20:00:39.603Z",
+  "image": "assets/photos/7a40f950e744b2-wce36.webp",
   "kind": "story",
   "summary": "أبدى السودان خيبة أمله عقب تحويل مجلس الأمن الدولي جلسة مناقشة التوترات الحدودية مع إثيوبيا إلى مغلقة، في وقت تتصاعد فيه المواجهات العسكرية بشرق البلاد. وتتزايد المخاوف الإقليمية والدولية من انزلاق المنطقة نحو صراع إقليمي واسع مع تبادل الاتهامات بين الخرطوم وأديس أبابا وتفاقم أزمة النازحين.",
   "key_points": [
@@ -56,5 +56,30 @@
     "نزوح الآلاف من ولاية القضارف ومخاوف أممية وإقليمية من تحول الحرب إلى صراع إقليمي يهدد الاستقرار في القرن الأفريقي.",
     "قوى سياسية سودانية تحذر من تدويل الحرب وتحول شرق السودان إلى ساحة لتصفية الحسابات والحروب بالإنابة."
   ],
-  "verified": 5
+  "verified": 5,
+  "photos": [
+    {
+      "file": "assets/photos/7a40f950e744b2.webp",
+      "wide": "assets/photos/7a40f950e744b2-wce36.webp",
+      "name": {
+        "ar": "آلاف الأشخاص يفرون من ولاية القضارف في الأيام الأخيرة",
+        "en": "Thousands of people have been fleeing Gedaref state in recent days",
+        "fr": "Des milliers de personnes ont fui l'État de Gedaref ces derniers jours"
+      },
+      "title": "source:7a40f950e744b2",
+      "author": "BBC",
+      "publisher": "BBC",
+      "license": "© BBC",
+      "license_url": "https://www.bbc.com/news/articles/cqkggny12j9ro",
+      "source": "https://www.bbc.com/news/articles/cqkggny12j9ro",
+      "source_image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+      "source_caption": "Thousands of people have been fleeing Gedaref state in recent days",
+      "dhash": "6b1f3f6af158ace5",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }
