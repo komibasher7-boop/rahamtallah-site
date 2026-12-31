@@ -1,67 +1,16 @@
 {
- "at": "2026-12-31T16:32:52.073Z",
- "ok": false,
+ "at": "2026-12-31T17:33:06.623Z",
+ "ok": true,
  "stats": {
-  "pages": 450,
-  "sitemap": 435,
+  "pages": 453,
+  "sitemap": 438,
   "moved": 1,
-  "ms": 148,
-  "built": "Thu, 31 Dec 2026 16:31:10 GMT"
+  "ms": 198,
+  "built": "Thu, 31 Dec 2026 17:32:49 GMT"
  },
- "problems": [
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/topics/abiy-ahmed/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/topics/vladimir-putin/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/topics/mark-zuckerberg/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/topics/abiy-ahmed/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/topics/mark-zuckerberg/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/topics/mark-zuckerberg/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/topics/abiy-ahmed/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/topics/vladimir-putin/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/topics/vladimir-putin/",
-   "d": "was in the sitemap"
-  }
- ],
- "done": [
-  {
-   "id": "3c0aac",
-   "text": "تحويل 3 من الصفحات المفقودة إلى قسمها"
-  }
- ],
+ "problems": [],
+ "done": [],
  "pending": [],
  "gsc": null,
- "text": "⚠️ rahamtallah.com: 9 مشكلة\nفُحصت 450 صفحة، منها 435 في sitemap، و1 عنوان قديم. متوسط الاستجابة 148 مللي ثانية.\n\n• صفحات مفقودة (404): 9\n   /fr/topics/abiy-ahmed/ (was in the sitemap)\n   /fr/topics/vladimir-putin/ (was in the sitemap)\n   /en/topics/mark-zuckerberg/ (was in the sitemap)\n\n🔧 إصلاح تلقائي:\n• تحويل 3 من الصفحات المفقودة إلى قسمها (رقم 3c0aac)"
+ "text": "✅ rahamtallah.com: لا مشاكل\nفُحصت 453 صفحة، منها 438 في sitemap، و1 عنوان قديم. متوسط الاستجابة 198 مللي ثانية.\n\n✔️ انتهت: صفحات مفقودة (404)"
 }
