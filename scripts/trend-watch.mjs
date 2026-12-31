@@ -60,7 +60,7 @@ const now = new Date().toISOString();
 for (const [k] of terms) if (!seen[k]) seen[k] = now;
 for (const k of Object.keys(seen)) if (Date.now() - new Date(seen[k]) > 14 * 864e5) delete seen[k];   // remember for 14 days so old trends never reappear as "new"
 
-const run = fresh.length >= (cfg.watchMinNew || 1) && runsToday < CAP;
+const run = cfg.autoPublish?.trendArticles !== false && fresh.length >= (cfg.watchMinNew || 1) && runsToday < CAP;
 writeJson(STATE, { day: today(), runs: runsToday + (run ? 1 : 0), lastCheck: now, lastNew: fresh.slice(0, 12).map(([, e]) => e.term), seen });
 console.log(`${fresh.length} new rising trend(s)${fresh.length ? ': ' + fresh.slice(0, 8).map(([, e]) => `${e.term} [${[...e.countries].join(',')}]`).join(' · ') : ''}`);
 console.log(run ? '→ writing and publishing now' : runsToday >= CAP ? `→ daily cap reached (${CAP})` : '→ nothing new to write');

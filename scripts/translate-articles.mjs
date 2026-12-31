@@ -45,7 +45,7 @@ async function gemini(prompt) {
 
 let done = 0, failed = 0;
 const ONLY = args.includes('--only') ? String(args[args.indexOf('--only') + 1] || '').split(',').filter(Boolean) : null;
-const want = (l) => !ONLY || ONLY.includes(l);
+const want = (l) => (!ONLY || ONLY.includes(l)) && (cfg.autoPublish?.extraTranslations !== false || ['ar', 'en', 'fr'].includes(l));   // other languages: paused, those pages are never in search
 const list = listArticles().slice(0, 40);
 const TA = path.join(DATA, 'trend-articles');
 const trends = (fs.existsSync(TA) ? fs.readdirSync(TA).filter((f) => f.endsWith('.json')).map((f) => ({ file: path.join(TA, f), ...readJson(path.join(TA, f), {}) })) : [])

@@ -317,5 +317,10 @@
   },
   "googleVerification": "86fP2lHU0zaHHBy4QHp8iEWVes0MeY9RBwRjJ6Suv1I",
   "bingVerification": "",
-  "watchRunsPerDay": 0
+  "watchRunsPerDay": 0,
+  "autoPublish": {
+    "trendArticles": false,
+    "storiesPerDay": 2,
+    "extraTranslations": false
+  }
 }
