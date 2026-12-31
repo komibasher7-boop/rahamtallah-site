@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "OpenAI launches ChatGPT's new multimodal voice model capable of seeing, listening, and speaking simultaneously alongside Skydive voice control on Windows",
-  "photo_checked": "2026-12-18T23:58:41.388Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "أطلقت شركة «أوبن إيه آي» نموذجها الصوتي الجديد «GPT-Live-1.2» القادر على الاستماع والتحدث ورؤية الكاميرا أو الشاشة في وقت واحد، بالتزامن مع توسيع أدواتها التفاعلية عبر ميزة «سكاي دايف» للتحكم الصوتي بحواسيب ماك و«الواجهة الذكية» المدعومة بنموذج «GPT-6». وتضع هذه الحزمة الشركة في مواجهة مباشرة مع «غوغل» و«أنثروبيك»، فيما تبرز اللهجة العربية المصرية ضمن الأصوات الجديدة وتطفو تساؤلات حول السلامة وتصميم البرمجيات.",
   "key_points": [
@@ -60,21 +60,5 @@
     "كشفت الشركة أيضاً عن «الواجهة الذكية» المدعومة بـGPT-6 لتوليد عناصر بصرية تفاعلية بدل الاكتفاء بالنصوص الطويلة."
   ],
   "verified": 6,
-  "image": "assets/photos/5150667e57b335-w090f.webp",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/5150667e57b335.webp",
-    "wide": "assets/photos/5150667e57b335-w090f.webp",
-    "name": {
-      "ar": "متحدث يشارك في مؤتمر حول تكنولوجيا الذكاء الاصطناعي والمستقبل.",
-      "en": "A speaker at a conference on AI technology and the future.",
-      "fr": "Un intervenant lors d'une conférence sur la technologie de l'IA."
-    },
-    "title": "Is artificial intelligence our future.jpg",
-    "author": "Elekes Andor",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Is_artificial_intelligence_our_future.jpg",
-    "year": 2018
-  }
+  "image": ""
 }

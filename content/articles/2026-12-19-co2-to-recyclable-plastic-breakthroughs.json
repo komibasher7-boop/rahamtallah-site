@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Chemists develop a process to turn carbon dioxide from the air into recyclable plastic",
-  "photo_checked": "2026-12-19T07:45:42.702Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "كشفت دراستان علميتان بارزتان في اليابان والولايات المتحدة عن مسارين جديدين لتحويل ثاني أكسيد الكربون إلى لدائن قابلة لإعادة التدوير، أحدهما يلتقط الغاز مباشرة من الهواء العادي في درجة حرارة الغرفة دون محفّزات أو ضغط. وبينما تفتح هذه النتائج آفاقاً لمواد دائرية أقل اعتماداً على الوقود الأحفوري، لا تزال التحديات المتعلقة بالرطوبة والتكلفة والبصمة الكربونية تحول دون وصفها بحل مناخي فوري.",
   "key_points": [
@@ -60,21 +60,5 @@
     "تظل التقنيتان في نطاق المنصّات المخبرية الدائرية، إذ لم تُحسم بعد تكلفتهما الصناعية أو بصمتهما الكربونية الكاملة، كما يعاني النموذج الياباني من حساسية عالية للرطوبة."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/9028883fc6e0b7.webp",
-    "wide": "assets/photos/9028883fc6e0b7-wa36b.webp",
-    "name": {
-      "ar": "زجاجات بلاستيكية مفروزة في مصنع لإعادة التدوير في سلوفينيا.",
-      "en": "Sorted plastic bottles at a recycling plant in Slovenia.",
-      "fr": "Bouteilles en plastique triées dans une usine de recyclage en Slovénie."
-    },
-    "title": "Plastic bottles for recycling.jpg",
-    "author": "Radulf del Maresme",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Plastic_bottles_for_recycling.jpg",
-    "year": 2010
-  },
-  "image": "assets/photos/9028883fc6e0b7-wa36b.webp"
+  "image": ""
 }

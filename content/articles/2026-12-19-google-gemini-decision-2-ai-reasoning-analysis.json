@@ -40,7 +40,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.1-flash-lite",
   "topic": "Google releases Gemini Decision 2 with major upgrades to AI reasoning and decision-making capabilities",
-  "photo_checked": "2026-12-19T20:58:35.496Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "أطلقت غوغل في 15 ديسمبر 2026 نموذج «جيميني ديسيجن 2» المتخصص في التقييم والتصنيف واتخاذ القرارات الاحتمالية بسرعة فائقة، محققاً قفزة بـ13 نقطة لتصدر مؤشر نماذج القرار. وبينما يرسخ النموذج توجه المؤسسات نحو فصل مهام الحكم الآلي السريع عن التوليد اللغوي، تبرز مقايضات مهمة تتعلق بتكلفة المهمة الواحدة وإعادة معايرة الأنظمة وسيادة البيانات.",
   "key_points": [
@@ -50,21 +50,5 @@
     "يتطلب الانتقال من الإصدار الأول إعادة معايرة العتبات الاحتمالية، كما لا تقدم غوغل التزاماً بإقامة البيانات خلال مرحلة المعاينة السحابية، وهو عامل مهم للمؤسسات المنظمة في العالم العربي."
   ],
   "verified": 4,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/951a0a03c78641.webp",
-    "wide": "assets/photos/951a0a03c78641-wa36b.webp",
-    "name": {
-      "ar": "مبنى مكاتب تابع لشركة غوغل في مدينة صني فيل بولاية كاليفورنيا.",
-      "en": "A Google office building in Sunnyvale, California.",
-      "fr": "Un immeuble de bureaux de Google à Sunnyvale, en Californie."
-    },
-    "title": "Google office building 1265 Crossman, Sunnyvale.jpg",
-    "author": "Grendelkhan",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Google_office_building_1265_Crossman,_Sunnyvale.jpg",
-    "year": 2019
-  },
-  "image": "assets/photos/951a0a03c78641-wa36b.webp"
+  "image": ""
 }

@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-flash-latest",
   "topic": "Magnitude 7.2 earthquake hits near Hokkaido as Japan issues megaquake advisory",
-  "photo_checked": "2026-12-19T01:07:16.876Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "ضرب زلزال قوي بلغت شدته 7.2 درجات الساحل الشرقي لجزيرة هوكايدو شمال اليابان دون وقوع إصابات أو أضرار كبرى، مما دفع السلطات لإصدار تحذير استشاري من احتمالية وقوع «زلزال هائل» خلال أسبوع. ورغم تباين التقديرات الدولية لعمق البؤرة، أكدت الهيئات الرسمية سلامة المنشآت النووية واستبعاد خطر حدوث موجات تسونامي مدمرة.",
   "key_points": [
@@ -61,20 +61,30 @@
     "تباين في قراءات العمق بين وكالة الأرصاد اليابانية (40 كم) وهيئة المسح الجيولوجي الأمريكية (حوالي 80 كم)."
   ],
   "verified": 6,
-  "image": "assets/photos/92c9b57f3147f4-w881a.webp",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/92c9b57f3147f4.webp",
-    "wide": "assets/photos/92c9b57f3147f4-w881a.webp",
-    "name": {
-      "ar": "ساحل جزيرة هوكايدو اليابانية، حيث تكثر التكوينات الصخرية والمناظر الطبيعية.",
-      "en": "The rugged coastline of Hokkaido, Japan, featuring rocky cliffs.",
-      "fr": "Le littoral escarpé d'Hokkaido, au Japon, avec ses falaises rocheuses."
-    },
-    "title": "Cape Tachimachi",
-    "author": "雷太",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0/",
-    "source": "https://www.flickr.com/photos/128275472@N07/51972951108"
-  }
+  "image": "assets/photos/ab491dac7fb624-w9b4d.webp",
+  "photos": [
+    {
+      "file": "assets/photos/ab491dac7fb624.webp",
+      "wide": "assets/photos/ab491dac7fb624-w9b4d.webp",
+      "name": {
+        "ar": "مسؤول في وكالة الأرصاد الجوية اليابانية يشير إلى خريطة منطقة التحذير من الزلزال المحتمل قبالة هوكايدو خلال مؤتمر صحفي في طوكيو",
+        "en": "A Japan Meteorological Agency official points to a map of the potential megaquake advisory zone off Hokkaido during a press briefing in Tokyo",
+        "fr": "Un responsable de l'Agence météorologique japonaise désigne la carte de la zone d'alerte au mégaséisme au large de Hokkaidō lors d'un point de presse à Tokyo"
+      },
+      "title": "source:ab491dac7fb624",
+      "author": "NTD News",
+      "publisher": "NTD News",
+      "license": "© NTD News",
+      "license_url": "https://www.ntd.com/magnitude-7-2-earthquake-shakes-japan_1192043.html",
+      "source": "https://www.ntd.com/magnitude-7-2-earthquake-shakes-japan_1192043.html",
+      "source_image_url": "https://i.ntd.com/assets/uploads/2026/12/id1192288-Japan_Earthquake_26352606144801.jpg-900x506.webp",
+      "source_caption": "Officials from Japan's National Disaster Management Agency and Japan Meteorological Agency announce a major earthquake advisory following a magnitude 7.2 earthquake off the eastern coast of Hokkaido, in Tokyo, on Dec. 18, 2026. (Kyodo News via AP)",
+      "dhash": "19021a1bde3d8f96",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

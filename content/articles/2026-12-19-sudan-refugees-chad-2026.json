@@ -49,7 +49,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "UN reports over 90,000 people fled Sudan to Chad in 2026 amid mounting pressure on eastern Chad refugee camps",
-  "photo_checked": "2026-12-19T19:38:52.679Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "تشهد تشاد ضغوطاً متزايدة نتيجة تدفق أكثر من 90 ألف لاجئ سوداني منذ بداية عام 2026، في ظل تحذيرات أممية من فجوات تمويلية خطيرة تهدد بتفاقم الأزمة الإنسانية في المخيمات الحدودية.",
   "key_points": [
@@ -58,21 +58,30 @@
     "تشاد تستضيف أعداداً هائلة من اللاجئين وسط إشادة أممية بسياساتها المفتوحة وجهود دمج اللاجئين في القطاعات التعليمية والصحية."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/6b02af9f47e9e8.webp",
-    "wide": "assets/photos/6b02af9f47e9e8-wd8f4.webp",
-    "name": {
-      "ar": "لاجئون سودانيون في تشاد يستعدون لتلقي مساعدات غذائية.",
-      "en": "Sudanese refugees in Chad preparing to receive food aid.",
-      "fr": "Des réfugiés soudanais au Tchad se préparent à recevoir une aide alimentaire."
-    },
-    "title": "Foreign Secretary David Lammy meets Sudanese refugees in Chad in the border town of Adre on 24 January 2025 - 13.jpg",
-    "author": "Foreign, Commonwealth & Development Office",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Foreign_Secretary_David_Lammy_meets_Sudanese_refugees_in_Chad_in_the_border_town_of_Adre_on_24_January_2025_-_13.jpg",
-    "year": 2025
-  },
-  "image": "assets/photos/6b02af9f47e9e8-wd8f4.webp"
+  "image": "assets/photos/1a7986f36280a8-wdafb.webp",
+  "photos": [
+    {
+      "file": "assets/photos/1a7986f36280a8.webp",
+      "wide": "assets/photos/1a7986f36280a8-wdafb.webp",
+      "name": {
+        "ar": "نازحون سودانيون بينهم نساء وأطفال وسط خيام ومآوٍ مؤقتة في مخيم للاجئين بتشاد",
+        "en": "Sudanese refugees, including women and children, among makeshift shelters in a refugee camp in Chad",
+        "fr": "Des réfugiés soudanais, dont des femmes et des enfants, au milieu d'abris de fortune dans un camp au Tchad"
+      },
+      "title": "source:1a7986f36280a8",
+      "author": "Kenya Today",
+      "publisher": "Kenya Today",
+      "license": "© Kenya Today",
+      "license_url": "https://kenya-today.com/report-funding-gaps-threaten-aid-for-over-90000-sudanese-refugees-in-chad-45170/",
+      "source": "https://kenya-today.com/report-funding-gaps-threaten-aid-for-over-90000-sudanese-refugees-in-chad-45170/",
+      "source_image_url": "https://kenya-today.com/_kt/responsive/4308211ee0ba1c915f2cc61770540340/900.webp",
+      "source_caption": "Funding Gaps Threaten Aid for Over 90,000 Sudanese Refugees in Chad",
+      "dhash": "52969d55deede6ee",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

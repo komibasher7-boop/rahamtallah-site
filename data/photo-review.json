@@ -218,5 +218,87 @@
     "result": "replaced",
     "picture": "Yonhap News Agency",
     "needs_permission": true
+  },
+  "2026-12-16-europe-independent-human-spaceflight-program": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "Nature",
+    "needs_permission": true
+  },
+  "2026-12-16-north-korea-missile-launches-nuclear-escalation": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Only candidate shows a TV news screen displaying archive file footage and broadcast graphics rather than a direct photo of the event"
+  },
+  "2026-12-16-us-states-sue-tech-giants-halt-ultrahazardous-ai": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates are an editorial collage/illustration and a generic stock phone logo photo"
+  },
+  "2026-12-18-avengers-doomsday-box-office-post-credits-controversy": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates show an unrelated Walk of Fame star or actor portraits from other appearances rather than the film release or events in the headline"
+  },
+  "2026-12-18-openai-gpt-live-1-2-skydive-multimodal-push": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates are promotional product UI mockups and text-overlay graphics rather than real photographs"
+  },
+  "2026-12-19-anthropic-claude-restrictions-wall-street-ai-race": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "TechCrunch",
+    "needs_permission": true
+  },
+  "2026-12-19-bayern-munich-rebounds-werder-bremen-bundesliga": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "UA.NEWS",
+    "needs_permission": true
+  },
+  "2026-12-19-co2-to-recyclable-plastic-breakthroughs": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Only candidate is an uncredited synthetic/illustrative petri-dish stock image rather than a verified laboratory photograph"
+  },
+  "2026-12-19-eff-urges-google-ai-search-off-switch-launches-extension": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates are collages/mockups, an outdated 2024 Google sign photo, and a generic close-up of an AI Mode button unrelated to EFF's action"
+  },
+  "2026-12-19-google-gemini-decision-2-ai-reasoning-analysis": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates are a branded title card, an AI-generated render, and a graphic composite"
+  },
+  "2026-12-19-japan-megaquake-advisory-hokkaido-earthquake": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "NTD News",
+    "needs_permission": true
+  },
+  "2026-12-19-lg-tv-firmware-rtings-benchmark-analysis": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "Gadget Review",
+    "needs_permission": true
+  },
+  "2026-12-19-sudan-refugees-chad-2026": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "Kenya Today",
+    "needs_permission": true
+  },
+  "2026-12-19-thomas-muller-vancouver-whitecaps-first-mls-cup": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "replaced",
+    "picture": "GOAL",
+    "needs_permission": true
+  },
+  "2026-12-19-us-ftc-doj-antitrust-review-ai-reverse-acquihires": {
+    "at": "2026-12-31T16:54:48.251Z",
+    "result": "title-card",
+    "reason": "Candidates are 3D schematic illustrations, a DOJ press-release text card, and a graphic composite"
   }
 }

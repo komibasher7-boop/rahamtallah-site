@@ -45,7 +45,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "EFF calls on Google to let users turn off AI in Search and launches an AI-removing browser extension",
-  "photo_checked": "2026-12-19T07:49:37.351Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "دعت مؤسسة الحدود الإلكترونية شركة غوغل إلى منح جميع المستخدمين خيار تعطيل ميزات الذكاء الاصطناعي في محرك البحث، وذلك عقب تسوية تاريخية بقيمة مليار دولار مع لجنة التجارة الفيدرالية الأميركية منحت هذا الخيار للمدارس والأسر. وبالتوازي مع ضغطها، أطلقت المؤسسة إضافة مجانية ومفتوحة المصدر للمتصفحات باسم «Just the Links» لإخفاء ملخصات الذكاء الاصطناعي في غوغل وبينغ.",
   "key_points": [
@@ -55,21 +55,5 @@
     "الجدل يتجاوز تفضيلات التصميم إلى قضايا الاحتكار وتراجع زيارات الناشرين وخصوصية الاستعلامات ودقة الإجابات المولدة بالذكاء الاصطناعي."
   ],
   "verified": 5,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/390f9195989801.webp",
-    "wide": "assets/photos/390f9195989801-wa36b.webp",
-    "name": {
-      "ar": "مبنى لجنة التجارة الفيدرالية في واشنطن العاصمة.",
-      "en": "The Federal Trade Commission building in Washington, D.C.",
-      "fr": "Le siège de la Federal Trade Commission à Washington, D.C."
-    },
-    "title": "Federal Trade Commission Building (53839143157).jpg",
-    "author": "ajay_suresh",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Federal_Trade_Commission_Building_(53839143157).jpg",
-    "year": 2024
-  },
-  "image": "assets/photos/390f9195989801-wa36b.webp"
+  "image": ""
 }

@@ -45,7 +45,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "US FTC and DOJ announce that Big Tech reverse acquihires in AI must undergo antitrust review",
-  "photo_checked": "2026-12-19T07:42:48.422Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "أصدرت لجنة التجارة الفيدرالية ووزارة العدل الأمريكية في 17 ديسمبر 2026 بياناً سياسياً مشتركاً يُخضع صفقات «الاستحواذ العكسي» التي تجمع بين ترخيص التكنولوجيا واستقطاب الكفاءات لمراجعة مكافحة الاحتكار الإلزامية قبل إتمامها. ويستهدف القرار إغلاق ثغرة تنظيمية اعتمدت عليها كبرى شركات التكنولوجيا لاستيعاب فرق وتقنيات شركات الذكاء الاصطناعي الناشئة دون المرور بإجراءات الاندماج التقليدية، ما يفرض فترات انتظار وتقييمات…",
   "key_points": [
@@ -56,21 +56,5 @@
     "تواجه الشركات المخالفة أوامر قضائية لوقف الصفقة أو غرامات مالية، رغم أن البيان نفسه غير ملزم قانونياً ويظل على الهيئات إثبات المخالفة أمام القضاء."
   ],
   "verified": 5,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/08cb378fab4653.webp",
-    "wide": "assets/photos/08cb378fab4653-w9502.webp",
-    "name": {
-      "ar": "مقر لجنة التجارة الفيدرالية في واشنطن العاصمة.",
-      "en": "The Federal Trade Commission headquarters in Washington, D.C.",
-      "fr": "Siège de la Commission fédérale du commerce à Washington, D.C."
-    },
-    "title": "The Apex Building, headquarters of the Federal Trade Commission, on Constitution Avenue and 7th Streets in Washington, D.C.jpg",
-    "author": "Harrison Keely",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:The_Apex_Building,_headquarters_of_the_Federal_Trade_Commission,_on_Constitution_Avenue_and_7th_Streets_in_Washington,_D.C.jpg",
-    "year": 2008
-  },
-  "image": "assets/photos/08cb378fab4653-w9502.webp"
+  "image": ""
 }

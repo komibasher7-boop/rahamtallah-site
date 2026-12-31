@@ -58,40 +58,31 @@
     "تباين في المواقف الأوروبية؛ إذ تدعم فرنسا وألمانيا وإيطاليا الاستقلالية التقنية، بينما تبدي بريطانيا تحفظات ترتبط بأولويات ميزانيتها الدفاعية ومراقبة الأرض."
   ],
   "verified": 6,
-  "image": "assets/photos/99db28e622a9ed-w9502.webp",
-  "photo_checked": "2026-12-17T16:53:28.807Z",
+  "image": "assets/photos/5ed6649ecbcd8c-w9d4a.webp",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "photos": [
     {
-      "file": "assets/photos/5d3b0d016b5cc6.webp",
-      "wide": "assets/photos/5d3b0d016b5cc6-wf634.webp",
+      "file": "assets/photos/5ed6649ecbcd8c.webp",
+      "wide": "assets/photos/5ed6649ecbcd8c-w9d4a.webp",
       "name": {
-        "en": "Josef Aschbacher",
-        "ar": "Josef Aschbacher",
-        "fr": "Josef Aschbacher"
+        "ar": "رواد فضاء من وكالة الفضاء الأوروبية يرتدون بدلاتهم الزرقاء خلال الاجتماع الوزاري للوكالة في روما أمام صورة للأرض",
+        "en": "European Space Agency astronauts in blue flight suits at the agency's ministerial meeting in Rome in front of an image of Earth",
+        "fr": "Des astronautes de l'Agence spatiale européenne en combinaison bleue lors de la réunion ministérielle à Rome devant une image de la Terre"
       },
-      "id": "Q60194452",
-      "title": "Josef Aschbacher.jpg",
-      "author": "Kedrik.space",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Josef_Aschbacher.jpg",
-      "year": 2020
+      "title": "source:5ed6649ecbcd8c",
+      "author": "Nature",
+      "publisher": "Nature",
+      "license": "© Nature",
+      "license_url": "https://www.nature.com/articles/d41586-026-04137-1?error=cookies_not_supported&code=9b1a98e2-096c-490e-885f-68cfe1378e28",
+      "source": "https://www.nature.com/articles/d41586-026-04137-1?error=cookies_not_supported&code=9b1a98e2-096c-490e-885f-68cfe1378e28",
+      "source_image_url": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04137-1/d41586-026-04137-1_54103676.jpg",
+      "source_caption": "European Space Agency astronauts attended the agency’s ministerial meeting in Rome on 15 December. Credit: ESA–Ph. Servent",
+      "dhash": "058d96162d2d1397",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
-  ],
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/99db28e622a9ed.webp",
-    "wide": "assets/photos/99db28e622a9ed-w9502.webp",
-    "name": {
-      "ar": "مقر وكالة الاتحاد الأوروبي لبرنامج الفضاء في براغ، تشيكيا",
-      "en": "Headquarters of the European Union Agency for the Space Programme in Prague",
-      "fr": "Siège de l'Agence de l'Union européenne pour le programme spatial à Prague"
-    },
-    "title": "Praha Holešovice EUSPA 2.jpg",
-    "author": "VitVit",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Praha_Hole%C5%A1ovice_EUSPA_2.jpg",
-    "year": 2024
-  }
+  ]
 }

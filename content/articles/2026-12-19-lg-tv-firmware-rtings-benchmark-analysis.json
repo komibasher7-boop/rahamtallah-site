@@ -40,7 +40,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Reports reveal LG allegedly tried to cheat on television performance benchmarks earlier this year",
-  "photo_checked": "2026-12-19T19:37:00.535Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "kind": "story",
   "summary": "كشف تحقيق تقني أجراه مختبر «آرتينغز» المستقل عن وجود إشارات صريحة إلى اسمه واختباراته داخل البرمجيات الثابتة لتلفزيونات كبرى الشركات، وعلى رأسها «إل جي» و«سامسونغ» و«تي سي إل» و«هايسنس». وبينما تبين أن بعض هذه الإشارات غير ضار، أظهرت اختبارات تلفزيون «إل جي جي 6» تبايناً لافتاً بين الأداء المخبري والمشاهدة الحقيقية، ما يفتح نقاشاً واسعاً حول مصداقية مراجعات الشاشات.",
   "key_points": [
@@ -51,21 +51,30 @@
     "تدفع هذه النتائج مختبرات الفحص المستقلة إلى تغيير أنماط اختباراتها وتنويعها لضمان تطابق التقييمات مع تجربة المستهلك اليومية."
   ],
   "verified": 4,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/62afa00fabda53.webp",
-    "wide": "assets/photos/62afa00fabda53-w9502.webp",
-    "name": {
-      "ar": "عرض لأجهزة تلفزيون إل جي من نوع أوليد في أحد المعارض التقنية.",
-      "en": "LG OLED TV displays showcased at a technology exhibition.",
-      "fr": "Présentation des téléviseurs LG OLED lors d'une exposition technologique."
-    },
-    "title": "IFA 2012 LG전자 OLED TV (2).jpg",
-    "author": "LG전자",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0",
-    "source": "https://commons.wikimedia.org/wiki/File:IFA_2012_LG%EC%A0%84%EC%9E%90_OLED_TV_(2).jpg",
-    "year": 2012
-  },
-  "image": "assets/photos/62afa00fabda53-w9502.webp"
+  "image": "assets/photos/a1e63b49c4f9a0-we2b6.webp",
+  "photos": [
+    {
+      "file": "assets/photos/a1e63b49c4f9a0.webp",
+      "wide": "assets/photos/a1e63b49c4f9a0-we2b6.webp",
+      "name": {
+        "ar": "أحد مختبري مختبر آرتينغز المستقل يفحص شاشة تلفاز داخل غرفة اختبار معتمة",
+        "en": "A tester from the independent lab RTINGS examining a display inside a dark testing room",
+        "fr": "Un testeur du laboratoire indépendant RTINGS examinant un écran dans une salle de test sombre"
+      },
+      "title": "source:a1e63b49c4f9a0",
+      "author": "Gadget Review",
+      "publisher": "Gadget Review",
+      "license": "© Gadget Review",
+      "license_url": "https://www.gadgetreview.com/smart-tvs-caught-detecting-review-site-benchmarks-and-secretly-adjusting-performance",
+      "source": "https://www.gadgetreview.com/smart-tvs-caught-detecting-review-site-benchmarks-and-secretly-adjusting-performance",
+      "source_image_url": "https://www.gadgetreview.com/wp-content/uploads/Your-TV-Might-Be-Playing-a-Different-Game-During-Reviews.jpg",
+      "source_caption": "Image: RTINGS",
+      "dhash": "64968c9c888e9409",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

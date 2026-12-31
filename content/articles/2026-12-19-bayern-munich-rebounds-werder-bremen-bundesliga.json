@@ -50,26 +50,32 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Bayern Munich rebounds with a Bundesliga victory over Werder Bremen powered by goals from Diaz and Upamecano",
-  "photo_checked": "2026-12-19T00:11:57.493Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "photos": [
     {
-      "file": "assets/photos/a48f75b62cbe8a.webp",
-      "wide": "assets/photos/a48f75b62cbe8a-we7dc.webp",
+      "file": "assets/photos/969dbe6e377429.webp",
+      "wide": "assets/photos/969dbe6e377429-we871.webp",
       "name": {
-        "en": "Dayot Upamecano",
-        "ar": "دايوت أوباميكانو",
-        "fr": "Dayot Upamecano"
+        "ar": "لاعبو بايرن ميونخ بالقميص الأحمر يواجهون فيردر بريمن على ملعب أليانز أرينا في ميونخ",
+        "en": "Bayern Munich players in red facing Werder Bremen on the pitch at Allianz Arena in Munich",
+        "fr": "Les joueurs du Bayern Munich en rouge face au Werder Brême sur la pelouse de l'Allianz Arena à Munich"
       },
-      "id": "Q20723878",
-      "title": "Dayot Upamecano France v Senegal 16 June 2026-402 (cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Dayot_Upamecano_France_v_Senegal_16_June_2026-402_(cropped).jpg",
-      "year": 2026
+      "title": "source:969dbe6e377429",
+      "author": "UA.NEWS",
+      "publisher": "UA.NEWS",
+      "license": "© UA.NEWS",
+      "license_url": "https://ua.news/en/dovkolo-svitu/bavariia-obigrala-verder-2-0-ta-pishla-na-zimovu-pauzu-der-spiegel",
+      "source": "https://ua.news/en/dovkolo-svitu/bavariia-obigrala-verder-2-0-ta-pishla-na-zimovu-pauzu-der-spiegel",
+      "source_image_url": "https://cdn-cabinet.ua.news/uploads/images/bavariya_peremogla_verder_2_0_u_myunheni_1797629477267.webp",
+      "dhash": "2565676757379f57",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/decfc517cbbbe3-w7a65.webp",
+  "image": "assets/photos/969dbe6e377429-we871.webp",
   "kind": "story",
   "summary": "نجح بايرن ميونخ في إيقاف نزيف نتائجه السلبية بفوز مستحق على ضيفه فيردر بريمن بهدفين دون رد في افتتاح الجولة الرابعة عشرة من الدوري الألماني، مستفيداً من هدفي لويس دياز ودايوت أوباميكانو. ويضع هذا الانتصار الفريق البافاري على بُعد نقطة واحدة مؤقتاً من المتصدر بوروسيا دورتموند قبل التوقف الشتوي، وسط رقم تهديفي تاريخي وتغييرات فنية لافتة من المدرب فنسنت كومباني.",
   "key_points": [
@@ -79,21 +85,5 @@
     "تألق العائدون والبدلاء في ظل غيابات ثقيلة أبرزها نوير وكين وموسيالا وكيميش وبافلوفيتش، مع أداء لافت لأوربيغ وبيشوف وديفيز وأوباميكانو.",
     "تتجه الأنظار إلى مواجهة دورتموند أمام لايبزيغ السبت لمعرفة الفارق النهائي في الصدارة قبل استئناف المنافسات بعد العطلة."
   ],
-  "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/decfc517cbbbe3.webp",
-    "wide": "assets/photos/decfc517cbbbe3-w7a65.webp",
-    "name": {
-      "ar": "ملعب أليانز أرينا في ميونخ، ألمانيا.",
-      "en": "Allianz Arena stadium in Munich, Germany.",
-      "fr": "Stade Allianz Arena à Munich, Allemagne."
-    },
-    "title": "Allianz arena daylight Richard Bartz.jpg",
-    "author": "Richard Bartz , Munich aka Makro Freak",
-    "license": "CC BY-SA 2.5",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
-    "source": "https://commons.wikimedia.org/wiki/File:Allianz_arena_daylight_Richard_Bartz.jpg",
-    "year": 2008
-  }
+  "verified": 6
 }

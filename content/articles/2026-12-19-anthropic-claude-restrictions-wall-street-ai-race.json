@@ -50,26 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Anthropic moves to pace and restrict Claude to slow the AI race amid backlash, as Wall Street bets on acceleration",
-  "photo_checked": "2026-12-19T13:30:11.638Z",
+  "photo_checked": "2026-12-31T16:54:48.251Z",
   "photos": [
     {
-      "file": "assets/photos/4e72cd3d5c534e.webp",
-      "wide": "assets/photos/4e72cd3d5c534e-wf165.webp",
+      "file": "assets/photos/8377d46e2e9a82.webp",
+      "wide": "assets/photos/8377d46e2e9a82-w0356.webp",
       "name": {
-        "en": "Dario Amodei",
-        "ar": "داريو أموداي",
-        "fr": "Dario Amodei"
+        "ar": "أعضاء مجلس إدارة شركة أنثروبيك يصفقون داخل مقر بورصة ناسداك في نيويورك",
+        "en": "Anthropic board members applauding inside the Nasdaq MarketSite in New York City",
+        "fr": "Des membres du conseil d'administration d'Anthropic applaudissent au Nasdaq MarketSite à New York"
       },
-      "id": "Q103335665",
-      "title": "Dario Amodei at TechCrunch Disrupt 2023 02 (cropped).jpg",
+      "title": "source:8377d46e2e9a82",
       "author": "TechCrunch",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_02_(cropped).jpg",
-      "year": 2023
+      "publisher": "TechCrunch",
+      "license": "© TechCrunch",
+      "license_url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "source_image_url": "https://techcrunch.com/wp-content/uploads/2026/11/antrhopic-openingday-getty.jpg?resize=1200,801",
+      "source_caption": "Image Credits: CHARLY TRIBALLEAU/AFP / Getty Images",
+      "dhash": "54c429be8e8c8c8e",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/4e72cd3d5c534e-wf165.webp",
+  "image": "assets/photos/8377d46e2e9a82-w0356.webp",
   "kind": "story",
   "summary": "قررت شركة «أنثروبيك» فرض قيود صريحة على استخدام نماذجها المقبلة من «كلود» في أبحاث التدريب المسبق للنماذج اللغوية الكبيرة، في خطوة تستثني مختبراتها الداخلية وتعيد إشعال الجدل حول الثقة. ويتزامن هذا التوجه الحذر مع رهانات ضخمة من بنوك وول ستريت على تسارع نمو الشركة، وضغوط تشريعية وقضائية متصاعدة في الولايات المتحدة.",
   "key_points": [
