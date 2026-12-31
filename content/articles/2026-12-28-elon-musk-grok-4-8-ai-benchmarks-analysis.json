@@ -49,31 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "إيلون ماسك يستعرض النتائج المعيارية لنموذج «Grok 4.8» متوعداً بإعادة تعريف معايير الذكاء الاصطناعي",
-  "photo_checked": "2026-12-31T16:10:32.405Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
-      "file": "assets/photos/9ff5458f9cec05.webp",
-      "wide": "assets/photos/9ff5458f9cec05-waa91.webp",
+      "file": "assets/photos/229b764e944294.webp",
+      "wide": "assets/photos/229b764e944294-w0356.webp",
       "name": {
-        "ar": "إيلون ماسك وشعار غروك",
-        "en": "Elon Musk and the Grok logo",
-        "fr": "Elon Musk et le logo Grok"
+        "ar": "إيلون ماسك يتحدث وهو جالس إلى طاولة مرتدياً سترة جلدية سوداء داخل منشأة زجاجية.",
+        "en": "Elon Musk speaks while seated at a table wearing a black leather jacket inside a glass-walled facility.",
+        "fr": "Elon Musk s'exprime assis à une table, vêtu d'une veste en cuir noire, dans une salle vitrée."
       },
-      "title": "source:9ff5458f9cec05",
-      "author": "The News International",
-      "publisher": "The News International",
-      "license": "© The News International",
-      "license_url": "https://www.thenews.com.pk/latest/1429285-grok-48-reaches-no-6-on-ai-index-as-18t-looped-model-climbs-ahead-of-select-rivals",
-      "source": "https://www.thenews.com.pk/latest/1429285-grok-48-reaches-no-6-on-ai-index-as-18t-looped-model-climbs-ahead-of-select-rivals",
-      "source_image_url": "https://www.thenews.com.pk/assets/uploads/2026-12-27/1429285_031833_updates.jpg",
-      "source_caption": "Grok 4.8 reaches No. 6 on AI index as 1.8T looped model climbs ahead of select rivals",
-      "dhash": "ae2e9715958d9d4d",
+      "title": "source:229b764e944294",
+      "author": "europesays",
+      "publisher": "europesays",
+      "license": "© europesays",
+      "license_url": "https://www.europesays.com/3472120/",
+      "source": "https://www.europesays.com/3472120/",
+      "source_image_url": "https://www.europesays.com/wp-content/uploads/2026/12/1798394890.jpeg",
+      "source_caption": "Elon Musk answering a question about a Tesla and SpaceX merger on SpaceX",
+      "dhash": "d4b13131f1796929",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/9ff5458f9cec05-waa91.webp",
+  "image": "assets/photos/229b764e944294-w0356.webp",
   "kind": "story",
   "summary": "يستعرض التقرير القفزة النوعية لنموذج غروك 4.8 التابع لشركة xAI، معتمداً على معمارية الحلقات المتكررة التي عززت أداءه ليتفوق على منافسين بارزين، وسط طموحات ماسك للوصول إلى المركز الأول عبر نموذج مستقبلي أضخم.",
   "key_points": [

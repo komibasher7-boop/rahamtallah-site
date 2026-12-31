@@ -50,15 +50,15 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "سنغافورة تتهم شركة «ميجاسبيد» بالتآمر لنقل 576 خادماً ببرقاقات إنفيديا المتطورة رغم القيود",
-  "photo_checked": "2026-12-31T16:22:43.198Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
       "file": "assets/photos/718bba53e4b836.webp",
       "wide": "assets/photos/718bba53e4b836-w36f0.webp",
       "name": {
-        "ar": "شعار شركة «ميجاسبيد إنترناشونال» (Megaspeed International) في مكتبها بسنغافورة.",
-        "en": "Corporate signage for Megaspeed International at their office in Singapore.",
-        "fr": "Panneau d'entreprise de Megaspeed International dans ses bureaux à Singapour."
+        "ar": "لافتة شركة «ميجاسبيد إنترناشونال» المثبتة على الجدار عند مدخل مكاتبها في سنغافورة.",
+        "en": "The wall-mounted sign for Megaspeed International Pte. Ltd. at the entrance to its offices in Singapore.",
+        "fr": "La plaque murale de Megaspeed International Pte. Ltd. à l'entrée de ses bureaux à Singapour."
       },
       "title": "source:718bba53e4b836",
       "author": "فولو آي سي تي",
@@ -70,7 +70,9 @@
       "dhash": "1d8d9c0e0e1e1f1f",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/718bba53e4b836-w36f0.webp",

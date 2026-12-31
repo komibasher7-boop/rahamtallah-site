@@ -43,15 +43,15 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Minnesota Vikings quarterback Kirk Cousins faced heavy criticism and boos from fans after a costly late interception ruined his team's shot to clinch an NFL playoff berth.",
-  "photo_checked": "2026-12-31T16:12:22.911Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
       "file": "assets/photos/318f9321e9e3f3.webp",
       "wide": "assets/photos/318f9321e9e3f3-w49f6.webp",
       "name": {
-        "ar": "كيرك كوزينز كوارترباك مينيسوتا فايكنغز في مؤتمر صحفي بعد الخسارة أمام واشنطن كوماندرز.",
-        "en": "Minnesota Vikings quarterback Kirk Cousins speaks during a post-game press conference following the loss to the Washington Commanders.",
-        "fr": "Le quarterback des Minnesota Vikings, Kirk Cousins, lors d'une conférence de presse après la défaite contre les Washington Commanders."
+        "ar": "كيرك كوزينز، لاعب الوسط في فريق مينيسوتا فايكنغز، يضع يده على جبينه على منصة المؤتمر الصحفي في ملعب يو إس بانك عقب الخسارة أمام واشنطن كوماندرز.",
+        "en": "Minnesota Vikings quarterback Kirk Cousins holds his forehead at the U.S. Bank Stadium podium during a post-game press conference following the loss to the Washington Commanders.",
+        "fr": "Le quarterback des Minnesota Vikings Kirk Cousins se tient le front au pupitre de l'U.S. Bank Stadium lors de la conférence de presse après la défaite face aux Washington Commanders."
       },
       "title": "source:318f9321e9e3f3",
       "author": "KSTP",
@@ -63,7 +63,9 @@
       "dhash": "d646475b530d4d1f",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+review",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
   "image": "assets/photos/318f9321e9e3f3-w49f6.webp",

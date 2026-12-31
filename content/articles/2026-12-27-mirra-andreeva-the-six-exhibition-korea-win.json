@@ -50,31 +50,32 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "المراهقة الروسية ميرّا أندريفا تطيح بأرينا سابالينكا وتتوج بلقب بطولة \"الستة\" الاستعراضية للتنس",
-  "photo_checked": "2026-12-31T16:23:12.250Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
-      "file": "assets/photos/8e2a6d1d2d1076.webp",
-      "wide": "assets/photos/8e2a6d1d2d1076-w0356.webp",
+      "file": "assets/photos/ba77c49efc66de.webp",
+      "wide": "assets/photos/ba77c49efc66de-w0356.webp",
       "name": {
-        "ar": "ميرّا أندريفا خلال المباراة النهائية لبطولة «الستة» الاستعراضية في مدينة إنتشون الكورية الجنوبية، 27 ديسمبر 2026.",
-        "en": "Mirra Andreeva of Russia hits a return during the final of the 'Naver x Hyundai Card The Six' tennis exhibition in Incheon, South Korea, on Dec. 27, 2026.",
-        "fr": "Mirra Andreeva lors de la finale du tournoi d'exhibition 'The Six' à Incheon, Corée du Sud, le 27 décembre 2026."
+        "ar": "لاعبة التنس ميرّا أندريفا تتحدث عبر ميكروفون يحمل شعار بطولة «الستة» وهي تحمل مضربها في كوريا الجنوبية.",
+        "en": "Tennis player Mirra Andreeva speaks into a microphone bearing 'The Six' logo while holding her racket in South Korea.",
+        "fr": "La joueuse de tennis Mirra Andreeva s'exprime dans un micro portant le logo « The Six », raquette à la main, en Corée du Sud."
       },
-      "title": "source:8e2a6d1d2d1076",
-      "author": "Yonhap News Agency",
-      "publisher": "Yonhap News Agency",
-      "license": "© Yonhap News Agency",
-      "license_url": "https://m-en.yna.co.kr/view/AEN20261227002200315",
-      "source": "https://m-en.yna.co.kr/view/AEN20261227002200315",
-      "source_image_url": "https://img8.yna.co.kr/photo/yna/YH/2026/12/27/PYH2026122705840001300_P4.jpg",
-      "source_caption": "Mirra Andreeva of Russia hits a return to Aryna Sabalenka of Belarus during the final of the \"Naver x Hyundai Card The Six\" tennis exhibition at Naver Arena at Inspire in Incheon, west of Seoul, on Dec. 27. 2026. (Yonhap)",
-      "dhash": "6e4a46d29bd6dbc2",
+      "title": "source:ba77c49efc66de",
+      "author": "L'Équipe",
+      "publisher": "L'Équipe",
+      "license": "© L'Équipe",
+      "license_url": "https://www.lequipe.fr/Tennis/Actualites/Mirra-andreeva-remporte-le-tournoi-exhibition-the-six-en-coree-du-sud-face-a-aryna-sabalenka/1753359",
+      "source": "https://www.lequipe.fr/Tennis/Actualites/Mirra-andreeva-remporte-le-tournoi-exhibition-the-six-en-coree-du-sud-face-a-aryna-sabalenka/1753359",
+      "source_image_url": "https://medias.lequipe.fr/img-photo-jpg/mirra-andreeva-est-la-premiere-laureate-du-tournoi-the-six-kim-soo-hyeon-reuters/1500000002691718/0:0,2000:1333-1200-800-75/8b154.jpg",
+      "dhash": "4a4d4c2d17333606",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/8e2a6d1d2d1076-w0356.webp",
+  "image": "assets/photos/ba77c49efc66de-w0356.webp",
   "kind": "story",
   "summary": "توجت المراهقة الروسية ميرّا أندريفا بلقب بطولة «الستة» الاستعراضية في كوريا الجنوبية بعد فوزها الصريح على المصنفة الثالثة عالمياً أرينا سابالينكا، لتحصد جائزة مالية قدرها نصف مليون دولار وتؤكد جاهزيتها للمنافسة على صدارة التصنيف العالمي في موسم 2027.",
   "key_points": [

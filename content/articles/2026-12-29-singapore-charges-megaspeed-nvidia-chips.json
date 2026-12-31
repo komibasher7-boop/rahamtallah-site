@@ -49,31 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Singapore authorities have initiated criminal proceedings against Megaspeed over illicit advanced chip transfers",
-  "photo_checked": "2026-12-31T16:22:25.995Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
-      "file": "assets/photos/ff767e20daa6cd.webp",
-      "wide": "assets/photos/ff767e20daa6cd-w0356.webp",
+      "file": "assets/photos/1ea686f5362b49.webp",
+      "wide": "assets/photos/1ea686f5362b49-wce36.webp",
       "name": {
-        "ar": "لافتة شركة «ميجاسبيد» في مقرها بسنغافورة.",
-        "en": "The sign for Megaspeed International at its offices in Singapore.",
-        "fr": "Le panneau de la société Megaspeed dans ses bureaux à Singapour."
+        "ar": "باب زجاجي مصنفر يحمل اسم شركة «ميجاسبيد إنترناشونال» أمام لافتة مضاءة داخل بهو مكاتبها في سنغافورة.",
+        "en": "A frosted glass door etched with the Megaspeed International Pte. Ltd. name in front of an illuminated sign inside its Singapore office lobby.",
+        "fr": "Une porte en verre dépoli gravée au nom de Megaspeed International Pte. Ltd. devant une enseigne lumineuse dans le hall de ses bureaux à Singapour."
       },
-      "title": "source:ff767e20daa6cd",
-      "author": "Gizmodo",
-      "publisher": "Gizmodo",
-      "license": "© Gizmodo",
-      "license_url": "https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069",
-      "source": "https://gizmodo.com/singapore-becomes-the-first-country-to-file-criminal-charges-against-nvidia-partner-megaspeed-2000857069",
-      "source_image_url": "https://gizmodo.com/app/uploads/2026/12/megaspeed-singapore-1200x675.jpg",
-      "source_caption": "© Taryn Ng / Contributor via Getty",
-      "dhash": "0f8dbdae0e1e1e1e",
+      "title": "source:1ea686f5362b49",
+      "author": "TechCrunch",
+      "publisher": "TechCrunch",
+      "license": "© TechCrunch",
+      "license_url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source_image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024",
+      "source_caption": "Image Credits: Taryn NG / AFP / Getty Images",
+      "dhash": "675d42434943429d",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/ff767e20daa6cd-w0356.webp",
+  "image": "assets/photos/1ea686f5362b49-wce36.webp",
   "summary": "بدأت سنغافورة إجراءات جنائية ضد شركة «ميجاسبيد» على خلفية تهريب خوادم متقدمة تضم رقائق «إنفيديا» للذكاء الاصطناعي. تواجه الشركة تهماً بنقل 576 خادماً بطرق غير قانونية بقيمة تصل إلى 162 مليون دولار، بالتزامن مع تحقيق وزارة المالية مع شركات مرتبطة وجهود أمريكية لضبط التصدير.",
   "key_points": [
     "بدأت سنغافورة إجراءات جنائية رسمية ضد شركة «ميجاسبيد» لتورطها في نقل خوادم متقدمة تضم رقائق «إنفيديا» بطرق غير قانونية.",

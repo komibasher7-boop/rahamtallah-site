@@ -50,31 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "بي واي دي تضغط على تسلا وتطلق تقنية القيادة المساعدة مجاناً مدى الحياة",
-  "photo_checked": "2026-12-31T16:22:15.689Z",
+  "photo_checked": "2026-12-31T16:57:37.490Z",
   "photos": [
     {
-      "file": "assets/photos/7e421659a34db4.webp",
-      "wide": "assets/photos/7e421659a34db4-w9502.webp",
+      "file": "assets/photos/db704e01dc4d38.webp",
+      "wide": "assets/photos/db704e01dc4d38-w9502.webp",
       "name": {
-        "ar": "لقطة شاشة من فيديو لشركة بي واي دي تظهر سيارة مجهزة بنظام 'عين الإله ج' تستخدم ميزة القيادة المساعدة في التنقل بمدينة مزدحمة ليلاً.",
-        "en": "A screenshot from a BYD video shows a vehicle equipped with the vision-only God's Eye C system using urban navigation assisted driving on a narrow city street at night.",
-        "fr": "Une capture d'écran d'une vidéo BYD montre un véhicule équipé du système 'God's Eye C' utilisant la conduite assistée en milieu urbain."
+        "ar": "سائقة تجلس خلف عجلة القيادة دون وضع يديها عليها داخل سيارة تابعة لمجموعة بي واي دي أثناء تفعيل نظام القيادة المساعدة في المدينة على الشاشة الوسطية.",
+        "en": "A driver sits with her hands off the steering wheel inside a BYD-group vehicle while the city-assisted driving system is active on the center display.",
+        "fr": "Une conductrice est assise sans les mains sur le volant à bord d'un véhicule du groupe BYD alors que la conduite assistée en ville est activée sur l'écran central."
       },
-      "title": "source:7e421659a34db4",
-      "author": "CnEVPost",
-      "publisher": "CnEVPost",
-      "license": "© CnEVPost",
-      "license_url": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
-      "source": "https://cnevpost.com/2026/12/27/byd-brings-tesla-fsd-like-city-navigation-to-budget-models/",
-      "source_image_url": "https://cnevpost.com/wp-content/uploads/2026/12/2026122712314451.jpg",
-      "source_caption": "A screenshot from a BYD video shows a vehicle equipped with the vision-only God's Eye C system using urban navigation assisted driving on a narrow city street at night. Credit: BYD",
-      "dhash": "b8a8b6dece461e3c",
+      "title": "source:db704e01dc4d38",
+      "author": "InsideEVs",
+      "publisher": "InsideEVs",
+      "license": "© InsideEVs",
+      "license_url": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/",
+      "source": "https://insideevs.com/news/820164/byd-assisted-driving-free-china/",
+      "source_image_url": "https://cdn.motor1.com/images/mgl/AkOYN2/s1/byd-god-s-eye-in-europe.jpg",
+      "source_caption": "BYD Is Giving 3 Million Drivers Its Answer To Tesla FSD For Free: News",
+      "dhash": "082c078dcf472b29",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source"
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/7e421659a34db4-w9502.webp",
+  "image": "assets/photos/db704e01dc4d38-w9502.webp",
   "kind": "story",
   "summary": "في خطوة استراتيجية جريئة، أعلنت شركة 'بي واي دي' عن إطلاق تقنية القيادة المساعدة في المدن مجاناً مدى الحياة لنحو 3 ملايين مستخدم في الصين، مما يضع ضغوطاً هائلة على تسلا والمنافسين المحليين الذين يتقاضون مبالغ باهظة مقابل هذه الميزات، وينقل حرب أسعار السيارات الكهربائية من العتاد إلى البرمجيات.",
   "key_points": [
