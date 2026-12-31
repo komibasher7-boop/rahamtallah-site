@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T19:57:19.955Z",
+  "updated": "2026-12-31T20:01:32.023Z",
   "google": {
     "US": [
       {
@@ -356,7 +356,7 @@
       },
       {
         "title": "ο καιρόσ αύριο",
-        "traffic": "2000+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -381,8 +381,48 @@
     ],
     "FR": [
       {
-        "title": "kurdistan",
+        "title": "cavaliers – clippers",
         "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "jeu",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "الطقس غدًا",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "loto ce soir",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "vremea de mâine",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "kurdistan",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -398,30 +438,22 @@
       },
       {
         "title": "погода завтра",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
-        "title": "fip",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
-        "title": "kirghizistan",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:30:00.000Z"
       }
     ],
     "JP": [
+      {
+        "title": "ゴルフ",
+        "traffic": "2000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
       {
         "title": "モーニング娘",
         "traffic": "100+",
@@ -481,14 +513,6 @@
       {
         "title": "apple",
         "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T16:00:00.000Z"
-      },
-      {
-        "title": "ラッパー",
-        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -669,7 +693,23 @@
     ],
     "ES": [
       {
-        "title": "brandon miller",
+        "title": "jose mota hoy",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "ion aramendi",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "lewandowski",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
@@ -677,7 +717,7 @@
         "pubDate": "2026-12-31T19:40:00.000Z"
       },
       {
-        "title": "lewandowski",
+        "title": "brandon miller",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
@@ -731,28 +771,52 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T19:20:00.000Z"
-      },
-      {
-        "title": "gressier",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:10:00.000Z"
-      },
-      {
-        "title": "endrick",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:10:00.000Z"
       }
     ],
     "IT": [
       {
-        "title": "sal da vinci",
+        "title": "الطقس غدًا",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "погода завтра",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "hakan çalhanoğlu",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "andrea vavassori",
         "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "la spada nella roccia in tv",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "sal da vinci",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -765,54 +829,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
-        "title": "fiorello",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
-        "title": "raiplay diretta",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
-        "title": "crans montana vittime",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:30:00.000Z"
-      },
-      {
-        "title": "loris karius",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:30:00.000Z"
-      },
-      {
-        "title": "federica panicucci",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:20:00.000Z"
-      },
-      {
-        "title": "alghero",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:20:00.000Z"
       }
     ],
     "TR": [
@@ -971,8 +987,8 @@
         "pubDate": "2026-12-31T17:30:00.000Z"
       },
       {
-        "title": "harga pertalite hari ini",
-        "traffic": "1000+",
+        "title": "harga bbm hari ini",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1055,6 +1071,22 @@
     ],
     "CA": [
       {
+        "title": "chez gérard fabreville",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
+        "title": "jake guentzel",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T19:50:00.000Z"
+      },
+      {
         "title": "david reinbacher",
         "traffic": "1000+",
         "news": "",
@@ -1080,14 +1112,14 @@
       },
       {
         "title": "claude giroux",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T19:40:00.000Z"
       },
       {
-        "title": "bucks vs hawks",
+        "title": "blues vs golden knights",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -1095,7 +1127,7 @@
         "pubDate": "2026-12-31T19:30:00.000Z"
       },
       {
-        "title": "blues vs golden knights",
+        "title": "bucks vs hawks",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -1113,22 +1145,6 @@
       {
         "title": "clippers vs cavaliers",
         "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:20:00.000Z"
-      },
-      {
-        "title": "prince harry, duke of sussex",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:20:00.000Z"
-      },
-      {
-        "title": "monic néron",
-        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1228,11 +1244,19 @@
       },
       {
         "title": "hornets vs spurs",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T18:50:00.000Z"
+      },
+      {
+        "title": "കാലാവസ്ഥ",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T18:40:00.000Z"
       },
       {
         "title": "نادي النجمة",
@@ -1243,16 +1267,16 @@
         "pubDate": "2026-12-31T18:00:00.000Z"
       },
       {
-        "title": "تيبو كورتوا",
-        "traffic": "100+",
+        "title": "علي شمخاني",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T17:50:00.000Z"
       },
       {
-        "title": "علي شمخاني",
-        "traffic": "100+",
+        "title": "تيبو كورتوا",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1260,7 +1284,7 @@
       },
       {
         "title": "قبول",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1273,14 +1297,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T17:10:00.000Z"
-      },
-      {
-        "title": "رأس السنة",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T17:00:00.000Z"
       }
     ],
     "EG": [
@@ -1325,6 +1341,14 @@
         "pubDate": "2026-12-31T18:10:00.000Z"
       },
       {
+        "title": "بوسي",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T18:00:00.000Z"
+      },
+      {
         "title": "تيبو كورتوا",
         "traffic": "100+",
         "news": "",
@@ -1349,20 +1373,12 @@
         "pubDate": "2026-12-31T17:30:00.000Z"
       },
       {
-        "title": "لجنة",
-        "traffic": "1000+",
+        "title": "كل عام وانتم بخير",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T17:00:00.000Z"
-      },
-      {
-        "title": "أصالة",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T16:50:00.000Z"
+        "pubDate": "2026-12-31T17:10:00.000Z"
       }
     ],
     "AE": [
@@ -1687,28 +1703,28 @@
     ]
   },
   "googleFetched": {
-    "US": "2026-12-31T19:57:19.955Z",
-    "GB": "2026-12-31T19:57:19.955Z",
-    "IN": "2026-12-31T19:57:19.955Z",
-    "BR": "2026-12-31T19:57:19.955Z",
-    "DE": "2026-12-31T19:57:19.955Z",
-    "FR": "2026-12-31T19:57:19.955Z",
-    "JP": "2026-12-31T19:57:19.955Z",
-    "KR": "2026-12-31T19:57:19.955Z",
-    "MX": "2026-12-31T19:57:19.955Z",
-    "ES": "2026-12-31T19:57:19.955Z",
-    "IT": "2026-12-31T19:57:19.955Z",
-    "TR": "2026-12-31T19:57:19.955Z",
-    "ID": "2026-12-31T19:57:19.955Z",
-    "NG": "2026-12-31T19:57:19.955Z",
-    "CA": "2026-12-31T19:57:19.955Z",
-    "AU": "2026-12-31T19:57:19.955Z",
-    "SA": "2026-12-31T19:57:19.955Z",
-    "EG": "2026-12-31T19:57:19.955Z",
-    "AE": "2026-12-31T19:57:19.955Z",
-    "MA": "2026-12-31T19:57:19.955Z",
-    "DZ": "2026-12-31T19:57:19.955Z",
-    "IQ": "2026-12-31T19:57:19.955Z"
+    "US": "2026-12-31T20:01:32.023Z",
+    "GB": "2026-12-31T20:01:32.023Z",
+    "IN": "2026-12-31T20:01:32.023Z",
+    "BR": "2026-12-31T20:01:32.023Z",
+    "DE": "2026-12-31T20:01:32.023Z",
+    "FR": "2026-12-31T20:01:32.023Z",
+    "JP": "2026-12-31T20:01:32.023Z",
+    "KR": "2026-12-31T20:01:32.023Z",
+    "MX": "2026-12-31T20:01:32.023Z",
+    "ES": "2026-12-31T20:01:32.023Z",
+    "IT": "2026-12-31T20:01:32.023Z",
+    "TR": "2026-12-31T20:01:32.023Z",
+    "ID": "2026-12-31T20:01:32.023Z",
+    "NG": "2026-12-31T20:01:32.023Z",
+    "CA": "2026-12-31T20:01:32.023Z",
+    "AU": "2026-12-31T20:01:32.023Z",
+    "SA": "2026-12-31T20:01:32.023Z",
+    "EG": "2026-12-31T20:01:32.023Z",
+    "AE": "2026-12-31T20:01:32.023Z",
+    "MA": "2026-12-31T20:01:32.023Z",
+    "DZ": "2026-12-31T20:01:32.023Z",
+    "IQ": "2026-12-31T20:01:32.023Z"
   },
   "wiki": {
     "ar": [
@@ -1938,43 +1954,43 @@
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 239,
+      "score": 252,
       "comments": "https://news.ycombinator.com/item?id=51134890"
     },
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 77,
+      "score": 84,
       "comments": "https://news.ycombinator.com/item?id=51136885"
     },
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1057,
+      "score": 1065,
       "comments": "https://news.ycombinator.com/item?id=51133672"
     },
     {
       "title": "Nimony 6.0.0 – The final evolution of Nim",
       "url": "https://nimony.org/version_6_0_0.html",
-      "score": 92,
+      "score": 94,
       "comments": "https://news.ycombinator.com/item?id=51135159"
-    },
-    {
-      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
-      "url": "https://orlp.net/blog/anchorsort/",
-      "score": 7,
-      "comments": "https://news.ycombinator.com/item?id=51137522"
     },
     {
       "title": "\"Good Enough\" Local Inference on Mac",
       "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 189,
+      "score": 192,
       "comments": "https://news.ycombinator.com/item?id=51132881"
+    },
+    {
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "score": 9,
+      "comments": "https://news.ycombinator.com/item?id=51137522"
     },
     {
       "title": "Niri 26.12 Released",
       "url": "https://lwn.net/Articles/1117144/",
-      "score": 127,
+      "score": 129,
       "comments": "https://news.ycombinator.com/item?id=51133629"
     },
     {
@@ -1986,40 +2002,40 @@
     {
       "title": "Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record",
       "url": "https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/",
-      "score": 92,
+      "score": 93,
       "comments": "https://news.ycombinator.com/item?id=51103500"
     },
     {
       "title": "Tell HN: Happy New Year",
       "url": "https://news.ycombinator.com/item?id=51130763",
-      "score": 564,
+      "score": 569,
       "comments": "https://news.ycombinator.com/item?id=51130763"
     },
     {
       "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
       "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
-      "score": 294,
+      "score": 298,
       "comments": "https://news.ycombinator.com/item?id=51133483"
     },
     {
-      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
-      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
-      "score": 55,
-      "comments": "https://news.ycombinator.com/item?id=51088569"
+      "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "score": 234,
+      "comments": "https://news.ycombinator.com/item?id=51129807"
     }
   ],
   "github": [
     {
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 8376,
+      "stars": 8379,
       "description": "A code-first film studio written in Blood",
       "language": "C"
     },
     {
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 5849,
+      "stars": 5850,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript"
     },
@@ -2033,28 +2049,28 @@
     {
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 4205,
+      "stars": 4209,
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++"
     },
     {
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 3657,
+      "stars": 3663,
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python"
     },
     {
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3220,
+      "stars": 3221,
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin"
     },
     {
       "title": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2913,
+      "stars": 2912,
       "description": "",
       "language": "Lean"
     },
