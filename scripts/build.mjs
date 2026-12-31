@@ -209,6 +209,14 @@ const S = {
   catNews: ['أخبار', 'news', 'actualités'],
   readFull: ['اقرأ المقال كاملاً', 'Read the full article', 'Lire l’article complet'],
   trendingIn: ['رائج في', 'Trending in', 'Tendance en'],
+  save: ['حفظ', 'Save', 'Enregistrer'],
+  savedOn: ['محفوظ', 'Saved', 'Enregistré'],
+  savedMsg: ['حُفظ المقال على هذا الجهاز', 'Story saved on this device', 'Article enregistré sur cet appareil'],
+  unsavedMsg: ['أُزيل من المحفوظات', 'Removed from saved', 'Retiré des enregistrements'],
+  savedList: ['محفوظاتك', 'Saved stories', 'Articles enregistrés'],
+  install: ['تثبيت التطبيق', 'Install the app', 'Installer l’application'],
+  offline: ['لا يوجد اتصال بالإنترنت', 'You are offline', 'Vous êtes hors ligne'],
+  retry: ['إعادة المحاولة', 'Try again', 'Réessayer'],
   reply: ['نرد عادة خلال يوم أو يومين.', 'We usually reply within one or two days.', 'Nous répondons en général sous un ou deux jours.'],
 };
 const CAT = {
@@ -369,6 +377,8 @@ const I = {
   sudan: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
   sports: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10zM12 7V3M16 10l4.5-1.5M14.5 14.5l2.5 4M9.5 14.5 7 18.5M8 10 3.5 8.5"/></svg>',
   apps: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>',
+  save: '<svg viewBox="0 0 24 24" class="ic-save" aria-hidden="true"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1z"/></svg><svg viewBox="0 0 24 24" class="ic-saved fill" aria-hidden="true"><path d="M7 3h10a1 1 0 0 1 1 1v17l-6-4-6 4V4a1 1 0 0 1 1-1z"/></svg>',
+  dl: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 20h14"/></svg>',
   up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>',
 };
 
@@ -394,6 +404,11 @@ const adsInText = (html) => {
 };
 const sh = (k, href = '', moreKey = 'more', sub = '') => `<header class="sh"><div><h2>${T(k)}</h2>${sub ? `<p>${T(sub)}</p>` : ''}</div>${href ? `<a class="more" href="${u(href)}">${T(moreKey)}<span aria-hidden="true">›</span></a>` : ''}</header>`;
 const contactBtns = (big = false) => `<div class="ct${big ? ' ct-big' : ''}">${EMAIL ? `<a class="ct-gm" href="${u('contact/')}" data-mu="${esc(EMAIL.split('@')[0].split('').reverse().join(''))}" data-md="${esc(EMAIL.split('@')[1] || '')}" target="_blank" rel="noopener" aria-label="Gmail" title="${T('gmail')}">${I.gmail}${big ? `<span>${T('gmail')}</span>` : ''}</a>` : ''}${WA_URL ? `<a class="ct-wa" href="${WA_URL}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">${I.wa}${big ? `<span>${T('waChat')}</span>` : ''}</a>` : ''}</div>`;
+
+const saveBtn = () => `<button class="pillbtn ghost" type="button" data-save aria-pressed="false" data-off="${T('save')}" data-on="${T('savedOn')}" data-msg-on="${T('savedMsg')}" data-msg-off="${T('unsavedMsg')}">${I.save}<span class="lbl">${T('save')}</span></button>`;
+const byline = () => `<a class="author-link" href="${u('editorial/')}" rel="author"><span class="author-av" aria-hidden="true">R</span>${T('newsroom')}</a>`;
+/** "Updated" is shown only when the story really changed after publication (more than an hour later). */
+const updatedNote = (pub, mod) => (new Date(mod) - new Date(pub) > 3600e3 ? `<span>${T('updated')} ${time(mod)}</span>` : '');
 
 /** One look for every story: picture (when there is a real one), headline, then section and time. */
 const tile = ({ href, pic, title, text = '', cat, at: when, atr = '', size = '', extra = '' }) => `<article class="card ${size}${pic ? '' : ' nopic'}${extra ? ` ${extra}` : ''}" data-cat="${esc(cat || 'tech')}" style="--h:${catOf(cat)[3]}"><a href="${href}">${pic ? `<div class="card-img">${pic}${size !== 'mini' ? `<span class="chip sm">${catT(cat)}</span>` : ''}</div>` : ''}<div class="card-b"><h3${atr}>${esc(title)}</h3>${size === 'mini' || !text ? '' : `<p${atr}>${esc(text)}</p>`}<div class="meta"><b>${catT(cat)}</b>${time(when)}</div></div></a></article>`;
@@ -492,7 +507,7 @@ ${altList.map((l) => `<link rel="alternate" hreflang="${l}" href="${abs(p, l)}">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="${esc(title || cfg.name)}"><meta name="twitter:description" content="${esc(desc)}"><meta name="twitter:image" content="${esc(ogImg)}"><meta name="twitter:image:alt" content="${esc(title || cfg.name)}">
 ${extraHead}
 ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
-<meta name="theme-color" content="#0b0a1d" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f5fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#080c14" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
 <link rel="icon" href="${ua('assets/logo.svg')}" type="image/svg+xml">
 <link rel="icon" href="${ua('assets/icon-192.png')}" type="image/png" sizes="192x192">
@@ -517,13 +532,13 @@ ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+jso
   ${brand()}
   <nav class="nav" aria-label="${T('menu')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
   <div class="tools">
-    <a class="tool" href="${u('search/')}" rel="nofollow" aria-label="${T('search')}"${active === 'search' ? ' aria-current="page"' : ''}>${I.search}</a>
+    <a class="tool bar-search" href="${u('search/')}" rel="nofollow" aria-label="${T('search')}"${active === 'search' ? ' aria-current="page"' : ''}>${I.search}</a>
     <button class="tool lang-btn" popovertarget="langSheet" aria-label="${T('lang')}">${I.globe}<span class="lang-cur" translate="no">${L === 'ar' ? 'ع' : L.toUpperCase()}</span></button>
     <button class="tool theme-btn" id="themeBtn" aria-label="${T('theme')}">${I.sys}${I.light}${I.dark}</button>
   </div>
 </div></header>
 <nav class="strip" aria-label="${T('sections')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}${['world', 'tech', 'business', 'health', 'culture', 'science'].filter((c) => readyArticles.filter((a) => a.category === c && indexable(a, L)).length >= 3).map((c) => `<a href="${u(`news/${c}/`)}">${catT(c)}</a>`).join('')}</nav>
-${p === '404.html' ? '' : tickerBar()}
+${p.endsWith('.html') ? '' : tickerBar()}
 <div class="mt-bar" id="mtBar" hidden><span>${I.tr} ${T('translatedTo')} <b class="mt-name"></b></span><button class="linkish" data-mt-off>${T('showOriginal')}</button></div>
 <main id="main">
 ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
@@ -541,6 +556,8 @@ ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
 <div class="drawer" id="drawer" popover>
   <div class="drawer-h">${brand()}<button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
   <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}" rel="nofollow">${I.search}<span>${T('search')}</span></a><a href="${u('archive/')}">${I.news}<span>${T('archives')}</span></a></nav>
+  <button type="button" class="install-btn" id="installBtn" hidden>${I.dl}<span>${T('install')}</span></button>
+  <section class="drawer-sec" id="savedSec" hidden><h3>${T('savedList')}</h3><ul class="saved-list" id="savedList"></ul></section>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>
   <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a></p></section>
@@ -555,7 +572,8 @@ ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
     <p class="tr-status" aria-live="polite" data-wait="${T('translating')}" data-fail="${T('trFailed')}"></p>
   </div>
 </div>
-<div class="dock" aria-label="reader">${cls === 'reading' ? `<button class="dock-b" data-fs="-1" aria-label="${T('textSmaller')}">A−</button><button class="dock-b" data-fs="1" aria-label="${T('textBigger')}">A+</button>` : ''}<button class="dock-b top" data-top aria-label="${T('toTop')}"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle class="ring-v" cx="20" cy="20" r="17" pathLength="100"/></svg>${I.up}</button></div>
+<nav class="bnav" aria-label="${T('menu')}">${[['', 'home', 'home'], ['news/', 'news', 'news'], ['trends/', 'trends', 'trends'], ['search/', 'search', 'search']].map(([h, k, ic]) => `<a class="bnav-i" href="${u(h)}"${k === 'search' ? ' rel="nofollow"' : ''}${active === k ? ' aria-current="page"' : ''}><span class="bnav-ic">${I[ic]}</span><span>${T(k)}</span></a>`).join('')}<button type="button" class="bnav-i" popovertarget="drawer"><span class="bnav-ic">${I.menu}</span><span>${T('more')}</span></button></nav>
+<div class="dock" role="group" aria-label="${T('toTop')}">${cls === 'reading' ? `<button class="dock-b" data-fs="-1" aria-label="${T('textSmaller')}">A−</button><button class="dock-b" data-fs="1" aria-label="${T('textBigger')}">A+</button>` : ''}<button class="dock-b top" data-top aria-label="${T('toTop')}"><svg class="ring" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="17"/><circle class="ring-v" cx="20" cy="20" r="17" pathLength="100"/></svg>${I.up}</button></div>
 <div class="toast" id="toast" role="status" aria-live="polite">${T('copied')}</div>
 <section class="cookie" id="cookie" role="dialog" aria-labelledby="ckT" hidden>
   <h2 id="ckT">${T('cookieTitle')}</h2>
@@ -770,8 +788,8 @@ ${[...months.entries()].map(([m, list]) => `<section class="arch"><h2>${esc(mNam
       <h1 class="post-title"${at(x)}>${esc(x.title)}</h1>
       <p class="post-lead"${at(x)}>${esc(summaryOf(x))}</p>
       ${alsoIn(altsA, `articles/${a.slug}/`, XL)}
-      <div class="post-meta"><a href="${u('editorial/')}" rel="author">${T('newsroom')}</a>${time(pubOf(a))}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
-      <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
+      <div class="post-meta">${byline()}${time(pubOf(a))}${updatedNote(pubOf(a), modIso)}<span>${minutes(x.body)} ${T('minRead')}</span>${(a.sources || []).length ? `<span>${a.sources.length} ${T('sourcesN')}</span>` : ''}</div>
+      <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button>${saveBtn()}<button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
     ${figure(a, x.title)}
     <div class="post-body">
@@ -852,8 +870,8 @@ ${explained.length ? `<section class="block trends-sec">${sh('trendsTitle', '', 
       <h1 class="post-title"${atr}>${esc(ttl)}</h1>
       <p class="post-lead"${atr}>${esc(desc)}</p>
       ${alsoIn(altsT, `trends/${ta.slug}/`, XL)}
-      <div class="post-meta"><a href="${u('editorial/')}" rel="author">${T('newsroom')}</a>${time(ta.updated || ta.date)}<span>${minutes(ta.body[x])} ${T('minRead')}</span><span>${T('trendingIn')} <span class="flags inline">${flags(ta)}</span></span></div>
-      <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button><button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
+      <div class="post-meta">${byline()}${time(taPubIso)}${updatedNote(taPubIso, taModIso)}<span>${minutes(ta.body[x])} ${T('minRead')}</span><span>${T('trendingIn')} <span class="flags inline">${flags(ta)}</span></span></div>
+      <div class="post-act"><button class="pillbtn ghost" data-listen data-play="${T('listen')}" data-stop="${T('pause')}">${I.play}<span class="lbl">${T('listen')}</span></button>${saveBtn()}<button class="pillbtn ghost" data-share>${I.share}<span>${T('share')}</span></button><button class="pillbtn ghost" popovertarget="langSheet">${I.tr}<span>${T('translate')}</span></button></div>
     </header>
     ${figure(ta, ttl)}
     <div class="post-body">
@@ -934,6 +952,9 @@ for (const a of articles) {
 // 404 (GitHub Pages serves /404.html for every missing address)
 page({ path: '404.html', title: '404', noindex: true, body: `<div class="wrap narrow lost panel"><p class="lost-n" aria-hidden="true">404</p>${CORE.map((l, i) => `<p lang="${l}" dir="${l === 'ar' ? 'rtl' : 'ltr'}">${esc(S.notFound[i])} <a href="${u('', l)}">${esc(S.backHome[i])}</a></p>`).join('')}</div>` });
 
+// shown by the service worker when there is no connection and the page was never opened
+page({ path: 'offline.html', title: S.offline[0], noindex: true, ads: false, body: `<div class="wrap narrow lost panel"><h1>${esc(S.offline[0])}</h1>${CORE.map((l, i) => `<p lang="${l}" dir="${l === 'ar' ? 'rtl' : 'ltr'}"><b>${esc(S.offline[i])}</b> — <a href="${u('', l)}">${esc(S.retry[i])}</a></p>`).join('')}</div>` });
+
 // ---------- moved pages ----------
 // GitHub Pages has no server redirects: a removed address with a strong matching-topic page keeps a tiny page
 // that leads at once to its replacement (canonical + instant refresh). Unmatched deleted pages stay 404/Gone.
@@ -989,7 +1010,9 @@ const changed = pages.filter((pg) => LIVE.has(pg.p) || Date.now() - new Date(pg.
 write('indexnow.json', JSON.stringify({ host: new URL(BASE_URL).host, key: INDEXNOW_KEY, keyLocation: absA(`${INDEXNOW_KEY}.txt`), urlList: changed.map(url) }));
 write('llms.txt', `# ${cfg.name}\n\n> ${cfg.tagline.en}. Original news analysis in Arabic, English and French, each story checked against several named sources.\n\n## Sections\n${[['News', 'news/'], ['Trending', 'trends/'], ['Sudan', 'sudan/'], ['Sports', 'sports/'], ['Editorial policy', 'editorial/']].map(([n, p]) => `- [${n}](${abs(p, 'en')})`).join('\n')}\n\n## Latest stories\n${readyArticles.filter((a) => indexable(a, 'en')).slice(0, 30).map((a) => `- [${loc(a, 'en').title}](${abs(`articles/${a.slug}/`, 'en')})`).join('\n')}\n`);
 if (ADS?.client) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
-write('manifest.webmanifest', JSON.stringify({ name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', background_color: '#0b0a1d', theme_color: '#3b2ef0', lang: 'ar', dir: 'rtl', icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }, { src: ua('assets/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }] }));
+write('manifest.webmanifest', JSON.stringify({ id: ua(), name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', display_override: ['standalone', 'minimal-ui'], background_color: '#080c14', theme_color: '#0b2566', lang: 'ar', dir: 'rtl', categories: ['news'],
+  icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }, { src: ua('assets/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
+  shortcuts: [['الأخبار', 'news/'], ['الرائج', 'trends/'], ['بحث', 'search/']].map(([name, p]) => ({ name, url: ua(p), icons: [{ src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }] })) }));
 write('sw.js', fs.readFileSync(path.join(ROOT, 'scripts', 'sw.js'), 'utf8').replace('__V__', hash(BUILD, 8)).replaceAll('__BASE__', BASE));
 if (cfg.domain) write('CNAME', cfg.domain + '\n');
 fs.copyFileSync(path.join(ROOT, 'assets', 'favicon.ico'), path.join(OUT, 'favicon.ico'));   // search engines look for /favicon.ico first

@@ -1,8 +1,9 @@
-// Runs before paint: owner exclusion, saved theme, saved site language (ar / en / fr), Consent Mode v2.
+// Runs before paint: owner exclusion, saved theme + theme-color sync, saved font size, Consent Mode v2.
 (function () {
-  var d = document.documentElement; d.classList.add('js');
+  var d = document.documentElement;
+  d.classList.add('js');
   try {
-    // Owner device exclusion: persisted immediately BEFORE any language redirect (localStorage + first-party cookie)
+    // Owner device exclusion: persisted immediately BEFORE any redirect (localStorage + first-party cookie)
     var qOwner = /[?&]owner=(0|1)\b/.exec(location.search);
     if (location.hash === '#owner-device' || (qOwner && qOwner[1] === '1')) {
       localStorage.setItem('rt_owner', '1');
@@ -18,14 +19,25 @@
       var cleanSearch0 = location.search.replace(/([?&])owner=0(&|$)/, function (_, p1, p2) { return p2 ? p1 : ''; }).replace(/[?&]$/, '');
       try { history.replaceState(null, '', location.pathname + cleanSearch0); } catch (e) {}
     }
-    var qt = /[?&]theme=(light|dark|system)\b/.exec(location.search); if (qt) localStorage.setItem('theme', qt[1]);
+    var qt = /[?&]theme=(light|dark|system)\b/.exec(location.search);
+    if (qt) localStorage.setItem('theme', qt[1]);
     var t = localStorage.getItem('theme');
-    if (t === 'light' || t === 'dark' || t === 'system') d.setAttribute('data-theme', t);
+    if (t === 'light' || t === 'dark' || t === 'system') {
+      d.setAttribute('data-theme', t);
+      if (t !== 'system') {
+        var col = t === 'dark' ? '#080c14' : '#f5f7fa';
+        var metas = document.querySelectorAll('meta[name="theme-color"]');
+        for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', col);
+      }
+    }
+    var fs = parseFloat(localStorage.getItem('fs') || '1');
+    if (fs >= 0.85 && fs <= 1.4 && fs !== 1) d.style.setProperty('--fs', String(fs));
     if (localStorage.getItem('xl')) d.classList.add('mt-wait');
   } catch (e) {}
   // Single Consent Mode v2 initialization before Google AdSense loads in <head>
   try {
-    var c = null; try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
+    var c = null;
+    try { c = JSON.parse(localStorage.getItem('consent') || 'null'); } catch (e) {}
     if (!c || c.v !== 2 || Date.now() - c.t > 180 * 864e5) c = null;
     var a = c && c.ads ? 'granted' : 'denied', st = c && c.stats ? 'granted' : 'denied';
     window.dataLayer = window.dataLayer || [];
