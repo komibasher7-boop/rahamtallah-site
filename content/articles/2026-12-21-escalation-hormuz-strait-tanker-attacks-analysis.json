@@ -50,26 +50,32 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "تصاعد التوتر في مضيق هرمز عقب هجمات صاروخية متزامنة استهدفت ناقلات نفط",
-  "photo_checked": "2026-12-21T08:41:12.536Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "photos": [
     {
-      "file": "assets/photos/ad2a0417bd72ce.webp",
-      "wide": "assets/photos/ad2a0417bd72ce-w2cd3.webp",
+      "file": "assets/photos/82121e1ba932ca.webp",
+      "wide": "assets/photos/82121e1ba932ca-w6b20.webp",
       "name": {
-        "en": "Mohsen Rezaee",
-        "ar": "محسن رضائي",
-        "fr": "Mohsen Rezaï"
+        "ar": "دخان داكن يتصاعد من ناقلة نفط في الأفق بينما تبحر قوارب في المياه قبالة سواحل عُمان قرب مضيق هرمز.",
+        "en": "Dark smoke rises from an oil tanker on the horizon as small boats sail in waters near the Strait of Hormuz.",
+        "fr": "Une fumée noire s'élève d'un pétrolier à l'horizon tandis que des embarcations naviguent près du détroit d'Ormuz."
       },
-      "id": "Q545979",
-      "title": "Mohsen Rezaee in 2020.jpg",
-      "author": "khamenei.ir",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Mohsen_Rezaee_in_2020.jpg",
-      "year": 2020
+      "title": "source:82121e1ba932ca",
+      "author": "CNN",
+      "publisher": "CNN",
+      "license": "© CNN",
+      "license_url": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+      "source": "https://www.cnn.com/2026/12/19/business/iran-widens-attacks-threatening-oil-supplies-prices",
+      "source_image_url": "https://media.cnn.com/api/v1/images/stellar/prod/2026-12-02t070638z-338547315-rc2hzoa5btxg-rtrmadp-3-iran-crisis-oman-hormuz.JPG?c=16x9&q=w_800,c_fill",
+      "dhash": "0e0e00e069396322",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/ad2a0417bd72ce-w2cd3.webp",
+  "image": "assets/photos/82121e1ba932ca-w6b20.webp",
   "kind": "story",
   "summary": "دراسة تحليلية لتصاعد التوترات العسكرية في مضيق هرمز وبصرة العراق عقب استهداف متزامن لثماني ناقلات نفط، مما أدى لتراجع تدفقات الخام بنسبة 25% وإعلان إيران مرحلة جديدة من الإدارة العسكرية للممر المائي الدولي.",
   "key_points": [

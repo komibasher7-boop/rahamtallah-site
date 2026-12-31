@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "US State Department takes systems offline amid an active cybersecurity investigation",
-  "photo_checked": "2026-12-19T00:00:05.886Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "kind": "story",
   "summary": "أوقفت وزارة الخارجية الأمريكية بعض أنظمتها الحاسوبية عن الخدمة احترازيًا إثر رصد حادث أمني محتمل، في وقت تتسع فيه موجة هجمات سيبرانية مدعومة بالذكاء الاصطناعي تستغل ثغرة حرجة في خوادم مايكروسوفت وتطال وكالات فيدرالية وعسكرية أمريكية. وبينما تؤكد واشنطن عدم وجود مؤشرات على تسرب بيانات، يظل التحقيق جاريًا وسط تساؤلات حول ارتباط الواقعة باختراقات سابقة.",
   "key_points": [
@@ -61,21 +61,30 @@
     "امتدت الاختراقات الأخيرة في الولايات المتحدة إلى وكالات فيدرالية مثل ناسا والطاقة والعدل، ونحو 40 نظامًا لتأمين البطالة، إضافة إلى شبكات في القيادة السيبرانية والبنتاغون."
   ],
   "verified": 6,
-  "image": "assets/photos/b302af5af8cba7-w9502.webp",
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/b302af5af8cba7.webp",
-    "wide": "assets/photos/b302af5af8cba7-w9502.webp",
-    "name": {
-      "ar": "مبنى مقر وزارة الخارجية الأمريكية في واشنطن.",
-      "en": "The United States State Department headquarters building in Washington.",
-      "fr": "Le siège du département d'État américain à Washington."
-    },
-    "title": "The United States State Department Headquarters Building.jpg",
-    "author": "United States Department of State",
-    "license": "Public domain",
-    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "source": "https://commons.wikimedia.org/wiki/File:The_United_States_State_Department_Headquarters_Building.jpg",
-    "year": 2024
-  }
+  "image": "assets/photos/4b70b420d575fb-w9502.webp",
+  "photos": [
+    {
+      "file": "assets/photos/4b70b420d575fb.webp",
+      "wide": "assets/photos/4b70b420d575fb-w9502.webp",
+      "name": {
+        "ar": "لافتة وزارة الخارجية الأمريكية أمام مبنى هاري إس ترومان في واشنطن.",
+        "en": "The U.S. Department of State sign outside the Harry S. Truman Building in Washington.",
+        "fr": "Le panneau du département d'État américain devant le bâtiment Harry S. Truman à Washington."
+      },
+      "title": "source:4b70b420d575fb",
+      "author": "Ars Technica",
+      "publisher": "Ars Technica",
+      "license": "© Ars Technica",
+      "license_url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+      "source_image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-2560x1440.jpg",
+      "source_caption": "Exterior of the State Department, Harry S. Truman Building, May 2024. (Official State Department photo by Linda D. Epstein)",
+      "dhash": "8783c1c5c58cf1c7",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

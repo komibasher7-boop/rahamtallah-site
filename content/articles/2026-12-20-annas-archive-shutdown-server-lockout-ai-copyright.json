@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Anna's Archive, one of the world's largest shadow libraries and major AI training data repositories, announces its shutdown",
-  "photo_checked": "2026-12-20T04:46:04.427Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "kind": "story",
   "summary": "أعلنت منصة «أرشيف آنا»، إحدى أكبر مكتبات الظل ومحركات البحث الفوقية للكتب والأبحاث العلمية، توقفها المحتمل عن العمل عقب فقدانها الوصول إلى خوادمها في إجراء إنفاذ يُشتبه بوقوف جهات قانونية خلفه. ويأتي التوقف بعد عام من الأحكام القضائية الأمريكية التي تجاوزت 340 مليون دولار، وسط جدل عالمي متصاعد حول حفظ المعرفة وحقوق الملكية الفكرية ومصادر بيانات تدريب الذكاء الاصطناعي.",
   "key_points": [
@@ -60,22 +60,5 @@
     "أثار الإغلاق نقاشاً ثقافياً وصل إلى «ويكيبيديا» بمقارنته مع «مكتبة الإسكندرية»، في وقت نشر فيه الفريق الشيفرة المصدرية ومفتاح تشفير عام (PGP) محذراً من المواقع المقلدة ومتعذراً عن رد التبرعات."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/0b661e021d64cb.webp",
-    "wide": "assets/photos/0b661e021d64cb-w9502.webp",
-    "name": {
-      "ar": "صورة أرشيفية لخوادم بيانات ومكتبة رقمية",
-      "en": "University of Miskolc Library Reading Room 2025 01",
-      "fr": "Photo d’archives de serveurs et d’archives numériques"
-    },
-    "title": "University of Miskolc Library Reading Room 2025 01.jpg",
-    "author": "Szalax",
-    "license": "CC0",
-    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "source": "https://commons.wikimedia.org/wiki/File:University_of_Miskolc_Library_Reading_Room_2025_01.jpg",
-    "year": 2025
-  },
-  "image": "assets/photos/0b661e021d64cb-w9502.webp"
+  "image": ""
 }

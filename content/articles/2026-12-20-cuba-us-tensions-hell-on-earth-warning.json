@@ -50,42 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "نذير مواجهة في الكاريبي: الرئيس الكوبي يحذر من «جحيم على الأرض» وسط تصاعد التوتر مع واشنطن",
-  "photo_checked": "2026-12-20T12:10:00.298Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "photos": [
     {
-      "file": "assets/photos/2442a08a5afd62.webp",
-      "wide": "assets/photos/2442a08a5afd62-w5d5e.webp",
+      "file": "assets/photos/ef5ff55357d159.webp",
+      "wide": "assets/photos/ef5ff55357d159-wfd30.webp",
       "name": {
-        "en": "Miguel Díaz-Canel",
-        "ar": "ميغيل دياز كانيل",
-        "fr": "Miguel Díaz-Canel"
+        "ar": "الرئيس الكوبي ميغيل دياز كانيل يلقي كلمة ويشير بيده في هافانا.",
+        "en": "Cuban President Miguel Díaz-Canel gestures while delivering a speech in Havana.",
+        "fr": "Le président cubain Miguel Díaz-Canel fait un geste en prononçant un discours à La Havane."
       },
-      "id": "Q1932603",
-      "title": "Miguel Díaz-Canel 2022-11-22 (cropped).jpg",
-      "author": "duma.gov.ru",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Miguel_D%C3%ADaz-Canel_2022-11-22_(cropped).jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/c9dfd55a5efb02.webp",
-      "wide": "assets/photos/c9dfd55a5efb02-w03f2.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 04.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_04.jpg",
-      "year": 2026
+      "title": "source:ef5ff55357d159",
+      "author": "Khaama Press",
+      "publisher": "Khaama Press",
+      "license": "© Khaama Press",
+      "license_url": "https://www.khaama.com/cuba-warns-us-military-attack/",
+      "source": "https://www.khaama.com/cuba-warns-us-military-attack/",
+      "source_image_url": "https://www.khaama.com/wp-content/uploads/2026/12/CUba-president.webp",
+      "source_caption": "Cuban President Miguel Díaz-Canel delivers a welcome speech to participants of the “Nuestra América” Convoy at the Convention Palace in Havana, Cuba, March 20, 2026. (Adalberto Roque/Pool Photo via AP)",
+      "dhash": "9c9c8c8cb99b1f1e",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/c9dfd55a5efb02-w03f2.webp",
+  "image": "assets/photos/ef5ff55357d159-wfd30.webp",
   "kind": "story",
   "summary": "حذر الرئيس الكوبي ميغيل دياز كانيل الولايات المتحدة من أن أي غزو عسكري للجزيرة سيتحول إلى «جحيم على الأرض»، وذلك رداً على تلميحات الرئيس الأمريكي دونالد ترامب بتغيير وشيك في النظام الكوبي، تزامناً مع أزمة اقتصادية حادة تضرب هافانا.",
   "key_points": [

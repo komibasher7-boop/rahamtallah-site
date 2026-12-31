@@ -45,7 +45,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Stellantis faces deepening crisis over Fiat 500 production slump and European auto market pressures",
-  "photo_checked": "2026-12-20T05:43:18.430Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "kind": "story",
   "summary": "تواجه مجموعة ستيلانتيس أزمة مزدوجة تجمع بين تراجع حاد في إنتاج طراز فيات 500 وتباطؤ مصانعها في أوروبا وأميركا الشمالية، بالتوازي مع فقدان سهمها 68 في المئة من قيمته منذ مطلع 2026. وبينما تبرر الإدارة هذه الإجراءات بضعف الطلب ونقص المكونات، تحذر النقابات من فقدان الوظائف، في وقت توسع فيه المجموعة حضورها الإنتاجي في أسواق أقل كلفة بينها المغرب والجزائر وتركيا.",
   "key_points": [
@@ -55,22 +55,29 @@
     "توسع ستيلانتيس بالتوازي عملياتها الإنتاجية في دول مجاورة أقل كلفة، أبرزها المغرب والجزائر وتركيا، مما يعزز موقع شمال أفريقيا في سلاسل إمداد المجموعة."
   ],
   "verified": 5,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/35d3f82863a603.webp",
-    "wide": "assets/photos/35d3f82863a603-w5a6b.webp",
-    "name": {
-      "ar": "صورة أرشيفية من قطاع صناعة السيارات",
-      "en": "001 Car factory assembly line - Opel factory in Gliwice, Poland",
-      "fr": "Photo d’archives de l’industrie automobile"
-    },
-    "title": "001 Car factory assembly line - Opel factory in Gliwice, Poland.jpg",
-    "author": "Marek Ślusarczyk ( Tupungato ) Photo portfolio",
-    "license": "CC BY 3.0",
-    "license_url": "https://creativecommons.org/licenses/by/3.0",
-    "source": "https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg",
-    "year": 2015
-  },
-  "image": "assets/photos/35d3f82863a603-w5a6b.webp"
+  "image": "assets/photos/43e91b62eb1fe6-w203c.webp",
+  "photos": [
+    {
+      "file": "assets/photos/43e91b62eb1fe6.webp",
+      "wide": "assets/photos/43e91b62eb1fe6-w203c.webp",
+      "name": {
+        "ar": "سيارات فيات 500 مصطفة داخل مصنع ستيلانتيس في ميرافيوري.",
+        "en": "Fiat 500 cars lined up inside the Stellantis Mirafiori plant.",
+        "fr": "Des voitures Fiat 500 alignées à l'intérieur de l'usine Stellantis de Mirafiori."
+      },
+      "title": "source:43e91b62eb1fe6",
+      "author": "U.S. News & World Report",
+      "publisher": "U.S. News & World Report",
+      "license": "© U.S. News & World Report",
+      "license_url": "https://money.usnews.com/investing/news/articles/2026-11-12/stellantis-prolongs-stoppage-of-fiat-500-plant-unions-say",
+      "source": "https://money.usnews.com/investing/news/articles/2026-11-12/stellantis-prolongs-stoppage-of-fiat-500-plant-unions-say",
+      "source_image_url": "https://www.usnews.com/dims4/USNEWS/ac4d13e/2147483647/thumbnail/970x647/quality/85/?url=https%3A%2F%2Fwww.usnews.com%2Fcmsmedia%2Fe6%2F15d47472ddb32362b4211498bd12ff%2Ftag%3Areuters.com%2C2026%3Anewsml_LYNXNPEMAB18E%3A12026-11-12T121850Z_1_LYNXNPEMAB18E_RTROPTP_3_AUTOS-STELLANTIS-PRODUCTION-MIRAFIORI.JPG",
+      "dhash": "2727250fcedcbc3e",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

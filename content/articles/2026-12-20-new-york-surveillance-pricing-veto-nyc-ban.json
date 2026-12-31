@@ -50,58 +50,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "New York's effort to ban algorithmic surveillance pricing gains momentum following Governor Kathy Hochul's veto",
-  "photo_checked": "2026-12-20T04:50:18.287Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "photos": [
     {
-      "file": "assets/photos/c37b98276d6dcd.webp",
-      "wide": "assets/photos/c37b98276d6dcd-wacdf.webp",
+      "file": "assets/photos/2ca3a2fc113636.webp",
+      "wide": "assets/photos/2ca3a2fc113636-w0356.webp",
       "name": {
-        "en": "Kathy Hochul",
-        "ar": "كاثي هوكول",
-        "fr": "Kathy Hochul"
+        "ar": "حاكمة ولاية نيويورك كاثي هوكول تتحدث خلال مؤتمر صحفي.",
+        "en": "New York Governor Kathy Hochul speaks during a press conference.",
+        "fr": "La gouverneure de New York, Kathy Hochul, s'exprime lors d'une conférence de presse."
       },
-      "id": "Q45956",
-      "title": "Kathy Hochul, November 2017.jpeg",
-      "author": "KC Kratt",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kathy_Hochul,_November_2017.jpeg",
-      "year": 2017
-    },
-    {
-      "file": "assets/photos/28fa2d1e20054b.webp",
-      "wide": "assets/photos/28fa2d1e20054b-w6f41.webp",
-      "name": {
-        "en": "Zohran Mamdani",
-        "ar": "زهران ممداني",
-        "fr": "Zohran Mamdani"
-      },
-      "id": "Q28034971",
-      "title": "Zohran Mamdani 05.25.25 (b).jpg",
-      "author": "Dmitryshein",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/c84e6f9aa115da.webp",
-      "wide": "assets/photos/c84e6f9aa115da-wcd42.webp",
-      "name": {
-        "en": "Letitia James",
-        "ar": "ليتيسيا جيمس",
-        "fr": "Letitia James"
-      },
-      "id": "Q6533414",
-      "title": "Swearing-In of the 119th Congressional Black Caucus (54244749826) (cropped).jpg",
-      "author": "Maryland GovPics",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Swearing-In_of_the_119th_Congressional_Black_Caucus_(54244749826)_(cropped).jpg",
-      "year": 2025
+      "title": "source:2ca3a2fc113636",
+      "author": "Gizmodo",
+      "publisher": "Gizmodo",
+      "license": "© Gizmodo",
+      "license_url": "https://gizmodo.com/with-veto-hochul-puts-her-attempt-to-blunt-surveillance-pricing-law-out-of-its-misery-2000854553",
+      "source": "https://gizmodo.com/with-veto-hochul-puts-her-attempt-to-blunt-surveillance-pricing-law-out-of-its-misery-2000854553",
+      "source_image_url": "https://gizmodo.com/app/uploads/2026/11/Hochul-1200x675.jpg",
+      "source_caption": "© Michael M. Santiago (Getty Images)",
+      "dhash": "c9cdcacd8dcd89a3",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/c37b98276d6dcd-wacdf.webp",
+  "image": "assets/photos/2ca3a2fc113636-w0356.webp",
   "kind": "story",
   "summary": "أعلنت حاكمة ولاية نيويورك كاثي هوكول استخدام حق النقض ضد مشروع قانون على مستوى الولاية لحظر التسعير المعتمد على البيانات الشخصية، في خطوة أثارت مفارقة لافتة؛ إذ أنقذ الفيتو قانوناً محلياً أكثر صرامة أقرّته مدينة نيويورك قبل أيام قليلة. وبينما يترك القرار سكان الولاية خارج المدينة دون حماية شاملة، فإنه يفتح مرحلة حاسمة أمام شركات التجزئة والمنصات الرقمية للاستعداد لتطبيق حظر المدينة بنهاية عام 2027.",
   "key_points": [

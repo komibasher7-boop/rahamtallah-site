@@ -45,7 +45,7 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "EU imposes record antitrust fines and stricter regulations on major tech platforms",
-  "photo_checked": "2026-12-20T22:46:15.125Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "kind": "story",
   "summary": "فرض الاتحاد الأوروبي غرامات قياسية وقرارات قضائية صارمة بحق شركات الكبرى مثل غوام وأبل وتيك توك، لمواجهة الممارسات الاحتكارية والتصميمات الإدمانية التي تهدد المستخدمين والقاصرين، وسط ردود فعل متباينة وتحديات قانونية مستمرة.",
   "key_points": [
@@ -55,21 +55,5 @@
     "انتقادات من تيك توك للقرار ووصفه بأني ذو دوافع سياسية، في حين تؤكد بروكسل أن رفاهية المستخدمين وسلامة القاصرين تأتي قبل المصالح التجارية."
   ],
   "verified": 5,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/2ba69c95cc274e.webp",
-    "wide": "assets/photos/2ba69c95cc274e-wb187.webp",
-    "name": {
-      "ar": "مبنى بيرلايمونت، مقر المفوضية الأوروبية في بروكسل.",
-      "en": "The Berlaymont building, seat of the European Commission in Brussels.",
-      "fr": "Le bâtiment Berlaymont, siège de la Commission européenne à Bruxelles."
-    },
-    "title": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
-    "author": "EmDee",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
-    "year": 2019
-  },
-  "image": "assets/photos/2ba69c95cc274e-wb187.webp"
+  "image": ""
 }

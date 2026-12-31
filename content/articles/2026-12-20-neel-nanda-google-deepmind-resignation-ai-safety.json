@@ -45,42 +45,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash",
   "topic": "Google DeepMind AI researcher Neel Nanda resigns, sparking debate across the AI community",
-  "photo_checked": "2026-12-20T04:22:11.908Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "photos": [
     {
-      "file": "assets/photos/c1b1eb26463fc8.webp",
-      "wide": "assets/photos/c1b1eb26463fc8-w98c7.webp",
+      "file": "assets/photos/a2bc042d4e61e5.webp",
+      "wide": "assets/photos/a2bc042d4e61e5-wdafb.webp",
       "name": {
-        "en": "Demis Hassabis",
-        "ar": "ديمس هاسابيس",
-        "fr": "Demis Hassabis"
+        "ar": "صورة شخصية للباحث نيل ناندا.",
+        "en": "A portrait of researcher Neel Nanda.",
+        "fr": "Portrait du chercheur Neel Nanda."
       },
-      "id": "Q3022141",
-      "title": "Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg",
-      "author": "John Sears",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/d45ce105cffe85.webp",
-      "wide": "assets/photos/d45ce105cffe85-wfb4d.webp",
-      "name": {
-        "en": "Geoffrey Hinton",
-        "ar": "جفري هنطن",
-        "fr": "Geoffrey Hinton"
-      },
-      "id": "Q92894",
-      "title": "Geoffrey Hinton in 2026.jpg",
-      "author": "Cmichel67",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg",
-      "year": 2026
+      "title": "source:a2bc042d4e61e5",
+      "author": "Telegraph India",
+      "publisher": "Telegraph India",
+      "license": "© Telegraph India",
+      "license_url": "https://www.telegraphindia.com/world/another-google-exit-over-ai-safety-deepmind-researcher-neel-nanda-quits-urges-slowdown-prnt/cid/2195233",
+      "source": "https://www.telegraphindia.com/world/another-google-exit-over-ai-safety-deepmind-researcher-neel-nanda-quits-urges-slowdown-prnt/cid/2195233",
+      "source_image_url": "https://assets.telegraphindia.com/telegraph/2026/Dec/20/1797731729_new-project-3.jpg",
+      "source_caption": "Neel Nanda",
+      "dhash": "b0686c6c7813332b",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/c1b1eb26463fc8-w98c7.webp",
+  "image": "assets/photos/a2bc042d4e61e5-wdafb.webp",
   "kind": "story",
   "summary": "أثارت استقالة الباحث نيل ناندا، رئيس فريق قابلية التفسير في «غوغل ديب مايند»، نقاشاً واسعاً حول وتيرة تطوير الذكاء الاصطناعي المتسارعة وتراجع قدرة الباحثين على مراقبة سلوك النماذج المتقدمة. وبينما حذّر ناندا من خطر «تشيرنوبيل للذكاء الاصطناعي» وانتقل إلى منظمة التقييم المستقل «ميتر»، يعكس الحدث توتراً متصاعداً بين سباق المختبرات الكبرى ومتطلبات الرقابة والتشريع.",
   "key_points": [

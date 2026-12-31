@@ -49,58 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "زلزال سياسي في الفلبين: عزل نائبة الرئيس سارة دوتيرتي من منصبها وتحولها إلى مواطنة عادية",
-  "photo_checked": "2026-12-20T12:13:30.313Z",
+  "photo_checked": "2026-12-31T16:55:02.288Z",
   "photos": [
     {
-      "file": "assets/photos/14a9d60c6cc6f4.webp",
-      "wide": "assets/photos/14a9d60c6cc6f4-w5c69.webp",
+      "file": "assets/photos/77ef5415be1842.webp",
+      "wide": "assets/photos/77ef5415be1842-wcfc0.webp",
       "name": {
-        "en": "Sara Duterte",
-        "ar": "سارة دوتيرتي",
-        "fr": "Sara Duterte"
+        "ar": "نائبة الرئيس الفلبيني سارة دوتيرتي ترد على الأسئلة أمام مجلس الشيوخ خلال محاكمة عزلها في باساي.",
+        "en": "Philippine Vice President Sara Duterte answers questions during her impeachment trial at the Senate in Pasay.",
+        "fr": "La vice-présidente philippine Sara Duterte répond aux questions lors de son procès en destitution au Sénat à Pasay."
       },
-      "id": "Q1491004",
-      "title": "VPSD Official Photo (cropped).jpg",
-      "author": "Office of the Vice President of the Philippines",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:VPSD_Official_Photo_(cropped).jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/a9ee896ba3def8.webp",
-      "wide": "assets/photos/a9ee896ba3def8-wdece.webp",
-      "name": {
-        "en": "Bongbong Marcos",
-        "ar": "بونغ بونغ ماركوس",
-        "fr": "Bongbong Marcos"
-      },
-      "id": "Q983324",
-      "title": "Portrait of President Ferdinand R. Marcos, Jr (cropped).jpg",
-      "author": "Office of the President of the Philippines",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_President_Ferdinand_R._Marcos,_Jr_(cropped).jpg",
-      "year": 2023
-    },
-    {
-      "file": "assets/photos/2918c970031ee6.webp",
-      "wide": "assets/photos/2918c970031ee6-w9502.webp",
-      "name": {
-        "en": "Rodrigo Duterte",
-        "ar": "رودريغو دوتيرتي",
-        "fr": "Rodrigo Duterte"
-      },
-      "id": "Q457786",
-      "title": "President Rodrigo Duterte portrait (half-body crop).jpg",
-      "author": "Government of the Philippines",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:President_Rodrigo_Duterte_portrait_(half-body_crop).jpg",
-      "year": 2016
+      "title": "source:77ef5415be1842",
+      "author": "The Philadelphia Inquirer",
+      "publisher": "The Philadelphia Inquirer",
+      "license": "© The Philadelphia Inquirer",
+      "license_url": "https://www.inquirer.com/news/nation-world/sara-duterte-impeachment-removed-wealth-20261217.html",
+      "source": "https://www.inquirer.com/news/nation-world/sara-duterte-impeachment-removed-wealth-20261217.html",
+      "source_image_url": "https://www.inquirer.com/resizer/v2/JIKIYL4SLWUJFNQXRRKIL3CEBM.jpg?auth=bb6bbd0ad21a6494148f843a3ba5363bd938781d9cb564eed6ff6974de1ecfda&width=760&height=507&smart=true",
+      "source_caption": "Philippines Vice President Sara Duterte answers questions during her impeachment trial at the Philippines Senate in Pasay city, Philippines, on Dec. 4. Read more Aaron Favila / AP / AP",
+      "dhash": "8d0c09092c2c6872",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/14a9d60c6cc6f4-w5c69.webp",
+  "image": "assets/photos/77ef5415be1842-wcfc0.webp",
   "kind": "story",
   "summary": "عزل مجلس الشيوخ الفلبيني نائبة الرئيس سارة دوتيرتي بعد إدانتها بتهمة الإثراء غير المبرر، مما يحرمها نهائيا من تولي المناصب العامة وينهي طموحاتها الرئاسية لعام 2028، وسط ترحيب رئاسي وتحفظ من قبل أنصارها.",
   "key_points": [
