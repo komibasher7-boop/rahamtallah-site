@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T23:04:49.063Z",
+  "updated": "2026-12-31T23:11:09.141Z",
   "google": {
     "US": [
       {
@@ -249,6 +249,14 @@
     ],
     "BR": [
       {
+        "title": "xi jinping",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:50:00.000Z"
+      },
+      {
         "title": "denver nuggets",
         "traffic": "200+",
         "news": "",
@@ -265,7 +273,7 @@
         "pubDate": "2026-12-31T22:40:00.000Z"
       },
       {
-        "title": "reveillon 2027",
+        "title": "reveillon fortaleza",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
@@ -273,7 +281,7 @@
         "pubDate": "2026-12-31T22:40:00.000Z"
       },
       {
-        "title": "reveillon fortaleza",
+        "title": "reveillon 2027",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
@@ -283,6 +291,14 @@
       {
         "title": "alistamento militar",
         "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:30:00.000Z"
+      },
+      {
+        "title": "aves",
+        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -311,22 +327,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:20:00.000Z"
-      },
-      {
-        "title": "marlboro",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:10:00.000Z"
-      },
-      {
-        "title": "kings x nets",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:10:00.000Z"
       }
     ],
     "DE": [
@@ -413,7 +413,55 @@
     ],
     "FR": [
       {
-        "title": "france tv",
+        "title": "tf1 direct",
+        "traffic": "2000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "décompte",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "countdown new year",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "chanson nouvel an",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "maire paris",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "mortier",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "compte a rebours nouvel an",
         "traffic": "1000+",
         "news": "",
         "newsTitle": "",
@@ -422,22 +470,6 @@
       },
       {
         "title": "countdown",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "musique nouvel an",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "bfm direct",
         "traffic": "2000+",
         "news": "",
         "newsTitle": "",
@@ -445,66 +477,66 @@
         "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "new year countdown",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "grêle",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "tve directo",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "kings – nets",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "cher",
+        "title": "france tv",
         "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T22:30:00.000Z"
+        "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "raisin nouvel an",
-        "traffic": "500+",
+        "title": "new year countdown",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T22:30:00.000Z"
+        "pubDate": "2026-12-31T22:50:00.000Z"
       }
     ],
     "JP": [
       {
-        "title": "高橋尚子",
-        "traffic": "1000+",
+        "title": "永野芽郁",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "齋藤俊輔",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "ハッカー",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "ららぽーと豊洲",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "gmo",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "gmo",
-        "traffic": "200+",
+        "title": "高橋尚子",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -536,43 +568,11 @@
       },
       {
         "title": "スター・ウォーズ",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "九州自動車道",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "ナスダック100指数",
         "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T22:30:00.000Z"
-      },
-      {
-        "title": "새해 첫날",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:30:00.000Z"
-      },
-      {
-        "title": "マック",
-        "traffic": "10000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:20:00.000Z"
+        "pubDate": "2026-12-31T22:40:00.000Z"
       }
     ],
     "KR": [
@@ -659,6 +659,14 @@
     ],
     "MX": [
       {
+        "title": "nikola jokić",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
         "title": "kings - nets",
         "traffic": "200+",
         "news": "",
@@ -692,11 +700,19 @@
       },
       {
         "title": "camioneta",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:10:00.000Z"
+      },
+      {
+        "title": "salario",
+        "traffic": "5000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:00:00.000Z"
       },
       {
         "title": "helinho",
@@ -721,25 +737,57 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T21:50:00.000Z"
-      },
+      }
+    ],
+    "ES": [
       {
-        "title": "nuevo iphone",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T21:40:00.000Z"
-      },
-      {
-        "title": "diego simeone",
+        "title": "countdown",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T21:20:00.000Z"
-      }
-    ],
-    "ES": [
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "tv en directo",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "julia roberts",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "tv",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "jorge javier",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "rtve",
+        "traffic": "5000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:50:00.000Z"
+      },
       {
         "title": "kira miro",
         "traffic": "2000+",
@@ -749,8 +797,8 @@
         "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "rtve",
-        "traffic": "5000+",
+        "title": "la sexta",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -771,68 +819,44 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "nominaciones oscar 2027",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "la septima",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "mediaset",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "buenafuente",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "jorge fernandez",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "campanades tv3",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
       }
     ],
     "IT": [
       {
-        "title": "tempo reale",
-        "traffic": "1000+",
+        "title": "kings - nets",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
+        "pubDate": "2026-12-31T23:00:00.000Z"
       },
       {
-        "title": "conto alla rovescia mezzanotte",
-        "traffic": "500+",
+        "title": "countdown online",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "levante",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "olbianova",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "tempo reale",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -847,7 +871,7 @@
         "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "rtl 102.5",
+        "title": "tempo",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -855,7 +879,7 @@
         "pubDate": "2026-12-31T22:50:00.000Z"
       },
       {
-        "title": "tempo",
+        "title": "rtl 102.5",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
@@ -877,30 +901,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "rtl 102.5 diretta",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:50:00.000Z"
-      },
-      {
-        "title": "ora",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
-      },
-      {
-        "title": "rtve directo",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:40:00.000Z"
       }
     ],
     "TR": [
@@ -1011,6 +1011,14 @@
         "pubDate": "2026-12-31T22:10:00.000Z"
       },
       {
+        "title": "andoni iraola",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:10:00.000Z"
+      },
+      {
         "title": "pacers vs magic",
         "traffic": "100+",
         "news": "",
@@ -1057,17 +1065,25 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T21:20:00.000Z"
+      }
+    ],
+    "NG": [
+      {
+        "title": "new year countdown 2027",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
       },
       {
-        "title": "3",
+        "title": "p",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T20:50:00.000Z"
-      }
-    ],
-    "NG": [
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
       {
         "title": "jimmy odukoya",
         "traffic": "200+",
@@ -1086,7 +1102,7 @@
       },
       {
         "title": "new year message to my love",
-        "traffic": "1000+",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1094,7 +1110,7 @@
       },
       {
         "title": "timberwolves vs nuggets",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1125,31 +1141,31 @@
         "pubDate": "2026-12-31T20:40:00.000Z"
       },
       {
-        "title": "saudi pro league",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T19:40:00.000Z"
-      },
-      {
         "title": "january",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T19:30:00.000Z"
-      },
-      {
-        "title": "car",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T18:50:00.000Z"
       }
     ],
     "CA": [
+      {
+        "title": "caribbean security alert",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
+        "title": "enbridge",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
       {
         "title": "automobiliste",
         "traffic": "500+",
@@ -1192,7 +1208,7 @@
       },
       {
         "title": "nets vs kings",
-        "traffic": "200+",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1213,25 +1229,25 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:20:00.000Z"
-      },
-      {
-        "title": "lhjmq",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:20:00.000Z"
-      },
-      {
-        "title": "canadiens de montréal – lightning de tampa bay",
-        "traffic": "2000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:10:00.000Z"
       }
     ],
     "AU": [
+      {
+        "title": "peter walker",
+        "traffic": "5000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:50:00.000Z"
+      },
+      {
+        "title": "easter 2027 dates",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:50:00.000Z"
+      },
       {
         "title": "kings vs nets",
         "traffic": "200+",
@@ -1242,11 +1258,27 @@
       },
       {
         "title": "mary bell",
-        "traffic": "500+",
+        "traffic": "100+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:40:00.000Z"
+      },
+      {
+        "title": "sydney cricket test",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:30:00.000Z"
+      },
+      {
+        "title": "slate",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T22:30:00.000Z"
       },
       {
         "title": "2027 horoscopes",
@@ -1279,44 +1311,12 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:10:00.000Z"
-      },
-      {
-        "title": "wordle ny",
-        "traffic": "100+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:10:00.000Z"
-      },
-      {
-        "title": "whats open today",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:00:00.000Z"
-      },
-      {
-        "title": "rockstar games gta vi",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T22:00:00.000Z"
-      },
-      {
-        "title": "pacers vs magic",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T21:50:00.000Z"
       }
     ],
     "SA": [
       {
         "title": "وزير التعليم",
-        "traffic": "100+",
+        "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1348,7 +1348,7 @@
       },
       {
         "title": "عيد رأس السنة",
-        "traffic": "10000+",
+        "traffic": "20000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1371,6 +1371,14 @@
         "pubDate": "2026-12-31T21:10:00.000Z"
       },
       {
+        "title": "سبق",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T21:10:00.000Z"
+      },
+      {
         "title": "starry",
         "traffic": "500+",
         "news": "",
@@ -1385,20 +1393,20 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T21:00:00.000Z"
-      },
-      {
-        "title": "countdown new year",
-        "traffic": "200+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T21:00:00.000Z"
       }
     ],
     "EG": [
       {
+        "title": "اقرارات الضريبة العقارية",
+        "traffic": "500+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
         "title": "عيد رأس السنة",
-        "traffic": "2000+",
+        "traffic": "5000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1413,16 +1421,16 @@
         "pubDate": "2026-12-31T22:20:00.000Z"
       },
       {
-        "title": "اليوم",
-        "traffic": "1000+",
+        "title": "احتفالات راس السنه",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T22:00:00.000Z"
       },
       {
-        "title": "احتفالات راس السنه",
-        "traffic": "500+",
+        "title": "اليوم",
+        "traffic": "2000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1445,14 +1453,6 @@
         "pubDate": "2026-12-31T21:50:00.000Z"
       },
       {
-        "title": "التاريخ",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T21:50:00.000Z"
-      },
-      {
         "title": "countdown new year",
         "traffic": "1000+",
         "news": "",
@@ -1461,16 +1461,16 @@
         "pubDate": "2026-12-31T21:50:00.000Z"
       },
       {
-        "title": "دعاء السنة الجديدة",
+        "title": "التاريخ",
         "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T21:00:00.000Z"
+        "pubDate": "2026-12-31T21:50:00.000Z"
       },
       {
-        "title": "فيلم حدوته",
-        "traffic": "200+",
+        "title": "دعاء السنة الجديدة",
+        "traffic": "500+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1520,7 +1520,7 @@
       },
       {
         "title": "new year's day",
-        "traffic": "5000+",
+        "traffic": "10000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1635,6 +1635,14 @@
     ],
     "DZ": [
       {
+        "title": "اليوم",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T23:00:00.000Z"
+      },
+      {
         "title": "الجو",
         "traffic": "500+",
         "news": "",
@@ -1684,7 +1692,7 @@
       },
       {
         "title": "عام سعيد",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1705,14 +1713,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T17:50:00.000Z"
-      },
-      {
-        "title": "تيبو كورتوا",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T17:40:00.000Z"
       }
     ],
     "IQ": [
@@ -1742,6 +1742,14 @@
       },
       {
         "title": "٢٠٢٧",
+        "traffic": "100+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T21:00:00.000Z"
+      },
+      {
+        "title": "سنة سعيدة",
         "traffic": "100+",
         "news": "",
         "newsTitle": "",
@@ -1787,40 +1795,32 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T17:00:00.000Z"
-      },
-      {
-        "title": "الاتحاد ضد التعاون",
-        "traffic": "1000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T16:40:00.000Z"
       }
     ]
   },
   "googleFetched": {
-    "US": "2026-12-31T23:04:49.063Z",
-    "GB": "2026-12-31T23:04:49.063Z",
-    "IN": "2026-12-31T23:04:49.063Z",
-    "BR": "2026-12-31T23:04:49.063Z",
-    "DE": "2026-12-31T23:04:49.063Z",
-    "FR": "2026-12-31T23:04:49.063Z",
-    "JP": "2026-12-31T23:04:49.063Z",
-    "KR": "2026-12-31T23:04:49.063Z",
-    "MX": "2026-12-31T23:04:49.063Z",
-    "ES": "2026-12-31T23:04:49.063Z",
-    "IT": "2026-12-31T23:04:49.063Z",
-    "TR": "2026-12-31T23:04:49.063Z",
-    "ID": "2026-12-31T23:04:49.063Z",
-    "NG": "2026-12-31T23:04:49.063Z",
-    "CA": "2026-12-31T23:04:49.063Z",
-    "AU": "2026-12-31T23:04:49.063Z",
-    "SA": "2026-12-31T23:04:49.063Z",
-    "EG": "2026-12-31T23:04:49.063Z",
-    "AE": "2026-12-31T23:04:49.063Z",
-    "MA": "2026-12-31T23:04:49.063Z",
-    "DZ": "2026-12-31T23:04:49.063Z",
-    "IQ": "2026-12-31T23:04:49.063Z"
+    "US": "2026-12-31T23:11:09.141Z",
+    "GB": "2026-12-31T23:11:09.141Z",
+    "IN": "2026-12-31T23:11:09.141Z",
+    "BR": "2026-12-31T23:11:09.141Z",
+    "DE": "2026-12-31T23:11:09.141Z",
+    "FR": "2026-12-31T23:11:09.141Z",
+    "JP": "2026-12-31T23:11:09.141Z",
+    "KR": "2026-12-31T23:11:09.141Z",
+    "MX": "2026-12-31T23:11:09.141Z",
+    "ES": "2026-12-31T23:11:09.141Z",
+    "IT": "2026-12-31T23:11:09.141Z",
+    "TR": "2026-12-31T23:11:09.141Z",
+    "ID": "2026-12-31T23:11:09.141Z",
+    "NG": "2026-12-31T23:11:09.141Z",
+    "CA": "2026-12-31T23:11:09.141Z",
+    "AU": "2026-12-31T23:11:09.141Z",
+    "SA": "2026-12-31T23:11:09.141Z",
+    "EG": "2026-12-31T23:11:09.141Z",
+    "AE": "2026-12-31T23:11:09.141Z",
+    "MA": "2026-12-31T23:11:09.141Z",
+    "DZ": "2026-12-31T23:11:09.141Z",
+    "IQ": "2026-12-31T23:11:09.141Z"
   },
   "wiki": {
     "ar": [
@@ -2050,44 +2050,50 @@
     {
       "title": "River-1-Base: 2.66T-parameter open-weight model",
       "url": "https://river.ai/river-1-base",
-      "score": 403,
+      "score": 408,
       "comments": "https://news.ycombinator.com/item?id=51136885"
     },
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 536,
+      "score": 539,
       "comments": "https://news.ycombinator.com/item?id=51134890"
-    },
-    {
-      "title": "Open Problems in History",
-      "url": "https://historyproblems.com/about",
-      "score": 18,
-      "comments": "https://news.ycombinator.com/item?id=51139625"
     },
     {
       "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
       "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "score": 35,
+      "score": 37,
       "comments": "https://news.ycombinator.com/item?id=51139415"
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "score": 20,
+      "comments": "https://news.ycombinator.com/item?id=51139625"
     },
     {
       "title": "Grok 5",
       "url": "https://spacexsi.com/news/grok-5",
-      "score": 466,
+      "score": 478,
       "comments": "https://news.ycombinator.com/item?id=51138528"
     },
     {
       "title": "ChatGPT Desktop uploads local code with training and analytics off",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
-      "score": 1235,
+      "score": 1239,
       "comments": "https://news.ycombinator.com/item?id=51133672"
     },
     {
       "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
       "url": "https://twitter.com/thdxr/status/2138493207973376212",
-      "score": 193,
+      "score": 209,
       "comments": "https://news.ycombinator.com/item?id=51138850"
+    },
+    {
+      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
+      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
+      "score": 24,
+      "comments": "https://news.ycombinator.com/item?id=51105134"
     },
     {
       "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
@@ -2098,14 +2104,8 @@
     {
       "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
       "url": "https://alexalejandre.com/interviews/doug-moen/",
-      "score": 10,
+      "score": 11,
       "comments": "https://news.ycombinator.com/item?id=51134572"
-    },
-    {
-      "title": "Mating calls of black drum fish might be the source of Tampa’s thumping bass",
-      "url": "https://www.atlasobscura.com/articles/could-fish-sex-be-keeping-florida-residents-up-at-night",
-      "score": 23,
-      "comments": "https://news.ycombinator.com/item?id=51105134"
     },
     {
       "title": "Nimony 6.0.0 – The final evolution of Nim",
@@ -2114,10 +2114,10 @@
       "comments": "https://news.ycombinator.com/item?id=51135159"
     },
     {
-      "title": "\"Good Enough\" Local Inference on Mac",
-      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
-      "score": 234,
-      "comments": "https://news.ycombinator.com/item?id=51132881"
+      "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "score": 79,
+      "comments": "https://news.ycombinator.com/item?id=51137522"
     }
   ],
   "github": [
@@ -2145,35 +2145,35 @@
     {
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 4278,
+      "stars": 4280,
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++"
     },
     {
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 3795,
+      "stars": 3797,
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python"
     },
     {
       "title": "NarYuki/Droidmony",
       "url": "https://github.com/NarYuki/Droidmony",
-      "stars": 3244,
+      "stars": 3245,
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin"
     },
     {
       "title": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2951,
+      "stars": 2955,
       "description": "",
       "language": "Lean"
     },
     {
       "title": "rysana-os/ftlc",
       "url": "https://github.com/rysana-os/ftlc",
-      "stars": 2261,
+      "stars": 2260,
       "description": "FTLC is a C and C++ compiler",
       "language": "C++"
     },
