@@ -49,15 +49,15 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "السودان يرفع سقف التصعيد مع إثيوبيا ويصف هجوم منطقة 'القلابات' بأنه 'إعلان حرب'، وسط اتهامات بمشاركة الجيش الإثيوبي في القتال إلى جانب قوات الدعم السريع.",
-  "photo_checked": "2026-12-31T16:34:15.438Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
       "file": "assets/photos/c6d86a0dcffbcb.webp",
       "wide": "assets/photos/c6d86a0dcffbcb-w0356.webp",
       "name": {
-        "ar": "مقاتلون على مركبات عسكرية خلال الاشتباكات على الحدود السودانية الإثيوبية",
-        "en": "Fighters on military vehicles during clashes on the Sudan-Ethiopia border",
-        "fr": "Combattants sur des véhicules militaires lors d'affrontements à la frontière entre le Soudan et l'Éthiopie"
+        "ar": "مقاتلون مسلحون على متن شاحنات عسكرية وسط حشد من المواطنين خلال التطورات العسكرية على الحدود السودانية الإثيوبية",
+        "en": "Armed fighters sit atop military pickup trucks amid a crowd during tensions along the Sudan-Ethiopia border",
+        "fr": "Des combattants armés à bord de pick-up militaires au milieu d'une foule lors des tensions à la frontière entre le Soudan et l'Éthiopie"
       },
       "title": "source:c6d86a0dcffbcb",
       "author": "thehindu",
@@ -69,7 +69,7 @@
       "dhash": "6bebb2686a4b7673",
       "source_photo": true,
       "needs_permission": true,
-      "verified_by": "vision+source",
+      "verified_by": "eye+review",
       "kind": "event",
       "confirmed": "2026-12-31"
     }

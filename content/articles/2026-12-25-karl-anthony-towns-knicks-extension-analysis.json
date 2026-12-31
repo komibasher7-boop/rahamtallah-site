@@ -49,68 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Karl-Anthony Towns signs massive $220 million extension with New York Knicks",
-  "photo_checked": "2026-12-25T10:42:51.816Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/6d55608bc6adcc.webp",
-      "wide": "assets/photos/6d55608bc6adcc-wc545.webp",
+      "file": "assets/photos/a372d463e62535.webp",
+      "wide": "assets/photos/a372d463e62535-w9502.webp",
       "name": {
-        "en": "Karl-Anthony Towns",
-        "ar": "كارل أنتوني تاونز",
-        "fr": "Karl-Anthony Towns"
+        "ar": "لاعب نيويورك نيكس كارل-أنتوني تاونز مبتسماً خلال مباراة في الدوري الأمريكي لكرة السلة للمحترفين",
+        "en": "New York Knicks center Karl-Anthony Towns smiles during an NBA game at Madison Square Garden",
+        "fr": "Le pivot des New York Knicks Karl-Anthony Towns souriant lors d'un match de NBA au Madison Square Garden"
       },
-      "id": "Q6372315",
-      "title": "Karl-Anthony Towns (51914283512).jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Karl-Anthony_Towns_(51914283512).jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/ccd78c0e786917.webp",
-      "wide": "assets/photos/ccd78c0e786917-w9d4d.webp",
-      "name": {
-        "en": "Jalen Brunson",
-        "ar": "جالين برونسون",
-        "fr": "Jalen Brunson"
-      },
-      "id": "Q17305725",
-      "title": "Jalen Brunson 2023 (cropped).jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jalen_Brunson_2023_(cropped).jpg",
-      "year": 2023,
-      "team": {
-        "en": "New York Knicks",
-        "ar": "نيويورك نيكس",
-        "fr": "Knicks de New York"
-      }
-    },
-    {
-      "file": "assets/photos/e5bcda72a3cf0b.webp",
-      "wide": "assets/photos/e5bcda72a3cf0b-w47c9.webp",
-      "name": {
-        "en": "Victor Wembanyama",
-        "ar": "فكتور ويمبانياما",
-        "fr": "Victor Wembanyama"
-      },
-      "id": "Q72941595",
-      "title": "Victor Wembanyama San Antonio Spurs 2024.jpg",
-      "author": "Frenchieinportland",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Victor_Wembanyama_San_Antonio_Spurs_2024.jpg",
-      "year": 2024,
-      "team": {
-        "en": "San Antonio Spurs",
-        "ar": "سان أنطونيو سبرز",
-        "fr": "Spurs de San Antonio"
-      }
+      "title": "source:a372d463e62535",
+      "author": "Newsday",
+      "publisher": "Newsday",
+      "license": "© Newsday",
+      "license_url": "https://www.newsday.com/sports/basketball/knicks/karl-anthony-towns-contract-extension-rx4ni5uo",
+      "source": "https://www.newsday.com/sports/basketball/knicks/karl-anthony-towns-contract-extension-rx4ni5uo",
+      "source_image_url": "https://cdn.newsday.com/ace/c:ZjE3YThmODEtNjExZS00:ZWJiMzQ1OWItNWNiNi00/landscape/1280",
+      "source_caption": "Knicks center Karl-Anthony Towns reacts during the second quarter against the Miami Heat on Friday, Nov 27, 2026, at Madison Square Garden. Credit: Brad Penner",
+      "dhash": "8eedee8f13931b6b",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/6d55608bc6adcc-wc545.webp",
+  "image": "assets/photos/a372d463e62535-w9502.webp",
   "kind": "story",
   "summary": "وافق النجم كارل-أنتوني تاونز على تمديد عقده مع نيويورك نيكس لمدة 4 سنوات مقابل 220 مليون دولار، في خطوة تنهي أشهراً من المفاوضات المتوترة وتؤمن بقاء الركيزة الأساسية للفريق المتوج بلقب الدوري حتى عام 2031.",
   "key_points": [

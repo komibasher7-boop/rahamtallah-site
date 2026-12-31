@@ -44,58 +44,32 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Trump plans to sign a bill restricting China's access to AI chips",
-  "photo_checked": "2026-12-25T20:25:29.711Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/82b166da7f80e3.webp",
-      "wide": "assets/photos/82b166da7f80e3-w486c.webp",
+      "file": "assets/photos/8362c166597051.webp",
+      "wide": "assets/photos/8362c166597051-w9502.webp",
       "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
+        "ar": "الرئيس الأمريكي دونالد ترامب ونظيره الصيني شي جين بينغ يقفان أمام علمي بلديهما",
+        "en": "U.S. President Donald Trump and Chinese President Xi Jinping stand beside the U.S. and Chinese flags",
+        "fr": "Le président américain Donald Trump et son homologue chinois Xi Jinping posant devant les drapeaux des États-Unis et de la Chine"
       },
-      "id": "Q22686",
-      "title": "Donald Trump's state visit to Manila, Philippines on November 18, 2026 06.jpg",
-      "author": "President Bongbong Marcos / Presidential Communications Office",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Donald_Trump%27s_state_visit_to_Manila,_Philippines_on_November_18,_2026_06.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/95f4d5ba052c5b.webp",
-      "wide": "assets/photos/95f4d5ba052c5b-w576f.webp",
-      "name": {
-        "en": "Xi Jinping",
-        "ar": "شي جين بينغ",
-        "fr": "Xi Jinping"
-      },
-      "id": "Q15031",
-      "title": "Chinese Present Xi Jinping Jan 2026.jpg",
-      "author": "Simon Dawson / No 10 Downing Street",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Chinese_Present_Xi_Jinping_Jan_2026.jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/70554a63cea67e.webp",
-      "wide": "assets/photos/70554a63cea67e-we808.webp",
-      "name": {
-        "en": "Jensen Huang",
-        "ar": "جنسن هوانغ",
-        "fr": "Jensen Huang"
-      },
-      "id": "Q305177",
-      "title": "Jensen Huang Stanford 2026-04-30 010 (cropped).jpg",
-      "author": "Anderseidesvik",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
-      "year": 2026
+      "title": "source:8362c166597051",
+      "author": "Fox Business",
+      "publisher": "Fox Business",
+      "license": "© Fox Business",
+      "license_url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+      "source": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation",
+      "source_image_url": "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/12/0/0/donald-trump-xi-jinping.jpg?ve=1&tl=1",
+      "dhash": "326d590b6d6d6d6d",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/82b166da7f80e3-w486c.webp",
+  "image": "assets/photos/8362c166597051-w9502.webp",
   "kind": "story",
   "summary": "أعلن الرئيس الأمريكي دونالد ترامب عزمه توقيع مشروع قانون أقرّه الكونغرس بالإجماع لتقييد مبيعات رقائق الذكاء الاصطناعي المتقدمة للصين، رغم تحذيرات بكين من ردود فعل قازمة ومخاوف من تأثيره على الأسواق وصناعة الرقائق.",
   "key_points": [

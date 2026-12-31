@@ -49,63 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "Aston Villa secured a commanding victory over Leeds United in Premier League action highlighted by an unusual own goal.",
-  "photo_checked": "2026-12-26T15:54:18.051Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/1eaff8cc4fa707.webp",
-      "wide": "assets/photos/1eaff8cc4fa707-w9502.webp",
+      "file": "assets/photos/5bb4fd216b4333.webp",
+      "wide": "assets/photos/5bb4fd216b4333-w0356.webp",
       "name": {
-        "en": "Unai Emery",
-        "ar": "أوناي إيميري",
-        "fr": "Unai Emery"
+        "ar": "لاعب ليدز يونايتد إيليا غرويف جاثياً على أرض الملعب واضعاً يديه على وجهه بعد تسجيله هدفاً عكسياً أمام أستون فيلا",
+        "en": "Leeds United midfielder Ilia Gruev kneels with his hands over his face after scoring an own goal against Aston Villa",
+        "fr": "Le milieu de Leeds United Ilia Gruev à genoux, les mains sur le visage, après un but contre son camp face à Aston Villa"
       },
-      "id": "Q295610",
-      "title": "Unai Emery - Sevilla.jpg",
-      "author": "Aleksandr Osipov",
-      "license": "CC BY-SA 2.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Unai_Emery_-_Sevilla.jpg",
-      "year": 2016
-    },
-    {
-      "file": "assets/photos/663c81e1f5aade.webp",
-      "wide": "assets/photos/663c81e1f5aade-w90b3.webp",
-      "name": {
-        "en": "Nicolas Jackson",
-        "ar": "نيكولاس جاكسون",
-        "fr": "Nicolas Jackson"
-      },
-      "id": "Q100144350",
-      "title": "Nicolas Jackson France v Senegal 16 June 2026-369 (cropped).jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Jackson_France_v_Senegal_16_June_2026-369_(cropped).jpg",
-      "year": 2026
-    },
-    {
-      "file": "assets/photos/072a7ef11a887a.webp",
-      "wide": "assets/photos/072a7ef11a887a-wd5e5.webp",
-      "name": {
-        "en": "Leon Goretzka",
-        "ar": "ليون غوريتسكا",
-        "fr": "Leon Goretzka"
-      },
-      "id": "Q520721",
-      "title": "Leon Goretzka Ecuador v Germany 25 June 2026-159.jpg",
-      "author": "Bryan Berlin",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Leon_Goretzka_Ecuador_v_Germany_25_June_2026-159.jpg",
-      "year": 2026,
-      "team": {
-        "en": "Aston Villa F.C.",
-        "ar": "أستون فيلا",
-        "fr": "Aston Villa FC"
-      }
+      "title": "source:5bb4fd216b4333",
+      "author": "CBS Sports",
+      "publisher": "CBS Sports",
+      "license": "© CBS Sports",
+      "license_url": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev/",
+      "source": "https://www.cbssports.com/soccer/news/watch-leeds-hand-aston-villa-own-goal-ilia-gruev/",
+      "source_image_url": "https://sportshub.cbsistatic.com/i/r/2026/12/26/dddd023d-317d-4a2e-985c-5ff37d064c01/thumbnail/1200x675/4dc2275ad1168cc0553f3f2b308ea636/ilia-gruev.jpg",
+      "source_caption": "logo",
+      "dhash": "ac184965aaac3106",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/1eaff8cc4fa707-w9502.webp",
+  "image": "assets/photos/5bb4fd216b4333-w0356.webp",
   "kind": "story",
   "summary": "حقق أستون فيلا فوزاً مستحقاً بهدفين دون رد على ضيفه ليدز يونايتد في افتتاح مباريات \"بوكسينغ داي\" بالدوري الإنجليزي الممتاز، ليرتقي إلى المركز الخامس ويعادل رقماً قياسياً تاريخياً بالصمود 13 مباراة دون هزيمة.",
   "key_points": [

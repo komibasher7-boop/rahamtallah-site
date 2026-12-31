@@ -34,26 +34,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "قمة سنتوريون: صراع محتدم بين جنوب أفريقيا وإنجلترا في اختبار الكريكيت الثاني",
-  "photo_checked": "2026-12-26T08:51:25.067Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/875f5431404305.webp",
-      "wide": "assets/photos/875f5431404305-w9502.webp",
+      "file": "assets/photos/4867691b08dcb0.webp",
+      "wide": "assets/photos/4867691b08dcb0-w9502.webp",
       "name": {
-        "en": "Temba Bavuma",
-        "ar": "Temba Bavuma",
-        "fr": "Temba Bavuma"
+        "ar": "لاعب الكريكيت الإنجليزي جوفرا آرتشر بقميص منتخب بلاده بجانب كرة اختبار حمراء",
+        "en": "England cricketer Jofra Archer in Test whites alongside a red cricket ball",
+        "fr": "Le joueur de cricket anglais Jofra Archer en tenue de test à côté d'une balle rouge"
       },
-      "id": "Q7698004",
-      "title": "Temba Bavuma - Leading the Proteas to World Test Championship Glory.png",
-      "author": "Michael Sherman",
-      "license": "CC BY 3.0",
-      "license_url": "https://creativecommons.org/licenses/by/3.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Temba_Bavuma_-_Leading_the_Proteas_to_World_Test_Championship_Glory.png",
-      "year": 2025
+      "title": "source:4867691b08dcb0",
+      "author": "Sky Sports",
+      "publisher": "Sky Sports",
+      "license": "© Sky Sports",
+      "license_url": "https://www.skysports.com/cricket/news/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
+      "source": "https://www.skysports.com/cricket/news/13627307/south-africa-vs-england-cricket-jofra-archer-talks-new-bowling-role-as-joe-roots-side-target-test-series-win-at-centurion-from-boxing-day",
+      "source_image_url": "https://e0.365dm.com/26/12/1600x900/skysports-jofra-archer-test-cricket_7441050.jpg?20261224152838&outputformat=webp",
+      "source_caption": "Image: Jofra Archer has a new role in the England bowling attack",
+      "dhash": "56161652b2357d6b",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "subject",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/875f5431404305-w9502.webp",
+  "image": "assets/photos/4867691b08dcb0-w9502.webp",
   "kind": "story",
   "summary": "يدخل المنتخبان الإنجليزي والجنوب أفريقي اختبار الكريكيت الثاني في سنتوريون بظروف متباينة؛ حيث تسعى إنجلترا لتعزيز تقدمها بعد فوزها الكبير في جوهانسبرج، بينما تحاول جنوب أفريقيا، المصنفة الأولى عالمياً، تدارك جراحها رغم شبح الإصابات وضغوط التصنيف.",
   "key_points": [

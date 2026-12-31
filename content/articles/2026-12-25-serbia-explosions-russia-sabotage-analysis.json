@@ -49,42 +49,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "انفجارات غامضة في صربيا: رسالة مشفرة لحلفاء روسيا السابقين تثير قلقاً دولياً وتوترات إقليمية",
-  "photo_checked": "2026-12-25T14:03:01.857Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/9f84064e83aeee.webp",
-      "wide": "assets/photos/9f84064e83aeee-w2ebf.webp",
+      "file": "assets/photos/2aa5f11f53b888.webp",
+      "wide": "assets/photos/2aa5f11f53b888-we6e3.webp",
       "name": {
-        "en": "Ursula von der Leyen",
-        "ar": "أورسولا فون دير لاين",
-        "fr": "Ursula von der Leyen"
+        "ar": "لقطة جوية تظهر الدمار والحريق والدخان المتصاعد من مصنع أسلحة ومتفجرات في صربيا عقب الانفجارات",
+        "en": "An aerial view shows heavy damage, fire, and smoke rising from a Serbian arms and explosives plant after the blasts",
+        "fr": "Vue aérienne montrant les dégâts importants, l'incendie et la fumée s'élevant d'une usine d'armement en Serbie après les explosions"
       },
-      "id": "Q60772",
-      "title": "Ursula von der Leyen 2024.jpg",
-      "author": "European People's Party",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg",
-      "year": 2024
-    },
-    {
-      "file": "assets/photos/dc0c56d27403a4.webp",
-      "wide": "assets/photos/dc0c56d27403a4-wc3e5.webp",
-      "name": {
-        "en": "Vladimir Putin",
-        "ar": "فلاديمير بوتين",
-        "fr": "Vladimir Poutine"
-      },
-      "id": "Q7747",
-      "title": "Putin V 2026 08 10.png",
-      "author": "Пресс-служба Президента России",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Putin_V_2026_08_10.png",
-      "year": 2026
+      "title": "source:2aa5f11f53b888",
+      "author": "Radio Free Europe/Radio Liberty",
+      "publisher": "Radio Free Europe/Radio Liberty",
+      "license": "© Radio Free Europe/Radio Liberty",
+      "license_url": "https://www.rferl.org/a/33926004.html",
+      "source": "https://www.rferl.org/a/33926004.html",
+      "source_image_url": "https://gdb.rferl.org/7cc2c36c-8327-4e7a-f5be-08df5c40fe43_w1200_h630.jpg",
+      "source_caption": "please wait",
+      "dhash": "68e2e3e35316076e",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/9f84064e83aeee-w2ebf.webp",
+  "image": "assets/photos/2aa5f11f53b888-we6e3.webp",
   "kind": "story",
   "summary": "تحليل لأبعاد الانفجارات المدمرة التي هزت مصنعاً للمتفجرات قرب بلغراد، وسط تقارير استخباراتية غربية تشتبه بتورط روسي، ومواقف دولية متباينة تعمق التوترات الإقليمية.",
   "key_points": [

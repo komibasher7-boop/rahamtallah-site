@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "ليبرون جيمس يتألق بقميص فيلادلفيا ويقود فريقه للفوز على لوس أنجلوس ليكرز في مواجهة عاطفية",
-  "photo_checked": "2026-12-26T10:41:11.884Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "kind": "story",
   "summary": "شهدت مباريات عيد الميلاد في الدوري الأمريكي لكرة السلة للمحترفين مواجهة عاطفية وتاريخية غير مسبوقة، حيث قاد ليبرون جيمس فريقه الجديد فيلادلفيا سفنتي سيكسرز للفوز على فريقه السابق لوس أنجلوس ليكرز، في مباراة شهدت أول مواجهة مباشرة في تاريخ المسابقة بين أب ونجله على أرض الملعب.",
   "key_points": [
@@ -60,21 +60,30 @@
     "تألق ملحوظ للنجم الفرنسي فيكتور ويمبانياما بتسجيله 41 نقطة في فوز سان أنتونيو سبيرز على نيويورك نيكس."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/7b07fb80860069.webp",
-    "wide": "assets/photos/7b07fb80860069-w47c9.webp",
-    "name": {
-      "ar": "داخل ملعب كريبتو دوت كوم أرينا أثناء إحدى مباريات الدوري الأمريكي للسلة.",
-      "en": "Crypto.com Arena during an NBA game.",
-      "fr": "La Crypto.com Arena lors d'un match de basket-ball de la NBA."
-    },
-    "title": "Crypto.com Arena interior 2024.jpg",
-    "author": "Troutfarm27",
-    "license": "CC BY 4.0",
-    "license_url": "https://creativecommons.org/licenses/by/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2024.jpg",
-    "year": 2024
-  },
-  "image": "assets/photos/7b07fb80860069-w47c9.webp"
+  "image": "assets/photos/064dd843d394ae-w0356.webp",
+  "photos": [
+    {
+      "file": "assets/photos/064dd843d394ae.webp",
+      "wide": "assets/photos/064dd843d394ae-w0356.webp",
+      "name": {
+        "ar": "ليبرون جيمس يحاور بالكرة في صفوف فيلادلفيا سفنتي سيكسرز تحت رقابة دفاعية من نجله بروني جيمس لاعب لوس أنجلوس ليكرز",
+        "en": "Philadelphia 76ers forward LeBron James dribbles while defended by his son, Los Angeles Lakers guard Bronny James",
+        "fr": "LeBron James (Philadelphie) dribble face à la défense de son fils Bronny James, joueur des Los Angeles Lakers"
+      },
+      "title": "source:064dd843d394ae",
+      "author": "Fort Worth Star-Telegram",
+      "publisher": "Fort Worth Star-Telegram",
+      "license": "© Fort Worth Star-Telegram",
+      "license_url": "https://www.star-telegram.com/sports/nba/article318733738.html",
+      "source": "https://www.star-telegram.com/sports/nba/article318733738.html",
+      "source_image_url": "https://www.mcclatchy-wires.com/public/incoming/i4n6y6/picture318733801/alternates/LANDSCAPE_1200/2026-12-25T213314Z_195971460_MT1USATODAY30661985_RTRMADP_3_NBA-PHILADELPHIA-76ERS-AT-LOS-ANGELES-LAKERS.JPG",
+      "source_caption": "76ers forward LeBron James is defended by Lakers guard and son Bronny James during Friday’s second half in Los Angeles.",
+      "dhash": "0b9c2d26859ddb9d",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
+    }
+  ]
 }

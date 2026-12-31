@@ -44,42 +44,33 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "Bronny James defended LeBron James and bested his dad in the NBA's historic first-ever father-son duel on the court.",
-  "photo_checked": "2026-12-26T07:40:30.643Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/b725bd96419265.webp",
-      "wide": "assets/photos/b725bd96419265-w92c7.webp",
+      "file": "assets/photos/71345f0ba2d67e.webp",
+      "wide": "assets/photos/71345f0ba2d67e-w9502.webp",
       "name": {
-        "en": "LeBron James",
-        "ar": "ليبرون جيمس",
-        "fr": "LeBron James"
+        "ar": "ليبرون جيمس يسدد كرة أمام نجله بروني جيمس الذي يحاول التغطية الدفاعية خلال مواجهة فيلادلفيا سفنتي سيكسرز ولوس أنجلوس ليكرز",
+        "en": "Philadelphia 76ers forward LeBron James takes a jump shot over his son, Los Angeles Lakers guard Bronny James",
+        "fr": "LeBron James (Philadelphie) tente un tir en suspension sous la défense de son fils Bronny James (Los Angeles Lakers)"
       },
-      "id": "Q36159",
-      "title": "LeBron James (51959977144) (cropped2).jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 2.0",
-      "license_url": "https://creativecommons.org/licenses/by/2.0",
-      "source": "https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg",
-      "year": 2022
-    },
-    {
-      "file": "assets/photos/5ffd09ddcfa744.webp",
-      "wide": "assets/photos/5ffd09ddcfa744-w91d1.webp",
-      "name": {
-        "en": "Bronny James",
-        "ar": "Bronny James",
-        "fr": "Bronny James"
-      },
-      "id": "Q22302425",
-      "title": "Bronny James Jr. (55095342116) (cropped).jpg",
-      "author": "Erik Drost",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bronny_James_Jr._(55095342116)_(cropped).jpg",
-      "year": 2026
+      "title": "source:71345f0ba2d67e",
+      "author": "NBA",
+      "publisher": "NBA",
+      "license": "© NBA",
+      "license_url": "https://www.nba.com/news/lebron-bronny-father-son-history",
+      "source": "https://www.nba.com/news/lebron-bronny-father-son-history",
+      "source_image_url": "https://cdn.nba.com/manage/2026/12/GettyImages-2310751104.jpg",
+      "source_caption": "Boston Celtics Logo",
+      "dhash": "848527366e67edc3",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/b725bd96419265-w92c7.webp",
+  "image": "assets/photos/71345f0ba2d67e-w9502.webp",
   "kind": "story",
   "summary": "شهد دوري كرة السلة الأمريكي للمحترفين مواجهة تاريخية غير مسبوقة بين الأسطورة ليبرون جيمس وابنه بروني، حيث لعب الثنائي كمتنافسين للمرة الأولى، ونجح الابن في تفوق دفاعي لفت الأنظار خلال المباراة التي جمعت فريقيهما.",
   "key_points": [

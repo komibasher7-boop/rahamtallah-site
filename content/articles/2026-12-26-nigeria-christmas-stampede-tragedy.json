@@ -44,42 +44,33 @@
   "ai": true,
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "مأساة في نيجيريا: مقتل العشرات في حوادث تدافع بشري مأساوية خلال فعاليات لتوزيع هدايا عيد الميلاد في ولاية باوتشي.",
-  "photo_checked": "2026-12-26T19:00:08.978Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "photos": [
     {
-      "file": "assets/photos/94fc0621e6456d.webp",
-      "wide": "assets/photos/94fc0621e6456d-w77fa.webp",
+      "file": "assets/photos/9e12772b48195a.webp",
+      "wide": "assets/photos/9e12772b48195a-w0356.webp",
       "name": {
-        "en": "Bola Tinubu",
-        "ar": "بولا تينوبو",
-        "fr": "Bola Tinubu"
+        "ar": "عناصر من الشرطة النيجيرية يساعدون سيدة عقب حادثة تدافع خلال فعالية خيرية في ولاية باوتشي",
+        "en": "Nigerian police officers assist a woman after a stampede at a charity event in Bauchi State",
+        "fr": "Des policiers nigérians viennent en aide à une femme après une bousculade lors d'un événement caritatif dans l'État de Bauchi"
       },
-      "id": "Q3510872",
-      "title": "Bola Tinubu portrait.jpg",
-      "author": "Nosa Asemota",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
-      "year": 2023
-    },
-    {
-      "file": "assets/photos/028448ec81cb3a.webp",
-      "wide": "assets/photos/028448ec81cb3a-wc999.webp",
-      "name": {
-        "en": "Peter Obi",
-        "ar": "بيتر أوبي",
-        "fr": "Peter Obi"
-      },
-      "id": "Q3510850",
-      "title": "H.E. Peter Obi.jpg",
-      "author": "Dgr8Josh",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:H.E._Peter_Obi.jpg",
-      "year": 2026
+      "title": "source:9e12772b48195a",
+      "author": "Al Jazeera",
+      "publisher": "Al Jazeera",
+      "license": "© Al Jazeera",
+      "license_url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+      "source": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days",
+      "source_image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fd83b-1798297659.jpg?resize=1200%2C675",
+      "source_caption": "Nigerian police officers assist a woman following a stampede at a Christmas charity event at the Government House in Bauchi State, Nigeria, December 26, 2026 [Bauchi State Government House/Handout via Reuters]",
+      "dhash": "a9acccba2ce8d2d3",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "eye+source",
+      "kind": "event",
+      "confirmed": "2026-12-31"
     }
   ],
-  "image": "assets/photos/94fc0621e6456d-w77fa.webp",
+  "image": "assets/photos/9e12772b48195a-w0356.webp",
   "kind": "story",
   "summary": "سقط نحو أربعين قتيلاً في حوادث تدافع بشري مأساوية خلال فعاليات لتوزيع هدايا ومساعدات عيد الميلاد في ولايتين بنيجيريا، وسط تحذيرات حقوقية من تفاقم أزمة الغلاء والفقر المدقع في أثر الإصلاحات الاقتصادية.",
   "key_points": [

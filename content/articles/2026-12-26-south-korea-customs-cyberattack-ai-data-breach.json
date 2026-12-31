@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "South Korea is investigating a major data breach involving the customs website, which potentially compromised the personal data of 860,000 travelers.",
-  "photo_checked": "2026-12-26T07:01:25.714Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "kind": "story",
   "summary": "تحقق السلطات الأمنية والاستخباراتية في كوريا الجنوبية في خرق سبراني يعتقد أنه تم بوساطة الذكاء الاصطناعي استهدف نظام الإقرارات الجمركية الإلكتروني، مما أدى إلى انكشاف البيانات الشخصية لنحو 860 ألف مسافر، وسط موجة هجمات متصاعدة تطال القطاعات الحيوية في البلاد.",
   "key_points": [
@@ -61,22 +61,5 @@
     "سلط الحادث الضوء على مخاوف استخدام وكلاء الذكاء الاصطناعي المؤتمتين لتنفيذ هجمات سبرانية متعددة المراحل وبسرعة فائقة."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "related": true,
-    "file": "assets/photos/e82d1bdffe9cb5.webp",
-    "wide": "assets/photos/e82d1bdffe9cb5-w687d.webp",
-    "name": {
-      "ar": "مبنى مصلحة الضرائب الوطنية في كوريا الجنوبية.",
-      "en": "South Korea National Tax Service building in Sejong.",
-      "fr": "Bâtiment du Service national des impôts de Corée du Sud."
-    },
-    "title": "South Korea National Tax Service(NTS).jpg",
-    "author": "Minseong Kim",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:South_Korea_National_Tax_Service(NTS).jpg",
-    "year": 2014
-  },
-  "image": "assets/photos/e82d1bdffe9cb5-w687d.webp"
+  "image": ""
 }

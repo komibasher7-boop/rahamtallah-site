@@ -50,26 +50,8 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "تحذير أمني عالمي: اكتشاف ثغرة \"باب خلفي\" خطيرة في توزيعة أوبونتو 26.10",
-  "photo_checked": "2026-12-26T08:47:14.066Z",
-  "photos": [
-    {
-      "file": "assets/photos/5cfefcc69935ca.webp",
-      "wide": "assets/photos/5cfefcc69935ca-wc3d8.webp",
-      "name": {
-        "en": "Matthew Garrett",
-        "ar": "Matthew Garrett",
-        "fr": "Matthew Garrett"
-      },
-      "id": "Q15999901",
-      "title": "Matthew Garrett at LibrePlanet 2016.png",
-      "author": "Kori Feener",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Matthew_Garrett_at_LibrePlanet_2016.png",
-      "year": 2016
-    }
-  ],
-  "image": "assets/photos/5cfefcc69935ca-wc3d8.webp",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
+  "image": "",
   "kind": "story",
   "summary": "كشف باحثو جوجل عن وجود كود خبيث مخفي في أداة anacron ضمن توزيعات أوبونتو 26.10 وديبيان، مما يمنح المهاجمين سيطرة كاملة. الثغرة التي زرعت قبل عام كامل تثير تساؤلات حرجة حول فعالية مراجعة الأكواد البرمجية مفتوحة المصدر.",
   "key_points": [

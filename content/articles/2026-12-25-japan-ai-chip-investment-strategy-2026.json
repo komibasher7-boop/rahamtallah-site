@@ -50,7 +50,7 @@
   "ai": true,
   "engine": "gemini:gemini-3-flash-preview",
   "topic": "اليابان تطلق خطة استثمارية ضخمة بقيمة 260 مليار دولار للهيمنة على صناعة الرقائق والذكاء الاصطناعي",
-  "photo_checked": "2026-12-25T16:55:01.890Z",
+  "photo_checked": "2026-12-31T16:57:46.799Z",
   "kind": "story",
   "summary": "أقرت الحكومة اليابانية خطة استثمارية استراتيجية تجمع بين القطاعين العام والخاص بقيمة تبلغ 160 تريليون ين لتعزيز موقعها في مجالات أشباه الموصلات والذكاء الاصطناعي والروبوتات خلال السنوات الخمس المقبلة. وتأتي الخطوة وسط طفرة استثمارية عالمية في البنية التحتية التكنولوجية وتصاعد التوترات الجيوسياسية بين الولايات المتحدة والصين بشأن قيود تصدير التقنيات المتقدمة.",
   "key_points": [
@@ -60,21 +60,5 @@
     "تشديد واشنطن لقيود تصدير معدات تصنيع الرقائق إلى الصين، مما يفرض تحديات جديدة على الحلفاء في اليابان وأوروبا."
   ],
   "verified": 6,
-  "archive": {
-    "archive": true,
-    "file": "assets/photos/9cd6c318bdf3d0.webp",
-    "wide": "assets/photos/9cd6c318bdf3d0-w9502.webp",
-    "name": {
-      "ar": "مصنع JASM في كوماموتو باليابان",
-      "en": "JASM factory in Kumamoto, Japan",
-      "fr": "Usine JASM à Kumamoto, au Japon"
-    },
-    "title": "JASM Kumamoto 2024 03.jpg",
-    "author": "Keeteria",
-    "license": "CC BY-SA 4.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:JASM_Kumamoto_2024_03.jpg",
-    "year": 2024
-  },
-  "image": "assets/photos/9cd6c318bdf3d0-w9502.webp"
+  "image": ""
 }
