@@ -13,7 +13,7 @@ import os from 'node:os';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { execFileSync } from 'node:child_process';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const ROOT = path.resolve(process.env.MONITOR_ROOT || path.join(path.dirname(fileURLToPath(import.meta.url)), '..'));
 const args = process.argv.slice(2), has = (a) => args.includes(a), val = (a) => (has(a) ? String(args[args.indexOf(a) + 1] || '') : '');
@@ -25,7 +25,7 @@ const read = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } 
 const save = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 1) + '\n'); };
 const cfg = read(path.join(ROOT, 'config.json'), {});
 const SITE = env('MONITOR_SITE', `https://${cfg.domain}`).replace(/\/$/, ''), HOST = new URL(SITE).host;
-const LIMITS = { autoRedirects: 20, dropPct: 30, staleHours: 24, republishGapH: 3, slowMs: 5000, ...(cfg.monitor || {}) };
+const LIMITS = { autoRedirects: 20, dropPct: 30, staleHours: 24, republishGapH: 3, slowMs: 5000, minWords: 300, ...(cfg.monitor || {}) };
 const STATE = path.join(DIR, 'state.json'), LOG = path.join(DIR, 'log.jsonl'), OUTBOX = path.join(DIR, 'outbox.json');
 const MOVED = path.join(ROOT, 'data', 'moved.json');
 const now = () => new Date().toISOString();
@@ -48,7 +48,12 @@ async function get(u, tries = 3) {
 async function pool(list, n, fn) { const q = [...list]; await Promise.all(Array.from({ length: n }, async () => { while (q.length) await fn(q.shift()); })); }
 export function readPage(html) {
   const metas = [...html.matchAll(/<meta[^>]+name=["'](?:robots|googlebot)["'][^>]*>/gi)].map((m) => m[0]).join(' ');
+  const main = html.match(/<div class="prose[^"]*">([\s\S]*?)(?:<section class="sources"|<\/article>)/)?.[1] || '';
+  const text = main.replace(/<(script|style|aside)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
   return {
+    title: un(html.match(/<title>([^<]*)/)?.[1]).trim(),
+    words: text ? text.split(' ').length : 0,
+    text,
     noindex: /noindex/i.test(metas),
     canonical: un(html.match(/<link rel="canonical" href="([^"]*)/)?.[1]),
     alts: Object.fromEntries([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)].map((m) => [m[1], un(m[2])])),
@@ -85,7 +90,6 @@ async function check({ prev, full }) {
   if (ns.st !== 200 || !/<\/urlset>\s*$/.test(ns.body)) add('sitemap', `${SITE}/news-sitemap.xml`, `HTTP ${ns.st}`);
   for (const u of list) if (/\/search\/|[?&]q=/.test(u)) add('search-in-sitemap', u);
   const before = prev.sitemap || [];
-  if (list.length && before.length > 50 && list.length < before.length * (1 - LIMITS.dropPct / 100)) add('sitemap-drop', `${SITE}/sitemap.xml`, `${before.length} → ${list.length}`);
   // 3. every page that search engines are offered, and every internal link
   const P = new Map(), from = new Map(), queue = [];
   const push = (u, src) => {
@@ -121,11 +125,28 @@ async function check({ prev, full }) {
       if (!y || y.st !== 200 || y.noindex || y.refresh || y.alts[l] !== x || !Object.values(y.alts).includes(u)) add('hreflang', u, `${l} → ${short(x)}`);
     }
   }
+  // content quality of the stories offered to search engines: short ones and copies are reported, never filled in
+  const seenTitle = new Map(), seenText = new Map();
+  for (const u of list) {
+    const p = P.get(u); if (!p || p.st !== 200 || p.noindex || !storyOf(u) || storyOf(u).startsWith('topics/')) continue;
+    if (p.words && p.words < LIMITS.minWords) add('thin', u, `${p.words} كلمة`);
+    for (const [seen, key] of [[seenTitle, p.title], [seenText, p.text]]) {
+      if (!key) continue;
+      if (seen.has(key)) { if (!problems.some((x) => x.k === 'duplicate' && x.u === u)) add('duplicate', u, `= ${short(seen.get(key))}`); } else seen.set(key, u);
+    }
+  }
   // the main pages must stay open to search engines, the internal search must stay out
   for (const p of ['/', '/en/', '/fr/', '/news/', '/en/news/', '/fr/news/']) if (P.get(SITE + p)?.noindex && !inMap.has(SITE + p)) add('noindex', SITE + p);
   await pool(['/search/', '/en/search/', '/fr/search/'], 3, async (p) => { const r = await get(SITE + p); if (r.st === 200 && !readPage(r.body).noindex) add('search-open', SITE + p); });
   // 4. addresses that search engines knew an hour ago still lead somewhere
-  await pool(before.filter((u) => !inMap.has(u) && !P.has(u)), 12, async (u) => { const r = await get(u); if (r.st === 404) add('404', u, 'was in the sitemap'); });
+  let held = 0;
+  await pool(before.filter((u) => !inMap.has(u)), 12, async (u) => {
+    const p = P.get(u);
+    if (p) { if (p.st === 200 && p.noindex) held++; return; }
+    const r = await get(u); if (r.st === 404) add('404', u, 'was in the sitemap'); else if (r.st === 200 && readPage(r.body).noindex) held++;
+  });
+  const expected = before.length - held;
+  if (list.length && expected > 50 && list.length < expected * (1 - LIMITS.dropPct / 100)) add('sitemap-drop', `${SITE}/sitemap.xml`, `${before.length} → ${list.length}`);
   // 5. moved addresses: all of them once a day, a different part at each other visit
   const moved = Object.entries(read(MOVED, {})), part = full ? moved : moved.filter((_, i) => i % 24 === new Date().getUTCHours());
   const target = new Map();
@@ -214,10 +235,31 @@ function repair(problems, state) {
   }
   return done;
 }
+/** Stories of the last 3 days that pass the automatic check and wait for the owner: one proposal, never opened alone. */
+async function reviewQueue(state) {
+  const gate = path.join(ROOT, 'data', 'quality.json');
+  if (read(gate, {}).gate !== 'approved') return;
+  const { audit } = await import(pathToFileURL(path.join(ROOT, 'scripts', 'quality.mjs')).href);
+  const since = new Date(Date.now() - 3 * 864e5).toISOString().slice(0, 10), g = read(gate, {});
+  const wait = audit().filter((s) => s.class === 'strong' && s.at >= since && s.id.startsWith('articles/') && !g.approved?.[s.id] && !g.held?.[s.id]).slice(0, 10);
+  const pending = (state.pending ||= []), old = pending.find((p) => p.type === 'publish-stories');
+  if (old && wait.length && wait.every((s) => old.data.ids.includes(s.id))) return;
+  state.pending = pending.filter((p) => p !== old);
+  if (wait.length) state.pending.push({ id: newId(), type: 'publish-stories', at: now(), told: false, data: { ids: wait.map((s) => s.id) },
+    why: `${wait.length} مقالات جديدة اجتازت الفحص الآلي. اقرأها قبل فتحها للبحث:\n${wait.map((s) => `   - ${s.title}\n     ${SITE}/${s.id}`).join('\n')}` });
+}
 function approve(id, state) {
   const p = (state.pending || []).find((x) => x.id === id);
   if (!p) return `لا يوجد طلب بالرقم ${id}، ربما نُفّذ أو انتهى.`;
   state.pending = state.pending.filter((x) => x !== p);
+  if (p.type === 'publish-stories') {
+    const f = path.join(ROOT, 'data', 'quality.json'), copy = backup(id, f), g = read(f, {});
+    for (const s of p.data.ids) (g.approved ||= {})[s] = { at: now().slice(0, 10), by: 'owner' };
+    fs.writeFileSync(f, JSON.stringify(g, null, 2) + '\n');
+    const sha = commit(`Monitor: ${p.data.ids.length} stories opened to search, accepted by the owner`, ['data/quality.json']);
+    publish(); note({ id, action: 'publish-stories', stories: p.data.ids, backup: copy, commit: sha });
+    return `✅ فُتحت ${p.data.ids.length} مقالات للبحث. للتراجع: /site undo ${id}`;
+  }
   if (p.type === 'redirects') { const r = addRedirects(p.data.stories, p.data.langs || {}); return `✅ ${r.text}. للتراجع: /site undo ${r.id}`; }
   if (p.type === 'rollback') {
     const CODE = ['scripts', 'config.json'], f = backup(id, path.join(ROOT, 'config.json')), was = git('rev-parse', 'HEAD');
@@ -243,7 +285,7 @@ function undo(id) {
 const NAMES = {
   'site-down': 'الموقع لا يفتح', down: 'صفحات لا تفتح', slow: 'الموقع بطيء', stale: 'الموقع لم يُحدَّث منذ مدة', 'host-redirect': 'تحويل http أو www لا يعمل', robots: 'مشكلة في robots.txt', sitemap: 'مشكلة في sitemap',
   'search-in-sitemap': 'صفحة بحث داخل sitemap', 'sitemap-drop': 'انخفاض كبير في عدد صفحات sitemap', 404: 'صفحات مفقودة (404)', 'link-redirect': 'روابط داخلية تمر بتحويل', 'sitemap-redirect': 'تحويلات داخل sitemap',
-  noindex: 'noindex غير مقصود', canonical: 'canonical خاطئ', hreflang: 'hreflang خاطئ', 'search-open': 'صفحة البحث مفتوحة للفهرسة', 'moved-broken': 'تحويل إلى صفحة لا تعمل',
+  noindex: 'noindex غير مقصود', canonical: 'canonical خاطئ', hreflang: 'hreflang خاطئ', 'search-open': 'صفحة البحث مفتوحة للفهرسة', 'moved-broken': 'تحويل إلى صفحة لا تعمل', thin: 'صفحات قصيرة مفتوحة للبحث', duplicate: 'صفحات مكررة مفتوحة للبحث',
 };
 export function reportText({ problems, stats, done = [], pending = [], gsc = null, solved = [] }) {
   const by = new Map(); for (const p of problems) by.set(p.k, [...(by.get(p.k) || []), p]);
@@ -278,6 +320,7 @@ async function main() {
   }
   let done = [];
   if (has('--fix')) try { done = repair(r.problems, state); } catch (e) { r.problems.push({ k: 'repair-failed', u: SITE, d: String(e.stderr || e.message).slice(0, 200) }); }
+  if (has('--fix')) try { await reviewQueue(state); } catch (e) { console.log(`review queue: ${e.message}`); }
   const gsc = daily ? await searchConsole(r.sitemap) : null;
   const kinds = [...new Set(r.problems.map((p) => p.k))].sort(), solved = (state.kinds || []).filter((k) => !kinds.includes(k));
   const pending = state.pending || [], fresh = pending.filter((p) => !p.told);

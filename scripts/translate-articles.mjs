@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, DATA, config, listArticles, extractJson, readJson, writeJson, audienceLangs } from './lib.mjs';
+import { textIssues } from './quality.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -88,6 +89,8 @@ ${src.body}`;
     const t = await gemini(prompt);
     const body = String(t.body_markdown || t.body || '').trim();
     if (!t.title || body.length < String(src.body).length * 0.35) throw new Error('translation too short');
+    const defects = textIssues(`${t.title}\n${t.description || ''}\n${body}`, lang);
+    if (defects.length) throw new Error(`translation quality issue (${defects.join(', ')})`);
     const kp = (Array.isArray(t.key_points) ? t.key_points : []).map((k) => String(k).trim()).filter(Boolean).slice(0, 8);
     if (task.kind === 'a') {
       writeJson(file, { lang, title: String(t.title).trim(), description: String(t.description || '').trim(), summary: String(t.summary || '').trim(), key_points: kp, body, translatedAt: new Date().toISOString() });

@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
 import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
+import { textIssues } from './quality.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -317,7 +318,8 @@ Write an ORIGINAL Arabic analysis for Arab readers. Rules:
 - Today is ${today()}. Every source gives its date: never present an older event as today's news; if the sources describe different events, keep only today's.
 - Use ONLY facts that appear in these sources; when sources disagree, say so. Never invent numbers, quotes, names or dates.
 - Do NOT translate or copy sentences: synthesise in your own words — what happened, the background, why it matters (for the Arab world when relevant), the different positions, and what to watch next.
-- Neutral, clear Modern Standard Arabic; short paragraphs; ## subheadings; 800–1200 words (under 600 is refused: explain the background, the figures, each position and what comes next). Name publishers inside the text where useful ("بحسب رويترز").
+- Neutral, clear Modern Standard Arabic; short paragraphs; 4 clear "## " subheadings; 800–1200 words (under 600 is refused: explain the background, the figures, each position and what comes next). Explicitly attribute key facts to at least 3 of the named publishers inside the prose ("بحسب رويترز", "وفقاً لـ ...", "أشار تقرير ...").
+- Zero filler, zero repetitive phrasing, zero unverified claims; every paragraph must add concrete, useful value for readers.
 - In "used", list the numbers of the sources you actually relied on.
 
 ${sources.map((x, k) => `[${k + 1}] ${x.publisher}${x.date ? ` (${x.date})` : ''} — ${x.title}\n${x.text}`).join('\n\n')}
@@ -325,8 +327,13 @@ ${sources.map((x, k) => `[${k + 1}] ${x.publisher}${x.date ? ` (${x.date})` : ''
 Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"photo_subjects":[]}
 
 ${SUBJECT_RULES}`);
-    const words = String(a.body_markdown || '').trim().split(/\s+/).length;
+    const bodyMd = String(a.body_markdown || '').trim();
+    const words = bodyMd.split(/\s+/).filter(Boolean).length;
     if (words < READY_WORDS) throw new Error(`article too short (${words} words, needs ${READY_WORDS})`);
+    const headings = (bodyMd.match(/^#{2,3}\s/gm) || []).length;
+    if (headings < 3) throw new Error(`article lacks structure (${headings} headings, needs 3)`);
+    const defects = textIssues(`${a.title || ''}\n${a.summary || ''}\n${bodyMd}`, 'ar');
+    if (defects.length) throw new Error(`article text quality issue (${defects.join(', ')})`);
     const used = (Array.isArray(a.used) ? a.used : []).map((n) => sources[n - 1]).filter(Boolean);
     const cited = used.length >= MIN_SOURCES ? used : sources;
     const saved = saveArticle({ ...a, description: a.summary, category: ['sudan', 'sports'].includes(s.category) ? s.category : (CATS.includes(a.category) ? a.category : s.category), sources: cited.map(({ title, url, publisher, date }) => ({ title, url, publisher, date })) }, { engine: `gemini:${model}`, topic: s.topic });
@@ -352,5 +359,6 @@ ${SUBJECT_RULES}`);
   await sleep(2000);
 }
 
-writeJson(STATE, { day: today(), runs: (state.day === today() ? state.runs || 0 : 0) + 1, lastRun: new Date().toISOString(), lastWritten: written });
+const prevRuns = state.day === today() ? state.runs || 0 : 0;
+writeJson(STATE, { day: today(), runs: prevRuns + (written > 0 ? 1 : 0), lastRun: new Date().toISOString(), lastWritten: written });
 log(`3/3 Done: ${written} new stories.`);

@@ -132,7 +132,10 @@ export function md(src) {
     .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
     .replace(/(^|[\s(])\*([^*\n]+)\*/g, '$1<em>$2</em>')
     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, text, url) => {
-      const u = safeUrl(decode(url));
+      const raw = decode(url).trim();
+      if (/^(?:\.\.?\/|\/)[\w/.-]*$/.test(raw)) return `<a href="${esc(raw)}">${text}</a>`;
+      if (/^mailto:[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/i.test(raw)) return `<a href="${esc(raw)}">${text}</a>`;
+      const u = safeUrl(raw);
       return u ? `<a href="${esc(u)}" rel="noopener nofollow" target="_blank">${text}</a>` : text;
     });
   const out = [];
@@ -339,11 +342,11 @@ export const ARTICLE_RULES = `
 قواعد صارمة:
 - لا تنسخ نصوص المصادر؛ لخّص وحلّل بأسلوبك واشرح لماذا يهم الخبر القارئ العربي.
 - لا تخترع أرقاماً أو تصريحات أو تواريخ. إن لم تكن متأكداً فلا تذكرها.
-- استشهد فقط بروابط حقيقية (من القائمة المعطاة أو من بحثك) في حقل sources.
-- عناوين فرعية بصيغة ## ، فقرات قصيرة، وقائمة نقاط عند الحاجة، وخاتمة عملية «ماذا يعني لك؟».
-- بدون مبالغة تسويقية، بدون عناوين مضللة، بدون محتوى للبالغين أو قمار أو كراهية أو سياسة حزبية.
+- استشهد فقط بروابط حقيقية (من القائمة المعطاة أو من بحثك) في حقل sources (3 مصادر مستقلة على الأقل)، واذكر اسم 3 مصادر صراحة داخل النص (مثل: «بحسب رويترز» أو «وفقاً لـ ...»).
+- 3 إلى 4 عناوين فرعية بصيغة ## ، فقرات قصيرة، وقائمة نقاط واضحة، وخاتمة عملية «ماذا يعني لك؟».
+- بدون حشو أو مبالغة تسويقية أو عناوين مضللة، وبدون محتوى للبالغين أو قمار أو كراهية أو سياسة حزبية.
 أعد JSON فقط بهذا الشكل بدون أي نص قبله أو بعده:
-{"title":"...","slug":"short-english-kebab-slug","description":"وصف من 150 حرفاً","category":"tech|apps|trends|guide","tags":["..."],"body_markdown":"...","sources":[{"title":"...","url":"https://..."}]}
+{"title":"...","slug":"short-english-kebab-slug","description":"وصف من 150 حرفاً","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط مركزة"],"category":"tech|world|business|science|culture|sports|health|sudan","tags":["..."],"body_markdown":"...","sources":[{"title":"...","publisher":"...","url":"https://..."}],"photo_subjects":[]}
 `.trim();
 
 export function articlePrompt({ news = [], trends = {}, topic = '', recent = [] }) {

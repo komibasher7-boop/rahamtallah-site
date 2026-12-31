@@ -61,6 +61,17 @@
       $$('button', tabs).forEach(function (x) { var on = x === b; x.setAttribute('aria-selected', on); var p = document.getElementById(x.getAttribute('data-tab')); if (p) p.hidden = !on; });
     });
   });
+  $$('[data-trend-filter]').forEach(function (bar) {
+    bar.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-cat]'); if (!b) return;
+      var cat = b.getAttribute('data-cat') || '';
+      $$('button[data-cat]', bar).forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+      $$('.trend-item, .trends-page .trend').forEach(function (el) { el.hidden = !!cat && el.getAttribute('data-cat') !== cat; });
+      $$('.trends-page .trends-sec').forEach(function (sec) {
+        sec.hidden = !$$('.trend-item, .trend', sec).some(function (el) { return !el.hidden; });
+      });
+    });
+  });
   $$('.card-img img').forEach(function (img) { img.addEventListener('error', function () { img.remove(); }); });
 
   // ---------- live line: looks for something new every minute while the page is in view ----------

@@ -93,6 +93,19 @@ test('the same problem is told once, its end too', async () => {
     w.pages['/about/'] = w.html('/about/'); await w.run('--fix'); assert.match(w.sent.at(-1), /انتهت/);
   } finally { w.end(); }
 });
+test('content quality detects thin and duplicate open stories', async () => {
+  const w = await world(); try {
+    const longText = Array.from({ length: 340 }, (_, i) => `word${i}`).join(' ');
+    const shortText = 'too short story content here';
+    w.pages['/articles/thin-1/'] = `<html><title>Thin Story</title><link rel="canonical" href="${w.S}/articles/thin-1/"><article><div class="prose"><p>${shortText}</p></div></article></html>`;
+    w.pages['/articles/dup-a/'] = `<html><title>Same Headline</title><link rel="canonical" href="${w.S}/articles/dup-a/"><article><div class="prose"><p>${longText}</p></div></article></html>`;
+    w.pages['/articles/dup-b/'] = `<html><title>Same Headline</title><link rel="canonical" href="${w.S}/articles/dup-b/"><article><div class="prose"><p>${longText}</p></div></article></html>`;
+    w.setMap([...w.inMap, '/articles/thin-1/', '/articles/dup-a/', '/articles/dup-b/']);
+    await w.run('--save');
+    assert.ok(w.kinds().includes('thin'));
+    assert.ok(w.kinds().includes('duplicate'));
+  } finally { w.end(); }
+});
 test('small pieces', () => {
   assert.equal(storyOf('https://a.b/fr/trends/x-1/'), 'trends/x-1/'); assert.equal(storyOf('https://a.b/about/'), '');
   assert.equal(readPage('<meta name="robots" content="noindex,follow">').noindex, true);
