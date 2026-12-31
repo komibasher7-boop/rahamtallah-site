@@ -8,7 +8,8 @@ Apps + tech news + today's trends. Static site (zero dependencies) built and dep
 - `scripts/similar.mjs`: stories about the same event become one page, the others redirect to it (no file is deleted; `"keep": true` in `data/merged.json` brings one back).
 - `scripts/seo-daily.mjs`: `--gate` before each publication, `--daily` every morning (`.github/workflows/seo.yml`), report in `data/seo-report.json`.
 - Limits in `config.json` (`researchRunsPerDay`, `trendArticlesPerDay`, `watchRunsPerDay`): `0` = none.
-- `/live/` + `live.json`: the minute by minute line, refreshed every minute in the reader’s browser.
+- `scripts/deepen.mjs`: a draft that is too short is completed from its own sources before the quality gate judges it; `scripts/newsroom-log.mjs` writes why a story was refused (`data/newsroom-log.json`) and tells the owner after 8 silent hours.
+- The `/live/` section was removed on 2026-12-31 at the owner’s request (copy: tag `backup-before-live-removal-20261231`). The moving headline ticker stays.
 - `scripts/build.mjs` — generates `dist/` (AR/EN/FR interface, light/dark/system, RSS, sitemap, search).
 - `data/apps.json` — the apps shown on the site; filled by the rb27 bridge on the phone (`site sync-apps`).
 - `.github/workflows/site.yml` — every 3 hours + on every push.

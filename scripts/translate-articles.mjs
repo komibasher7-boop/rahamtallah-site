@@ -4,7 +4,7 @@
 // Usage: node scripts/translate-articles.mjs [--max 24]
 import fs from 'node:fs';
 import path from 'node:path';
-import { ROOT, DATA, config, listArticles, extractJson, readJson, writeJson, audienceLangs } from './lib.mjs';
+import { ROOT, DATA, config, listArticles, extractJson, readJson, writeJson, audienceLangs, modelsFor } from './lib.mjs';
 import { textIssues } from './quality.mjs';
 
 const cfg = config();
@@ -16,19 +16,20 @@ const MAX = Number(args.includes('--max') ? args[args.indexOf('--max') + 1] : 24
 const LANGS = cfg.translateLangs || [];
 const NAMES = Object.fromEntries((cfg.languages || []).map((l) => [l.code, l.en]));
 const DIR = path.join(ROOT, 'content', 'translations');
-const models = cfg.geminiModels || ['gemini-3.5-flash', 'gemini-flash-latest'];
+const real = KEYS.filter((k) => k !== 'rb27'), models = [...(real.length ? modelsFor('light', cfg) : []), ...(process.env.RB27_URL ? ['rb27'] : [])];
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const dead = new Set();
 
 async function gemini(prompt) {
   let last = new Error('no model available');
   for (const model of models) {
-    for (const key of KEYS) {
+    const direct = model !== 'rb27';   // on the phone the bridge's own chain comes last
+    for (const key of direct ? real : [KEYS[0]]) {
       if (dead.has(`${key}|${model}`)) continue;
       try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${direct ? model : modelsFor('light', cfg)[0]}:generateContent`, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+          headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key, ...(direct ? { 'x-direct': '1' } : {}) },
           body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
           signal: AbortSignal.timeout(150000),
         });

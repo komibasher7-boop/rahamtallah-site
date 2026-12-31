@@ -11,8 +11,10 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, modelsFor, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
 import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft, readGate, GATE } from './quality.mjs';
+import { deepen, unsupportedFigures } from './deepen.mjs';
+import { recordRound } from './newsroom-log.mjs';
 
 const cfg = config();
 const KEYS = [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
@@ -20,7 +22,6 @@ if (!KEYS.length) { console.log('GEMINI_API_KEY missing — skipping research.')
 const args = process.argv.slice(2);
 const WANT = Number(args.includes('--stories') ? args[args.indexOf('--stories') + 1] : cfg.storiesPerRun || 3);
 const force = args.includes('--force');
-const MODELS = cfg.geminiModels || ['gemini-3.5-flash', 'gemini-flash-latest', 'gemini-3.5-flash-lite'];
 const MIN_SOURCES = cfg.minSources || 3;
 const STATE = path.join(DATA, 'research-state.json');
 const state = readJson(STATE, {});
@@ -54,14 +55,17 @@ async function gemini(prompt, opts = {}) {
     }
   }
 }
-async function geminiOnce(prompt, { json = true, timeout = 180000 } = {}) {
+async function geminiOnce(prompt, { json = true, timeout = 180000, job = 'light' } = {}) {
   let last = new Error('no model answered');
-  for (const model of MODELS) {
-    for (const key of KEYS) {
+  const real = KEYS.filter((k) => k !== 'rb27');
+  // this script picks the model; on the phone the bridge's own chain comes after them
+  const tries = [...(real.length ? modelsFor(job, cfg).map((m) => [m, real, true]) : []), ...(process.env.RB27_URL ? [['rb27', [KEYS[0]], false]] : [])];
+  for (const [model, keys, direct] of tries) {
+    for (const key of keys) {
       if (dead.has(`${key}|${model}`)) continue;
       try {
-        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
-          method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key },
+        const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${direct ? model : modelsFor(job, cfg)[0]}:generateContent`, {
+          method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key, ...(direct ? { 'x-direct': '1' } : {}) },
           body: JSON.stringify({ contents: [{ role: 'user', parts: [{ text: prompt }] }], generationConfig: json ? { responseMimeType: 'application/json' } : {} }),
           signal: AbortSignal.timeout(timeout),
         });
@@ -148,7 +152,9 @@ for (const t of allTrends) { const k = t.title.toLowerCase(); multi.set(k, (mult
 
 if (args.includes('--trends')) { await explainTrends(); process.exit(0); }
 log('1/3 Picking the day’s stories…');
-const pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabic digital magazine about technology and what the WHOLE WORLD is talking about.
+const tries = [];   // what this round tried and why a story was refused (scripts/newsroom-log.mjs)
+let pick;
+try { pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabic digital magazine about technology and what the WHOLE WORLD is talking about.
 A) Pick the ${WANT} most important GLOBAL stories of the last 48 hours: prefer topics trending in several countries at once (any language) and big technology stories; at least one technology story. Do not pick a story only because it is big in Arab countries.
 B) Pick the single most important SUDAN story of the last 48 hours from the Sudan headlines.
 C) Pick the single most important SPORTS story of the last 48 hours from the sports headlines (any sport, worldwide).
@@ -169,7 +175,8 @@ ${secLines('sports')}
 
 Return JSON: {"stories":[{"topic":"what happened, in English","query":"3-6 English search words","query_ar":"كلمات بحث عربية","query_fr":"mots de recherche","category":"${CATS.join('|')}"}],
 "sudan":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."},
-"sports":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."}}`)).out;
+"sports":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."}}`)).out; }
+catch (e) { log(`  ✗ ${e.message}`); await recordRound([], { error: e.message }); process.exit(1); }
 
 // Trend snippets: a dedicated call, one news line per trend, written from the news attached by Google Trends.
 async function explainTrends() {
@@ -316,11 +323,11 @@ for (const [i, s] of queue.entries()) {
   if (!force && storiesLeft() <= 0) { log('  · daily limit of new stories reached'); break; }
   log(`2/3 [${i + 1}] ${s.topic}`);
   const preDup = findDuplicateArticle({ topic: s.topic, query: s.query }, listArticles(), { maxDays: 10 });
-  if (preDup) { log(`  · skipped duplicate before fetching (${preDup.reason}): ${preDup.article.slug}`); continue; }
+  if (preDup) { tries.push({ topic: s.topic, status: 'refused', reason: 'duplicate' }); log(`  · skipped duplicate before fetching (${preDup.reason}): ${preDup.article.slug}`); continue; }
   const sources = await gatherSources(s);
-  if (sources.length < MIN_SOURCES) { log(`  ✗ only ${sources.length} publishers could be read — story skipped (needs ${MIN_SOURCES})`); continue; }
+  if (sources.length < MIN_SOURCES) { tries.push({ topic: s.topic, status: 'refused', reason: `only ${sources.length} publishers could be read` }); log(`  ✗ only ${sources.length} publishers could be read — story skipped (needs ${MIN_SOURCES})`); continue; }
   const srcDup = findDuplicateArticle({ topic: s.topic, sources }, listArticles(), { maxDays: 10 });
-  if (srcDup) { log(`  · skipped duplicate by sources (${srcDup.reason}): ${srcDup.article.slug}`); continue; }
+  if (srcDup) { tries.push({ topic: s.topic, status: 'refused', reason: 'duplicate' }); log(`  · skipped duplicate by sources (${srcDup.reason}): ${srcDup.article.slug}`); continue; }
   try {
     const { out: a, model } = await gemini(`You are a senior analyst at RAHAMTALLAH. Below are ${sources.length} articles from different publishers about: "${s.topic}".
 Write an ORIGINAL Arabic analysis for Arab readers. Rules:
@@ -335,8 +342,10 @@ ${sources.map((x, k) => `[${k + 1}] ${x.publisher}${x.date ? ` (${x.date})` : ''
 
 Return JSON: {"title":"عنوان عربي واضح وقوي دون تهويل","slug":"short-english-kebab-slug","summary":"ملخص من جملتين أو ثلاث","key_points":["3-5 نقاط"],"category":"${s.category || 'world'}","tags":["..."],"body_markdown":"...","used":[1,2,3],"photo_subjects":[]}
 
-${SUBJECT_RULES}`);
-    const bodyMd = String(a.body_markdown || '').trim();
+${SUBJECT_RULES}`, { job: 'write' });
+    const full0 = await deepen({ title: a.title, body: a.body_markdown }, sources, async (p) => (await gemini(p, { job: 'write' })).out, { min: READY_WORDS, log });
+    if (full0.reason) throw new Error(full0.reason);
+    const bodyMd = a.body_markdown = full0.body;
     const words = bodyMd.split(/\s+/).filter(Boolean).length;
     if (words < READY_WORDS) throw new Error(`article too short (${words} words, needs ${READY_WORDS})`);
     const headings = (bodyMd.match(/^#{2,3}\s/gm) || []).length;
@@ -384,8 +393,8 @@ CURRENT DRAFT:
 TITLE: ${curArt.title}
 SUMMARY: ${curArt.summary || curArt.description}
 BODY:
-${curArt.body}`);
-        if (fixed?.body_markdown && String(fixed.body_markdown).trim().split(/\s+/).length >= READY_WORDS) {
+${curArt.body}`, { job: 'write' });
+        if (fixed?.body_markdown && String(fixed.body_markdown).trim().split(/\s+/).length >= READY_WORDS && !unsupportedFigures(fixed.body_markdown, cited.map((x) => `${x.title}\n${x.date || ''}\n${x.text || ''}`)).length) {
           curArt.title = clip(stripHtml(fixed.title || curArt.title), 140);
           curArt.summary = clip(stripHtml(fixed.summary || curArt.summary || ''), 420);
           curArt.description = clip(curArt.summary, 220);
@@ -403,15 +412,19 @@ ${curArt.body}`);
     const pubRes = await autoPublishGate(readJson(file, {}), { sourceTexts });
     if (pubRes.reason === 'quality-failed') {
       discardWeakDraft(full.slug);
+      tries.push({ topic: s.topic, status: 'refused', reason: pubRes.evaluation.issues.join(', ') });
       log(`  ✗ discarded weak draft (${pubRes.evaluation.issues.join(', ')})`);
       continue;
     }
     log(`  · quality gate: ${pubRes.status} (${pubRes.evaluation.score}/100${pubRes.evaluation.issues.length ? ` — ${pubRes.evaluation.issues.join(', ')}` : ''})`);
+    tries.push({ topic: s.topic, status: pubRes.status === 'published' ? 'published' : 'draft', reason: pubRes.reason || '' });
     if (pubRes.status === 'published') livePublish(`Newsroom: ${clip(full.title, 50)}`);
-  } catch (e) { log(`  ✗ ${e.message}`); }
+  } catch (e) { log(`  ✗ ${e.message}`); tries.push({ topic: s.topic, status: 'refused', reason: e.message }); }
   await sleep(2000);
 }
 
 const prevRuns = state.day === today() ? state.runs || 0 : 0;
 writeJson(STATE, { day: today(), runs: prevRuns + (written > 0 ? 1 : 0), lastRun: new Date().toISOString(), lastWritten: written });
-log(`3/3 Done: ${written} new stories.`);
+const online = tries.filter((t) => t.status === 'published').length;
+const quiet = await recordRound(tries);
+log(`3/3 Done: ${written} new stories, ${online} published${quiet.told ? ' (owner told why)' : ''}.`);

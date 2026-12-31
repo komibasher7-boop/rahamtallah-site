@@ -218,7 +218,7 @@ export function formatAutoPublishTelegram(entry) {
   ].join('\n');
 }
 
-async function sendTelegramNotice(text) {
+export async function sendTelegramNotice(text) {
   if (process.env.NO_TELEGRAM_SEND === '1') return false;
   let token = process.env.TELEGRAM_BOT_TOKEN || process.env.MONITOR_TELEGRAM_TOKEN || '';
   let chatId = process.env.TELEGRAM_CHAT_ID || process.env.MONITOR_TELEGRAM_CHAT || '';

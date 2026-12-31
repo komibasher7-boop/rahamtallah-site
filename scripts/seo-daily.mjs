@@ -16,7 +16,7 @@ const has = (href) => { let p = decodeURIComponent(href.split(/[?#]/)[0]).replac
 const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 
 const fatal = [], issues = {}, add = (k, v) => (issues[k] ||= []).push(v);
-for (const f of ['index.html', 'en/index.html', 'fr/index.html', 'news/index.html', 'live/index.html', 'live.json', 'trends/index.html', 'sitemap.xml', 'news-sitemap.xml', 'feed.xml', 'robots.txt', 'about/index.html', 'contact/index.html', 'privacy/index.html', 'terms/index.html', 'editorial/index.html', '404.html', 'CNAME', ...(cfg.adsense?.client ? ['ads.txt'] : [])]) {
+for (const f of ['index.html', 'en/index.html', 'fr/index.html', 'news/index.html', 'trends/index.html', 'sitemap.xml', 'news-sitemap.xml', 'feed.xml', 'robots.txt', 'about/index.html', 'contact/index.html', 'privacy/index.html', 'terms/index.html', 'editorial/index.html', '404.html', 'CNAME', ...(cfg.adsense?.client ? ['ads.txt'] : [])]) {
   if (!all.has(f) || !fs.statSync(path.join(OUT, f)).size) fatal.push(`missing: ${f}`);
 }
 const titles = new Map(); let count = 0, stubs = 0, indexable = 0;
@@ -64,7 +64,7 @@ if (daily) {
   // 3. the real site, as a visitor gets it
   const live = [], probe = async (p) => { const t = Date.now(); try { const r = await fetch(SITE + p, { signal: AbortSignal.timeout(20000) }); await r.arrayBuffer(); return [p, r.status, Date.now() - t]; } catch (e) { return [p, 0, Date.now() - t]; } };
   const recent = listArticles().slice(0, 15).filter((a) => has(`/articles/${a.slug}/`)).map((a) => `/articles/${a.slug}/`);
-  for (const p of ['/', '/en/', '/fr/', '/live/', '/news/', '/trends/', '/ads.txt', '/robots.txt', '/sitemap.xml', '/news-sitemap.xml', ...recent]) live.push(await probe(p));
+  for (const p of ['/', '/en/', '/fr/', '/news/', '/trends/', '/ads.txt', '/robots.txt', '/sitemap.xml', '/news-sitemap.xml', ...recent]) live.push(await probe(p));
   const down = live.filter(([, s]) => s !== 200);
   // 4. search engines: every page changed in the last 26 hours (IndexNow: Bing, Yandex, Naver, Seznam). Google reads the sitemaps.
   const xml = fs.readFileSync(path.join(OUT, 'sitemap.xml'), 'utf8');

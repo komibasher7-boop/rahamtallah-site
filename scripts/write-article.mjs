@@ -5,7 +5,7 @@
 import path from 'node:path';
 import { attachArchive, needsPhoto } from './archive.mjs';
 import { cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, articlePrompt, extractJson, saveArticle, today, limitOf, READY_WORDS, publishersOf, translateNow, livePublish, clip, stripHtml, modelsFor } from './lib.mjs';
 import { textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft } from './quality.mjs';
 
 const args = process.argv.slice(2);
@@ -26,7 +26,7 @@ const prompt = articlePrompt({
   recent: articles,
 });
 
-const models = cfg.geminiModels || ['gemini-2.5-flash', 'gemini-flash-latest', 'gemini-2.5-flash-lite'];
+const models = modelsFor('write', cfg);
 let lastErr;
 for (const model of models) {
   for (const grounded of [true, false]) {

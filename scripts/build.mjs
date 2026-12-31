@@ -194,9 +194,6 @@ const S = {
   rateThanks: ['شكراً لتقييمك!', 'Thanks for your rating!', 'Merci pour votre note !'],
   ratings: ['تقييم', 'ratings', 'notes'],
   comments: ['التعليقات', 'Comments', 'Commentaires'],
-  live: ['لحظة بلحظة', 'Live', 'En direct'],
-  liveDesc: ['كل ما ينشره الموقع وأبرز عناوين المصادر لحظة بلحظة، الأحدث أولاً.', 'Every new story and the main headlines from our sources as they come in, newest first.', 'Tous nos nouveaux articles et les grands titres de nos sources au fil de l’eau, du plus récent au plus ancien.'],
-  liveNew: ['أخبار جديدة، اضغط لعرضها', 'New stories, tap to show', 'Nouvelles infos, touchez pour afficher'],
   ours: ['من تحريرنا', 'Our story', 'Notre article'],
   readAlso: ['اقرأ أيضاً', 'Read also', 'À lire aussi'],
   older: ['الأقدم', 'Older', 'Plus ancien'], newer: ['الأحدث', 'Newer', 'Plus récent'], pageN: ['صفحة', 'Page', 'Page'],
@@ -372,14 +369,13 @@ const I = {
   sudan: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>',
   sports: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m12 7 4 3-1.5 4.5h-5L8 10zM12 7V3M16 10l4.5-1.5M14.5 14.5l2.5 4M9.5 14.5 7 18.5M8 10 3.5 8.5"/></svg>',
   apps: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></svg>',
-  live: '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="2.5"/><path d="M7.8 16.2a6 6 0 0 1 0-8.4M16.2 7.8a6 6 0 0 1 0 8.4M4.9 19.1a10 10 0 0 1 0-14.2M19.1 4.9a10 10 0 0 1 0 14.2"/></svg>',
   up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 14 6-6 6 6"/></svg>',
 };
 
 // ---------- pieces ----------
 // the logo is the R; the rest of the name follows it, letter by letter
 const brand = (cls = '', size = 34, lazy = false) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><img class="spin" src="${ua('assets/logo.svg')}" width="${size}" height="${size}" alt=""${lazy ? ' loading="lazy"' : ''}><span class="wm" aria-hidden="true">ahamtallah</span></a>`;
-const NAV = [['', 'home'], ['live/', 'live'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ...(apps.length ? [['apps/', 'apps']] : [])];
+const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ...(apps.length ? [['apps/', 'apps']] : [])];
 const AD_FMT = {
   article: 'style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid"',
   list: 'style="display:block" data-ad-format="fluid" data-ad-layout-key="-c5+bq-5x-en+1d7"',
@@ -425,22 +421,8 @@ function tickerBar() {
   ];
   if (tops.length < 3) return '';
   const row = tops.map((x) => `<a href="${x.href}" style="--h:${catOf(x.c)[3]}"><b class="tk-dot" aria-hidden="true"></b><span>${esc(clip(x.t, 92))}</span></a>`).join('<i class="tk-sep" aria-hidden="true"></i>');
-  return `<div class="ticker-wrap"><div class="wrap"><div class="ticker" role="region" aria-label="${T('now')}"><a class="ticker-l" href="${u('live/')}"><span class="tk-live" aria-hidden="true"></span>${T('now')}</a><div class="ticker-track"><div class="ticker-move">${row}<i class="tk-sep" aria-hidden="true"></i><span class="tk-dup" aria-hidden="true">${row}</span><i class="tk-sep" aria-hidden="true"></i></div></div></div></div></div>`;
+  return `<div class="ticker-wrap"><div class="wrap"><div class="ticker" role="region" aria-label="${T('now')}"><a class="ticker-l" href="${u('news/')}"><span class="tk-live" aria-hidden="true"></span>${T('now')}</a><div class="ticker-track"><div class="ticker-move">${row}<i class="tk-sep" aria-hidden="true"></i><span class="tk-dup" aria-hidden="true">${row}</span><i class="tk-sep" aria-hidden="true"></i></div></div></div></div></div>`;
 }
-/** The live line: our stories and the sources' headlines in the page's language, by the minute. */
-function liveItems(max) {
-  const own = [
-    ...readyArticles.filter((a) => indexable(a, L)).map((a) => ({ t: loc(a).title, u: u(`articles/${a.slug}/`), at: pubOf(a), c: a.category || 'tech' })),
-    ...searchTrends.filter((a) => a.title?.[L] && a.body?.[L]).map((a) => ({ t: a.title[L], u: u(`trends/${a.slug}/`), at: isoDate(a.date), c: a.category || 'world' })),
-  ];
-  const seen = new Set(), heads = [...(news.items || []), ...Object.values(sections).flat()].filter((n) => n.lang === L && safeUrl(n.link))
-    .map((n) => ({ t: n.title, u: n.link, at: isoDate(n.date), s: n.source }));
-  return [...own, ...heads].filter((x) => x.t && +new Date(x.at) <= Date.now() + 6e5 && Date.now() - new Date(x.at) < 3 * 864e5)
-    .sort((a, b) => b.at.localeCompare(a.at)).filter((x) => !seen.has(x.t) && seen.add(x.t)).slice(0, max);
-}
-const liveLi = (x) => `<li${x.c ? ` class="own" style="--h:${catOf(x.c)[3]}"` : ''}>${time(x.at)}<a href="${esc(x.u)}"${x.c ? '' : ' target="_blank" rel="noopener nofollow"'}>${esc(x.t)}</a><small>${x.c ? catT(x.c) : esc(x.s)}</small></li>`;
-/** max: how many lines this list keeps; own: only our stories (the home page sends readers to our own pages) */
-const liveList = (items, max, own = false) => `<button class="live-new" hidden>${T('liveNew')}</button><ol class="live" data-live="${max}"${own ? ' data-own' : ''}>${items.map(liveLi).join('')}</ol>`;
 const catChips = (list, { links = false, cur = '' } = {}) => {
   const cats = [...new Set(list.map((a) => a.category || 'tech'))];
   if (cats.length < 2) return '';
@@ -675,15 +657,14 @@ function buildLang() {
 
   // HOME
   const leadPreload = lead && lead.image ? preloadImg(lead.image, SIZES.lead) : '';
-  const top = newest.slice(0, 6), after = newest.slice(6, 18), live = liveItems(60);
-  const shown = new Set([lead ? u(`articles/${lead.slug}/`) : '', ...top.map((n) => n.id)]);   // the live line beside them tells something else
+  const top = newest.slice(0, 6), after = newest.slice(6, 18);
   const strongCats = langArticles.filter((a) => langArticles.filter((b) => (b.category || 'tech') === (a.category || 'tech')).length >= 3);
   page({
     path: '', active: 'home', cls: 'home', lastmod: newestStory([...langArticles, ...langTrends.filter(trendOut)]), description: S.homeDesc[LI], image: lead ? absImg(lead) : '', extraHead: leadPreload,
     jsonld: [{ '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'WebSite', '@id': absA('#site'), name: cfg.name, url: abs(), inLanguage: L, publisher: { '@id': absA('#org') } }] }, itemList(langArticles)],
     body: `<div class="wrap">
   <h1 class="vh">${esc(cfg.name)} — ${TL(cfg.tagline)}</h1>
-  ${lead ? `<section class="front"><div class="front-main">${card(lead, 'lead')}<div class="front-more">${top.map((n) => n.card('mini')).join('')}</div></div><aside class="front-live" aria-label="${T('live')}"><header class="live-h"><h2><i class="live-dot" aria-hidden="true"></i>${T('live')}</h2><a class="more" href="${u('live/')}">${T('more')}<span aria-hidden="true">›</span></a></header>${liveList(liveItems(400).filter((x) => x.c && !shown.has(x.u)).slice(0, 8), 8, true)}</aside></section>` : ''}
+  ${lead ? `<section class="front"><div class="front-main">${card(lead, 'lead')}<div class="front-more">${top.map((n) => n.card('mini')).join('')}</div></div></section>` : ''}
   ${catChips(strongCats, { links: true })}
   ${ad('home')}
   ${after.length ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${after.map((n) => n.card('')).join('')}</div></section>` : ''}
@@ -694,13 +675,6 @@ function buildLang() {
   ${apps.length ? `<section class="block">${sh('apps', 'apps/')}<div class="apps">${apps.slice(0, 8).map(appTile).join('')}</div></section>` : ''}
 </div>`,
   });
-
-  // LIVE: minute by minute (assets/app.js adds what is new while the page is open). Mostly links to other sites: no ads, not indexed.
-  page({
-    path: 'live/', title: S.live[LI], active: 'live', description: S.liveDesc[LI], noindex: true,
-    body: `<div class="wrap narrow"><header class="ph"><h1>${T('live')}</h1><p>${T('liveDesc')}</p></header>${liveList(live, 60)}</div>`,
-  });
-  write(`${PFX[L]}live.json`, JSON.stringify(live.slice(0, 40).map((x) => ({ ...x, ...(x.c ? { cn: catOf(x.c)[LI], h: catOf(x.c)[3] } : {}) }))));
 
   // NEWS: 24 stories a page, every page a real address
   const PER = 24, nPages = Math.max(1, Math.ceil(langArticles.length / PER)), pageAt = (n) => (n <= 1 ? 'news/' : `news/page/${n}/`);

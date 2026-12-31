@@ -15,6 +15,7 @@ if (process.env.RB27_URL && !globalThis.__rb27) {
   let downUntil = 0;
   globalThis.fetch = async (url, opts = {}) => {
     const u = String(url);
+    if (opts.headers?.['x-direct']) { const { 'x-direct': _, ...headers } = opts.headers; return realFetch(url, { ...opts, headers }); }   // the script chose this model itself
     if (Date.now() < downUntil) return realFetch(url, opts);   // bridge unreachable a moment ago: straight to the API
     if (!/generativelanguage\.googleapis\.com\/.*:generateContent/.test(u) || /image/i.test(u)) return realFetch(url, opts);
     let body; try { body = JSON.parse(opts.body || '{}'); } catch { return realFetch(url, opts); }
@@ -51,6 +52,16 @@ export const writeJson = (file, value) => {
   fs.writeFileSync(file, JSON.stringify(value, null, 2) + '\n');
 };
 export const config = () => readJson(path.join(ROOT, 'config.json'), {});
+
+/**
+ * The free daily allowance of the strong models is small. It is kept for writing articles; picking topics, trend lines and
+ * translations start with the light models. Whatever the order, every model stays available as a fallback.
+ */
+export function modelsFor(job, cfg = config()) {
+  const all = cfg.geminiModels || ['gemini-3.5-flash', 'gemini-flash-latest', 'gemini-3.5-flash-lite'], light = all.filter((m) => /lite/.test(m)), last = all.filter((m) => /^gemma/.test(m));
+  const strong = all.filter((m) => !light.includes(m) && !last.includes(m));
+  return job === 'write' ? [...strong, ...light, ...last] : [...light, ...strong, ...last];
+}
 
 export async function fetchText(url, { timeoutMs = 15000, headers = {} } = {}) {
   const ctrl = new AbortController();

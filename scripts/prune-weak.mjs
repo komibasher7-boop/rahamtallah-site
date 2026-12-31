@@ -31,7 +31,7 @@ const CORE_LANGS = ['ar', 'en', 'fr'];
 
 export const PROTECTED_ROOT_PAGES = new Set([
   '', 'index.html', 'about/', 'contact/', 'editorial/', 'privacy/', 'terms/',
-  'news/', 'trends/', 'sudan/', 'sports/', 'apps/', 'live/', 'search/', 'archive/', '404.html',
+  'news/', 'trends/', 'sudan/', 'sports/', 'apps/', 'search/', 'archive/', '404.html',
 ]);
 
 function readTrendArticles(taDir = path.join(DATA, 'trend-articles')) {

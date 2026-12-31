@@ -254,5 +254,13 @@
     ],
     "at": "2026-12-31",
     "reason": "old-sources"
+  },
+  "live/": {
+    "to": "news/",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ]
   }
 }
