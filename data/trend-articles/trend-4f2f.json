@@ -79,57 +79,23 @@
       "date": "2026-12-29"
     }
   ],
-  "image": "assets/photos/3e9b4463f67967-w4ea9.webp",
+  "image": "assets/photos/0fafddd5df8582-wb609.webp",
   "news": "https://ua.news/ar/world/kim-chen-in-zasudiv-udari-ssha-po-kubi-ale-ne-vidmovivsia-vid-pidtrimki-rosiyi",
   "photo_checked": "2026-12-30T09:29:58.432Z",
-  "photos": [
-    {
-      "file": "assets/photos/3e9b4463f67967.webp",
-      "wide": "assets/photos/3e9b4463f67967-w4ea9.webp",
-      "name": {
-        "en": "Kim Jong-un",
-        "ar": "كيم جونغ أون",
-        "fr": "Kim Jong-un"
-      },
-      "id": "Q56226",
-      "title": "Kim Jong-un and Vladimir Putin (2023-09-13) 12 (cropped).jpg",
-      "author": "Владимир Смирнов / ТАСС",
-      "license": "CC BY 4.0",
-      "license_url": "https://creativecommons.org/licenses/by/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Kim_Jong-un_and_Vladimir_Putin_(2023-09-13)_12_(cropped).jpg",
-      "year": 2023
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/0fafddd5df8582.webp",
+    "wide": "assets/photos/0fafddd5df8582-wb609.webp",
+    "name": {
+      "ar": "قاعة مانسوداي للأجساد التشريعية في بيونغ يانغ، كوريا الشمالية.",
+      "en": "Mansudae Assembly Hall in Pyongyang, North Korea.",
+      "fr": "La salle de l'Assemblée de Mansudae à Pyongyang, en Corée du Nord."
     },
-    {
-      "file": "assets/photos/2e81285cdb6f20.webp",
-      "wide": "assets/photos/2e81285cdb6f20-w5b12.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-      "author": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
-      "year": 2025
-    },
-    {
-      "file": "assets/photos/fa892a66905764.webp",
-      "wide": "assets/photos/fa892a66905764-w265e.webp",
-      "name": {
-        "en": "Miguel Díaz-Canel",
-        "ar": "ميغيل دياز كانيل",
-        "fr": "Miguel Díaz-Canel"
-      },
-      "id": "Q1932603",
-      "title": "Miguel Diaz-Canel on July 7, 2025 (cropped).jpg",
-      "author": "El divo de placetas",
-      "license": "CC BY-SA 4.0",
-      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-      "source": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
-      "year": 2025
-    }
-  ]
+    "title": "Mansudae Assembly Hall.JPG",
+    "author": "Nicor",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Mansudae_Assembly_Hall.JPG",
+    "year": 2012
+  }
 }

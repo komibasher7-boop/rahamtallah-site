@@ -1,6 +1,15 @@
 {
-  "updated": "2026-12-31T11:58:37.042Z",
+  "updated": "2026-12-31T12:38:26.205Z",
   "sudan": [
+    {
+      "id": "eab9eb9d",
+      "title": "إدانات واسعة لمقتل مصور صحفي بقناة الجزيرة بمسيرات الدعم السريع",
+      "link": "https://sudantribune.net/article/322979",
+      "source": "Sudan Tribune",
+      "lang": "en",
+      "image": "https://sudantribune.net/wp-content/uploads/2026/12/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8-%D8%AD%D8%B3%D9%862-88x88.jpg",
+      "date": "2026-12-31T12:36:32.000Z"
+    },
     {
       "id": "2d111f9c",
       "title": "منسقية النازحين: وفاة 284 شخصاً بسوء التغذية في “كتم” بشمال دارفور",
@@ -52,8 +61,17 @@
       "link": "https://sudantribune.net/article/322966",
       "source": "Sudan Tribune",
       "lang": "en",
-      "image": "https://sudantribune.net/wp-content/uploads/2026/12/%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D8%A7%D9%84%D8%B7%D9%8A%D8%A8-%D8%AD%D8%B3%D9%862-88x88.jpg",
+      "image": "https://sudantribune.net/wp-content/uploads/2026/12/%D9%81%D9%86%D8%AF%D9%82-%D8%A7%D9%84%D8%B1%D8%A8%D9%88%D8%A9-88x88.jpg",
       "date": "2026-12-31T07:15:59.000Z"
+    },
+    {
+      "id": "36ec2354",
+      "title": "وقفة تندد باغتيال المصور الطيب حسن والجزيرة توجه رسالة لأهل السودان",
+      "link": "https://www.aljazeera.net/news/2026/12/31/%d8%a7%d9%84%d8%ac%d8%b2%d9%8a%d8%b1%d8%a9-%d8%aa%d9%86%d8%af%d8%af-%d8%a8%d8%a7%d8%ba%d8%aa%d9%8a%d8%a7%d9%84-%d9%85%d8%b5%d9%88%d8%b1%d9%87%d8%a7-%d9%81%d9%8a",
+      "source": "الجزيرة نت",
+      "lang": "ar",
+      "image": "http://www.bing.com/th?id=ONUT.nnb7KRMBu58kzRZ3c0XEhQ&pid=News",
+      "date": "2026-12-31T03:59:00.000Z"
     },
     {
       "id": "cab35d7c",
@@ -72,15 +90,6 @@
       "lang": "en",
       "image": "",
       "date": "2026-12-31T03:18:00.000Z"
-    },
-    {
-      "id": "2e958685",
-      "title": "السودان: مقتل 3 مدنيين بينهم مصور صحافي في هجوم لـ\"الدعم السريع\" على مدينة القضارف",
-      "link": "https://www.alaraby.co.uk/politics/%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-3-%D9%82%D8%AA%D9%84%D9%89-%D8%A8%D9%8A%D9%86%D9%87%D9%85-%D8%B5%D8%AD%D8%A7%D9%81%D9%8A-%D9%81%D9%8A-%D9%87%D8%AC%D9%88%D9%85-%D9%84%D9%82%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%B6%D8%A7%D8%B1%D9%81",
-      "source": "العربي الجديد",
-      "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.NHfvAGLzIPi5Y74yS8cp5g&pid=News",
-      "date": "2026-12-31T02:51:00.000Z"
     },
     {
       "id": "70e53ba4",
@@ -198,6 +207,15 @@
       "lang": "en",
       "image": "https://sudantribune.net/wp-content/uploads/2025/07/%D9%85%D9%86%D8%A7%D9%88%D9%8A-1-802x485-1-88x88.jpg",
       "date": "2026-12-30T19:42:34.000Z"
+    },
+    {
+      "id": "e5d74c48",
+      "title": "MSF Sudan: Teams adapt medical activities as insecurity intensifies in eastern Sudan",
+      "link": "https://www.zawya.com/en/press-release/africa-press-releases/msf-sudan-teams-adapt-medical-activities-as-insecurity-intensifies-in-eastern-sudan-3389910",
+      "source": "ZAWYA",
+      "lang": "en",
+      "image": "",
+      "date": "2026-12-30T18:21:00.000Z"
     },
     {
       "id": "e2746046",
@@ -702,27 +720,117 @@
       "lang": "ar",
       "image": "http://www.bing.com/th?id=ONUT.DWyzoGawknch6U1Caq_SIQ&pid=News",
       "date": "2026-12-30T01:07:00.000Z"
-    },
-    {
-      "id": "10bc9fce",
-      "title": "حمدوك يستنفر أفريقيا لوقف الحرب في السودان",
-      "link": "https://www.albayan.ae/news/middle-east/other-countries/1575233",
-      "source": "البيان",
-      "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.vnTpA0ujFESIToEFqyvtWQ&pid=News",
-      "date": "2026-12-30T01:02:00.000Z"
-    },
-    {
-      "id": "45068a8f",
-      "title": "ماذا وراء إعلان التعبئة العامة في شرق السودان؟",
-      "link": "https://www.aljazeera.net/politics/2026/12/30/%d8%aa%d8%b9%d8%a8%d8%a6%d8%a9-%d9%88%d8%a7%d8%b3%d8%aa%d9%86%d9%81%d8%a7%d8%b1-%d9%81%d9%8a-%d8%b4%d8%b1%d9%82-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86-%d9%85%d8%a7%d8%b0%d8%a7",
-      "source": "الجزيرة نت",
-      "lang": "ar",
-      "image": "http://www.bing.com/th?id=ONUT.keagmpJhqia-7xh4TOdS_Q&pid=News",
-      "date": "2026-12-29T23:02:00.000Z"
     }
   ],
   "sports": [
+    {
+      "id": "07c52ba8",
+      "title": "Arsenal extend lead, Raya's brilliant throw helps to beat Fulham",
+      "link": "https://www.espn.com/football/story/_/id/50922932/arsenal-fulham-david-raya-premier-league",
+      "source": "ESPN",
+      "lang": "en",
+      "image": "",
+      "date": "2026-12-31T12:53:33.000Z"
+    },
+    {
+      "id": "4b89b369",
+      "title": "Chelsea thump Ipswich, Moisés Caicedo scores twice",
+      "link": "https://www.espn.com/football/report/_/gameId/401879189",
+      "source": "ESPN",
+      "lang": "en",
+      "image": "",
+      "date": "2026-12-31T12:53:33.000Z"
+    },
+    {
+      "id": "ec03af70",
+      "title": "بوفون يفتح صفحة جديدة.. ويطارد حلما بعيدا عن الملاعب",
+      "link": "https://www.skynewsarabia.com/sport/1914837-%D8%A8%D9%88%D9%81%D9%88%D9%86-%D9%8A%D9%81%D8%AA%D8%AD-%D8%B5%D9%81%D8%AD%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%88%D9%8A%D8%B7%D8%A7%D8%B1%D8%AF-%D8%AD%D9%84%D9%85%D8%A7-%D8%A8%D8%B9%D9%8A%D8%AF%D8%A7-%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%B9%D8%A8",
+      "source": "Sky News Arabia",
+      "lang": "ar",
+      "image": "https://images.skynewsarabia.com/images/v1/2024/11/19/1756141/95/53/1-1756141.jpg",
+      "date": "2026-12-31T12:02:58.000Z"
+    },
+    {
+      "id": "30beb0bf",
+      "title": "Arsenal's Dowman signs first professional contract",
+      "link": "https://www.bbc.co.uk/sport/football/articles/crq55z5j50vjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "lang": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9bd/live/13a2e400-044a-11f2-b2f2-99ab563de293.jpg",
+      "date": "2026-12-31T12:01:21.000Z"
+    },
+    {
+      "id": "73992eaf",
+      "title": "Man Utd have clicked under Pochettino - Mainoo",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cvlyyw1zk193o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "lang": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cb3/live/a972b8f0-0505-11f2-857b-116d6e26972c.jpg",
+      "date": "2026-12-31T12:00:37.000Z"
+    },
+    {
+      "id": "7eea3885",
+      "title": "Les meilleurs antivols vélo électrique",
+      "link": "https://www.lequipe.fr/Guide-d-achat/Equipement-velo/Actualites/Les-meilleurs-antivols-velo-electrique-pour-proteger-un-vae-en-ville/1753468#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "e19882ed",
+      "title": "Lendeborg, Williams et Leons réagissent au trade Green-Davis",
+      "link": "https://www.lequipe.fr/Basket/Video/Nba-lendeborg-williams-et-leons-reagissent-au-trade-green-davis/20248488#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-31T11:59:00.000Z"
+    },
+    {
+      "id": "64bc0b9c",
+      "title": "Who makes our pundits' Lions women XV?",
+      "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwrkknyz7ypxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Sport",
+      "lang": "en",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f641/live/f94ca230-043a-11f2-867a-3f6d23f2a099.png",
+      "date": "2026-12-31T11:55:47.000Z"
+    },
+    {
+      "id": "e4932391",
+      "title": "« C'était quand même un sacré pari » : Noah Codjo-Evora, la folle ascension d'Annecy jusqu'au Bayern Munich",
+      "link": "https://www.lequipe.fr/Football/Article/-c-etait-quand-meme-un-sacre-pari-noah-codjo-evora-la-folle-ascension-d-annecy-jusqu-au-bayern-munich/1753592#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-31T11:53:00.000Z"
+    },
+    {
+      "id": "1437b9ed",
+      "title": "Mercato : Everton a fait une offre pour Ola Aina",
+      "link": "https://www.lequipe.fr/Football/Actualites/Mercato-everton-a-fait-une-offre-pour-ola-aina/1753997#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-jpg/ola-aina-sous-le-maillot-de-nottingham-forest-en-2025-p-lahalle-l-equipe/1500000002693507/1:152,1676:1268-828-552-75/672a7.jpg",
+      "date": "2026-12-31T11:52:23.000Z"
+    },
+    {
+      "id": "031a2e8a",
+      "title": "Le gardien de but de Dundee Owen Goodman expulsé après une incompréhension",
+      "link": "https://www.lequipe.fr/Football/Actualites/Le-gardien-de-but-de-dundee-owen-goodman-expulse-apres-une-incomprehension/1753996#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-31T11:49:59.000Z"
+    },
+    {
+      "id": "e4424c32",
+      "title": "« C'est un transfert fou » : Anthony Davis, le dernier pari osé de Golden State pour gagner autour de Stephen Curry",
+      "link": "https://www.lequipe.fr/Basket/Article/-c-est-un-transfert-fou-anthony-davis-le-dernier-pari-ose-de-golden-state-pour-gagner-autour-de-stephen-curry/1753820#at_medium=RSS_feeds",
+      "source": "L'Équipe",
+      "lang": "fr",
+      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
+      "date": "2026-12-31T11:41:00.000Z"
+    },
     {
       "id": "dfe66be0",
       "title": "Après des mois de démarches pour en sortir, le short-track reste finalement dans le giron de la Fédération française des sports de glace",
@@ -1334,114 +1442,6 @@
       "lang": "fr",
       "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
       "date": "2026-12-31T05:48:00.000Z"
-    },
-    {
-      "id": "75202a25",
-      "title": "Boston fait plier Chicago et signe sa 13e victoire de suite pour conclure un mois de décembre parfait",
-      "link": "https://www.lequipe.fr/Basket/Actualites/Boston-fait-plier-chicago-et-signe-sa-13e-victoire-de-suite-pour-conclure-un-mois-de-decembre-parfait/1753966#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-31T05:45:20.000Z"
-    },
-    {
-      "id": "50c074f6",
-      "title": "Connelly: Breaking down how Utah won the Fiesta Bowl",
-      "link": "https://www.espn.com/college-football/story/_/id/50926158/cfp-quarterfinals-connelly-analysis",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T05:44:10.000Z"
-    },
-    {
-      "id": "226a3d57",
-      "title": "حصاد الرياضة 2026.. أبطال جدد ووداع ميسي ورونالدو",
-      "link": "https://www.skynewsarabia.com/sport/1914606-%D8%AD%D8%B5%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-2026-%D8%A3%D8%A8%D8%B7%D8%A7%D9%84-%D8%AC%D8%AF%D8%AF-%D9%88%D9%88%D8%AF%D8%A7%D8%B9-%D9%85%D9%8A%D8%B3%D9%8A-%D9%88%D8%B1%D9%88%D9%86%D8%A7%D9%84%D8%AF%D9%88",
-      "source": "Sky News Arabia",
-      "lang": "ar",
-      "image": "https://images.skynewsarabia.com/images/v1/2026/12/30/1914605/95/53/1-1914605.jpeg",
-      "date": "2026-12-31T05:26:01.000Z"
-    },
-    {
-      "id": "bee04ddf",
-      "title": "Dernier jour ! 10 questions pour clôturer 2026 en beauté !",
-      "link": "https://www.lequipe.fr/jeux/quiz#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-png/-/1500000000833469/0-828-552-75/0cb67.png",
-      "date": "2026-12-31T05:21:00.000Z"
-    },
-    {
-      "id": "b2da09af",
-      "title": "« From North to South », instantanés d'Angleterre du nord au sud : autour de Villa Park, le goût du danger",
-      "link": "https://www.lequipe.fr/Football/Actualites/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-autour-de-villa-park-le-gout-du-danger/1753910#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-jpg/un-stand-de-burgers-autour-de-villa-park-a-birmingham-damien-degorre-l-equipe/1500000002693247/0:0,1500:1000-828-552-75/90d05.jpg",
-      "date": "2026-12-31T05:00:00.000Z"
-    },
-    {
-      "id": "3723c5ab",
-      "title": "Dampier's 3 second-half TDs lift Utah past Miami and into CFP semifinals",
-      "link": "https://www.espn.com/college-football/story/_/id/50926819/utah-overcomes-slow-start-tops-miami-cfp-quarterfinals",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T04:56:22.000Z"
-    },
-    {
-      "id": "be62b5f0",
-      "title": "Prescott ends speculation about future in Dallas: 'I'm a Cowboy'",
-      "link": "https://www.espn.com/nfl/story/_/id/50925593/cowboy",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T04:56:22.000Z"
-    },
-    {
-      "id": "e77e995b",
-      "title": "Utah dominates Miami in second half to secure spot in CFP semifinal",
-      "link": "https://www.espn.com/college-football/story/_/id/50911590/cfp-quarterfinals-live",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T04:42:36.000Z"
-    },
-    {
-      "id": "20ef7b09",
-      "title": "The 2027 Pro Bowl rosters: Which players made it, and which teams were best represented?",
-      "link": "https://www.espn.com/nfl/story/_/id/50912722/2027-nfl-pro-bowl-rosters-afc-nfc-top-players",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T04:37:42.000Z"
-    },
-    {
-      "id": "7aaaf358",
-      "title": "Did Dak get robbed? Let's pick the 16 biggest Pro Bowl snubs for the AFC and NFC rosters",
-      "link": "https://www.espn.com/nfl/story/_/id/50915524/2027-nfl-pro-bowl-roster-snubs-misses-prescott-styles-hubbard",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T04:37:42.000Z"
-    },
-    {
-      "id": "875ae753",
-      "title": "10 points dans le dernier quart, sans énergie et trop brouillon : Paris concède une quatrième défaite de rang en Euroligue et termine l'année sur les rotules",
-      "link": "https://www.lequipe.fr/Basket/Article/10-points-dans-le-dernier-quart-sans-energie-et-trop-brouillon-paris-concede-une-quatrieme-defaite-de-rang-en-euroligue-et-termine-l-annee-sur-les-rotules/1753963#at_medium=RSS_feeds",
-      "source": "L'Équipe",
-      "lang": "fr",
-      "image": "https://medias.lequipe.fr/img-photo-jpg/nadir-hifi-et-les-parisiens-ont-manque-d-energie-mercredi-pour-battre-l-etoile-rouge-belgrade-federico-pestellini-icon-sport-icon-sport/1500000002693369/121:150,1898:1335-828-552-75/cad9a.jpg",
-      "date": "2026-12-31T04:15:00.000Z"
-    },
-    {
-      "id": "9052a071",
-      "title": "NBA season reset: Everything you've missed, plus awards, lottery and standings",
-      "link": "https://www.espn.com/nba/story/_/id/50910184/nba-2026-2027-season-storylines-awards-standings",
-      "source": "ESPN",
-      "lang": "en",
-      "image": "",
-      "date": "2026-12-31T03:20:10.000Z"
     }
   ]
 }

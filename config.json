@@ -248,7 +248,7 @@
   "storiesPerRun": 3,
   "researchRunsPerDay": 0,
   "trendsInSearch": "best",
-  "trendArticlesPerDay": 15,
+  "trendArticlesPerDay": 0,
   "trendKeepDays": 30,
   "researchGapHours": 3,
   "minSources": 3,
@@ -319,7 +319,7 @@
   "bingVerification": "",
   "watchRunsPerDay": 0,
   "autoPublish": {
-    "trendArticles": false,
+    "trendArticles": true,
     "storiesPerDay": 0,
     "extraTranslations": false
   }

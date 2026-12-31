@@ -15,7 +15,7 @@ const cfg = config();
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
 const TA_DIR = path.join(DATA, 'trend-articles');
 const KEYS = () => [...new Set([...(process.env.GEMINI_API_KEYS || '').split(','), process.env.GEMINI_API_KEY || ''].map((k) => k.trim()).filter(Boolean))];
-const MODELS = cfg.geminiModels || ['gemini-flash-latest'];
+const MODELS = cfg.geminiModels ? [...cfg.geminiModels].sort((a, b) => Number(/lite/i.test(b)) - Number(/lite/i.test(a))) : ['gemini-3.1-flash-lite-preview', 'gemini-flash-latest'];
 const UA = 'NewsPhotoFinder/1.0 (static site generator; Node.js)';
 const MAX_PHOTOS = 3;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -64,17 +64,18 @@ export const cleanSubjects = (l) => (Array.isArray(l) ? l : []).filter((s) => s 
 // service asks to slow down (429) everybody waits.
 const line = { data: { next: 0, gap: 900 }, file: { next: 0, gap: 250 } };
 async function turn(q) { for (;;) { const now = Date.now(); if (now >= q.next) { q.next = now + q.gap; return; } await sleep(q.next - now + 5); } }
-export async function wiki(url, { accept = 'application/json', timeout = 25000 } = {}) {
-  const host = new URL(url).hostname, q = host.startsWith('upload.') ? line.file : line.data;
+export async function wiki(url, { accept = 'application/json', timeout = 20000 } = {}) {
+  const host = new URL(url).hostname, isFile = host.startsWith('upload.'), q = isFile ? line.file : line.data;
+  const maxRetries = isFile ? 2 : 4, maxWait = isFile ? 8 : 20;
   for (let i = 0; ; i++) {
     await turn(q);
     let r;
     try { r = await fetch(url, { headers: { 'User-Agent': UA, Accept: accept }, signal: AbortSignal.timeout(timeout) }); }
     catch (e) { if (i >= 2) throw new Error(`${host}: ${e.message}`); continue; }
     if (r.ok) return r;
-    if (i >= 6 || ![429, 500, 502, 503, 504].includes(r.status)) throw new Error(`${host}: HTTP ${r.status}`);
-    if (r.status === 429) q.gap = Math.min(4000, q.gap * 1.3);
-    q.next = Math.max(q.next, Date.now() + Math.min(60, (Number(r.headers.get('retry-after')) || 4 * (i + 1)) + 1) * 1000);
+    if (i >= maxRetries || ![429, 500, 502, 503, 504].includes(r.status)) throw new Error(`${host}: HTTP ${r.status}`);
+    if (r.status === 429) q.gap = Math.min(isFile ? 1200 : 3000, q.gap * 1.25);
+    q.next = Math.max(q.next, Date.now() + Math.min(maxWait, (Number(r.headers.get('retry-after')) || 3 * (i + 1)) + 1) * 1000);
   }
 }
 const api = async (host, params) => (await wiki(`https://${host}/w/api.php?${new URLSearchParams({ format: 'json', formatversion: '2', ...params })}`)).json();
@@ -109,6 +110,7 @@ const shared = (a, b) => { const w = (s) => new Set(norm(s).split(/[^a-z0-9]+/).
 
 /** The Wikidata item of a subject, or null when its identity is not certain. */
 async function resolve(s) {
+  if (s.id) { const e = await entity(s.id); return e ? { ...e, sure: true } : null; }
   await loadTitles([s.wiki]);
   const id = titles.get(s.wiki);
   if (id) {
@@ -134,6 +136,11 @@ async function squad(teamId, n = 4) {
   return [...new Set((j.results?.bindings || []).map((b) => b.p.value.split('/').pop()))].slice(0, n);
 }
 
+/** One key per picture: crops, re-uploads and numbered copies of the same shot count as the same picture. */
+export const photoKey = (t) => norm(t).replace(/\.(jpe?g|png|webp)$/, '').replace(/\((?:[^()]*\b(?:crop\w*|cropped\w*|3x\d|4x\d|retouched|edited|portrait|\d{1,2})\b[^()]*)\)/g, '').replace(/\b(cropped\d*|crop|retouched|edited)\b/g, '').replace(/[^a-z0-9\u0600-\u06ff]+/g, ' ').trim();
+/** The pictures already on the site: a picture is printed with one story only. */
+export class PhotoSet extends Set { has(t) { return super.has(photoKey(t)); } add(t) { return super.add(photoKey(t)); } }
+
 export const FREE = /^(cc0|cc[ -]by([ -]sa)?([ -]\d|$)|public domain|pd\b|no restrictions)/i;
 const STATUE = /\b(statue|sculpt\w*|bust|bronze|monument|memorial|wax|mural|figurine|cosplay\w*|impersonator|lookalike)\b/i;
 const NOT_PHOTO = /signature|autogra|logo|statue|wax|mural|graffiti|jersey|shirt|trophy|grave|plaque|poster|painting|drawing|cartoon|caricature|puppet|mugshot|mug shot|deepfake|ai[- ]generated|map|stamp|banner|protest|\.(svg|gif|tiff?|webm|pdf)$/i;
@@ -150,27 +157,35 @@ async function commons(params, n = 40) {
 
 /** Usable photos of one person, best first (score from shape, age and how surely it shows the person). */
 async function photosOf(e, context, used) {
-  const search = (q) => commons({ generator: 'search', gsrsearch: `filetype:bitmap ${q}`, gsrsort: 'create_timestamp_desc' });
-  const sets = [e.image ? await commons({ titles: `File:${e.image}` }) : [], await search(`haswbstatement:P180=${e.id}`)];
-  if (e.category && sets[1].length < 12) sets.push(await search(`incategory:"${e.category}"`));
+  const search = (q, n = 40) => commons({ generator: 'search', gsrsearch: `filetype:bitmap ${q}`, gsrsort: 'create_timestamp_desc' }, n);
   const last = norm(e.name.en).split(/\s+/).filter((w) => w.length > 2).pop() || '\u0000';
   const now = new Date().getUTCFullYear(), seen = new Set(), out = [];
-  sets.forEach((list, si) => list.forEach((c) => {
-    const main = si === 0;
-    if (seen.has(c.title) || !/^image\/(jpeg|png|webp)$/.test(c.mime) || c.w < 800 || c.h < 500 || !FREE.test(c.license) || NOT_PHOTO.test(c.title) || STATUE.test(c.text)) return;
-    const ratio = c.w / c.h;
-    if (ratio < 0.55 || ratio > 2.3 || (!main && !norm(c.title).includes(last))) return;
-    seen.add(c.title);
-    const age = c.year ? now - c.year : 8;
-    let score = main ? 4 : 0;
-    score += ratio >= 1.2 && ratio <= 2 ? 2 : ratio >= 0.95 ? 1 : 0;
-    score += age <= 2 ? 3 : age <= 4 ? 2 : age <= 8 ? 0 : -3;
-    score += shared(context, c.text).some((w) => !WEAK.has(w) && !norm(e.name.en).includes(w)) ? 1 : 0;
-    if (/\b(and|with|vs|y|et|und|e|con)\b/i.test(c.title)) score -= 2;
-    if (used.has(c.title)) score -= 2;   // the same picture on every article looks careless
-    out.push({ ...c, score, main });
-  }));
-  return out.sort((a, b) => b.score - a.score);
+  const ingest = (list, main = false) => {
+    for (const c of list) {
+      if (seen.has(c.title) || used.has(c.title) || !/^image\/(jpeg|png|webp)$/.test(c.mime) || c.w < 800 || c.h < 500 || !FREE.test(c.license) || NOT_PHOTO.test(c.title) || STATUE.test(c.text)) continue;
+      const ratio = c.w / c.h;
+      if (ratio < 0.55 || ratio > 2.3 || (!main && !norm(c.title).includes(last))) continue;
+      seen.add(c.title);
+      const age = c.year ? now - c.year : 8;
+      let score = main ? 2 : 0;
+      score += ratio >= 1.2 && ratio <= 2 ? 2 : ratio >= 0.95 ? 1 : 0;
+      score += age <= 1 ? 6 : age <= 2 ? 5 : age <= 4 ? 3 : age <= 7 ? 0 : -4;
+      score += shared(context, c.text).some((w) => !WEAK.has(w) && !norm(e.name.en).includes(w)) ? 1 : 0;
+      if (/\b(and|with|vs|y|et|und|e|con)\b/i.test(c.title)) score -= 2;
+      out.push({ ...c, score, main });
+    }
+  };
+  if (e.image) ingest(await commons({ titles: `File:${e.image}` }), true);
+  ingest(await search(`haswbstatement:P180=${e.id}`), false);
+  const hasEnoughRecent = () => out.filter((c) => c.year && now - c.year <= 4).length >= 5;
+  if (e.category && !hasEnoughRecent()) ingest(await search(`incategory:"${e.category}"`), false);
+  if (!hasEnoughRecent() && e.name.en) {
+    ingest(await search(`"${e.name.en}" ${now}`, 24), false);
+    if (!hasEnoughRecent()) ingest(await search(`"${e.name.en}" ${now - 1}`, 24), false);
+  }
+  // a recent picture exists → the old archive ones are not offered at all
+  const recent = out.filter((c) => c.year && now - c.year <= 4);
+  return (recent.length ? recent : out).sort((a, b) => b.score - a.score);
 }
 
 /** Gemini looks at the candidates: which is the clearest respectful news photo, and where the face is. */
@@ -220,7 +235,7 @@ async function save(c, e, face) {
 }
 
 /** Photos for one article; [] when nobody could be shown with certainty. */
-export async function photosFor(article, subjects, used = new Set()) {
+export async function photosFor(article, subjects, used = new PhotoSet()) {
   const groups = [], ids = new Set(), title = asArticle(article).title;
   const add = async (e, context) => {
     if (!e || ids.has(e.id) || groups.length >= MAX_PHOTOS) return false;
@@ -257,9 +272,11 @@ export async function photosFor(article, subjects, used = new Set()) {
     const face = faceBox(p?.box_2d);
     if (p && !face) { say(`    · ${g.e.name.en}: face not clear enough`); continue; }
     // nobody looked at the pictures: only the one the encyclopedia itself uses for this person is safe
-    const c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
+    let c = p ? g.cands[(Number(p.photo) || 1) - 1] || g.cands[0] : g.cands.find((x) => x.main);
+    if (c && used.has(c.title)) c = null;   // taken meanwhile by another story of this run
     if (!c) continue;
-    try { out.push({ ...await save(c, g.e, face), ...(g.team ? { team: g.team } : {}) }); used.add(c.title); }
+    used.add(c.title);   // claimed before the download, so that two stories never get it
+    try { out.push({ ...await save(c, g.e, face), ...(g.team ? { team: g.team } : {}) }); }
     catch (err) { say(`    · ${g.e.name.en}: ${err.message.split('\n')[0]}`); }
   }
   return out;
@@ -267,7 +284,7 @@ export async function photosFor(article, subjects, used = new Set()) {
 
 export function usedPhotos() {
   const all = [...listArticles(), ...(fs.existsSync(TA_DIR) ? fs.readdirSync(TA_DIR).map((f) => readJson(path.join(TA_DIR, f), {})) : [])];
-  return new Set(all.flatMap((a) => [...(a.photos || []), ...(a.archive ? [a.archive] : [])].map((p) => p.title)));
+  return new PhotoSet(all.flatMap((a) => [...(a.photos || []), ...(a.archive ? [a.archive] : [])].map((p) => p.title)));
 }
 
 /** Finds and saves the photos of one article file; true when it now has a real cover. */

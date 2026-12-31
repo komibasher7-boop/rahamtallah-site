@@ -50,25 +50,7 @@
   "engine": "gemini:gemini-3.5-flash-lite",
   "topic": "A major cyberattack wave leveraging advanced AI tools exposes widespread vulnerabilities across international digital infrastructure and corporate networks.",
   "photo_checked": "2026-12-20T15:26:02.636Z",
-  "photos": [
-    {
-      "file": "assets/photos/2e81285cdb6f20.webp",
-      "wide": "assets/photos/2e81285cdb6f20-wc5d4.webp",
-      "name": {
-        "en": "Donald Trump",
-        "ar": "دونالد ترمب",
-        "fr": "Donald Trump"
-      },
-      "id": "Q22686",
-      "title": "Official Presidential Portrait of President Donald J. Trump (2025) (3x4).jpg",
-      "author": "Daniel Torok",
-      "license": "Public domain",
-      "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "source": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025)_(3x4).jpg",
-      "year": 2025
-    }
-  ],
-  "image": "assets/photos/2e81285cdb6f20-wc5d4.webp",
+  "image": "assets/photos/50cdf20d9f4b40-w03f2.webp",
   "kind": "story",
   "summary": "تشهد البنية التحتية الرقمية العالمية موجة واسعة من الهجمات السيبرانية التي تستغل أدوات الذكاء الاصطناعي لاكتشاف الثغرات وتنفيذ اختراق واسع النطاق طال قطاعات حكومية ومالية وتقنية في عدة دول.",
   "key_points": [
@@ -77,5 +59,21 @@
     "تباين المواقف السياسية والتنظيمية في الولايات المتحدة بشأن فرض رقابة حكومية على نماذج الذكاء الاصطناعي المتقدمة.",
     "تحذيرات تقنية من أن الغالبية العظمى من التقنيات المستخدمة كانت موجودة مسبقاً، لكن الذكاء الاصطناعي ضاعف سرعتها وكفاءتها التشغيلية."
   ],
-  "verified": 6
+  "verified": 6,
+  "archive": {
+    "archive": true,
+    "file": "assets/photos/50cdf20d9f4b40.webp",
+    "wide": "assets/photos/50cdf20d9f4b40-w03f2.webp",
+    "name": {
+      "ar": "طلاب يزورون مركز عمليات سيبرانية للاطلاع على البنية التحتية التقنية.",
+      "en": "Students visiting a cyber operations center to view technical infrastructure.",
+      "fr": "Des étudiants visitent un centre d'opérations cybernétiques pour l'infrastructure technique."
+    },
+    "title": "RCC-K Hosts Humphreys High School Students for Inaugural Cyber Operations Tour (10048365).jpg",
+    "author": "U.S. Army photo by Staff Sgt. Nicholas Goodman",
+    "license": "Public domain",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:RCC-K_Hosts_Humphreys_High_School_Students_for_Inaugural_Cyber_Operations_Tour_(10048365).jpg",
+    "year": 2026
+  }
 }

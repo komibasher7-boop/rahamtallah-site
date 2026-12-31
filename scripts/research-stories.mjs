@@ -277,38 +277,64 @@ People in ${t.countries.join(', ')} are searching for "${t.term}" right now. New
 Below are ${sources.length} articles from different publishers about it.
 Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
 Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
-Arabic article: 600-900 words (shorter is refused), 2-4 "## " subheadings, short paragraphs. Then the SAME article faithfully in English and in French.
+Arabic article: 650-950 words (shorter is refused), 3-4 "## " subheadings, short paragraphs, and explicitly attribute key facts to at least 3 named publishers inside the prose ("بحسب ...", "وفقاً لـ ...", "أشار ...").
+Then write the SAME full article faithfully in English (450-750 words, 3-4 "## " subheadings) and in French (450-750 words, 3-4 "## " subheadings).
+Descriptions must be clear and 70-180 characters in each language.
 Return JSON only:
-{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"≤200 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
+{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"70-180 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
 ${SUBJECT_RULES}
 
-${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 5000)}`).join('\n\n')}`);
+${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 5000)}`).join('\n\n')}`, { job: 'write' });
       const rawBody = a.body || {};
       const body = Object.fromEntries(['ar', 'en', 'fr'].filter((l) => typeof rawBody[l] === 'string' && rawBody[l].trim()).map((l) => [l, rawBody[l].trim()]));
       if (String(body.ar || '').trim().split(/\s+/).length < READY_WORDS || !a.title?.ar) throw new Error('article too short');
       const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
-      if (used.length && publishersOf({ sources: used }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
+      const finalSources = used.length >= MIN_TREND_SOURCES ? used : sources;
+      if (publishersOf({ sources: finalSources }) < MIN_TREND_SOURCES) throw new Error('fewer than 3 sources are really about this topic');
       const cand = {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
         title: a.title, description: a.description || {}, key_points: a.key_points || {}, body,
-        sources: (used.length ? used : sources).map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher, ...(s.date ? { date: s.date } : {}) })),
-        image: pics.get(t.term.toLowerCase()) || '', news: t.news || '',
+        sources: finalSources.map((s) => ({ title: clip(s.title, 160), url: s.url, publisher: s.publisher, ...(s.date ? { date: s.date } : {}) })),
+        image: '', news: t.news || '',
       };
-      const tGate = evaluateQualityGate(cand, { sourceTexts: (used.length ? used : sources).map((s) => s.text || '') });
+      const sourceTexts = finalSources.map((s) => s.text || '');
+      let tGate = evaluateQualityGate(cand, { sourceTexts });
+      if (!tGate.passed && tGate.improvable) {
+        log(`    ↻ improving trend article (${tGate.issues.join(', ')})`);
+        try {
+          const { out: fixed } = await gemini(`You are a senior editor at RAHAMTALLAH. Fix every quality issue in this multilingual news article.
+Issues found: ${tGate.issues.join(', ')}.
+Rules: use ONLY facts from the sources; 100% original prose; Arabic 650-950 words with 3-4 "## " subheadings and >=3 explicit publisher attributions ("بحسب ...", "وفقاً لـ ..."); faithful full English (>=450 words) and French (>=450 words) versions; descriptions 70-180 chars.
+Return JSON: {"title":{"ar":"","en":"","fr":""},"description":{"ar":"","en":"","fr":""},"key_points":{"ar":[],"en":[],"fr":[]},"body":{"ar":"","en":"","fr":""}}
+
+SOURCES:
+${finalSources.map((s, i) => `[${i + 1}] ${s.publisher} — ${s.title}\n${clip(s.text || '', 2200)}`).join('\n\n')}
+
+CURRENT DRAFT:
+${JSON.stringify({ title: cand.title, description: cand.description, body: cand.body })}`, { job: 'write' });
+          if (fixed?.body?.ar && fixed?.body?.en && fixed?.body?.fr) {
+            cand.title = { ...cand.title, ...fixed.title };
+            cand.description = { ...cand.description, ...fixed.description };
+            if (fixed.key_points?.ar?.length) cand.key_points = { ...cand.key_points, ...fixed.key_points };
+            cand.body = { ar: String(fixed.body.ar).trim(), en: String(fixed.body.en).trim(), fr: String(fixed.body.fr).trim() };
+            tGate = evaluateQualityGate(cand, { sourceTexts });
+          }
+        } catch (e) { log(`    · trend improvement failed: ${e.message}`); }
+      }
       if (!tGate.passed || !isSearchTrend(cand)) {
         throw new Error(`rejected by permanent quality gate (${tGate.issues.join(', ') || 'below search trend standard'})`);
       }
       writeJson(file, cand);
       const tg = readGate(GATE);
       tg.approved ||= {};
-      tg.approved[`trends/${slug}/`] = { at: today(), by: 'auto-gate', score: tGate.score };
+      tg.approved[`trends/${slug}/`] = { at: today(), by: 'auto-gate', score: tGate.score, words: tGate.metrics.words, publishers: tGate.metrics.publishers };
       writeJson(GATE, tg);
       n++;
-      log(`    ✓ ${slug}`);
+      log(`    ✓ ${slug} (${tGate.score}/100, ${tGate.metrics.words}w, ${tGate.metrics.publishers} pubs)`);
       let real = false;
       try { real = await attachPhotos(file, cleanSubjects(a.photo_subjects)); } catch (e) { log(`    · photos: ${e.message}`); }
-      if (!real && needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
+      if (!real || needsPhoto(readJson(file, {}))) { try { await attachArchive(file); } catch (e) { log(`    · archive: ${e.message}`); } }
       livePublish(`Trends: ${clip(t.term, 50)}`);
     } catch (e) { log(`    ✗ ${e.message}`); }
   }

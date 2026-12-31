@@ -196,11 +196,9 @@ html.mt-busy { cursor: progress; }
 :root[data-theme=system] .theme-btn .ic-sys,
 :root[data-theme=light] .theme-btn .ic-light,
 :root[data-theme=dark] .theme-btn .ic-dark { display: block; }
-.menu-btn { border: 0; background: transparent; box-shadow: none; padding: 0; min-width: 40px; margin-inline-start: -8px; }
 .bar-search { display: none; }
 @media (min-width: 960px) {
   .nav { display: flex; }
-  .menu-btn { display: none; }
   .bar-search { display: inline-grid; }
 }
 @media (max-width: 380px) {
@@ -209,39 +207,6 @@ html.mt-busy { cursor: progress; }
   .tool { min-width: 38px; height: 38px; padding-inline: 8px; }
   .bar-in { gap: 6px; }
 }
-
-/* ---------- Mobile Category Pill Strip ---------- */
-.strip {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-  overflow-x: auto;
-  scrollbar-width: none;
-  padding: 8px var(--g);
-  border-bottom: 1px solid var(--line);
-  background: color-mix(in oklch, var(--surface) 72%, transparent);
-}
-.strip::-webkit-scrollbar { display: none; }
-.strip a {
-  flex-shrink: 0;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 13px;
-  border-radius: 99px;
-  font-weight: 700;
-  font-size: .85rem;
-  color: var(--muted);
-  background: var(--surface);
-  border: 1px solid var(--line);
-  transition: color .18s, background .18s, border-color .18s;
-}
-.strip a[aria-current] {
-  color: var(--on-accent);
-  background: var(--accent);
-  border-color: var(--accent);
-}
-@media (min-width: 960px) { .strip { display: none; } }
 
 /* ---------- Native App Bottom Navigation (Mobile) ---------- */
 .bnav {
@@ -722,6 +687,8 @@ html[dir=ltr] .card.lead h3 { line-height: 1.18; }
   .front-more { grid-template-columns: 1fr; margin-top: 0; }
 }
 .chips { display: flex; gap: 8px; margin: 18px 0 0; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+.drawer-cats { flex-wrap: wrap; overflow-x: visible; margin-top: 0; gap: 6px; padding-bottom: 0; }
+.drawer-cats a { padding: 6px 12px; font-size: .84rem; }
 .chips::-webkit-scrollbar { display: none; }
 .chips a, .chips button {
   flex-shrink: 0;
@@ -1266,6 +1233,6 @@ html[dir=rtl] .c > div { border-radius: 16px 4px 16px 16px; }
 
 ::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
 @media print {
-  .bar, .strip, .bnav, .ticker-wrap, .foot, .ad, .progress, .dock, .post-act, .drawer, .sheet, .cookie { display: none !important; }
+  .bar, .bnav, .ticker-wrap, .foot, .ad, .progress, .dock, .post-act, .drawer, .sheet, .cookie { display: none !important; }
   body { background: #fff; color: #000; }
 }

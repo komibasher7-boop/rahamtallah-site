@@ -76,7 +76,7 @@ jobs:
           HOST=$(curl -fsS "https://raw.githubusercontent.com/${{ github.repository }}/main/config.json" | jq -r '.domain // empty')
           [ -n "$HOST" ] || exit 0
           curl -fsS "https://$HOST/sitemap.xml?r=$RANDOM" -o sitemap.xml
-          jq -r '.urlList[]' list.json | grep '/articles/' | head -n 15 | while read -r u; do
+          jq -r '.urlList[]' list.json | grep -E '/(articles|trends)/' | head -n 20 | while read -r u; do
             code=$(curl -sS -o /dev/null -w "%{http_code}" "$u")
             in_sm=$(grep -Fc "<loc>$u</loc>" sitemap.xml || true)
             echo "LIVE $code sitemap=$in_sm $u"

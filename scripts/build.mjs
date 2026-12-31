@@ -8,6 +8,7 @@ import { execFileSync } from 'node:child_process';
 import { ROOT, DATA, config, readJson, esc, md, listArticles, clip, hash, slugify, audienceLangs, licenseUrlOf, safeUrl, isNoiseTrendTerm, isStrongTrend, isReady, isSearchTrend, isWithdrawn } from './lib.mjs';
 import { isOpen } from './quality.mjs';
 import { entries, twins, near } from './similar.mjs';
+import { PhotoSet } from './photos.mjs';
 
 const cfg = config();
 const OUT = path.join(ROOT, 'dist');
@@ -55,6 +56,19 @@ for (const a of [...allArticles, ...allTrendArts]) if (String(a.image || '').sta
     if (/^https?:/.test(a.image || '')) a.image = '';
     if (a.archive && a.image === a.archive.wide && /screen ?shot|simulation|\bplot\b|diagram|\bchart\b|\blogo\b|freier.?fall|\.py\b/i.test(`${a.archive.title} ${a.archive.name?.en}`)) a.image = '';   // a screen or a drawing is not a news photo
     if (a.archive?.related && a.image === a.archive.wide) { if (seen.has(a.archive.file)) a.image = ''; else seen.add(a.archive.file); }
+  }
+}
+// One picture, one story: should two writers (phone and cloud) ever pick the same one, only the oldest story keeps it.
+{
+  const taken = new PhotoSet();
+  for (const a of [...allArticles, ...allTrendArts].sort((x, y) => String(x.published || x.date).localeCompare(String(y.published || y.date)))) {
+    const all = [...(a.photos || []), ...(a.archive ? [a.archive] : [])], cover = all.find((p) => p.wide === a.image || p.file === a.image);
+    const lost = new Set(all.filter((p) => taken.has(p.title)));
+    all.forEach((p) => taken.add(p.title));
+    if (!lost.size) continue;
+    if (a.photos) a.photos = a.photos.filter((p) => !lost.has(p));
+    if (a.archive && lost.has(a.archive)) delete a.archive;
+    if (cover && lost.has(cover)) a.image = a.photos?.[0]?.wide || a.archive?.wide || '';
   }
 }
 // one page per event: the others lead to it (scripts/similar.mjs)
@@ -530,7 +544,6 @@ ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+jso
 <body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${cfg.domain ? ` data-host="${esc(cfg.domain)}"` : ''}${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
 <a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
-  <button class="tool menu-btn" popovertarget="drawer" aria-label="${T('menu')}">${I.menu}</button>
   ${brand()}
   <nav class="nav" aria-label="${T('menu')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
   <div class="tools">
@@ -539,7 +552,6 @@ ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+jso
     <button class="tool theme-btn" id="themeBtn" aria-label="${T('theme')}">${I.sys}${I.light}${I.dark}</button>
   </div>
 </div></header>
-<nav class="strip" aria-label="${T('sections')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}${['world', 'tech', 'business', 'health', 'culture', 'science'].filter((c) => readyArticles.filter((a) => a.category === c && indexable(a, L)).length >= 3).map((c) => `<a href="${u(`news/${c}/`)}">${catT(c)}</a>`).join('')}</nav>
 ${p.endsWith('.html') ? '' : tickerBar()}
 <div class="mt-bar" id="mtBar" hidden><span>${I.tr} ${T('translatedTo')} <b class="mt-name"></b></span><button class="linkish" data-mt-off>${T('showOriginal')}</button></div>
 <main id="main">
@@ -558,6 +570,7 @@ ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
 <div class="drawer" id="drawer" popover>
   <div class="drawer-h">${brand()}<button class="tool" popovertarget="drawer" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
   <nav class="drawer-nav">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${I[k]}<span>${T(k)}</span></a>`).join('')}<a href="${u('search/')}" rel="nofollow">${I.search}<span>${T('search')}</span></a><a href="${u('archive/')}">${I.news}<span>${T('archives')}</span></a></nav>
+  <section class="drawer-sec"><h3>${T('sections')}</h3><nav class="chips drawer-cats" aria-label="${T('sections')}">${['world', 'tech', 'business', 'health', 'culture', 'science'].filter((c) => readyArticles.filter((a) => a.category === c && indexable(a, L)).length >= 3).map((c) => `<a href="${u(`news/${c}/`)}">${catT(c)}</a>`).join('')}</nav></section>
   <button type="button" class="install-btn" id="installBtn" hidden>${I.dl}<span>${T('install')}</span></button>
   <section class="drawer-sec" id="savedSec" hidden><h3>${T('savedList')}</h3><ul class="saved-list" id="savedList"></ul></section>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>

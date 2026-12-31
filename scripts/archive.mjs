@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { ROOT, DATA, ARTICLES, readJson, writeJson, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
-import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos } from './photos.mjs';
+import { gemini, wiki, asArticle, FREE, webp, tag, cropWindow, usedPhotos, PhotoSet } from './photos.mjs';
 
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
 const TA_DIR = path.join(DATA, 'trend-articles');
@@ -23,7 +23,7 @@ export const AI_MADE = /\bai[- ](generated|art|image|made|created)|generated (by
 
 /** An AI picture of the old newsroom (never a picture the owner uploaded). */
 export const isAiCover = (a) => String(a.image || '').startsWith('assets/stories/') && Boolean(a.image_ai || a.image_prompt);
-const missing = (a) => !a.image || (!/^https?:/.test(a.image) && !fs.existsSync(path.join(ROOT, a.image)));
+const missing = (a) => !a.image || /^https?:/.test(a.image) || !fs.existsSync(path.join(ROOT, a.image));
 export const needsPhoto = (a) => missing(a) || isAiCover(a);
 
 let visionDead = false;   // shared across workers in one run so 429 doesn't waste time downloading thumbnails
@@ -182,9 +182,11 @@ const usable = (c, relaxed = false, allowArt = false) => {
   return c.w >= minW && c.h >= minH && c.w / c.h >= minR && c.w / c.h <= maxR && !re.test(c.title) && !AI_MADE.test(c.text);
 };
 
-async function fromCommons(q, limit = 18) {
+async function fromCommons(q, limit = 18, { sort = '' } = {}) {
   for (let i = 0; i < 3; i++) {
-    const j = await (await wiki(`https://commons.wikimedia.org/w/api.php?${new URLSearchParams({ action: 'query', format: 'json', formatversion: '2', generator: 'search', gsrnamespace: '6', gsrlimit: String(limit), gsrsearch: `filetype:bitmap ${q}`, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280' })}`)).json();
+    const params = { action: 'query', format: 'json', formatversion: '2', generator: 'search', gsrnamespace: '6', gsrlimit: String(limit), gsrsearch: `filetype:bitmap ${q}`, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata', iiurlwidth: '1280' };
+    if (sort) params.gsrsort = sort;
+    const j = await (await wiki(`https://commons.wikimedia.org/w/api.php?${new URLSearchParams(params)}`)).json();
     if (j.error) { await sleep(3000 * (i + 1)); continue; }
     return (j.query?.pages || []).sort((a, b) => a.index - b.index).map((p) => {
       const f = p.imageinfo?.[0], m = f?.extmetadata || {}, v = (k) => stripHtml(m[k]?.value || '');
@@ -240,6 +242,7 @@ Guidelines for an illustrative file photo:
 - MUST be a real photograph (not a logo, diagram, map, screenshot, collage, AI image, or mostly text; photographs of real paintings in a museum are fine for art stories);
 - It does NOT need to show the exact event or exact company: a real photo of the same country/region, industry, vehicle type, scientific field, library/servers, sports arena, or general subject is GOOD and SHOULD BE CHOSEN (fit 5–7);
 - Only refuse a photo if it is completely unrelated OR misleadingly shows a DIFFERENT named country's war/army, a DIFFERENT specific rival club/company/leader presented as this one, gore, or exposes a victim/child;
+- Prefer RECENT photographs (2023–2026) over older archive photos whenever relevance and quality are comparable;
 - Prefer sharp, dignified, horizontal press-style photography.
 Give a factual caption of what the PHOTO actually shows (max 12 words, never claim it shows the specific news event itself) in Arabic, English and French, "fit" from 1 to 10 (4+ is accepted here so try to pick the best close match if any is reasonable), and "focus": centre of main subject as [y, x] from 0 to 1000.
 Return JSON only: {"picks":[{"photo":1,"caption":{"ar":"","en":"","fr":""},"fit":6,"focus":[500,500]}]} — "picks": [] only if EVERY photo is unusable or misleading.`
@@ -249,7 +252,8 @@ Below are candidate photos from free archives with the archive's own title. Choo
 - it clearly fits the subject: the same institution, place, team, product, or the same kind of event in the SAME country; never another country's war, disaster, army or people presented as this one;
 - when it shows a named institution, building, team, company or public person, it is the one of the story (not a different rival entity);
 - a reader would see at once why it goes with this headline;
-- it does not accuse or expose a private person, a victim or a child, shows no gore, and is dignified, sharp and looks like professional news photography.
+- it does not accuse or expose a private person, a victim or a child, shows no gore, and is dignified, sharp and looks like professional news photography;
+- strongly prefer RECENT photographs (2023–2026) over older dated shots when relevance is comparable.
 For each give a factual caption of what the PHOTO shows (from its archive title and what is visible, max 12 words, never claim it shows the news event itself) in Arabic, English and French, "fit": from 1 to 10, how well it fits this headline (below 7 is deferred to a broader/related search), and "focus": the centre of the main subject as [y, x] from 0 to 1000.
 Return JSON only: {"picks":[{"photo":1,"caption":{"ar":"","en":"","fr":""},"fit":8,"focus":[500,500]}]} — "picks": [] when none qualifies.`;
   const parts = [{ text: prompt }];
@@ -292,28 +296,6 @@ async function save(c, p, { related = false } = {}) {
   } finally { fs.rmSync(tmp, { force: true }); }
 }
 
-/** Finds an existing validated local archive photo from the same category as last-resort offline safety net. */
-function localCategoryFallback(article) {
-  if (!process.env.REUSE_PHOTOS) return null;   // a picture of another subject misleads the reader: better none, the page then opens with its title
-  const cat = String(article.category || 'world').toLowerCase();
-  const dirs = [ARTICLES, TA_DIR].filter((d) => fs.existsSync(d));
-  const same = [], any = [];
-  for (const d of dirs) {
-    for (const f of fs.readdirSync(d).filter((x) => x.endsWith('.json'))) {
-      const a = readJson(path.join(d, f), null);
-      if (!a?.archive?.wide || !a.archive.file) continue;
-      if (!fs.existsSync(path.join(ROOT, a.archive.wide)) || !fs.existsSync(path.join(ROOT, a.archive.file))) continue;
-      if (a.slug === article.slug) continue;
-      if (String(a.category || '').toLowerCase() === cat) same.push(a.archive);
-      else any.push(a.archive);
-    }
-  }
-  const pool = same.length ? same : any;
-  if (!pool.length) return null;
-  const pick = pool[parseInt(hash(article.slug || 'fallback', 6), 16) % pool.length];
-  return { ...pick, related: true };
-}
-
 /** Relevance + visual quality scoring when choosing a photo deterministically or ranking pool for Vision. */
 function relevanceScore(c, keywords, used) {
   const hay = `${c.title} ${c.desc}`.toLowerCase();
@@ -325,7 +307,8 @@ function relevanceScore(c, keywords, used) {
   if (c.fromWiki) s += 4;
   if (c.w >= 1200) s += 3;
   if (ratio >= 1.35 && ratio <= 1.95) s += 3;
-  if (c.year >= 2018) s += 3; else if (c.year >= 2010) s += 1; else if (c.year && c.year < 1985) s -= 4;
+  const age = c.year ? new Date().getUTCFullYear() - c.year : 9;
+  s += age <= 2 ? 8 : age <= 4 ? 5 : age <= 8 ? 1 : age <= 15 ? -2 : -6;
   if (!used.has(c.title)) s += 6; else s -= 8;
   if (c.desc && c.desc.length > 20) s += 1;
   if (/\b(old|19\d\d|black.?and.?white|bw|grave|cemetery|ruins|signpost|plaque|ticket|receipt|book.?page)\b/i.test(c.title)) s -= 4;
@@ -333,7 +316,7 @@ function relevanceScore(c, keywords, used) {
 }
 
 /** The archive photo of one article — 3-tier fallback (strict → related → guaranteed thematic). */
-export async function archiveFor(article, { queries, used = new Set(), hint = '' } = {}) {
+export async function archiveFor(article, { queries, used = new PhotoSet(), hint = '' } = {}) {
   const baseQs = queries?.length ? queries : (await findQueries([article], hint))[0];
   const fbQs = fallbackQueries(article);
   const qs = [...new Set([...baseQs, ...fbQs])].slice(0, 8);
@@ -342,18 +325,20 @@ export async function archiveFor(article, { queries, used = new Set(), hint = ''
   const seen = new Set();
   const collected = [];
 
-  const collectFrom = (lists, relaxed, allowReuse) => {
+  const nowYear = new Date().getUTCFullYear();
+  const collectFrom = (lists, relaxed) => {
     const pool = [];
-    for (let k = 0; k < 14 && pool.length < 10; k++) {
-      for (const l of lists) {
-        const filtered = l.filter((c) => usable(c, relaxed, allowArt));
+    const sortedLists = lists.map((l) => l.filter((c) => usable(c, relaxed, allowArt) && !used.has(c.title))
+      .sort((a, b) => Number(b.year >= nowYear - 3) - Number(a.year >= nowYear - 3) || (b.year || 0) - (a.year || 0)));
+    for (let k = 0; k < 14 && pool.length < 6; k++) {
+      for (const filtered of sortedLists) {
         const c = filtered[k];
         if (!c || seen.has(c.title)) continue;
-        if (!allowReuse && used.has(c.title)) continue;
+        if (used.has(c.title)) continue;   // one picture, one story
         seen.add(c.title);
         pool.push(c);
         collected.push(c);
-        if (pool.length >= 10) break;
+        if (pool.length >= 6) break;
       }
     }
     return pool;
@@ -361,12 +346,12 @@ export async function archiveFor(article, { queries, used = new Set(), hint = ''
 
   // ---------- TIER 1: strict exact/strong match (fit >= 7) when Vision is available ----------
   if (!visionDead) {
-    for (let i = 0; i < Math.min(qs.length, 6); i += 2) {
+    for (let i = 0; i < Math.min(qs.length, 4); i += 2) {
       const batch = qs.slice(i, i + 2);
-      const tasks = batch.map((q) => fromCommons(q).catch((e) => { say(`    · ${e.message}`); return []; }));
+      const tasks = batch.map((q, bi) => fromCommons(q, 16, bi === 0 ? { sort: 'create_timestamp_desc' } : {}).catch((e) => { say(`    · ${e.message}`); return []; }));
       if (i === 0) tasks.push(fromWikipedia(batch[0]).catch(() => []));
       const lists = await Promise.all(tasks);
-      const pool = collectFrom(lists, false, false);
+      const pool = collectFrom(lists, false);
       if (!pool.length) continue;
       if (!visionDead) {
         try {
@@ -393,17 +378,16 @@ export async function archiveFor(article, { queries, used = new Set(), hint = ''
     if (searchQs[0]) tasks.push(fromWikipedia(searchQs[0]).catch(() => []));
     if (!visionDead && searchQs[1]) tasks.push(fromOpenverse(searchQs[1]).catch(() => []));
     const extraLists = await Promise.all(tasks);
-    collectFrom(extraLists, true, false);
-    if (collected.length < 3) collectFrom(extraLists, true, true);
+    collectFrom(extraLists, true);
   }
 
   if (!visionDead && collected.length) {
     say('    · exact match not found — choosing closest related photo');
-    const ranked = [...collected].sort((a, b) => relevanceScore(b, keywords, used) - relevanceScore(a, keywords, used)).slice(0, 10);
+    const ranked = [...collected].sort((a, b) => relevanceScore(b, keywords, used) - relevanceScore(a, keywords, used)).slice(0, 6);
     try {
       for (const p of await choose(ranked, article, hint, { mode: 'related' })) {
         const c = ranked[Number(p.photo) - 1];
-        if (!c) continue;
+        if (!c || used.has(c.title)) continue;
         used.add(c.title);
         try { return await save(c, p, { related: true }); }
         catch (e) { say(`    · ${c.title}: ${e.message.split('\n')[0]}`); }
@@ -418,13 +402,14 @@ export async function archiveFor(article, { queries, used = new Set(), hint = ''
   let safePool = [...collected];
   if (!safePool.length) {
     for (const q of [...fbQs, ...(CATEGORY_FALLBACKS[String(article.category || 'world').toLowerCase()] || CATEGORY_FALLBACKS.world)]) {
-      const list = (await fromCommons(q, 16).catch(() => [])).filter((c) => usable(c, true, allowArt));
+      const list = (await fromCommons(q, 16).catch(() => [])).filter((c) => usable(c, true, allowArt) && !used.has(c.title));
       if (list.length) { safePool.push(...list); break; }
     }
   }
   safePool.sort((a, b) => relevanceScore(b, keywords, used) - relevanceScore(a, keywords, used));
   const cap = topicCaptionFor(article);
-  for (const c of safePool.slice(0, 6)) {
+  for (const c of safePool.filter((x) => !used.has(x.title)).slice(0, 6)) {
+    if (used.has(c.title)) continue;
     const cleanTitle = clip(stripHtml(c.title.replace(/\.[a-z0-9]+$/i, '').replace(/[_]+/g, ' ')), 85);
     const fakePick = { caption: { ar: cap.ar, en: cleanTitle || cap.en, fr: cap.fr }, focus: [450, 500] };
     used.add(c.title);
@@ -432,7 +417,7 @@ export async function archiveFor(article, { queries, used = new Set(), hint = ''
     catch (e) { say(`    · fallback ${c.title}: ${e.message.split('\n')[0]}`); }
   }
 
-  return localCategoryFallback(article);
+  return null;   // better no picture (the page opens with its own title card) than one already printed
 }
 
 /** Finds, saves and credits the archive photo of one article file; true when it has one now. */
