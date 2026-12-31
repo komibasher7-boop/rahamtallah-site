@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:27:09.830Z",
+  "updated": "2026-12-31T10:29:06.320Z",
   "google": {
     "US": [
       {
@@ -463,6 +463,30 @@
     ],
     "JP": [
       {
+        "title": "芦田愛菜",
+        "traffic": "20000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:20:00.000Z"
+      },
+      {
+        "title": "上を向いて歩こう",
+        "traffic": "1000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:20:00.000Z"
+      },
+      {
+        "title": "yoasobi 紅白",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:20:00.000Z"
+      },
+      {
         "title": "なまはげ",
         "traffic": "500+",
         "news": "",
@@ -512,35 +536,11 @@
       },
       {
         "title": "新浜レオン 紅白",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T10:10:00.000Z"
-      },
-      {
-        "title": "大雪に対する国土交通省緊急発表",
-        "traffic": "10000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T10:00:00.000Z"
-      },
-      {
-        "title": "jpcz",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T10:00:00.000Z"
-      },
-      {
-        "title": "青木真也",
         "traffic": "200+",
         "news": "",
         "newsTitle": "",
         "picture": "",
-        "pubDate": "2026-12-31T10:00:00.000Z"
+        "pubDate": "2026-12-31T10:10:00.000Z"
       }
     ],
     "KR": [
@@ -709,6 +709,30 @@
     ],
     "ES": [
       {
+        "title": "estafa",
+        "traffic": "2000+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:20:00.000Z"
+      },
+      {
+        "title": "el caballero de los siete reinos",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:20:00.000Z"
+      },
+      {
+        "title": "josé mota",
+        "traffic": "200+",
+        "news": "",
+        "newsTitle": "",
+        "picture": "",
+        "pubDate": "2026-12-31T10:10:00.000Z"
+      },
+      {
         "title": "courtois",
         "traffic": "200+",
         "news": "",
@@ -763,30 +787,6 @@
         "newsTitle": "",
         "picture": "",
         "pubDate": "2026-12-31T09:20:00.000Z"
-      },
-      {
-        "title": "peter walker actor",
-        "traffic": "20000+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T09:00:00.000Z"
-      },
-      {
-        "title": "donald trump",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T09:00:00.000Z"
-      },
-      {
-        "title": "comité",
-        "traffic": "500+",
-        "news": "",
-        "newsTitle": "",
-        "picture": "",
-        "pubDate": "2026-12-31T08:50:00.000Z"
       }
     ],
     "IT": [
@@ -1152,7 +1152,7 @@
       },
       {
         "title": "veille du jour de l'an",
-        "traffic": "2000+",
+        "traffic": "5000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1267,7 +1267,7 @@
         "pubDate": "2026-12-31T09:50:00.000Z"
       },
       {
-        "title": "بنك الاهلي",
+        "title": "البنك الاهلي",
         "traffic": "1000+",
         "news": "",
         "newsTitle": "",
@@ -1324,7 +1324,7 @@
       },
       {
         "title": "البحرين",
-        "traffic": "500+",
+        "traffic": "1000+",
         "news": "",
         "newsTitle": "",
         "picture": "",
@@ -1711,28 +1711,28 @@
     ]
   },
   "googleFetched": {
-    "US": "2026-12-31T10:27:09.830Z",
-    "GB": "2026-12-31T10:27:09.830Z",
-    "IN": "2026-12-31T10:27:09.830Z",
-    "BR": "2026-12-31T10:27:09.830Z",
-    "DE": "2026-12-31T10:27:09.830Z",
-    "FR": "2026-12-31T10:27:09.830Z",
-    "JP": "2026-12-31T10:27:09.830Z",
-    "KR": "2026-12-31T10:27:09.830Z",
-    "MX": "2026-12-31T10:27:09.830Z",
-    "ES": "2026-12-31T10:27:09.830Z",
-    "IT": "2026-12-31T10:27:09.830Z",
-    "TR": "2026-12-31T10:27:09.830Z",
-    "ID": "2026-12-31T10:27:09.830Z",
-    "NG": "2026-12-31T10:27:09.830Z",
-    "CA": "2026-12-31T10:27:09.830Z",
-    "AU": "2026-12-31T10:27:09.830Z",
-    "SA": "2026-12-31T10:27:09.830Z",
-    "EG": "2026-12-31T10:27:09.830Z",
-    "AE": "2026-12-31T10:27:09.830Z",
-    "MA": "2026-12-31T10:27:09.830Z",
-    "DZ": "2026-12-31T10:27:09.830Z",
-    "IQ": "2026-12-31T10:27:09.830Z"
+    "US": "2026-12-31T10:29:06.320Z",
+    "GB": "2026-12-31T10:29:06.320Z",
+    "IN": "2026-12-31T10:29:06.320Z",
+    "BR": "2026-12-31T10:29:06.320Z",
+    "DE": "2026-12-31T10:29:06.320Z",
+    "FR": "2026-12-31T10:29:06.320Z",
+    "JP": "2026-12-31T10:29:06.320Z",
+    "KR": "2026-12-31T10:29:06.320Z",
+    "MX": "2026-12-31T10:29:06.320Z",
+    "ES": "2026-12-31T10:29:06.320Z",
+    "IT": "2026-12-31T10:29:06.320Z",
+    "TR": "2026-12-31T10:29:06.320Z",
+    "ID": "2026-12-31T10:29:06.320Z",
+    "NG": "2026-12-31T10:29:06.320Z",
+    "CA": "2026-12-31T10:29:06.320Z",
+    "AU": "2026-12-31T10:29:06.320Z",
+    "SA": "2026-12-31T10:29:06.320Z",
+    "EG": "2026-12-31T10:29:06.320Z",
+    "AE": "2026-12-31T10:29:06.320Z",
+    "MA": "2026-12-31T10:29:06.320Z",
+    "DZ": "2026-12-31T10:29:06.320Z",
+    "IQ": "2026-12-31T10:29:06.320Z"
   },
   "wiki": {
     "ar": [
@@ -1962,32 +1962,38 @@
     {
       "title": "Claude Sift Beacon Evidence",
       "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "score": 172,
+      "score": 173,
       "comments": "https://news.ycombinator.com/item?id=51130170"
     },
     {
       "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
       "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-      "score": 35,
+      "score": 39,
       "comments": "https://news.ycombinator.com/item?id=51130327"
     },
     {
       "title": "Cryptographic Algorithm Transitions",
       "url": "https://csrc.nist.gov/projects/crypto-transitions",
-      "score": 599,
+      "score": 601,
       "comments": "https://news.ycombinator.com/item?id=51125724"
     },
     {
       "title": "Ladybird is now available for Windows",
       "url": "https://ladybird.org/posts/windows-alpha/",
-      "score": 1157,
+      "score": 1158,
       "comments": "https://news.ycombinator.com/item?id=51120999"
     },
     {
       "title": "WhatsApp's metadata collection undermines end-to-end encryption",
       "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-      "score": 220,
+      "score": 222,
       "comments": "https://news.ycombinator.com/item?id=51129195"
+    },
+    {
+      "title": "Tell HN: Happy New Year",
+      "url": "https://news.ycombinator.com/item?id=51130763",
+      "score": 12,
+      "comments": "https://news.ycombinator.com/item?id=51130763"
     },
     {
       "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
@@ -1996,15 +2002,9 @@
       "comments": "https://news.ycombinator.com/item?id=51129807"
     },
     {
-      "title": "Tell HN: Happy New Year",
-      "url": "https://news.ycombinator.com/item?id=51130763",
-      "score": 10,
-      "comments": "https://news.ycombinator.com/item?id=51130763"
-    },
-    {
       "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
       "url": "https://github.com/sunmodza/picgrep",
-      "score": 20,
+      "score": 21,
       "comments": "https://news.ycombinator.com/item?id=51129845"
     },
     {
@@ -2016,13 +2016,13 @@
     {
       "title": "California outlaws free AI tools that won't tag your pictures",
       "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "score": 87,
+      "score": 88,
       "comments": "https://news.ycombinator.com/item?id=51129875"
     },
     {
       "title": "Shrooms.md – recreational drugs for your agent",
       "url": "https://github.com/xraymemory/shrooms.md",
-      "score": 581,
+      "score": 583,
       "comments": "https://news.ycombinator.com/item?id=51120843"
     },
     {
@@ -2036,14 +2036,14 @@
     {
       "title": "anomalyco/bloodshot",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 8023,
+      "stars": 8024,
       "description": "A code-first film studio written in Blood",
       "language": "C"
     },
     {
       "title": "context-dot-dev/blood-browser",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 5700,
+      "stars": 5701,
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "language": "JavaScript"
     },
@@ -2057,14 +2057,14 @@
     {
       "title": "everettjf/PocketNT",
       "url": "https://github.com/everettjf/PocketNT",
-      "stars": 3767,
+      "stars": 3768,
       "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
       "language": "C++"
     },
     {
       "title": "DeadInternetStudios/wet-pixels",
       "url": "https://github.com/DeadInternetStudios/wet-pixels",
-      "stars": 3095,
+      "stars": 3097,
       "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
       "language": "Python"
     },
@@ -2078,7 +2078,7 @@
     {
       "title": "constantterm/gln",
       "url": "https://github.com/constantterm/gln",
-      "stars": 2712,
+      "stars": 2713,
       "description": "",
       "language": "Lean"
     },
@@ -2099,7 +2099,7 @@
     {
       "title": "brocketdesign/cat-cursor",
       "url": "https://github.com/brocketdesign/cat-cursor",
-      "stars": 1783,
+      "stars": 1782,
       "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
       "language": "Swift"
     }
