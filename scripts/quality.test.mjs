@@ -14,7 +14,8 @@ import {
   setAutoPublish,
   holdArticle,
   sourceCopyCheck, publishIssues, freshnessIssues } from './quality.mjs';
-import { today } from './lib.mjs';
+import { today, ROOT } from './lib.mjs';
+import { execFileSync } from 'node:child_process';
 
 function makeArabicBody(wordsCount = 520, seed = 'الحوسبة السحابية') {
   const sections = ['## الخلفية والتفاصيل', '## مواقف المصادر والبيانات', '## التأثير على القراء', '## ما القادم'];
@@ -241,4 +242,19 @@ test('logos, old uploads and re-cuts of one shot are refused', () => {
   assert.ok(!sameShot('00ff00ff00ff00ff', 'ff00ff00ff00ff00'));
   assert.ok(!isCentral({ title: 'Cameraman killed in Gedaref strike', summary: 'A drone hit a hotel.' }, { en: 'Ed Miliband' }));
   assert.ok(isCentral({ title: 'Miliband announces sanctions' }, { en: 'Ed Miliband' }));
+});
+
+test('a picture chosen first but refused at the second look is never used', async () => {
+  const { sourcePhoto } = await import('./news-photo.mjs');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'pic-')), rel = path.relative(ROOT, path.join(dir, 'a.webp'));
+  const ppm = path.join(dir, 'a.ppm');
+  fs.writeFileSync(ppm, Buffer.concat([Buffer.from('P6\n800 450\n255\n'), Buffer.from(Array.from({ length: 800 * 450 * 3 }, (_, i) => (i * 7 + (i >> 9)) % 256))]));
+  execFileSync('cwebp', ['-quiet', ppm, '-o', path.join(dir, 'a.webp')]);
+  const current = [{ file: rel, wide: rel, title: 'source:second-look', source_photo: true, publisher: 'X' }], say = () => {};
+  const base = { stories: [], current, say, allowExtraSources: false, look: async () => ({ pick: 1 }) };
+  const story = { slug: '', title: 'Chip talks', date: today(), sources: [] };
+  assert.equal(await sourcePhoto(story, { ...base, confirm: async () => ({ ok: false, reason: 'generic: chips' }) }), null);
+  const kept = await sourcePhoto(story, { ...base, confirm: async () => ({ ok: true, kind: 'event' }) });
+  assert.equal(kept.kind, 'event'); assert.ok(kept.confirmed);
+  fs.rmSync(dir, { recursive: true, force: true });
 });

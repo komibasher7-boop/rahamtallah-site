@@ -12,6 +12,8 @@ import { gemini, webp, cropWindow, faceBox, tag } from './photos.mjs';
 const PHOTOS = path.join(ROOT, 'assets', 'photos');
 const TA_DIR = path.join(DATA, 'trend-articles');
 const UA = 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131 Mobile Safari/537.36';
+const TMP = path.join(ROOT, '.cache', 'photo-tmp');   // never inside assets/: a cut run must not leave files in the repository
+const REFUSED = path.join(DATA, 'photo-refused.json');   // pictures already refused for a story are not shown to the editor again
 const MAX_CANDIDATES = 6;
 const MAX_UPLOAD_AGE = 45 * 864e5;   // a file uploaded long before the story is an archive picture
 
@@ -36,10 +38,11 @@ export function isOldUpload(url, storyDate) {
 
 /** 64-bit difference hash: the same shot re-cut or re-compressed stays close. */
 export function dhash(file) {
-  const small = `${file}.h.webp`, pgm = `${file}.h.pgm`;
+  // own names per process: the phone's rounds and a review may look at the same picture together
+  const base = path.join((fs.mkdirSync(TMP, { recursive: true }), TMP), `h-${process.pid}-${hash(file, 10)}`), small = `${base}.webp`, pgm = `${base}.pgm`;
   try {
-    execFileSync('cwebp', ['-quiet', '-resize', '9', '8', file, '-o', small]);
-    execFileSync('dwebp', ['-quiet', '-pgm', small, '-o', pgm]);
+    execFileSync('cwebp', ['-quiet', '-resize', '9', '8', file, '-o', small], { stdio: 'pipe' });
+    execFileSync('dwebp', ['-quiet', '-pgm', small, '-o', pgm], { stdio: 'pipe' });
     const buf = fs.readFileSync(pgm);
     const head = buf.subarray(0, 32).toString('latin1').match(/^P5\s+(\d+)\s+\d+\s+255\s/);
     if (!head) return '';
@@ -151,6 +154,19 @@ async function choose(article, list) {
   return gemini(parts);
 }
 
+/**
+ * Second, independent look at the chosen picture alone. The first look compares candidates and can settle for the
+ * least bad one; this one only answers whether this picture may be printed with this story.
+ */
+export async function confirmPicture(article, c) {
+  const t = (v) => (typeof v === 'string' ? v : v?.en || v?.ar || '');
+  const thumb = path.join((fs.mkdirSync(TMP, { recursive: true }), TMP), `confirm-${process.pid}-${hash(`${c.file}${Math.random()}`, 8)}.webp`);
+  let data;
+  try { execFileSync('cwebp', ['-quiet', '-q', '70', '-resize', '640', '0', c.file, '-o', thumb]); data = fs.readFileSync(thumb); } finally { fs.rmSync(thumb, { force: true }); }
+  const out = await gemini([{ text: `A news site wants to print the picture below with this story (dated ${String(article.date || '').slice(0, 10)}).\nHEADLINE: ${t(article.title)}\nSUMMARY: ${clip(t(article.summary) || t(article.description), 500)}\n\nWHAT IS KNOWN ABOUT THE PICTURE\nfrom: ${c.publisher || c.author || '-'}${c.date || c.year ? ` (${c.date || c.year})` : ''}\npage title: ${c.title || '-'}\ncaption: ${c.caption || '-'}\nalt: ${c.alt || '-'}\n\nDescribe it, then classify it as ONE of:\n"event" = a real photograph of this very event;\n"subject" = a real photograph of the specific named person, team, product, company site or place that the HEADLINE is about, recognisable or named by the caption;\n"generic" = stock, symbolic or illustrative picture (chips, charts, screens, code, coins, viruses, gavels, flags, hands, crowds, a building or street that is not the subject), or a logo or share card;\n"other" = another person, place or event;\n"old" = the caption, a date or the content shows an earlier event or a clearly outdated picture;\n"art" = drawing, render, AI-made, collage, mostly text;\n"shocking" = blood, bodies, wounded or grieving people in distress.\nA page title that repeats the headline does NOT prove what the picture shows. When unsure between two, choose the worse one.\nReturn JSON only: {"shows":"","class":"","reason":""}` }, { inlineData: { mimeType: 'image/webp', data: data.toString('base64') } }]);
+  return { ok: ['event', 'subject'].includes(out?.class), kind: String(out?.class || 'unknown'), reason: clip(`${out?.class}: ${out?.reason || out?.shows || ''}`, 200) };
+}
+
 /** Additional reliable sources covering the exact same event when the article's own sources had no usable photo. */
 async function extraEventSources(article) {
   const q = clip(String(article.topic || article.term || (typeof article.title === 'string' ? article.title : article.title?.en || article.title?.ar) || '').replace(/["'«»]/g, ' ').trim(), 100);
@@ -187,14 +203,22 @@ async function extraEventSources(article) {
 }
 
 /** A verified photo record from the story's sources (or other reliable sources covering the same event), or null. */
-export async function sourcePhoto(article, { stories = everyStory(), look = choose, say = console.log, current = [], allowExtraSources = true } = {}) {
-  const tmp = fs.mkdtempSync(path.join((fs.mkdirSync(PHOTOS, { recursive: true }), PHOTOS), 'tmp-'));
+export async function sourcePhoto(article, { stories = everyStory(), look = choose, confirm = confirmPicture, say = console.log, current = [], allowExtraSources = true } = {}) {
+  const tmp = fs.mkdtempSync(path.join((fs.mkdirSync(PHOTOS, { recursive: true }), fs.mkdirSync(TMP, { recursive: true }), TMP), 'tmp-'));
+  const refused = new Set(readJson(REFUSED, {})[article.slug] || []);
+  const refuse = (items) => {
+    const l = items.filter((x) => !x.keep).map((x) => hash(x.image, 12));
+    if (!l.length || !article.slug) return;
+    const all = readJson(REFUSED, {});
+    all[article.slug] = [...new Set([...(all[article.slug] || []), ...l])].slice(-40);
+    writeJson(REFUSED, all);
+  };
   try {
     const collect = async (sources, seen, list) => {
       const found = await Promise.all(sources.map((s) => sourcePicture(s).catch(() => null)));
       for (const c of found) {
         if (list.length >= MAX_CANDIDATES) break;
-        if (!c || seen.has(c.image) || isSiteArt(new URL(c.image).pathname) || isOldUpload(c.image, article.date)) continue;
+        if (!c || seen.has(c.image) || refused.has(hash(c.image, 12)) || isSiteArt(new URL(c.image).pathname) || isOldUpload(c.image, article.date)) continue;
         seen.add(c.image);
         const d = await download(c, tmp, list.length).catch(() => null);
         if (!d || list.some((x) => sameShot(x.dhash, d.dhash))) continue;
@@ -213,15 +237,25 @@ export async function sourcePhoto(article, { stories = everyStory(), look = choo
     // pictures the story already shows (recent ones only) compete with the sources' own, under the same rules
     for (const p of current) {
       const file = path.join(ROOT, p.file || '');
-      if (!p.file || !fs.existsSync(file) || p.related || !(p.source_photo || p.year >= new Date().getUTCFullYear() - 2) || usedBy(p, article.slug, stories)) continue;
-      const [w, h] = sizeOf(file);
-      list.push({ keep: p, file, w, h, publisher: p.publisher || 'picture now on the page', title: p.title, caption: p.name?.en || '', alt: '', image: p.file, date: p.year || '', dhash: hashOf(p) });
+      if (!p.file || !fs.existsSync(file) || p.related || !(p.source_photo || p.year >= new Date().getUTCFullYear() - 1) || usedBy(p, article.slug, stories)) continue;
+      const [w, h] = sizeOf(file), same = list.findIndex((x) => sameShot(x.dhash, hashOf(p)));
+      if (same >= 0) list.splice(same, 1);
+      list.push({ keep: p, file, w, h, publisher: p.publisher || 'picture now on the page', title: p.title, caption: p.name?.en || '', alt: p.source_caption || '', image: p.source_image_url || p.file, date: p.year || '', dhash: hashOf(p) });
     }
     if (!list.length) { say('    · no usable picture'); return null; }
-    const out = await look(article, list);
-    const c = list[Number(out?.pick) - 1];
-    if (c?.keep) return { ...c.keep, dhash: c.dhash, verified_by: 'vision+review' };
-    if (!c || !out.caption?.ar || !out.caption?.en) { say(`    · source pictures refused: ${clip(out?.reason || 'no match', 160)}`); return null; }
+    let out, c, sure;
+    for (;;) {
+      if (!list.length) return null;
+      out = await look(article, list);
+      c = list[Number(out?.pick) - 1];
+      if (!c || (!c.keep && (!out.caption?.ar || !out.caption?.en))) { say(`    · source pictures refused: ${clip(out?.reason || 'no match', 160)}`); refuse(list); return null; }
+      sure = await confirm(article, c);
+      if (sure.ok) break;
+      say(`    · ${c.publisher}: refused at the second look — ${sure.reason}`);
+      refuse([c]); list.splice(list.indexOf(c), 1);
+    }
+    const confirmed = { kind: sure.kind, confirmed: new Date().toISOString().slice(0, 10) };
+    if (c.keep) return { ...c.keep, dhash: c.dhash, verified_by: c.keep.verified_by || 'vision+review', ...confirmed };
     const rel = `assets/photos/${c.sha}.webp`, win = cropWindow(c.w, c.h, faceBox(out.face_box)), wide = tag(c.sha, win);
     fs.copyFileSync(c.file, path.join(ROOT, rel));
     webp(c.file, path.join(ROOT, wide), ['-crop', String(win.x), String(win.y), String(win.w), String(win.h)]);
@@ -229,7 +263,7 @@ export async function sourcePhoto(article, { stories = everyStory(), look = choo
       file: rel, wide, name: { ar: clip(out.caption.ar, 220), en: clip(out.caption.en, 220), fr: clip(out.caption.fr || out.caption.en, 220) },
       title: `source:${c.sha}`, author: c.publisher, publisher: c.publisher, license: `© ${c.publisher}`, license_url: c.page,
       source: c.page, source_image_url: c.image, source_caption: c.caption || c.alt || undefined, dhash: c.dhash,
-      source_photo: true, needs_permission: true, verified_by: 'vision+source',
+      source_photo: true, needs_permission: true, verified_by: 'vision+source', ...confirmed,
     };
   } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 }

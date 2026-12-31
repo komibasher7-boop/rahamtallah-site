@@ -15,7 +15,7 @@ const log = readJson(LOG, {});
 const end = Date.now() + (Number(val('--minutes')) || 60) * 60000;
 const files = [ARTICLES, path.join(DATA, 'trend-articles')].flatMap((d) => (fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).map((f) => path.join(d, f)) : []));
 const todo = files.map((f) => ({ f, a: readJson(f, {}), slug: path.basename(f, '.json') }))
-  .filter((x) => x.a.title && (val('--slug') ? x.slug === val('--slug') : args.includes('--again') || !log[x.slug]))
+  .filter((x) => x.a.title && (val('--slug') ? x.slug === val('--slug') : args.includes('--again') || !log[x.slug] || (x.a.image && !(x.a.photos || [])[0]?.confirmed)))
   // news first, newest first
   .sort((x, y) => Number(x.f.includes('trend-articles')) - Number(y.f.includes('trend-articles')) || String(y.a.published || y.a.date).localeCompare(String(x.a.published || x.a.date)));
 
@@ -38,7 +38,7 @@ async function one(item) {
   cur.photo_checked = new Date().toISOString();
   writeJson(f, cur);
   log[slug] = { at: cur.photo_checked, result: !photo ? 'title-card' : photo.wide === before ? 'kept' : 'replaced', ...(photo ? { picture: photo.publisher || photo.author, needs_permission: Boolean(photo.needs_permission) } : {}) };
-  writeJson(LOG, log);
+  writeJson(LOG, Object.assign(readJson(LOG, {}), { [slug]: log[slug] }));
   console.log(`${slug} → ${log[slug].result}`);
 }
 const queue = [...todo];
@@ -46,7 +46,7 @@ await Promise.all(Array.from({ length: Number(val('--parallel')) || 4 }, async (
   for (let x; Date.now() < end && failures < 12 && (x = queue.shift());) await one(x);
 }));
 const count = Object.values(log).reduce((m, x) => ({ ...m, [x.result]: (m[x.result] || 0) + 1 }), {});
-const left = files.length - Object.keys(log).length;
+const left = queue.length;
 if (!left) prune();
 permissionReport();
 console.log(JSON.stringify({ ...count, left }));

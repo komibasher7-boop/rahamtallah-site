@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { sourcePhoto, usedBy, permissionReport } from './news-photo.mjs';
+import { sourcePhoto, confirmPicture, usedBy, permissionReport } from './news-photo.mjs';
 import { ROOT, DATA, ARTICLES, config, readJson, writeJson, listArticles, extractJson, hash, stripHtml, clip, safeUrl, licenseUrlOf } from './lib.mjs';
 
 const cfg = config();
@@ -331,7 +331,7 @@ export async function photosFor(article, subjects, used = new PhotoSet()) {
       const face = faceBox(p.box_2d);
       if (!face) { say(`    · ${g.e.name.en}: face not clear enough`); continue; }
       let c = g.cands[(Number(p.photo) || 1) - 1];
-      if (c && !(c.year >= new Date().getUTCFullYear() - 2)) { say(`    · ${g.e.name.en}: only an old photo`); continue; }
+      if (c && !(c.year >= new Date().getUTCFullYear() - 1)) { say(`    · ${g.e.name.en}: only an old photo`); continue; }
       if (c && used.has(c.title)) c = g.cands.find((x) => !used.has(x.title) && (!used.seriesHits?.(x.title) || g.cands.every((y) => used.seriesHits?.(y.title)))) || null;
       if (!c) continue;
       used.add(c.title);   // claimed before the download, so that two stories never get it
@@ -357,6 +357,14 @@ export async function attachPhotos(file, subjects, used = usedPhotos()) {
   let fromSource = null;
   try { fromSource = await sourcePhoto(a); } catch (e) { say(`    · source picture: ${e.message.split('\n')[0]}`); }
   const photos = fromSource ? [fromSource] : subjects.length ? (await photosFor(a, subjects, used)) : [];
+  if (!fromSource) for (let i = photos.length - 1; i >= 0; i--) {   // a portrait passes the same second look
+    const p = photos[i];
+    try {
+      const sure = await confirmPicture(a, { ...p, file: path.join(ROOT, p.file), publisher: p.author, caption: `${p.name?.en || ''} (portrait, ${p.year || 'no date'})` });
+      if (sure.ok) Object.assign(p, { kind: sure.kind, confirmed: new Date().toISOString().slice(0, 10) });
+      else { say(`    · ${p.name?.en}: refused at the second look — ${sure.reason}`); photos.splice(i, 1); }
+    } catch { photos.splice(i, 1); photos.retry = true; }
+  }
   const cur = readJson(file, a);
   if (photos.length || !photos.retry) cur.photo_checked = new Date().toISOString();   // otherwise the next run tries again
   if (photos.length && !fromSource) for (let i = photos.length - 1; i >= 0; i--) if (usedBy(photos[i], cur.slug)) photos.splice(i, 1);
@@ -368,12 +376,13 @@ export async function attachPhotos(file, subjects, used = usedPhotos()) {
 
 /** Deletes pictures no article uses any more. */
 export function prune() {
+  const young = Date.now() - 20 * 60_000;   // another run may have just saved a picture whose story is written next
   const live = new Set();
   const scan = (f) => { const a = readJson(f, {}); if (a.image) live.add(a.image); [...(a.photos || []), ...(a.archive ? [a.archive] : [])].forEach((p) => live.add(p.file).add(p.wide)); };
   for (const d of [ARTICLES, TA_DIR]) if (fs.existsSync(d)) fs.readdirSync(d).filter((f) => f.endsWith('.json')).forEach((f) => scan(path.join(d, f)));
   for (const dir of ['photos', 'stories']) {
     const abs = path.join(ROOT, 'assets', dir);
-    if (fs.existsSync(abs)) for (const f of fs.readdirSync(abs)) if (f.endsWith('.webp') && !live.has(`assets/${dir}/${f}`)) fs.rmSync(path.join(abs, f));
+    if (fs.existsSync(abs)) for (const f of fs.readdirSync(abs)) if (f.endsWith('.webp') && !live.has(`assets/${dir}/${f}`) && fs.statSync(path.join(abs, f)).mtimeMs < young) fs.rmSync(path.join(abs, f));
   }
 }
 
