@@ -1,16 +1,4 @@
 {
-  "new year s day": {
-    "at": "2027-01-01T09:32:25.979Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "ogeday survivor": {
-    "at": "2027-01-01T09:34:22.979Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "uae january 2027 petrol prices": {
-    "at": "2027-01-01T09:34:24.954Z",
-    "reason": "only 0 publishers could be read"
-  },
   "iran news": {
     "at": "2027-01-01T09:34:27.774Z",
     "reason": "only 3 publishers could be read"
@@ -242,5 +230,13 @@
   "tempesta eric": {
     "at": "2027-01-01T15:13:55.560Z",
     "reason": "missing:fr"
+  },
+  "منخفض جوي": {
+    "at": "2027-01-01T15:36:03.865Z",
+    "reason": "article too short (472 words, needs 500), the sources hold too few facts"
+  },
+  "championship": {
+    "at": "2027-01-01T15:36:05.020Z",
+    "reason": "only 1 publishers could be read"
   }
 }
