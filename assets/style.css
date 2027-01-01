@@ -522,7 +522,7 @@ html[dir=ltr] .sh h2 { font-weight: 700; }
 }
 .more:hover { text-decoration: underline; text-underline-offset: 4px; }
 html[dir=ltr] .more span { rotate: 180deg; }
-.block { margin-top: clamp(32px, 5vw, 56px); content-visibility: auto; contain-intrinsic-size: auto 400px; }
+.block { margin-top: clamp(32px, 5vw, 56px); content-visibility: auto; contain-intrinsic-block-size: auto 400px; }
 .ph { padding: clamp(18px, 3.2vw, 34px) 0 clamp(14px, 2vw, 20px); }
 .ph h1 { font-size: clamp(1.75rem, 4.8vw, 2.65rem); }
 .ph p { margin: 8px 0 0; color: var(--muted); max-width: 64ch; }
@@ -661,16 +661,16 @@ html[dir=ltr] .card.magxl h3 { line-height: 1.06; letter-spacing: -.03em; }
 }
 
 /* ---------- Sections, two columns of the paper ---------- */
-.secs { display: grid; gap: clamp(14px, 2vw, 22px); margin-top: clamp(32px, 5vw, 56px); }
-.sec { padding: clamp(14px, 2vw, 22px); content-visibility: auto; contain-intrinsic-size: auto 520px; }
+.secs { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(14px, 2vw, 22px); margin-top: clamp(32px, 5vw, 56px); }
+.sec { padding: clamp(14px, 2vw, 22px); content-visibility: auto; contain-intrinsic-block-size: auto 520px; min-width: 0; }
 .sec .sh { border-top-color: oklch(var(--cl) var(--cc) var(--h, 250)); }
-.sec-in { display: grid; gap: 4px 24px; }
+.sec-in { display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px 24px; }
 .card.feat .card-b { padding-top: 12px; }
 .card.feat h3 { font-size: 1.28rem; }
 .sec-l .card:first-child { margin-top: 12px; }
 .sec-l .card p { display: none; }
-@media (min-width: 640px) { .sec-in { grid-template-columns: 1.15fr 1fr; } .sec-l .card:first-child { margin-top: 0; padding-top: 0; border-top: 0; } }
-@media (min-width: 1000px) { .secs { grid-template-columns: 1fr 1fr; } .sec:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+@media (min-width: 640px) { .sec-in { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); } .sec-l .card:first-child { margin-top: 0; padding-top: 0; border-top: 0; } }
+@media (min-width: 1000px) { .secs { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sec:last-child:nth-child(odd) { grid-column: 1 / -1; } }
 
 .chips { display: flex; gap: 8px; margin: 18px 0 0; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
 .drawer-cats { flex-wrap: wrap; overflow-x: visible; margin-top: 0; gap: 6px; padding-bottom: 0; }
