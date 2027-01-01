@@ -230,5 +230,17 @@
   "雪 天気予報": {
     "at": "2027-01-01T19:46:55.188Z",
     "reason": "only 3 publishers could be read"
+  },
+  "faiz": {
+    "at": "2027-01-01T19:47:52.505Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "meteoroloji": {
+    "at": "2027-01-01T19:48:28.733Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "véspera de ano novo": {
+    "at": "2027-01-01T19:48:49.579Z",
+    "reason": "rejected by permanent quality gate (fixture)"
   }
 }
