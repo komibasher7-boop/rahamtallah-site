@@ -1,132 +1,4 @@
 {
-  "كهرباء": {
-    "at": "2027-01-01T14:00:20.001Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "هيفاء وهبي": {
-    "at": "2027-01-01T14:00:41.499Z",
-    "reason": "rejected by permanent quality gate (source-copy:0.13, duplicate:trend-33f8)"
-  },
-  "british royal family": {
-    "at": "2027-01-01T14:00:43.531Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "현금": {
-    "at": "2027-01-01T14:00:52.611Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "acun ilıcalı": {
-    "at": "2027-01-01T14:02:27.188Z",
-    "reason": "article too short (499 words, needs 500), the sources hold too few facts"
-  },
-  "مصر": {
-    "at": "2027-01-01T14:02:41.166Z",
-    "reason": "article too short (241 words, needs 500), the sources hold too few facts"
-  },
-  "rising electricity use great britain": {
-    "at": "2027-01-01T14:03:00.636Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "berlin adlershof unfall": {
-    "at": "2027-01-01T14:03:02.673Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "مباراه الهلال": {
-    "at": "2027-01-01T14:20:46.153Z",
-    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
-  },
-  "john connolly": {
-    "at": "2027-01-01T14:21:12.731Z",
-    "reason": "rejected by permanent quality gate (not-complete, short)"
-  },
-  "sven hannawald": {
-    "at": "2027-01-01T14:21:16.971Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "itv": {
-    "at": "2027-01-01T14:22:45.887Z",
-    "reason": "article too short (492 words, needs 500), the sources hold too few facts"
-  },
-  "kredi": {
-    "at": "2027-01-01T14:23:00.813Z",
-    "reason": "article too short (352 words, needs 500), the sources hold too few facts"
-  },
-  "tinubu new year message nigeria": {
-    "at": "2027-01-01T14:23:15.478Z",
-    "reason": "article too short (473 words, needs 500), the sources hold too few facts"
-  },
-  "dunkin free coffee 2027": {
-    "at": "2027-01-01T14:23:16.628Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "pdc wm 2027": {
-    "at": "2027-01-01T14:23:29.105Z",
-    "reason": "article too short (347 words, needs 500), the sources hold too few facts"
-  },
-  "餅 窒息": {
-    "at": "2027-01-01T15:06:17.827Z",
-    "reason": "rejected by permanent quality gate (foreign-letters:ar, duplicate:trend-33f8)"
-  },
-  "taylor swift surprise message": {
-    "at": "2027-01-01T15:06:36.571Z",
-    "reason": "rejected by permanent quality gate (not-complete, short)"
-  },
-  "陸上自衛隊": {
-    "at": "2027-01-01T15:07:12.298Z",
-    "reason": "figures found in no source (2025)"
-  },
-  "굿파트너2": {
-    "at": "2027-01-01T15:09:11.531Z",
-    "reason": "rejected by permanent quality gate (foreign-letters:ar, foreign-letters:en, foreign-letters:fr)"
-  },
-  "lotofacil": {
-    "at": "2027-01-01T15:09:23.851Z",
-    "reason": "article too short (456 words, needs 500), the sources hold too few facts"
-  },
-  "boris rhein": {
-    "at": "2027-01-01T15:09:36.419Z",
-    "reason": "article too short (480 words, needs 500), the sources hold too few facts"
-  },
-  "darts wm finale": {
-    "at": "2027-01-01T15:10:09.425Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "schalke 04": {
-    "at": "2027-01-01T15:11:08.190Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "globo": {
-    "at": "2027-01-01T15:13:25.977Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "tempesta eric": {
-    "at": "2027-01-01T15:13:55.560Z",
-    "reason": "missing:fr"
-  },
-  "منخفض جوي": {
-    "at": "2027-01-01T15:36:03.865Z",
-    "reason": "article too short (472 words, needs 500), the sources hold too few facts"
-  },
-  "championship": {
-    "at": "2027-01-01T15:36:05.020Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "schnee": {
-    "at": "2027-01-01T15:36:37.194Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "survivor 2027 ne zaman başlıyor": {
-    "at": "2027-01-01T15:36:39.639Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "dar e nijaat last episode": {
-    "at": "2027-01-01T16:24:59.799Z",
-    "reason": "figures found in no source (24)"
-  },
-  "robinio vaz": {
-    "at": "2027-01-01T16:25:15.983Z",
-    "reason": "figures found in no source (24)"
-  },
   "amira aly": {
     "at": "2027-01-01T16:28:27.875Z",
     "reason": "missing:fr"
@@ -246,5 +118,9 @@
   "서울역": {
     "at": "2027-01-01T19:52:32.826Z",
     "reason": "only 0 publishers could be read"
+  },
+  "jason statham": {
+    "at": "2027-01-01T22:28:51.938Z",
+    "reason": "only 2 publishers could be read"
   }
 }
