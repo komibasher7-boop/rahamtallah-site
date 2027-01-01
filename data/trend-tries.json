@@ -118,5 +118,13 @@
   "格付け": {
     "at": "2027-01-01T02:07:54.698Z",
     "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
+  },
+  "김준수": {
+    "at": "2027-01-01T02:12:28.330Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "jogos": {
+    "at": "2027-01-01T02:12:30.486Z",
+    "reason": "only 2 publishers could be read"
   }
 }
