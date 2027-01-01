@@ -308,6 +308,49 @@
           "reason": "no-verified-photo"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T13:29:10.640Z",
+      "published": 3,
+      "tries": [
+        {
+          "topic": "The Federal Communications Commission granted a second approval for an orbital AI data center, marking a major step forward for space-based cloud computing and ",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Global health authorities and researchers ramp up monitoring and response strategies as the new COVID-19 variant spreads across multiple continents.",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "The U.S. administration moves to restrict online prediction market wagers on military strikes, assassinations, and geopolitical conflicts to curb speculative se",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "The Sudanese government officially approved the national budget for 2027, focusing on ending the ongoing conflict, reconstruction efforts, and targeting economi",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Endrick faces a severe injury setback that effectively halts his anticipated departure or transfer from Real Madrid, keeping the young Brazilian forward sidelin",
+          "status": "published"
+        },
+        {
+          "topic": "Global technology industries and regulatory bodies examine the security and infrastructure milestones of physical AI and advanced automation following a transit",
+          "status": "published"
+        },
+        {
+          "topic": "Researchers and security agencies analyze the growing imperative for post-quantum cryptography standards as quantum computing threats loom over global data syst",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Major automotive manufacturers introduce advanced autonomous driving technologies and driver assistance features directly to consumer fleets.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
