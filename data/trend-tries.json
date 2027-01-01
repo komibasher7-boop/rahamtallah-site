@@ -214,5 +214,13 @@
   "january": {
     "at": "2027-01-01T08:22:38.822Z",
     "reason": "only 2 publishers could be read"
+  },
+  "阪神タイガース": {
+    "at": "2027-01-01T08:23:10.647Z",
+    "reason": "only 3 publishers could be read"
+  },
+  "이승엽": {
+    "at": "2027-01-01T08:23:37.583Z",
+    "reason": "rejected by permanent quality gate (foreign-letters:ar, duplicate:trend-33f8)"
   }
 }
