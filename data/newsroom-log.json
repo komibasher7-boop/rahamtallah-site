@@ -208,6 +208,56 @@
           "reason": "duplicate"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T08:04:47.822Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "The US FCC grants Starcloud approval to deploy up to 88,000 satellites for an orbital AI data center",
+          "status": "refused",
+          "reason": "not-complete, short, few-publishers, no-structure, unattributed, missing:en, missing:fr, bad-title, short-description, missing-source-urls, few-key-points, stale-news, no-verified-photo"
+        },
+        {
+          "topic": "A bug in OpenAI's Codex sent users' code edits to OpenAI servers even when analytics were disabled",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "Escalating tensions and diplomatic warnings between the United States and Iran draw global attention",
+          "status": "refused",
+          "reason": "figures found in no source (24)"
+        },
+        {
+          "topic": "Sudan's cabinet approves the 2027 budget targeting 8.4% economic growth, wage increases, and lowering inflation to 40%",
+          "status": "refused",
+          "reason": "source-copy:0.06, no-verified-photo"
+        },
+        {
+          "topic": "The Cincinnati Bengals pull off an overtime victory against the Baltimore Ravens to clinch the AFC North title",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "A four-person team at Rivier releases a 2.66-trillion-parameter AI model developed in about two months",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Zoho warns customers of fraudulent payment requests after two employee accounts were compromised",
+          "status": "published"
+        },
+        {
+          "topic": "Disney+ faces user backlash after blocking subscribers from streaming while traveling away from home",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "Mathematicians turn to AI tools to help verify and tame the massive proof of Fermat's Last Theorem",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        }
+      ]
     }
   ]
 }
