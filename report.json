@@ -1,32 +1,16 @@
 {
- "at": "2027-01-01T20:03:02.382Z",
- "ok": false,
+ "at": "2027-01-01T20:55:23.630Z",
+ "ok": true,
  "stats": {
   "pages": 621,
   "sitemap": 606,
   "moved": 1,
-  "ms": 123,
-  "built": "Fri, 01 Jan 2027 19:55:23 GMT"
+  "ms": 197,
+  "built": "Fri, 01 Jan 2027 20:03:39 GMT"
  },
- "problems": [
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/en/trends/avengers-doomsday-movie-fb43/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/fr/trends/avengers-doomsday-movie-fb43/",
-   "d": "was in the sitemap"
-  },
-  {
-   "k": "404",
-   "u": "https://rahamtallah.com/trends/avengers-doomsday-movie-fb43/",
-   "d": "was in the sitemap"
-  }
- ],
+ "problems": [],
  "done": [],
  "pending": [],
  "gsc": null,
- "text": "⚠️ rahamtallah.com: 3 مشكلة\nفُحصت 621 صفحة، منها 606 في sitemap، و1 عنوان قديم. متوسط الاستجابة 123 مللي ثانية.\n\n• صفحات مفقودة (404): 3\n   /en/trends/avengers-doomsday-movie-fb43/ (was in the sitemap)\n   /fr/trends/avengers-doomsday-movie-fb43/ (was in the sitemap)\n   /trends/avengers-doomsday-movie-fb43/ (was in the sitemap)"
+ "text": "✅ rahamtallah.com: لا مشاكل\nفُحصت 621 صفحة، منها 606 في sitemap، و1 عنوان قديم. متوسط الاستجابة 197 مللي ثانية.\n\n✔️ انتهت: صفحات مفقودة (404)"
 }
