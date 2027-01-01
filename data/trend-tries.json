@@ -214,5 +214,37 @@
   "نهر النيل": {
     "at": "2027-01-01T13:41:06.538Z",
     "reason": "only 3 publishers could be read"
+  },
+  "كهرباء": {
+    "at": "2027-01-01T14:00:20.001Z",
+    "reason": "only 2 publishers could be read"
+  },
+  "هيفاء وهبي": {
+    "at": "2027-01-01T14:00:41.499Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.13, duplicate:trend-33f8)"
+  },
+  "british royal family": {
+    "at": "2027-01-01T14:00:43.531Z",
+    "reason": "only 3 publishers could be read"
+  },
+  "현금": {
+    "at": "2027-01-01T14:00:52.611Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "acun ilıcalı": {
+    "at": "2027-01-01T14:02:27.188Z",
+    "reason": "article too short (499 words, needs 500), the sources hold too few facts"
+  },
+  "مصر": {
+    "at": "2027-01-01T14:02:41.166Z",
+    "reason": "article too short (241 words, needs 500), the sources hold too few facts"
+  },
+  "rising electricity use great britain": {
+    "at": "2027-01-01T14:03:00.636Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "berlin adlershof unfall": {
+    "at": "2027-01-01T14:03:02.673Z",
+    "reason": "only 2 publishers could be read"
   }
 }
