@@ -1,28 +1,4 @@
 {
-  "nowy rok": {
-    "at": "2027-01-01T02:07:02.153Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "格付け": {
-    "at": "2027-01-01T02:07:54.698Z",
-    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
-  },
-  "김준수": {
-    "at": "2027-01-01T02:12:28.330Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "jogos": {
-    "at": "2027-01-01T02:12:30.486Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "용암": {
-    "at": "2027-01-01T02:13:19.566Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "derrick henry": {
-    "at": "2027-01-01T02:13:22.566Z",
-    "reason": "only 2 publishers could be read"
-  },
   "são silvestre corrida": {
     "at": "2027-01-01T02:48:19.154Z",
     "reason": "not published (no-verified-photo)"
@@ -230,5 +206,13 @@
   "에스컬레이터": {
     "at": "2027-01-01T08:17:29.907Z",
     "reason": "only 3 publishers could be read"
+  },
+  "انستاباي": {
+    "at": "2027-01-01T08:22:36.391Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.15, duplicate:trend-33f8)"
+  },
+  "january": {
+    "at": "2027-01-01T08:22:38.822Z",
+    "reason": "only 2 publishers could be read"
   }
 }
