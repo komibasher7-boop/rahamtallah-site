@@ -1,329 +1,238 @@
 {
-  "updated": "2027-01-01T17:12:31.907Z",
+  "updated": "2027-01-01T18:41:30.989Z",
   "items": [
+    {
+      "term": "arthur sales",
+      "countries": [
+        "IN",
+        "FR",
+        "MX",
+        "ID",
+        "NG",
+        "AE",
+        "MA"
+      ],
+      "category": "sports",
+      "news": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward",
+      "why": {
+        "ar": "توفي آرثر ساليس، المهاجم البرازيلي في نادي ماميلودي صن داونز، عن عمر يناهز 24 عاماً بعد اصطدام في التدريبات.",
+        "en": "Arthur Sales, a Brazilian forward for Mamelodi Sundowns, has died at the age of 24 following a training ground collision.",
+        "fr": "Arthur Sales, attaquant brésilien du Mamelodi Sundowns, est décédé à l'âge de 24 ans suite à une collision à l'entraînement."
+      },
+      "summary": {
+        "ar": "صُدم عالم كرة القدم بوفاة اللاعب البرازيلي آرثر ساليس بعد تعرضه لإصابة خطيرة في الرأس أثناء حصة تدريبية مع فريقه ماميلودي صن داونز. نُقل اللاعب إلى المستشفى في حالة حرجة لكنه لم ينجُ من إصابته. عبر العديد من الشخصيات الرياضية، بما في ذلك المدرب عبد السلام وادو، عن حزنهم العميق لفقدان الموهبة الشابة. يُعتبر رحيله خسارة كبيرة للنادي وللوسط الرياضي. سيتم إجراء تحقيقات روتينية حول ظروف الحادث المؤسف في التدريبات.",
+        "en": "The football world is mourning the loss of Arthur Sales, a 24-year-old Brazilian forward who played for Mamelodi Sundowns. Sales passed away after sustaining a severe head injury during a training session with his club. Despite being rushed to the hospital for emergency care, he could not be saved. Tributes have poured in from across the football community, including from coach Abdeslam Ouaddou, who honored his memory. The tragic event has left teammates and fans devastated as they reflect on his promising career cut short.",
+        "fr": "Le monde du football est en deuil après le décès d'Arthur Sales, un attaquant brésilien de 24 ans évoluant au Mamelodi Sundowns. Le joueur a succombé à ses blessures après avoir été victime d'un violent choc à la tête lors d'un entraînement. Malgré une hospitalisation d'urgence, les médecins n'ont pas réussi à le sauver. De nombreux acteurs du milieu sportif, dont l'entraîneur Abdeslam Ouaddou, ont exprimé leur tristesse et rendu hommage à ce talent prématurément disparu. Cet accident tragique a profondément choqué le club et ses supporters."
+      }
+    },
     {
       "term": "al-nassr vs al-hilal",
       "countries": [
         "JP",
-        "NG",
+        "KR",
+        "ES",
         "AU",
-        "EG",
-        "AE",
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.espn.com/soccer/match/_/gameId/401900840",
+      "news": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQjFTMUI",
       "why": {
-        "ar": "تعادل النصر والهلال سلبيًا في ديربي الرياض الذي أقيم ضمن الجولة السابعة عشرة من الدوري السعودي للمحترفين.",
-        "en": "Al-Nassr and Al-Hilal drew 0-0 in the Riyadh derby held during the 17th round of the Saudi Pro League.",
-        "fr": "Al-Nassr et Al-Hilal ont fait match nul 0-0 lors du derby de Riyad disputé dans le cadre de la 17e journée de la Saudi Pro League."
+        "ar": "يستضيف النصر غريمه الهلال في ديربي الرياض ضمن منافسات الدوري السعودي للمحترفين وسط ترقب جماهيري كبير.",
+        "en": "Al-Nassr hosts rivals Al-Hilal in a highly anticipated Riyadh derby as the Saudi Pro League title race intensifies.",
+        "fr": "Al-Nassr accueille son rival Al-Hilal dans le derby de Riyad, alors que la course au titre en Saudi Pro League s'intensifie."
       },
       "summary": {
-        "ar": "استضاف ملعب الأول بارك مواجهة قوية بين الغريمين التقليديين النصر والهلال في إطار الجولة الـ17 من الدوري السعودي للمحترفين. دخل الهلال المباراة وهو يتصدر جدول الترتيب بفارق 3 نقاط عن أقرب منافسيه، بينما سعى النصر لاستغلال عاملي الأرض والجمهور لتقليص الفارق. انتهت المباراة بالتعادل السلبي وسط أجواء تنافسية عالية، حيث شهد اللقاء إلغاء هدف للهلال. سيواصل الفريقان مشوارهما في الدوري في ظل صراع محتدم على الصدارة.",
-        "en": "The Al-Awwal Park stadium hosted a high-stakes match between rivals Al-Nassr and Al-Hilal for the 17th round of the Saudi Pro League. Al-Hilal entered the match leading the table by three points, while Al-Nassr looked to capitalize on home advantage to bridge the gap. The match ended in a 0-0 draw, featuring a disallowed goal for Al-Hilal. Both clubs continue their campaigns as the title race remains extremely competitive.",
-        "fr": "Le stade Al-Awwal Park a accueilli un choc intense entre les rivaux Al-Nassr et Al-Hilal pour la 17e journée de la Saudi Pro League. Al-Hilal est entré sur le terrain en tant que leader du championnat avec trois points d'avance, tandis qu'Al-Nassr espérait profiter de l'avantage du terrain pour réduire l'écart. Le match s'est soldé par un score nul et vierge, marqué par un but refusé pour Al-Hilal. Les deux clubs poursuivent leur parcours alors que la course au titre reste très disputée."
+        "ar": "يواجه نادي النصر نظيره الهلال في مباراة ديربي الرياض، وهي واحدة من أهم مباريات الجولة السابعة عشرة من الدوري السعودي للمحترفين. تكتسب هذه المواجهة أهمية قصوى في ظل احتدام المنافسة على صدارة جدول ترتيب الدوري. يتطلع الفريقان لتحقيق نتيجة إيجابية لتعزيز حظوظهما في التتويج باللقب هذا الموسم. شهدت الفترة الأخيرة تقارير عن غيابات وتحديات فنية تواجه الفريقين، مما يزيد من إثارة اللقاء. يُنتظر أن يتابع المشجعون المباراة باهتمام كبير لما تحمله من صراع كروي تقليدي.",
+        "en": "Al-Nassr is set to host rivals Al-Hilal in the Riyadh derby, a crucial match in the 17th round of the Saudi Pro League. The encounter carries significant weight as the title race heats up, with both clubs aiming for maximum points to maintain their positions. Tensions are high as fans anticipate a tactical battle between the two giants of Saudi football. Recent injuries and squad rotations have added unpredictability to the lineup preparations. The outcome of this clash could prove pivotal in determining the eventual league champion.",
+        "fr": "Al-Nassr reçoit son rival Al-Hilal à l'occasion du derby de Riyad, un match capital pour le compte de la 17e journée de la Saudi Pro League. Cette confrontation est décisive alors que la lutte pour le titre se resserre entre les prétendants. Les deux équipes cherchent impérativement la victoire pour consolider leur position au classement général. Des incertitudes concernant la composition des effectifs et les absences marquantes ajoutent du suspense avant le coup d'envoi. Les amateurs de football attendent une rencontre intense et déterminante pour la suite du championnat."
       }
     },
     {
-      "term": "arthur sales",
+      "term": "burnley vs sheffield united",
       "countries": [
-        "DE",
+        "NG",
+        "CA",
+        "AE"
+      ],
+      "category": "sports",
+      "news": "https://www.bbc.com/sport/football/live/ck3ww874z2zpt",
+      "why": {
+        "ar": "يتواجه فريقا بيرنلي وشيفيلد يونايتد في مباراة ضمن منافسات دوري الدرجة الأولى الإنجليزي لكرة القدم.",
+        "en": "Burnley faces Sheffield United in a Championship fixture as both teams look to improve their standings.",
+        "fr": "Burnley affronte Sheffield United dans le cadre d'un match de Championship, alors que les deux équipes cherchent à grimper au classement."
+      },
+      "summary": {
+        "ar": "يخوض فريقا بيرنلي وشيفيلد يونايتد مواجهة حاسمة في دوري الدرجة الأولى الإنجليزي، حيث يسعى كل طرف لتحسين مركزه في جدول الترتيب. تتضمن التغطية الإعلامية للمباراة تحليلات فنية حول التشكيلات المتوقعة وإحصائيات المواجهات المباشرة التاريخية بين الناديين. يُتيح الدوري الإنجليزي للمشجعين فرصة تقييم أداء اللاعبين عبر منصات رقمية خاصة بعد انتهاء اللقاء. تعد المباراة فرصة مهمة للفريقين لاكتساب زخم في ظل التنافس القوي في المسابقة هذا الموسم. تترقب الجماهير نتائج المواجهة لمعرفة تأثيرها على مسار المنافسة في الدوري.",
+        "en": "Burnley and Sheffield United meet in an important Championship clash, with both sides keen to secure vital points to climb the league table. Pre-match analysis has focused on confirmed lineups and head-to-head statistics to gauge potential performance. Fans have been invited to rate individual player displays through official digital channels following the final whistle. Both clubs view this fixture as a significant opportunity to assert their presence in a competitive league campaign. The result will be closely monitored as the season continues to evolve.",
+        "fr": "Burnley et Sheffield United s'affrontent lors d'une rencontre importante de Championship, les deux clubs cherchant à récolter des points cruciaux pour leur classement. L'analyse d'avant-match porte sur les compositions d'équipe confirmées et les statistiques des confrontations précédentes entre les deux formations. Les spectateurs sont invités à noter la performance des joueurs sur les plateformes numériques dédiées après le coup de sifflet final. Ce match représente un défi stratégique majeur pour les deux équipes dans la course aux places d'honneur du championnat. Les résultats auront des conséquences directes sur la suite de leur saison."
+      }
+    },
+    {
+      "term": "al nassr",
+      "countries": [
         "MX",
-        "ES",
-        "IT",
-        "NG"
+        "TR"
       ],
       "category": "sports",
-      "news": "https://www.bild.de/sport/fussball/arthur-sales-24-ist-tot-fussball-profi-stirbt-nach-trainingsunfall-6b37d7515a25007e0a3741e9",
+      "news": "https://www.goal.com/en-in/news/another-painful-blow-al-hilal-deprive-al-nassr-of-joao-felix/blt8d64e88bd596ec47",
       "why": {
-        "ar": "توفي لاعب كرة القدم البرازيلي آرثر ساليس عن عمر يناهز 24 عامًا متأثرًا بإصابة خطيرة في الرأس تعرض لها أثناء التدريبات.",
-        "en": "Brazilian football player Arthur Sales has died at the age of 24 following a severe head injury sustained during training.",
-        "fr": "Le footballeur brésilien Arthur Sales est décédé à l'âge de 24 ans des suites d'une grave blessure à la tête survenue à l'entraînement."
+        "ar": "يواجه نادي النصر تحديات في الدوري السعودي، بما في ذلك إصابات اللاعبين وغياب جواو فيليكس عن المباراة القادمة.",
+        "en": "Al-Nassr faces challenges in the Saudi Pro League, including player injuries and the suspension of João Félix for the upcoming match.",
+        "fr": "Al-Nassr fait face à des défis en Saudi Pro League, notamment des blessures et la suspension de João Félix pour le prochain match."
       },
       "summary": {
-        "ar": "أعلن نادي ماميلودي صنداونز الجنوب أفريقي وفاة لاعبه البرازيلي آرثر ساليس بعد صراع مع إصابة بالرأس تعرض لها خلال حصة تدريبية يوم 19 ديسمبر. خضع اللاعب لعمليات جراحية طارئة في كيب تاون وبقي في حالة حرجة بوحدة العناية المركزة لعدة أيام. ورغم الجهود الطبية المكثفة، وافته المنية في الأول من يناير. خلف رحيله صدمة كبيرة في الأوساط الرياضية، حيث كان قد شارك مؤخرًا في كأس الإنتركونتيننتال ضد باريس سان جيرمان.",
-        "en": "The South African club Mamelodi Sundowns announced the death of their Brazilian player Arthur Sales following a head injury sustained during a training session on December 19. The player underwent emergency surgery in Cape Town and remained in critical condition in the intensive care unit for several days. Despite intensive medical efforts, he passed away on January 1. His passing has deeply saddened the sports community, especially since he had recently competed in the Intercontinental Cup against PSG.",
-        "fr": "Le club sud-africain Mamelodi Sundowns a annoncé le décès de son joueur brésilien Arthur Sales à la suite d'une blessure à la tête survenue lors d'une séance d'entraînement le 19 décembre. Le joueur avait été opéré en urgence au Cap et était resté dans un état critique en soins intensifs pendant plusieurs jours. Malgré des efforts médicaux intensifs, il est décédé le 1er janvier. Sa disparition a profondément attristé le monde du sport, d'autant qu'il avait récemment participé à la Coupe Intercontinentale contre le PSG."
+        "ar": "يعاني نادي النصر من ضغوط كبيرة بسبب سلسلة من الغيابات المؤثرة في صفوفه بعد ديربي الرياض الأخير. تأكد غياب النجم البرتغالي جواو فيليكس عن المباراة المقبلة أمام الفتح بسبب تراكم البطاقات الصفراء، مما يمثل ضربة قوية للفريق. كما يواجه المدرب قائمة طويلة من المصابين تضم أسماء بارزة مثل كينغسلي كومان وأنجيلو وإينيغو مارتينيز. يسعى الفريق لتجاوز هذه الأزمة للحفاظ على توازنه في منافسات الدوري السعودي للمحترفين. تعمل الإدارة الفنية على إيجاد حلول بديلة لتعويض الغيابات الكبيرة في التشكيلة الأساسية.",
+        "en": "Al-Nassr is dealing with significant squad issues following their intense derby match against Al-Hilal in the Saudi Pro League. The club confirmed that star Portuguese player João Félix will miss the upcoming fixture against Al-Fateh due to a yellow card accumulation. This adds to an already extensive absentee list that features key players like Kingsley Coman, Angelo, and Iñigo Martínez. The team is currently struggling with limited depth as they attempt to stay competitive in the league. Coaching staff are under pressure to restructure the lineup amid this injury crisis.",
+        "fr": "Al-Nassr est confronté à des difficultés majeures au sein de son effectif suite au récent derby contre Al-Hilal en Saudi Pro League. Le club a confirmé l'absence de sa star portugaise João Félix pour le prochain match face à Al-Fateh en raison d'une accumulation de cartons jaunes. Cette suspension alourdit une liste d'absents déjà conséquente, incluant des joueurs clés comme Kingsley Coman, Angelo et Iñigo Martínez. L'équipe tente de pallier ces manques pour rester compétitive dans le championnat. Le staff technique cherche activement des solutions pour réorganiser le groupe malgré ces obstacles."
       }
     },
     {
-      "term": "منخفض جوي",
-      "countries": [
-        "AE",
-        "MA",
-        "DZ"
-      ],
-      "category": "world",
-      "news": "https://akhbarlibya24.net/2027/01/01/%D9%85%D9%86%D8%AE%D9%81%D8%B6-%D8%AC%D9%88%D9%8A-%D9%8A%D9%82%D8%AA%D8%B1%D8%A8-%D9%85%D9%86-%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%B1%D9%8A%D8%A7%D8%AD-%D9%82%D9%88%D9%8A%D8%A9-%D9%88%D8%A3%D9%85",
-      "why": {
-        "ar": "تستعد عدة دول عربية لاستقبال منخفض جوي يجلب أمطارًا وانخفاضًا في درجات الحرارة خلال الأيام المقبلة.",
-        "en": "Several Arab countries are preparing for a weather depression that will bring rain and a drop in temperatures in the coming days.",
-        "fr": "Plusieurs pays arabes se préparent à une dépression atmosphérique qui apportera de la pluie et une baisse des températures dans les prochains jours."
-      },
-      "summary": {
-        "ar": "أعلنت مراكز الأرصاد الجوية في دول مثل ليبيا والإمارات ولبنان عن اقتراب منخفض جوي من المنطقة. من المتوقع أن تشهد هذه المناطق حالة من عدم الاستقرار الجوي، مصحوبة برياح نشطة وأمطار متفرقة وانخفاض ملموس في درجات الحرارة. حذرت السلطات من تقلبات الطقس ودعت المواطنين لاتخاذ الحيطة خاصة عند نشاط الرياح المثيرة للأتربة. بدأت التأثيرات بالظهور تدريجيًا، مع توقعات بذروة الحالة الجوية في بداية الأسبوع المقبل.",
-        "en": "Meteorological centers in countries such as Libya, the UAE, and Lebanon have announced that a weather depression is approaching the region. These areas are expected to experience instability, accompanied by active winds, scattered rain, and a noticeable drop in temperatures. Authorities have warned of the weather fluctuations and urged citizens to exercise caution, especially when winds stir up dust. The effects have begun to emerge gradually, with the peak of the weather event expected early next week.",
-        "fr": "Les centres météorologiques de pays tels que la Libye, les Émirats arabes unis et le Liban ont annoncé l'approche d'une dépression atmosphérique vers la région. Ces zones devraient connaître une instabilité météorologique, accompagnée de vents actifs, de pluies éparses et d'une baisse notable des températures. Les autorités ont mis en garde contre ces fluctuations météorologiques et ont invité les citoyens à la prudence, notamment en cas de vents soulevant de la poussière. Les effets ont commencé à se manifester progressivement, avec un pic prévu pour le début de la semaine prochaine."
-      }
-    },
-    {
-      "term": "robinio vaz",
-      "countries": [
-        "AU",
-        "EG",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.nytimes.com/athletic/7902154/2027/01/01/hull-robinio-vaz-future-jakirovic/",
-      "why": {
-        "ar": "قرر نادي هال سيتي إنهاء إعارة اللاعب روبينيو فاز وإعادته إلى نادي روما بعد غيابه عن التدريبات.",
-        "en": "Hull City has decided to end the loan of player Robinio Vaz and return him to AS Roma after he went missing from training.",
-        "fr": "Hull City a décidé de mettre fin au prêt du joueur Robinio Vaz et de le renvoyer à l'AS Roma après son absence à l'entraînement."
-      },
-      "summary": {
-        "ar": "أكد نادي هال سيتي إنهاء عقد إعارة المهاجم روبينيو فاز وإعادته لناديه الأصلي روما. جاء هذا القرار بعد غياب اللاعب عن التدريبات منذ 19 ديسمبر، حيث صرح المدير الفني سيرجي جاكيروفيتش بأنه لا يعلم مكان تواجد اللاعب حاليًا. لم يظهر فاز في مرافق النادي لفترة طويلة، مما دفع الإدارة لاتخاذ إجراءات حاسمة بفسخ التعاقد. تعكس هذه الخطوة أزمة انضباطية غير معتادة للفريق في منتصف الموسم.",
-        "en": "Hull City confirmed the termination of striker Robinio Vaz's loan contract and his return to his parent club, AS Roma. The decision came after the player had been missing from training since December 19, with manager Sergej Jakirovic stating he did not know the player's whereabouts. Vaz had not appeared at the club's facilities for some time, prompting management to take decisive action to rescind the contract. This move reflects an unusual disciplinary issue for the team mid-season.",
-        "fr": "Hull City a confirmé la résiliation du contrat de prêt de l'attaquant Robinio Vaz et son retour dans son club d'origine, l'AS Roma. La décision a été prise après l'absence du joueur aux entraînements depuis le 19 décembre, l'entraîneur Sergej Jakirovic déclarant ignorer où se trouvait le joueur. Vaz n'ayant pas été vu dans les installations du club depuis un certain temps, la direction a pris la décision radicale de rompre le contrat. Cette démarche reflète un problème disciplinaire inhabituel pour l'équipe en milieu de saison."
-      }
-    },
-    {
-      "term": "al ahly – petrojet",
-      "countries": [
-        "MA",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://al-ain.com/article/al-ahly-vs-petrojet-egypt-cup-2027-live",
-      "why": {
-        "ar": "انتهى الوقت الأصلي لمباراة الأهلي وبتروجيت بالتعادل السلبي ضمن منافسات كأس مصر لموسم 2026-2027.",
-        "en": "The original time of the match between Al Ahly and Petrojet ended in a goalless draw in the Egypt Cup for the 2026-2027 season.",
-        "fr": "Le temps réglementaire du match entre Al Ahly et Petrojet s'est terminé sur un score nul et vierge lors de la Coupe d'Égypte 2026-2027."
-      },
-      "summary": {
-        "ar": "أقيمت مباراة الأهلي والسويس بتروجيت على استاد السلام ضمن منافسات كأس مصر للموسم الجاري 2026-2027. سعى الفريقان لتحقيق الفوز لحجز مقعد في دور الـ16 من البطولة. شهد اللقاء أداءً دفاعيًا قويًا من الجانبين، مما أدى إلى انتهاء الوقت الأصلي بالتعادل السلبي. تم اتخاذ قرار اللجوء للأشواط الإضافية لحسم هوية الفريق المتأهل للدور التالي من المسابقة.",
-        "en": "The match between Al Ahly and Suez Petrojet took place at Al Salam Stadium as part of the 2026-2027 Egypt Cup. Both teams sought to secure a victory to reach the Round of 16. The match featured strong defensive performances, resulting in a 0-0 draw at the end of regulation time. The match moved into extra time to determine which team would advance to the next stage of the tournament.",
-        "fr": "Le match entre Al Ahly et Suez Petrojet s'est tenu au stade Al Salam dans le cadre de la Coupe d'Égypte 2026-2027. Les deux équipes cherchaient à obtenir la victoire pour se qualifier pour les huitièmes de finale. La rencontre a été marquée par une solide défense des deux côtés, aboutissant à un match nul 0-0 à la fin du temps réglementaire. Le match s'est prolongé en temps additionnel pour déterminer quelle équipe accèderait au tour suivant de la compétition."
-      }
-    },
-    {
-      "term": "john gibson",
+      "term": "panthers vs predators",
       "countries": [
         "US",
         "CA"
       ],
       "category": "sports",
-      "news": "https://sports.yahoo.com/nhl/articles/red-wings-gm-shawn-horcoff-162445319.html",
+      "news": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-preview-january-1-2027",
       "why": {
-        "ar": "قرر المدير العام لفريق ديترويت ريد وينجز وضع حارس المرمى جون جيبسون على قائمة التنازلات لتخفيف الازدحام في مركز الحراسة.",
-        "en": "The Detroit Red Wings general manager has decided to place goalie John Gibson on waivers to relieve the goalie glut.",
-        "fr": "Le directeur général des Red Wings de Detroit a décidé de placer le gardien de but John Gibson au ballotage pour soulager l'encombrement au poste de gardien."
+        "ar": "يواجه فريق فلوريدا بانثرز نظيره ناشفيل بريداتورز في مباراة دوري الهوكي الوطني.",
+        "en": "The Florida Panthers are set to face the Nashville Predators in a National Hockey League matchup.",
+        "fr": "Les Florida Panthers affrontent les Nashville Predators dans le cadre d'un match de la Ligue nationale de hockey."
       },
       "summary": {
-        "ar": "أعلن شون هوركوف، المدير العام لفريق ديترويت ريد وينجز، عن وضع حارس المرمى جون جيبسون على قائمة التنازلات (waivers). يأتي هذا القرار في محاولة من الفريق لإدارة قائمة الحراس بعد حالة من الازدحام التي واجهها النادي في هذا المركز. تمنح هذه الخطوة الفرق الأخرى فرصة التعاقد مع جيبسون، بينما تهدف الإدارة إلى استقرار تشكيلة الفريق وتوزيع المهام بشكل أفضل بين حراس المرمى المتبقين.",
-        "en": "Detroit Red Wings General Manager Shawn Horcoff announced the decision to place goaltender John Gibson on waivers. The move comes as the team attempts to manage their roster following a \"goalie glut\" at the position. This decision gives other teams the opportunity to claim Gibson, while the front office aims to stabilize the lineup and better distribute responsibilities among the remaining goaltenders.",
-        "fr": "Le directeur général des Red Wings de Detroit, Shawn Horcoff, a annoncé la décision de placer le gardien de but John Gibson au ballotage. Cette décision intervient alors que l'équipe tente de gérer son effectif après un « embouteillage » de gardiens à ce poste. Cette mesure offre aux autres équipes la possibilité de réclamer Gibson, tandis que la direction cherche à stabiliser l'alignement et à mieux répartir les responsabilités parmi les gardiens restants."
+        "ar": "يستعد فريقا فلوريدا بانثرز وناشفيل بريداتورز لمواجهة في دوري الهوكي الوطني (NHL) في مستهل عام 2027. يدخل بانثرز المباراة بمعنويات مرتفعة بعد انتصارهم الأخير بركلات الترجيح على بافالو سيبرز، مع توقعات بالحفاظ على التشكيلة الأساسية. في المقابل، يتابع الجهاز الفني حالة اللاعب كولتون الذي يعاني من إصابة طفيفة، بينما سيغيب بورك عن المشاركة بسبب إصابة ستستمر لأسابيع. قد يشهد اللقاء الظهور الأول للاعب أوهارا بعد استدعائه من الدوري الأمريكي للهوكي. يتطلع الفريقان لتحقيق بداية قوية في العام الجديد من خلال هذا اللقاء المثير.",
+        "en": "The Florida Panthers are preparing to face the Nashville Predators in a New Year's Day NHL matchup. The Panthers are coming off a 4-3 shootout victory against the Buffalo Sabres and are expected to retain their current 18-skater lineup. Injury updates include Colton, who is day-to-day with an upper-body issue, while forward Bourque remains sidelined for several weeks. Meanwhile, O'Hara may make his season debut after being recalled from Milwaukee. Both teams are looking to secure a positive start to 2027 with a win in this contest.",
+        "fr": "Les Florida Panthers se préparent à affronter les Nashville Predators pour un match de la Ligue nationale de hockey en ce début d'année 2027. Les Panthers abordent cette rencontre après une victoire aux tirs au but face aux Buffalo Sabres et devraient aligner le même effectif. Côté effectif, Colton est incertain en raison d'une blessure mineure au haut du corps, tandis que Bourque est forfait pour plusieurs semaines. Par ailleurs, O'Hara pourrait faire ses débuts cette saison après son rappel de Milwaukee. Les deux équipes visent une victoire pour entamer l'année sur une note positive."
       }
     },
     {
-      "term": "wrexham vs bolton",
+      "term": "avengers doomsday movie",
       "countries": [
-        "NG",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.bbc.com/sport/football/live/cq8jj8w13wk8t",
-      "why": {
-        "ar": "حقق بولتون واندررز فوزًا على ريكسهام ليصعد إلى النصف العلوي من جدول ترتيب دوري البطولة الإنجليزية.",
-        "en": "Bolton Wanderers secured a victory over Wrexham, climbing into the top half of the Championship table.",
-        "fr": "Bolton Wanderers a remporté une victoire contre Wrexham, montant ainsi dans la moitié supérieure du classement du Championship."
-      },
-      "summary": {
-        "ar": "نجح بولتون واندررز في بدء عام 2027 بفوز مهم على ريكسهام، مما منحهم دفعة قوية للصعود إلى المركز الثاني عشر في دوري البطولة. سجل روبن رودريغيز وجايزكا لارازابال أهداف الفريق الزائر، بينما قلص ريان لونجمان الفارق لأصحاب الأرض. عانى ريكسهام من أداء متواضع في الشوط الأول، مما أدى لتراجعه إلى المركز الثالث عشر. يمثل هذا الفوز السادس لبولتون خارج أرضه هذا الموسم، مما يعزز طموحاتهم في النصف العلوي من الجدول.",
-        "en": "Bolton Wanderers successfully started 2027 with an important victory over Wrexham, which gave them a boost into 12th place in the Championship. Ruben Rodrigues and Gaizka Larrazabal scored for the visiting side, while Ryan Longman reduced the deficit for the hosts. Wrexham struggled with a lackluster first-half performance, leading to their drop to 13th place. This marks Bolton's sixth away win of the season, bolstering their ambitions in the top half of the table.",
-        "fr": "Bolton Wanderers a réussi à bien entamer 2027 avec une victoire importante sur Wrexham, ce qui leur permet de grimper à la 12e place du Championship. Ruben Rodrigues et Gaizka Larrazabal ont marqué pour l'équipe visiteuse, tandis que Ryan Longman a réduit l'écart pour les hôtes. Wrexham a souffert d'une performance terne en première mi-temps, ce qui l'a fait chuter à la 13e place. Il s'agit de la sixième victoire à l'extérieur de Bolton cette saison, renforçant ainsi leurs ambitions dans la moitié supérieure du classement."
-      }
-    },
-    {
-      "term": "dar e nijaat last episode",
-      "countries": [
-        "CA",
-        "AE"
+        "IN",
+        "EG"
       ],
       "category": "culture",
-      "news": "https://www.filmibeat.com/television/news/2027/dar-e-nijaat-episode-43-x-review-netizens-explode-with-joy-as-zaryab-finally-slaps-zamil-542937.html",
+      "news": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/",
       "why": {
-        "ar": "شهدت الحلقة الأخيرة من المسلسل الباكستاني \"دار النجاة\" أحداثًا عاطفية حظيت باهتمام واسع من المشاهدين حول العالم.",
-        "en": "The final episode of the Pakistani drama \"Dar E Nijaat\" featured emotional events that garnered widespread attention from viewers around the world.",
-        "fr": "Le dernier épisode du feuilleton pakistanais \"Dar E Nijaat\" a présenté des événements émotionnels qui ont suscité une large attention de la part des téléspectateurs du monde entier."
+        "ar": "حقق فيلم 'Avengers: Doomsday' إيرادات تجاوزت 700 مليون دولار في شباك التذاكر بأمريكا الشمالية خلال 13 يوماً.",
+        "en": "The film 'Avengers: Doomsday' has surpassed the $700 million mark at the North American box office in just 13 days.",
+        "fr": "Le film 'Avengers: Doomsday' a franchi la barre des 700 millions de dollars au box-office nord-américain en seulement 13 jours."
       },
       "summary": {
-        "ar": "اختتم المسلسل الباكستاني الشهير \"دار النجاة\" عرضه بعد أربعة أشهر من النجاح الجماهيري الكبير. الحلقة الأخيرة التي بثت في الأول من يناير 2027 تضمنت لحظات منتظرة بفارغ الصبر، مثل مواجهة زارياب وزاميل ولم شمل الشخصيات الرئيسية. جذب العمل، الذي أخرجه صقيب خان وقام ببطولته شهريار منور ودريفيشان سليم، جمهورًا عريضًا حتى خارج باكستان. أثار مشهد الصفع في الحلقة الأخيرة تفاعلاً كبيرًا على منصات التواصل الاجتماعي، مما جعل المسلسل محور نقاش وطني.",
-        "en": "The popular Pakistani drama \"Dar E Nijaat\" concluded its run after four months of significant public success. The final episode, which aired on January 1, 2027, included long-awaited moments such as the confrontation between Zaryab and Zamil and the reunion of key characters. The show, directed by Saqib Khan and starring Sheheryar Munawar and Dur-e-Fishan Saleem, attracted a wide audience even outside Pakistan. A slapping scene in the finale sparked significant interaction on social media, making the show a subject of national discussion.",
-        "fr": "Le célèbre feuilleton pakistanais \"Dar E Nijaat\" a conclu sa diffusion après quatre mois de grand succès public. Le dernier épisode, diffusé le 1er janvier 2027, comprenait des moments attendus avec impatience, comme la confrontation entre Zaryab et Zamil et les retrouvailles des personnages principaux. La série, réalisée par Saqib Khan et mettant en vedette Sheheryar Munawar et Dur-e-Fishan Saleem, a attiré un large public, même en dehors du Pakistan. Une scène de gifle dans le dernier épisode a suscité une grande interaction sur les réseaux sociaux, faisant de la série un sujet de discussion nationale."
+        "ar": "حقق فيلم 'Avengers: Doomsday' من إنتاج ديزني ومارفل نجاحاً تجارياً ضخماً، حيث تجاوزت إيراداته المحلية حاجز الـ 700 مليون دولار في غضون 13 يوماً فقط. يعادل هذا الأداء القياسي ما حققه فيلم 'Spider-Man: Brand New Day'. يُتوقع أن يستمر الفيلم في جذب الجماهير خلال عطلة نهاية الأسبوع الثالثة، رغم التوقعات بانخفاض طفيف في الإيرادات مقارنة بالأسبوع السابق. يظل الفيلم ثاني أعلى الأفلام تحقيقاً للإيرادات في عام 2026. يتطلع المعجبون حالياً لمعرفة موعد وتفاصيل إصداره عبر منصات البث الرقمي.",
+        "en": "The movie 'Avengers: Doomsday' from Disney and Marvel has achieved immense success, crossing the $700 million mark at the North American box office in just 13 days. This performance ties the record previously set by Sony and Marvel’s 'Spider-Man: Brand New Day'. The film is expected to remain a box office hit in its third weekend despite an anticipated slight dip in earnings. It currently stands as the second-highest-grossing film of 2026. Fans are now awaiting news regarding its release on digital streaming platforms.",
+        "fr": "Le film 'Avengers: Doomsday', produit par Disney et Marvel, a connu un succès commercial retentissant, franchissant la barre des 700 millions de dollars au box-office nord-américain en seulement 13 jours. Cette performance égale le record établi par 'Spider-Man: Brand New Day'. Le film devrait rester un succès au box-office pour son troisième week-end, malgré une légère baisse prévue. Il se classe actuellement comme le deuxième film le plus rentable de 2026. Les fans attendent désormais des informations sur sa date de sortie sur les plateformes de streaming."
       }
     },
     {
-      "term": "gucci",
+      "term": "الأهلي ضد السويس بتروجيت",
+      "countries": [
+        "MA",
+        "IQ"
+      ],
+      "category": "sports",
+      "news": "https://m.dongqiudi.com/ar/article/100114932",
+      "why": {
+        "ar": "قاد المغربي سفيان بنجديدة فريق الأهلي للفوز على السويس بتروجيت بهدفين نظيفين في كأس مصر.",
+        "en": "Moroccan player Soufiane Benjdida led Al Ahly to a 2-0 victory over Suez Petrojet in the Egypt Cup.",
+        "fr": "Le joueur marocain Soufiane Benjdida a mené Al Ahly à une victoire 2-0 contre Suez Petrojet en Coupe d'Égypte."
+      },
+      "summary": {
+        "ar": "نجح المهاجم المغربي سفيان بنجديدة في قيادة فريق الأهلي للتأهل إلى ربع نهائي كأس مصر بعد الفوز على فريق السويس بتروجيت بهدفين دون رد. سجل حسين الشحات الهدف الأول من ركلة جزاء في الدقيقة 115، قبل أن يضيف بنجديدة الهدف الثاني في الدقيقة 120+1 بضربة رأسية متقنة. شارك بنجديدة كبديل في الدقيقة 106 ليساهم بفعالية في حسم المباراة. بهذا الفوز، سيلتقي الأهلي في المرحلة القادمة مع فريق المقاولون العرب. يُعد هذا الهدف الثاني للاعب بقميص النادي منذ انضمامه في بداية الموسم الحالي.",
+        "en": "Moroccan forward Soufiane Benjdida helped Al Ahly secure a spot in the Egypt Cup quarter-finals after a 2-0 victory against Suez Petrojet. Hussein El Shahat opened the scoring with a penalty in the 115th minute, followed by Benjdida's header in the 120+1 minute. Benjdida, who entered as a substitute in the 106th minute, played a crucial role in the win. Al Ahly will now face Al Mokawloon Al Arab in the next round. This marks Benjdida's second goal for the club since he joined at the start of the season.",
+        "fr": "L'attaquant marocain Soufiane Benjdida a mené Al Ahly vers les quarts de finale de la Coupe d'Égypte après une victoire 2-0 face à Suez Petrojet. Hussein El Shahat a ouvert le score sur penalty à la 115e minute, avant que Benjdida n'ajoute le deuxième but d'une tête précise à la 120e+1. Entré en jeu à la 106e minute, Benjdida a été décisif pour assurer la qualification. Al Ahly affrontera désormais Al Mokawloon Al Arab au prochain tour. Il s'agit du deuxième but de Benjdida sous les couleurs du club depuis son arrivée en début de saison."
+      }
+    },
+    {
+      "term": "yassine bounou",
       "countries": [
         "MX",
         "TR"
       ],
-      "category": "business",
-      "news": "https://forbes.com.mx/algunos-clientes-fieles-de-gucci-rechazan-la-marca-mientras-la-empresa-respalda-a-su-ceo/",
-      "why": {
-        "ar": "تواجه شركة جوتشي انتقادات من العملاء بعد تصريحات مثيرة للجدل لمسؤول تنفيذي حول كيفية تعامل الشركة مع كبار عملائها.",
-        "en": "Gucci faces criticism from customers after controversial remarks by an executive about how the company treats its high-end clients.",
-        "fr": "Gucci fait face aux critiques de ses clients après les remarques controversées d'un cadre sur la manière dont l'entreprise traite ses grands clients."
-      },
-      "summary": {
-        "ar": "تسبب تصريح لمسؤول تنفيذي في الشركة المالكة لعلامتي جوتشي وبالينسياغا في موجة من الغضب والاستياء. بعد تشبيه \"حلب\" كبار العملاء بالأبقار، قدم المسؤول اعتذارًا علنيًا لمحاولة احتواء الأزمة. أدى هذا التصريح إلى قيام بعض العملاء المخلصين بمقاطعة العلامات التجارية التابعة للمجموعة. تأتي هذه الواقعة في وقت تسعى فيه الشركة لحماية سمعتها والحفاظ على علاقتها بقاعدة عملائها المتميزين.",
-        "en": "A statement by an executive at the company that owns Gucci and Balenciaga triggered a wave of anger and resentment. After comparing \"milking\" high-end clients to cows, the executive issued a public apology to try to contain the crisis. This statement led some loyal customers to boycott the brands under the group. The incident comes at a time when the company is striving to protect its reputation and maintain its relationship with its high-end client base.",
-        "fr": "Une déclaration d'un cadre de l'entreprise propriétaire de Gucci et Balenciaga a déclenché une vague de colère et de ressentiment. Après avoir comparé le fait de \"traire\" les grands clients à des vaches, le cadre a présenté des excuses publiques pour tenter de contenir la crise. Cette déclaration a conduit certains clients fidèles à boycotter les marques appartenant au groupe. L'incident survient à un moment où l'entreprise s'efforce de protéger sa réputation et de maintenir sa relation avec sa base de clients haut de gamme."
-      }
-    },
-    {
-      "term": "championnat d'arabie saoudite",
-      "countries": [
-        "MA",
-        "DZ"
-      ],
       "category": "sports",
-      "news": "https://www.dazn.com/fr-FR/news/football/al-nassr-al-hilal-direct-video-streaming-chaine-tv-a-quelle-heure-et-comment-regarder-le-match/1llml86pzmw4d1eds9dhamy4n6",
+      "news": "https://www.goal.com/en-za/news/video-ronaldo-misses-two-chances-in-one-minute-and-causes-bounou-booking/blt9575a6562572c98c",
       "why": {
-        "ar": "تستعد الجماهير لمتابعة قمة الدوري السعودي بين النصر والهلال في إطار الجولة السابعة عشرة من الموسم.",
-        "en": "Fans are preparing to watch the Saudi League summit between Al-Nassr and Al-Hilal in the 17th round of the season.",
-        "fr": "Les fans se préparent à suivre le sommet du championnat saoudien entre Al-Nassr et Al-Hilal lors de la 17e journée de la saison."
+        "ar": "تلقى الحارس المغربي ياسين بونو بطاقة صفراء بعد اعتراضه الغاضب إثر إضاعة كريستيانو رونالدو لفرصتين في ديربي الرياض.",
+        "en": "Moroccan goalkeeper Yassine Bounou received a yellow card following an angry protest after Cristiano Ronaldo missed two chances in the Riyadh derby.",
+        "fr": "Le gardien marocain Yassine Bounou a reçu un carton jaune après une vive protestation suite à deux occasions manquées par Cristiano Ronaldo lors du derby de Riyad."
       },
       "summary": {
-        "ar": "تتجه أنظار عشاق كرة القدم إلى مواجهة القمة في الدوري السعودي للمحترفين بين المتصدر الهلال وملاحقه النصر. يدخل الهلال المباراة برصيد 43 نقطة، متفوقًا بثلاث نقاط على النصر الذي يسعى لتقليص الفارق. تكتسب المباراة أهمية كبيرة في سباق اللقب، خاصة مع تألق النجوم مثل كريستيانو رونالدو وجواو فيليكس. يتم بث اللقاء عبر منصات رقمية عالمية، وسط ترقب لتحطيم أرقام قياسية جديدة في عدد الأهداف المسجلة.",
-        "en": "Football fans are turning their attention to the Saudi Pro League summit clash between league leaders Al-Hilal and their pursuers Al-Nassr. Al-Hilal enters the match with 43 points, three points ahead of Al-Nassr, who are looking to narrow the gap. The match is of great importance in the title race, especially with stars like Cristiano Ronaldo and João Félix performing well. The match is being broadcast via global digital platforms, amidst anticipation of breaking new records for the number of goals scored.",
-        "fr": "Les fans de football tournent leur attention vers le sommet de la Saudi Pro League entre le leader Al-Hilal et son poursuivant Al-Nassr. Al-Hilal aborde le match avec 43 points, soit trois de plus qu'Al-Nassr, qui cherche à réduire l'écart. Le match revêt une grande importance dans la course au titre, surtout avec la bonne forme de stars comme Cristiano Ronaldo et João Félix. La rencontre est diffusée via des plateformes numériques mondiales, dans l'attente de nouveaux records de buts marqués."
+        "ar": "شهد ديربي الرياض بين النصر والهلال لحظات متوترة، حيث أضاع كريستيانو رونالدو فرصتين محققتين في غضون دقيقة واحدة. تسبب هذا في توتر كبير للحارس المغربي ياسين بونو، الذي كان قد تعرض لإصابة في بداية الهجمة واعترض بشدة على الحكم لعدم إيقافه اللعب. أدى هذا الاحتجاج الغاضب إلى حصول بونو على بطاقة صفراء من قبل الحكم. سعت الأطراف لاحقاً لتهدئة الأجواء، حيث شوهد بونو وهو يعانق الحكم ويتحدث معه بودية بين الشوطين. يظل أداء الحارس المغربي وتفاعله مع مجريات المباراة محل اهتمام واسع.",
+        "en": "The Riyadh derby between Al-Nassr and Al-Hilal featured intense moments when Cristiano Ronaldo missed two clear scoring opportunities within a minute. Moroccan goalkeeper Yassine Bounou, who had been injured at the start of the play, grew furious that the referee did not stop the match. His aggressive protest resulted in him receiving a yellow card. Efforts to de-escalate the tension were observed at halftime, as Bounou embraced the official. The goalkeeper’s conduct and his reactions during the high-stakes match have drawn significant attention from fans and analysts alike.",
+        "fr": "Le derby de Riyad entre Al-Nassr et Al-Hilal a été marqué par des tensions lorsque Cristiano Ronaldo a manqué deux occasions nettes en l'espace d'une minute. Le gardien marocain Yassine Bounou, déjà blessé au début de l'action, s'est emporté contre l'arbitre pour ne pas avoir interrompu le jeu. Cette vive protestation lui a valu un carton jaune. Des tentatives pour apaiser la situation ont été constatées à la mi-temps, lorsque Bounou a échangé une accolade avec l'arbitre. L'attitude du portier marocain et ses réactions durant ce match sous haute pression ont beaucoup fait parler."
       }
     },
     {
-      "term": "world junior hockey championships",
+      "term": "tax",
       "countries": [
-        "CA"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/world-juniors-hockey-schedule-results-usa-roster-and-how-to-watch/ar-AA2kyPjs",
-      "why": {
-        "ar": "تأهل المنتخب الأمريكي لكرة الهوكي للشباب إلى ربع نهائي البطولة بعد فوزه على السويد في ختام دور المجموعات.",
-        "en": "The U.S. national junior hockey team has qualified for the quarterfinals of the championship after defeating Sweden at the end of the group stage.",
-        "fr": "L'équipe américaine de hockey junior s'est qualifiée pour les quarts de finale du championnat après avoir battu la Suède à la fin de la phase de groupes."
-      },
-      "summary": {
-        "ar": "يخوض المنتخب الأمريكي لكرة الهوكي للشباب منافسات بطولة العالم الجارية في كندا، حيث ضمن تأهله لربع النهائي بعد فوز مثير على السويد في ليلة رأس السنة. حقق الفريق سلسلة من الانتصارات ضد ألمانيا وسلوفاكيا وفنلندا. تجرى البطولة في مدينتي إدمونتون وريد دير، بمشاركة أفضل اللاعبين تحت 20 عامًا. من المقرر أن تقام مباريات ربع النهائي في الثاني من يناير، تليها نصف النهائي والنهائيات في الخامس من يناير.",
-        "en": "The U.S. junior hockey team is competing in the World Junior Championship currently being held in Canada, having secured its spot in the quarterfinals after an exciting victory over Sweden on New Year's Eve. The team achieved a series of victories against Germany, Slovakia, and Finland. The tournament is taking place in Edmonton and Red Deer, with the participation of the best players under 20. The quarterfinals are scheduled for January 2, followed by the semifinals and finals on January 5.",
-        "fr": "L'équipe américaine de hockey junior participe au Championnat du monde qui se déroule actuellement au Canada, ayant assuré sa place en quarts de finale après une victoire palpitante sur la Suède lors de la Saint-Sylvestre. L'équipe a remporté une série de victoires contre l'Allemagne, la Slovaquie et la Finlande. Le tournoi se déroule à Edmonton et Red Deer, avec la participation des meilleurs joueurs de moins de 20 ans. Les quarts de finale sont prévus pour le 2 janvier, suivis des demi-finales et de la finale le 5 janvier."
-      }
-    },
-    {
-      "term": "현금",
-      "countries": [
-        "KR"
+        "SA",
+        "AE"
       ],
       "category": "business",
-      "news": "https://www.msn.com/ko-kr/news/other/%EC%86%8D%EB%B3%B4-%ED%98%84%EA%B8%88-%EC%97%86%EC%9C%BC%EB%A9%B4-%EA%B8%B0%EB%A6%84%EB%8F%84-%EB%AA%BB-%EB%84%A3%EB%8A%94%EB%8B%A4-%EC%9D%80%ED%96%89%EB%8F%84-%EA%B4%80%EA%B3%B5%EC%84%9C%EB%8F%84-%EC%98%AC%EC%8A%A4%ED%86%B1/ar-AA2kJeAY",
+      "news": "https://saudigazette.com.sa/article/667384/saudi-arabia/saudi-arabia-extends-tax-penalty-exemption-initiative-until-june-2027",
       "why": {
-        "ar": "تسببت هجمات سيبرانية واسعة النطاق في تعطل الخدمات المصرفية والعمليات الرقمية، مما أدى إلى اعتماد محدود على التعاملات النقدية في عدة دول.",
-        "en": "Large-scale cyberattacks have caused banking and digital service disruptions, leading to limited reliance on cash transactions in several countries.",
-        "fr": "Des cyberattaques à grande échelle ont provoqué des perturbations des services bancaires et numériques, entraînant une dépendance limitée aux transactions en espèces dans plusieurs pays."
+        "ar": "مددت السعودية مبادرة الإعفاء من الغرامات المالية للمكلفين حتى 30 يونيو 2027.",
+        "en": "Saudi Arabia has extended its initiative to exempt taxpayers from financial penalties until June 30, 2027.",
+        "fr": "L'Arabie saoudite a prolongé son initiative d'exemption de pénalités financières pour les contribuables jusqu'au 30 juin 2027."
       },
       "summary": {
-        "ar": "تشهد العديد من الدول اضطرابات تقنية كبيرة في القطاعات المصرفية والخدمية بسبب موجة غير مسبوقة من الهجمات السيبرانية التي تستغل الذكاء الاصطناعي. أدى هذا الوضع إلى توقف بعض الخدمات الرقمية وقيام البنوك بحماية البيانات الشخصية عبر تعليق العمليات. في بولندا واليونان، تأثرت أنظمة الدفع، مما أجبر بعض الشركات على العودة إلى المعاملات النقدية التقليدية. تعمل الحكومات والمؤسسات على احتواء هذه الهجمات واستعادة الأنظمة المتضررة تدريجيًا.",
-        "en": "Several countries are experiencing significant technical disruptions in the banking and service sectors due to an unprecedented wave of cyberattacks utilizing artificial intelligence. This situation has led to the suspension of some digital services and banks taking steps to protect personal data. In Poland and Greece, payment systems were affected, forcing some companies to return to traditional cash transactions. Governments and institutions are working to contain these attacks and restore the affected systems gradually.",
-        "fr": "Plusieurs pays connaissent d'importantes perturbations techniques dans les secteurs bancaires et des services en raison d'une vague sans précédent de cyberattaques utilisant l'intelligence artificielle. Cette situation a conduit à la suspension de certains services numériques et les banques prennent des mesures pour protéger les données personnelles. En Pologne et en Grèce, les systèmes de paiement ont été affectés, obligeant certaines entreprises à revenir aux transactions en espèces traditionnelles. Les gouvernements et les institutions travaillent à contenir ces attaques et à restaurer progressivement les systèmes affectés."
+        "ar": "أعلنت الهيئة العامة للزكاة والضريبة والجمارك في المملكة العربية السعودية عن تمديد مبادرة إلغاء الغرامات والإعفاء من العقوبات المالية للمكلفين لمدة ستة أشهر إضافية، لتنتهي في 30 يونيو 2027. تغطي هذه المبادرة غرامات التأخر في التسجيل، والتأخر في السداد، والتأخر في تقديم الإقرارات الضريبية. للاستفادة منها، يجب على المكلفين أن يكونوا مسجلين في النظام الضريبي وتقديم كافة الإقرارات المعلقة وسداد أصل مبلغ الضريبة. لا تشمل المبادرة الغرامات المتعلقة بجرائم التهرب الضريبي أو العقوبات التي تم سدادها بالفعل قبل تفعيل المبادرة. تأتي هذه الخطوة لدعم الامتثال الضريبي وتسهيل الإجراءات على المنشآت والأفراد.",
+        "en": "The Zakat, Tax and Customs Authority in Saudi Arabia has extended its initiative to cancel fines and exempt taxpayers from financial penalties for an additional six months, until June 30, 2027. This initiative covers penalties for late registration, late payment, and late filing of tax returns. To benefit, taxpayers must be registered, file all outstanding returns, and pay the principal tax amount. The exemption does not cover penalties for tax evasion or fines already paid prior to the initiative's start. This move is aimed at encouraging tax compliance and assisting businesses and individuals with their obligations.",
+        "fr": "L'Autorité de la Zakat, de la fiscalité et des douanes en Arabie saoudite a prolongé de six mois son initiative d'annulation des amendes et d'exemption de pénalités financières pour les contribuables, jusqu'au 30 juin 2027. Cette mesure concerne les pénalités liées aux retards d'inscription, de paiement et de dépôt des déclarations fiscales. Pour en bénéficier, les contribuables doivent être enregistrés, soumettre leurs déclarations en retard et régler le montant principal de l'impôt. L'exemption ne s'applique pas aux cas d'évasion fiscale ou aux amendes déjà payées. Cette décision vise à favoriser la conformité fiscale et à alléger les charges des entreprises et des particuliers."
       }
     },
     {
-      "term": "餅 窒息",
-      "countries": [
-        "JP"
-      ],
-      "category": "health",
-      "news": "https://www.fnn.jp/articles/-/1177031",
-      "why": {
-        "ar": "حذر الأطباء في اليابان من مخاطر الاختناق بـ\"موتشي\" خلال احتفالات العام الجديد، خاصة بين كبار السن.",
-        "en": "Doctors in Japan have warned of the dangers of choking on \"mochi\" during New Year's celebrations, especially among the elderly.",
-        "fr": "Les médecins au Japon ont mis en garde contre les dangers d'étouffement avec les \"mochi\" pendant les fêtes du Nouvel An, surtout chez les personnes âgées."
-      },
-      "summary": {
-        "ar": "مع حلول العام الجديد، تزداد حوادث الاختناق الناتجة عن تناول كعك الأرز \"موتشي\" في اليابان. تشير إحصاءات طوكيو للإطفاء إلى نقل مئات الأشخاص للمستشفيات سنويًا بسبب ذلك، ومعظمهم ممن تجاوزوا السبعين. يؤكد الأطباء أن الموتشي يتميز بكونه شديد الالتصاق، مما يجعله خطيرًا لمن يعانون من صعوبة في البلع. يوصي الخبراء بترطيب الحلق بالسوائل قبل تناولها وتجنب الأكل السريع لضمان السلامة أثناء الاحتفالات.",
-        "en": "With the arrival of the New Year, choking incidents resulting from eating \"mochi\" rice cakes are increasing in Japan. Tokyo Fire Department statistics indicate that hundreds of people are taken to hospitals annually due to this, most of whom are over seventy. Doctors emphasize that mochi is extremely sticky, making it dangerous for those who have difficulty swallowing. Experts recommend moisturizing the throat with liquids before eating and avoiding fast eating to ensure safety during the celebrations.",
-        "fr": "Avec l'arrivée du Nouvel An, les incidents d'étouffement causés par la consommation de gâteaux de riz \"mochi\" sont en augmentation au Japon. Les statistiques des pompiers de Tokyo indiquent que des centaines de personnes sont transportées à l'hôpital chaque année pour cette raison, la plupart étant âgées de plus de soixante-dix ans. Les médecins soulignent que le mochi est extrêmement collant, ce qui le rend dangereux pour ceux qui ont des difficultés à avaler. Les experts recommandent d'hydrater la gorge avec des liquides avant de manger et d'éviter de manger rapidement pour assurer la sécurité pendant les fêtes."
-      }
-    },
-    {
-      "term": "mehmet şimşek emekli",
-      "countries": [
-        "TR"
-      ],
-      "category": "business",
-      "news": "https://www.yeniasir.com.tr/ekonomi/2027/01/01/emekliler-icin-yeni-adim-aciklandi-bakan-simsek-acikladi-iste-refahi-artiracak-2027-yol-haritasi",
-      "why": {
-        "ar": "أعلن وزير الخزانة والمالية التركي عن خطط اقتصادية جديدة تهدف إلى تحسين القوة الشرائية للمتقاعدين في عام 2027.",
-        "en": "The Turkish Minister of Treasury and Finance announced new economic plans aimed at improving the purchasing power of retirees in 2027.",
-        "fr": "Le ministre turc du Trésor et des Finances a annoncé de nouveaux plans économiques visant à améliorer le pouvoir d'achat des retraités en 2027."
-      },
-      "summary": {
-        "ar": "أكد وزير الخزانة والمالية التركي محمد شيمشك أن الحكومة تواصل العمل على تحسين مستويات رفاهية المواطنين والمتقاعدين ضمن خارطة طريق اقتصادية لعام 2027. يتضمن البرنامج المتوقع تقليل معدلات التضخم وزيادة النمو الاقتصادي بشكل تدريجي. شدد الوزير على أن المكاسب الاقتصادية ستنعكس بشكل أقوى على حياة المتقاعدين. تهدف الحكومة إلى ضمان الاستقرار المالي مع التركيز على تحسين القوة الشرائية لهذه الفئة خلال العام الجديد.",
-        "en": "Turkish Treasury and Finance Minister Mehmet Simsek confirmed that the government is continuing to work on improving the welfare of citizens and retirees as part of an economic roadmap for 2027. The expected program includes reducing inflation rates and gradually increasing economic growth. The minister emphasized that economic gains would be more strongly reflected in the lives of retirees. The government aims to ensure financial stability while focusing on improving the purchasing power of this group during the new year.",
-        "fr": "Le ministre turc du Trésor et des Finances, Mehmet Simsek, a confirmé que le gouvernement continue de travailler à l'amélioration du bien-être des citoyens et des retraités dans le cadre d'une feuille de route économique pour 2027. Le programme prévu comprend la réduction des taux d'inflation et l'augmentation graduelle de la croissance économique. Le ministre a souligné que les gains économiques se refléteraient plus fortement sur la vie des retraités. Le gouvernement vise à assurer la stabilité financière tout en se concentrant sur l'amélioration du pouvoir d'achat de ce groupe au cours de la nouvelle année."
-      }
-    },
-    {
-      "term": "hobby lobby",
-      "countries": [
-        "US"
-      ],
-      "category": "business",
-      "news": "https://www.the-sun.com/money/17504302/hobby-lobby-slashes-holiday-stock-clearance/",
-      "why": {
-        "ar": "بدأت متاجر \"هوبي لوبي\" في تقديم تخفيضات كبيرة تصل إلى 90% على منتجات عطلات نهاية العام.",
-        "en": "\"Hobby Lobby\" stores have begun offering large discounts of up to 90% on year-end holiday products.",
-        "fr": "Les magasins \"Hobby Lobby\" ont commencé à offrir d'importantes réductions allant jusqu'à 90 % sur les produits de fin d'année."
-      },
-      "summary": {
-        "ar": "أعلنت سلسلة متاجر \"هوبي لوبي\" عن تخفيضات هائلة على مخزون المنتجات الخاصة بالعطلات، حيث وصلت الخصومات إلى 90%. يسعى المتسوقون للاستفادة من هذه العروض قبل نفاد الكميات المتبقية. كما أوضحت المتاجر جدول أوقات العمل الخاصة بها خلال بداية العام الجديد لضمان خدمة العملاء الراغبين في زيارة الفروع. تعد هذه الفترة فرصة للمتسوقين للحصول على مستلزمات يدوية وفنية بأسعار مخفضة للغاية.",
-        "en": "The \"Hobby Lobby\" retail chain announced huge discounts on holiday-related stock, with markdowns reaching up to 90%. Shoppers are seeking to take advantage of these deals before remaining items vanish. The stores also clarified their operating hours at the start of the new year to ensure service for customers wishing to visit the branches. This period is an opportunity for shoppers to get craft and art supplies at extremely discounted prices.",
-        "fr": "La chaîne de magasins \"Hobby Lobby\" a annoncé d'énormes réductions sur les stocks liés aux vacances, avec des remises allant jusqu'à 90 %. Les acheteurs cherchent à profiter de ces offres avant que les articles restants ne disparaissent. Les magasins ont également précisé leurs horaires d'ouverture au début de la nouvelle année pour assurer le service aux clients souhaitant visiter les succursales. Cette période est l'occasion pour les acheteurs d'obtenir des fournitures artisanales et artistiques à des prix très réduits."
-      }
-    },
-    {
-      "term": "wallace and gromit",
+      "term": "eastenders new years day",
       "countries": [
         "GB"
       ],
       "category": "culture",
-      "news": "https://www.yahoo.com/news/world/articles/wallace-gromit-creator-nick-park-223742077.html",
+      "news": "https://www.bbc.co.uk/mediacentre/articles/2027/new-years-day-tv-iplayer",
       "why": {
-        "ar": "حصل مبتكر شخصيات \"والاس وجروميت\"، نيك بارك، على لقب فارس ضمن قائمة تكريمات العام الجديد.",
-        "en": "\"Wallace and Gromit\" creator Nick Park has been awarded a knighthood in the New Year Honours list.",
-        "fr": "Le créateur de \"Wallace et Gromit\", Nick Park, a été fait chevalier dans la liste des honneurs du Nouvel An."
+        "ar": "أثار إلغاء العرض المبكر لحلقة يوم رأس السنة من مسلسل 'EastEnders' استياء الجماهير عبر منصات هيئة الإذاعة البريطانية (BBC).",
+        "en": "The cancellation of the early release for the New Year's Day episode of 'EastEnders' has sparked frustration among fans on BBC platforms.",
+        "fr": "L'annulation de la sortie anticipée de l'épisode du Nouvel An de 'EastEnders' a suscité la frustration des fans sur les plateformes de la BBC."
       },
       "summary": {
-        "ar": "تم تكريم نيك بارك، مبتكر شخصيات \"والاس وجروميت\" الشهيرة، بمنحه لقب فارس في قائمة تكريمات العام الجديد لخدماته في مجال الرسوم المتحركة والصناعات الإبداعية. عبر الفنان البالغ من العمر 68 عامًا عن سعادته بهذا الإنجاز، معتبرًا إياه تقديرًا غير متوقع لمسيرته الفنية. شهدت القائمة أيضًا تكريم شخصيات أخرى بارزة من مختلف المجالات. يعد هذا التكريم تتويجًا لسنوات من العمل الذي أثرى الثقافة الشعبية العالمية.",
-        "en": "Nick Park, creator of the famous \"Wallace and Gromit\" characters, was honored with a knighthood in the New Year Honours list for his services to animation and the creative industries. The 68-year-old artist expressed his happiness with this achievement, considering it an unexpected appreciation for his artistic career. The list also included other prominent figures from various fields. This honor marks the culmination of years of work that has enriched global popular culture.",
-        "fr": "Nick Park, le créateur des célèbres personnages \"Wallace et Gromit\", a été honoré en étant fait chevalier dans la liste des distinctions du Nouvel An pour ses services rendus à l'animation et aux industries créatives. L'artiste de 68 ans a exprimé sa joie face à cette réalisation, la considérant comme une appréciation inattendue de sa carrière artistique. La liste comprenait également d'autres personnalités éminentes de divers domaines. Cet honneur marque l'aboutissement d'années de travail ayant enrichi la culture populaire mondiale."
+        "ar": "واجهت هيئة الإذاعة البريطانية (BBC) ردود فعل غاضبة من مشجعي مسلسل 'EastEnders' بعد إلغاء قرار العرض المبكر لحلقة يوم رأس السنة 2027. كان المعجبون يتوقعون إتاحة الحلقة عبر منصة iPlayer قبل بثها التقليدي، وهو إجراء اعتادوا عليه في المناسبات الكبيرة. تضم قائمة برامج BBC لرأس السنة تشكيلة متنوعة من المحتوى، بما في ذلك حفلات موسيقية وبرامج ترفيهية مثل 'Gladiators'. على الرغم من الإثارة المحيطة ببداية العام الدرامية في منطقة 'والفورد'، إلا أن تغيير مواعيد العرض أدى إلى استياء واسع. لم تصدر الشبكة توضيحاً فورياً لأسباب هذا التغيير في اللحظات الأخيرة.",
+        "en": "The BBC faced backlash from 'EastEnders' fans after canceling the planned early release of the New Year's Day 2027 episode. Viewers were accustomed to accessing episodes on iPlayer ahead of the traditional television broadcast, especially on holidays. The BBC's New Year's Day lineup includes a variety of entertainment, including music concerts and the special 'Gladiators' show. While fans are eager for the dramatic events unfolding in Walford, the last-minute change to the release schedule caused significant frustration. The network has not provided a specific reason for the adjustment.",
+        "fr": "La BBC a suscité la frustration des fans d'EastEnders après l'annulation de la sortie anticipée prévue pour l'épisode du Nouvel An 2027. Les spectateurs avaient l'habitude de pouvoir visionner les épisodes sur iPlayer avant leur diffusion télévisée traditionnelle, surtout lors des fêtes. Le programme du Nouvel An de la BBC propose une variété de contenus, incluant des concerts et une émission spéciale de 'Gladiators'. Bien que les fans attendent avec impatience les événements dramatiques à Walford, le changement de calendrier de dernière minute a provoqué un mécontentement généralisé. Aucune raison officielle n'a été donnée par le diffuseur."
       }
     },
     {
-      "term": "davie selke",
+      "term": "maharashtra bank zero balance",
+      "countries": [
+        "IN"
+      ],
+      "category": "business",
+      "news": "https://timesofindia.indiatimes.com/technology/tech-news/some-bank-of-marashtra-customers-complain-of-zero-balance-in-their-accounts-after-salary-credit-bank-issues-clarification/articleshow/137222606.cms",
+      "why": {
+        "ar": "اشتكى عملاء بنك ماهاراشترا من ظهور رصيد صفري في حساباتهم بعد إيداع الرواتب، وسط تحقيقات في احتيال سيبراني.",
+        "en": "Customers of the Bank of Maharashtra complained of 'zero balance' in their accounts after salary credits, amid an investigation into cyber fraud.",
+        "fr": "Les clients de la Bank of Maharashtra se sont plaints d'un solde nul sur leurs comptes après le virement de leurs salaires, sur fond d'enquête pour cyberfraude."
+      },
+      "summary": {
+        "ar": "سادت حالة من الذعر بين عملاء بنك ماهاراشترا، خاصة من موظفي القطاع الحكومي، بعد أن اكتشفوا ظهور رصيد 'صفري' في حساباتهم فور إيداع رواتبهم. أثارت هذه الحادثة مخاوف كبيرة لدى العملاء وسط تحقيقات جارية بشأن عمليات احتيال إلكتروني محتملة قد تكون استهدفت النظام المصرفي. أكد بعض المتضررين أن الخلل الفني ظهر رغم إشعار إيداع الأموال. أصدر البنك تنبيهات بخصوص الوضع بينما يعمل على حل المشكلة التقنية. تتابع السلطات المعنية القضية لضمان سلامة أموال المودعين وتحديد سبب هذا الخطأ.",
+        "en": "Panic spread among Bank of Maharashtra customers, particularly government employees, when they discovered 'zero balance' in their accounts immediately after their salaries were credited. This incident has raised significant concerns amidst ongoing investigations into potential cyber fraud targeting the banking system. Affected individuals reported the discrepancy despite receiving confirmation of salary deposits. The bank has issued notifications regarding the situation while working to resolve the technical glitch. Authorities are monitoring the case to ensure the security of customer funds and determine the cause of the error.",
+        "fr": "Un vent de panique a soufflé parmi les clients de la Bank of Maharashtra, notamment les employés du secteur public, après avoir découvert un solde nul sur leurs comptes juste après le virement de leurs salaires. Cet incident a suscité de vives inquiétudes sur fond d'enquêtes concernant de potentielles cyberfraudes visant le système bancaire. Des clients ont signalé l'anomalie malgré la confirmation du dépôt de leur salaire. La banque a émis des alertes tout en travaillant à la résolution du problème technique. Les autorités surveillent la situation pour garantir la sécurité des fonds et identifier la source de cette erreur."
+      }
+    },
+    {
+      "term": "eurojackpot-zahlen heute",
       "countries": [
         "DE"
       ],
-      "category": "sports",
-      "news": "https://www.bild.de/sport/fussball/stuermer-im-anflug-hoffnung-im-abstiegskampf-union-holt-hsv-held-selke-6b37c34a276c1fdc4cfb0092",
+      "category": "culture",
+      "news": "https://www.bild.de/news/inland/lottospielen-wird-teurer-neue-rekordgewinne-beim-eurojackpot-moeglich-6b3786520547fc4e3fd4be3a",
       "why": {
-        "ar": "يقترب نادي يونيون برلين من التعاقد مع المهاجم دافي سيلكي لتعزيز خط هجوم الفريق في الدوري الألماني.",
-        "en": "Union Berlin is nearing the signing of striker Davie Selke to strengthen the team's attack in the Bundesliga.",
-        "fr": "L'Union Berlin est proche de signer l'attaquant Davie Selke pour renforcer l'attaque de l'équipe en Bundesliga."
+        "ar": "من المقرر رفع الحد الأقصى لأرباح 'يوروجاكبوت' إلى 150 مليون يورو وزيادة سعر التذكرة اعتباراً من يونيو 2027.",
+        "en": "The 'Eurojackpot' prize cap is set to rise to €150 million, with ticket prices increasing starting in June 2027.",
+        "fr": "Le plafond des gains de l''Eurojackpot' passera à 150 millions d'euros, avec une augmentation du prix des billets à partir de juin 2027."
       },
       "summary": {
-        "ar": "يسعى نادي يونيون برلين لتعزيز خط هجومه المتعثر بالتعاقد مع المهاجم دافي سيلكي البالغ من العمر 31 عامًا. يأتي اللاعب قادمًا من نادي باشاك شهير التركي، حيث يمتلك خبرة كبيرة في الملاعب الألمانية. تهدف الإدارة من هذا الانتقال إلى معالجة العقم التهديفي الذي يعاني منه الفريق في الدوري هذا الموسم. من المتوقع أن تساهم قدرات سيلكي الهوائية ومهاراته في التهديف في دعم مسيرة الفريق نحو تحسين موقعه في جدول الترتيب.",
-        "en": "Union Berlin is seeking to strengthen its struggling attacking line by signing 31-year-old striker Davie Selke. The player is coming from the Turkish club Basaksehir FK, where he has gained significant experience in German stadiums. Management aims through this transfer to address the team's goal-scoring drought in the league this season. It is expected that Selke's aerial abilities and scoring skills will support the team's journey toward improving its position in the table.",
-        "fr": "L'Union Berlin cherche à renforcer sa ligne d'attaque en difficulté en signant l'attaquant de 31 ans Davie Selke. Le joueur arrive du club turc Basaksehir FK, où il a acquis une grande expérience dans les stades allemands. La direction vise par ce transfert à résoudre la stérilité offensive dont souffre l'équipe en championnat cette saison. On s'attend à ce que les capacités aériennes et les talents de buteur de Selke soutiennent le parcours de l'équipe vers l'amélioration de sa position au classement."
+        "ar": "أعلنت شركة 'WestLotto' عن تغييرات جوهرية في لعبة 'يوروجاكبوت' الأوروبية اعتباراً من يونيو 2027، حيث سيرتفع الحد الأقصى للجائزة من 120 مليون يورو إلى 150 مليون يورو. ستكون هذه المرة الأولى التي تشهد فيها اللعبة زيادة في سعر التذكرة لكل صف منذ انطلاقها في عام 2012، بزيادة قدرها 50 سنتاً. تأتي هذه الخطوة في وقت يشارك فيه 19 دولة في هذه اليانصيب الأوروبية الشهيرة. يرى القائمون على اللعبة أن هذه التعديلات ستسمح للمشتركين بالطموح نحو أرقام قياسية جديدة. لا تزال سحوبات الأرقام الفائزة تُجرى مرتين أسبوعياً في هلسنكي.",
+        "en": "WestLotto has announced significant changes for the European 'Eurojackpot' game starting June 2027, with the prize cap increasing from €120 million to €150 million. For the first time since the game's launch in 2012, ticket prices per line will increase by 50 cents. The lottery currently involves 34 participating companies from 19 countries. Organizers state that these adjustments will allow players to compete for even higher record-breaking jackpots. Drawings for winning numbers will continue to take place twice weekly in Helsinki.",
+        "fr": "WestLotto a annoncé des changements majeurs pour le jeu européen 'Eurojackpot' à partir de juin 2027, avec un plafond de gain passant de 120 à 150 millions d'euros. Pour la première fois depuis le lancement du jeu en 2012, le prix du ticket par ligne augmentera de 50 centimes. Le jeu réunit actuellement 34 sociétés de loterie issues de 19 pays. Les organisateurs estiment que ces ajustements permettront aux joueurs de viser des cagnottes records. Les tirages au sort continueront d'avoir lieu deux fois par semaine à Helsinki."
       }
     },
     {
@@ -332,16 +241,88 @@
         "JP"
       ],
       "category": "world",
-      "news": "https://www.nikkei.com/article/DGXZQOUD301XM0Q6A231C2000000/",
+      "news": "https://news.yahoo.co.jp/articles/f54722d89d726c078a873462792f4c4c8626d0b3",
       "why": {
-        "ar": "تحقق السلطات اليابانية في حادثة وفاة ضابط في قوات الدفاع الذاتي البرية بعد تعرضه لاعتداء تحت مسمى \"تدريب\".",
-        "en": "Japanese authorities are investigating the death of an officer in the Ground Self-Defense Force after he was subjected to an assault under the guise of \"training.\"",
-        "fr": "Les autorités japonaises enquêtent sur le décès d'un officier des Forces terrestres d'autodéfense après avoir été victime d'une agression sous couvert d'un \"entraînement\"."
+        "ar": "كشفت تحقيقات أن عنصراً سابقاً في قوات الدفاع الذاتي البرية اليابانية شكل مجموعة سرية مارست تدريبات خطيرة أدت لوفاة أحد الأعضاء.",
+        "en": "Investigations reveal that a former member of the Japan Ground Self-Defense Force organized a secret group that conducted dangerous training, resulting in a member's death.",
+        "fr": "Des enquêtes révèlent qu'un ancien membre des Forces japonaises d'autodéfense terrestre avait formé un groupe secret menant des entraînements dangereux ayant causé la mort d'un membre."
       },
       "summary": {
-        "ar": "تجري الشرطة اليابانية تحقيقات في وفاة ضابط في قوات الدفاع الذاتي البرية (GSDF) بعد أن تعرض للضرب المبرح خلال ما وصف بـ \"تدريب خاص\". تم القبض على عدد من الأفراد، بينهم عناصر سابقون في القوات، بتهمة الاعتداء التي وصفت بأنها تشبه التنمر والتعذيب. كشفت التحقيقات استخدام أدوات مثل الصاعق الكهربائي والسيف الخشبي أثناء الحادثة. تثير هذه القضية تساؤلات جدية حول الانضباط والإجراءات الداخلية داخل القوات المسلحة.",
-        "en": "Japanese police are investigating the death of an officer in the Ground Self-Defense Force (GSDF) after he was severely beaten during what was described as a \"private training\" session. A number of individuals, including former members of the forces, have been arrested on assault charges that were described as resembling bullying and torture. Investigations revealed the use of tools such as a stun gun and a wooden sword during the incident. This case raises serious questions about discipline and internal procedures within the armed forces.",
-        "fr": "La police japonaise enquête sur le décès d'un officier des Forces terrestres d'autodéfense (GSDF) après avoir été sévèrement battu lors de ce qui a été décrit comme un \"entraînement privé\". Plusieurs individus, dont d'anciens membres des forces, ont été arrêtés pour agression, des actes décrits comme s'apparentant à du harcèlement et de la torture. Les enquêtes ont révélé l'utilisation d'outils tels qu'un pistolet à impulsion électrique et un sabre en bois lors de l'incident. Cette affaire soulève de sérieuses questions sur la discipline et les procédures internes au sein des forces armées."
+        "ar": "كشفت التحقيقات المتعلقة بوفاة ضابط في قوات الدفاع الذاتي البرية اليابانية (GSDF) عن تورط مجموعة سرية تُدعى 'الجنود' (Soldiers) بقيادة عنصر سابق في القوات. كانت المجموعة تضم حوالي 50 عضواً، معظمهم من الأفراد العاملين، وبدأت نشاطها قبل حوالي سبع سنوات. أظهرت الشهادات أن التدريبات التي كانت تُجرى، وأحياناً داخل معسكرات القوات، كانت تتسم بالخطورة والوحشية، وتضمنت تدريبات قتالية عشوائية في مناطق جبلية. قامت الشرطة ووزارة الدفاع بالتحقيق في هذه الجماعة بعد الحادث المؤسف الذي أدى لوفاة الضابط. يواجه المتورطون اتهامات بخصوص هذه الأنشطة المارقة.",
+        "en": "Investigations regarding the death of a Japan Ground Self-Defense Force (GSDF) officer have uncovered a secret group called 'Soldiers,' led by a former member. The group consisted of approximately 50 members, mostly active personnel, and had been operating for about seven years. Reports indicate that the group conducted dangerous, brutal training sessions, sometimes within official military bases, including combat exercises in rugged mountain areas. Police and the Ministry of Defense are investigating the group following the fatal incident. Those involved are facing scrutiny for these unauthorized activities.",
+        "fr": "L'enquête sur le décès d'un officier des Forces japonaises d'autodéfense terrestre (GSDF) a mis en lumière l'existence d'un groupe secret nommé 'Soldiers', dirigé par un ancien membre. Ce groupe, composé d'une cinquantaine de personnes, principalement des militaires en activité, opérait depuis environ sept ans. Les témoignages font état d'entraînements dangereux et brutaux, menés parfois au sein même de bases militaires, incluant des exercices de combat en montagne. La police et le ministère de la Défense enquêtent désormais sur les activités de ce groupe suite à cet incident fatal."
+      }
+    },
+    {
+      "term": "donald trump cuban",
+      "countries": [
+        "CA"
+      ],
+      "category": "world",
+      "news": "https://globalnews.ca/news/12211243/us-strikes-cuba-canada-flights/",
+      "why": {
+        "ar": "شن الرئيس الأمريكي دونالد ترامب ضربات جوية ضد كوبا، مما أدى إلى تعليق بعض شركات الطيران لرحلاتها، بينما تدرس كندا خياراتها.",
+        "en": "U.S. President Donald Trump launched airstrikes against Cuba, prompting some airlines to halt flights, while Canada evaluates its options.",
+        "fr": "Le président américain Donald Trump a lancé des frappes aériennes contre Cuba, incitant certaines compagnies aériennes à suspendre leurs vols, alors que le Canada évalue ses options."
+      },
+      "summary": {
+        "ar": "نفذت الولايات المتحدة ضربات جوية محدودة استهدفت حوض بناء سفن بحري في هافانا بكوبا، في عملية وصفها الرئيس دونالد ترامب بأنها تهدف لحماية المصالح الأمريكية. أدت هذه الضربات إلى تعليق بعض شركات الطيران لرحلاتها عبر المجال الجوي الكوبي. من جهتها، أعلنت الحكومة الكندية أنها لا تنظم حالياً عمليات إجلاء رسمية للمواطنين الكنديين الموجودين في كوبا، نظراً لوفرة الرحلات التجارية المتاحة، لكنها حذرت من أن الوضع قد يتغير بسرعة. يراقب العالم التطورات العسكرية والسياسية الناتجة عن هذا التصعيد المفاجئ في العلاقات الأمريكية الكوبية.",
+        "en": "The United States conducted limited airstrikes targeting a naval shipyard in Havana, Cuba, in an operation President Donald Trump stated was necessary to protect American interests. The military action has caused some airlines to halt travel through Cuban airspace. Meanwhile, the Canadian government announced it is not currently organizing official evacuations for citizens in Cuba, citing available commercial flight options, but warned that availability could change quickly. The international community is closely monitoring the military and political developments stemming from this sudden escalation.",
+        "fr": "Les États-Unis ont mené des frappes aériennes limitées contre un chantier naval à La Havane, Cuba, une opération que le président Donald Trump a justifiée comme nécessaire pour protéger les intérêts américains. Ces actions militaires ont conduit certaines compagnies aériennes à suspendre leurs vols traversant l'espace aérien cubain. De son côté, le gouvernement canadien a indiqué qu'il n'organisait pas d'évacuations officielles pour ses ressortissants présents sur l'île, soulignant l'existence de vols commerciaux, tout en avertissant que la situation pouvait évoluer rapidement. La communauté internationale surveille de près les conséquences de cette escalade."
+      }
+    },
+    {
+      "term": "donald trump canada",
+      "countries": [
+        "CA"
+      ],
+      "category": "business",
+      "news": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911",
+      "why": {
+        "ar": "تدرس كندا اتخاذ إجراءات رداً على تهديدات الرئيس ترامب بفرض تعريفات جمركية جديدة على السيارات الكندية وقطع غيارها.",
+        "en": "Canada is considering measures in response to President Trump's threats to impose new tariffs on Canadian cars and auto parts.",
+        "fr": "Le Canada envisage des mesures en réponse aux menaces du président Trump d'imposer de nouvelles taxes sur les voitures et pièces automobiles canadiennes."
+      },
+      "summary": {
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب عن نيته زيادة التعريفات الجمركية على السيارات الكندية وقطع غيارها لتصل إلى 35%، في خطوة وصفتها الحكومة الكندية بأنها 'غير مفيدة'. من المتوقع أن تدخل هذه التعريفات حيز التنفيذ خلال أسابيع، مما يهدد قطاع الصناعة في كلا البلدين. وزير التجارة الكندي، دومينيك لوبلان، أكد أن كندا ستتخذ الإجراءات الضرورية لحماية عمالها وشركاتها في حال تطبيق هذه الزيادة. يخطط المسؤولون من البلدين لعقد اجتماعات عاجلة خلال عطلة نهاية الأسبوع في محاولة لتجنب حرب تجارية واسعة النطاق.",
+        "en": "U.S. President Donald Trump announced plans to raise tariffs on Canadian passenger vehicles and auto parts to 35%, a move described by Canadian officials as 'not helpful.' These tariffs are expected to take effect in the coming weeks, threatening the automotive industry in both nations. Canada's Trade Minister, Dominic LeBlanc, confirmed that the government would take necessary measures to protect workers and businesses if the hikes proceed. Officials from both countries are scheduled to meet over the weekend in an attempt to avert a broader trade war.",
+        "fr": "Le président américain Donald Trump a annoncé son intention d'augmenter les droits de douane sur les véhicules et pièces automobiles canadiens à 35 %, une décision jugée 'non constructive' par le gouvernement canadien. Ces taxes devraient entrer en vigueur dans les prochaines semaines, menaçant le secteur industriel des deux pays. Le ministre canadien du Commerce, Dominic LeBlanc, a affirmé que le Canada prendrait les mesures nécessaires pour protéger ses travailleurs et ses entreprises si cette augmentation était appliquée. Des responsables des deux pays doivent se rencontrer ce week-end pour tenter d'éviter une guerre commerciale."
+      }
+    },
+    {
+      "term": "pakistan cricket saim ayub",
+      "countries": [
+        "IN"
+      ],
+      "category": "sports",
+      "news": "https://www.cricinfo.com/story/saim-ayub-equals-rohit-sharma-and-registers-highest-pakistan-list-a-score-with-264-1570030",
+      "why": {
+        "ar": "سجل لاعب الكريكيت الباكستاني صايم أيوب 264 نقطة في مباراة واحدة، معادلاً ثالث أعلى نتيجة فردية في تاريخ القائمة 'أ'.",
+        "en": "Pakistani cricketer Saim Ayub scored 264 runs in a single match, equaling the third-highest individual score in List A cricket history.",
+        "fr": "Le joueur de cricket pakistanais Saim Ayub a marqué 264 points lors d'un seul match, égalant le troisième score individuel le plus élevé de l'histoire du cricket List A."
+      },
+      "summary": {
+        "ar": "حقق لاعب الكريكيت الباكستاني صايم أيوب إنجازاً تاريخياً بتسجيله 264 نقطة غير مهزوم (264*) في مباراة ضمن منافسات 'القائمة أ' (List A). هذا الأداء المذهل جعله يعادل الرقم المسجل باسم روهيت شارما كثالث أعلى نتيجة فردية في تاريخ اللعبة. احرز أيوب هذه النتيجة خلال 141 كرة فقط، مما عكس مهارة فائقة في التسديد والتحكم في إيقاع المباراة. أثار هذا الإنجاز ضجة كبيرة في عالم الكريكيت وأعاد التأكيد على موهبة أيوب كأحد أبرز اللاعبين الصاعدين في باكستان. انتشرت مقاطع الفيديو الخاصة بأدائه بشكل واسع بين محبي الرياضة.",
+        "en": "Pakistani cricketer Saim Ayub achieved a historic milestone by scoring an unbeaten 264 runs in a List A match. This remarkable performance saw him equal the record held by Rohit Sharma for the third-highest individual score in the history of List A cricket. Ayub reached this score in just 141 balls, demonstrating exceptional skill and command throughout his innings. The feat has sparked widespread excitement in the cricketing world, further establishing Ayub as one of Pakistan's most promising talents. Highlights of his innings have been widely shared among sports fans.",
+        "fr": "Le joueur de cricket pakistanais Saim Ayub a réalisé un exploit historique en marquant 264 points (non-out) lors d'un match de List A. Cette performance remarquable lui a permis d'égaler le record détenu par Rohit Sharma pour le troisième score individuel le plus élevé de l'histoire du cricket List A. Ayub a atteint ce total en seulement 141 balles, faisant preuve d'une technique et d'une maîtrise exceptionnelles. Cet exploit a suscité beaucoup d'enthousiasme, confirmant le statut d'Ayub comme l'un des talents les plus prometteurs du Pakistan."
+      }
+    },
+    {
+      "term": "iowa vs notre dame",
+      "countries": [
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.foxsports.com/stories/college-football/how-to-watch-iowa-vs-notre-dame-tv-channel-live-stream-time-jan-01-2027",
+      "why": {
+        "ar": "يواجه فريق أيوا هوكيز نظيره نوتردام في مباراة ربع نهائي تصفيات كرة القدم الجامعية في بطولة 'كوتون بول'.",
+        "en": "The Iowa Hawkeyes face the Notre Dame Fighting Irish in the College Football Playoff Quarterfinal at the Cotton Bowl.",
+        "fr": "Les Iowa Hawkeyes affrontent les Notre Dame Fighting Irish lors du quart de finale des éliminatoires de football universitaire au Cotton Bowl."
+      },
+      "summary": {
+        "ar": "يستعد فريق أيوا هوكيز (المصنف 11) لمواجهة قوية أمام نوتردام (المصنف 3) في ربع نهائي تصفيات كرة القدم الجامعية ضمن بطولة 'كوتون بول' في أرلينغتون. دخلت نوتردام البطولة بعد راحة في الجولة الأولى، بينما تأهلت أيوا بعد فوزها على تينيسي. يعتمد فريق أيوا على أداء قوي في الجري، حيث يتطلعون لمواجهة دفاع نوتردام الصلب الذي يُعد من بين الأفضل في التصدي للجري. تتوقع الجماهير مباراة تكتيكية حذرة نظراً لأهمية الفوز في التقدم نحو نصف النهائي. تقام المباراة على ملعب 'AT&T' وسط ترقب كبير من عشاق الرياضة الجامعية.",
+        "en": "The Iowa Hawkeyes (ranked 11th) are set to face the Notre Dame Fighting Irish (ranked 3rd) in the College Football Playoff Quarterfinal at the Cotton Bowl in Arlington. Notre Dame advanced with a first-round bye, while Iowa secured its spot with a victory over Tennessee. Iowa is relying on a strong run game, aiming to challenge Notre Dame's highly-rated defense. Fans are anticipating a tactical and intense matchup, as the winner will advance to the semifinals. The game will take place at AT&T Stadium and is a major event for college sports enthusiasts.",
+        "fr": "Les Iowa Hawkeyes (classés 11e) se préparent pour un choc face aux Notre Dame Fighting Irish (classés 3e) lors du quart de finale des éliminatoires de football universitaire au Cotton Bowl, à Arlington. Notre Dame s'est qualifié après un tour de repos, tandis qu'Iowa a battu Tennessee. Iowa mise sur un jeu au sol efficace pour tenter de percer la défense solide de Notre Dame. Les fans s'attendent à un match tactique et intense, le vainqueur se qualifiant pour les demi-finales. La rencontre, prévue au AT&T Stadium, suscite un vif intérêt parmi les amateurs de football universitaire."
       }
     }
   ]
