@@ -1,0 +1,94 @@
+{
+  "slug": "2027-01-01-plaud-data-breach-compromises-recordings-ai-transcripts",
+  "date": "2027-01-01",
+  "published": "2027-01-01T16:31:06.100Z",
+  "updated": "2027-01-01T16:31:06.100Z",
+  "title": "اختراق أمني يطال تسجيلات مستخدمي أجهزة \"بلود\" ونصوص الذكاء الاصطناعي",
+  "description": "أعلنت شركة \"بلود\" المتخصصة في تدوين الملاحظات عبر الذكاء الاصطناعي عن تعرضها لاختراق أمني أتاح لجهة غير موثوقة الوصول إلى تسجيلات صوتية ونصوص وملخصات لقطاع من عملائها عبر خوادم \"أمازون دبليو إس\". وأكدت الشركة احتواء…",
+  "tags": [
+    "أمن المعلومات",
+    "ذكاء اصطناعي",
+    "اختراق بيانات",
+    "بلود",
+    "تخزين سحابي"
+  ],
+  "category": "tech",
+  "body": "## خلفية الحادث الأمني والتوقيت الزمني للإعلان\n\nفي تطور أمني بارز مع مطلع عام 2027، كشفت شركة \"بلود\" (Plaud)، المنتجة لأجهزة تدوين الملاحظات عبر الذكاء الاصطناعي، عن تعرضها لحادث أمني استهدف قطاعاً محدوداً من مساحات تخزينها السحابي لدى شركة \"أمازون ويب سيرفيسز\" (AWS). بحسب تقرير **9to5Google**، بدأت القصة عندما رصدت الشركة نشاطاً غير مبرر ومشبوه في 15 ديسمبر 2026، مما أطلق طوارئ وتحقيقات داخلية واسعة النطاق.\n\nوفي السياق ذاته، أوضحت **9to5Mac** أن الشركة قامت على الفور بإيقاف الدخول غير المصرح به، وأبلغت الجهات الأمنية المختصة، واستعانت بخبراء مستقلين في مجال الأمن السيبراني للتحقيق في الحادث وتأمين البنية التحتية. ولم تتبين الشركة تفاصيل الملفات المتأثرة بدقة حتى تاريخ 31 ديسمبر 2026، حين أكدت رسمياً أن جهة غير مصرح لها تمكنت من الاطلاع على بعض التسجيلات والنصوص وملخصات الذكاء الاصطناعي الخاصة بمجموعة فرعية من عملائها.\n\n## طبيعة البيانات المعرضة للخطر وموقف الشركة\n\nتعتمد أجهزة \"بلود\"، مثل مسجلات الصوت وملحقاتها، على تخزين الملفات الصوتية سحابياً وتحويلها عبر نماذج الذكاء الاصطناعي إلى نصوص وملخصات مفصلة تستخدم في الاجتماعات المهنية والمقابلات الطبية والقانونية الحساسة. ووفقاً لـ **Tbreak**، أكدت الشركة أن أنواع المحتوى الذي تم الوصول إليه تختلف بين مستخدم وآخر، مشددة على عدم وجود أي أدلة حتى الآن تشير إلى إساءة استخدام هذه البيانات المسربة.\n\nمن جهتها، أشارت **CNA** إلى أن المقر الإقليمي لشركة \"بلود\" في آسيا والمحيط الهادئ يقع في سنغافورة، وأن العمليات العالمية للشركة لم تتعطل بينما تظل الأجهزة الفعلية آمنة ومحمية. ومع ذلك، لم تقدم الشركة أرقاماً واضحة لعدد المتضررين أو حجم البيانات المسربة في مناطق محددة مثل الخليج أو جنوب شرق آسيا.\n\n## ردود الفعل ومخاوف المستخدمين والصناعة\n\nأثار الحادث موجة من القلق في قطاع التقنية، خصوصاً مع تزامن الاختراق مع موجة هجمات أمنية أخرى طالت عدة شركات في مطلع عام 2027. وحسبما ذكرت **iTWire**، فإن صحفيين ومحترفين استخدموا الأجهزة لتسجيل مؤتمرات ومقابلات حساسة وجدوا أنفسهم أمام واقع مقلق يتمثل في احتمالية تسريب محادثاتهم، بغض النظر عن مدى سرية تلك النقاشات.\n\nفي المقابل، اتبعت \"بلود\" سياسة إبلاغ المستخدمين عبر دفعات متتالية من البريد الإلكتروني، مؤكدة أن الحسابات التي لم تتأثر لا تتطلب أي إجراء إضافي. ولتهدئة غضب العملاء المتضررين، قررت الشركة منحهم فترة إضافية مجانية مدتها 90 يوماً على اشتراكاتهم الحالية، سواء بترقية المستخدمين المبتدئين أو تمديد خطط الاحتراف والفرق.\n\n## الآفاق المستقبلية والإجراءات الواجب اتخاذها\n\nفي ظل استمرار الغموض المحيط ببعض الجوانب التقنية، ذكرت **ITdaily** أن الأوروبيين قد يتأثرون بتنظيم حماية البيانات العامة (GDPR) الذي يفرض شروطاً صارمة بخصوص الإبلاغ عن الاختراقات خلال 72 ساعة، بينما تواصل الشركة بالتعاون مع الخبراء المستقلين تطوير أداة آمنة داخل التطبيق تتيح لكل عميل معرفة ما إذا كانت ملفاته الشخصية قد تعرضت للاختراق أم لا.\n\nتُنصح الشركات والأفراد ممن يستخدمون أجهزة \"بلود\" في مجالات حساسة بمراجعة سياسات الأمان الخاصة بهم، وتوخي الحذر الشديد تجاه الرسائل الإلكترونية الاحتيالية التي قد تنتحل صفة الشركة لسرقة بيانات الاعتماد، والانتظار لحين توفير التحديثات الرسمية داخل التطبيق لمعرفة الملفات المتأثرة بدقة.",
+  "sources": [
+    {
+      "title": "Plaud says data breach compromised user recordings and AI transcripts",
+      "url": "https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/",
+      "publisher": "9to5Google",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+      "publisher": "9to5Mac",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Plaud Confirms Cloud Breach: What Was Accessed and How to Check Your Workspace",
+      "url": "https://tbreak.com/plaud-cloud-data-breach-recordings-transcripts/",
+      "publisher": "Tbreak",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "AI note-taking firm Plaud hit by cybersecurity incident; user data including recordings and transcripts accessed",
+      "url": "https://www.channelnewsasia.com/singapore/plaud-ai-start-up-cybersecurity-incident-6745676",
+      "publisher": "CNA",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Pyjamas, pills and private meetings: the Peter Alexander, Chemist Warehouse and Plaud hacks carry Australia's breach…",
+      "url": "https://itwire.com/business-it-news/security/pyjamas-pills-and-private-meetings-the-peter-alexander-chemist-warehouse-and-plaud-hacks-carry-australias-breach-wave-into-2027",
+      "publisher": "iTWire",
+      "date": "2027-01-01"
+    },
+    {
+      "title": "Un hacker accède aux enregistrements et transcriptions de clients de Plaud",
+      "url": "https://itdaily.fr/blogs/securite/fuite-donnees-plaud-enregistrements-transcriptions/",
+      "publisher": "ITdaily",
+      "date": "2027-01-01"
+    }
+  ],
+  "ai": true,
+  "engine": "gemini:gemini-3.5-flash-lite",
+  "topic": "Plaud reports data breach compromising user audio recordings and AI transcripts",
+  "photo_checked": "2027-01-01T16:31:13.366Z",
+  "photos": [
+    {
+      "file": "assets/photos/3921744f737341.webp",
+      "wide": "assets/photos/3921744f737341-waf8a.webp",
+      "name": {
+        "ar": "جهاز تسجيل الصوت الذكي \"بلود نوت برو\" (Plaud Note Pro)",
+        "en": "A Plaud Note Pro voice recorder",
+        "fr": "Un enregistreur vocal Plaud Note Pro"
+      },
+      "title": "source:3921744f737341",
+      "author": "Tbreak",
+      "publisher": "Tbreak",
+      "license": "© Tbreak",
+      "license_url": "https://tbreak.com/plaud-cloud-data-breach-recordings-transcripts/",
+      "source": "https://tbreak.com/plaud-cloud-data-breach-recordings-transcripts/",
+      "source_image_url": "https://i0.wp.com/tbreak.com/wp-content/uploads/2027/01/plaud-note-pro-uae-press-file-photo.jpg?fit=1200%2C800&ssl=1",
+      "source_caption": "A silver Plaud Note Pro voice recorder resting on a red display surface.",
+      "dhash": "02d1d0e8c988e9c0",
+      "source_photo": true,
+      "needs_permission": true,
+      "verified_by": "vision+source",
+      "kind": "subject",
+      "confirmed": "2027-01-01"
+    }
+  ],
+  "image": "assets/photos/3921744f737341-waf8a.webp",
+  "kind": "story",
+  "summary": "أعلنت شركة \"بلود\" المتخصصة في تدوين الملاحظات عبر الذكاء الاصطناعي عن تعرضها لاختراق أمني أتاح لجهة غير موثوقة الوصول إلى تسجيلات صوتية ونصوص وملخصات لقطاع من عملائها عبر خوادم \"أمازون دبليو إس\". وأكدت الشركة احتواء الثغرة بالتعاون مع خبراء أمنيين، بينما باشرت بإرسال إشعارات للمتضررين وسط تساؤلات حول طبيعة الملفات المسربة.",
+  "key_points": [
+    "اكتشاف نشاط غير موثوق في قسم من تخزين سحابي تابع لشركة أمازون في 15 ديسمبر 2026 وتأكيد التأثر في 31 ديسمبر.",
+    "وصول المخترقين إلى تسجيلات صوتية، ونصوص محادثات، وملخصات ذكاء اصطناعي تخص مجموعة فرعية من المساحات العاملة.",
+    "توفير تعويض للمتضررين يتمثل في 90 يوماً من العضوية المجانية دون تقديم تعويضات نقدية حتى الآن.",
+    "غياب الأرقام الرسمية الدقيقة حول إجمالي عدد المستخدمين المتضررين أو جنسياتهم الإقليمية."
+  ],
+  "verified": 6
+}
