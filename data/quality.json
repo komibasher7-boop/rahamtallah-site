@@ -842,13 +842,6 @@
       "words": 513,
       "publishers": 5
     },
-    "trends/arthur-sales-c8b7/": {
-      "at": "2027-01-01",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 629,
-      "publishers": 7
-    },
     "trends/uae-new-year-rain-0ec4/": {
       "at": "2027-01-01",
       "by": "auto-gate",
@@ -994,6 +987,7 @@
     "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": "weak-pending-prune:noindex-unapproved",
     "articles/undefined/": "auto-gate: not-complete, short, few-publishers, no-structure, unattributed, missing:en, missing:fr, bad-title, short-description, missing-source-urls, few-key-points, stale-news, no-verified-photo",
     "trends/icici-bank-holidays-2027-d6e8/": "weak-pending-prune:noindex-unapproved",
-    "trends/avengers-doomsday-movie-fb43/": "weak-pending-prune:duplicate-article:articles/2026-12-21-avengers-doomsday-box-office-record/"
+    "trends/avengers-doomsday-movie-fb43/": "weak-pending-prune:duplicate-article:articles/2026-12-21-avengers-doomsday-box-office-record/",
+    "trends/arthur-sales-c8b7/": "weak-pending-prune:duplicate:articles/2027-01-01-brazilian-striker-arthur-sales-dies-at-24/"
   }
 }
