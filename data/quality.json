@@ -715,9 +715,17 @@
       "score": 100,
       "words": 862,
       "publishers": 7
+    },
+    "articles/2027-01-01-zoho-data-breach-social-engineering-fraud-alert-2027/": {
+      "at": "2027-01-01",
+      "by": "auto-gate",
+      "score": 100,
+      "words": 752,
+      "publishers": 5
     }
   },
   "held": {
-    "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": "weak-pending-prune:noindex-unapproved"
+    "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": "weak-pending-prune:noindex-unapproved",
+    "articles/undefined/": "auto-gate: not-complete, short, few-publishers, no-structure, unattributed, missing:en, missing:fr, bad-title, short-description, missing-source-urls, few-key-points, stale-news, no-verified-photo"
   }
 }
