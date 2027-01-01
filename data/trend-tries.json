@@ -1,68 +1,4 @@
 {
-  "cupid share news": {
-    "at": "2027-01-01T04:34:37.527Z",
-    "reason": "figures found in no source (18)"
-  },
-  "chemist warehouse": {
-    "at": "2027-01-01T04:34:43.634Z",
-    "reason": "only 0 publishers could be read"
-  },
-  "joe flacco": {
-    "at": "2027-01-01T04:40:42.767Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "silvester tote": {
-    "at": "2027-01-01T04:40:47.072Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "kandilli": {
-    "at": "2027-01-01T04:43:54.742Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "బ గ ర": {
-    "at": "2027-01-01T04:53:24.495Z",
-    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
-  },
-  "자영업": {
-    "at": "2027-01-01T04:53:27.898Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "terdakwa": {
-    "at": "2027-01-01T05:05:34.993Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "ricky martin": {
-    "at": "2027-01-01T05:08:04.240Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "dubai 2027 new year fireworks": {
-    "at": "2027-01-01T05:09:26.933Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "ataque cuba donald trump": {
-    "at": "2027-01-01T05:13:28.983Z",
-    "reason": "rejected by permanent quality gate (duplicate:donald-trump-cuba-c40c)"
-  },
-  "countdown new year": {
-    "at": "2027-01-01T05:21:10.146Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "taylor swift": {
-    "at": "2027-01-01T05:25:23.732Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "akıllı sayaç": {
-    "at": "2027-01-01T06:27:09.225Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "engelli araç yeni düzenleme resmi gazete": {
-    "at": "2027-01-01T06:35:36.040Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "penerbangan": {
-    "at": "2027-01-01T07:05:41.679Z",
-    "reason": "not published (no-verified-photo)"
-  },
   "النيجر": {
     "at": "2027-01-01T08:07:39.291Z",
     "reason": "figures found in no source (24)"
@@ -218,5 +154,9 @@
   "vinícius júnior": {
     "at": "2027-01-01T10:31:08.532Z",
     "reason": "only 2 publishers could be read"
+  },
+  "biathlon": {
+    "at": "2027-01-01T13:31:39.315Z",
+    "reason": "article too short (427 words, needs 500), the sources hold too few facts"
   }
 }
