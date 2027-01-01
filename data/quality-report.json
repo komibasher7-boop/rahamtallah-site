@@ -1,17 +1,27 @@
 {
-  "at": "2027-01-01T01:44:52.593Z",
+  "at": "2027-01-01T07:10:55.354Z",
   "articles": {
-    "strong": 102,
+    "strong": 104,
     "improvable": 0,
     "weak": 0
   },
   "trends": {
-    "strong": 34,
+    "strong": 46,
     "improvable": 0,
     "weak": 0
   },
-  "open": 136,
+  "open": 150,
   "stories": [
+    {
+      "id": "articles/2027-01-01-anthropic-security-pivot-2027/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-warriors-retire-draymond-green-jersey-after-davis-trade/",
+      "class": "strong",
+      "open": true
+    },
     {
       "id": "articles/2026-12-31-virginia-state-of-emergency-cyberattacks/",
       "class": "strong",
@@ -553,6 +563,21 @@
       "open": true
     },
     {
+      "id": "trends/dolly-parton-cb58/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/donald-trump-cuba-c40c/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/emily-blunt-2514/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/emirates-ba24/",
       "class": "strong",
       "open": true
@@ -564,6 +589,16 @@
     },
     {
       "id": "trends/florence-pugh-7762/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/gage-larvadain-edff/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/galata-koprusu-67dd/",
       "class": "strong",
       "open": true
     },
@@ -583,7 +618,27 @@
       "open": true
     },
     {
+      "id": "trends/incidenti-capodanno-bbf5/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/ivan-toney-444e/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/james-van-der-beek-83a0/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/joe-burrow-c251/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/justice-hill-e6e5/",
       "class": "strong",
       "open": true
     },
@@ -623,6 +678,11 @@
       "open": true
     },
     {
+      "id": "trends/phoenix-suns-98fb/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/plan-cadastral-piratage-24b1/",
       "class": "strong",
       "open": true
@@ -644,6 +704,11 @@
     },
     {
       "id": "trends/the-traitors-c889/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/tom-holland-e10b/",
       "class": "strong",
       "open": true
     },
@@ -679,6 +744,11 @@
     },
     {
       "id": "trends/uidai-email-update-3ef5/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/vancouver-canucks-6de0/",
       "class": "strong",
       "open": true
     },

@@ -19355,5 +19355,30 @@
     "reasons": [
       "stale-section-redirect"
     ]
+  },
+  "articles/2027-01-01-fcc-approves-starcloud-88000-orbital-ai-satellites/": {
+    "at": "2027-01-01",
+    "kind": "article",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "missing:fr",
+      "noindex-unapproved"
+    ]
+  },
+  "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": {
+    "at": "2027-01-01",
+    "kind": "article",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "noindex-unapproved"
+    ]
   }
 }
