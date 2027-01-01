@@ -400,6 +400,55 @@
           "reason": "source-copy:0.05, no-verified-photo"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T16:33:59.886Z",
+      "published": 2,
+      "tries": [
+        {
+          "topic": "Beijing vows retaliation as new US restrictions on Chinese automobile imports and sales take effect",
+          "status": "refused",
+          "reason": "missing:en"
+        },
+        {
+          "topic": "Plaud reports data breach compromising user audio recordings and AI transcripts",
+          "status": "published"
+        },
+        {
+          "topic": "SpaceX deploys Grok 5 in beta for advanced software engineering and coding tasks",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Sudan's cabinet approves the national budget for 2027 targeting an 8.4 percent growth rate and inflation reduction",
+          "status": "refused",
+          "reason": "source-copy:0.02, no-verified-photo"
+        },
+        {
+          "topic": "Darts star Michael Smith defeats legendary Gary Anderson to book a semifinal spot at the World Championship",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "US federal authorities grant second official approval for an orbital AI data center",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Sudan and Egypt broadcast a joint television special celebrating national independence day",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "South Korea reports advanced semiconductor chips account for over 52 percent of December export value",
+          "status": "published"
+        },
+        {
+          "topic": "NASA receives formal request to outline a comprehensive roadmap for a sustained lunar base by 2032",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        }
+      ]
     }
   ]
 }
