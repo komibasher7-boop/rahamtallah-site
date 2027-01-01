@@ -258,6 +258,56 @@
           "reason": "only 0 publishers could be read"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T10:03:14.678Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "The U.S. government has granted its second official approval for an orbital artificial intelligence data center to be deployed in space.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Global security agencies are warning that the transition to post-quantum cryptography standards has accelerated, marking a major shift in digital security proto",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "The UK has officially enacted a lifelong ban on the sale of cigarettes and tobacco products to anyone born after a certain date, effectively creating a smoke-fr",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "The Sudanese government has officially approved the 2027 national budget, targeting an 8.4% economic growth rate and a reduction of inflation to 40%, amid ongoi",
+          "status": "refused",
+          "reason": "missing:en, source-copy:0.07"
+        },
+        {
+          "topic": "The Cincinnati Bengals defeated the Baltimore Ravens in an overtime thriller, securing their place in the NFL playoffs after a three-year absence.",
+          "status": "published"
+        },
+        {
+          "topic": "A new startup, 'River', has released a high-performance AI model containing 2.66 trillion parameters, developed by a team of only four people in two months.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Washington has issued a license to 'Star Cloud' to deploy up to 88,000 satellites dedicated to space-based cloud computing.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "The US administration has moved to implement a ban on online prediction markets that allow betting on military strikes or the death of political figures.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Global researchers have reported that modern AI models are beginning to generate complex mathematical proofs that even human experts find difficult to verify or",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        }
+      ]
     }
   ]
 }
