@@ -25,7 +25,7 @@
     if (t === 'light' || t === 'dark' || t === 'system') {
       d.setAttribute('data-theme', t);
       if (t !== 'system') {
-        var col = t === 'dark' ? '#080c14' : '#f5f7fa';
+        var col = t === 'dark' ? '#000000' : '#ffffff';
         var metas = document.querySelectorAll('meta[name="theme-color"]');
         for (var i = 0; i < metas.length; i++) metas[i].setAttribute('content', col);
       }

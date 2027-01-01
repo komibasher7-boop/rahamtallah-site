@@ -153,7 +153,6 @@ const S = {
   notFound: ['هذه الصفحة غير موجودة أو نُقلت.', 'This page doesn’t exist or has moved.', 'Cette page n’existe pas ou a été déplacée.'],
   backHome: ['العودة إلى الرئيسية', 'Back to home', 'Retour à l’accueil'],
   related: ['أخبار أخرى', 'More news', 'Autres actualités'],
-  adPrivacy: ['خيارات الإعلانات', 'Ad choices', 'Choix publicitaires'],
   theme: ['المظهر', 'Theme', 'Thème'],
   themeSys: ['تلقائي', 'Auto', 'Auto'], themeLight: ['فاتح', 'Light', 'Clair'], themeDark: ['داكن', 'Dark', 'Sombre'],
   lang: ['اللغة', 'Language', 'Langue'],
@@ -204,7 +203,8 @@ const S = {
   moreOn: ['المزيد عن', 'More about', 'En savoir plus sur'],
   topicSub: ['كل ما نشرناه عن', 'Everything we published about', 'Tous nos articles sur'],
   topics: ['شخصيات في الأخبار', 'People in the news', 'Personnalités à la une'],
-  cookieSettings: ['إعدادات ملفات تعريف الارتباط', 'Cookie settings', 'Paramètres des cookies'],
+  cookieSettings: ['إعدادات الخصوصية والإعلانات', 'Privacy and ad settings', 'Confidentialité et publicités'],
+  bigReads: ['قصص كبرى', 'Big stories', 'Grands récits'],
   rateTitle: ['ما رأيك في هذا المقال؟', 'What did you think of this article?', 'Qu’avez-vous pensé de cet article ?'],
   rateThanks: ['شكراً لتقييمك!', 'Thanks for your rating!', 'Merci pour votre note !'],
   ratings: ['تقييم', 'ratings', 'notes'],
@@ -212,8 +212,6 @@ const S = {
   ours: ['من تحريرنا', 'Our story', 'Notre article'],
   readAlso: ['اقرأ أيضاً', 'Read also', 'À lire aussi'],
   older: ['الأقدم', 'Older', 'Plus ancien'], newer: ['الأحدث', 'Newer', 'Plus récent'], pageN: ['صفحة', 'Page', 'Page'],
-  method: ["كُتب هذا المقال بمساعدة أدوات الذكاء الاصطناعي بعد مقارنة المصادر المذكورة أعلاه.", "This article was drafted with AI tools after comparing the sources listed above.", "Cet article a été préparé avec des outils d’IA après comparaison des sources ci-dessus."],
-  fixIt: ["أبلغ عن خطأ", "Report a mistake", "Signaler une erreur"],
   noComments: ['لا تعليقات بعد. كن أول من يعلّق.', 'No comments yet. Be the first.', 'Pas encore de commentaire. Soyez le premier.'],
   yourName: ['اسمك', 'Your name', 'Votre nom'],
   yourComment: ['اكتب تعليقك…', 'Write your comment…', 'Écrivez votre commentaire…'],
@@ -315,7 +313,7 @@ function small(rel, w = 640) {
 }
 const setOf = (rel) => { const l = [320, 640, 800].map((w) => [small(rel, w), w]).filter(([f]) => f); return l.length ? [...l.map(([f, w]) => `${ua(f)} ${w}w`), `${ua(rel)} ${(webpSize(path.join(ROOT, rel)) || [1280])[0]}w`].join(', ') : ''; };
 const srcset = (rel, sizes) => { const l = setOf(rel); return l ? ` srcset="${l}" sizes="${sizes}"` : ''; };
-const SIZES = { lead: '(min-width:1000px) 760px, 100vw', mini: '132px', wide: '(min-width:760px) 640px, 100vw', '': '(min-width:760px) 380px, 100vw', post: '(min-width:840px) 780px, 100vw' };
+const SIZES = { lead: '(min-width:1100px) 620px, (min-width:760px) 92vw, 100vw', mini: '132px', wide: '(min-width:760px) 640px, 100vw', mag: '(min-width:1000px) 420px, (min-width:640px) 48vw, 100vw', magxl: '(min-width:1000px) 720px, 100vw', feat: '(min-width:1000px) 280px, (min-width:640px) 44vw, 100vw', '': '(min-width:760px) 380px, 100vw', post: '(min-width:840px) 780px, 100vw' };
 /** The first picture starts loading with the page: exactly the size this screen will show (never two downloads). */
 const preloadImg = (rel, sizes) => { const l = setOf(rel); return `<link rel="preload" as="image" href="${ua(rel)}"${l ? ` imagesrcset="${l}" imagesizes="${sizes}"` : ''} fetchpriority="high">`; };
 const credit = (p) => { const lu = licenseUrlOf(p); return `${p.archive ? `<b>${T('archPhoto')}</b> · ` : ''}${esc(PL(p.name))}${p.team ? ` (${esc(PL(p.team))})` : ''}${p.year ? `، ${T('archive')} ${p.year}`.replace('،', L === 'ar' ? '،' : ',') : ''} — <a href="${esc(p.source)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(p.author)}</a> / ${lu ? `<a href="${esc(lu)}" target="_blank" rel="noopener nofollow license">${esc(p.license)}</a>` : esc(p.license)}`; };
@@ -399,7 +397,9 @@ const I = {
 
 // ---------- pieces ----------
 // the logo is the R; the rest of the name follows it, letter by letter
-const brand = (cls = '', size = 34, lazy = false) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><img class="spin" src="${ua('assets/logo.svg')}" width="${size}" height="${size}" alt=""${lazy ? ' loading="lazy"' : ''}><span class="wm" aria-hidden="true">ahamtallah</span></a>`;
+// drawn in the page with the theme's own colours (--l1 … --l4 in style.css): the light and the dark version never flash or load twice
+const LOGO = `<svg width="0" height="0" class="defs" aria-hidden="true"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--l1)"/><stop offset="1" stop-color="var(--l2)"/></linearGradient></defs><symbol id="rl" viewBox="0 0 64 64"><rect x="1" y="1" width="62" height="62" rx="18" fill="url(#rg)" stroke="var(--l4)" stroke-width="1.5"/><path d="M1 24 30 1h15a18 18 0 0 1 18 18v3L16 63h3A18 18 0 0 1 1 45z" fill="var(--l4)" opacity=".28"/><g fill="var(--l3)"><rect x="13" y="30" width="7" height="21" rx="3.5" opacity=".55"/><rect x="23.5" y="20" width="7" height="31" rx="3.5" opacity=".82"/><path d="M34 51V13h9.5c6 0 9.5 3.4 9.5 8.6 0 3.9-2.1 6.7-5.5 7.8L54 51h-7l-5.6-20.4H41V51h-7zm7-26h2c2 0 3-1.1 3-3s-1-3-3-3h-2v6z"/></g><circle cx="16.5" cy="22" r="3.5" fill="#14b8a6"/></symbol></svg>`;
+const brand = (cls = '', size = 34) => `<a class="brand${cls ? ' ' + cls : ''}" href="${u()}" aria-label="${esc(cfg.name)}" translate="no" dir="ltr"><svg class="logo spin" width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><use href="#rl"/></svg><span class="wm" aria-hidden="true">ahamtallah</span></a>`;
 const NAV = [['', 'home'], ['news/', 'news'], ['trends/', 'trends'], ['sudan/', 'sudan'], ['sports/', 'sports'], ...(apps.length ? [['apps/', 'apps']] : [])];
 const AD_FMT = {
   article: 'style="display:block;text-align:center" data-ad-layout="in-article" data-ad-format="fluid"',
@@ -429,9 +429,9 @@ const updatedNote = (pub, mod) => (new Date(mod) - new Date(pub) > 3600e3 ? `<sp
 const tile = ({ href, pic, title, text = '', cat, at: when, atr = '', size = '', extra = '' }) => `<article class="card ${size}${pic ? '' : ' nopic'}${extra ? ` ${extra}` : ''}" data-cat="${esc(cat || 'tech')}" style="--h:${catOf(cat)[3]}"><a href="${href}">${pic ? `<div class="card-img">${pic}${size !== 'mini' ? `<span class="chip sm">${catT(cat)}</span>` : ''}</div>` : ''}<div class="card-b"><h3${atr}>${esc(title)}</h3>${size === 'mini' || !text ? '' : `<p${atr}>${esc(text)}</p>`}<div class="meta"><b>${catT(cat)}</b>${time(when)}</div></div></a></article>`;
 const card = (a, size = '') => {
   const x = loc(a);
-  return tile({ href: u(`articles/${a.slug}/`), pic: a.image ? img(a, x.title, { eager: size === 'lead', size }) : '', title: x.title, text: clip(summaryOf(x), size === 'lead' ? 240 : 130), cat: a.category || 'tech', at: pubOf(a), atr: at(x), size });
+  return tile({ href: u(`articles/${a.slug}/`), pic: a.image && size !== 'txt' ? img(a, x.title, { eager: size === 'lead', size }) : '', title: x.title, text: clip(summaryOf(x), size === 'lead' ? 240 : 130), cat: a.category || 'tech', at: pubOf(a), atr: at(x), size });
 };
-const taCard = (ta, size = '') => { const x = ta.title?.[L] && ta.body?.[L] ? L : 'ar'; return tile({ href: u(`trends/${ta.slug}/`), pic: ta.image ? img(ta, ta.title[x], { eager: size === 'wide', size }) : '', title: ta.title[x], text: clip(ta.description?.[x] || PL(ta.why), size === 'wide' ? 220 : 130), cat: ta.category, at: ta.date, atr: x === L ? '' : ' lang="ar" dir="rtl" data-at', size, extra: 'trend-item' }); };
+const taCard = (ta, size = '') => { const x = ta.title?.[L] && ta.body?.[L] ? L : 'ar'; return tile({ href: u(`trends/${ta.slug}/`), pic: ta.image && size !== 'txt' ? img(ta, ta.title[x], { eager: size === 'wide', size }) : '', title: ta.title[x], text: clip(ta.description?.[x] || PL(ta.why), size === 'wide' ? 220 : 130), cat: ta.category, at: ta.date, atr: x === L ? '' : ' lang="ar" dir="rtl" data-at', size, extra: 'trend-item' }); };
 const flags = (t) => (t.countries || []).map((c) => `<span class="flag" title="${countryT(c)}">${FLAG[c] || c}</span>`).join('');
 const trendCard = (t, i, full = false) => {
   const raw = trendArt.get(String(t.term).toLowerCase());
@@ -453,10 +453,13 @@ function tickerBar() {
   const row = tops.map((x) => `<a href="${x.href}" style="--h:${catOf(x.c)[3]}"><b class="tk-dot" aria-hidden="true"></b><span>${esc(clip(x.t, 92))}</span></a>`).join('<i class="tk-sep" aria-hidden="true"></i>');
   return `<div class="ticker-wrap"><div class="wrap"><div class="ticker" role="region" aria-label="${T('now')}"><a class="ticker-l" href="${u('news/')}"><span class="tk-live" aria-hidden="true"></span>${T('now')}</a><div class="ticker-track"><div class="ticker-move">${row}<i class="tk-sep" aria-hidden="true"></i><span class="tk-dup" aria-hidden="true">${row}</span><i class="tk-sep" aria-hidden="true"></i></div></div></div></div></div>`;
 }
+/** Sudan and sports have their own section: /news/sudan/ and /news/sports/ were the same page twice. */
+const OWN = new Set(['sudan', 'sports']);
+const catPath = (c) => (OWN.has(c) ? `${c}/` : `news/${c}/`);
 const catChips = (list, { links = false, cur = '' } = {}) => {
   const cats = [...new Set(list.map((a) => a.category || 'tech'))];
   if (cats.length < 2) return '';
-  return `<div class="chips" role="toolbar"${links ? '' : ' data-catfilter'}>${links ? '' : `<button aria-pressed="true" data-c="">${T('allCats')}</button>`}${cats.map((c) => links ? `<a href="${u(`news/${c}/`)}" style="--h:${catOf(c)[3]}"${c === cur ? ' aria-current="page"' : ''}>${catT(c)}</a>` : `<button aria-pressed="false" data-c="${c}" style="--h:${catOf(c)[3]}">${catT(c)}</button>`).join('')}</div>`;
+  return `<div class="chips" role="toolbar"${links ? '' : ' data-catfilter'}>${links ? '' : `<button aria-pressed="true" data-c="">${T('allCats')}</button>`}${cats.map((c) => links ? `<a href="${u(catPath(c))}" style="--h:${catOf(c)[3]}"${c === cur ? ' aria-current="page"' : ''}>${catT(c)}</a>` : `<button aria-pressed="false" data-c="${c}" style="--h:${catOf(c)[3]}">${catT(c)}</button>`).join('')}</div>`;
 };
 function appIcon(a, size = 64) {
   if (a.icon) return `<img class="ic" src="${ua(a.icon)}" width="${size}" height="${size}" alt="" loading="lazy">`;
@@ -531,7 +534,7 @@ ${L === 'ar' ? `<link rel="preload" href="${ua('assets/fonts/Cairo-arabic.woff2'
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS.client)}" crossorigin="anonymous" data-adsense></script>` : ''}
 <script type="speculationrules">{"prefetch":[{"where":{"and":[{"href_matches":"${BASE}*"},{"not":{"href_matches":"${BASE}*.json"}},{"not":{"href_matches":"${BASE}*search*"}}]},"eagerness":"moderate"}]}</script>
 ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}">`).join('')}${cfg.bingVerification ? `<meta name="msvalidate.01" content="${esc(cfg.bingVerification)}">` : ''}${ADS ? `<meta name="google-adsense-account" content="${esc(ADS.client)}">` : ''}
-<meta name="theme-color" content="#080c14" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f5f7fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
 <link rel="icon" href="${ua('assets/logo.svg')}" type="image/svg+xml">
 <link rel="icon" href="${ua('assets/icon-192.png')}" type="image/png" sizes="192x192">
@@ -542,14 +545,14 @@ ${VERIFY_G.map((v) => `<meta name="google-site-verification" content="${esc(v)}"
 ${[].concat(jsonld).filter(Boolean).map((j) => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head>
 <body class="${cls}" data-base="${BASE}" data-pfx="${PFX[L]}"${cfg.domain ? ` data-host="${esc(cfg.domain)}"` : ''}${ADS?.client && ads ? ` data-ads="${esc(ADS.client)}"` : ''}${COMMUNITY ? ` data-cu="${esc(COMMUNITY.url)}" data-ck="${esc(COMMUNITY.anonKey)}"` : ''}>
-<a class="skip" href="#main">${T('home')}</a>
+${LOGO}<a class="skip" href="#main">${T('home')}</a>
 <header class="bar"><div class="bar-in">
   ${brand()}
   <nav class="nav" aria-label="${T('menu')}">${NAV.map(([h, k]) => `<a href="${u(h)}"${active === k ? ' aria-current="page"' : ''}>${T(k)}</a>`).join('')}</nav>
   <div class="tools">
     <a class="tool bar-search" href="${u('search/')}" rel="nofollow" aria-label="${T('search')}"${active === 'search' ? ' aria-current="page"' : ''}>${I.search}</a>
     <button class="tool lang-btn" popovertarget="langSheet" aria-label="${T('lang')}">${I.globe}<span class="lang-cur" translate="no">${L === 'ar' ? 'ع' : L.toUpperCase()}</span></button>
-    <button class="tool theme-btn" id="themeBtn" aria-label="${T('theme')}">${I.sys}${I.light}${I.dark}</button>
+    <button class="tool theme-btn" id="themeBtn" aria-label="${T('theme')}">${I.light}${I.dark}</button>
   </div>
 </div></header>
 ${p.endsWith('.html') ? '' : tickerBar()}
@@ -559,12 +562,12 @@ ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
 </main>
 <footer class="foot"><div class="wrap foot-in">
   <div class="foot-brand">
-    ${brand('foot-logo', 44, true)}
+    ${brand('foot-logo', 44)}
     <p>${TL(cfg.tagline)}</p>
     ${contactBtns()}
   </div>
   <nav class="foot-nav" aria-label="${T('sections')}"><h3>${T('sections')}</h3>${NAV.map(([h, k]) => `<a href="${u(h)}">${T(k)}</a>`).join('')}<a href="${u('archive/')}">${T('archives')}</a></nav>
-  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a>${ADS ? `<a href="#" id="adChoices">${T('adPrivacy')}</a>` : ''}</nav>
+  <nav class="foot-nav" aria-label="${T('site')}"><h3>${T('site')}</h3>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<button type="button" class="foot-btn" data-cookie-open>${T('cookieSettings')}</button></nav>
   <p class="foot-meta">© ${new Date().getUTCFullYear()} ${esc(cfg.name)} · ${T('updated')} ${time(BUILD)}</p>
 </div></footer>
 <div class="drawer" id="drawer" popover>
@@ -575,7 +578,7 @@ ${ads ? body : body.replace(/<aside class="ad [\s\S]*?<\/aside>/g, '')}
   <section class="drawer-sec" id="savedSec" hidden><h3>${T('savedList')}</h3><ul class="saved-list" id="savedList"></ul></section>
   <section class="drawer-sec"><h3>${T('siteLangs')}</h3>${coreLinks}<button class="pillbtn ghost wide" popovertarget="langSheet">${I.globe}<span>${T('moreLangs')}</span></button></section>
   <section class="drawer-sec"><h3>${T('theme')}</h3>${theme}</section>
-  <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<a href="#cookies" data-cookie-open>${T('cookieSettings')}</a></p></section>
+  <section class="drawer-sec drawer-foot">${contactBtns()}<p>${['about', 'contact', 'editorial', 'privacy', 'terms'].map((k) => `<a href="${u(`${k}/`)}">${T(k)}</a>`).join('')}<button type="button" class="foot-btn" data-cookie-open>${T('cookieSettings')}</button></p></section>
 </div>
 <div class="sheet" id="langSheet" popover>
   <div class="sheet-h"><h2>${T('lang')}</h2><button class="tool" popovertarget="langSheet" popovertargetaction="hide" aria-label="${T('close')}">${I.x}</button></div>
@@ -675,13 +678,7 @@ function buildLang() {
   const secStories = (k) => langArticles.filter((a) => a.category === k);
   // newest first: real newsroom stories + only fresh trend articles (< 72h) so old trends never crowd the top
   const freshTrends = langTrends.filter((ta) => trendOut(ta) && Date.now() - new Date(ta.date).getTime() < 72 * 3600e3);
-  const newest = [...rest.map((a) => ({ id: u(`articles/${a.slug}/`), at: +new Date(pubOf(a)) || 0, card: (z) => card(a, z) })), ...freshTrends.map((ta) => ({ id: u(`trends/${ta.slug}/`), at: +new Date(ta.date) || 0, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
-
-  function sectionBlock(k, newsKey) {
-    const st = secStories(k).slice(0, 3), items = st.length ? [] : (sections[k] || []).slice(0, 8);   // our own stories; other sites' headlines only when there are none
-    if (!st.length && !items.length) return '';
-    return `<section class="block">${sh(k, `${k}/`)}<div class="sec-grid${st.length ? '' : ' only-wire'}">${st.length ? `<div class="grid g3">${st.map((a) => card(a)).join('')}</div>` : ''}${items.length ? `<div class="panel"><h3 class="panel-h">${T(newsKey)}</h3>${wire(items)}</div>` : ''}</div></section>`;
-  }
+  const newest = [...rest.map((a) => ({ id: u(`articles/${a.slug}/`), at: +new Date(pubOf(a)) || 0, x: a, main: true, card: (z) => card(a, z) })), ...freshTrends.map((ta) => ({ id: u(`trends/${ta.slug}/`), at: +new Date(ta.date) || 0, x: ta, card: (z) => taCard(ta, z) }))].sort((a, b) => b.at - a.at);
 
   /** the closest stories readable in this language */
   const relatedTo = (id) => { const l = (closest.get(id) || []).filter((e) => (e.main ? indexable(e.x, L) : e.x.title?.[L] && e.x.body?.[L])).slice(0, 6).map((e) => (e.main ? card(e.x) : taCard(e.x))); return l.length ? l : langArticles.slice(0, 3).map((a) => card(a)); };
@@ -690,21 +687,33 @@ function buildLang() {
 
   // HOME
   const leadPreload = lead && lead.image ? preloadImg(lead.image, SIZES.lead) : '';
-  const top = newest.slice(0, 6), after = newest.slice(6, 18);
+  // every story once on the page: front, then the big pictures, then the sections, then what is left
+  const shown = new Set([lead && u(`articles/${lead.slug}/`)]);
+  const take = (n, ok = () => true) => { const l = newest.filter((x) => !shown.has(x.id) && ok(x)).slice(0, n); l.forEach((x) => shown.add(x.id)); return l; };
+  const minis = take(5), texts = take(4), mag = take(5, (x) => goodPic(x.x));
+  const secRow = (k) => {
+    const own = take(4, (x) => x.main && (x.x.category || 'tech') === k), st = own.length >= 3 ? own : [...own, ...newest.filter((x) => x.main && x.x.category === k && !own.includes(x)).slice(0, 4 - own.length)];
+    if (st.length < 2) return '';
+    const f = st.find((x) => x.x.image) || st[0];
+    return `<section class="sec" style="--h:${catOf(k)[3]}"><header class="sh"><h2>${catT(k)}</h2><a class="more" href="${u(catPath(k))}">${T('more')}<span aria-hidden="true">›</span></a></header><div class="sec-in">${f.card('feat')}<div class="sec-l">${st.filter((x) => x !== f).map((x) => x.card('txt')).join('')}</div></div></section>`;
+  };
+  const secs = ['world', 'tech', 'sudan', 'business', 'sports', 'health', 'science', 'culture'].filter((k) => langArticles.filter((a) => (a.category || 'tech') === k).length >= 3).map(secRow).join('');
+  const after = take(6);
   const strongCats = langArticles.filter((a) => langArticles.filter((b) => (b.category || 'tech') === (a.category || 'tech')).length >= 3);
   page({
     path: '', active: 'home', cls: 'home', lastmod: newestStory([...langArticles, ...langTrends.filter(trendOut)]), description: S.homeDesc[LI], image: lead ? absImg(lead) : '', extraHead: leadPreload,
     jsonld: [{ '@context': 'https://schema.org', '@graph': [ORG, { '@type': 'WebSite', '@id': absA('#site'), name: cfg.name, url: abs(), inLanguage: L, publisher: { '@id': absA('#org') } }] }, itemList(langArticles)],
     body: `<div class="wrap">
   <h1 class="vh">${esc(cfg.name)} — ${TL(cfg.tagline)}</h1>
-  ${lead ? `<section class="front"><div class="front-main">${card(lead, 'lead')}<div class="front-more">${top.map((n) => n.card('mini')).join('')}</div></div></section>` : ''}
+  <div class="dateline"><time datetime="${BUILD.slice(0, 10)}">${esc(new Intl.DateTimeFormat(L === 'ar' ? 'ar-u-nu-latn' : L, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(BUILD)))}</time><span>${TL(cfg.tagline)}</span></div>
   ${catChips(strongCats, { links: true })}
+  ${lead ? `<section class="front">${card(lead, 'lead')}<div class="front-t">${texts.map((n) => n.card('txt')).join('')}</div><div class="front-m">${minis.map((n) => n.card('mini')).join('')}</div></section>` : ''}
   ${ad('home')}
-  ${after.length ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${after.map((n) => n.card('')).join('')}</div></section>` : ''}
+  ${mag.length >= 3 ? `<section class="block mag">${sh('bigReads')}<div class="mag-g">${mag.map((n, i) => n.card(i ? 'mag' : 'magxl')).join('')}</div></section>` : ''}
   ${trendTerms.length ? `<section class="block">${sh('trendsTitle', 'trends/', 'allTrends')}<ol class="trends">${trendTerms.map((t, i) => trendCard(t, i)).join('')}</ol></section>` : ''}
   ${langPeople.length ? `<section class="block">${sh('topics')}<div class="people">${langPeople.slice(0, 12).map((t) => `<a class="person" href="${u(`topics/${t.slug}/`)}"><img src="${ua(small(t.photo.wide, 320) || t.photo.wide)}" alt="${esc(PL(t.name))}" width="320" height="180" loading="lazy" decoding="async"><b>${esc(PL(t.name))}</b></a>`).join('')}</div></section>` : ''}
-  ${sectionBlock('sudan', 'sudanNews')}
-  ${sectionBlock('sports', 'sportsNews')}
+  ${secs ? `<div class="secs">${secs}</div>` : ''}
+  ${after.length ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${after.map((n) => n.card('')).join('')}</div></section>` : ''}
   ${apps.length ? `<section class="block">${sh('apps', 'apps/')}<div class="apps">${apps.slice(0, 8).map(appTile).join('')}</div></section>` : ''}
 </div>`,
   });
@@ -725,6 +734,7 @@ ${ad('list')}</div>`,
     });
   }
   for (const c of [...new Set(langArticles.map((a) => a.category || 'tech'))]) {
+    if (OWN.has(c)) continue;
     const list = langArticles.filter((a) => (a.category || 'tech') === c);
     if (list.length < 3) continue;
     page({
@@ -751,13 +761,6 @@ ${ad('list')}</div>`,
 ${[...months.entries()].map(([m, list]) => `<section class="arch"><h2>${esc(mName(`${m}-15`))}</h2><ol>${list.map(li).join('')}</ol></section>`).join('')}</div>`,
     });
   }
-  // old address of the list: canonical to news/, no noindex, no meta refresh redirect
-  page({
-    path: 'articles/', title: S.news[LI], description: S.newsDesc[LI], active: 'news',
-    noindex: false, inSitemap: false, alts: [], canonical: abs('news/'), ads: false,
-    body: `<div class="wrap"><header class="ph"><h1>${T('news')}</h1><p><a class="more" href="${u('news/')}">${T('allNews')}<span aria-hidden="true">›</span></a></p></header><div class="grid g3">${langArticles.slice(0, 12).map((a) => card(a)).join('')}</div></div>`,
-  });
-
   for (const t of people.values()) {
     if (!t.full) continue;
     const items = t.items.filter((it) => topicItemOk(it, L));
@@ -781,8 +784,8 @@ ${[...months.entries()].map(([m, list]) => `<section class="arch"><h2>${esc(mNam
     const altsA = CORE.filter((l) => indexable(a, l));
     const cat = a.category || 'tech';
     const hasCatPage = langArticles.filter((b) => (b.category || 'tech') === cat).length >= 3;
-    const catHref = hasCatPage ? u(`news/${cat}/`) : u('news/');
-    const catAbs = hasCatPage ? abs(`news/${cat}/`) : abs('news/');
+    const catHref = hasCatPage ? u(catPath(cat)) : u('news/');
+    const catAbs = hasCatPage ? abs(catPath(cat)) : abs('news/');
     const body = md(x.body);
     const bodyAd = adsInText(weave(body, a));
     const ready = trLangs(a.slug);
@@ -814,7 +817,7 @@ ${[...months.entries()].map(([m, list]) => `<section class="arch"><h2>${esc(mNam
       ${topicChips(a)}
       ${ad('articleEnd')}
       ${COMMUNITY ? `<section class="rate" data-slug="${esc(a.slug)}" data-thanks="${T('rateThanks')}"><h2>${T('rateTitle')}</h2><div class="stars" role="radiogroup" aria-label="${T('rateTitle')}">${[1, 2, 3, 4, 5].map((n) => `<button role="radio" aria-checked="false" data-star="${n}" aria-label="${n}/5">${I.star}</button>`).join('')}</div><p class="rate-sum"><b class="rate-avg">–</b> <span class="rate-n">0</span> ${T('ratings')}</p></section>` : ''}
-      ${(a.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol><p class="fine">${T('method')} <a href="${u('contact/')}">${T('fixIt')}</a></p></section>` : ''}
+      ${(a.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${a.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
     </div>
   </div>
 </article>
@@ -895,7 +898,7 @@ ${explained.length ? `<section class="block trends-sec">${sh('trendsTitle', '', 
       <div class="prose"${atr}>${adsHere ? adsInText(weave(md(ta.body[x]), ta)) : weave(md(ta.body[x]), ta)}</div>
       ${topicChips(ta)}
       ${adsHere ? ad('articleEnd') : ''}
-      ${(ta.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${ta.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol><p class="fine">${T('method')} <a href="${u('contact/')}">${T('fixIt')}</a></p></section>` : ''}
+      ${(ta.sources || []).length ? `<section class="sources"><h2>${T('sources')}</h2><ol>${ta.sources.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener nofollow" dir="auto">${esc(s.title || host(s.url))}</a><small>${esc(s.publisher || host(s.url))}</small></li>`).join('')}</ol></section>` : ''}
     </div>
   </div>
 </article>
@@ -903,12 +906,14 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('readAlso', 'tr
     });
   }
 
+  if (apps.length) {   // no empty "coming soon" page
   const techFallback = langArticles.filter((a) => (a.category || 'tech') === 'tech').slice(0, 6);
   const appsFallback = techFallback.length ? techFallback : langArticles.slice(0, 6);
   page({
     path: 'apps/', title: S.apps[LI], active: 'apps', description: S.appsSoonSub[LI], noindex: !apps.length, ads: apps.length > 0,
     body: `<div class="wrap"><header class="ph"><h1>${T('apps')}</h1></header>${apps.length ? `<div class="apps">${apps.map(appTile).join('')}</div>` : `${appsEmpty()}${appsFallback.length ? `<section class="block">${sh('latest', 'news/', 'allNews')}<div class="grid g3">${appsFallback.map((a) => card(a)).join('')}</div></section>` : ''}`}</div>`,
   });
+  }
   for (const a of apps) {
     page({
       path: `apps/${a.slug}/`, title: a.name, description: PL(a.short), active: 'apps', type: 'product',
@@ -937,7 +942,7 @@ ${others.length ? `<div class="wrap"><section class="block">${sh('readAlso', 'tr
   const pagesPath = path.join(ROOT, 'content', 'pages.json');
   const pagesSrc = readJson(pagesPath, {});
   for (const [slug, pg] of Object.entries(pagesSrc)) {
-    const fill = (s) => String(s).replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo).replaceAll('{{emailAddr}}', EMAIL ? `[${EMAIL}](mailto:${EMAIL})` : `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{email}}', `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{domain}}', cfg.domain || host(BASE_URL)).replaceAll('{{date}}', BUILD.slice(0, 10));
+    const fill = (s) => String(s).replaceAll('{{name}}', cfg.name).replaceAll('{{repo}}', cfg.repo).replaceAll('{{emailAddr}}', EMAIL ? `[${EMAIL}](mailto:${EMAIL})` : `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{email}}', `[${S.contact[LI]}](${u('contact/')})`).replaceAll('{{domain}}', cfg.domain || host(BASE_URL)).replaceAll('{{date}}', pg.updated || BUILD.slice(0, 10));
     const txt = md(fill(pg[L] || pg.ar || '')) + (COMMUNITY && pg[`community_${L}`] ? md(fill(pg[`community_${L}`])) : '') + (ADS && pg[`ads_${L}`] ? md(fill(pg[`ads_${L}`])) : '');
     const title = pg.title?.[L] || pg.title?.ar || slug;
     page({
@@ -975,6 +980,7 @@ page({ path: 'offline.html', title: S.offline[0], noindex: true, ads: false, bod
 // that leads at once to its replacement (canonical + instant refresh). Unmatched deleted pages stay 404/Gone.
 const moved = readJson(path.join(DATA, 'moved.json'), {});
 for (const [from, to] of twinOf) if (!moved[from]) moved[from] = { to, langs: [...CORE] };
+for (const [from, to] of [['articles/', 'news/'], ...[...OWN].map((k) => [`news/${k}/`, `${k}/`])]) moved[from] = { to, langs: [...CORE] };   // doubles of another page
 const exists = (rel) => fs.existsSync(path.join(OUT, rel, 'index.html'));
 const stubs = [];
 const stub = (rel, to) => {
@@ -1025,7 +1031,7 @@ const changed = pages.filter((pg) => LIVE.has(pg.p) || Date.now() - new Date(pg.
 write('indexnow.json', JSON.stringify({ host: new URL(BASE_URL).host, key: INDEXNOW_KEY, keyLocation: absA(`${INDEXNOW_KEY}.txt`), urlList: changed.map(url) }));
 write('llms.txt', `# ${cfg.name}\n\n> ${cfg.tagline.en}. Original news analysis in Arabic, English and French, each story checked against several named sources.\n\n## Sections\n${[['News', 'news/'], ['Trending', 'trends/'], ['Sudan', 'sudan/'], ['Sports', 'sports/'], ['Editorial policy', 'editorial/']].map(([n, p]) => `- [${n}](${abs(p, 'en')})`).join('\n')}\n\n## Latest stories\n${readyArticles.filter((a) => indexable(a, 'en')).slice(0, 30).map((a) => `- [${loc(a, 'en').title}](${abs(`articles/${a.slug}/`, 'en')})`).join('\n')}\n`);
 if (ADS?.client) write('ads.txt', `google.com, ${ADS.client.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
-write('manifest.webmanifest', JSON.stringify({ id: ua(), name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', display_override: ['standalone', 'minimal-ui'], background_color: '#080c14', theme_color: '#0b2566', lang: 'ar', dir: 'rtl', categories: ['news'],
+write('manifest.webmanifest', JSON.stringify({ id: ua(), name: cfg.name, short_name: cfg.name, description: typeof cfg.tagline === 'string' ? cfg.tagline : cfg.tagline?.ar, start_url: ua(), scope: ua(), display: 'standalone', display_override: ['standalone', 'minimal-ui'], background_color: '#000000', theme_color: '#000000', lang: 'ar', dir: 'rtl', categories: ['news'],
   icons: [{ src: ua('assets/logo.svg'), sizes: 'any', type: 'image/svg+xml', purpose: 'any' }, { src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }, { src: ua('assets/icon-512.png'), sizes: '512x512', type: 'image/png' }, { src: ua('assets/icon-maskable-512.png'), sizes: '512x512', type: 'image/png', purpose: 'maskable' }],
   shortcuts: [['الأخبار', 'news/'], ['الرائج', 'trends/'], ['بحث', 'search/']].map(([name, p]) => ({ name, url: ua(p), icons: [{ src: ua('assets/icon-192.png'), sizes: '192x192', type: 'image/png' }] })) }));
 write('sw.js', fs.readFileSync(path.join(ROOT, 'scripts', 'sw.js'), 'utf8').replace('__V__', hash(BUILD, 8)).replaceAll('__BASE__', BASE));

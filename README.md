@@ -4,7 +4,7 @@ Apps + tech news + today's trends. Static site (zero dependencies) built and dep
 
 - `scripts/fetch-news.mjs` — headlines from `config.json` → `newsFeeds` (title, short summary, link to the source).
 - `scripts/fetch-trends.mjs` — Google Trends per country, Wikipedia most read, Hacker News, rising GitHub projects.
-- `scripts/write-article.mjs` — one original AI article per day (secret `GEMINI_API_KEY`), labelled as AI-assisted.
+- `scripts/write-article.mjs` — one original AI article per day (secret `GEMINI_API_KEY`).
 - `scripts/similar.mjs`: stories about the same event become one page, the others redirect to it (no file is deleted; `"keep": true` in `data/merged.json` brings one back).
 - `scripts/seo-daily.mjs`: `--gate` before each publication, `--daily` every morning (`.github/workflows/seo.yml`), report in `data/seo-report.json`.
 - Limits in `config.json` (`researchRunsPerDay`, `trendArticlesPerDay`, `watchRunsPerDay`): `0` = none.
@@ -22,3 +22,5 @@ Consent: first visit, then every 6 months (`CV` in `assets/app.js` asks everyone
 Photos: `scripts/photos.mjs` shows the real people and players of a story from Wikimedia Commons (free licences, credited). Real people are never drawn by AI. People found in two or more stories get a page under `/topics/`.
 
 Search: set `googleVerification` / `bingVerification` in `config.json`, then submit `sitemap.xml` and `news-sitemap.xml`.
+
+Design: crystal glass (`assets/style.css`, one recipe for every pane, solid fallback without backdrop-filter); the home page is built in `buildLang()` of `scripts/build.mjs` (front, big stories, trends, sections, latest). The logo (`LOGO`) takes the colours of the theme. Backup of the previous design: tag `backup-before-glass-redesign-20270101`.

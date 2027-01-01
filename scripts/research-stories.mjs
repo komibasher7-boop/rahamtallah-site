@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { SUBJECT_RULES, cleanSubjects, attachPhotos } from './photos.mjs';
-import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, modelsFor, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, pageDate } from './lib.mjs';
+import { ROOT, DATA, config, readJson, writeJson, listArticles, extractJson, saveArticle, today, clip, stripHtml, decode, safeUrl, hash, slugify, livePublish, translateNow, newsroomPause, limitOf, findDuplicateArticle, isNoiseTrendTerm, isSearchTrend, normText, textTokens, tokenJaccard, canonicalUrlKey, publishersOf, modelsFor, MIN_TREND_SOURCES, READY_WORDS, MAX_SOURCE_DAYS, SEARCH_TREND_WORDS, isFixture, pageDate } from './lib.mjs';
 import { publishIssues, textIssues, evaluateQualityGate, autoPublishGate, discardWeakDraft, readGate, GATE } from './quality.mjs';
 import { deepen, unsupportedFigures } from './deepen.mjs';
 import { recordRound } from './newsroom-log.mjs';
@@ -126,8 +126,8 @@ async function gatherSources(story, max = 6) {
   const news = [...readJson(path.join(DATA, 'news.json'), { items: [] }).items, ...(secs.sudan || []), ...(secs.sports || [])]
     .filter((n) => n.date && !isNaN(new Date(n.date)) && Date.now() - new Date(n.date).getTime() <= 48 * 3600e3);
   const words = String(story.query || story.topic).toLowerCase().split(/\s+/).filter((w) => w.length > 3);
-  const local = news.filter((n) => { const t = n.title.toLowerCase(); return words.filter((w) => t.includes(w)).length >= Math.min(2, words.length); }).map((n) => ({ title: n.title, url: n.link, publisher: n.source, date: String(n.date || '').slice(0, 10) }));
-  const found = [...local, ...(await bingNews(story.query || story.topic, 'en-US')), ...(story.query_ar ? await bingNews(story.query_ar, 'ar-XA') : []), ...(story.query_fr ? await bingNews(story.query_fr, 'fr-FR') : [])];
+  const local = !words.length ? [] : news.filter((n) => { const t = n.title.toLowerCase(); return words.filter((w) => t.includes(w)).length >= Math.min(2, words.length); }).map((n) => ({ title: n.title, url: n.link, publisher: n.source, date: String(n.date || '').slice(0, 10) }));
+  const found = [...local, ...(story.mkt && story.mkt !== 'en-US' ? await bingNews(story.query || story.topic, story.mkt) : []), ...(await bingNews(story.query || story.topic, 'en-US')), ...(story.query_en ? await bingNews(story.query_en, 'en-US') : []), ...(story.query_ar ? await bingNews(story.query_ar, 'ar-XA') : []), ...(story.query_fr ? await bingNews(story.query_fr, 'fr-FR') : [])];
   const seen = new Set(); const out = [];
   for (const s of found) {
     const host = hostOf(s.url);
@@ -149,6 +149,16 @@ async function gatherSources(story, max = 6) {
 }
 
 // ---------- 1. pick stories + explain trends ----------
+// (declared up here: the trends part runs before the rest of the file is read)
+const wordCount = (s) => String(s || '').trim().split(/\s+/).filter(Boolean).length;
+const trendTranslation = (l, d) => `You are a professional news translator. Translate this Arabic article into natural, complete ${l === 'fr' ? 'French' : 'English'}.
+Rules: every paragraph, heading ("## "), fact, figure and attribution is kept, nothing is added, shortened or summarised; no Arabic letters in the result.
+Return JSON only: {"title":"","description":"70-180 characters","key_points":[],"body":"markdown"}
+
+${JSON.stringify(d)}`;
+const RETRY_HOURS = 6;
+const keyWords = (line) => String(line || '').replace(/[^\p{L}\p{N}\s'-]/gu, ' ').split(/\s+/).filter((w) => w.length > 3 || /^\p{Lu}/u.test(w)).slice(0, 7).join(' ');
+const MKT = { US: 'en-US', GB: 'en-GB', IN: 'en-IN', CA: 'en-CA', AU: 'en-AU', NG: 'en-US', FR: 'fr-FR', DE: 'de-DE', ES: 'es-ES', MX: 'es-MX', IT: 'it-IT', BR: 'pt-BR', JP: 'ja-JP', KR: 'ko-KR', TR: 'tr-TR', ID: 'en-ID', SA: 'ar-XA', EG: 'ar-XA', AE: 'ar-XA', MA: 'ar-XA', DZ: 'ar-XA', IQ: 'ar-XA' };
 const noOpener = (x) => stripHtml(x || '').replace(/^(يتصدر|يتصدّر|تتصدر|تصدر)[^،,:]*?(بعد|مع|بسبب|لأن|إثر|عقب)\s+/u, '').replace(/^[^.]*?\b(is trending|trends|trending)\b[^.]*?\b(after|as|because|following)\s+/i, '').replace(/^[^.]*?\btendance\b[^.]*?\b(après|car|suite à)\s+/i, '').replace(/^./u, (c) => c.toUpperCase());
 const news = readJson(path.join(DATA, 'news.json'), { items: [] }).items;
 const trends = readJson(path.join(DATA, 'trends.json'), {});
@@ -169,6 +179,7 @@ for (const t of allTrends) { const k = t.title.toLowerCase(); multi.set(k, (mult
 
 if (args.includes('--trends')) { await explainTrends(); process.exit(0); }
 log('1/3 Picking the day’s stories…');
+const STARTED = new Date().toISOString();   // the gap runs from start to start, or every second round was skipped for a few minutes
 const tries = [];   // what this round tried and why a story was refused (scripts/newsroom-log.mjs)
 let pick;
 try { pick = (await gemini(`You are the editor-in-chief of RAHAMTALLAH, an Arabic digital magazine about technology and what the WHOLE WORLD is talking about.
@@ -191,6 +202,7 @@ Sports headlines:
 ${secLines('sports')}
 
 Return JSON: {"stories":[{"topic":"what happened, in English","query":"3-6 English search words","query_ar":"كلمات بحث عربية","query_fr":"mots de recherche","category":"${CATS.join('|')}"}],
+"spare":[4 more stories of the same quality about other events, same fields, used when one above is refused],
 "sudan":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."},
 "sports":{"topic":"...","query":"...","query_ar":"...","query_fr":"..."}}`)).out; }
 catch (e) { log(`  ✗ ${e.message}`); await recordRound([], { error: e.message }); process.exit(1); }
@@ -209,7 +221,6 @@ async function explainTrends() {
   for (const t of allTrends) { const g = groups.get(t.title.toLowerCase()); g.traffic = (g.traffic || 0) + traffic(t.traffic); }
   const ranked = [...groups.values()].sort((a, b) => b.countries.length - a.countries.length || b.traffic - a.traffic).slice(0, 36);
   // Google often attaches no news: find it ourselves, keep a trend only when 2+ publishers report on it
-  const MKT = { US: 'en-US', GB: 'en-GB', IN: 'en-IN', CA: 'en-CA', AU: 'en-AU', NG: 'en-US', FR: 'fr-FR', DE: 'de-DE', ES: 'es-ES', MX: 'es-MX', IT: 'it-IT', BR: 'pt-BR', JP: 'ja-JP', KR: 'ko-KR', TR: 'tr-TR', ID: 'en-ID' };
   for (const g of ranked) {
     if (g.news.length >= 2) continue;
     const found = (await bingNews(g.term, MKT[g.countries[0]] || 'en-US')).slice(0, 8);
@@ -265,8 +276,13 @@ async function writeTrendArticles(items, groups) {
   const perDay = limitOf(cfg.trendArticlesPerDay, 40), day = new Date().toISOString().slice(0, 10);
   const doneToday = existingTrends.filter((a) => String(a.date).startsWith(day)).length;
   if (doneToday >= perDay) { log(`  · daily limit of trend articles reached (${doneToday}/${perDay})`); return; }
+  // a subject that was refused waits before it is tried again: the free allowance goes to subjects that can pass
+  const TRIES = path.join(DATA, 'trend-tries.json'), tried = Object.fromEntries(Object.entries(readJson(TRIES, {})).filter(([, v]) => Date.now() - new Date(v.at) < RETRY_HOURS * 3600e3));
+  const refuse = (term, reason) => { tried[normText(term) || term] = { at: new Date().toISOString(), reason: String(reason).slice(0, 160) }; writeJson(TRIES, tried); };
   for (const t of items) {
     if (isNoiseTrendTerm(t.term)) continue;
+    if (isFixture(t.term)) { log(`  · one match of the day, never an article: ${t.term}`); continue; }
+    if (tried[normText(t.term) || t.term]) { log(`  · refused less than ${RETRY_HOURS} h ago (${tried[normText(t.term) || t.term].reason}): ${t.term}`); continue; }
     const slug = trendSlug(t.term), file = path.join(TA_DIR, `${slug}.json`);
     if (fs.existsSync(file)) continue;   // already covered — never overwrite or bump an old trend article
     const tNorm = normText(t.term);
@@ -277,10 +293,10 @@ async function writeTrendArticles(items, groups) {
     if (n >= MAX || doneToday + n >= perDay) continue;
     const g = groups.find((x) => x.term.toLowerCase() === t.term.toLowerCase()) || {};
     log(`  ✍ trend article: ${t.term}`);
-    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term }, 7);
+    const sources = await gatherSources({ topic: t.why?.en || t.term, query: t.term, mkt: MKT[t.countries?.[0]], query_en: keyWords(t.why?.en) }, 7);
     if (g.text && g.link && !sources.some((s) => s.url === g.link)) sources.unshift({ title: t.term, url: g.link, publisher: hostOf(g.link), text: g.text, date: g.date });
     const minPubs = cfg.trendsInSearch === 'best' ? 4 : MIN_TREND_SOURCES;
-    if (publishersOf({ sources }) < minPubs) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${minPubs})`); continue; }
+    if (publishersOf({ sources }) < minPubs) { log(`    · only ${publishersOf({ sources })} publisher(s) could be read — skipped (needs ${minPubs})`); refuse(t.term, `only ${publishersOf({ sources })} publishers could be read`); continue; }
     // Cross-language duplicate guard via shared source URLs before calling Gemini
     const srcKeys = new Set(sources.map((s) => canonicalUrlKey(s.url)).filter(Boolean));
     const dupBySrc = existingTrends.find((ex) => {
@@ -293,22 +309,32 @@ async function writeTrendArticles(items, groups) {
       const { out: a } = await gemini(`You are a senior journalist at RAHAMTALLAH, a news site read in Arabic, English and French.
 People in ${t.countries.join(', ')} are searching for "${t.term}" right now. News line: ${t.why?.en || ''}
 Below are ${sources.length} articles from different publishers about it.
-Write a COMPLETE, ORIGINAL news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
+Write a COMPLETE, ORIGINAL Arabic news article that tells the whole story to a reader who knows nothing about it: what happened, the background, the key details and numbers, the people or organisations involved, reactions, what comes next and why it matters.
 Rules: use ONLY facts found in these sources; when they disagree, say so; never invent numbers, quotes, names or dates; no copying of sentences; neutral tone; no words about "searches" or "trending".
-Arabic article: 650-950 words (shorter is refused), 3-4 "## " subheadings, short paragraphs, and explicitly attribute key facts to at least 3 named publishers inside the prose ("بحسب ...", "وفقاً لـ ...", "أشار ...").
-Then write the SAME full article faithfully in English (480-750 words, 3-4 "## " subheadings) and in French (480-750 words, 3-4 "## " subheadings).
-Descriptions must be clear and 70-180 characters in each language.
+650-950 Arabic words (shorter is refused), 4 "## " subheadings with 2 or 3 short paragraphs each, and explicitly attribute key facts to at least 3 named publishers inside the prose ("بحسب ...", "وفقاً لـ ...", "أشار ...").
 Return JSON only:
-{"category":"${CATS.join('|')}","title":{"ar":"","en":"","fr":""},"description":{"ar":"70-180 chars","en":"","fr":""},"key_points":{"ar":["3-5 facts"],"en":[],"fr":[]},"body":{"ar":"markdown","en":"markdown","fr":"markdown"},"used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
+{"category":"${CATS.join('|')}","title":"عنوان عربي واضح","description":"70-180 chars","key_points":["3-5 facts"],"body":"markdown","used_sources":[numbers of the SOURCES that are really about this topic and that you used],"photo_subjects":[]}
 ${SUBJECT_RULES}
 
 ${sources.map((s, i) => `SOURCE ${i + 1} — ${s.publisher}: ${s.title}\n${clip(s.text || '', 5000)}`).join('\n\n')}`, { job: 'write' });
-      const rawBody = a.body || {};
-      const body = Object.fromEntries(['ar', 'en', 'fr'].filter((l) => typeof rawBody[l] === 'string' && rawBody[l].trim()).map((l) => [l, rawBody[l].trim()]));
-      if (String(body.ar || '').trim().split(/\s+/).length < READY_WORDS || !a.title?.ar) throw new Error('article too short');
+      const write = async (p) => (await gemini(p, { job: 'write' })).out;
+      if (!a.title || !a.body) throw new Error('empty draft');
+      // one language per answer: three articles in one answer came back far too short, and every one was refused
+      const full = await deepen({ title: a.title, body: a.body }, sources, write, { min: SEARCH_TREND_WORDS, log });
+      if (full.reason) throw new Error(full.reason);
+      a.title = { ar: a.title }; a.description = { ar: a.description }; a.key_points = { ar: a.key_points || [] };
+      const body = { ar: full.body };
       const used = sources.filter((_, i) => (Array.isArray(a.used_sources) ? a.used_sources : []).map(Number).includes(i + 1));
       const finalSources = used.length >= minPubs ? used : sources;
       if (publishersOf({ sources: finalSources }) < minPubs) throw new Error(`fewer than ${minPubs} sources are really about this topic`);
+      await Promise.all(['en', 'fr'].map(async (l) => {
+        for (let i = 0; i < 2 && !body[l]; i++) {
+          const x = await write(trendTranslation(l, { title: a.title.ar, description: a.description.ar, key_points: a.key_points.ar, body: body.ar }));
+          if (!x?.title || !x?.body || wordCount(x.body) < 400 || textIssues(`${x.title}\n${x.body}`, l).length) { log(`    · ${l}: incomplete translation (${wordCount(x?.body)} words)`); continue; }
+          a.title[l] = x.title; a.description[l] = x.description || ''; a.key_points[l] = Array.isArray(x.key_points) ? x.key_points : []; body[l] = String(x.body).trim();
+        }
+        if (!body[l]) throw new Error(`missing:${l}`);
+      }));
       const cand = {
         slug, term: t.term, date: new Date().toISOString(), updated: new Date().toISOString(),
         category: CATS.includes(a.category) ? a.category : t.category, countries: t.countries, why: t.why, summary: t.summary,
@@ -354,7 +380,7 @@ ${JSON.stringify({ title: cand.title, description: cand.description, body: cand.
       n++;
       log(`    ✓ ${slug} (${tGate.score}/100, ${tGate.metrics.words}w, ${tGate.metrics.publishers} pubs)`);
       livePublish(`Trends: ${clip(t.term, 50)}`);
-    } catch (e) { log(`    ✗ ${e.message}`); }
+    } catch (e) { log(`    ✗ ${e.message}`); if (!/HTTP \d|no model|no JSON|JSON|aborted|timeout|fetch failed/i.test(e.message)) refuse(t.term, e.message); }
   }
   log(`  ✓ ${n} new trend articles`);
 }
@@ -363,7 +389,10 @@ if (!process.env.SKIP_TRENDS) { try { await explainTrends(); } catch (e) { log(`
 // ---------- 2. research and write ----------
 let written = 0;
 const queue = [...(pick.stories || []).slice(0, WANT), ...(pick.sudan?.topic ? [{ ...pick.sudan, category: 'sudan' }] : []), ...(pick.sports?.topic ? [{ ...pick.sports, category: 'sports' }] : [])];
+const planned = queue.length;
+queue.push(...(Array.isArray(pick.spare) ? pick.spare : []).filter((x) => x?.topic).slice(0, 4));   // a refused story is replaced, the checks stay the same
 for (const [i, s] of queue.entries()) {
+  if (i >= planned && tries.filter((t) => t.status === 'published').length >= WANT) break;
   if (!force && storiesLeft() <= 0) { log('  · daily limit of new stories reached'); break; }
   log(`2/3 [${i + 1}] ${s.topic}`);
   const preDup = findDuplicateArticle({ topic: s.topic, query: s.query }, listArticles(), { maxDays: 10 });
@@ -467,7 +496,7 @@ ${curArt.body}`, { job: 'write' });
 }
 
 const prevRuns = state.day === today() ? state.runs || 0 : 0;
-writeJson(STATE, { day: today(), runs: prevRuns + (written > 0 ? 1 : 0), lastRun: new Date().toISOString(), lastWritten: written });
+writeJson(STATE, { day: today(), runs: prevRuns + (written > 0 ? 1 : 0), lastRun: STARTED, lastWritten: written });
 const online = tries.filter((t) => t.status === 'published').length;
 const quiet = await recordRound(tries);
 log(`3/3 Done: ${written} new stories, ${online} published${quiet.told ? ' (owner told why)' : ''}.`);

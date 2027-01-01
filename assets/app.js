@@ -21,13 +21,13 @@
   // ---------- theme + browser chrome theme-color sync ----------
   function syncThemeColor(v) {
     var isDark = v === 'dark' || (v === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
-    var col = isDark ? '#080c14' : '#f5f7fa';
+    var col = isDark ? '#000000' : '#ffffff';
     $$('meta[name="theme-color"]').forEach(function (m) { m.setAttribute('content', col); });
   }
   function setTheme(v) { d.setAttribute('data-theme', v); syncThemeColor(v); set('theme', v); marks(); }
   function marks() { $$('[data-theme-set]').forEach(function (b) { b.setAttribute('aria-checked', b.getAttribute('data-theme-set') === d.getAttribute('data-theme')); }); }
   var tb = $('#themeBtn');
-  if (tb) tb.addEventListener('click', function () { var o = ['system', 'light', 'dark']; setTheme(o[(o.indexOf(d.getAttribute('data-theme')) + 1) % 3]); });
+  if (tb) tb.addEventListener('click', function () { var v = d.getAttribute('data-theme'), dark = v === 'dark' || (v === 'system' && matchMedia('(prefers-color-scheme: dark)').matches); setTheme(dark ? 'light' : 'dark'); });   // the menu also offers "auto"
   $$('[data-theme-set]').forEach(function (b) { b.addEventListener('click', function () { setTheme(b.getAttribute('data-theme-set')); }); });
   marks();
 
@@ -526,7 +526,16 @@
     if (k === 'custom') return custom(true);
     choose(k === 'all' ? { ads: 1, stats: 1 } : k === 'none' ? {} : { ads: $('[data-ck-opt=ads]', ck).checked, stats: $('[data-ck-opt=stats]', ck).checked });
   });
-  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (x) {} openCookies(true); }); });
+  // Google's own consent message where it applies (Europe), else the site's panel
+  $$('[data-cookie-open]').forEach(function (a) { a.addEventListener('click', function (e) {
+    e.preventDefault();
+    var dr = $('#drawer'), done = false; if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (x) {}
+    try {
+      var fc = window.googlefc = window.googlefc || {}; fc.callbackQueue = fc.callbackQueue || [];
+      fc.callbackQueue.push(function () { if (!done && fc.showRevocationMessage && window.__tcfapi) { done = true; fc.showRevocationMessage(); } });
+    } catch (x) {}
+    setTimeout(function () { if (!done) { done = true; openCookies(true); } }, 350);
+  }); });
 
   function askNow() { if (location.hash !== '#cookies') openCookies(false); }
   if (location.hash === '#cookies') openCookies(true);
@@ -610,16 +619,6 @@
       });
     }
   }
-  var ac = $('#adChoices');
-  if (ac) ac.addEventListener('click', function (e) {
-    e.preventDefault();
-    var shown = false;
-    try {
-      window.googlefc = window.googlefc || {}; window.googlefc.callbackQueue = window.googlefc.callbackQueue || [];
-      window.googlefc.callbackQueue.push(function () { if (window.googlefc.showRevocationMessage) { shown = true; window.googlefc.showRevocationMessage(); } });
-    } catch (x) {}
-    setTimeout(function () { if (!shown) { var dr = $('#drawer'); if (dr && dr.hidePopover) try { dr.hidePopover(); } catch (y) {} openCookies(true); } }, 600);
-  });
 
   // ---------- reader comfort: font size, dock, reading progress fallback, auto-hide top bar, TTS ----------
   var fs = parseFloat(get('fs') || '1');

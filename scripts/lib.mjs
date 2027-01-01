@@ -215,7 +215,8 @@ const DEDUPE_STOP = new Set([
   'كما', 'حتى', 'ما', 'لا', 'لم', 'لن', 'هو', 'هي', 'هم', 'كل', 'بسبب', 'ضد', 'نحو', 'إثر', 'اثر', 'عقب', 'تحت', 'فوق', 'عند', 'لدى', 'منذ',
 ]);
 export const NOISE_TREND_RE = /\b(weather|meteo|météo|clima|wetter|hava durumu|cuaca|forecast|standings|posiciones|classifica|classement|points? table|tabella|schedule|fixtures|results?|scores?|prayer times|مواقيت الصلاة|horaires? de prière|lottery|lotto|powerball|mega millions|horoscope|zodiac|tarot)\b/i;
-export const isNoiseTrendTerm = (term) => NOISE_TREND_RE.test(String(term || '').trim());
+/** Also a bare number or year ("2026"): every headline of the day matches it, so no real subject is behind it. */
+export const isNoiseTrendTerm = (term) => NOISE_TREND_RE.test(String(term || '').trim()) || !/\p{L}{2,}|\p{Lo}/u.test(String(term || ''));
 
 /** A trend article good enough for search engines and ads: at least 3 different publishers (our editorial policy) and a real text. */
 export const MIN_TREND_SOURCES = 3, MIN_TREND_WORDS = 200;
@@ -244,6 +245,8 @@ export const isReady = (a) => {
  *  better sourced than our own minimum, readable in the three languages, and about more than one match of the day. */
 export const SEARCH_TREND_WORDS = 500, SEARCH_TREND_SOURCES = 4;
 const FIXTURE_RE = /\s(vs?\.?|x|ضد|contre)\s|\s[-–—]\s/i;
+/** "A vs B": one match of the day, refused by the quality gate, so it is not written at all. */
+export const isFixture = (term) => FIXTURE_RE.test(String(term || ''));
 export const isSearchTrend = (a) => {
   const n = (l) => String(a?.body?.[l] || '').trim().split(/\s+/).length;
   return isReady(a) && n('ar') >= SEARCH_TREND_WORDS && ['en', 'fr'].every((l) => a.title?.[l] && n(l) >= 400)
@@ -460,6 +463,6 @@ export function newsroomPause(state, cfg, now = Date.now()) {
   const perDay = limitOf(cfg.researchRunsPerDay, 6), gapH = cfg.researchGapHours || 2.5;
   if (state.day === day && (state.runs || 0) >= perDay) return `Research already done ${perDay} times today.`;
   const since = (now - new Date(state.lastRun || 0)) / 3600e3;
-  if (since >= 0 && since < gapH) return `Last research ${since.toFixed(1)} h ago (every ${gapH} h).`;
+  if (since >= 0 && since < gapH - 0.1) return `Last research ${since.toFixed(1)} h ago (every ${gapH} h).`;
   return '';
 }
