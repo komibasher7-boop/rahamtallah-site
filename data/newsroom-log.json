@@ -159,6 +159,55 @@
           "reason": "only 0 publishers could be read"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T03:46:36.775Z",
+      "published": 2,
+      "tries": [
+        {
+          "topic": "The U.S. government has officially authorized Star Cloud to deploy a massive constellation of up to 88,000 satellites designed for advanced space-based computin",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "A significant cyberattack targeting Vodafone's UK operations has raised urgent security concerns regarding critical telecommunications infrastructure heading in",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "Global researchers and economic analysts express growing alarm over the massive energy consumption and environmental footprint of the rapid expansion of AI infr",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "The Sudanese government has officially approved the 2027 national budget, which targets an economic growth rate of 8.4% and an ambitious plan to reduce inflatio",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "The Golden State Warriors have announced plans to retire Draymond Green's No. 23 jersey in a move to honor his legacy with the franchise.",
+          "status": "published"
+        },
+        {
+          "topic": "South Korean authorities have launched a formal investigation into a major data breach on the national customs website that exposed personal data of 860,000 tra",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "Japan unveils an ambitious 260 billion dollar investment plan aimed at securing global dominance in semiconductor manufacturing and artificial intelligence deve",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "Anthropic has implemented strict new security protocols and halted the deployment of certain AI features following a wave of criticism regarding user data priva",
+          "status": "published"
+        },
+        {
+          "topic": "The U.S. administration has issued a formal ban on prediction market wagers concerning ongoing wars and political assassinations, citing national security risks",
+          "status": "refused",
+          "reason": "duplicate"
+        }
+      ]
     }
   ]
 }
