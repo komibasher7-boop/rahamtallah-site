@@ -449,6 +449,34 @@
           "reason": "only 1 publishers could be read"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T19:43:41.094Z",
+      "published": 3,
+      "tries": [
+        {
+          "topic": "Google has raised the prices of its Pixel 11 smartphones by up to $350 as tech manufacturers grapple with rising component costs at the start of 2027.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Severe storm conditions have forced the official postponement of the prestigious Rose Bowl college football game to Saturday.",
+          "status": "published"
+        },
+        {
+          "topic": "Anthropic revealed that chat and location data belonging to users of its AI models were unintentionally transmitted to a third-party anti-fraud firm due to an e",
+          "status": "published"
+        },
+        {
+          "topic": "Sudan's military leadership has formally accused Ethiopia of permitting its territory to be used for cross-border attacks, sharply escalating regional tensions.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Brazilian striker Arthur Sales tragically passed away at the age of 24 after suffering a severe head injury during a training session.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
