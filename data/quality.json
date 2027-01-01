@@ -898,13 +898,6 @@
       "words": 737,
       "publishers": 7
     },
-    "trends/avengers-doomsday-movie-fb43/": {
-      "at": "2027-01-01",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 761,
-      "publishers": 8
-    },
     "trends/tax-1ffc/": {
       "at": "2027-01-01",
       "by": "auto-gate",
@@ -937,6 +930,7 @@
   "held": {
     "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": "weak-pending-prune:noindex-unapproved",
     "articles/undefined/": "auto-gate: not-complete, short, few-publishers, no-structure, unattributed, missing:en, missing:fr, bad-title, short-description, missing-source-urls, few-key-points, stale-news, no-verified-photo",
-    "trends/icici-bank-holidays-2027-d6e8/": "weak-pending-prune:noindex-unapproved"
+    "trends/icici-bank-holidays-2027-d6e8/": "weak-pending-prune:noindex-unapproved",
+    "trends/avengers-doomsday-movie-fb43/": "weak-pending-prune:duplicate-article:articles/2026-12-21-avengers-doomsday-box-office-record/"
   }
 }
