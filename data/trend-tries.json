@@ -166,5 +166,21 @@
   "queen": {
     "at": "2027-01-01T03:07:55.009Z",
     "reason": "only 3 publishers could be read"
+  },
+  "devin booker": {
+    "at": "2027-01-01T03:28:23.638Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "आध र": {
+    "at": "2027-01-01T03:28:42.922Z",
+    "reason": "figures found in no source (18)"
+  },
+  "شمخاني ايران": {
+    "at": "2027-01-01T03:28:56.504Z",
+    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
+  },
+  "forças armadas": {
+    "at": "2027-01-01T03:30:54.630Z",
+    "reason": "not published (stale-news)"
   }
 }
