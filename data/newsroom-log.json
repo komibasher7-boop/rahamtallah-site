@@ -351,6 +351,55 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T15:03:51.849Z",
+      "published": 2,
+      "tries": [
+        {
+          "topic": "China vows retaliation as new US restrictions on Chinese automobile imports and sales take effect",
+          "status": "refused",
+          "reason": "article too short (375 words, needs 450), the sources hold too few facts"
+        },
+        {
+          "topic": "New York City passes legislation requiring critical artificial intelligence incidents to be reported within 72 hours",
+          "status": "published"
+        },
+        {
+          "topic": "SpaceX rolls out Grok 5 in experimental preview for advanced coding and complex engineering tasks",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Sudanese Journalists Syndicate reports 36 media workers killed since the outbreak of the ongoing conflict",
+          "status": "refused",
+          "reason": "article too short (326 words, needs 450), the sources hold too few facts"
+        },
+        {
+          "topic": "Eight players ejected following an intense late-game brawl during the Texas Bowl matchup between Missouri and Baylor",
+          "status": "published"
+        },
+        {
+          "topic": "India mandates that WhatsApp and other messaging applications link all new accounts strictly to physical phone SIM cards",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "Federal Communications Commission grants second official approval for an orbital artificial intelligence data center",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Public domain expansion brings classic monster horror icons including early cinematic iterations of Dracula and Frankenstein into public use",
+          "status": "refused",
+          "reason": "article text quality issue (foreign-letters)"
+        },
+        {
+          "topic": "Global semiconductor exports form over half of South Korea's total export value driven by robust demand",
+          "status": "refused",
+          "reason": "source-copy:0.05, no-verified-photo"
+        }
+      ]
     }
   ]
 }
