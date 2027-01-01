@@ -597,13 +597,6 @@
       "words": 618,
       "publishers": 7
     },
-    "trends/iran-d432/": {
-      "at": "2027-01-01",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 535,
-      "publishers": 4
-    },
     "trends/la-catalina-5453/": {
       "at": "2027-01-01",
       "by": "auto-gate",
@@ -627,6 +620,10 @@
     }
   },
   "held": {
-    "trends/jj-gabriel-219b/": "weak-pending-prune:duplicate-article:articles/2026-12-31-real-madrid-jj-gabriel-man-utd-transfer/"
+    "trends/jj-gabriel-219b/": "weak-pending-prune:duplicate-article:articles/2026-12-31-real-madrid-jj-gabriel-man-utd-transfer/",
+    "trends/iran-d432/": {
+      "at": "2027-01-01",
+      "reason": "no-verified-photo (publisher watermark on the only picture)"
+    }
   }
 }

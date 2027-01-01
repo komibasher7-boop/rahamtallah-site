@@ -158,6 +158,13 @@ async function choose(article, list) {
   return gemini(parts);
 }
 
+/** A publisher's mark printed over the picture: asked alone, because inside a longer question it gets overlooked. */
+export async function printedMark(data, ask = gemini) {
+  const out = await ask([{ text: 'Look only at this picture. Is a name, wordmark, logo or watermark of a newspaper, news site, TV channel or photo agency printed ON TOP of the photograph (an overlay added after it was taken, usually in a corner or along an edge)? Things that are physically in the scene (microphone flags, signs, banners, clothing) do not count. Check all four corners. Answer JSON only: {"overlay": true or false, "what": "the text or logo seen"}' }, { inlineData: { mimeType: 'image/webp', data: data.toString('base64') } }]);
+  if (typeof out?.overlay !== 'boolean') throw new Error('watermark check: no answer');
+  return out.overlay ? clip(String(out.what || 'logo'), 80) : '';
+}
+
 /**
  * Second, independent look at the chosen picture alone. The first look compares candidates and can settle for the
  * least bad one; this one only answers whether this picture may be printed with this story.
@@ -167,6 +174,8 @@ export async function confirmPicture(article, c) {
   const thumb = path.join((fs.mkdirSync(TMP, { recursive: true }), TMP), `confirm-${process.pid}-${hash(`${c.file}${Math.random()}`, 8)}.webp`);
   let data;
   try { execFileSync('cwebp', ['-quiet', '-q', '70', '-resize', '640', '0', c.file, '-o', thumb]); data = fs.readFileSync(thumb); } finally { fs.rmSync(thumb, { force: true }); }
+  const mark = await printedMark(data);
+  if (mark) return { ok: false, kind: 'watermark', reason: `watermark: ${mark}` };
   const out = await gemini([{ text: `A news site wants to print the picture below with this story (dated ${String(article.date || '').slice(0, 10)}).\nHEADLINE: ${t(article.title)}\nSUMMARY: ${clip(t(article.summary) || t(article.description), 500)}\n\nIf a watermark, name or logo of a publisher or photo agency is printed over the picture, the answer is no.\n\nWHAT IS KNOWN ABOUT THE PICTURE\nfrom: ${c.publisher || c.author || '-'}${c.date || c.year ? ` (${c.date || c.year})` : ''}\npage title: ${c.title || '-'}\ncaption: ${c.caption || '-'}\nalt: ${c.alt || '-'}\n\nDescribe it, then classify it as ONE of:\n"event" = a real photograph of this very event;\n"subject" = a real photograph of the specific named person, team, product, company site or place that the HEADLINE is about, recognisable or named by the caption;\n"generic" = stock, symbolic or illustrative picture (chips, charts, screens, code, coins, viruses, gavels, flags, hands, crowds, a building or street that is not the subject), or a logo or share card;\n"other" = another person, place or event;\n"old" = the caption, a date or the content shows an earlier event or a clearly outdated picture;\n"art" = drawing, render, AI-made, collage, mostly text;\n"shocking" = blood, bodies, wounded or grieving people in distress.\nA page title that repeats the headline does NOT prove what the picture shows. When unsure between two, choose the worse one.\nReturn JSON only: {"shows":"","class":"","reason":""}` }, { inlineData: { mimeType: 'image/webp', data: data.toString('base64') } }]);
   return { ok: ['event', 'subject'].includes(out?.class), kind: String(out?.class || 'unknown'), reason: clip(`${out?.class}: ${out?.reason || out?.shows || ''}`, 200) };
 }
