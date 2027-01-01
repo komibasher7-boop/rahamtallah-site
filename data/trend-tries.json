@@ -1,8 +1,4 @@
 {
-  "vinícius júnior": {
-    "at": "2027-01-01T10:31:08.532Z",
-    "reason": "only 2 publishers could be read"
-  },
   "biathlon": {
     "at": "2027-01-01T13:31:39.315Z",
     "reason": "article too short (427 words, needs 500), the sources hold too few facts"
@@ -194,5 +190,21 @@
   "amira aly": {
     "at": "2027-01-01T16:28:27.875Z",
     "reason": "missing:fr"
+  },
+  "silvester düsseldorf": {
+    "at": "2027-01-01T16:35:13.220Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "前澤友作": {
+    "at": "2027-01-01T16:35:15.361Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "임세령": {
+    "at": "2027-01-01T16:35:31.372Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "ruben amorim": {
+    "at": "2027-01-01T16:37:41.226Z",
+    "reason": "not published (no-verified-photo)"
   }
 }
