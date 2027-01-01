@@ -15625,15 +15625,15 @@
     ]
   },
   "trends/iran-d432/": {
-    "at": "2026-12-31",
-    "kind": "trends",
+    "at": "2027-01-01",
+    "kind": "trend",
     "langs": [
       "ar",
       "en",
       "fr"
     ],
     "reasons": [
-      "stale-section-redirect"
+      "noindex-unapproved"
     ]
   },
   "topics/gadi-eisenkot/": {
@@ -19282,6 +19282,78 @@
     ],
     "reasons": [
       "target-removed"
+    ]
+  },
+  "live/": {
+    "at": "2027-01-01",
+    "kind": "live",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
+    ]
+  },
+  "topics/abdel-fattah-al-burhan/": {
+    "at": "2027-01-01",
+    "kind": "topics",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
+    ]
+  },
+  "topics/marco-rubio/": {
+    "at": "2027-01-01",
+    "kind": "topics",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
+    ]
+  },
+  "topics/abiy-ahmed/": {
+    "at": "2027-01-01",
+    "kind": "topics",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
+    ]
+  },
+  "topics/vladimir-putin/": {
+    "at": "2027-01-01",
+    "kind": "topics",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
+    ]
+  },
+  "topics/mark-zuckerberg/": {
+    "at": "2027-01-01",
+    "kind": "topics",
+    "langs": [
+      "ar",
+      "en",
+      "fr"
+    ],
+    "reasons": [
+      "stale-section-redirect"
     ]
   }
 }

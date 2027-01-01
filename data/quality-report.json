@@ -1,17 +1,67 @@
 {
-  "at": "2026-12-31T10:02:12.917Z",
+  "at": "2027-01-01T01:44:52.593Z",
   "articles": {
-    "strong": 92,
+    "strong": 102,
     "improvable": 0,
     "weak": 0
   },
   "trends": {
-    "strong": 21,
+    "strong": 34,
     "improvable": 0,
     "weak": 0
   },
-  "open": 113,
+  "open": 136,
   "stories": [
+    {
+      "id": "articles/2026-12-31-virginia-state-of-emergency-cyberattacks/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-real-madrid-jj-gabriel-man-utd-transfer/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-boston-celtics-13-game-win-streak/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-global-chip-industry-tensions-us-china-2026/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-global-concerns-post-quantum-cryptography-2026/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-meta-smart-glasses-netherlands-ban/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-liverpool-chiesa-stunning-comeback-aston-villa-2026/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-al-jazeera-cameraman-killed-sudan-drone-strike-gedaref/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-us-death-bets-act-analysis-2026/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2026-12-31-spacex-anthropic-grok-ai-dispute/",
+      "class": "strong",
+      "open": true
+    },
     {
       "id": "articles/2026-12-30-snapchat-settlement-teen-safety/",
       "class": "strong",
@@ -473,7 +523,22 @@
       "open": true
     },
     {
+      "id": "trends/acteur-peter-walker-8c2c/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/alexander-zverev-42db/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/bb-seguridade-dividendos-62fb/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/boeing-16f4/",
       "class": "strong",
       "open": true
     },
@@ -483,7 +548,17 @@
       "open": true
     },
     {
+      "id": "trends/covid-news-today-b6b4/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/emirates-ba24/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/felix-bolanos-4022/",
       "class": "strong",
       "open": true
     },
@@ -503,12 +578,32 @@
       "open": true
     },
     {
+      "id": "trends/ia-2613/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/ivan-toney-444e/",
       "class": "strong",
       "open": true
     },
     {
+      "id": "trends/king-charles-stripped-honours-list-36af/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/la-catalina-5453/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/lebron-james-c4d4/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/marie-philip-poulin-17d0/",
       "class": "strong",
       "open": true
     },
@@ -523,7 +618,17 @@
       "open": true
     },
     {
+      "id": "trends/permis-de-conduire-19c0/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/plan-cadastral-piratage-24b1/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/sbs-3cf2/",
       "class": "strong",
       "open": true
     },
@@ -534,6 +639,11 @@
     },
     {
       "id": "trends/shelao-5c78/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/the-traitors-c889/",
       "class": "strong",
       "open": true
     },
@@ -564,6 +674,11 @@
     },
     {
       "id": "trends/trend-b67b/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/uidai-email-update-3ef5/",
       "class": "strong",
       "open": true
     },
