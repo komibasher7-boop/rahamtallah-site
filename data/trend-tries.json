@@ -130,5 +130,9 @@
   "flightradar24": {
     "at": "2027-01-01T23:33:14.572Z",
     "reason": "only 2 publishers could be read"
+  },
+  "ahsoka": {
+    "at": "2027-01-01T23:34:00.325Z",
+    "reason": "rejected by permanent quality gate (duplicate:2027-01-01-disney-ahsoka-season-2-trailer)"
   }
 }
