@@ -477,6 +477,55 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2027-01-01T22:46:13.856Z",
+      "published": 2,
+      "tries": [
+        {
+          "topic": "Google has announced significant price increases for its upcoming Pixel 11 smartphone lineup, raising prices by up to $350 as the company kicks off the new year",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "Grand Theft Auto 6 has achieved monumental commercial success, with estimated global sales reaching 65.4 million copies within its first 40 days.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "SpaceX has begun rolling out its Grok 5 AI model in preview mode specifically tailored for advanced programming and engineering tasks.",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "Sudanese military and political leaders have escalated diplomatic and security rhetoric against neighboring Ethiopia following deadly border escalations and dro",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Leeds United delivered a commanding performance against Everton, securing a crucial victory that temporarily lifts them into fourth place in the English league ",
+          "status": "published"
+        },
+        {
+          "topic": "Disney has released the full official trailer for the second season of its acclaimed sci-fi series Ahsoka to ring in the new year.",
+          "status": "published"
+        },
+        {
+          "topic": "Classic cinematic horror icons including Bela Lugosi's Dracula and Boris Karloff's Frankenstein have officially entered the public domain.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "The U.S. government and NASA have extended their operational commitments to the International Space Station through 2032 while outlining plans for a lunar base.",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "Google has received a second federal FCC approval for constructing an ambitious orbital artificial intelligence data center.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        }
+      ]
     }
   ]
 }
