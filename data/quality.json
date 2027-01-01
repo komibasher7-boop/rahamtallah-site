@@ -717,5 +717,7 @@
       "publishers": 7
     }
   },
-  "held": {}
+  "held": {
+    "articles/2027-01-01-parcoursup-france-cyberattack-millions-records/": "weak-pending-prune:noindex-unapproved"
+  }
 }
