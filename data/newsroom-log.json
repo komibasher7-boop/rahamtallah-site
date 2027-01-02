@@ -526,6 +526,55 @@
           "reason": "no-verified-photo"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T00:16:28.999Z",
+      "published": 2,
+      "tries": [
+        {
+          "topic": "Anthropic admits unintentional data exposure of user chats and location info to a fraud-detection third party",
+          "status": "published"
+        },
+        {
+          "topic": "New York City implements a mandatory 72-hour reporting rule for critical artificial intelligence incidents",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Global concerns as researchers identify the new PJ.2.1 COVID-19 variant spreading across 21 countries",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "Sudan's military leader Al-Burhan accuses Ethiopia of backing border attacks and warns of regional conflict",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Darts sensation Luke Littler reaches world championship semi-finals after spectacular victory over Rob Cross",
+          "status": "refused",
+          "reason": "duplicate:luke-littler-0bd1"
+        },
+        {
+          "topic": "Beijing vows retaliation against new U.S. restrictions on Chinese car imports and sales",
+          "status": "published"
+        },
+        {
+          "topic": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein enter the public domain in 2027",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Global market anxiety rises over the massive energy demands and economic infrastructure costs of AI",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "South Korea reports semiconductor chips accounted for over 52 percent of national export value in December",
+          "status": "refused",
+          "reason": "duplicate"
+        }
+      ]
     }
   ]
 }
