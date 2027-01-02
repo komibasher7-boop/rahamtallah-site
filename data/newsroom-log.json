@@ -676,6 +676,54 @@
           "reason": "duplicate"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T11:36:35.680Z",
+      "published": 3,
+      "tries": [
+        {
+          "topic": "SpaceX has launched a preliminary version of Grok 5 geared towards software engineering and coding tasks.",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "New York City has officially implemented legislation requiring critical artificial intelligence incidents to be reported within a 72-hour window.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "India has instituted new regulatory mandates requiring all new messaging app accounts on platforms like WhatsApp to be linked directly to a physical phone SIM c",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Sudan's Army Chief Field Marshal El-Burhan stated that the government possesses concrete evidence proving recent military attacks on El Gedaref and the Blue Nil",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Rafael Benitez has been officially appointed as the new manager of English football club Ipswich Town.",
+          "status": "published"
+        },
+        {
+          "topic": "Snap has agreed to a $350 million settlement involving enhanced platform safety features and protections for underage users against online predators.",
+          "status": "published"
+        },
+        {
+          "topic": "South Korea reported that advanced semiconductor chips accounted for over 52 percent of its total export value in December.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Anthropic admitted that chat titles and location information belonging to certain users were accidentally transmitted to a third-party fraud detection vendor.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Classic cinematic horror icons Dracula and Frankenstein have officially entered the public domain under copyright expiration rules.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
