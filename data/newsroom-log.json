@@ -774,6 +774,54 @@
           "reason": "no-verified-photo"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T15:34:16.087Z",
+      "published": 3,
+      "tries": [
+        {
+          "topic": "Lithuania has raised its cyber alert level following a significant data breach affecting 2.9 million accounts on its government portal.",
+          "status": "refused",
+          "reason": "only 0 publishers could be read"
+        },
+        {
+          "topic": "The European Union's Digital Markets Act has helped Mozilla's Firefox secure 8 million new users across Europe.",
+          "status": "refused",
+          "reason": "article too short (309 words, needs 450), the sources hold too few facts"
+        },
+        {
+          "topic": "US export controls restricting the export of advanced artificial intelligence chips to China have officially gone into effect.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Sudan's army chief, Field Marshal Al-Burhan, stated that the country has gathered evidence showing recent military attacks on El Gedaref and the Blue Nile origi",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Manchester United's winning run came to an abrupt halt as title-chasing Brighton secured a dominant four-goal victory.",
+          "status": "published"
+        },
+        {
+          "topic": "A new research study suggests that artificial intelligence has successfully assisted in addressing the Riemann hypothesis in mathematics.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "France reported a record-breaking month for electric vehicle sales in December, with over 87,000 registrations driven heavily by Tesla and Renault.",
+          "status": "published"
+        },
+        {
+          "topic": "Concerns have been raised regarding potential electronic interference and navigation disruptions for shipping vessels traveling through the Strait of Hormuz.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Amazon has introduced a substantial price reduction on the Oura Ring 5, marking a notable discount for the compact smart ring.",
+          "status": "published"
+        }
+      ]
     }
   ]
 }
