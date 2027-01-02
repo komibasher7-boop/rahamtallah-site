@@ -1,159 +1,162 @@
 {
-  "updated": "2027-01-01T23:52:45.689Z",
+  "updated": "2027-01-02T00:19:13.163Z",
   "items": [
     {
       "term": "iran",
       "countries": [
         "IN",
-        "BR",
         "FR",
         "MX",
-        "AU",
+        "ID",
         "EG",
         "DZ"
       ],
       "category": "world",
-      "news": "https://www.msn.com/en-us/news/other/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-on-tehran/ar-AA2kMZSI",
+      "news": "https://www.msn.com/en-us/news/other/trump-meets-national-security-team-on-iran-as-potential-strikes-loom/ar-AA2kMzTm",
       "why": {
-        "ar": "شن الرئيس الأمريكي دونالد ترامب غارات جوية مشتركة مع إسرائيل على أهداف في إيران، مما يمثل تصعيداً كبيراً في النزاع المستمر منذ 10 أشهر.",
-        "en": "US President Donald Trump ordered joint airstrikes with Israel against targets in Iran, marking a major escalation in the 10-month-old conflict.",
-        "fr": "Le président américain Donald Trump a ordonné des frappes aériennes conjointes avec Israël contre des cibles en Iran, marquant une escalade majeure du conflit vieux de 10 mois."
+        "ar": "شنت الولايات المتحدة وإسرائيل ضربات جوية جديدة ضد أهداف في إيران شملت طهران وكرج ومشهد.",
+        "en": "The United States and Israel launched new airstrikes against targets inside Iran, including Tehran, Karaj, and Mashhad.",
+        "fr": "Les États-Unis et Israël ont lancé de nouvelles frappes aériennes contre des cibles en Iran, notamment à Téhéran, Karaj et Machhad."
       },
       "summary": {
-        "ar": "بدأت القوات الأمريكية والإسرائيلية حملة ضربات جوية واسعة ضد مواقع في إيران، بما في ذلك طهران وكرج ومشهد، وذلك بعد مشاورات مكثفة بين الرئيس ترامب وفريقه للأمن القومي. تأتي هذه العملية بعد ضغوط اقتصادية مستمرة وحصار بحري فرضته واشنطن لتقليص إيرادات النفط الإيرانية. التقى ترامب مؤخراً برئيس الوزراء الإسرائيلي جادي آيزنكوت لمناقشة التهديدات النووية والكيماوية المزعومة لإيران. تثير هذه الخطوة قلقاً دولياً واسعاً بينما لم تصدر واشنطن بعد تقييماً رسمياً للأضرار أو تفاصيل الأهداف المستهدفة. يأتي التصعيد قبل أيام قليلة من تولي كونغرس جديد بقيادة ديمقراطية مهامه في الولايات المتحدة.",
-        "en": "US and Israeli forces have launched a joint campaign of airstrikes against targets in Iran, including Tehran, Karaj, and Mashhad, following consultations between President Trump and his national security team. This operation follows months of economic pressure and a U.S. naval blockade intended to starve the Islamic Republic of oil revenues. President Trump recently hosted Israeli Prime Minister Gadi Eisenkot to discuss alleged Iranian nuclear and chemical weapon ambitions. While the U.S. has not released official damage assessments, the military action marks a significant intensification of hostilities. The escalation occurs just days before a new, Democrat-controlled Congress takes office in the U.S.",
-        "fr": "Les forces américaines et israéliennes ont lancé une campagne de frappes aériennes conjointes contre des cibles en Iran, notamment Téhéran, Karaj et Mashhad, suite à des consultations entre le président Trump et son équipe de sécurité nationale. Cette opération fait suite à des mois de pression économique et à un blocus naval américain visant à priver la République islamique de ses revenus pétroliers. Le président Trump a récemment reçu le Premier ministre israélien Gadi Eisenkot pour discuter des prétendues ambitions nucléaires et chimiques de l'Iran. Bien que les États-Unis n'aient pas encore publié d'évaluation officielle des dommages, cette action militaire marque une intensification significative des hostilités. L'escalade intervient quelques jours avant l'entrée en fonction d'un nouveau Congrès contrôlé par les démocrates aux États-Unis."
+        "ar": "شنت الولايات المتحدة وإسرائيل ضربات جوية على إيران ليل الجمعة، في أول هجوم كبير ضد أهداف داخل البلاد منذ الصيف. وعقد الرئيس الأمريكي دونالد ترامب اجتماعات يوم الجمعة لمناقشة خيارات الضربات، بينما أظهرت بيانات تتبع الطيران إقلاع قاذفات بي-1 من الولايات المتحدة وطائرات تزويد بالوقود من قاعدة العديد في قطر. وأفادت وسائل إعلام رسمية إيرانية بوقوع انفجارات في العاصمة طهران ومدينة مشهد ومحافظة أصفهان التي تضم موقع نطنز النووي. وأعرب ترامب عن إحباطه من عدم تفكيك إيران لبرنامجها النووي واستمرارها في مهاجمة السفن التجارية في مضيق هرمز. وقد تؤدي هذه الموجة الجديدة من الضربات إلى إعادة إشعال نزاع يقترب من عامه الأول في أواخر فبراير.",
+        "en": "The United States and Israel launched airstrikes against Iran on Friday night, marking the first major attack inside the country since the summer. President Donald Trump held meetings Friday to discuss strike options, while flight trackers showed B-1 bombers taking off from the U.S. and aerial tankers leaving Al Udeid Air Base in Qatar. Iranian state media reported explosions in Tehran, Mashhad, and Isfahan province, which houses the Natanz nuclear site and Pickaxe Mountain. Trump has expressed frustration over Iran not dismantling its nuclear program and continuing attacks on commercial ships in the Strait of Hormuz. The new wave of strikes could reignite a conflict that is approaching its one-year mark in late February.",
+        "fr": "Les États-Unis et Israël ont mené des frappes aériennes contre l'Iran vendredi soir, marquant la première attaque majeure dans le pays depuis l'été. Le président américain Donald Trump a tenu des réunions vendredi pour discuter des options de frappe, tandis que des bombardiers B-1 décollaient des États-Unis et des avions ravitailleurs quittaient la base d'Al-Udeid au Qatar. Les médias d'État iraniens ont fait état d'explosions à Téhéran, Machhad et dans la province d'Ispahan, où se trouve le site nucléaire de Natanz. Trump a exprimé sa frustration face au maintien du programme nucléaire iranien et aux attaques contre des navires commerciaux dans le détroit d'Ormuz. Cette nouvelle vague de frappes risque de raviver un conflit qui approche de sa première année fin février."
       }
     },
     {
-      "term": "al jazeera",
+      "term": "ليدز ضد إيفرتون",
       "countries": [
-        "DE",
-        "CA",
-        "AU",
-        "AE"
-      ],
-      "category": "world",
-      "news": "https://www.watson.ch/international/tv/803857469-al-jazeera-kameramann-bei-drohnenangriff-auf-hotel-im-sudan-getoetet",
-      "why": {
-        "ar": "قُتل مصور يعمل في شبكة الجزيرة خلال هجوم بطائرة بدون طيار استهدف فندقاً في مدينة القضارف بشرق السودان.",
-        "en": "An Al Jazeera cameraman was killed during a drone strike that hit a hotel in the eastern Sudanese city of Gedaref.",
-        "fr": "Un caméraman d'Al Jazeera a été tué lors d'une attaque de drone ayant visé un hôtel dans la ville soudanaise de Gedaref."
-      },
-      "summary": {
-        "ar": "لقي مصور يعمل لدى شبكة الجزيرة مصرعه في هجوم بطائرة مسيرة استهدف فندقاً كانت تقيم فيه طاقم القناة بمدينة القضارف في شرق السودان. لم تعلن أي جهة مسؤوليتها عن الهجوم، ولا يزال الطرف المسؤول غامضاً في ظل النزاع المسلح المستمر منذ أبريل 2023. يمزق السودان صراع على السلطة بين الجيش والقوات شبه العسكرية للدعم السريع، مما أدى إلى أكبر أزمة إنسانية في العالم. تعد القضارف منطقة استراتيجية تستقبل أعداداً كبيرة من النازحين الفارين من مناطق القتال. طالبت الشبكة بفتح تحقيق عاجل لتحديد ملابسات استهداف فريقها الصحفي في منطقة تشهد استخداماً مكثفاً للطائرات المسيرة.",
-        "en": "A cameraman for Al Jazeera was killed when a combat drone struck a hotel housing the network's crew in the city of Gedaref, eastern Sudan. It remains unclear which warring party was responsible for the attack, as both the Sudanese army and the Rapid Support Forces frequently deploy drones. The conflict, which began in April 2023, has displaced millions and created the world's largest humanitarian crisis. Gedaref, located near the Ethiopian border, serves as a crucial refuge for civilians fleeing the violence. Al Jazeera has called for an urgent investigation into the drone strike that claimed their journalist's life.",
-        "fr": "Un caméraman travaillant pour Al Jazeera a été tué lorsqu'un drone de combat a frappé un hôtel abritant l'équipe de la chaîne dans la ville de Gedaref, à l'est du Soudan. Il reste incertain quelle partie en conflit est responsable de l'attaque, car l'armée soudanaise et les Forces de soutien rapide utilisent fréquemment des drones. Le conflit, qui a débuté en avril 2023, a déplacé des millions de personnes et créé la plus grande crise humanitaire au monde. Gedaref, située près de la frontière éthiopienne, sert de refuge crucial aux civils fuyant la violence. Al Jazeera a demandé l'ouverture d'une enquête urgente sur la frappe de drone qui a coûté la vie à leur journaliste."
-      }
-    },
-    {
-      "term": "lula veta",
-      "countries": [
-        "BR"
-      ],
-      "category": "business",
-      "news": "https://oglobo.globo.com/economia/noticia/2027/01/01/lula-veta-regra-aprovada-por-parlamentares-que-poupava-congresso-e-judiciario-de-cortes-para-cumprir-meta-fiscal.ghtml",
-      "why": {
-        "ar": "استخدم الرئيس البرازيلي لولا دا سيلفا حق النقض ضد مادة في قانون الميزانية كانت تستثني الكونغرس والقضاء من تخفيضات الإنفاق.",
-        "en": "Brazilian President Lula da Silva vetoed a provision in the budget law that exempted the Congress and the Judiciary from spending cuts.",
-        "fr": "Le président brésilien Lula da Silva a opposé son veto à une disposition de la loi budgétaire qui exemptait le Congrès et le pouvoir judiciaire des coupes budgétaires."
-      },
-      "summary": {
-        "ar": "أقر الرئيس البرازيلي لولا دا سيلفا قانون الميزانية لعام 2027 مع إجراء فيتوات جزئية، أبرزها رفض القاعدة التي كانت تحمي الكونغرس والسلطة القضائية من تخفيضات الإنفاق الضرورية لتحقيق المستهدف المالي. تهدف الحكومة من هذا الإجراء إلى ضمان مشاركة جميع فروع الدولة في التزامات الانضباط المالي بدلاً من تحميل السلطة التنفيذية العبء وحدها. بررت الحكومة قرارها بأن الاستثناء يضر بالمصلحة العامة ويخل بجهود الاستقرار المالي. يتوجب على الحكومة تحقيق فائض أولي في الإيرادات يتجاوز النفقات بـ 73.22 مليار ريال، ويمكن للكونغرس لاحقاً التصويت لإلغاء هذا الفيتو.",
-        "en": "Brazilian President Luiz Inácio Lula da Silva sanctioned the 2027 budget guidelines with partial vetoes, specifically overturning a rule that protected the Congress and the Judiciary from spending freezes required to meet fiscal targets. The government argued that the provision contradicted the public interest by placing the burden of fiscal consolidation exclusively on the executive branch. To meet the 2027 fiscal goals, the central government must ensure revenues exceed expenditures by R$ 73.22 billion. The presidential veto takes effect immediately, though Congress retains the power to convene a session to potentially overturn it.",
-        "fr": "Le président brésilien Luiz Inácio Lula da Silva a sanctionné les directives budgétaires de 2027 avec des veto partiels, renversant spécifiquement une règle qui protégeait le Congrès et le pouvoir judiciaire des gels de dépenses nécessaires pour atteindre les objectifs fiscaux. Le gouvernement a fait valoir que cette disposition contredisait l'intérêt public en faisant peser la charge de la consolidation fiscale exclusivement sur le pouvoir exécutif. Pour atteindre les objectifs fiscaux de 2027, le gouvernement central doit s'assurer que les revenus dépassent les dépenses de 73,22 milliards de R$. Le veto présidentiel prend effet immédiatement, bien que le Congrès conserve le pouvoir de convoquer une session pour éventuellement l'annuler."
-      }
-    },
-    {
-      "term": "ciberataque bancos",
-      "countries": [
-        "ES"
-      ],
-      "category": "tech",
-      "news": "https://www.msn.com/es-es/noticias/otras/varios-bancos-de-italia-se-ven-obligados-a-paralizar-sus-servicios-digitales-hasta-el-4-de-enero-tras-un-ciberataque/ar-AA2kGs2y",
-      "why": {
-        "ar": "اضطرت عدة بنوك إيطالية لتعليق خدماتها المصرفية الرقمية بعد تعرضها لهجوم إلكتروني استهدف بنيتها التكنولوجية.",
-        "en": "Several Italian banks were forced to suspend digital banking services following a cyberattack that targeted their technological infrastructure.",
-        "fr": "Plusieurs banques italiennes ont été contraintes de suspendre leurs services bancaires numériques après avoir été victimes d'une cyberattaque visant leur infrastructure technologique."
-      },
-      "summary": {
-        "ar": "علقت بنوك إيطالية كبرى خدماتها عبر الإنترنت وتطبيقات الهاتف المحمول حتى 4 يناير كإجراء وقائي ضد مخاطر أمنية بعد اختراق بنيتها التقنية خلال فترة عيد الميلاد. تأثر بهذا الإجراء حوالي 3.2 مليون حساب مصرفي وخمسة ملايين مستخدم للخدمات الرقمية التابعة لاتحاد الخدمات المصرفية. يأتي هذا الهجوم في سلسلة من الحوادث السيبرانية التي ضربت القطاع المالي في أوروبا مؤخراً، بما في ذلك هجوم على أكبر بنك في البرتغال وحوادث سابقة في إسبانيا. تُنفذ البنوك حالياً تدخلات تقنية مكثفة لتعزيز أمن أنظمتها، في وقت يحذر فيه البنك المركزي الأوروبي من تزايد مخاطر الهجمات المدعومة بالذكاء الاصطناعي.",
-        "en": "Several major Italian banks have suspended online banking and mobile app services until January 4 as a preventive security measure following a breach of their technological infrastructure during the Christmas period. The suspension affects approximately 3.2 million current accounts and five million users of the Italian Banking Services Consortium. This cyberattack follows a series of similar incidents targeting the European financial sector, including a breach at Portugal's largest bank and previous events in Spain. Banks are currently undergoing technical interventions to reinforce security systems as the ECB warns of increased risks from AI-backed cyber threats.",
-        "fr": "Plusieurs grandes banques italiennes ont suspendu leurs services bancaires en ligne et leurs applications mobiles jusqu'au 4 janvier par mesure de sécurité préventive, suite à une violation de leur infrastructure technologique pendant la période de Noël. Cette suspension affecte environ 3,2 millions de comptes courants et cinq millions d'utilisateurs du Consortium des services bancaires italiens. Cette cyberattaque fait suite à une série d'incidents similaires visant le secteur financier européen, notamment une intrusion dans la plus grande banque portugaise et des événements précédents en Espagne. Les banques procèdent actuellement à des interventions techniques intensives pour renforcer leurs systèmes de sécurité, alors que la BCE met en garde contre les risques accrus des cybermenaces soutenues par l'intelligence artificielle."
-      }
-    },
-    {
-      "term": "sk하이닉스",
-      "countries": [
-        "KR"
-      ],
-      "category": "business",
-      "news": "https://www.yna.co.kr/view/AKR20261231151700003",
-      "why": {
-        "ar": "أعلنت شركة SK هينيكس عن خطط لنقل إداراتها الاستراتيجية والمالية إلى مقر مجموعة SK الرئيسي في سيول بحلول عام 2028.",
-        "en": "SK Hynix announced plans to relocate its strategic and financial departments to the SK Group headquarters in Seoul by 2028.",
-        "fr": "SK Hynix a annoncé son intention de transférer ses départements stratégiques et financiers au siège du groupe SK à Séoul d'ici 2028."
-      },
-      "summary": {
-        "ar": "تعتزم شركة SK هينيكس نقل أقسامها الرئيسية، بما في ذلك الإدارة الاستراتيجية والمالية والمبيعات، إلى مبنى \"سيرين\" في سيول حيث يقع مقر مجموعة SK الرئيسي، وذلك بحلول عام 2028. تأتي هذه الخطوة في إطار إعادة تنظيم هيكلية شاملة تهدف إلى تحسين كفاءة العمليات داخل شركات المجموعة. تزامنت هذه الخطة مع قيام الشركة بشراء قطعة أرض كبيرة في حي جانجنام كجزء من توسعاتها العقارية والاستراتيجية. تعد SK هينيكس اليوم أكبر مصدر للأرباح داخل مجموعة SK، حيث حققت أرباحاً تشغيلية ضخمة خلال العام الماضي. تأتي هذه التغييرات في ظل مخاوف من تباطؤ في قطاع أشباه الموصلات مما أثر على قيمة أسهم الشركة في البورصة.",
-        "en": "SK Hynix plans to relocate its major departments, including strategy, finance, and sales, to the Seorin Building in Seoul, where the SK Group headquarters is located, by 2028. This move is part of a broader corporate restructuring intended to improve operational efficiency across the group's affiliates. Concurrently, the company recently purchased a large site in the Gangnam district for strategic development. SK Hynix currently serves as the largest profit center for SK Group, having reported significant operating profits over the past year. These organizational changes occur amidst market concerns regarding a slowdown in the semiconductor sector.",
-        "fr": "SK Hynix prévoit de transférer ses principaux départements, notamment la stratégie, la finance et les ventes, vers le bâtiment Seorin à Séoul, où se trouve le siège du groupe SK, d'ici 2028. Ce déménagement fait partie d'une restructuration d'entreprise plus large visant à améliorer l'efficacité opérationnelle parmi les sociétés affiliées au groupe. Parallèlement, l'entreprise a récemment acheté un grand site dans le quartier de Gangnam pour un développement stratégique. SK Hynix est actuellement le plus grand centre de profit pour le groupe SK, ayant enregistré des bénéfices d'exploitation importants au cours de l'année écoulée. Ces changements organisationnels surviennent dans un contexte de préoccupations du marché concernant un ralentissement du secteur des semi-conducteurs."
-      }
-    },
-    {
-      "term": "leeds vs everton",
-      "countries": [
-        "AE",
+        "SA",
+        "MA",
+        "DZ",
         "IQ"
       ],
       "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/farke-celebrates-new-deal-as-leeds-hammer-everton/ar-AA2kLZSO",
+      "news": "https://www.yallakora.com/epl/3033/news/580621/%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a-%d9%84%d9%8a%d8%af%d8%b2-%d9%8a%d8%aa%d9%82%d8%af%d9%85-%d9%84%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d8%b6%d8%af-%d8%a5%d9%8a%d9%81%d8%b1%d8%aa%d9%88%d9%86",
       "why": {
-        "ar": "فاز ليدز يونايتد على إيفرتون بنتيجة 3-1 ليصعد مؤقتاً إلى المركز الرابع في الدوري الإنجليزي الممتاز.",
-        "en": "Leeds United defeated Everton 3-1 to climb into the top four of the English Premier League provisionally.",
-        "fr": "Leeds United a battu Everton 3-1 pour se hisser provisoirement à la quatrième place de la Premier League anglaise."
+        "ar": "فاز ليدز يونايتد على ضيفه إيفرتون 3-1 في افتتاح الجولة 19 من الدوري الإنجليزي الممتاز ليصعد مؤقتا إلى المركز الرابع.",
+        "en": "Leeds United defeated Everton 3-1 in the opening match of Premier League round 19, temporarily climbing to fourth place.",
+        "fr": "Leeds United a battu Everton 3-1 en ouverture de la 19e journée de Premier League, se hissant provisoirement à la quatrième place."
       },
       "summary": {
-        "ar": "حقق ليدز يونايتد فوزاً مهماً بنتيجة 3-1 على إيفرتون في افتتاح الجولة التاسعة عشرة من الدوري الإنجليزي الممتاز. سجل أهداف ليدز كل من نواه أوكافور وشون لونجستاف ودومينيك كالفرت-لوين في شوط أول مهيمن، بينما سجل كارلوس ألكاراز هدف إيفرتون الوحيد. بهذا الفوز، ارتقى ليدز إلى المركز الرابع متفوقاً على ليفربول بفارق الأهداف، مما يعزز آماله في التأهل للبطولات الأوروبية. احتفل المدير الفني دانييل فارك بهذا الفوز بعد تجديد عقده مع النادي مؤخراً حتى عام 2029. في المقابل، يمر إيفرتون بسلسلة من النتائج السلبية، مما يضع ضغوطاً متزايدة على مدربه ديفيد مويس.",
-        "en": "Leeds United secured a 3-1 victory over Everton in the opening match of the 19th round of the English Premier League. Noah Okafor, Sean Longstaff, and Dominic Calvert-Lewin scored for Leeds in a dominant first half, while Charly Alcaraz netted a late consolation goal for the visitors. The win moves Leeds into fourth place, leapfrogging Liverpool on goal difference and boosting their Champions League qualification hopes. Leeds manager Daniel Farke celebrated the win following the recent extension of his contract until 2029. Conversely, Everton's winless streak continues, leaving manager David Moyes under significant pressure.",
-        "fr": "Leeds United a remporté une victoire 3-1 contre Everton lors du match d'ouverture de la 19e journée de la Premier League anglaise. Noah Okafor, Sean Longstaff et Dominic Calvert-Lewin ont marqué pour Leeds lors d'une première mi-temps dominante, tandis que Charly Alcaraz a inscrit un but de consolation tardif pour les visiteurs. Cette victoire propulse Leeds à la quatrième place, dépassant Liverpool à la différence de buts et renforçant leurs espoirs de qualification pour la Ligue des champions. L'entraîneur de Leeds, Daniel Farke, a célébré la victoire après la récente prolongation de son contrat jusqu'en 2029. À l'inverse, la série sans victoire d'Everton se poursuit, laissant l'entraîneur David Moyes sous une pression importante."
+        "ar": "حقق ليدز يونايتد فوزا ثمينا على إيفرتون بنتيجة 3-1 مساء الجمعة في افتتاح الجولة التاسعة عشرة من الدوري الإنجليزي الممتاز. وسجل ليدز أهدافه الثلاثة في الشوط الأول عبر نواه أوكافور في الدقيقة التاسعة، وشون لونجستاف في الدقيقة الرابعة والعشرين، ودومينيك كالفرت-لوين في الدقيقة الأخيرة من الشوط. وقلص الأرجنتيني كارلوس ألكاراز الفارق لإيفرتون في الدقيقة الثمانين. وبهذا الفوز رفع ليدز رصيده إلى 33 نقطة من 19 مباراة في المركز الرابع متقدما بفارق الأهداف عن ليفربول، بينما تجمد رصيد إيفرتون عند 19 نقطة في المركز الرابع عشر.",
+        "en": "Leeds United secured a 3-1 victory over Everton on Friday evening in the opening match of Premier League round 19. Leeds scored all three goals in the first half through Noah Okafor in the 9th minute, Sean Longstaff in the 24th minute, and Dominic Calvert-Lewin in the final minute before the break. Carlos Alcaraz pulled one back for Everton in the 80th minute. With this win, Leeds reached 33 points from 19 matches to move into fourth place on goal difference ahead of Liverpool, while Everton remained on 19 points in 14th place.",
+        "fr": "Leeds United s'est imposé 3-1 face à Everton vendredi soir en ouverture de la 19e journée de Premier League. Leeds a inscrit ses trois buts en première période grâce à Noah Okafor (9e), Sean Longstaff (24e) et Dominic Calvert-Lewin juste avant la pause. Carlos Alcaraz a réduit l'écart pour Everton à la 80e minute. Grâce à cette victoire, Leeds totalise 33 points en 19 matchs et prend la quatrième place à la différence de buts devant Liverpool, tandis qu'Everton reste 14e avec 19 points."
       }
     },
     {
-      "term": "scout op kashvi breakup",
+      "term": "leeds united – everton",
       "countries": [
-        "IN"
+        "MA",
+        "DZ"
       ],
-      "category": "culture",
-      "news": "https://www.freepressjournal.in/entertainment/meri-galtiyaan-hai-bigg-boss-20s-scout-op-confirms-breakup-with-kaashvi-hiranandani-says-i-take-full-responsibility-video",
+      "category": "sports",
+      "news": "https://www.msn.com/en-my/news/other/farke-celebrates-new-deal-as-leeds-hammer-everton/ar-AA2kMKti",
       "why": {
-        "ar": "أكد صانع المحتوى الهندي Scout OP انفصاله عن كاشفي هيرانانداني خلال بث مباشر على يوتيوب.",
-        "en": "Indian content creator Scout OP confirmed his breakup with Kaashvi Hiranandani during a YouTube livestream.",
-        "fr": "Le créateur de contenu indien Scout OP a confirmé sa rupture avec Kaashvi Hiranandani lors d'un livestream sur YouTube."
+        "ar": "احتفل المدرب دانييل فاركي بعقده الجديد بفوز ليدز يونايتد على إيفرتون 3-1 وصعوده إلى المربع الذهبي في الدوري الإنجليزي.",
+        "en": "Manager Daniel Farke celebrated his new contract as Leeds United beat Everton 3-1 to climb into the Premier League top four.",
+        "fr": "L'entraîneur Daniel Farke a célébré son nouveau contrat avec une victoire 3-1 de Leeds United contre Everton, propulsant le club dans le top 4."
       },
       "summary": {
-        "ar": "أعلن صانع المحتوى الشهير في مجال الألعاب، المعروف باسم Scout OP، انفصاله رسمياً عن كاشفي هيرانانداني خلال بث حي على قناته في يوتيوب. أكد الثنائي أن القرار كان متبادلاً وأنهما يخططان للبقاء كأصدقاء في المستقبل. وأوضح Scout OP أن أفعاله السابقة، بما في ذلك مشاركته في برنامج \"Bigg Boss 20\"، قد أثرت على علاقتهما بشكل كبير. شدد صانع المحتوى على تحمله المسؤولية الكاملة عن الموقف دون توجيه لوم لأي طرف آخر. انتشرت مقاطع الفيديو الخاصة بالبث بسرعة على منصات التواصل الاجتماعي، مما أثار ردود فعل واسعة بين معجبي مجتمع الألعاب في الهند.",
-        "en": "Popular gaming creator Scout OP, born Tanmay Singh, has confirmed his separation from Kaashvi Hiranandani during a YouTube livestream. The content creator explained that the decision was mutual and that they intended to remain friends. Scout OP acknowledged that his actions, including his time on the show 'Bigg Boss 20', had negatively impacted their relationship. He took full responsibility for the situation, stating clearly that he was not blaming anyone else for the breakup. Clips of the announcement went viral across social media platforms, drawing significant reactions from the Indian gaming community.",
-        "fr": "Le créateur de contenu de jeu populaire Scout OP, de son vrai nom Tanmay Singh, a confirmé sa séparation d'avec Kaashvi Hiranandani lors d'un livestream YouTube. Le créateur de contenu a expliqué que la décision était mutuelle et qu'ils avaient l'intention de rester amis. Scout OP a reconnu que ses actions, y compris son passage dans l'émission 'Bigg Boss 20', avaient eu un impact négatif sur leur relation. Il a pris l'entière responsabilité de la situation, déclarant clairement qu'il ne blâmait personne d'autre pour la rupture. Des clips de l'annonce sont devenus viraux sur les réseaux sociaux, suscitant des réactions importantes de la part de la communauté indienne du jeu vidéo."
+        "ar": "احتفل المدرب الألماني دانييل فاركي بتجديد عقده مع ليدز يونايتد حتى عام 2029 بفوز كبير على إيفرتون بنتيجة 3-1 يوم الجمعة. وسجل نواه أوكافور وشون لونجستاف ودومينيك كالفرت-لوين أهداف ليدز في شوط أول هيمن عليه أصحاب الأرض، قبل أن يسجل تشارلي ألكاراز هدف إيفرتون الوحيد في الدقيقة الثمانين. ورفع هذا الانتصار ليدز إلى مراكز التأهل لدوري أبطال أوروبا متفوقا بفارق الأهداف على ليفربول، معززا آماله في العودة للمنافسات الأوروبية بعد غياب دام قرابة 25 عاما. في المقابل، امتدت سلسلة إيفرتون الخالية من الانتصارات إلى تسع مباريات، مما يزيد الضغط على المدرب ديفيد مويز.",
+        "en": "German manager Daniel Farke celebrated a new contract keeping him at Leeds United until 2029 as his side defeated Everton 3-1 on Friday. Noah Okafor, Sean Longstaff, and Dominic Calvert-Lewin scored in a dominant first half for Leeds, while Charly Alcaraz netted a late consolation goal for Everton in the 80th minute. The victory lifts Leeds into the Champions League qualification spots above Liverpool on goal difference, boosting hopes of a European return after nearly 25 years. Meanwhile, Everton's winless run extended to nine matches, increasing pressure on manager David Moyes.",
+        "fr": "L'entraîneur allemand Daniel Farke a célébré son nouveau contrat jusqu'en 2029 avec une victoire 3-1 de Leeds United contre Everton vendredi. Noah Okafor, Sean Longstaff et Dominic Calvert-Lewin ont marqué lors d'une première mi-temps dominée par Leeds, avant que Charly Alcaraz ne réduise l'écart à la 80e minute. Ce succès place Leeds dans les places qualificatives pour la Ligue des champions, devant Liverpool à la différence de buts, ravivant l'espoir d'un retour européen après près de 25 ans. De son côté, Everton enchaîne un neuvième match sans victoire, accentuant la pression sur David Moyes."
       }
     },
     {
-      "term": "aaron taylor-johnson",
+      "term": "oil prices",
       "countries": [
-        "MX",
+        "US",
+        "CA"
+      ],
+      "category": "business",
+      "news": "https://www.msn.com/en-us/news/money/will-gas-prices-rise-oil-jumps-on-iran-tensions/ar-AA2kGJuW",
+      "why": {
+        "ar": "قفزت أسعار النفط بنحو 6% مع تصاعد التوترات بشأن توجيه ضربات عسكرية أمريكية جديدة ضد إيران.",
+        "en": "Oil prices jumped nearly 6% amid reports that President Donald Trump is weighing fresh military strikes against Iran.",
+        "fr": "Les prix du pétrole ont bondi de près de 6 % alors que Donald Trump envisage de nouvelles frappes militaires contre l'Iran."
+      },
+      "summary": {
+        "ar": "ارتفعت أسعار النفط بنحو 6% عشية رأس السنة الجديدة وسط تقارير تفيد بأن الرئيس الأمريكي دونالد ترامب يدرس استئناف العمليات العسكرية ضد إيران. وبلغ سعر خام برنت نحو 90 دولارا للبرميل، فيما ارتفع خام غرب تكساس الوسيط إلى 81 دولارا للبرميل. ولم ترتفع أسعار البنزين في الولايات المتحدة بعد، حيث استقر المتوسط الوطني عند 3.34 دولار للغالون في 31 ديسمبر. وجاءت هذه الزيادة بعد اجتماع عقده ترامب مع وزير الدفاع بيت هيغسيث، بينما حذر وزير الخارجية الإيراني عباس عراقجي من أن أي عدوان سيواجه برد فوري وحاسم.",
+        "en": "Oil prices jumped nearly 6% on New Year's Eve amid reports that President Donald Trump is considering renewed military action against Iran. Brent crude rose to nearly $90 per barrel, while West Texas Intermediate climbed to $81 per barrel. U.S. gas prices have not risen yet, with the national average holding steady at $3.34 a gallon on December 31. The price surge followed a Cabinet meeting Trump held with Pentagon chief Pete Hegseth, while Iranian Foreign Minister Abbas Araghchi warned that any aggression would receive a prompt and decisive response.",
+        "fr": "Les cours du pétrole ont bondi de près de 6 % le 31 décembre, alors que le président Donald Trump envisagerait de nouvelles frappes contre l'Iran. Le baril de Brent a atteint près de 90 dollars et le WTI a grimpé à 81 dollars. Les prix à la pompe aux États-Unis restent pour l'instant stables à 3,34 dollars le gallon en moyenne. Cette hausse fait suite à une réunion de Trump avec le chef du Pentagone Pete Hegseth, tandis que le ministre iranien des Affaires étrangères Abbas Araghchi a averti que toute agression entraînerait une riposte immédiate et décisive."
+      }
+    },
+    {
+      "term": "trump",
+      "countries": [
+        "GB",
         "IT"
       ],
-      "category": "culture",
-      "news": "https://as.com/meristation/cine/aaron-taylor-johnson-protagonista-de-licantropo-explora-aspectos-perturbadores-de-la-naturaleza-humana-f202612-n/",
+      "category": "world",
+      "news": "https://www.msn.com/en-us/news/other/iran-us-war-latest-explosions-reported-in-two-cities-including-tehran/ar-AA2kMsfy",
       "why": {
-        "ar": "ناقش الممثل آرون تايلور جونسون تحديات دوره في فيلم الرعب الجديد 'Werwulf' للمخرج روبرت إيجرز.",
-        "en": "Actor Aaron Taylor-Johnson discussed the challenges of his role in the new horror film 'Werwulf' by director Robert Eggers.",
-        "fr": "L'acteur Aaron Taylor-Johnson a évoqué les défis de son rôle dans le nouveau film d'horreur 'Werwulf' du réalisateur Robert Eggers."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب شن موجة جديدة من الضربات الجوية والطائرات المسيرة ضد إيران بالتعاون مع إسرائيل.",
+        "en": "U.S. President Donald Trump announced a new wave of aerial and drone strikes against Iran in a joint operation with Israel.",
+        "fr": "Le président américain Donald Trump a annoncé une nouvelle vague de frappes aériennes et de drones contre l'Iran, menée conjointement avec Israël."
       },
       "summary": {
-        "ar": "يتحدث الممثل آرون تايلور جونسون عن تجربته المكثفة في تصوير فيلم الرعب \"Werwulf\"، حيث أمضى ستة أسابيع دون كلام وتدرب على المشي على أربع أطراف لتقمص شخصية العمل. الفيلم، الذي يخرجه روبرت إيجرز، يغوص في جوانب مظلمة من الطبيعة البشرية في القرن الثالث عشر بإنجلترا. يصف تايلور جونسون العمل بأنه استكشاف للخوف والغضب والألم، بينما أشار الممثل ويليم دافو إلى وجود طابع إنساني عميق يتجاوز تقاليد أفلام المستذئبين التقليدية. يهدف المخرج إيجرز إلى تقديم رؤية أصلية تعتمد على وقائع تاريخية ومشاعر إنسانية خام.",
-        "en": "Actor Aaron Taylor-Johnson has detailed his intense preparation for the horror film 'Werwulf', which included going six weeks without speaking and practicing walking on all fours. The film, directed by Robert Eggers, explores the dark facets of human nature set in 13th-century England. Taylor-Johnson describes the project as an investigation of fear, rage, and pain. Co-star Willem Dafoe has noted that the film possesses a deeply human element, moving beyond the traditional werewolf tropes. Director Eggers intends to offer an original vision grounded in both historical reality and raw human emotion.",
-        "fr": "L'acteur Aaron Taylor-Johnson a détaillé sa préparation intense pour le film d'horreur 'Werwulf', qui incluait six semaines sans parler et l'entraînement à marcher à quatre pattes. Le film, réalisé par Robert Eggers, explore les facettes sombres de la nature humaine dans l'Angleterre du XIIIe siècle. Taylor-Johnson décrit le projet comme une investigation de la peur, de la colère et de la douleur. L'acteur Willem Dafoe a noté que le film possède un élément profondément humain, dépassant les tropes traditionnels du loup-garou. Le réalisateur Eggers a l'intention d'offrir une vision originale fondée à la fois sur la réalité historique et sur l'émotion humaine brute."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب شن ضربات جوية وبالصواريخ والطائرات المسيرة على إيران، مما أعاد التوتر إلى الشرق الأوسط بعد أشهر من الجمود. وسُمعت انفجارات في عدة مدن إيرانية بينها طهران وتبريز ومشهد ومصنع للبتروكيماويات في سنندج، في عملية مشتركة مع إسرائيل. وقبل ساعات من الضربات، سحبت المملكة المتحدة طاقمها الدبلوماسي مؤقتا من إيران بسبب الوضع الأمني. وتأتي هذه الهجمات بعد أيام من ضربات أمريكية استهدفت كوبا، بينما حذر رئيس لجنة الأمن القومي في البرلمان الإيراني إبراهيم عزيزي من أن رد إيران قد يمتد إلى خارج المنطقة.",
+        "en": "U.S. President Donald Trump announced fresh missile, aerial, and drone strikes on Iran, plunging the Middle East back into crisis after months of stalemate. Explosions were reported in Tehran, Tabriz, Mashhad, and a petrochemical plant in Sanandaj in what a U.S. official described as a joint operation with Israel. Hours before the strikes, the U.K. temporarily withdrew its diplomatic staff from Iran due to the security situation. The attacks follow U.S. strikes on Cuba earlier in the week, while Iranian lawmaker Ebrahim Azizi warned that Iran's response could extend beyond the region.",
+        "fr": "Le président américain Donald Trump a annoncé de nouvelles frappes aériennes, de missiles et de drones contre l'Iran, replongeant le Moyen-Orient dans la crise. Des explosions ont été entendues à Téhéran, Tabriz, Machhad et dans une usine pétrochimique de Sanandaj, lors d'une opération conjointe avec Israël. Quelques heures plus tôt, le Royaume-Uni avait temporairement retiré son personnel diplomatique d'Iran pour des raisons de sécurité. Ces frappes surviennent après des attaques américaines contre Cuba, tandis que le député iranien Ebrahim Azizi a averti que la riposte de Téhéran pourrait dépasser la région."
+      }
+    },
+    {
+      "term": "tobias harris",
+      "countries": [
+        "US",
+        "FR"
+      ],
+      "category": "sports",
+      "news": "https://sports.yahoo.com/nba/articles/tobias-harris-knows-george-gervin-222505290.html",
+      "why": {
+        "ar": "تحدث توبياس هاريس عن دعم الأسطورة جورج جيرفين لفيكتور ويمبانياما، مع تألقه من مقاعد البدلاء مع سان أنطونيو سبيرز.",
+        "en": "Tobias Harris spoke about George Gervin supporting Victor Wembanyama, while delivering a strong shooting performance off the bench for the Spurs.",
+        "fr": "Tobias Harris a évoqué le soutien de George Gervin à Victor Wembanyama, tout en brillant en sortie de banc avec les Spurs."
+      },
+      "summary": {
+        "ar": "أشاد لاعب كرة السلة توبياس هاريس بأسطورة اللعبة جورج جيرفين المعروف بلقب آيس مان لدعمه المستمر للنجم الشاب فيكتور ويمبانياما. وأكد هاريس أن جيرفين يحرص دائما على مساعدة الجيل الجديد من اللاعبين. وعلى صعيد الملعب، قدم هاريس أداء مثاليا في التسديد من مقاعد البدلاء لصالح فريق سان أنطونيو سبيرز.",
+        "en": "Tobias Harris praised basketball legend George Gervin for supporting young star Victor Wembanyama, noting that Gervin is always focused on investing in the next generation. On the court, Harris delivered a perfect shooting performance from the field off the bench for the San Antonio Spurs.",
+        "fr": "Tobias Harris a salué le soutien de la légende George Gervin envers le jeune prodige Victor Wembanyama, soulignant sa volonté constante d'aider la nouvelle génération. Sur le terrain, Harris s'est également illustré par une adresse parfaite aux tirs en sortie de banc avec les San Antonio Spurs."
+      }
+    },
+    {
+      "term": "emma raducanu",
+      "countries": [
+        "GB",
+        "AU"
+      ],
+      "category": "sports",
+      "news": "https://www.thesun.co.uk/sport/41583271/emma-raducanu-swimming-gym-injury/",
+      "why": {
+        "ar": "كشفت لاعبة التنس البريطانية إيما رادوكانو عن اضطرارها لترك تمارين الصالة الرياضية والاتجاه للسباحة خلال تعافيها من إصابة في الساق.",
+        "en": "British tennis player Emma Raducanu revealed she quit upper-body gym workouts for swimming while recovering from a leg injury ahead of her United Cup return.",
+        "fr": "La joueuse de tennis britannique Emma Raducanu a révélé avoir arrêté la musculation au profit de la natation durant sa rééducation avant son retour à la United Cup."
+      },
+      "summary": {
+        "ar": "أوضحت بطلة التنس البريطانية إيما رادوكانو أنها توقفت عن تمارين الجزء العلوي من الجسم في الصالة الرياضية ولجأت إلى السباحة أثناء تعافيها من كسر إجهادي في ساقها اليمنى. ولم تخض اللاعبة البالغة من العمر 24 عاما أي مباراة منذ يونيو الماضي، حيث اضطرت للانسحاب من بطولة ويمبلدون قبل ساعات من مباراتها الافتتاحية. وتراجعت رادوكانو إلى المركز 107 في التصنيف العالمي بعد أن كانت في المركز العاشر عام 2022. وتستعد الآن للعودة إلى الملاعب وتمثيل بريطانيا في بطولة كأس يونايتد بأستراليا إلى جانب آرثر فيري.",
+        "en": "British tennis star Emma Raducanu revealed she stopped upper-body gym workouts and took up swimming while recovering from a stress fracture in her right leg. The 24-year-old has not played a match since June, when she was forced to withdraw from her Wimbledon opener hours before the match. Raducanu has dropped to No. 107 in the WTA rankings, down from a career-high No. 10 in 2022. She is now set to return to action representing Great Britain at the United Cup in Australia alongside Arthur Fery.",
+        "fr": "La joueuse de tennis britannique Emma Raducanu a confié avoir abandonné la musculation du haut du corps pour la natation durant sa convalescence après une fracture de fatigue à la jambe droite. Âgée de 24 ans, elle n'a plus joué depuis juin, après son forfait de dernière minute à Wimbledon. Redescendue au 107e rang mondial après avoir atteint la 10e place en 2022, elle s'apprête à faire son retour ce week-end pour représenter la Grande-Bretagne à la United Cup en Australie aux côtés d'Arthur Fery."
+      }
+    },
+    {
+      "term": "dylan harper",
+      "countries": [
+        "BR",
+        "MX"
+      ],
+      "category": "sports",
+      "news": "https://www.msn.com/en-us/news/other/dylan-harper-should-follow-stephon-castles-path-to-improvement-from-long-range/ar-AA2kKdvN",
+      "why": {
+        "ar": "رفع ديلان هاربر معدله التهديفي إلى 18.6 نقطة في المباراة، وسط دعوات لتحسين دقته في الرميات الثلاثية التي تبلغ 28.9%.",
+        "en": "Dylan Harper has raised his scoring average to 18.6 points per game, though his three-point shooting has dipped to 28.9%.",
+        "fr": "Dylan Harper a porté sa moyenne à 18,6 points par match, malgré une réussite à trois points en baisse à 28,9 %."
+      },
+      "summary": {
+        "ar": "لفت ديلان هاربر الأنظار في موسمه الثاني بدوري كرة السلة الأمريكي للمحترفين، حيث رفع معدله التهديفي من 11.8 نقطة في الموسم الماضي إلى 18.6 نقطة في المباراة هذا الموسم. ورغم تطوره، يعاني اللاعب الشاب من تراجع دقته في الرميات الثلاثية التي بلغت 28.9% فقط. ويقارن محللون وضعه بزميله ستيفون كاسل الذي نجح في رفع نسبة تسديداته الثلاثية إلى 38.6% هذا الموسم، مما فتح له مساحات أكبر للاختراق والتمرير.",
+        "en": "Dylan Harper has impressed in his sophomore NBA season, increasing his scoring average from 11.8 points per game as a rookie to 18.6 points this season. However, the young guard has struggled from beyond the arc, connecting on just 28.9% of his three-point attempts. Analysts suggest he follow the path of teammate Stephon Castle, who improved his three-point shooting to 38.6% this season, forcing defenders to guard him closer on the perimeter and opening up driving lanes.",
+        "fr": "Dylan Harper s'illustre lors de sa deuxième saison en NBA en faisant passer sa moyenne de 11,8 à 18,6 points par match. Le jeune arrière peine toutefois à longue distance avec seulement 28,9 % de réussite à trois points. Les observateurs l'invitent à suivre l'exemple de son coéquipier Stephon Castle, qui atteint désormais 38,6 % à trois points, ce qui oblige les défenseurs à le serrer de plus près et facilite ses pénétrations."
       }
     },
     {
@@ -165,182 +168,176 @@
       "category": "culture",
       "news": "https://www.watson.ch/leben/populaerkultur/715156732-horrorfilm-werwulf-besucher-verlassen-das-kino-in-scharen",
       "why": {
-        "ar": "شهد فيلم 'Werwulf' للمخرج روبرت إيجرز خروج العديد من المشاهدين من صالات العرض بسبب مشاهده العنيفة.",
-        "en": "Director Robert Eggers' film 'Werwulf' has seen audiences walking out of screenings due to its graphic and intense scenes.",
-        "fr": "Le film 'Werwulf' du réalisateur Robert Eggers a vu des spectateurs quitter les salles de projection en raison de ses scènes graphiques et intenses."
+        "ar": "أثار فيلم الرعب الجديد «ويروولف» للمخرج روبرت إيجرز مغادرة العديد من المشاهدين لصالات السينما بسبب مشاهده الصادمة.",
+        "en": "Robert Eggers' new horror film 'Werwulf' has prompted audiences to walk out of theaters due to its intense and disturbing scenes.",
+        "fr": "Le nouveau film d'horreur de Robert Eggers, « Werwulf », pousse des spectateurs à quitter les salles de cinéma en raison de ses scènes choc."
       },
       "summary": {
-        "ar": "واجه فيلم \"Werwulf\" للمخرج روبرت إيجرز ردود فعل حادة من الجماهير في الولايات المتحدة، حيث غادر العديد من المشاهدين صالات السينما قبل انتهاء الفيلم بسبب مشاهده التي تتضمن عنفاً صريحاً وأجواءً كئيبة. يستعرض الفيلم الذي تدور أحداثه في القرن الرابع عشر عمليات محاكمة تاريخية للمستذئبين بطريقة قاسية ومظلمة. يشتهر إيجرز بأسلوبه الذي يمزق منطقة الراحة لدى المشاهدين، وقد أثار هذا العمل جدلاً واسعاً حول الحدود التي يمكن أن يصل إليها رعب السينما المعاصرة. ورغم خروج البعض، يرى نقاد أن العمل يمثل إضافة فنية جريئة للنوع، مستوحى من قضايا حقيقية من العصور الوسطى.",
-        "en": "Director Robert Eggers' latest film, 'Werwulf', has faced intense reactions from audiences in the U.S., with many viewers walking out of screenings due to its graphic violence and bleak atmosphere. Set in the 14th century, the film explores historical werewolf trials with an uncompromising and dark aesthetic. Eggers is known for pushing the boundaries of modern horror, and this work has sparked debate over the extremity of contemporary cinema. Despite the departures, some critics view the project as a bold artistic statement, deeply grounded in medieval history and folklore.",
-        "fr": "Le dernier film du réalisateur Robert Eggers, 'Werwulf', a suscité des réactions intenses de la part du public aux États-Unis, de nombreux spectateurs quittant les salles de projection en raison de sa violence graphique et de son atmosphère sombre. Situé au XIVe siècle, le film explore les procès historiques de loups-garous avec une esthétique sans compromis et sombre. Eggers est connu pour repousser les limites de l'horreur moderne, et cette œuvre a suscité un débat sur l'extrémité du cinéma contemporain. Malgré les départs, certains critiques considèrent le projet comme une déclaration artistique audacieuse, profondément ancrée dans l'histoire médiévale et le folklore."
+        "ar": "قدم المخرج روبرت إيجرز فيلمه الجديد «ويروولف» الذي تدور أحداثه في إنجلترا خلال العصور الوسطى، متجاوزا حدود الرعب المعتادة بمشاهد عنف صريحة وأجواء قاتمة. وانطلق عرض الفيلم في الولايات المتحدة في 25 ديسمبر، بينما ينتظر الجمهور السويسري عرضه في 7 يناير 2027. وأظهرت ردود الفعل على منصات التواصل الاجتماعي مغادرة العديد من المشاهدين قاعات السينما قبل منتصف الفيلم لعدم قدرتهم على تحمل مشاهده، حتى بين عشاق أفلام الرعب.",
+        "en": "Director Robert Eggers' latest horror film 'Werwulf', set in 14th-century medieval England, pushes boundaries with explicit violence and an apocalyptic tone. The film opened in the United States on December 25, while Swiss audiences await its release on January 7, 2027. Social media reactions indicate that numerous viewers, including seasoned horror fans, walked out of movie theaters partway through screenings due to the film's disturbing content.",
+        "fr": "Le nouveau film d'horreur de Robert Eggers, « Werwulf », situé dans l'Angleterre médiévale du XIVe siècle, repousse les limites avec des scènes de violence explicite et une atmosphère sombre. Sorti aux États-Unis le 25 décembre et attendu en Suisse le 7 janvier 2027, le long-métrage suscite de vives réactions sur les réseaux sociaux, où plusieurs spectateurs rapportent que des gens quittent la salle en pleine séance."
       }
     },
     {
-      "term": "emekli maaşı ne kadar oldu 2027",
-      "countries": [
-        "TR"
-      ],
-      "category": "business",
-      "news": "https://www.haberler.com/haber/2027-emekli-maas-zammi-ne-kadar-olacak-ssk-bag-20582953-haberi/",
-      "why": {
-        "ar": "تنتظر تركيا إعلان بيانات التضخم لشهر ديسمبر لتحديد نسبة الزيادة في معاشات المتقاعدين لعام 2027.",
-        "en": "Turkey is awaiting the release of December inflation data to determine the pension increase rate for 2027.",
-        "fr": "La Turquie attend la publication des données d'inflation de décembre pour déterminer le taux d'augmentation des retraites pour 2027."
-      },
-      "summary": {
-        "ar": "تترقب تركيا إعلان بيانات التضخم لشهر ديسمبر في 4 يناير 2027، والتي ستحدد بشكل نهائي نسبة الزيادة في معاشات المتقاعدين (SSK وBağ-Kur وموظفي الدولة). تشير التوقعات الحالية إلى ارتفاع في المعاشات بناءً على معدل التضخم المسجل خلال الأشهر الخمسة الأخيرة من عام 2026، والذي بلغ 9.49%. سيتم تطبيق الزيادة وفقاً لاتفاقيات المفاوضة الجماعية للمتقاعدين الموظفين، بينما سيحصل متقاعدو SSK وBağ-Kur على تعديل بناءً على التضخم نصف السنوي. تظل قضية الحد الأدنى للمعاشات من أكثر الموضوعات إثارة للاهتمام بالنسبة للمواطنين قبل صدور الأرقام الرسمية.",
-        "en": "Turkey is awaiting the release of December inflation data on January 4, 2027, which will officially determine the pension increase for SSK, Bağ-Kur, and civil service retirees. Current projections anticipate an increase based on the 9.49% inflation rate recorded over the last five months of 2026. The adjustments will follow collective bargaining agreements for civil service pensioners, while SSK and Bağ-Kur retirees will receive raises indexed to the semi-annual inflation rate. The determination of the minimum pension level remains a primary concern for millions of citizens ahead of the official announcement.",
-        "fr": "La Turquie attend la publication des données d'inflation de décembre le 4 janvier 2027, qui déterminera officiellement l'augmentation des retraites pour les retraités du SSK, du Bağ-Kur et de la fonction publique. Les projections actuelles prévoient une augmentation basée sur le taux d'inflation de 9,49 % enregistré au cours des cinq derniers mois de 2026. Les ajustements suivront les accords de négociation collective pour les retraités de la fonction publique, tandis que les retraités du SSK et du Bağ-Kur recevrai des augmentations indexées sur le taux d'inflation semestriel. La détermination du niveau minimum de retraite reste une préoccupation majeure pour des millions de citoyens avant l'annonce officielle."
-      }
-    },
-    {
-      "term": "best movies of 2026",
+      "term": "southern california tornado warning",
       "countries": [
         "US"
       ],
-      "category": "culture",
-      "news": "https://www.yahoo.com/entertainment/movies/articles/5-best-movies-slept-2026-173000314.html",
+      "category": "world",
+      "news": "https://www.msn.com/en-us/news/other/massive-storm-ramps-up-in-southern-california/ar-AA2kKpHn",
       "why": {
-        "ar": "تم تسليط الضوء على قائمة أفضل أفلام عام 2026 التي استحقت اهتماماً أكبر من الجمهور، بما في ذلك أفلام مستقلة وناجحة تجارياً.",
-        "en": "A list of the best movies of 2026 that deserved more audience attention has been highlighted, including independent films and box office successes.",
-        "fr": "Une liste des meilleurs films de 2026 qui méritaient plus l'attention du public a été mise en lumière, incluant des films indépendants et des succès au box-office."
+        "ar": "ضربت عاصفة قوية جنوب كاليفورنيا بأمطار غزيرة وتحذير نادر من إعصار في لوس أنجلوس، مع تسجيل إعصار في أوكسنارد.",
+        "en": "A powerful storm hit Southern California with heavy rain and a rare tornado warning for Los Angeles, as a tornado touched down in Oxnard.",
+        "fr": "Une puissante tempête a frappé le sud de la Californie avec des pluies torrentielles et une rare alerte à la tornade à Los Angeles, tandis qu'une tornade a touché Oxnard."
       },
       "summary": {
-        "ar": "مع اقتراب نهاية عام 2026، احتفت الأوساط السينمائية بأفضل الأعمال التي صدرت خلال العام، مع التركيز على الأفلام التي ربما لم تأخذ حقها الكافي من الاهتمام الجماهيري. شملت قائمة أبرز الأعمال أفلاماً مثل 'The Odyssey' و'Spider-Man: Brand New Day' التي جذبت الجماهير في صالات السينما، إلى جانب أفلام مستقلة وأعمال مثل 'Tuner' و'The Drama'. تتوفر هذه الأفلام حالياً على منصات البث الرقمي، مما يتيح للجمهور فرصة اكتشاف الجواهر السينمائية المخفية. صنف النقاد أعمالاً مثل 'You Can See Everything' و'Remake' كأفضل إنجازات سينمائية لعام 2026.",
-        "en": "As 2026 draws to a close, film critics have highlighted the best movies of the year, including notable titles that may have been unfairly overlooked by general audiences. Among the top-rated films are blockbusters like 'The Odyssey' and 'Spider-Man: Brand New Day', as well as acclaimed indie hits like 'Tuner' and 'The Drama'. These films are now available on various streaming platforms, providing audiences a second chance to catch them. Critics from Variety have specifically praised works such as 'You Can See Everything' and 'Remake' as the standout cinematic achievements of 2026.",
-        "fr": "Alors que 2026 touche à sa fin, les critiques de cinéma ont mis en lumière les meilleurs films de l'année, y compris des titres notables qui ont peut-être été injustement négligés par le grand public. Parmi les films les mieux notés figurent des blockbusters comme 'The Odyssey' et 'Spider-Man: Brand New Day', ainsi que des succès indépendants acclamés comme 'Tuner' et 'The Drama'. Ces films sont désormais disponibles sur diverses plateformes de streaming, offrant au public une deuxième chance de les voir. Les critiques de Variety ont spécifiquement salué des œuvres telles que 'You Can See Everything' et 'Remake' comme les réalisations cinématographiques les plus remarquables de 2026."
+        "ar": "اجتاحت عاصفة قوية جنوب كاليفورنيا صباح الجمعة، مصحوبة بأمطار غزيرة وتحذير نادر جدا من إعصار في مدينة لوس أنجلوس. وأكدت هيئة الأرصاد الجوية الوطنية أن إعصارا ضرب منطقة أوكسنارد في الساعة 6:18 صباحا واستمر نحو دقيقة واحدة، مما أدى إلى تضرر عدة منازل بفعل رياح بلغت سرعتها 70 ميلا في الساعة دون تسجيل إصابات. وأعلنت عمدة لوس أنجلوس نيثيا رامان أن فرق المدينة تعمل على مدار الساعة للتعامل مع الفيضانات وتدفقات الحطام.",
+        "en": "A powerful storm system pummeled Southern California on Friday morning, bringing unrelenting rain and an ultra-rare tornado warning for Los Angeles. The National Weather Service confirmed a tornado touched down in Oxnard at 6:18 a.m., lasting about a minute and damaging multiple homes with 70-mph winds, though no injuries were reported. LA Mayor Nithya Raman said city crews worked overnight to address flooding and debris flows across affected areas.",
+        "fr": "Une violente tempête a frappé le sud de la Californie vendredi matin, accompagnée de pluies diluviennes et d'une rare alerte à la tornade à Los Angeles. Le service météorologique national a confirmé qu'une tornade a touché sol à Oxnard à 6 h 18 pendant environ une minute, endommageant plusieurs habitations avec des vents à 110 km/h sans faire de blessés. La maire de Los Angeles, Nithya Raman, a indiqué que les équipes municipales intervenaient face aux inondations et coulées de boue."
       }
     },
     {
-      "term": "best movies on netflix right now",
+      "term": "iran krieg",
       "countries": [
-        "US"
-      ],
-      "category": "culture",
-      "news": "https://variety.com/lists/best-movies-of-2026-streaming/",
-      "why": {
-        "ar": "تتوفر حالياً مجموعة متنوعة من أفضل أفلام عام 2026 على منصات البث الرقمي، بما في ذلك نيتفليكس وهولو وأخرى.",
-        "en": "A variety of the best movies of 2026 are currently available on streaming platforms, including Netflix, Hulu, and others.",
-        "fr": "Une variété des meilleurs films de 2026 est actuellement disponible sur les plateformes de streaming, dont Netflix, Hulu et d'autres."
-      },
-      "summary": {
-        "ar": "مع بداية عام جديد، توفر منصات البث الرقمي مثل نيتفليكس وهولو وموبي مكتبة غنية بأفضل أفلام عام 2026. تشمل القائمة أفلاماً متنوعة من الأكشن الصيفي مثل 'Spider-Man: Brand New Day' إلى أعمال الرعب مثل 'Obsession' والمنافسين على جوائز الأوسكار. تتيح هذه المنصات للمشاهدين الوصول إلى مجموعة واسعة من الأنواع السينمائية، من أفلام الرسوم المتحركة 'Toy Story 5' إلى الوثائقيات والمشاريع العلمية الخيالية مثل 'Project Hail Mary'. يتم تحديث القوائم بانتظام لضمان عرض أحدث الأعمال التي لاقت استحساناً نقدياً خلال العام المنصرم.",
-        "en": "As a new year begins, streaming platforms like Netflix, Hulu, and Mubi are offering a robust selection of the best films of 2026. The current catalog includes everything from summer blockbusters like 'Spider-Man: Brand New Day' to horror sensations such as 'Obsession' and various Oscar contenders. Viewers have immediate access to diverse genres ranging from animated hits like 'Toy Story 5' to thought-provoking documentaries and science-fiction tentpoles like 'Project Hail Mary'. These platforms are continually updating their libraries to showcase the year's critically acclaimed cinematic works.",
-        "fr": "Alors qu'une nouvelle année commence, les plateformes de streaming comme Netflix, Hulu et Mubi proposent une sélection solide des meilleurs films de 2026. Le catalogue actuel comprend tout, des blockbusters estivaux comme 'Spider-Man: Brand New Day' aux sensations d'horreur telles que 'Obsession' et divers candidats aux Oscars. Les spectateurs ont un accès immédiat à divers genres, allant des succès d'animation comme 'Toy Story 5' aux documentaires stimulants et aux grands projets de science-fiction comme 'Project Hail Mary'. Ces plateformes mettent continuellement à jour leurs bibliothèques pour présenter les œuvres cinématographiques acclamées par la critique au cours de l'année."
-      }
-    },
-    {
-      "term": "آبي أحمد علي",
-      "countries": [
-        "EG"
+        "DE"
       ],
       "category": "world",
-      "news": "https://roayahnews.com/%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%AF%D8%A8%D9%84%D9%88%D9%85%D8%A7%D8%B3%D9%8A%D8%A9-%D8%A2%D8%A8%D9%8A-%D8%A3%D8%AD%D9%85%D8%AF-%D9%8A%D8%B1%D8%AF-%D8%B9%D9%84%D9%89-%D8%A5%D8%AF%D8%A7%D9%86/",
+      "news": "https://www.sueddeutsche.de/politik/krieg-medien-usa-und-israel-greifen-iran-an-dpa.urn-newsml-dpa-com-20090101-270101-930-229287",
       "why": {
-        "ar": "رد رئيس الوزراء الإثيوبي آبي أحمد على إدانات الجامعة العربية بشأن سياساته الإقليمية، خاصة فيما يتعلق بالبحر الأحمر.",
-        "en": "Ethiopian Prime Minister Abiy Ahmed responded to Arab League condemnations regarding his regional policies, particularly concerning the Red Sea.",
-        "fr": "Le Premier ministre éthiopien Abiy Ahmed a répondu aux condamnations de la Ligue arabe concernant ses politiques régionales, notamment concernant la mer Rouge."
+        "ar": "شنت الولايات المتحدة وإسرائيل هجمات جديدة على إيران، التي أغلقت مجالها الجوي وأعلنت بدء هجمات انتقامية.",
+        "en": "The United States and Israel launched new strikes on Iran, which closed its airspace and announced retaliatory missile attacks.",
+        "fr": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l'Iran, qui a fermé son espace aérien et annoncé des tirs de représailles."
       },
       "summary": {
-        "ar": "واجه رئيس الوزراء الإثيوبي آبي أحمد انتقادات الجامعة العربية المتعلقة بسياساته الخارجية، لا سيما طموحات إثيوبيا في الوصول إلى البحر الأحمر. شدد أحمد في تصريحاته على أن إثيوبيا تتبع استراتيجية تهدف إلى التنمية المشتركة وتجنب الصراعات، بينما يرى مراقبون أن موقفه يمثل محاولة لتغيير السردية الإقليمية حول توازنات القوى. تأتي هذه المواجهة الدبلوماسية في وقت تشهد فيه المنطقة توترات جيوسياسية متزايدة، حيث تسعى دول القرن الأفريقي لتأمين مصالحها الاستراتيجية. أثارت تصريحات أحمد جدلاً حول مدى تأثيرها على العلاقات الإثيوبية العربية في المستقبل.",
-        "en": "Ethiopian Prime Minister Abiy Ahmed has addressed criticisms from the Arab League regarding his foreign policies, particularly Ethiopia's aspirations for access to the Red Sea. Ahmed emphasized that Ethiopia is pursuing a strategy of shared regional development and seeks to avoid conflict, while observers suggest his stance is an effort to reshape the regional narrative on power balances. This diplomatic confrontation occurs amid increasing geopolitical tensions as Horn of Africa nations seek to secure their strategic interests. Ahmed's rhetoric has sparked debate over the potential impact on future Ethiopia-Arab relations.",
-        "fr": "Le Premier ministre éthiopien Abiy Ahmed a répondu aux critiques de la Ligue arabe concernant ses politiques étrangères, en particulier les aspirations de l'Éthiopie à un accès à la mer Rouge. Ahmed a souligné que l'Éthiopie poursuit une stratégie de développement régional partagé et cherche à éviter les conflits, tandis que des observateurs suggèrent que sa position est un effort pour remodeler le récit régional sur les équilibres de pouvoir. Cette confrontation diplomatique survient dans un contexte de tensions géopolitiques croissantes alors que les nations de la Corne de l'Afrique cherchent à sécuriser leurs intérêts stratégiques. La rhétorique d'Ahmed a suscité un débat sur l'impact potentiel sur les futures relations éthio-arabes."
+        "ar": "أكدت إسرائيل والولايات المتحدة شن هجمات جديدة بالصواريخ والطائرات المسيرة على أهداف في إيران، وصفها الجيش الإسرائيلي بأنها عملية عسكرية مشتركة. وأفادت الإذاعة الرسمية الإيرانية بوقوع انفجارات في طهران ومشهد وأصفهان والأهواز ودزفول وبندر عباس، فيما أغلقت إيران مجالها الجوي أمام الرحلات المدنية. وفي المقابل، أعلنت وكالة تسنيم الإيرانية أن القوات المسلحة بدأت هجمات انتقامية بإطلاق صواريخ، بينما حذر الرئيس الأمريكي دونالد ترامب طهران من استهداف منشآت الطاقة في المنطقة.",
+        "en": "Israel and the United States confirmed new missile and drone strikes against targets in Iran in what the Israeli military called a joint operation. Iranian state media reported explosions in Tehran, Mashhad, Isfahan, Ahvaz, Dezful, and Bandar Abbas, and Iran closed its airspace to civilian flights. In response, Iran's armed forces launched retaliatory missile strikes, according to the Tasnim news agency, while U.S. President Donald Trump warned Iran against attacking regional energy facilities.",
+        "fr": "Israël et les États-Unis ont confirmé de nouvelles frappes de missiles et de drones contre l'Iran dans le cadre d'une opération militaire conjointe. Les médias d'État iraniens ont signalé des explosions à Téhéran, Machhad, Ispahan, Ahvaz, Dezful et Bandar Abbas, tandis que l'Iran a fermé son espace aérien aux vols civils. En riposte, les forces iraniennes ont lancé des attaques de missiles selon l'agence Tasnim, alors que Donald Trump a mis en garde Téhéran contre toute attaque visant les infrastructures énergétiques régionales."
       }
     },
     {
-      "term": "trump truth social",
+      "term": "usa iran",
       "countries": [
-        "US",
-        "CA"
+        "DE"
       ],
       "category": "world",
-      "news": "https://www.mediaite.com/politics/trump/trump-cites-mysterious-and-possibly-fictional-person-to-praise-himself-great-job/",
+      "news": "https://www.sueddeutsche.de/politik/iran-krieg-usa-und-israel-greifen-iran-an-dpa.urn-newsml-dpa-com-20090101-270101-930-229287",
       "why": {
-        "ar": "يواجه الرئيس الأمريكي دونالد ترامب انتقادات قانونية وقضائية تتعلق بمنشوراته على منصة 'تروث سوشيال'.",
-        "en": "US President Donald Trump is facing legal and judicial scrutiny regarding his posts on the 'Truth Social' platform.",
-        "fr": "Le président américain Donald Trump est confronté à un examen juridique et judiciaire concernant ses publications sur la plateforme 'Truth Social'."
+        "ar": "نفذت الولايات المتحدة وإسرائيل ضربات جوية مشتركة ضد إيران، وسط تحذيرات متبادلة وتصعيد عسكري.",
+        "en": "The United States and Israel carried out joint airstrikes against Iran, triggering retaliatory missile fire and regional warnings.",
+        "fr": "Les États-Unis et Israël ont mené des frappes aériennes conjointes contre l'Iran, déclenchant des tirs de représailles et des avertissements."
       },
       "summary": {
-        "ar": "أثار الرئيس دونالد ترامب جدلاً جديداً بعد اتهامه بالاعتماد على شخصيات غامضة أو خيالية لمدح نفسه على منصة \"تروث سوشيال\". في الوقت نفسه، قضى قاضٍ بأن منشورات ترامب التي تُنشر أولاً على المنصة قبل وصولها إلى وول ستريت قد تنتهك الدستور الأمريكي، مما يضع الرئيس تحت ضغوط قانونية إضافية. تستخدم إدارة ترامب المنصة كأداة أساسية للتواصل المباشر، لكن هذه الممارسات أصبحت محل تدقيق قضائي متزايد. تأتي هذه التطورات في ظل تقارير تربط بين تغريدات ترامب وقراراته السياسية الأخيرة، بما في ذلك التوجهات العسكرية تجاه إيران.",
-        "en": "President Donald Trump has sparked controversy after being accused of citing mysterious or potentially fictional individuals to praise himself on his 'Truth Social' platform. Simultaneously, a judge has ruled that Trump's practice of releasing posts on Truth Social before Wall Street dissemination may violate the U.S. Constitution, placing the President under increased legal scrutiny. The Trump administration heavily utilizes the platform as a primary tool for direct communication, yet these practices are now subjects of judicial inquiry. These events coincide with reports connecting Trump's social media activity to his recent policy decisions, including military stances toward Iran.",
-        "fr": "Le président Donald Trump a suscité une controverse après avoir été accusé de citer des individus mystérieux ou potentiellement fictifs pour se faire l'éloge sur sa plateforme 'Truth Social'. Simultanément, un juge a statué que la pratique de Trump consistant à publier sur Truth Social avant la diffusion à Wall Street pourrait violer la Constitution américaine, plaçant le président sous une surveillance juridique accrue. L'administration Trump utilise massivement la plateforme comme outil principal de communication directe, mais ces pratiques font désormais l'objet d'une enquête judiciaire. Ces événements coïncident avec des rapports reliant l'activité de Trump sur les réseaux sociaux à ses récentes décisions politiques, y compris ses positions militaires envers l'Iran."
+        "ar": "شنت الولايات المتحدة وإسرائيل موجة جديدة من الضربات الجوية والصاروخية على مواقع متعددة في إيران، شملت العاصمة طهران ومدنا أخرى مثل مشهد وأصفهان وبندر عباس. وأكد الرئيس الأمريكي دونالد ترامب أن القوات الأمريكية نفذت الهجمات، بينما وصفتها إسرائيل بأنها عملية مشتركة. وردت إيران بإطلاق صواريخ في إطار هجمات انتقامية وفقا لوسائل إعلام مقربة من الحرس الثوري، في وقت حذر فيه ترامب من عواقب وخيمة إذا استهدفت إيران منشآت الطاقة.",
+        "en": "The United States and Israel launched a new wave of aerial and missile strikes on multiple Iranian cities, including Tehran, Mashhad, Isfahan, and Bandar Abbas. U.S. President Donald Trump confirmed the strikes on Truth Social, while the Israeli military described it as a joint operation. Iranian forces responded with retaliatory missile launches according to media outlets close to the Revolutionary Guards, as Trump warned Tehran not to target energy infrastructure in the region.",
+        "fr": "Les États-Unis et Israël ont lancé une nouvelle vague de frappes aériennes et de missiles sur plusieurs villes iraniennes, dont Téhéran, Machhad, Ispahan et Bandar Abbas. Donald Trump a confirmé l'attaque sur Truth Social, tandis que l'armée israélienne a évoqué une opération conjointe. Les forces iraniennes ont répliqué par des tirs de missiles selon des médias proches des Gardiens de la révolution, alors que Trump a averti Téhéran de ne pas viser les sites énergétiques."
       }
     },
     {
-      "term": "wizards vs spurs",
-      "countries": [
-        "IN",
-        "ID",
-        "NG"
-      ],
-      "category": "sports",
-      "news": "https://sports.yahoo.com/nba/articles/wizards-vs-spurs-discussion-210000632.html",
-      "why": {
-        "ar": "تستعد فرق واشنطن ويزاردز وسان أنطونيو سبيرز لمواجهة في إطار منافسات الدوري الأمريكي للمحترفين (NBA).",
-        "en": "Washington Wizards and San Antonio Spurs are preparing for a matchup in the NBA competition.",
-        "fr": "Les Washington Wizards et les San Antonio Spurs se préparent pour une confrontation dans le cadre de la compétition NBA."
-      },
-      "summary": {
-        "ar": "تترقب جماهير كرة السلة مواجهة مرتقبة بين فريق واشنطن ويزاردز وسان أنطونيو سبيرز ضمن موسم 2026/2027 للدوري الأمريكي للمحترفين (NBA). تتناول التقارير التحليلية إحصائيات اللاعبين في الفريقين، بما في ذلك متوسط النقاط والمتابعات والتمريرات الحاسمة. توفر المواقع الرياضية تحليلات وتوقعات للمباراة بناءً على أداء الفريقين الأخير. هذه المباراة تعد جزءاً من الجدول المكثف الذي يخوضه الفريقان في بداية عام 2027، وتجذب اهتمام المراهنين والمحللين الرياضيين على حد سواء.",
-        "en": "Basketball fans are anticipating an upcoming matchup between the Washington Wizards and the San Antonio Spurs during the 2026/2027 NBA season. Analytical reports are currently highlighting player statistics for both teams, including scoring averages, rebounds, and assists. Sports websites are providing detailed previews and predictions based on the teams' recent performances. This game is a key fixture in the teams' busy early 2027 schedule and has garnered significant interest from both betting outlets and sports analysts.",
-        "fr": "Les fans de basket-ball anticipent une confrontation à venir entre les Washington Wizards et les San Antonio Spurs au cours de la saison NBA 2026/2027. Les rapports analytiques mettent actuellement en évidence les statistiques des joueurs des deux équipes, notamment les moyennes de points, les rebonds et les passes décisives. Les sites sportifs fournissent des aperçus détaillés et des prédictions basés sur les performances récentes des équipes. Ce match est une rencontre clé dans le calendrier chargé des équipes au début de 2027 et a suscité un intérêt important de la part des sites de paris et des analystes sportifs."
-      }
-    },
-    {
-      "term": "flightradar24",
-      "countries": [
-        "TR",
-        "SA",
-        "AE",
-        "IQ"
-      ],
-      "category": "tech",
-      "news": "https://www.milligazete.com.tr/richarlison-ucaginin-kodu-ne-flightradar24te-nasil-takip-edilir-trabzona-saat-kacta-indi-transfer-detaylari-neler",
-      "why": {
-        "ar": "استخدم مشجعو فريق طرابزون سبور منصة FlightRadar24 لتتبع رحلة اللاعب ريتشارليسون القادم إلى النادي.",
-        "en": "Trabzonspor fans used the FlightRadar24 platform to track the flight of player Richarlison as he arrived at the club.",
-        "fr": "Les supporters de Trabzonspor ont utilisé la plateforme FlightRadar24 pour suivre le vol du joueur Richarlison à son arrivée au club."
-      },
-      "summary": {
-        "ar": "شهدت منصة تتبع الطيران FlightRadar24 نشاطاً مكثفاً من قبل مشجعي نادي طرابزون سبور الذين حاولوا تتبع طائرة اللاعب البرازيلي ريتشارليسون المتجه للانضمام إلى النادي. وصل اللاعب إلى مطار طرابزون في الأول من يناير 2027، وسط استقبال حاشد من الجماهير. رغم رغبة المشجعين، لم يتم الكشف عن تفاصيل الطيران الرسمية مثل رقم الرحلة أو رمز النداء، مما جعل تتبع الرحلة بشكل قاطع أمراً غير ممكن عبر المنصة. أثارت هذه الواقعة نقاشاً حول كيفية استخدام تقنيات تتبع الطيران في الرياضة.",
-        "en": "The flight-tracking platform FlightRadar24 saw intense activity from Trabzonspor fans attempting to track the private jet of Brazilian player Richarlison as he arrived to join the club. The player landed at Trabzon Airport on January 1, 2027, amidst a large reception from supporters. Despite the interest, official flight details such as the flight number or call sign were not released, making definitive tracking through the platform impossible. This incident has sparked discussions about the intersection of flight-tracking technology and professional sports fandom.",
-        "fr": "La plateforme de suivi des vols FlightRadar24 a connu une activité intense de la part des supporters de Trabzonspor tentant de suivre le jet privé du joueur brésilien Richarlison alors qu'il arrivait pour rejoindre le club. Le joueur a atterri à l'aéroport de Trabzon le 1er janvier 2027, au milieu d'un accueil chaleureux des supporters. Malgré l'intérêt, les détails officiels du vol, tels que le numéro de vol ou l'indicatif d'appel, n'ont pas été rendus publics, rendant impossible un suivi définitif via la plateforme. Cet incident a suscité des discussions sur l'intersection de la technologie de suivi des vols et du fandom sportif professionnel."
-      }
-    },
-    {
-      "term": "royaume-uni",
+      "term": "iran guerre",
       "countries": [
         "FR"
       ],
       "category": "world",
-      "news": "https://www.lemonde.fr/international/article/2027/01/01/le-royaume-uni-annonce-le-retrait-de-son-personnel-diplomatique-en-iran_6827341_3210.html",
+      "news": "https://www.leparisien.fr/international/iran/guerre-en-iran-donald-trump-confirme-une-attaque-contre-teheran-comme-rarement-vue-dans-lere-militaire-moderne-02-01-2027-C6PCSN2GIJGPFKQYQ7A6OVHHHY.php",
       "why": {
-        "ar": "أعلن المملكة المتحدة عن سحب دبلوماسييها من إيران، بينما بدأ تنفيذ قانون يهدف إلى خلق جيل خالٍ من التدخين.",
-        "en": "The UK announced the withdrawal of its diplomats from Iran, while a law aiming to create a smoke-free generation has come into effect.",
-        "fr": "Le Royaume-Uni a annoncé le retrait de ses diplomates d'Iran, tandis qu'une loi visant à créer une génération sans tabac est entrée en vigueur."
+        "ar": "أعلن دونالد ترامب شن هجوم أمريكي واسع على إيران، فيما أغلقت طهران مجالها الجوي وُسمعت انفجارات في تل أبيب والقدس.",
+        "en": "Donald Trump confirmed a major U.S. attack on Iran, as Tehran closed its airspace and retaliatory explosions were heard in Tel Aviv and Jerusalem.",
+        "fr": "Donald Trump a confirmé une attaque américaine majeure contre l'Iran, alors que Téhéran a fermé son espace aérien et que des explosions ont été entendues à Tel-Aviv et Jérusalem."
       },
       "summary": {
-        "ar": "شهدت المملكة المتحدة تطورين بارزين؛ الأول هو إعلانها عن سحب طاقمها الدبلوماسي من إيران كإجراء أمني وسط تصاعد التوترات العسكرية. والثاني هو دخول قانون رائد حيز التنفيذ يهدف إلى القضاء على التدخين بين الأجيال الناشئة. توضح السلطات أن هذا القانون جزء من استراتيجية صحية عامة شاملة تهدف إلى خفض معدلات الإصابة بالأمراض المرتبطة بالتبغ. يأتي القرار الدبلوماسي في سياق تعقد العلاقات الدولية مع إيران وتصاعد العمليات العسكرية في المنطقة.",
-        "en": "The United Kingdom has seen two significant developments; first, the announcement of the withdrawal of its diplomatic personnel from Iran as a security measure amidst escalating military tensions. Second, a pioneering law has come into effect aiming to eliminate smoking among younger generations. Authorities state that this legislation is part of a comprehensive public health strategy designed to reduce smoking-related disease rates. The diplomatic decision follows intensifying international friction with Iran and increasing military operations in the region.",
-        "fr": "Le Royaume-Uni a connu deux développements importants : d'abord, l'annonce du retrait de son personnel diplomatique d'Iran comme mesure de sécurité au milieu des tensions militaires croissantes. Deuxièmement, une loi pionnière est entrée en vigueur visant à éliminer le tabagisme chez les jeunes générations. Les autorités déclarent que cette législation fait partie d'une stratégie de santé publique globale conçue pour réduire les taux de maladies liées au tabac. La décision diplomatique fait suite à une friction internationale croissante avec l'Iran et à une augmentation des opérations militaires dans la région."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب يوم الجمعة أن الولايات المتحدة شنت هجوما بالصواريخ والطائرات المسيرة على إيران، وُصف بأنه نادر الحدوث في العصر العسكري الحديث. وهزت انفجارات العاصمة طهران ومدنا إيرانية أخرى، مما دفع السلطات إلى إغلاق المجال الجوي ووضع المستشفيات في حالة تأهب. وفي المقابل، سُمعت دوي انفجارات في تل أبيب والقدس جراء الرد الإيراني على الضربات الأمريكية والإسرائيلية، بينما حذر ترامب من تدمير قطاع الطاقة الإيراني إذا استهدفت طهران منشآت الطاقة الإقليمية.",
+        "en": "U.S. President Donald Trump announced Friday that the United States launched a missile, air, and drone attack on Iran rarely seen in the modern military era. Explosions shook Tehran and other Iranian cities, prompting Iran to close its airspace and place hospitals on alert. In retaliation, explosions were heard in Tel Aviv and Jerusalem following the U.S. and Israeli strikes, while Trump warned that Iran's energy sector would be destroyed if it targets regional energy infrastructure.",
+        "fr": "Donald Trump a annoncé vendredi que les États-Unis avaient lancé contre l'Iran une attaque par missiles, airs et drones « rarement vue dans l'ère militaire moderne ». Des explosions ont secoué Téhéran et d'autres villes iraniennes, poussant le pays à fermer son espace aérien et à placer ses hôpitaux en alerte. En représailles aux frappes américaines et israéliennes, des explosions ont été entendues à Tel-Aviv et Jérusalem, tandis que Trump a menacé de détruire le secteur énergétique iranien."
       }
     },
     {
-      "term": "cnn türk canlı",
+      "term": "sk하이닉스",
+      "countries": [
+        "KR"
+      ],
+      "category": "business",
+      "news": "https://www.yna.co.kr/view/AKR20261231151700003",
+      "why": {
+        "ar": "أعلنت شركة إس كيه هاينكس نقل أقسامها الرئيسية إلى المقر الرئيسي لمجموعة إس كيه في سيول بحلول عام 2028.",
+        "en": "SK Hynix announced plans to relocate its key strategy and sales divisions to SK Group's headquarters in Seoul by January 2028.",
+        "fr": "SK Hynix a annoncé le transfert de ses divisions stratégiques et commerciales vers le siège du groupe SK à Séoul d'ici janvier 2028."
+      },
+      "summary": {
+        "ar": "تعتزم شركة إس كيه هاينكس نقل إداراتها الرئيسية مثل الاستراتيجية والمالية والمبيعات إلى مبنى إس كيه سورين في حي جونغنو بسيول، والذي يضم المقر الرئيسي لمجموعة إس كيه. ومن المتوقع أن يتم الانتقال بحلول يناير 2028، ليشمل أيضا فرق المبيعات والتسويق العالمية والعلاقات العامة. وتأتي هذه الخطوة ضمن سلسلة تنقلات بين الشركات التابعة للمجموعة بعد قرار شركة إس كيه إيكوبلانت نقل مقرها. وحققت إس كيه هاينكس أرباحا تشغيلية بلغت 181.48 تريليون وون في الأرباع الثلاثة الأولى من العام الماضي، كما وقعت عقدا لشراء موقع فندق سابق في حي غانغنام.",
+        "en": "SK Hynix plans to move its core strategy, finance, and sales departments to the SK Seorin Building in Seoul's Jongno District, the headquarters of SK Group, around January 2028. The relocation will also include global sales, marketing, and public relations teams currently based in other offices. This move is part of a broader office reshuffle among SK affiliates following SK Ecoplant's decision to relocate its headquarters. SK Hynix, which posted 181.48 trillion won in operating profit in the first three quarters of last year, also recently signed a deal to purchase a former hotel site in Gangnam.",
+        "fr": "SK Hynix prévoit de regrouper ses départements stratégie, finance et ventes au siège du groupe SK à Séoul, dans l'immeuble Seorin, vers janvier 2028. Ce déménagement concernera également les équipes de marketing mondial et de relations publiques. Cette réorganisation s'inscrit dans un mouvement global des filiales du groupe après le départ annoncé de SK Ecoplant. SK Hynix, qui a enregistré un bénéfice opérationnel de 181 486 milliards de wons sur les trois premiers trimestres de l'an dernier, a aussi acquis un terrain à Gangnam pour un nouveau bâtiment."
+      }
+    },
+    {
+      "term": "sam leavitt",
+      "countries": [
+        "US"
+      ],
+      "category": "sports",
+      "news": "https://www.nola.com/sports/lsu/football/lsu-sam-leavitt-liberty-bowl-iowa-state-transfer-portal/article_2f20de7d-3b64-4ec4-8c9e-6b8998ca68b0.html",
+      "why": {
+        "ar": "يثار الغموض حول مستقبل لاعب الوسط سام ليفيت مع جامعة لويزيانا وسط شائعات انتقاله إلى تينيسي.",
+        "en": "Quarterback Sam Leavitt's future at LSU remains uncertain amid rumors of a potential transfer to Tennessee.",
+        "fr": "L'avenir du quarterback Sam Leavitt à LSU reste incertain sur fond de rumeurs de transfert vers le Tennessee."
+      },
+      "summary": {
+        "ar": "يواجه لاعب الوسط سام ليفيت مستقبلا غامضا مع فريق جامعة ولاية لويزيانا مع نهاية الموسم وبداية العام الجديد. وتشير تقارير إعلامية إلى أن جامعة تينيسي تعد الوجهة الأوفر حظا لضمه في حال دخوله بوابة الانتقالات. كما علق المدرب لين كيفن على التحديات المرتبطة بوضع اللاعب وسط هذه التكهنات.",
+        "en": "Quarterback Sam Leavitt's future at LSU is uncertain as the season concludes and the new year begins. Reports indicate that Tennessee is considered the favorite to land Leavitt if he decides to enter the transfer portal. Coach Lane Kiffin also addressed the situation amid ongoing transfer rumors.",
+        "fr": "L'avenir du quarterback Sam Leavitt à LSU demeure flou alors que la saison s'achève. Selon plusieurs médias, l'université du Tennessee serait favorite pour l'accueillir s'il décidait d'entrer sur le portail des transferts. L'entraîneur Lane Kiffin a également évoqué ce dossier face aux rumeurs persistantes."
+      }
+    },
+    {
+      "term": "cuba estados unidos",
+      "countries": [
+        "ES"
+      ],
+      "category": "world",
+      "news": "https://elpais.com/us/2027-01-01/cuba-amplio-su-programa-de-drones-tras-la-captura-de-maduro-dicen-jefes-de-inteligencia-sin-dar-pruebas-de-un-ataque-inminente.html",
+      "why": {
+        "ar": "كشفت الاستخبارات الأمريكية أن كوبا وسعت برنامجها للطائرات المسيرة الدفاعية، عقب ضربة أمريكية استهدفت منشأة في هافانا.",
+        "en": "U.S. intelligence reported that Cuba expanded its drone program, following a U.S. strike on a military facility in Havana.",
+        "fr": "Le renseignement américain a indiqué que Cuba a élargi son programme de drones, après une frappe américaine sur une installation à La Havane."
+      },
+      "summary": {
+        "ar": "أبلغت وكالات الاستخبارات الأمريكية الكونغرس في رسالة مؤرخة في 31 ديسمبر أن كوبا كثفت تطوير طائراتها المسيرة مطلع عام 2026 للدفاع عن نفسها ضد أي عمل عسكري أمريكي محتمل، ربما بعد اعتقال الرئيس الفنزويلي السابق نيكولاس مادورو. ومع ذلك، لم تشر الاستخبارات إلى وجود خطط كوبية لشن هجوم وشيك، وأقرت بأن الجزيرة غير قادرة على إنتاج مكونات متقدمة على نطاق واسع. وتأتي الرسالة لتعزيز مبررات الرئيس دونالد ترامب للضربة الدقيقة التي استهدفت منشأة عسكرية في هافانا يوم الاثنين، والتي أقرت كوبا بأنها طالت مصنعا للطائرات المسيرة الدفاعية.",
+        "en": "U.S. intelligence agencies told Congress in a December 31 letter that Cuba intensified its drone development in early 2026 to defend against potential U.S. military action, possibly following the capture of Venezuela's Nicolás Maduro. However, intelligence officials cited no plans by Havana for an imminent attack and acknowledged Cuba cannot mass-produce advanced drone components. The letter appears aimed at backing President Donald Trump's justification for Monday's precision strike on a military facility in Havana, which Cuba acknowledged hit a defensive drone factory.",
+        "fr": "Les agences de renseignement américaines ont indiqué au Congrès dans une lettre du 31 décembre que Cuba a intensifié le développement de ses drones début 2026 pour se défendre contre une éventuelle action militaire américaine. Elles n'ont toutefois mentionné aucun plan d'attaque imminente de La Havane et ont reconnu que l'île ne peut pas produire de composants avancés à grande échelle. Cette lettre vise à appuyer la justification de Donald Trump pour la frappe de précision menée lundi contre une installation militaire à La Havane, que Cuba a reconnue comme une usine de drones défensifs."
+      }
+    },
+    {
+      "term": "altın fiyatları",
       "countries": [
         "TR"
       ],
-      "category": "culture",
-      "news": "https://www.almancax.com/milli-piyango-2027-yilbasi-buyuk-ikramiyesi-kime-cikti-1-milyar-tlnin.html",
+      "category": "business",
+      "news": "https://www.bloomberght.com/guncel-altin-fiyatlari-1-ocak-2027-cuma-gram-ve-ceyrek-altin-ne-kadar-oldu-pkh1-3799416",
       "why": {
-        "ar": "غطت قناة CNN Türk نتائج اليانصيب الوطني التركي لعام 2027، حيث فاز تذكرة بربع الجائزة الكبرى.",
-        "en": "CNN Türk covered the results of the 2027 Turkish National Lottery, where a quarter ticket won the grand prize.",
-        "fr": "CNN Türk a couvert les résultats de la loterie nationale turque de 2027, où un billet de quart a remporté le grand prix."
+        "ar": "سجل سعر أوقية الذهب 3578 دولارا بارتفاع 1.49%، بينما بلغ سعر غرام الذهب في تركيا 5963.95 ليرة.",
+        "en": "Gold prices reached $3,578 per ounce, up 1.49%, while gram gold traded at 5,963.95 Turkish lira.",
+        "fr": "Le prix de l'once d'or a atteint 3 578 dollars, en hausse de 1,49 %, tandis que le gramme d'or s'échangeait à 5 963,95 livres turques."
       },
       "summary": {
-        "ar": "تابعت قناة CNN Türk تغطية حية لنتائج اليانصيب الوطني التركي لعام 2027، الذي وزع جوائز إجمالية بلغت قيمتها حوالي 5.8 مليار ليرة تركية. تم الإعلان عن فوز تذكرة واحدة بربع الجائزة الكبرى التي تبلغ قيمتها مليار ليرة. حظيت النتائج بمتابعة واسعة عبر شاشات التلفاز والمنصات الرقمية، حيث احتشد الملايين لمعرفة أرقام الفوز. بالإضافة إلى الجائزة الكبرى، وزعت القناة معلومات عن جوائز أخرى في فئات مختلفة، مما أضفى طابعاً من الإثارة على الاحتفالات بالعام الجديد في تركيا.",
-        "en": "CNN Türk provided live coverage of the results for the 2027 Turkish National Lottery, which distributed total prizes amounting to approximately 5.8 billion Turkish Lira. It was announced that a quarter-ticket won the grand prize of 1 billion Lira. The results drew significant attention across television screens and digital platforms as millions waited for the winning numbers. In addition to the grand prize, coverage included information on secondary awards across various categories, adding to the excitement of New Year celebrations in Turkey.",
-        "fr": "CNN Türk a assuré une couverture en direct des résultats de la loterie nationale turque de 2027, qui a distribué des prix totaux d'environ 5,8 milliards de lires turques. Il a été annoncé qu'un billet de quart a remporté le grand prix d'un milliard de lires. Les résultats ont attiré une attention importante sur les écrans de télévision et les plateformes numériques alors que des millions de personnes attendaient les numéros gagnants. En plus du grand prix, la couverture comprenait des informations sur les prix secondaires dans diverses catégories, ajoutant à l'excitation des célébrations du Nouvel An en Turquie."
+        "ar": "شهدت أسعار الذهب في الأسواق العالمية والمحلية في تركيا تحركا ملحوظا في الأول من يناير 2027. وبلغ سعر أوقية الذهب 3578 دولارا بارتفاع نسبته 1.49% مقارنة باليوم السابق. وفي السوق التركية، سجل سعر بيع غرام الذهب 5963.95 ليرة تركية بزيادة قدرها 0.21%، فيما بلغ سعر ربع الليرة الذهبية 9751.06 ليرة وسعر ليرة الجمهورية 38884.95 ليرة.",
+        "en": "Gold prices showed notable movement on January 1, 2027, with the ounce price reaching $3,578, a 1.49% increase from the previous day. In Turkey's free market, gram gold traded at 5,960.38 lira for buying and 5,963.95 lira for selling, marking a 0.21% daily rise. Meanwhile, quarter gold sold for 9,751.06 lira and Republic gold traded at 38,884.95 lira.",
+        "fr": "Les cours de l'or ont enregistré une progression le 1er janvier 2027, l'once atteignant 3 578 dollars, soit une hausse de 1,49 % par rapport à la veille. Sur le marché turc, le gramme d'or s'échangeait à 5 963,95 livres turques à la vente, en hausse de 0,21 %. Le quart d'or s'établissait à 9 751,06 livres et l'or de la République à 38 884,95 livres."
+      }
+    },
+    {
+      "term": "clippers vs raptors",
+      "countries": [
+        "CA"
+      ],
+      "category": "sports",
+      "news": "https://sports.yahoo.com/nba/articles/clippers-vs-raptors-injury-report-202616878.html",
+      "why": {
+        "ar": "يعود إيمانويل كويكلي إلى تشكيلة تورونتو رابتورز أمام لوس أنجلوس كليبرز، بينما يغيب جاكوب بولتل للإصابة.",
+        "en": "Immanuel Quickley returns for the Toronto Raptors against the Los Angeles Clippers, while Jakob Poeltl is ruled out.",
+        "fr": "Immanuel Quickley fait son retour avec les Toronto Raptors face aux Los Angeles Clippers, tandis que Jakob Poeltl est forfait."
+      },
+      "summary": {
+        "ar": "كشفت تقارير الإصابات الخاصة بمباراة تورونتو رابتورز ولوس أنجلوس كليبرز عن عودة اللاعب إيمانويل كويكلي إلى صفوف رابتورز. في المقابل، سيغيب جاكوب بولتل عن المواجهة، وسط متابعة أيضا لوضع اللاعب داريوس غارلاند قبل انطلاق اللقاء.",
+        "en": "Injury reports ahead of the matchup between the Toronto Raptors and Los Angeles Clippers confirmed that Immanuel Quickley is returning to the Raptors lineup. However, Jakob Poeltl has been ruled out for Toronto, while Darius Garland's status was also a key focus leading up to the game.",
+        "fr": "Les rapports médicaux avant le match entre les Toronto Raptors et les Los Angeles Clippers ont confirmé le retour d'Immanuel Quickley pour Toronto. En revanche, Jakob Poeltl est forfait pour la rencontre, tandis que la disponibilité de Darius Garland était également suivie avant le coup d'envoi."
       }
     }
   ]
