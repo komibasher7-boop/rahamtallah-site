@@ -1,17 +1,102 @@
 {
-  "at": "2027-01-01T07:10:55.354Z",
+  "at": "2027-01-02T01:09:47.656Z",
   "articles": {
-    "strong": 104,
+    "strong": 121,
     "improvable": 0,
     "weak": 0
   },
   "trends": {
-    "strong": 46,
+    "strong": 85,
     "improvable": 0,
     "weak": 0
   },
-  "open": 150,
+  "open": 206,
   "stories": [
+    {
+      "id": "articles/2027-01-02-china-vows-retaliation-against-us-car-import-ban/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-02-anthropic-data-exposure-and-privacy-crisis/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-disney-ahsoka-season-2-trailer/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-leeds-united-victory-everton-2027/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-sudan-ethiopia-tensions-gedaref-2027/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-brazilian-striker-arthur-sales-dies-at-24/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-anthropic-data-privacy-incident/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-rose-bowl-postponed-due-to-severe-storms/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-south-korea-exports-semiconductor-boom-december-2026/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-plaud-data-breach-compromises-recordings-ai-transcripts/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-texas-bowl-brawl-missouri-baylor/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-ny-raise-ai-law-takes-effect/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-global-automotive-autonomous-driving-tech-2027/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-physical-ai-infrastructure-2027/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-endrick-injury-real-madrid-milan/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-bengals-clinch-afc-north-thriller-ravens/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "articles/2027-01-01-zoho-data-breach-social-engineering-fraud-alert-2027/",
+      "class": "strong",
+      "open": true
+    },
     {
       "id": "articles/2027-01-01-anthropic-security-pivot-2027/",
       "class": "strong",
@@ -533,7 +618,22 @@
       "open": true
     },
     {
+      "id": "trends/2027-countdown-timer-c2d7/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/acteur-peter-walker-8c2c/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/al-jazeera-a331/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/al-nassr-655a/",
       "class": "strong",
       "open": true
     },
@@ -543,7 +643,27 @@
       "open": true
     },
     {
+      "id": "trends/andrew-gilding-6d30/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/bank-of-maharashtra-8c87/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/bb-seguridade-dividendos-62fb/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/best-movies-of-2026-47dd/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/blue-praia-bar-6900/",
       "class": "strong",
       "open": true
     },
@@ -563,12 +683,32 @@
       "open": true
     },
     {
+      "id": "trends/dare-nijaat-drama-episode-43-4875/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/davie-selke-e65c/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/defesa-civil-7a70/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/dolly-parton-cb58/",
       "class": "strong",
       "open": true
     },
     {
       "id": "trends/donald-trump-cuba-c40c/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/eastenders-new-years-day-3d06/",
       "class": "strong",
       "open": true
     },
@@ -583,12 +723,22 @@
       "open": true
     },
     {
+      "id": "trends/emmerdale-emmerdale-a393/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/felix-bolanos-4022/",
       "class": "strong",
       "open": true
     },
     {
       "id": "trends/florence-pugh-7762/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/fort-lauderdale-airport-0bf8/",
       "class": "strong",
       "open": true
     },
@@ -603,6 +753,11 @@
       "open": true
     },
     {
+      "id": "trends/gary-anderson-world-darts-championship-fa0a/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/genevieve-bujold-1eeb/",
       "class": "strong",
       "open": true
@@ -613,12 +768,27 @@
       "open": true
     },
     {
+      "id": "trends/gucci-fb1d/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/how-is-new-years-day-celebrated-eb8e/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/ia-2613/",
       "class": "strong",
       "open": true
     },
     {
       "id": "trends/incidenti-capodanno-bbf5/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/indian-cricket-team-9868/",
       "class": "strong",
       "open": true
     },
@@ -648,6 +818,16 @@
       "open": true
     },
     {
+      "id": "trends/kristaps-porzingis-1a8b/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/kyiv-reports-attacks-despite-truce-25fa/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/la-catalina-5453/",
       "class": "strong",
       "open": true
@@ -658,7 +838,32 @@
       "open": true
     },
     {
+      "id": "trends/luke-humphries-b968/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/luke-littler-0bd1/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/lula-veta-0a8a/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/marie-philip-poulin-17d0/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/mark-labbett-a802/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/mojtaba-khamenei-d75a/",
       "class": "strong",
       "open": true
     },
@@ -673,6 +878,11 @@
       "open": true
     },
     {
+      "id": "trends/pakistan-cricket-saim-ayub-ed20/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/permis-de-conduire-19c0/",
       "class": "strong",
       "open": true
@@ -683,7 +893,27 @@
       "open": true
     },
     {
+      "id": "trends/pix-57c7/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/plan-cadastral-piratage-24b1/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/raul-castro-2c55/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/robert-eggers-c574/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/saudi-pro-league-9111/",
       "class": "strong",
       "open": true
     },
@@ -703,12 +933,42 @@
       "open": true
     },
     {
+      "id": "trends/spurs-7a97/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/sydney-e803/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/tax-1ffc/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/texas-longhorns-e1e3/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/the-traitors-c889/",
       "class": "strong",
       "open": true
     },
     {
+      "id": "trends/the-twin-netflix-1651/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/tom-holland-e10b/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/traumschiff-8501/",
       "class": "strong",
       "open": true
     },
@@ -743,7 +1003,22 @@
       "open": true
     },
     {
+      "id": "trends/uae-new-year-rain-0ec4/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/uidai-email-update-3ef5/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/ukraine-5c86/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/uschi-glas-65fc/",
       "class": "strong",
       "open": true
     },
@@ -754,6 +1029,11 @@
     },
     {
       "id": "trends/wdr-kolner-treff-dfb1/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/world-juniors-hockey-championship-be00/",
       "class": "strong",
       "open": true
     },
