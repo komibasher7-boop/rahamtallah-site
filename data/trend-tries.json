@@ -170,5 +170,13 @@
   "subida pensiones 2027 mínimas": {
     "at": "2027-01-02T12:36:35.198Z",
     "reason": "only 3 publishers could be read"
+  },
+  "van gogh starry night painting": {
+    "at": "2027-01-02T12:37:55.667Z",
+    "reason": "rejected by permanent quality gate (not-complete, short)"
+  },
+  "samsung galaxy s27 ultra": {
+    "at": "2027-01-02T12:38:33.953Z",
+    "reason": "not published (no-verified-photo)"
   }
 }
