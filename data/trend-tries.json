@@ -66,5 +66,9 @@
   "طهران": {
     "at": "2027-01-02T08:05:47.281Z",
     "reason": "rejected by permanent quality gate (source-copy:0.14, duplicate:trend-33f8)"
+  },
+  "itv news": {
+    "at": "2027-01-02T08:06:55.364Z",
+    "reason": "only 2 publishers could be read"
   }
 }
