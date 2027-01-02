@@ -575,6 +575,57 @@
           "reason": "duplicate"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T04:32:40.423Z",
+      "published": 0,
+      "tries": [
+        {
+          "topic": "Escalating military conflict and tensions involving Iran and the United States spark global travel disruptions and security alerts",
+          "status": "refused",
+          "reason": "missing:en, no-verified-photo"
+        },
+        {
+          "topic": "Google raises Pixel 11 smartphone prices by up to $350 to start 2027",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "United States extends International Space Station commitment through 2032 and directs NASA to plan a lunar base",
+          "status": "refused",
+          "reason": "missing:fr, no-verified-photo"
+        },
+        {
+          "topic": "Sudan military leader Abdel Fattah al-Burhan promoted to the rank of Field Marshal",
+          "status": "refused",
+          "reason": "missing:en, source-copy:0.07, no-verified-photo"
+        },
+        {
+          "topic": "Luke Littler defeats Rob Cross in an eight-set thriller to set up World Darts Championship semi-final against Luke Humphries",
+          "status": "refused",
+          "reason": "rb27: HTTP 429"
+        },
+        {
+          "topic": "India mandates WhatsApp and messaging apps to link all new accounts to physical SIM cards",
+          "status": "refused",
+          "reason": "missing:fr, source-copy:0.04, no-verified-photo"
+        },
+        {
+          "topic": "Zapier data breach exposes user access keys even after automated tasks are deleted",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "FCC grants second regulatory approval for an orbital artificial intelligence data center",
+          "status": "refused",
+          "reason": "The operation was aborted due to timeout"
+        },
+        {
+          "topic": "Grand Theft Auto 6 estimated sales reach 65.4 million copies within 40 days of launch",
+          "status": "refused",
+          "reason": "source-copy:0.05, no-verified-photo"
+        }
+      ]
     }
   ]
 }
