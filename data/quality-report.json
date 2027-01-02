@@ -1,17 +1,22 @@
 {
-  "at": "2027-01-02T06:13:22.011Z",
+  "at": "2027-01-02T08:19:12.632Z",
   "articles": {
-    "strong": 121,
+    "strong": 122,
     "improvable": 0,
     "weak": 0
   },
   "trends": {
-    "strong": 85,
+    "strong": 89,
     "improvable": 0,
     "weak": 0
   },
-  "open": 206,
+  "open": 211,
   "stories": [
+    {
+      "id": "articles/2027-01-02-google-pixel-11-price-increase-january-2027/",
+      "class": "strong",
+      "open": true
+    },
     {
       "id": "articles/2027-01-02-china-vows-retaliation-against-us-car-import-ban/",
       "class": "strong",
@@ -623,6 +628,11 @@
       "open": true
     },
     {
+      "id": "trends/a-noite-estrelada-af02/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/acteur-peter-walker-8c2c/",
       "class": "strong",
       "open": true
@@ -683,6 +693,11 @@
       "open": true
     },
     {
+      "id": "trends/cuban-drones-ed3c/",
+      "class": "strong",
+      "open": true
+    },
+    {
       "id": "trends/dare-nijaat-drama-episode-43-4875/",
       "class": "strong",
       "open": true
@@ -724,6 +739,11 @@
     },
     {
       "id": "trends/emmerdale-emmerdale-a393/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/episode-3-harry-potter-7710/",
       "class": "strong",
       "open": true
     },
@@ -799,6 +819,11 @@
     },
     {
       "id": "trends/james-van-der-beek-83a0/",
+      "class": "strong",
+      "open": true
+    },
+    {
+      "id": "trends/jetblue-plane-crash-fort-lauderdale-5ddf/",
       "class": "strong",
       "open": true
     },
