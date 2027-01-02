@@ -626,6 +626,56 @@
           "reason": "source-copy:0.05, no-verified-photo"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T08:16:49.294Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "Google has quietly increased the pricing for its upcoming Pixel 11 smartphones by up to $350, surprising industry observers and consumers at the start of the ye",
+          "status": "published"
+        },
+        {
+          "topic": "French electric vehicle sales reached a historic milestone in December with 87,092 registered vehicles, heavily driven by major manufacturers like Tesla and Ren",
+          "status": "refused",
+          "reason": "figures found in no source (24)"
+        },
+        {
+          "topic": "JetBlue passenger plane experiences a severe incident and emergency landing at Fort Lauderdale airport, triggering massive emergency response and global news co",
+          "status": "refused",
+          "reason": "missing:en, duplicate:fort-lauderdale-airport-0bf8"
+        },
+        {
+          "topic": "Sudanese Army Chief Abdel Fattah al-Burhan stated that the military possesses concrete evidence proving that recent cross-border attacks on El Gedaref and Blue ",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "The Boston Celtics extended their remarkable winning streak to 14 games with a dominant victory away against the Utah Jazz in professional basketball action.",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Snapchat reaches a major $350 million legal settlement aimed at enhancing online protections for underage users and mitigating social media addiction risks.",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "SpaceX expands its artificial intelligence capabilities by deploying Grok 5 in a preview release specifically tailored for complex programming and engineering t",
+          "status": "refused",
+          "reason": "article too short (312 words, needs 450), the sources hold too few facts"
+        },
+        {
+          "topic": "South Korea reports that advanced semiconductor chips accounted for over 52 percent of its total export value in December, highlighting a continuing tech boom.",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "New York City officially implements strict new AI legislation requiring critical artificial intelligence incidents to be reported within a 72-hour window.",
+          "status": "refused",
+          "reason": "duplicate"
+        }
+      ]
     }
   ]
 }
