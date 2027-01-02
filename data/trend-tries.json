@@ -1,8 +1,4 @@
 {
-  "جي بي يو 43 بي": {
-    "at": "2027-01-02T06:25:45.611Z",
-    "reason": "rejected by permanent quality gate (source-copy:0.06)"
-  },
   "ايران": {
     "at": "2027-01-02T07:35:55.280Z",
     "reason": "rejected by permanent quality gate (source-copy:0.14, duplicate:trend-33f8)"
@@ -154,5 +150,25 @@
   "elina svitolina nouveau compagnon": {
     "at": "2027-01-02T12:29:29.255Z",
     "reason": "only 1 publishers could be read"
+  },
+  "rafa benitez": {
+    "at": "2027-01-02T12:33:50.648Z",
+    "reason": "only 0 publishers could be read"
+  },
+  "تل ابيب": {
+    "at": "2027-01-02T12:33:54.097Z",
+    "reason": "only 3 publishers could be read"
+  },
+  "स एम कमल य जन": {
+    "at": "2027-01-02T12:35:56.290Z",
+    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
+  },
+  "distance learning uae": {
+    "at": "2027-01-02T12:36:19.949Z",
+    "reason": "article too short (455 words, needs 500), the sources hold too few facts"
+  },
+  "subida pensiones 2027 mínimas": {
+    "at": "2027-01-02T12:36:35.198Z",
+    "reason": "only 3 publishers could be read"
   }
 }
