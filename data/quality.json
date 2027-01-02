@@ -905,13 +905,6 @@
       "words": 502,
       "publishers": 4
     },
-    "trends/donald-trump-canada-a8fe/": {
-      "at": "2027-01-01",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 536,
-      "publishers": 5
-    },
     "trends/pakistan-cricket-saim-ayub-ed20/": {
       "at": "2027-01-01",
       "by": "auto-gate",
@@ -1121,6 +1114,7 @@
     "articles/undefined/": "auto-gate: not-complete, short, few-publishers, no-structure, unattributed, missing:en, missing:fr, bad-title, short-description, missing-source-urls, few-key-points, stale-news, no-verified-photo",
     "trends/icici-bank-holidays-2027-d6e8/": "weak-pending-prune:noindex-unapproved",
     "trends/avengers-doomsday-movie-fb43/": "weak-pending-prune:duplicate-article:articles/2026-12-21-avengers-doomsday-box-office-record/",
-    "trends/arthur-sales-c8b7/": "weak-pending-prune:duplicate:articles/2027-01-01-brazilian-striker-arthur-sales-dies-at-24/"
+    "trends/arthur-sales-c8b7/": "weak-pending-prune:duplicate:articles/2027-01-01-brazilian-striker-arthur-sales-dies-at-24/",
+    "trends/donald-trump-canada-a8fe/": "weak-pending-prune:duplicate-article:articles/2027-01-02-china-vows-retaliation-against-us-car-import-ban/"
   }
 }
