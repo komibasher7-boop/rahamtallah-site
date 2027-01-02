@@ -1129,13 +1129,6 @@
       "words": 856,
       "publishers": 6
     },
-    "trends/rosario-dawson-4dd1/": {
-      "at": "2027-01-02",
-      "by": "auto-gate",
-      "score": 100,
-      "words": 740,
-      "publishers": 4
-    },
     "trends/a-noite-estrelada-af02/": {
       "at": "2027-01-02",
       "by": "auto-gate",
@@ -1151,6 +1144,8 @@
     "trends/avengers-doomsday-movie-fb43/": "weak-pending-prune:duplicate-article:articles/2026-12-21-avengers-doomsday-box-office-record/",
     "trends/arthur-sales-c8b7/": "weak-pending-prune:duplicate:articles/2027-01-01-brazilian-striker-arthur-sales-dies-at-24/",
     "trends/donald-trump-canada-a8fe/": "weak-pending-prune:duplicate-article:articles/2027-01-02-china-vows-retaliation-against-us-car-import-ban/",
-    "articles/2027-01-02-india-sim-binding-messaging-apps-2027/": "weak-pending-prune:noindex-unapproved"
+    "articles/2027-01-02-india-sim-binding-messaging-apps-2027/": "weak-pending-prune:noindex-unapproved",
+    "articles/2027-01-02-india-enforces-sim-binding-messaging-apps/": "weak-pending-prune:noindex-unapproved",
+    "trends/rosario-dawson-4dd1/": "weak-pending-prune:duplicate-article:articles/2027-01-01-disney-ahsoka-season-2-trailer/"
   }
 }
