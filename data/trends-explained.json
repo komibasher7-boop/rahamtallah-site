@@ -1,45 +1,65 @@
 {
-  "updated": "2027-01-02T06:03:09.125Z",
+  "updated": "2027-01-02T07:31:45.830Z",
   "items": [
+    {
+      "term": "إيران",
+      "countries": [
+        "TR",
+        "AE",
+        "MA",
+        "DZ"
+      ],
+      "category": "world",
+      "news": "https://www.aljazeera.net/news/liveblog/2027/1/2/%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D8%AA%D8%B1%D9%85%D8%A8-%D9%8A%D8%AF%D8%B1%D8%B3-%D8%AE%D9%8A%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B5%D8%B9%D9%8A%D8%AF",
+      "why": {
+        "ar": "شنت الولايات المتحدة وإسرائيل هجوماً عسكرياً مشتركاً على مدن إيرانية، وسط ترجيحات إسرائيلية بمقتل مجتبى خامنئي وإعلان الحرس الثوري تنفيذ الموجة الرابعة من الهجمات.",
+        "en": "The United States and Israel launched a joint military attack on targets in Iran, amid Israeli assessments of Mojtaba Khamenei's death and the Revolutionary Guard announcing a fourth wave of strikes.",
+        "fr": "Les États-Unis et Israël ont lancé une attaque militaire conjointe contre des cibles en Iran, tandis qu'Israël juge probable la mort de Mojtaba Khamenei et que les Gardiens de la révolution annoncent une quatrième vague d'attaques."
+      },
+      "summary": {
+        "ar": "نفذت الولايات المتحدة وإسرائيل هجوماً عسكرياً مشتركاً استهدف مواقع في عدة مدن إيرانية، مما أدى إلى دوي انفجارات وإطلاق صفارات الإنذار في أنحاء إسرائيل. ونقل موقع أكسيوس عن مصادر مطلعة أن إسرائيل حاولت اغتيال المرشد الإيراني مجتبى خامنئي في غارات استهدفت مدينة مشهد شمال شرقي إيران، وسط ترجيحات إسرائيلية بمقتله. في المقابل، أعلن الحرس الثوري الإيراني تنفيذ الموجة الرابعة من الهجمات، بالتزامن مع تقارير عن انفجارات ضخمة في تل أبيب والقدس. وتستمر العمليات العسكرية المتبادلة في ظل تصاعد التوتر الإقليمي.",
+        "en": "The United States and Israel carried out a joint military attack targeting sites across several Iranian cities, triggering explosions and air raid sirens throughout Israel. According to Axios citing informed sources, Israel attempted to assassinate Iranian Supreme Leader Mojtaba Khamenei in airstrikes on the northeastern city of Mashhad, with Israeli assessments suggesting he may have been killed. In response, Iran's Islamic Revolutionary Guard Corps announced it had carried out a fourth wave of attacks. Huge explosions were also reported in Tel Aviv and Jerusalem as the military confrontation continues.",
+        "fr": "Les États-Unis et Israël ont mené une attaque militaire conjointe visant des sites dans plusieurs villes iraniennes, provoquant des explosions et le déclenchement des sirènes d'alerte en Israël. Selon des sources citées par Axios, Israël a tenté d'assassiner le guide suprême iranien Mojtaba Khamenei lors de frappes sur la ville de Machhad, dans le nord-est de l'Iran, et estime probable qu'il ait été tué. En riposte, les Gardiens de la révolution iraniens ont annoncé avoir mené une quatrième vague d'attaques. D'importantes explosions ont également été signalées à Tel-Aviv et à Jérusalem alors que l'escalade militaire se poursuit."
+      }
+    },
     {
       "term": "iran",
       "countries": [
-        "TR",
         "MA",
         "DZ",
         "IQ"
       ],
       "category": "world",
-      "news": "https://www.sozcu.com.tr/son-dakika-iran-basini-eski-ulusal-guvenlik-yuksek-konseyi-genel-sekreteri-said-celili-ve-ailesi-p395566",
+      "news": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
       "why": {
-        "ar": "أفاد التلفزيون الرسمي الإيراني بمقتل الأمين العام الأسبق للمجلس الأعلى للأمن القومي سعيد جليلي مع زوجته ونجله في غارات أميركية وإسرائيلية.",
-        "en": "Iranian state television reported that former Supreme National Security Council Secretary Saeed Jalili was killed alongside his wife and son in US and Israeli strikes.",
-        "fr": "La télévision d'État iranienne a rapporté que l'ancien secrétaire du Conseil suprême de sécurité nationale, Saïd Jalili, a été tué avec son épouse et son fils lors de frappes américaines et israéliennes."
+        "ar": "شنت الولايات المتحدة وإسرائيل غارات جديدة على قادة إيرانيين ومواقع يُشتبه بأنها للأسلحة الكيميائية، فيما ردت إيران بإطلاق صواريخ واستهداف قواعد أمريكية في المنطقة.",
+        "en": "The US and Israel launched fresh strikes targeting Iran's top leaders and suspected chemical weapons sites, while Iran retaliated with missile launches and strikes on US regional bases.",
+        "fr": "Les États-Unis et Israël ont lancé de nouvelles frappes visant les hauts dirigeants iraniens et des sites présumés d'armes chimiques, tandis que l'Iran a riposté par des tirs de missiles et des attaques contre des bases américaines."
       },
       "summary": {
-        "ar": "أعلن التلفزيون الرسمي الإيراني مقتل سعيد جليلي، الأمين العام الأسبق للمجلس الأعلى للأمن القومي وممثل المرشد آية الله مجتبى خامنئي في المجلس، إثر غارات أميركية وإسرائيلية استهدفت إيران. ولقي جليلي مصرعه برفقة زوجته فاطمة جليلي ونجله سجاد جليلي، بحسب ما نقله التلفزيون عن مقربين منه. وفي سياق متصل، أوضح رئيس الوزراء الإسرائيلي آيزنكوت هدف الهجوم على إيران، بينما أشارت تقارير إلى استئناف الرئيس الأميركي دونالد ترامب للحرب واستعداده لمواجهة مع الكونغرس الأميركي.",
-        "en": "Iranian state television announced that Saeed Jalili, the former Secretary of the Supreme National Security Council and representative of Supreme Leader Ayatollah Mojtaba Khamenei on the council, was killed in US and Israeli strikes on Iran. Jalili died alongside his wife Fatma Jalili and son Seccad Jalili, according to reports citing his relatives. Born in Mashhad in 1965, Jalili was a prominent conservative figure who previously served in the Foreign Ministry and as an advisor to Ali Khamenei. Meanwhile, Israeli Prime Minister Eisenkot explained the objective of the attack on Iran, as US President Donald Trump faces a potential clash with Congress over the renewed conflict.",
-        "fr": "La télévision d'État iranienne a annoncé que Saïd Jalili, ancien secrétaire du Conseil suprême de sécurité nationale et représentant du guide suprême l'ayatollah Mojtaba Khamenei au sein du conseil, a été tué lors de frappes américaines et israéliennes contre l'Iran. Selon des informations citant ses proches, Jalili a péri aux côtés de son épouse Fatma Jalili et de son fils Seccad Jalili. Parallèlement, le Premier ministre israélien Eisenkot a exposé l'objectif de l'attaque contre l'Iran, alors que le président américain Donald Trump se prépare à un bras de fer avec le Congrès concernant la reprise de ce conflit."
+        "ar": "أطلقت الولايات المتحدة وإسرائيل غارات جديدة على إيران في عملية يُتوقع أن تستمر عدة أيام، حيث صرح الرئيس الأمريكي دونالد ترامب بأنه لا يسعى إلى صفقة. استهدفت الضربات اجتماعاً لكبار المسؤولين ضم المرشد الأعلى مجتبى خامنئي، وأفادت وسائل إعلام رسمية بمقتل القيادي المتشدد سعيد جليلي. في المقابل، أعلنت إيران استهداف قواعد أمريكية في المنطقة، بينما رصد الجيش الإسرائيلي إطلاق عدة صواريخ من إيران. وبحسب مصادر استخباراتية أمريكية، فإن إيران تطور أسلحة كيميائية لكنها لم ترصد تهديداً وشيكاً باستخدامها.",
+        "en": "The US and Israel launched fresh strikes on Iran in what is expected to be a multi-day operation, with President Donald Trump stating he was not looking for a deal. The strikes targeted a meeting of senior officials that included Supreme Leader Mojtaba Khamenei, and state-affiliated media reported that key hardliner Saeed Jalili was killed. In retaliation, Iran claimed it targeted US bases in the region, while Israel's military reported multiple missile launches from Iran. According to US intelligence sources, Iran is developing chemical weapons, though no imminent threat has been identified.",
+        "fr": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l'Iran dans le cadre d'une opération qui devrait durer plusieurs jours, le président Donald Trump affirmant ne pas chercher d'accord. Les frappes ont visé une réunion de hauts responsables incluant le guide suprême Mojtaba Khamenei, et les médias officiels ont rapporté la mort du dirigeant conservateur Saeed Jalili. En riposte, l'Iran a affirmé avoir visé des bases américaines dans la région, tandis que l'armée israélienne a signalé plusieurs tirs de missiles depuis l'Iran. Selon des sources du renseignement américain, l'Iran développe des armes chimiques, bien qu'aucune menace imminente n'ait été identifiée."
       }
     },
     {
-      "term": "jazz - celtics",
+      "term": "marcus sasser",
       "countries": [
+        "BR",
         "MX",
-        "ES",
-        "TR"
+        "CA"
       ],
       "category": "sports",
-      "news": "https://www.msn.com/es-mx/deportes/futbol/celtics-vs-jazz-horario-y-d%C3%B3nde-ver-en-vivo-en-m%C3%A9xico/ar-AA2kHIcm",
+      "news": "https://dallassportsjournal.com/marcus-sasser-dusty-may-real-opportunity-mavericks-rockets/",
       "why": {
-        "ar": "يواجه فريق بوسطن سيلتكس مضيفه يوتا جاز يوم الجمعة 1 يناير 2027 في صالة دلتا سنتر بمدينة سولت ليك ضمن منافسات دوري كرة السلة الأميركي للمحترفين.",
-        "en": "The Boston Celtics visit the Utah Jazz on Friday, January 1, 2027, at the Delta Center in Salt Lake City in an NBA regular-season matchup.",
-        "fr": "Les Boston Celtics affrontent le Utah Jazz le vendredi 1er janvier 2027 au Delta Center de Salt Lake City dans le cadre de la saison régulière de la NBA."
+        "ar": "منح مدرب دالاس مافريكس داستي ماي فرصة اللعب للحارس ماركوس ساسر لتعويض غياب كوبر فلاغ وكايري إيرفينغ أمام هيوستن روكتس.",
+        "en": "Dallas Mavericks coach Dusty May confirmed guard Marcus Sasser will get an opportunity to play against the Houston Rockets with Cooper Flagg and Kyrie Irving ruled out.",
+        "fr": "L'entraîneur des Dallas Mavericks, Dusty May, a confirmé que le meneur Marcus Sasser aura l'occasion de jouer face aux Houston Rockets en l'absence de Cooper Flagg et Kyrie Irving."
       },
       "summary": {
-        "ar": "يستضيف فريق يوتا جاز نظيره بوسطن سيلتكس في أول أيام عام 2027، الموافق الجمعة 1 يناير، في لقاء يندرج ضمن الموسم الاعتيادي لدوري كرة السلة الأميركي للمحترفين. وتقام المباراة على أرضية صالة دلتا سنتر في مدينة سولت ليك بولاية يوتا عند الساعة 20:30 بتوقيت وسط المكسيك. ويسعى كلا الفريقين لافتتاح العام الجديد بانتصار، حيث يأمل يوتا جاز في استغلال عاملي الأرض والجمهور أمام أحد فرق المنطقة الشرقية. ويمكن للمشجعين في المكسيك متابعة المباراة مباشرة عبر منصة البث الرسمية للدوري.",
-        "en": "The NBA continues its schedule on the first day of 2027 as the Utah Jazz host the Boston Celtics on Friday, January 1, at the Delta Center in Salt Lake City. Tip-off is scheduled for 20:30 Central Mexico Time in a regular-season clash. Both teams are aiming to start the new calendar year with a victory, with the Jazz looking to leverage their home-court advantage against an Eastern Conference opponent. Fans in Mexico can watch the game live and on demand through the league's official streaming service, NBA League Pass.",
-        "fr": "La NBA poursuit son calendrier dès le premier jour de 2027 avec la rencontre entre le Utah Jazz et les Boston Celtics le vendredi 1er janvier au Delta Center de Salt Lake City. Le coup d'envoi est prévu à 20h30, heure du centre du Mexique, pour ce match de saison régulière. Les deux équipes cherchent à débuter l'année par une victoire, le Jazz comptant sur l'avantage du terrain face à une formation de la Conférence Est. Les spectateurs au Mexique peuvent suivre la rencontre en direct via la plateforme officielle NBA League Pass."
+        "ar": "أعلن مدرب فريق دالاس مافريكس داستي ماي أن الحارس ماركوس ساسر سيحصل على فرصة حقيقية للمشاركة في مباراة الجمعة أمام هيوستن روكتس، بعد تألقه في التدريبات. ويأتي هذا القرار لتقاسم مهام صناعة اللعب مع والتر كلايتون جونيور وسيرجيو دي لاريا في ظل غياب ثمانية لاعبين عن الفريق. ويغيب كوبر فلاغ بسبب كدمة في الذراع اليمنى، بينما يغيب كايري إيرفينغ لإدارة إصابة في الركبة اليسرى. وكان ساسر قد فشل في تسجيل أي نقطة أو تمريرة حاسمة خلال مشاركاته الأربع في ديسمبر بمعدل 3.6 دقيقة في المباراة.",
+        "en": "Dallas Mavericks coach Dusty May announced that guard Marcus Sasser will receive a real opportunity to play in Friday's game against the Houston Rockets after performing well in practice. The move comes as the Mavericks must share playmaking duties alongside Walter Clayton Jr. and Sergio De Larrea with eight players ruled out. Cooper Flagg is sidelined with a right arm contusion, and Kyrie Irving is out for left knee injury management. Sasser had gone scoreless without an assist across four December appearances, averaging 3.6 minutes per game.",
+        "fr": "L'entraîneur des Dallas Mavericks, Dusty May, a annoncé que le meneur Marcus Sasser aura une réelle opportunité de jouer vendredi contre les Houston Rockets après ses bonnes performances à l'entraînement. Cette décision intervient alors que Dallas doit partager la création du jeu avec Walter Clayton Jr. et Sergio De Larrea en raison de huit absences dans l'effectif. Cooper Flagg est forfait pour une contusion au bras droit et Kyrie Irving est ménagé pour son genou gauche. Sasser n'avait inscrit aucun point ni délivré de passe décisive lors de ses quatre apparitions en décembre, avec une moyenne de 3,6 minutes par match."
       }
     },
     {
@@ -47,226 +67,95 @@
       "countries": [
         "GB",
         "CA",
-        "AU"
+        "AE"
       ],
       "category": "world",
       "news": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/qatar-says-it-intercepted-aerial-attacks-36tfABKqcqhBsPl7bRaQ",
       "why": {
-        "ar": "أعلنت قطر اعتراضها هجمات جوية دون تسجيل إصابات أو أضرار مادية، بالتزامن مع احتفالاتها بقدوم عام 2027 في بوليفارد لوسيل.",
-        "en": "Qatar announced it intercepted aerial attacks with no injuries or material damage reported, while welcoming 2027 with fireworks and a drone show at Lusail Boulevard.",
-        "fr": "Le Qatar a annoncé avoir intercepté des attaques aériennes sans faire de blessés ni de dégâts matériels, tout en célébrant l'arrivée de 2027 avec un spectacle de feux d'artifice et de drones à Lusail Boulevard."
+        "ar": "أعلنت قطر اعتراضها لهجمات جوية، فيما دعت السفارة الهندية في الإمارات مواطنيها إلى توخي الحذر بسبب الأوضاع الإقليمية.",
+        "en": "Qatar announced it intercepted aerial attacks, while the Indian Embassy in the UAE advised its citizens to exercise caution due to the regional situation.",
+        "fr": "Le Qatar a annoncé avoir intercepté des attaques aériennes, tandis que l'ambassade d'Inde aux Émirats arabes unis a conseillé la prudence à ses ressortissants face à la situation régionale."
       },
       "summary": {
-        "ar": "أعلنت السلطات القطرية أن دفاعاتها اعترضت هجمات جوية قادمة من إيران. وأكدت وزارة الداخلية القطرية عدم وقوع أي إصابات بشرية أو أضرار مادية جراء عملية الاعتراض. وفي سياق آخر، استقبلت قطر العام الجديد 2027 بعروض للألعاب النارية والطائرات المسيرة في بوليفارد لوسيل.",
-        "en": "Qatari authorities announced that they successfully intercepted aerial attacks. According to Qatar's Ministry of Interior, no injuries or material damage occurred following the interception of the Iranian-linked incident. Separately, Qatar welcomed 2027 with a fireworks and drone show at Lusail Boulevard.",
-        "fr": "Les autorités qataries ont annoncé avoir intercepté des attaques aériennes. Selon le ministère de l'Intérieur du Qatar, aucun blessé ni dégât matériel n'a été signalé à la suite de cette interception liée à l'Iran. Par ailleurs, le Qatar a accueilli l'année 2027 avec un spectacle de feux d'artifice et de drones à Lusail Boulevard."
+        "ar": "أعلنت دولة قطر أنها نجحت في اعتراض هجمات جوية في ظل التوترات العسكرية المتصاعدة في المنطقة. وفي سياق متصل، أصدرت السفارة الهندية في دولة الإمارات العربية المتحدة تنبيهاً نصحت فيه مواطنيها المقيمين هناك بتوخي الحذر نظراً للأوضاع الإقليمية الراهنة.",
+        "en": "Qatar stated that it intercepted aerial attacks amid heightened regional military tensions. Separately, the Indian Embassy in the United Arab Emirates issued an advisory urging Indian nationals in the country to exercise caution due to the regional situation.",
+        "fr": "Le Qatar a déclaré avoir intercepté des attaques aériennes dans un contexte de tensions militaires régionales accrues. Parallèlement, l'ambassade d'Inde aux Émirats arabes unis a publié un avis conseillant à ses ressortissants de faire preuve de prudence en raison de la situation régionale."
       }
     },
     {
-      "term": "leeds united – everton",
+      "term": "dubai",
       "countries": [
-        "MA",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.aol.com/articles/leeds-perfect-start-2027-everton-224314000.html",
-      "why": {
-        "ar": "فاز ليدز يونايتد على إيفرتون بنتيجة 3-1 في افتتاح عام 2027، وسجل دومينيك كالفرت-لوين الهدف الثالث في مرمى فريقه السابق.",
-        "en": "Leeds United defeated Everton 3-1 to start 2027, with former Everton striker Dominic Calvert-Lewin scoring Leeds' third goal.",
-        "fr": "Leeds United a battu Everton 3-1 pour débuter 2027, l'ancien joueur d'Everton Dominic Calvert-Lewin inscrivant le troisième but de Leeds."
-      },
-      "summary": {
-        "ar": "استهل ليدز يونايتد عام 2027 بفوز مهم على إيفرتون بنتيجة 3-1، في مباراة شهدت غضباً من جماهير إيفرتون تجاه لاعبيهم. وسجل المهاجم الإنجليزي دومينيك كالفرت-لوين الهدف الثالث لليدز واحتفل به أمام ناديه السابق الذي قضى فيه تسع سنوات قبل رحيله في يونيو 2025 بعد انتهاء عقده. وأكد كالفرت-لوين في تصريحات لقناة سكاي سبورتس أن نهاية مسيرته مع إيفرتون كانت صعبة.",
-        "en": "Leeds United kicked off 2027 with a 3-1 victory over Everton, prompting Everton fans to vent their fury at their players. England international Dominic Calvert-Lewin, who spent nine years at Everton before leaving acrimoniously when his contract expired in June 2025, scored Leeds' third goal and celebrated against his former club. Speaking to Sky Sports after the match, Calvert-Lewin noted that the ending of his Everton career had been difficult.",
-        "fr": "Leeds United a lancé son année 2027 par une victoire 3-1 face à Everton, suscitant la colère des supporters d'Everton envers leurs joueurs. L'international anglais Dominic Calvert-Lewin, qui a passé neuf ans à Everton avant un départ difficile à l'expiration de son contrat en juin 2025, a marqué le troisième but de Leeds et l'a célébré face à son ancien club. Après la rencontre, il a confié à Sky Sports que la fin de son passage à Everton avait été compliquée."
-      }
-    },
-    {
-      "term": "ليدز ضد إيفرتون",
-      "countries": [
-        "MA",
-        "DZ"
-      ],
-      "category": "sports",
-      "news": "https://www.yallakora.com/epl/3033/news/580621/%d8%a7%d9%84%d8%af%d9%88%d8%b1%d9%8a-%d8%a7%d9%84%d8%a5%d9%86%d8%ac%d9%84%d9%8a%d8%b2%d9%8a-%d9%84%d9%8a%d8%af%d8%b2-%d9%8a%d8%aa%d9%82%d8%af%d9%85-%d9%84%d9%84%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d9%84%d8%b1%d8%a7%d8%a8%d8%b9-%d8%a8%d8%ab%d9%84%d8%a7%d8%ab%d9%8a%d8%a9-%d8%b6%d8%af-%d8%a5%d9%8a%d9%81%d8%b1%d8%aa%d9%88%d9%86",
-      "why": {
-        "ar": "صعد ليدز يونايتد مؤقتاً إلى المركز الرابع في الدوري الإنجليزي الممتاز بعد فوزه على إيفرتون بنتيجة 3-1 في الجولة 19.",
-        "en": "Leeds United moved up to fourth place in the Premier League temporarily after defeating Everton 3-1 in the opening match of Matchweek 19.",
-        "fr": "Leeds United s'est hissé provisoirement à la quatrième place de la Premier League après sa victoire 3-1 contre Everton lors de la 19e journée."
-      },
-      "summary": {
-        "ar": "حقق ليدز يونايتد فوزاً على ضيفه إيفرتون بنتيجة 3-1 مساء الجمعة في افتتاح الجولة التاسعة عشرة من الدوري الإنجليزي الممتاز. وحسم ليدز المباراة في شوطها الأول بثلاثة أهداف سجلها نواه أوكافور في الدقيقة التاسعة، وشون لونجستاف في الدقيقة 24، ودومينيك كالفرت-لوين في الدقيقة الأخيرة من الشوط. وقلص الأرجنتيني كارلوس ألكاراز الفارق لإيفرتون في الدقيقة 80. وبهذا الفوز رفع ليدز رصيده إلى 33 نقطة في المركز الرابع متقدماً بفارق الأهداف عن ليفربول، بينما تجمد رصيد إيفرتون عند 19 نقطة في المركز الرابع عشر.",
-        "en": "Leeds United secured a 3-1 home victory over Everton on Friday evening in the opening fixture of Premier League Matchweek 19. Leeds scored all three of their goals in the first half through Noah Okafor in the 9th minute, Sean Longstaff in the 24th minute, and Dominic Calvert-Lewin just before halftime. Carlos Alcaraz pulled one back for Everton in the 80th minute. The win lifts Leeds to 33 points in fourth place on goal difference ahead of Liverpool, while Everton remain 14th with 19 points.",
-        "fr": "Leeds United s'est imposé 3-1 à domicile face à Everton vendredi soir en ouverture de la 19e journée de Premier League. Leeds a inscrit ses trois buts en première période grâce à Noah Okafor (9e), Sean Longstaff (24e) et Dominic Calvert-Lewin juste avant la pause. Carlos Alcaraz a réduit l'écart pour Everton à la 80e minute. Grâce à ce succès, Leeds grimpe à la quatrième place avec 33 points, devançant Liverpool à la différence de buts, tandis qu'Everton reste 14e avec 19 points."
-      }
-    },
-    {
-      "term": "holger rune",
-      "countries": [
-        "US",
-        "AU"
-      ],
-      "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/holger-rune-leaves-nike-for-fila-inside-the-35m-deal/ar-AA2kLN5X",
-      "why": {
-        "ar": "أنهى لاعب التنس الدنماركي هولغر رونه تعاقده مع شركة نايكي ليوقع عقد رعاية مع شركة فيلا لمدة خمس سنوات بقيمة قد تصل إلى 35 مليون دولار.",
-        "en": "Danish tennis player Holger Rune is leaving Nike to sign a five-year sponsorship deal with Fila reportedly worth up to $35 million.",
-        "fr": "Le joueur de tennis danois Holger Rune quitte Nike pour signer un contrat de sponsoring de cinq ans avec Fila d'une valeur pouvant atteindre 35 millions de dollars."
-      },
-      "summary": {
-        "ar": "يستعد المصنف الرابع عالمياً سابقاً هولغر رونه للانتقال من شركة نايكي إلى فيلا بموجب عقد يمتد لخمس سنوات وتبلغ قيمته 35 مليون دولار قبل المكافآت، بواقع 7 ملايين دولار سنوياً. ويأتي هذا الاتفاق رغم تراجع تصنيف رونه إلى المركز 322 حالياً بعد تعرضه لتمزق في وتر العرقوب الأيسر في أكتوبر 2025 وغيابه عن الملاعب حتى سبتمبر 2026. وبحسب التقارير، تضمنت شروط العقد حصوله على المبلغ كاملاً في أول موسمين، على أن يعود لقائمة أفضل 30 لاعباً بدءاً من السنة الثالثة. وأعرب رونه عن تقديره لدعم فيلا له خلال فترة تعافيه، حيث سيصبح الوجه الرئيسي للعلامة التجارية.",
-        "en": "Former world No. 4 Holger Rune is leaving Nike for a five-year deal with Fila worth up to $35 million before bonuses, or $7 million per year. The agreement comes while Rune is ranked No. 322 after tearing his left Achilles in October 2025 and returning only in September 2026. Under the reported terms, his ranking will not affect his pay for the first two seasons, though he must reach the top 30 starting in year three for his full check. Rune said Fila reached out while he was rehabbing, and the deal allows him to be the face of the brand and wear two sponsor patches.",
-        "fr": "L'ancien numéro 4 mondial Holger Rune quitte Nike pour un contrat de cinq ans avec Fila pouvant atteindre 35 millions de dollars hors bonus, soit 7 millions par an. Cet accord intervient alors que Rune occupe la 322e place mondiale après une rupture du tendon d'Achille gauche en octobre 2025 et un retour en septembre 2026. Selon les termes rapportés, son classement n'affectera pas sa rémunération les deux premières saisons, mais il devra intégrer le top 30 à partir de la troisième année pour toucher l'intégralité de son salaire. Rune a souligné que Fila l'avait approché pendant sa rééducation et lui permettrait d'être le visage de la marque."
-      }
-    },
-    {
-      "term": "rockets vs mavericks",
-      "countries": [
-        "GB",
-        "NG"
-      ],
-      "category": "sports",
-      "news": "https://sports.yahoo.com/nba/articles/rockets-losing-streak-hits-ugly-053040651.html",
-      "why": {
-        "ar": "خسر فريق هيوستن روكتس أمام دالاس مافريكس الذي غاب عنه لاعبه كوبر فلاغ، لتتواصل سلسلة هزائم روكتس.",
-        "en": "The Houston Rockets lost to the Dallas Mavericks, who played without Cooper Flagg, extending Houston's losing streak.",
-        "fr": "Les Houston Rockets se sont inclinés face aux Dallas Mavericks, pourtant privés de Cooper Flagg, prolongeant ainsi la série de défaites de Houston."
-      },
-      "summary": {
-        "ar": "تلقى فريق هيوستن روكتس خسارة جديدة أمام دالاس مافريكس، ليزداد وضعه سوءاً مع استمرار سلسلة الهزائم. وتمكن مافريكس من تحقيق الفوز رغم غياب كوبر فلاغ، وذلك بفضل الأداء القوي للاعبي دكة البدلاء. وأشاد المدرب داستي ماي بجهود لاعبي مافريكس والعمل الجماعي الذي قادهم لتحقيق هذا الانتصار.",
-        "en": "The Houston Rockets' losing streak reached a new low following a defeat to the Dallas Mavericks. Despite missing Cooper Flagg, the Mavericks secured the upset victory thanks to strong contributions from their bench. Coach Dusty May praised the Mavericks players for earning the win through hard work, effort, and togetherness.",
-        "fr": "La série de défaites des Houston Rockets s'est aggravée après un revers face aux Dallas Mavericks. Bien que privés de Cooper Flagg, les Mavericks ont réussi à s'imposer grâce à une solide performance de leur banc. L'entraîneur Dusty May a salué les efforts et la cohésion des joueurs de Dallas pour cette victoire."
-      }
-    },
-    {
-      "term": "إيران",
-      "countries": [
-        "MA",
-        "DZ"
-      ],
-      "category": "world",
-      "news": "https://sabq.org/article/6jv5q6f",
-      "why": {
-        "ar": "اتهم الرئيس الأميركي دونالد ترامب إيران بالتخطيط لنشر الفنتانيل فوق مدن أميركية، وتوعد بتدميرها إذا هاجمت منشآت الطاقة، وسط قفزة في أسعار النفط بنحو 8%.",
-        "en": "US President Donald Trump accused Iran of planning to spread fentanyl over American cities and threatened to destroy Iran if it attacks energy facilities, as oil prices jumped by about 8%.",
-        "fr": "Le président américain Donald Trump a accusé l'Iran de planifier la dispersion de fentanyl au-dessus de villes américaines et a menacé de détruire le pays s'il attaquait des installations énergétiques, alors que les prix du pétrole ont…"
-      },
-      "summary": {
-        "ar": "تصاعدت حدة التصريحات بين واشنطن وطهران، حيث اتهم الرئيس الأميركي دونالد ترامب إيران بالتخطيط لنشر مادة الفنتانيل فوق مدن أميركية. كما توعد ترامب بتدمير إيران في حال هاجمت منشآت الطاقة، في وقت تعهدت فيه طهران بـ\"تركيع\" أعدائها. وعلى الصعيد الاقتصادي، تلقت أسعار النفط ضغطاً جديداً وسجلت قفزة بنحو 8% خلال عطلة نهاية الأسبوع عقب الضربات على إيران.",
-        "en": "Tensions between Washington and Tehran escalated as US President Donald Trump accused Iran of planning to spread fentanyl over US cities. Trump also vowed to destroy Iran if it attacks energy facilities, while Tehran pledged to bring its enemies to their knees. Economically, oil prices came under renewed pressure, jumping by around 8% over the weekend following the strikes on Iran.",
-        "fr": "Les tensions entre Washington et Téhéran se sont intensifiées lorsque le président américain Donald Trump a accusé l'Iran de planifier la dispersion de fentanyl sur des villes américaines. Trump a également menacé de détruire l'Iran en cas d'attaque contre des installations énergétiques, tandis que Téhéran a promis de mettre ses ennemis à genoux. Sur le plan économique, les prix du pétrole ont bondi d'environ 8 % au cours du week-end à la suite des frappes contre l'Iran."
-      }
-    },
-    {
-      "term": "zaccharie risacher",
-      "countries": [
-        "BR",
+        "MX",
         "ID"
       ],
-      "category": "sports",
-      "news": "https://www.nytimes.com/athletic/7900699/2027/01/01/zaccharie-risacher-mavericks-hawks-trade-nba/",
+      "category": "world",
+      "news": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-closes-airspace-tRdtj9N0IgJIKgodyFmp",
       "why": {
-        "ar": "سجل لاعب دالاس مافريكس زاكاري ريساشيه 15 نقطة و7 متابعات وتمريرتين حاسمتين وسرقتين للكرة في مواجهة هيوستن روكتس.",
-        "en": "Dallas Mavericks player Zaccharie Risacher recorded 15 points, 7 rebounds, 2 assists, and 2 steals against the Houston Rockets.",
-        "fr": "Le joueur des Dallas Mavericks Zaccharie Risacher a enregistré 15 points, 7 rebonds, 2 passes décisives et 2 interceptions face aux Houston Rockets."
+        "ar": "علّقت شركة طيران الإمارات مؤقتاً إجراءات السفر لجميع الرحلات المغادرة من دبي، بالتزامن مع إغلاق إسرائيل لمجالها الجوي.",
+        "en": "Emirates temporarily suspended check-in for all flights departing Dubai as Israel closed its airspace.",
+        "fr": "La compagnie Emirates a temporairement suspendu l'enregistrement de tous les vols au départ de Dubaï, alors qu'Israël a fermé son espace aérien."
       },
       "summary": {
-        "ar": "قدم اللاعب الفرنسي زاكاري ريساشيه أداءً لافتاً مع فريقه دالاس مافريكس خلال المباراة أمام هيوستن روكتس. وأنهى ريساشيه اللقاء برصيد 15 نقطة و7 متابعات وتمريرتين حاسمتين وسرقتين للكرة. وتأتي هذه المشاركة بعد صفقة انتقاله من أتلانتا هوكس إلى دالاس مافريكس، حيث أشارت تقارير إلى أن كلا الفريقين باتا في وضع أفضل بعد الصفقة.",
-        "en": "Zaccharie Risacher delivered a strong performance for the Dallas Mavericks against the Houston Rockets, finishing with 15 points, 7 rebounds, 2 assists, and 2 steals. Reports noted that both the Mavericks and his former team, the Atlanta Hawks, are in a better position following his trade.",
-        "fr": "Zaccharie Risacher a réalisé une belle performance avec les Dallas Mavericks face aux Houston Rockets, compilant 15 points, 7 rebonds, 2 passes décisives et 2 interceptions. Des analyses soulignent que les Mavericks comme son ancienne équipe, les Atlanta Hawks, se trouvent dans une meilleure situation depuis son transfert."
+        "ar": "أعلنت شركة طيران الإمارات تعليق إجراءات تسجيل الوصول مؤقتاً لجميع الرحلات المغادرة من دبي. وتأتي هذه الخطوة في وقت أغلقت فيه إسرائيل مجالها الجوي وسط التطورات العسكرية المتسارعة في المنطقة.",
+        "en": "Emirates airline temporarily suspended check-in for all flights departing from Dubai. The suspension comes as Israel closed its airspace amid escalating military developments in the region.",
+        "fr": "La compagnie aérienne Emirates a temporairement suspendu l'enregistrement pour tous les vols au départ de Dubaï. Cette mesure intervient alors qu'Israël a fermé son espace aérien sur fond d'escalade militaire dans la région."
       }
     },
     {
-      "term": "bucks vs 76ers",
+      "term": "emirates",
       "countries": [
-        "NG",
-        "AE"
+        "SA",
+        "EG"
       ],
-      "category": "sports",
-      "news": "https://www.msn.com/en-us/news/other/76ers-113-bucks-101-they-were-right-there/ar-AA2kN3zp",
+      "category": "world",
+      "news": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/israel-closes-airspace-tRdtj9N0IgJIKgodyFmp",
       "why": {
-        "ar": "تغلب فيلادلفيا سفنتي سيكسرز على ميلووكي باكس بنتيجة 113-101، ليلحق بباكس الهزيمة الثالثة عشرة على التوالي بفضل ثلاثية مزدوجة من ليبرون جيمس و30 نقطة لبراون.",
-        "en": "The Philadelphia 76ers defeated the Milwaukee Bucks 113-101 behind 30 points from Brown and a triple-double from LeBron James, handing Milwaukee its 13th straight loss.",
-        "fr": "Les Philadelphia 76ers ont battu les Milwaukee Bucks 113-101 grâce aux 30 points de Brown et au triple-double de LeBron James, infligeant à Milwaukee sa 13e défaite consécutive."
+        "ar": "تأثرت الرحلات الجوية في دبي بالإغلاق الجزئي للمجال الجوي لدولة الإمارات، بالتزامن مع إغلاق إسرائيل لمجالها الجوي.",
+        "en": "Dubai flights were affected by a partial closure of U.A.E. airspace, coinciding with Israel closing its airspace.",
+        "fr": "Les vols à Dubaï ont été affectés par une fermeture partielle de l'espace aérien des Émirats arabes unis, tandis qu'Israël fermait le sien."
       },
       "summary": {
-        "ar": "تلقى ميلووكي باكس هزيمته الثالثة عشرة على التوالي بخسارته على أرضه أمام فيلادلفيا سفنتي سيكسرز بنتيجة 113-101 مع بداية العام الجديد. ورغم تقارب النتيجة في فترات من اللقاء وتألق تايلر هيرو بتسجيل 35 نقطة لباكس، إلا أن الفريق فقد توازنه في بداية الربع الرابع. وسجل جايلن براون 30 نقطة لصالح فيلادلفيا وأضاف تايريس ماكسي 28 نقطة، فيما حقق ليبرون جيمس ثلاثية مزدوجة بتسجيل 17 نقطة.",
-        "en": "The Milwaukee Bucks' losing streak extended to 13 games after a 113-101 home defeat to the Philadelphia 76ers on New Year's Day. Although the Bucks kept the game close and out-rebounded Philadelphia behind Tyler Herro's 35 points, they lost momentum at the start of the fourth quarter. Jaylen Brown scored 30 points and Tyrese Maxey added 28 for the 76ers, while LeBron James recorded a 17-point triple-double.",
-        "fr": "Les Milwaukee Bucks ont concédé une 13e défaite consécutive en s'inclinant à domicile 113-101 face aux Philadelphia 76ers pour le Nouvel An. Malgré les 35 points de Tyler Herro et une bonne résistance, les Bucks ont lâché prise au début du quatrième quart-temps. Jaylen Brown a inscrit 30 points et Tyrese Maxey 28 pour Philadelphie, tandis que LeBron James a réalisé un triple-double avec 17 points."
-      }
-    },
-    {
-      "term": "qatar airways",
-      "countries": [
-        "CA",
-        "SA"
-      ],
-      "category": "business",
-      "news": "https://www.indianewsnetwork.com/en/qatar-airways-fleet-transition-what-a380-a321lr-changes-mean-20270102",
-      "why": {
-        "ar": "أشارت تقارير إلى تخطيط الخطوط الجوية القطرية لإجراء تغييرات انتقالية في أسطولها تشمل طائرات إيرباص A380 وA321LR.",
-        "en": "Reports indicate that Qatar Airways is planning a fleet transition involving changes to its Airbus A380 and A321LR aircraft.",
-        "fr": "Des informations indiquent que Qatar Airways prévoit une transition de sa flotte impliquant des changements pour ses Airbus A380 et A321LR."
-      },
-      "summary": {
-        "ar": "تحدثت تقارير إعلامية إندونيسية عن اعتزام الخطوط الجوية القطرية تنفيذ خطة انتقالية في أسطولها الجوي تشمل طائرات إيرباص A380 ذات الطابقين وطائرات A321LR ذات المدى الطويل. ولم تتوفر تفاصيل مؤكدة حول الجدول الزمني أو الأسباب الدقيقة وراء هذه التغييرات، كما لم يصدر إعلان رسمي يوضح نطاقها.",
-        "en": "Reports from Indonesian outlets suggest Qatar Airways is planning a fleet transition involving its Airbus A380 and A321LR aircraft. However, no confirmed schedule, scope, or rationale for the adjustments has been verified, as the original source pages were inaccessible.",
-        "fr": "Selon des médias indonésiens, Qatar Airways envisagerait une transition de sa flotte concernant ses appareils Airbus A380 et A321LR. Aucun calendrier confirmé, ni l'ampleur ou les raisons précises de ces changements, n'ont toutefois pu être vérifiés."
+        "ar": "شهدت الرحلات الجوية في دبي اضطرابات وتأثيرات مباشرة نتيجة الإغلاق الجزئي للمجال الجوي لدولة الإمارات العربية المتحدة. وجاء هذا الإجراء بالتزامن مع إعلان إسرائيل إغلاق مجالها الجوي.",
+        "en": "Flights in Dubai were disrupted by a partial closure of the United Arab Emirates' airspace. This development occurred alongside Israel's decision to close its own airspace.",
+        "fr": "Les vols à Dubaï ont été perturbés par une fermeture partielle de l'espace aérien des Émirats arabes unis. Cette mesure est intervenue parallèlement à la fermeture de l'espace aérien israélien."
       }
     },
     {
       "term": "جي بي يو-43/بي",
       "countries": [
-        "AE",
+        "DZ",
         "IQ"
       ],
       "category": "world",
-      "news": "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D8%A7-%D8%AA%D9%82%D8%B5%D9%81-%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D8%A8%D9%80-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84",
+      "news": "https://www.aljazeera.net/news/2027/1/2/%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D8%A3%D9%85%D8%B1%D9%8A%D9%83%D9%8A-%D9%88%D8%A7%D8%B4%D9%86%D8%B7%D9%86-%D8%AA%D9%84%D9%82%D9%8A-%D8%A3%D9%85-%D8%A7%D9%84%D9%82%D9%86%D8%A7%D8%A8%D9%84",
       "why": {
-        "ar": "استخدم الجيش الأميركي قنبلة جي بي يو-43/بي المعروفة بـ\"أم القنابل\" للمرة الأولى لقصف جزيرة إيرانية في مضيق هرمز ضمن ضربات أميركية إسرائيلية.",
-        "en": "The US military used the GBU-43/B, known as the \"Mother of All Bombs,\" for the first time to strike an Iranian island in the Strait of Hormuz during joint US-Israeli attacks.",
-        "fr": "L'armée américaine a utilisé la bombe GBU-43/B, surnommée la « mère de toutes les bombes », pour la première fois afin de frapper une île iranienne dans le détroit d'Ormuz lors d'attaques américano-israéliennes."
+        "ar": "ألقت الولايات المتحدة قنبلة «جي بي يو-43/بي» المعروفة بـ«أم القنابل» على قاعدة للحرس الثوري في إيران للمرة الأولى منذ بدء الصراع.",
+        "en": "The United States dropped the GBU-43/B bomb, known as the 'Mother of All Bombs,' on an IRGC base in Iran for the first time.",
+        "fr": "Les États-Unis ont largué pour la première fois la bombe GBU-43/B, surnommée la « mère de toutes les bombes », sur une base des Gardiens de la révolution en Iran."
       },
       "summary": {
-        "ar": "نفذ الجيش الأميركي قصفاً استهدف جزيرة إيرانية في مضيق هرمز باستخدام قنبلة جي بي يو-43/بي المعروفة بلقب \"أم القنابل\". وتعد هذه المرة الأولى التي تُستخدم فيها هذه القنبلة في الضربات الأميركية الإسرائيلية ضد إيران.",
-        "en": "The US military bombed an Iranian island in the Strait of Hormuz using the GBU-43/B, widely known as the \"Mother of All Bombs.\" This marks the first time the weapon has been deployed in the US-Israeli strikes against Iran.",
-        "fr": "L'armée américaine a bombardé une île iranienne dans le détroit d'Ormuz à l'aide de la bombe GBU-43/B, connue sous le nom de « mère de toutes les bombes ». C'est la première fois que cette arme est utilisée dans le cadre des frappes américano-israéliennes contre l'Iran."
+        "ar": "استهدفت قاذفات أمريكية مواقع إيرانية ليل الجمعة والسبت باستخدام قنبلة «جي بي يو-43/بي» المعروفة باسم «أم القنابل»، في المرة الأولى التي تُستخدم فيها هذه القنبلة ضد إيران. وأكد مسؤول أمريكي لموقع أكسيوس أن القنبلة أُلقيت من طائرة طراز «سي-130» على قاعدة تابعة للحرس الثوري الإيراني، وسط مشاركة مئات الطائرات الحربية الأمريكية والإسرائيلية في عمليات ستستمر أياماً. وتُعد هذه القنبلة أقوى سلاح تقليدي غير نووي في الترسانة الأمريكية، إذ تحمل 18,700 رطل من المتفجرات وتُحدث دماراً هائلاً بقطر كيلومتر واحد.",
+        "en": "US bombers targeted Iranian sites overnight Friday into Saturday using the GBU-43/B, known as the 'Mother of All Bombs,' marking the first time the weapon has been used against Iran. A US official told Axios the bomb was dropped from a C-130 aircraft onto an Islamic Revolutionary Guard Corps base, as hundreds of US and Israeli warplanes participate in operations expected to last days. The GBU-43/B is the most powerful non-nuclear conventional bomb in the US arsenal, carrying 18,700 pounds of explosives with a blast radius of one kilometer.",
+        "fr": "Des bombardiers américains ont visé des sites iraniens dans la nuit de vendredi à samedi avec la bombe GBU-43/B, surnommée la « mère de toutes les bombes », une première contre l'Iran. Un responsable américain a indiqué à Axios que l'engin avait été largué depuis un avion C-130 sur une base des Gardiens de la révolution, alors que des centaines d'avions américains et israéliens mènent des opérations prévues pour durer plusieurs jours. La GBU-43/B est l'arme conventionnelle non nucléaire la plus puissante de l'arsenal américain, chargée de 18 700 livres d'explosifs."
       }
     },
     {
-      "term": "guerre iran états unis",
+      "term": "fentanyl",
       "countries": [
-        "FR"
+        "GB",
+        "DE"
       ],
       "category": "world",
-      "news": "https://www.lemonde.fr/international/live/2027/01/02/en-direct-iran-les-etats-unis-et-israel-bombardent-massivement-l-iran-disant-viser-le-guide-supreme-et-vouloir-annihiler-le-programme-nucleaire-de-teheran_6827344_3210.html",
+      "news": "https://www.nytimes.com/2027/01/01/us/politics/trump-iran-intelligence.html",
       "why": {
-        "ar": "شنت الولايات المتحدة وإسرائيل قصفاً مكثفاً على إيران استهدف المرشد الأعلى وقدرات طهران النووية، فيما نفت إيران تقديم أي مساعدات عسكرية لكوبا.",
-        "en": "The United States and Israel launched massive strikes on Iran targeting the Supreme Leader and Tehran's nuclear capabilities, while Iran denied providing military aid to Cuba.",
-        "fr": "Les États-Unis et Israël ont lancé des bombardements massifs contre l'Iran, affirmant viser le Guide suprême et les capacités nucléaires de Téhéran, tandis que l'Iran a démenti toute aide militaire à Cuba."
+        "ar": "رفع الرئيس الأمريكي دونالد ترامب السرية عن معلومات استخباراتية متهماً إيران بالسعي لإلقاء مادة الفنتانيل الهوائية على المدن.",
+        "en": "President Donald Trump declassified sensitive intelligence and accused Iran of wanting to drop aerosolized fentanyl on cities.",
+        "fr": "Le président américain Donald Trump a déclassifié des renseignements sensibles et accusé l'Iran de vouloir larguer du fentanyl en aérosol sur des villes."
       },
       "summary": {
-        "ar": "نفذت الولايات المتحدة وإسرائيل غارات جوية مكثفة على إيران، معلنتين استهداف المرشد الأعلى والمنشآت والقدرات النووية الإيرانية. وفي سياق موازٍ، نفت طهران صحة المزاعم الأميركية حول تقديمها أي دعم أو مساعدات عسكرية لكوبا.",
-        "en": "The United States and Israel carried out heavy bombardments against Iran, stating their targets included the Supreme Leader and Tehran's nuclear capabilities. Separately, Iran denied US claims that it has provided any military aid to Cuba.",
-        "fr": "Les États-Unis et Israël ont mené des frappes massives contre l'Iran, déclarant viser le Guide suprême et les capacités nucléaires de Téhéran. Parallèlement, l'Iran a démenti les affirmations américaines selon lesquelles il fournirait une aide militaire à Cuba."
-      }
-    },
-    {
-      "term": "자산",
-      "countries": [
-        "KR"
-      ],
-      "category": "business",
-      "news": "https://www.msn.com/ko-kr/money/%EC%9E%AC%EB%AC%B4-%EA%B7%9C%EC%A0%95/%EB%8B%A8%EB%8F%85-%EC%83%9D%EC%A1%B4-%EC%96%B4%EB%A0%A4%EC%9B%8C%EC%A7%84-%EA%B0%80%EC%83%81-%EC%9E%90%EC%82%B0-%EC%8B%9C%EC%9E%A5-%EA%B8%88%EC%9C%B5%EC%82%AC-%ED%95%A9%EC%A2%85%EC%97%B0%ED%9A%A1-%EC%8B%9C%EB%8F%99/ar-AA2kLfby",
-      "why": {
-        "ar": "تتجه المؤسسات المالية وشركات الأصول الرقمية في كوريا الجنوبية نحو التحالفات مع اقتراب تطبيق قانون الأصول الرقمية الجديد الذي يشدد الرقابة ويقيد حصص المساهمين.",
-        "en": "South Korean financial institutions and crypto firms are forming alliances ahead of the Digital Asset Act, which tightens regulations and caps major shareholder stakes.",
-        "fr": "Les institutions financières et les entreprises d'actifs numériques sud-coréennes nouent des alliances à l'approche de la loi sur les actifs numériques, qui durcit la réglementation et plafonne les parts des actionnaires majoritaires."
-      },
-      "summary": {
-        "ar": "دفع مشروع قانون الأصول الرقمية الذي تسعى الحكومة الكورية الجنوبية لتشريعه البنوك وشركات الأوراق المالية ومنصات التداول وشركات التكنولوجيا المالية إلى بناء تحالفات لمواجهة الأعباء التنظيمية الجديدة. وينص القانون على المسؤولية عن التعويض دون خطأ في حال الاختراقات، وتحديد حصة كبار المساهمين في منصات التداول بنسبة 20% مبدئياً و34% كحد أقصى بموافقة الجهات الرقابية، واشتراط تحالفات مصرفية لإصدار العملات المستقرة بالوون الكوري. وفي سياق متصل، خسرت شركة ووري لإدارة الأصول دعوى قضائية بقيمة 30.1 مليار وون بعد انتقادات رقابية لنظامها الداخلي.",
-        "en": "South Korea's proposed Digital Asset Act is prompting banks, brokerages, crypto exchanges, and fintech firms to form partnerships to share compliance costs and risks. The legislation introduces no-fault liability for hacks, caps major exchange shareholders' stakes at 20% (or up to 34% with regulatory approval), and requires bank-led consortiums to issue won-pegged stablecoins. Separately, Woori Asset Trust lost a 30.1 billion won ($20+ million) lawsuit after facing regulatory scrutiny over its internal controls.",
-        "fr": "Le projet de loi sur les actifs numériques en Corée du Sud pousse les banques, maisons de courtage, plateformes d'échange et fintechs à former des alliances pour partager les coûts réglementaires. Le texte prévoit une responsabilité sans faute en cas de piratage, plafonne les parts des actionnaires principaux des plateformes à 20 % (34 % sur approbation) et exige des consortiums bancaires pour émettre des stablecoins en won. Par ailleurs, Woori Asset Trust a perdu un procès de 30,1 milliards de wons après des critiques sur son contrôle interne."
+        "ar": "أعلن الرئيس الأمريكي دونالد ترامب رفع السرية عن معلومات استخباراتية حساسة تتعلق بإيران. واتهم ترامب إيران بالسعي لاستخدام مادة الفنتانيل الهوائية وإلقائها على المدن، وفقاً لما نقلته تقارير إعلامية أمريكية.",
+        "en": "US President Donald Trump declassified sensitive intelligence regarding Iran. According to media reports, Trump accused Iran of wanting to drop aerosolized fentanyl on cities.",
+        "fr": "Le président américain Donald Trump a déclassifié des renseignements sensibles concernant l'Iran. Selon les médias, il a accusé l'Iran de vouloir larguer du fentanyl en aérosol sur des villes."
       }
     },
     {
@@ -275,70 +164,178 @@
         "CA"
       ],
       "category": "world",
-      "news": "https://www.yahoo.com/news/weather-news/articles/fort-lauderdale-hollywood-international-airport-231116124.html",
+      "news": "https://www.nbcmiami.com/news/local/video-jetblue-plane-crash-land-fort-lauderdale-airport/3906440/",
       "why": {
-        "ar": "أُغلق مطار فورت لودرديل الدولي في فلوريدا بعد انكسار عجلة الهبوط الأمامية لطائرة تابعة لشركة جيت بلو، مما أسفر عن إصابة ثلاثة أشخاص على الأقل.",
-        "en": "Fort Lauderdale-Hollywood International Airport closed after a JetBlue aircraft's nose landing gear collapsed upon landing, injuring at least three people.",
-        "fr": "L'aéroport international de Fort Lauderdale-Hollywood a été fermé après l'effondrement du train d'atterrissage avant d'un avion JetBlue à l'atterrissage, faisant au moins trois blessés."
+        "ar": "هبطت طائرة تابعة لشركة جيت بلو اضطرارياً في مطار فورت لودرديل بفلوريدا بعد تعطل عجلة الهبوط الأمامية، وتم إجلاء جميع الركاب البالغ عددهم 141 شخصاً.",
+        "en": "A JetBlue plane crash-landed at Fort Lauderdale-Hollywood International Airport after its nose gear failed to deploy, with all 141 people onboard safely evacuated.",
+        "fr": "Un avion de JetBlue a effectué un atterrissage d'urgence à l'aéroport de Fort Lauderdale après une panne du train avant, et les 141 personnes à bord ont été évacuées."
       },
       "summary": {
-        "ar": "أعلنت إدارة مطار فورت لودرديل هوليوود الدولي في ولاية فلوريدا إغلاق المطار حتى إشعار آخر عقب حادث هبوط تعرضت له طائرة تابعة لشركة جيت بلو. وانكسرت عجلة الهبوط الأمامية للطائرة لحظة ملامستها المدرج، مما أدى إلى إصابة ثلاثة أشخاص على الأقل. وتم إجلاء الركاب من الطائرة فور وقوع الحادث، فيما نصحت إدارة المطار المسافرين بالتحقق من حالة رحلاتهم عبر مواقع شركات الطيران قبل التوجه إلى المطار.",
-        "en": "Fort Lauderdale-Hollywood International Airport in Florida was closed until further notice following a landing accident involving a JetBlue aircraft. The plane's nose gear collapsed as it touched down, resulting in at least three injuries. Passengers were immediately evacuated from the aircraft, and travelers were advised to check their flight status with their airlines before heading to the terminal.",
-        "fr": "L'aéroport international de Fort Lauderdale-Hollywood en Floride a été fermé jusqu'à nouvel ordre après un incident à l'atterrissage impliquant un avion de JetBlue. Le train d'atterrissage avant de l'appareil s'est effondré au moment de toucher la piste, faisant au moins trois blessés. Les passagers ont été immédiatement évacués et les voyageurs ont été invités à vérifier l'état de leur vol auprès de leur compagnie aérienne avant de se rendre à l'aéroport."
+        "ar": "شهد مطار فورت لودرديل-هوليوود الدولي في فلوريدا هبوطاً اضطرارياً لطائرة تابعة لشركة «جيت بلو» يوم الجمعة 1 يناير 2027، ما أدى إلى إغلاق المطار. وأظهرت مقاطع فيديو الطائرة وهي تلامس المدرج بعجلاتها الخلفية قبل أن تنزلق على مقدمتها وسط تطاير الشرر نتيجة فشل عجلة الهبوط الأمامية في الخروج. وأوضحت إدارة الطيران الفيدرالية أن الحادث وقع حوالي الساعة 4:50 مساءً، فيما أرجعت الشركة الأمر إلى عطل ميكانيكي، مؤكدة إجلاء جميع من كانوا على متنها وعددهم 141 شخصاً.",
+        "en": "A JetBlue plane crash-landed at Fort Lauderdale-Hollywood International Airport in Florida on Friday, January 1, 2027, prompting the airport's closure. Cellphone video showed the aircraft touching down on its rear wheels before sliding on its nose and sending up sparks after its front landing gear failed to deploy. The Federal Aviation Administration said the plane landed around 4:50 p.m. with its nose gear up, while JetBlue cited a mechanical issue. All 141 people onboard were evacuated.",
+        "fr": "Un avion de JetBlue a effectué un atterrissage d'urgence à l'aéroport international de Fort Lauderdale-Hollywood vendredi 1er janvier 2027, entraînant la fermeture de l'aéroport. Des vidéos montrent l'appareil se poser sur ses roues arrière avant de glisser sur le nez dans une gerbe d'étincelles, le train avant ne s'étant pas déployé. L'administration fédérale de l'aviation a indiqué que l'incident s'est produit vers 16h50, tandis que JetBlue a évoqué un problème mécanique. Les 141 personnes à bord ont été évacuées."
       }
     },
     {
-      "term": "dカード ポイント還元率",
+      "term": "cuban drones",
       "countries": [
-        "JP"
-      ],
-      "category": "business",
-      "news": "https://www.msn.com/ja-jp/news/other/%E3%83%89%E3%82%B3%E3%83%A2%E3%81%AE-d%E3%82%AB%E3%83%BC%E3%83%89-%E3%83%9D%E3%82%A4%E3%83%B3%E3%83%88%E9%82%84%E5%85%83%E7%8E%87%E3%81%8C%E5%8D%8A%E6%B8%9B%E3%81%B8-1%E6%9C%884%E6%97%A5%E3%81%8B%E3%82%89/ar-AA2kMHZW",
-      "why": {
-        "ar": "تخفض شركة إن تي تي دوكومو اليابانية معدل استرداد النقاط لبطاقة الائتمان \"دي كارد\" إلى النصف من 1% إلى 0.5% اعتباراً من 4 يناير.",
-        "en": "Japan's NTT Docomo is halving the point reward rate on its regular \"d Card\" credit card from 1% to 0.5% starting January 4.",
-        "fr": "Le groupe japonais NTT Docomo réduit de moitié le taux de retour en points de sa carte de crédit « d Card », le faisant passer de 1 % à 0,5 % à compter du 4 janvier."
-      },
-      "summary": {
-        "ar": "أعلنت مجموعة إن تي تي دوكومو المالية أن معدل استرداد النقاط على المشتريات العادية عبر بطاقة الائتمان \"دي كارد\" سينخفض من 1% إلى 0.5% بدءاً من 4 يناير، ليحصل المستخدم على نقطة واحدة لكل 200 ين بدلاً من 100 ين. ولا يشمل هذا التخفيض البطاقات الأعلى فئة مثل غولد وبلاتينيوم، كما يمكن للمستخدمين الاستمرار في الحصول على 1% عند ربط البطاقة بتطبيق الدفع \"دي باي\" أو عبر الدفع باللمس بالهواتف الذكية بدءاً من مايو. كما ستتغير الرسوم السنوية للبطاقة لتصبح مشروطة باستخدام ين واحد على الأقل سنوياً بعد السنة الأولى لتجنب رسوم تبلغ 1650 يناً.",
-        "en": "NTT Docomo Financial Group is cutting the point return rate on regular shopping with its \"d Card\" from 1% to 0.5% starting January 4, meaning cardholders will earn 1 point per 200 yen spent instead of 100 yen. Higher-tier cards such as d Card GOLD and PLATINUM are exempt from the cut, and users can still earn 1% when linking the card to the d-Pay app or via smartphone touch payments starting in May. Additionally, the annual fee becomes conditional after the first year, requiring at least 1 yen in eligible spending to avoid a 1,650-yen fee.",
-        "fr": "NTT Docomo Financial Group réduit le taux de fidélité sur les achats courants de sa carte « d Card » de 1 % à 0,5 % à partir du 4 janvier, soit 1 point pour 200 yens dépensés au lieu de 100. Les cartes supérieures comme d Card GOLD et PLATINUM ne sont pas concernées, et un taux de 1 % reste possible via l'application d-Pay ou le paiement sans contact sur smartphone dès mai. La gratuité annuelle après la première année devient également conditionnée à au moins 1 yen de dépense pour éviter des frais de 1 650 yens."
-      }
-    },
-    {
-      "term": "エクスプロイト キット",
-      "countries": [
-        "JP"
-      ],
-      "category": "tech",
-      "news": "https://mezha.net/jp/news/mezha-7d03b0a4f35034200d275e2b_new-ios-exploit-kit-d0wnp0ur-targets/",
-      "why": {
-        "ar": "تم اكتشاف حزمة برمجية هجومية جديدة تستهدف هواتف آيفون العاملة بنظام iOS 27 وتحمل اسم \"d0wnp0ur\".",
-        "en": "A new iOS exploit kit named \"d0wnp0ur\" has been discovered targeting iPhones running iOS 27.",
-        "fr": "Un nouveau kit d'exploitation nommé « d0wnp0ur » a été découvert ciblant les iPhones équipés d'iOS 27."
-      },
-      "summary": {
-        "ar": "رصد باحثون أمنيون حزمة برمجية هجومية جديدة أُطلق عليها اسم \"d0wnp0ur\" تستهدف اختراق هواتف آيفون التي تعمل بنظام التشغيل iOS 27. وأشارت التقارير التقنية إلى أن هذه الحزمة الهجومية جرى اختبارها على زوار المواقع الإلكترونية.",
-        "en": "Security reports have revealed the discovery of a new iOS exploit kit called \"d0wnp0ur\" aimed at iPhones running iOS 27. According to the reports, the attack kit has been tested on website visitors.",
-        "fr": "Des rapports indiquent la découverte d'un nouveau kit d'exploitation iOS baptisé « d0wnp0ur » visant les iPhones sous iOS 27. Selon ces informations, ce kit d'attaque a été expérimenté sur des visiteurs de sites web."
-      }
-    },
-    {
-      "term": "uae travel advisory",
-      "countries": [
-        "AE"
+        "US"
       ],
       "category": "world",
-      "news": "https://www.msn.com/en-in/news/world/americans-should-not-travel-us-upgrades-uae-travel-advisory-to-level-4-amid-iran-related-security-threats/ar-AA2kMPV4",
+      "news": "https://www.cnn.com/2027/01/01/americas/inside-cuban-drone-facility-us-airstrikes-intl-latam",
       "why": {
-        "ar": "رفعت الولايات المتحدة تحذير السفر إلى الإمارات العربية المتحدة للمستوى الرابع، داعية مواطنيها إلى عدم السفر إليها بسبب تهديدات أمنية مرتبطة بإيران.",
-        "en": "The United States raised its travel advisory for the United Arab Emirates to Level 4, urging Americans not to travel there due to Iran-linked security threats.",
-        "fr": "Les États-Unis ont relevé leur avis aux voyageurs pour les Émirats arabes unis au niveau 4, exhortant les Américains à ne pas s'y rendre en raison de menaces sécuritaires liées à l'Iran."
+        "ar": "سمحت السلطات الكوبية للصحفيين بتفقد منشأة عسكرية مدمرة في هافانا قصفتها غارات جوية أمريكية، مؤكدة أنها كانت تصنع مسيرات لأغراض دفاعية.",
+        "en": "Cuban officials allowed reporters to tour a damaged military drone facility in Havana hit by US airstrikes, stating the drones were made for defense.",
+        "fr": "Les autorités cubaines ont permis aux journalistes de visiter une installation militaire de drones endommagée par des frappes américaines à La Havane, affirmant qu'ils étaient destinés à la défense."
       },
       "summary": {
-        "ar": "أصدرت البعثة الأميركية لدى الإمارات العربية المتحدة تحذيراً من المستوى الرابع تنصح فيه المواطنين الأميركيين بعدم السفر إلى البلاد بسبب مخاطر الإرهاب والنزاع المسلح. وأشار التحذير إلى تزايد تهديدات الهجمات المسلحة من جانب إيران وجماعة الحوثي المدعومة منها، واحتمال استهداف المصالح والمسؤولين الأميركيين في المنطقة. كما نبهت البعثة إلى احتمال إلغاء الرحلات الجوية وإغلاق المجالات الجوية، مشيرة إلى أن موظفي الحكومة الأميركية يحتاجون إلى تصريح خاص للسفر إلى الإمارات.",
-        "en": "The US Mission to the United Arab Emirates issued a Level 4 travel advisory on Saturday, urging Americans not to travel to the country due to terrorism and armed conflict risks. The advisory cited an increased threat of armed attacks by Iran and Iranian-supported Houthi forces targeting US interests across the region, noting recent attacks affecting US assets in Bahrain and Kuwait. Americans in the Middle East were warned to prepare for potential flight cancellations and airspace closures, while US government employees now require special authorization to travel to the UAE.",
-        "fr": "La mission américaine aux Émirats arabes unis a émis samedi un avis aux voyageurs de niveau 4, exhortant les Américains à ne pas se rendre dans le pays en raison des risques de terrorisme et de conflit armé. L'avis cite une menace accrue d'attaques de l'Iran et des forces houthies soutenues par Téhéran contre les intérêts américains dans la région. Les ressortissants américains ont été avertis de possibles annulations de vols et fermetures d'espaces aériens, et les employés du gouvernement américain ont désormais besoin d'une autorisation spéciale pour se rendre aux Émirats."
+        "ar": "عرضت السلطات الكوبية على الصحفيين والمصورين آثار الدمار في منشأة عسكرية في هافانا تعرضت لغارات جوية أمريكية فجراً، مما أدى إلى تحطم الجدران وتناثر الزجاج والركام. وأقرت كوبا بتصنيع طائرات مسيرة في الموقع المستهدف، لكنها أكدت أنها مخصصة لأغراض دفاعية فقط. وتعد هذه الضربات أقرب نقطة تصل إليها الولايات المتحدة وكوبا إلى الحرب المفتوحة منذ أزمة الصواريخ الكوبية عام 1962. وعقب القصف، انتشر الجنود والمدرعات في الجزيرة تحسباً لهجوم آخر، وسط قلق متزايد بين السكان المحليين.",
+        "en": "Cuban officials gave reporters and photographers a tour of a heavily damaged military installation in Havana five days after early-morning US airstrikes blasted out walls and left rubble and shattered glass. Cuba admitted to manufacturing drones at the bombed site but insisted they were strictly for defense. The strikes have brought the US and Cuba closer to open warfare than at any time since the 1962 Cuban Missile Crisis. Soldiers and armored vehicles have since patrolled the island in case of another attack, while nearby residents face heightened anxiety.",
+        "fr": "Les autorités cubaines ont organisé une visite pour la presse d'une installation militaire à La Havane gravement endommagée par des frappes aériennes américaines matinales. Cuba a reconnu fabriquer des drones sur le site bombardé, tout en affirmant qu'ils étaient uniquement destinés à la défense. Ces frappes ont rapproché les États-Unis et Cuba d'une guerre ouverte plus que jamais depuis la crise des missiles de 1962. Des soldats et des véhicules blindés patrouillent depuis sur l'île par crainte d'une nouvelle attaque."
+      }
+    },
+    {
+      "term": "épisode 3 harry potter",
+      "countries": [
+        "FR"
+      ],
+      "category": "culture",
+      "news": "https://www.20minutes.fr/arts-stars/television/4272966-20270101-harry-potter-exceptionnel-comment-phare-breton-maudit-retrouve-serie",
+      "why": {
+        "ar": "تواصل سلسلة «هاري بوتر» على منصة إتش بي أو ماكس تحقيق أرقام قياسية بأكثر من 50 مليون مشاهد للحلقة الأولى، وسط ترقب عرض الحلقة الثالثة في 4 يناير.",
+        "en": "The 'Harry Potter' series on HBO Max continues to break records with over 50 million viewers for its first episode, ahead of Episode 3's release on January 4.",
+        "fr": "La série « Harry Potter » sur HBO Max bat des records avec plus de 50 millions de téléspectateurs pour le premier épisode, avant la sortie de l'épisode 3 le 4 janvier."
+      },
+      "summary": {
+        "ar": "تحقق سلسلة «هاري بوتر» الجديدة على منصة إتش بي أو ماكس نجاحاً جماهيرياً كبيراً منذ عرض أول حلقتين في يوم عيد الميلاد، حيث حصدت الحلقة الأولى وحدها أكثر من 50 مليون مشاهد رسمي. وينتظر الجمهور عرض الحلقة الثالثة من العمل المقتبس عن روايات جي كي رولينغ في الرابع من يناير، وهو سبب عدم توفرها يوم الجمعة. وأثارت المشاهد الأولى للعمل اهتماماً بظهور منارة «تيفينيك» الفرنسية في منطقة بريتاني، والتي استُخدمت كبديل للكوخ الذي لجأت إليه عائلة هاري في الرواية.",
+        "en": "The new 'Harry Potter' series on HBO Max has drawn massive audiences since its first two episodes premiered on Christmas Day, with the opening episode alone compiling over 50 million official viewers. Fans awaiting the third episode of the J.K. Rowling adaptation will see it released on January 4 rather than Friday. Viewers also noticed the silhouette of the Breton lighthouse of Tévennec in the opening scenes, replacing the literary cabin where Harry's family took refuge, even though none of the young actors ever set foot there.",
+        "fr": "Depuis la sortie des deux premiers épisodes à Noël, la série « Harry Potter » sur HBO Max enchaîne les records avec plus de 50 millions de téléspectateurs officiels pour le seul premier épisode. La suite de l'adaptation de l'œuvre de J.K. Rowling sera diffusée le 4 janvier, expliquant l'absence de l'épisode 3 vendredi. Les premiers instants de la série ont également mis en lumière le phare breton de Tévennec, qui remplace la cabane du livre où la famille d'Harry se réfugie, bien qu'aucun acteur ne s'y soit rendu."
+      }
+    },
+    {
+      "term": "nikita kucherov hockey",
+      "countries": [
+        "CA"
+      ],
+      "category": "sports",
+      "news": "https://www.nhl.com/news/nikita-kucherov-suspended-by-tampa-bay-lightning",
+      "why": {
+        "ar": "أوقف فريق تامبا باي لايتنينغ نجمه نيكيتا كوتشيروف دون راتب تمهيداً لمبادلته، فيما تقدمت رابطة لاعبي دوري الهوكي بشكوى رسمية ضد القرار.",
+        "en": "The Tampa Bay Lightning suspended forward Nikita Kucherov without pay until he is traded, prompting the NHL Players' Association to file a grievance.",
+        "fr": "Le Lightning de Tampa Bay a suspendu l'attaquant Nikita Kucherov sans salaire en attendant son transfert, poussant l'Association des joueurs de la LNH à déposer un grief."
+      },
+      "summary": {
+        "ar": "أعلن المدير العام لفريق تامبا باي لايتنينغ، جوليان بريسبوا، إيقاف المهاجم نيكيتا كوتشيروف دون أجر وإبعاده عن الفريق لحين إتمام صفقة تبادل مناسبة. وأوضح بريسبوا أن سلوك كوتشيروف الأخير لم يرقَ إلى معايير النادي، وذلك عقب مشادة كلامية مع المدرب جون كوبر خلال الخسارة أمام ناشفيل بريداتورز. ويتصدر اللاعب البالغ من العمر 33 عاماً قائمة هدافي الفريق برصيد 42 نقطة في 33 مباراة هذا الموسم. من جهتها، تقدمت رابطة لاعبي دوري الهوكي الوطني بشكوى رسمية نيابة عن كوتشيروف للاعتراض على قرار الإيقاف.",
+        "en": "Tampa Bay Lightning general manager Julien BriseBois announced that forward Nikita Kucherov has been suspended without pay and instructed to stay away from the team until a suitable trade is arranged. BriseBois stated Kucherov's recent behavior fell short of organizational standards, following a heated bench exchange with coach Jon Cooper during a 5-4 shootout loss to Nashville. The 33-year-old leads the Lightning this season with 42 points (13 goals, 29 assists) in 33 games. In response, the NHL Players' Association filed a grievance on Kucherov's behalf.",
+        "fr": "Le directeur général du Lightning de Tampa Bay, Julien BriseBois, a annoncé la suspension sans salaire de l'attaquant Nikita Kucherov jusqu'à ce qu'un échange soit conclu. BriseBois a expliqué que le comportement récent du joueur ne correspondait pas aux standards de l'équipe, après un échange tendu avec l'entraîneur Jon Cooper lors d'une défaite contre Nashville. Âgé de 33 ans, Kucherov domine pourtant son équipe avec 42 points en 33 matchs cette saison. L'Association des joueurs de la LNH a déposé un grief en son nom pour contester cette suspension."
+      }
+    },
+    {
+      "term": "طهران",
+      "countries": [
+        "IQ"
+      ],
+      "category": "world",
+      "news": "https://www.bbc.com/arabic/live/c60rr108y98nt",
+      "why": {
+        "ar": "توعدت طهران بالتصعيد وسط هجمات متبادلة مع الولايات المتحدة وإسرائيل، في وقت رجح فيه ترامب مقتل المرشد الأعلى مجتبى خامنئي.",
+        "en": "Tehran vowed escalation amid mutual attacks with the US and Israel, as Donald Trump said Supreme Leader Mojtaba Khamenei was likely killed.",
+        "fr": "Téhéran a promis une escalade face aux attaques mutuelles avec les États-Unis et Israël, tandis que Donald Trump juge probable la mort du guide suprême Mojtaba Khamenei."
+      },
+      "summary": {
+        "ar": "تشهد طهران تصعيداً عسكرياً متبادلاً بين إيران من جهة والولايات المتحدة وإسرائيل من جهة أخرى، حيث توعدت إيران بالرد وأعلن الحرس الثوري شن هجمات على ست دول. ورجح الرئيس الأمريكي دونالد ترامب مقتل المرشد الأعلى الإيراني مجتبى خامنئي البالغ من العمر 57 عاماً، والذي خلف والده علي خامنئي في مارس 2026 بعد مقتله في هجوم أمريكي إسرائيلي. ولم يظهر مجتبى خامنئي علناً منذ أشهر، واقتصر حضوره على رسائل متشددة تُقرأ عبر التلفزيون الرسمي. وكانت واشنطن قد رصدت مكافأة قدرها عشرة ملايين دولار مقابل معلومات عن قادة إيرانيين من بينهم خامنئي.",
+        "en": "Mutual attacks continue between Iran, the United States, and Israel, with Tehran vowing escalation and the Revolutionary Guard announcing strikes on six countries. US President Donald Trump said it was likely that 57-year-old Supreme Leader Mojtaba Khamenei had been killed; he had succeeded his father Ali Khamenei in March 2026 after the latter was killed in a US-Israeli attack. Mojtaba Khamenei has not appeared in public for months, with state television reading hardline messages attributed to him. The US State Department had previously offered a $10 million reward for information on ten Iranian leaders, including him.",
+        "fr": "Les attaques mutuelles se poursuivent entre l'Iran, les États-Unis et Israël, Téhéran promettant une escalade tandis que les Gardiens de la révolution annoncent des frappes sur six pays. Donald Trump a jugé probable la mort du guide suprême Mojtaba Khamenei, âgé de 57 ans, qui avait succédé à son père Ali Khamenei en mars 2026 après la mort de ce dernier dans une frappe américano-israélienne. Mojtaba Khamenei n'était plus apparu en public depuis des mois, la télévision d'État se contentant de lire des messages qui lui étaient attribués. Washington avait auparavant offert 10 millions de dollars pour des informations sur dix dirigeants iraniens, dont lui."
+      }
+    },
+    {
+      "term": "rosario dawson",
+      "countries": [
+        "US"
+      ],
+      "category": "culture",
+      "news": "https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce",
+      "why": {
+        "ar": "كشفت منصة ديزني بلس عن العرض الدعائي النهائي للموسم الثاني من مسلسل «حرب النجوم: أهسوكا» من بطولة روزاريو دوسن، والمقرر عرضه في 20 يناير.",
+        "en": "Disney+ revealed the final trailer for Season 2 of 'Star Wars: Ahsoka,' starring Rosario Dawson and Hayden Christensen, premiering January 20.",
+        "fr": "Disney+ a dévoilé la bande-annonce finale de la saison 2 de « Star Wars : Ahsoka », avec Rosario Dawson et Hayden Christensen, attendue le 20 janvier."
+      },
+      "summary": {
+        "ar": "طرحت منصة «ديزني بلس» العرض الدعائي النهائي للموسم الثاني من مسلسل «حرب النجوم: أهسوكا» من ابتكار ديف فيلوني وبطولة روزاريو دوسن، على أن يبدأ عرضه في 20 يناير بالتزامن مع بودكاست جديد تقدمه برايس دالاس هوارد. ويظهر في الإعلان عودة هايدن كريستنسن بدور أنكين سكاي ووكر، حيث تواجه أهسوكا صراعاً داخلياً حول انتمائها لفرسان الجيداي. كما يستعرض الإعلان معارك بالسيوف الضوئية ومواجهات جديدة في عالم داتومير بمشاركة شخصيات مثل سابين رين والأدميرال أكبر وهيرا سيندولا.",
+        "en": "Disney+ unveiled the final trailer for the second season of Dave Filoni's 'Star Wars: Ahsoka,' starring Rosario Dawson, which premieres on January 20 alongside a new podcast hosted by Bryce Dallas Howard. The trailer features Hayden Christensen returning as Anakin Skywalker as Ahsoka grapples with whether she is a Jedi or not. Viewers are also shown lightsaber battles from the Clone Wars and new conflicts on the crimson world of Dathomir, pitting Admiral Ackbar and Hera Syndulla against foes linked to the Nightsisters.",
+        "fr": "Disney+ a révélé la bande-annonce finale de la deuxième saison de « Star Wars : Ahsoka », créée par Dave Filoni avec Rosario Dawson, dont la diffusion débute le 20 janvier en même temps qu'un podcast animé par Bryce Dallas Howard. La vidéo montre le retour d'Hayden Christensen en Anakin Skywalker, alors qu'Ahsoka s'interroge sur sa nature de Jedi. On y découvre également des combats au sabre laser et de nouveaux affrontements sur la planète Dathomir impliquant l'amiral Ackbar et Hera Syndulla."
+      }
+    },
+    {
+      "term": "itv news",
+      "countries": [
+        "GB"
+      ],
+      "category": "world",
+      "news": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o",
+      "why": {
+        "ar": "أوقفت الشرطة البريطانية رجلين للاشتباه في ارتكابهما جريمة قتل بعد مقتل رجل وإصابة اثنين آخرين في حادث طعن ثلاثي بمدينة سلاو.",
+        "en": "British police arrested two men on suspicion of murder after one man died and two others were injured in a triple stabbing in Slough.",
+        "fr": "La police britannique a arrêté deux hommes soupçonnés de meurtre après qu'un homme a été tué et deux autres personnes blessées lors d'une triple attaque au couteau à Slough."
+      },
+      "summary": {
+        "ar": "ألقت شرطة وادي التايمز القبض على رجلين يبلغان من العمر 28 و49 عاماً من مدينة سلاو في مقاطعة بيركشاير للاشتباه في تورطهما بجريمة قتل. ووقع الحادث في الساعات الأولى من يوم رأس السنة الجديدة عند الساعة 00:15 بتوقيت غرينتش، إثر بلاغ عن شجار في شارع كورنوال أفينيو. وأسفر الهجوم عن مقتل رجل في الأربعينيات من عمره في موقع الحادث، ونقل رجل آخر في الثلاثينيات إلى المستشفى بحالة خطيرة بعد طعنه في الظهر، فيما أصيبت امرأة في ذراعها بجروح طفيفة. ودعت الشرطة الشهود والسائقين إلى مراجعة كاميرات السيارات وتقديم أي معلومات.",
+        "en": "Thames Valley Police arrested two men from Slough, aged 28 and 49, on suspicion of murder following a triple stabbing in Berkshire in the early hours of New Year's Day. Officers were called to a fight on Cornwall Avenue at 00:15 GMT, where a man in his 40s died at the scene. A second man in his 30s is in serious condition in hospital after being stabbed in the back, and a woman in her 40s suffered minor arm injuries. Police stated the investigation is in its early stages and appealed for witnesses and dashcam footage.",
+        "fr": "La police de Thames Valley a arrêté deux hommes originaires de Slough, âgés de 28 et 49 ans, soupçonnés de meurtre après une triple attaque au couteau survenue aux premières heures du Nouvel An dans le Berkshire. Appelés à 00h15 GMT pour une rixe sur Cornwall Avenue, les agents ont constaté le décès d'un quadragénaire sur place. Un homme d'une trentaine d'années a été hospitalisé dans un état grave après avoir été poignardé dans le dos, et une femme a été légèrement blessée au bras. La police a lancé un appel à témoins et demandé aux automobilistes de vérifier leurs caméras embarquées."
+      }
+    },
+    {
+      "term": "a noite estrelada",
+      "countries": [
+        "BR"
+      ],
+      "category": "world",
+      "news": "https://www1.folha.uol.com.br/ilustrada/2027/01/manifestante-joga-tinta-vermelha-sobre-a-noite-estrelada-de-van-gogh-no-moma-veja.shtml",
+      "why": {
+        "ar": "ألقى متظاهر طلاءً أحمر على لوحة «ليلة النجوم» لفان غوخ في متحف الفن الحديث بنيويورك احتجاجاً على الدعم العسكري الأمريكي لإسرائيل.",
+        "en": "A protester threw red paint onto Van Gogh's 'The Starry Night' at New York's MoMA in protest against US military support for Israel.",
+        "fr": "Un manifestant a jeté de la peinture rouge sur « La Nuit étoilée » de Van Gogh au MoMA de New York pour protester contre le soutien militaire américain à Israël."
+      },
+      "summary": {
+        "ar": "تجاوز متظاهر حاجز الحماية في متحف الفن الحديث «موما» بمدينة نيويورك يوم الجمعة، وألقى طلاءً أحمر على لوحة «ليلة النجوم» الشهيرة للفنان فنسنت فان غوخ المحمية بالزجاج. وجاء هذا التحرك احتجاجاً على قرار إدارة ترامب المضي قدماً في بيع أسلحة هجومية لإسرائيل بنحو 7 مليارات دولار، حيث قارن المتظاهر بين الألعاب النارية للعام الجديد والقنابل في قطاع غزة. وطالب الحاضرون في القاعة بإخراج المتظاهر، قبل أن يتدخل أفراد الأمن لإخلاء الغرفة.",
+        "en": "A protester crossed the rope barrier at New York's Museum of Modern Art (MoMA) on Friday afternoon and threw red paint onto Vincent van Gogh's glass-protected painting 'The Starry Night.' Afterward, he addressed onlookers to denounce the Trump administration's decision to proceed with nearly $7 billion in offensive arms sales to Israel, contrasting New Year's fireworks with bombs in Gaza. Museum visitors shouted for him to leave before security guards arrived and cleared the gallery.",
+        "fr": "Un manifestant a franchi la barrière de sécurité du Museum of Modern Art (MoMA) à New York vendredi après-midi pour projeter de la peinture rouge sur le célèbre tableau protégé par une vitre, « La Nuit étoilée » de Vincent van Gogh. Il a ensuite dénoncé devant les visiteurs la décision de l'administration Trump de vendre près de 7 milliards de dollars d'armements offensifs à Israël, comparant les feux d'artifice du Nouvel An aux bombes à Gaza. Des visiteurs lui ont crié de sortir avant que les agents de sécurité n'évacuent la salle."
+      }
+    },
+    {
+      "term": "fabrizio pregliasco",
+      "countries": [
+        "IT"
+      ],
+      "category": "health",
+      "news": "https://www.corriere.it/salute/malattie_infettive/27_gennaio_02/influenza-gennaio-2027-pregliasco-allarmista-il-picco-deve-ancora-arrivare-e-con-la-febbre-si-resta-a-casa-17671393-f34d-41f3-9a89-3926d4852xlk.shtml",
+      "why": {
+        "ar": "حذر عالم الفيروسات الإيطالي فابريتسيو بريلياسكو من أن ذروة الإنفلونزا لم تصل بعد، داعياً المصابين بالحمى إلى البقاء في منازلهم.",
+        "en": "Italian virologist Fabrizio Pregliasco warned that the flu peak has yet to arrive and urged anyone with a fever to stay home.",
+        "fr": "Le virologue italien Fabrizio Pregliasco a averti que le pic de la grippe n'est pas encore atteint et a appelé les personnes fiévreuses à rester chez elles."
+      },
+      "summary": {
+        "ar": "دافع عالم الفيروسات الإيطالي فابريتسيو بريلياسكو عن دعوته لتجنب احتفالات رأس السنة عند الإصابة بأي ارتفاع في درجة الحرارة، واصفاً ذلك بالواجب المدني. وتوقع بريلياسكو وصول موجة الإنفلونزا إلى ذروتها خلال أسبوعين، مرجحاً تسجيل ما بين 12 و14 مليون إصابة طوال الموسم. ورغم تسجيل المعهد العالي للصحة انخفاضاً بنحو 32 ألف حالة في الأسبوع الأخير من ديسمبر، أشار الخبير إلى احتمال وجود نقص في التبليغ خلال الأعياد. كما أوصى المركز الأوروبي للوقاية من الأمراض بالبقاء في المنزل وغسل اليدين وتهوية الأماكن المغلقة.",
+        "en": "Italian virologist Fabrizio Pregliasco defended his call to skip New Year's Eve gatherings even with a slight fever, calling it a civic duty. He predicted the flu peak will arrive in two weeks, forecasting 12 to 14 million cases across the entire season. Although the National Institute of Health reported 32,000 fewer cases in its December 31 bulletin compared to the previous week, Pregliasco noted this dip could reflect underreporting during the holidays. The European Centre for Disease Prevention and Control also recommends staying home when ill, frequent handwashing, and ventilating indoor spaces.",
+        "fr": "Le virologue italien Fabrizio Pregliasco a défendu son appel à renoncer aux réveillons du Nouvel An en cas de fièvre, qualifiant cela de devoir civique. Il prévoit que le pic épidémique de la grippe arrivera dans deux semaines, avec 12 à 14 millions de cas sur l'ensemble de la saison. Bien que l'Institut supérieur de la santé ait enregistré 32 000 cas de moins fin décembre, le spécialiste estime que cette baisse pourrait être liée à une sous-estimation pendant les fêtes. Le Centre européen de prévention et de contrôle des maladies recommande également de rester chez soi et d'aérer les espaces clos."
+      }
+    },
+    {
+      "term": "calciomercato milan diallo",
+      "countries": [
+        "IT"
+      ],
+      "category": "sports",
+      "news": "https://www.gazzetta.it/Calcio/Serie-A/Milan/01-01-2027/diallo-milan-costi-trattativa-richiesta-del-manchester-united.shtml",
+      "why": {
+        "ar": "يدرس نادي ميلان الإيطالي التعاقد مع لاعب مانشستر يونايتد أماد ديالو خلال سوق الانتقالات الشتوية في يناير بعد تراجع خيار إندريك.",
+        "en": "AC Milan is considering Manchester United's Amad Diallo for the January transfer window as the Endrick option fades.",
+        "fr": "L'AC Milan envisage de recruter Amad Diallo de Manchester United lors du mercato de janvier après l'abandon de la piste Endrick."
+      },
+      "summary": {
+        "ar": "يتابع نادي ميلان الإيطالي وضع الجناح الإيفواري أماد ديالو، لاعب مانشستر يونايتد، تمهيداً لإمكانية ضمه في فترة الانتقالات الشتوية في يناير بعد تلاشي فرضية التعاقد مع إندريك. ورغم وجود اهتمام من النادي الإيطالي، لم تبدأ المفاوضات الرسمية بعد في ظل مطالب مالية لا تقل عن 50 مليون يورو لرحيل اللاعب البالغ من العمر 24 عاماً. وشارك ديالو أساسياً في 7 مباريات بالدوري الإنجليزي ومباراتين في دوري أبطال أوروبا هذا الموسم، بعدما تألق سابقاً بتسجيل أرقام مزدوجة من الأهداف والتمريرات الحاسمة.",
+        "en": "AC Milan is monitoring Manchester United's 24-year-old winger Amad Diallo as a potential January transfer target after hopes of signing Endrick faded. While Milan's interest is real, formal negotiations have not yet begun, especially as Diallo would not move for less than 50 million. Diallo has started seven Premier League matches and two Champions League games this season, following a 2024-25 campaign in which he reached double figures in both goals and assists.",
+        "fr": "L'AC Milan suit l'ailier de Manchester United Amad Diallo, âgé de 24 ans, pour son mercato de janvier après l'abandon de l'option Endrick. Bien que l'intérêt soit présent, aucune négociation officielle n'a encore débuté, d'autant que le joueur ne partirait pas pour moins de 50 millions. Diallo a été titularisé sept fois en Premier League et deux fois en Ligue des champions cette saison, après avoir atteint la barre des dix buts et dix passes décisives lors de l'exercice 2024-25."
       }
     }
   ]
