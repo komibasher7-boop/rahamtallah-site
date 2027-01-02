@@ -724,6 +724,56 @@
           "status": "published"
         }
       ]
+    },
+    {
+      "at": "2027-01-02T13:01:43.448Z",
+      "published": 1,
+      "tries": [
+        {
+          "topic": "U.S. export controls and restrictions on artificial intelligence chips targeting China officially go into effect",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "France records a historic high of nearly 87,000 electric vehicle registrations in December, driven heavily by Tesla and Renault",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Artificial intelligence successfully helps prove the Riemann Hypothesis, marking a massive milestone for mathematics",
+          "status": "refused",
+          "reason": "only 2 publishers could be read"
+        },
+        {
+          "topic": "Sudan's Army Chief Field Marshal El Burhan states the military possesses concrete evidence that recent border attacks in El Gedaref and Blue Nile originated fro",
+          "status": "refused",
+          "reason": "duplicate"
+        },
+        {
+          "topic": "Emma Raducanu makes a triumphant and winning return to tennis action at the United Cup tournament",
+          "status": "refused",
+          "reason": "article text quality issue (foreign-letters)"
+        },
+        {
+          "topic": "India requires WhatsApp and other messaging applications to link all new user accounts directly to physical phone SIM cards",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        },
+        {
+          "topic": "Severe winter storm tempête Éric causes widespread travel disruption, grounded flights, and blocked railway lines across Europe",
+          "status": "published"
+        },
+        {
+          "topic": "OpenAI's ChatGPT gains the ability to build and deploy native iPhone applications directly from a smartphone without Xcode",
+          "status": "refused",
+          "reason": "only 1 publishers could be read"
+        },
+        {
+          "topic": "U.S. extends its commitment to operate the International Space Station through 2032 while tasking NASA with a lunar base roadmap",
+          "status": "refused",
+          "reason": "no-verified-photo"
+        }
+      ]
     }
   ]
 }
