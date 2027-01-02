@@ -130,5 +130,25 @@
   "tempo são paulo": {
     "at": "2027-01-02T09:29:41.294Z",
     "reason": "only 3 publishers could be read"
+  },
+  "jessica alba": {
+    "at": "2027-01-02T11:15:03.768Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "alerta amarelo tempestade": {
+    "at": "2027-01-02T11:16:19.676Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "小栗忠順": {
+    "at": "2027-01-02T11:16:41.722Z",
+    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
+  },
+  "الخطوط الجويه العربيه السعوديه": {
+    "at": "2027-01-02T11:17:01.939Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.06, duplicate:trend-33f8)"
+  },
+  "അബ ദ ബ": {
+    "at": "2027-01-02T11:17:22.849Z",
+    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
   }
 }
