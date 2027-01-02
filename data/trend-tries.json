@@ -1,12 +1,4 @@
 {
-  "ايران": {
-    "at": "2027-01-02T07:35:55.280Z",
-    "reason": "rejected by permanent quality gate (source-copy:0.14, duplicate:trend-33f8)"
-  },
-  "fentanyl": {
-    "at": "2027-01-02T07:55:14.961Z",
-    "reason": "not published (no-verified-photo)"
-  },
   "nikita kucherov hockey": {
     "at": "2027-01-02T08:04:49.497Z",
     "reason": "figures found in no source (2024)"
@@ -241,6 +233,14 @@
   },
   "füze": {
     "at": "2027-01-02T13:36:44.618Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "cyprus": {
+    "at": "2027-01-02T14:14:19.684Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "tajani iran": {
+    "at": "2027-01-02T14:27:12.869Z",
     "reason": "not published (no-verified-photo)"
   }
 }
