@@ -1,32 +1,4 @@
 {
-  "santi aldama": {
-    "at": "2027-01-02T05:30:05.495Z",
-    "reason": "empty draft"
-  },
-  "marcus sasser": {
-    "at": "2027-01-02T05:34:15.247Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "iran": {
-    "at": "2027-01-02T05:37:58.908Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "qatar": {
-    "at": "2027-01-02T06:03:12.329Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "holger rune": {
-    "at": "2027-01-02T06:07:10.846Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "zaccharie risacher": {
-    "at": "2027-01-02T06:07:38.840Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "qatar airways": {
-    "at": "2027-01-02T06:07:53.193Z",
-    "reason": "only 1 publishers could be read"
-  },
   "جي بي يو 43 بي": {
     "at": "2027-01-02T06:25:45.611Z",
     "reason": "rejected by permanent quality gate (source-copy:0.06)"
@@ -150,5 +122,21 @@
   "അബ ദ ബ": {
     "at": "2027-01-02T11:17:22.849Z",
     "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
+  },
+  "sydney fc": {
+    "at": "2027-01-02T12:16:25.814Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "محمد باقر قاليباف": {
+    "at": "2027-01-02T12:27:05.110Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.06, duplicate:trend-33f8)"
+  },
+  "عمان": {
+    "at": "2027-01-02T12:27:18.468Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.09, duplicate:trend-33f8)"
+  },
+  "caf": {
+    "at": "2027-01-02T12:27:33.241Z",
+    "reason": "figures found in no source (3000 ; 2968.06 ; 1311.94)"
   }
 }
