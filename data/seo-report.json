@@ -1,18 +1,26 @@
 {
-  "at": "2027-01-01T13:06:07.401Z",
-  "pages": 536,
-  "indexable": 519,
-  "redirects": 99,
-  "mb": 47,
+  "at": "2027-01-02T11:42:08.435Z",
+  "pages": 725,
+  "indexable": 705,
+  "redirects": 111,
+  "mb": 67,
   "merged": 63,
   "mergedToday": 0,
   "descriptionsRepaired": 0,
   "issues": {},
   "down": [],
-  "averageMs": 104,
-  "urlsSent": 156,
+  "averageMs": 113,
+  "urlsSent": 213,
   "indexNow": 200,
   "history": [
+    {
+      "at": "2027-01-02T11:42:08.435Z",
+      "pages": 725,
+      "indexable": 705,
+      "mb": 67,
+      "issues": 0,
+      "ms": 113
+    },
     {
       "at": "2027-01-01T13:06:07.401Z",
       "pages": 536,
