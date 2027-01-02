@@ -1,24 +1,4 @@
 {
-  "dubai": {
-    "at": "2027-01-02T01:39:53.064Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "محسن رضائي": {
-    "at": "2027-01-02T01:39:58.139Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "das traumschiff vietnam phu quoc": {
-    "at": "2027-01-02T01:45:36.360Z",
-    "reason": "missing:en"
-  },
-  "rj barrett": {
-    "at": "2027-01-02T01:45:38.225Z",
-    "reason": "only 0 publishers could be read"
-  },
-  "iran attacks": {
-    "at": "2027-01-02T01:52:20.417Z",
-    "reason": "not published (no-verified-photo)"
-  },
   "santi aldama": {
     "at": "2027-01-02T05:30:05.495Z",
     "reason": "empty draft"
@@ -74,5 +54,37 @@
   "fabrizio pregliasco": {
     "at": "2027-01-02T08:08:12.610Z",
     "reason": "only 3 publishers could be read"
+  },
+  "الحرس الثوري الايراني": {
+    "at": "2027-01-02T08:19:46.988Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.05, duplicate:trend-33f8)"
+  },
+  "ios 攻撃": {
+    "at": "2027-01-02T08:21:37.517Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "주식": {
+    "at": "2027-01-02T08:21:42.603Z",
+    "reason": "only 1 publishers could be read"
+  },
+  "mortgage loan rates today": {
+    "at": "2027-01-02T08:22:09.863Z",
+    "reason": "not published (no-verified-photo)"
+  },
+  "liverpool lamine camara transfer agreement": {
+    "at": "2027-01-02T08:22:13.216Z",
+    "reason": "only 2 publishers could be read"
+  },
+  "나 혼자 산다": {
+    "at": "2027-01-02T08:22:52.193Z",
+    "reason": "rejected by permanent quality gate (unattributed, foreign-letters:ar, source-copy:0.04, duplicate:trend-33f8)"
+  },
+  "pensión": {
+    "at": "2027-01-02T08:23:02.304Z",
+    "reason": "article too short (432 words, needs 500), the sources hold too few facts"
+  },
+  "jimoh ibrahim un envoy recall": {
+    "at": "2027-01-02T08:23:04.086Z",
+    "reason": "only 2 publishers could be read"
   }
 }
