@@ -1,76 +1,4 @@
 {
-  "oil prices": {
-    "at": "2027-01-02T00:24:17.392Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "trump": {
-    "at": "2027-01-02T00:34:06.062Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "tobias harris": {
-    "at": "2027-01-02T00:34:07.745Z",
-    "reason": "only 0 publishers could be read"
-  },
-  "emma raducanu": {
-    "at": "2027-01-02T00:41:21.443Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "dylan harper": {
-    "at": "2027-01-02T00:41:25.021Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "uae": {
-    "at": "2027-01-02T00:58:55.381Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "oil price": {
-    "at": "2027-01-02T01:00:31.744Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "aj dybantsa": {
-    "at": "2027-01-02T01:00:35.122Z",
-    "reason": "only 1 publishers could be read"
-  },
-  "btc usd": {
-    "at": "2027-01-02T01:00:38.354Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "cfp bracket": {
-    "at": "2027-01-02T01:00:41.784Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "trump iran krieg": {
-    "at": "2027-01-02T01:13:36.281Z",
-    "reason": "not published (no-verified-photo)"
-  },
-  "그냥사람친구": {
-    "at": "2027-01-02T01:16:47.062Z",
-    "reason": "rejected by permanent quality gate (duplicate:trend-33f8)"
-  },
-  "valeria carta": {
-    "at": "2027-01-02T01:16:48.992Z",
-    "reason": "only 0 publishers could be read"
-  },
-  "कर मच र भव ष य न ध स गठन": {
-    "at": "2027-01-02T01:16:55.526Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "iran guerre": {
-    "at": "2027-01-02T01:16:57.216Z",
-    "reason": "only 3 publishers could be read"
-  },
-  "cfb bracket": {
-    "at": "2027-01-02T01:16:58.751Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "michael j fox": {
-    "at": "2027-01-02T01:16:59.674Z",
-    "reason": "only 2 publishers could be read"
-  },
-  "ايران": {
-    "at": "2027-01-02T01:24:43.456Z",
-    "reason": "article too short (435 words, needs 500), the sources hold too few facts"
-  },
   "dubai": {
     "at": "2027-01-02T01:39:53.064Z",
     "reason": "not published (no-verified-photo)"
@@ -122,5 +50,13 @@
   "جي بي يو 43 بي": {
     "at": "2027-01-02T06:25:45.611Z",
     "reason": "rejected by permanent quality gate (source-copy:0.06)"
+  },
+  "ايران": {
+    "at": "2027-01-02T07:35:55.280Z",
+    "reason": "rejected by permanent quality gate (source-copy:0.14, duplicate:trend-33f8)"
+  },
+  "fentanyl": {
+    "at": "2027-01-02T07:55:14.961Z",
+    "reason": "not published (no-verified-photo)"
   }
 }
